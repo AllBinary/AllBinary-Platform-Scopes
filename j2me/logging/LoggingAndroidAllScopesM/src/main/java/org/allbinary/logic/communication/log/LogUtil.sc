@@ -1,0 +1,175 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.log
+# jclass LogUtil extends Object
+# jfield LogUtil commonSeps logFormatUtil LABEL
+global LogUtil__sinit = 0:i64
+global LogUtil__sv_instance = 0:i64
+# jsig LogUtil__sget_instance -> i64
+fn LogUtil__sget_instance ()
+    returning i64
+    (LogUtil__clinit)
+    return (deref LogUtil__sv_instance)
+# jsig LogUtil__sset_instance i64 -> i64
+fn LogUtil__sset_instance (v)
+    returning i64
+    let v = (jI v)
+    (LogUtil__clinit)
+    LogUtil__sv_instance = v
+    return v
+# jsig LogUtil__clinit -> i64
+fn LogUtil__clinit ()
+    returning i64
+    if ((deref LogUtil__sinit) != 0:i64)
+        return 0:i64
+    LogUtil__sinit = 1:i64
+    (Object__clinit)
+    LogUtil__sv_instance = (LogUtil__new_0)
+    return 0:i64
+# jsig LogUtil__initFields i64 -> i64
+fn LogUtil__initFields (this)
+    returning i64
+    let this = (jI this)
+    (LogUtil__uset_commonSeps this (CommonSeps__s_getInstance_0))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    (LogUtil__uset_logFormatUtil this (LogFormatUtil__s_getInstance_0))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    (LogUtil__uset_LABEL this (jr_str "org.allbinary"))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return 0:i64
+# jsig LogUtil__s_getInstance_0 -> i64
+fn LogUtil__s_getInstance_0 ()
+    returning i64
+    (LogUtil__clinit)
+    return (LogUtil__sget_instance)
+# jsig LogUtil__init_0 i64 -> i64
+fn LogUtil__init_0 (this)
+    returning i64
+    let this = (jI this)
+    (Object__init_0 this)
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    (LogUtil__initFields this)
+    return 0:i64
+# jsig LogUtil__new_0 -> i64
+fn LogUtil__new_0 ()
+    returning i64
+    (LogUtil__clinit)
+    local this : i64 = (jnew (deref jcid_LogUtil) (deref jsize_LogUtil))
+    (LogUtil__init_0 (deref this))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return (deref this)
+# jsig LogUtil__m_putL_1__pO i64 i64 -> i64
+fn LogUtil__m_putL_1__pO (this p_log)
+    returning i64
+    let this = (jI this)
+    let p_log = (jI p_log)
+    local l_log : i64 = p_log
+    local l_specialMessage : i64 = (jm_getSpecialMessage_0 (deref l_log))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    local l_anyType : i64 = (jm_getObject_0 (deref l_log))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    local l_functionName : i64 = (jm_getFunctionName_0 (deref l_log))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    local l_exception : i64 = (jm_getThrowable_0 (deref l_log))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    (jm_put_4__hSOSO this (deref l_specialMessage) (deref l_anyType) (deref l_functionName) (deref l_exception))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return 0:i64
+# jsig LogUtil__m_putF_3__pSOS i64 i64 i64 i64 -> i64
+fn LogUtil__m_putF_3__pSOS (this p_specialMessage p_anyType p_functionName)
+    returning i64
+    let this = (jI this)
+    let p_specialMessage = (jI p_specialMessage)
+    let p_anyType = (jI p_anyType)
+    let p_functionName = (jI p_functionName)
+    local l_specialMessage : i64 = p_specialMessage
+    local l_anyType : i64 = p_anyType
+    local l_functionName : i64 = p_functionName
+    (jm_put_4__hSOSU this (deref l_specialMessage) (deref l_anyType) (deref l_functionName) (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0)))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return 0:i64
+# jsig LogUtil__m_putFS_3__pSSS i64 i64 i64 i64 -> i64
+fn LogUtil__m_putFS_3__pSSS (this p_specialMessage p_string p_functionName)
+    returning i64
+    let this = (jI this)
+    let p_specialMessage = (jI p_specialMessage)
+    let p_string = (jI p_string)
+    let p_functionName = (jI p_functionName)
+    local l_specialMessage : i64 = p_specialMessage
+    local l_string : i64 = p_string
+    local l_functionName : i64 = p_functionName
+    (jm_putS_4__hSSSU this (deref l_specialMessage) (deref l_string) (deref l_functionName) (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0)))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return 0:i64
+# jsig LogUtil__m_put_4__pSOSO i64 i64 i64 i64 i64 -> i64
+fn LogUtil__m_put_4__pSOSO (this p_specialMessage p_anyType p_functionName p_exception)
+    returning i64
+    let this = (jI this)
+    let p_specialMessage = (jI p_specialMessage)
+    let p_anyType = (jI p_anyType)
+    let p_functionName = (jI p_functionName)
+    let p_exception = (jI p_exception)
+    local l_specialMessage : i64 = p_specialMessage
+    local l_anyType : i64 = p_anyType
+    local l_functionName : i64 = p_functionName
+    local l_exception : i64 = p_exception
+    local l_className : i64 = (LogUtil__uget_LABEL this)
+    l_className = (jr_newString1 (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_classNameOf (deref l_anyType))) (jgetf_COLON (LogUtil__uget_commonSeps this))) (Integer__s_toHexString_1__hI (jm_hashCode_1__hO (TsUtil__s_getInstance_0) (deref l_anyType))))))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    local l_message : i64 = (jm_get_4__hSSSO (LogUtil__uget_logFormatUtil this) (deref l_className) (deref l_functionName) (deref l_specialMessage) (deref l_exception))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    (jm_i_2__hSS (jgetf_Log (android__sget_util)) (LogUtil__uget_LABEL this) (deref l_message))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return 0:i64
+# jsig LogUtil__m_putS_4__pSSSO i64 i64 i64 i64 i64 -> i64
+fn LogUtil__m_putS_4__pSSSO (this p_specialMessage p_string p_functionName p_exception)
+    returning i64
+    let this = (jI this)
+    let p_specialMessage = (jI p_specialMessage)
+    let p_string = (jI p_string)
+    let p_functionName = (jI p_functionName)
+    let p_exception = (jI p_exception)
+    local l_specialMessage : i64 = p_specialMessage
+    local l_string : i64 = p_string
+    local l_functionName : i64 = p_functionName
+    local l_exception : i64 = p_exception
+    local l_className : i64 = (LogUtil__uget_LABEL this)
+    l_className = (jr_newString1 (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (deref l_string)) (jgetf_COLON (LogUtil__uget_commonSeps this))) (Integer__s_toHexString_1__hI (jm_hashCode_1__hS (TsUtil__s_getInstance_0) (deref l_string))))))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    local l_message : i64 = (jm_get_4__hSSSO (LogUtil__uget_logFormatUtil this) (deref l_className) (deref l_functionName) (deref l_specialMessage) (deref l_exception))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    (jm_i_2__hSS (jgetf_Log (android__sget_util)) (LogUtil__uget_LABEL this) (deref l_message))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return 0:i64
+

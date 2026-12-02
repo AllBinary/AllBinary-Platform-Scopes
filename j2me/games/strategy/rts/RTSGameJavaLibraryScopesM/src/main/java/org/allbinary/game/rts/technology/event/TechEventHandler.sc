@@ -1,0 +1,81 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2002 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.rts.technology.event
+# jclass TechEventHandler extends BasicEventHandler
+global TechEventHandler__sinit = 0:i64
+global TechEventHandler__sv_eventHandler = 0:i64
+# jsig TechEventHandler__sget_eventHandler -> i64
+fn TechEventHandler__sget_eventHandler ()
+    returning i64
+    (TechEventHandler__clinit)
+    return (deref TechEventHandler__sv_eventHandler)
+# jsig TechEventHandler__sset_eventHandler i64 -> i64
+fn TechEventHandler__sset_eventHandler (v)
+    returning i64
+    let v = (jI v)
+    (TechEventHandler__clinit)
+    TechEventHandler__sv_eventHandler = v
+    return v
+# jsig TechEventHandler__clinit -> i64
+fn TechEventHandler__clinit ()
+    returning i64
+    if ((deref TechEventHandler__sinit) != 0:i64)
+        return 0:i64
+    TechEventHandler__sinit = 1:i64
+    (BasicEventHandler__clinit)
+    TechEventHandler__sv_eventHandler = (TechEventHandler__new_0)
+    return 0:i64
+# jsig TechEventHandler__initFields i64 -> i64
+fn TechEventHandler__initFields (this)
+    returning i64
+    let this = (jI this)
+    return 0:i64
+# jsig TechEventHandler__init_0 i64 -> i64
+fn TechEventHandler__init_0 (this)
+    returning i64
+    let this = (jI this)
+    (BasicEventHandler__init_0 this)
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    (TechEventHandler__initFields this)
+    return 0:i64
+# jsig TechEventHandler__new_0 -> i64
+fn TechEventHandler__new_0 ()
+    returning i64
+    (TechEventHandler__clinit)
+    local this : i64 = (jnew (deref jcid_TechEventHandler) (deref jsize_TechEventHandler))
+    (TechEventHandler__init_0 (deref this))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return (deref this)
+# jsig TechEventHandler__s_getInstance_0 -> i64
+fn TechEventHandler__s_getInstance_0 ()
+    returning i64
+    (TechEventHandler__clinit)
+    return (TechEventHandler__sget_eventHandler)
+# jsig TechEventHandler__m_process_2__pOO i64 i64 i64 -> i64
+fn TechEventHandler__m_process_2__pOO (this p_eventObject p_eventListenerInterface)
+    returning i64
+    let this = (jI this)
+    let p_eventObject = (jI p_eventObject)
+    let p_eventListenerInterface = (jI p_eventListenerInterface)
+    local l_eventObject : i64 = p_eventObject
+    local l_eventListenerInterface : i64 = p_eventListenerInterface
+    local l_techEventListenerInterface : i64 = (deref l_eventListenerInterface)
+    (jm_onTechEvent_1__hO (deref l_techEventListenerInterface) (deref l_eventObject))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return 0:i64
+

@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMScopes</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMScopes</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryScopesM</module>
+        <module>../TempBaseJavaLibraryScopesM</module>
+        
+        <module>../../allbinary_src/LogScopesM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcScopesM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryScopesM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryScopesM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryScopesM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryScopesM</module>
+
+        <module>../ExceptionHTMLJavaLibraryScopesM</module>
+        <module>../J2MEExceptionLibraryScopesM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryScopesM</module>
+        <module>../J2MEUtilJavaLibraryScopesM</module>
+        <module>../J2MEColorJavaLibraryScopesM</module>
+        <module>../EventJ2MELibraryScopesM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryScopesM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryScopesM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryScopesM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryScopesM</module>-->
+        <module>../logging/LoggingNoneScopesM</module>
+        <module>../logging/LoggingJ2MEAllScopesM</module>
+        <module>../logging/LoggingJ2MEExceptionScopesM</module>
+        <!--<module>../logging/LoggingAndroidAllScopesM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionScopesM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryScopesM</module>
+        
+        <module>../lib/BaseMathLibraryScopesM</module>
+        <module>../lib/BasicMathLibraryScopesM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryScopesM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryScopesM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryScopesM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryScopesM</module>
+        <module>../time/TimeJavaLibraryScopesM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryScopesM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryScopesM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryScopesM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryScopesM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryScopesM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOScopesM</module>
+
+        <module>../lib/TrigBaseLibraryScopesM</module>
+
+    </modules>
+
+</project>
+

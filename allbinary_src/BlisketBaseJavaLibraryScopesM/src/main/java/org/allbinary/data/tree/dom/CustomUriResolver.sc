@@ -1,0 +1,152 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.data.tree.dom
+# jclass CustomUriResolver extends Object implements URIResolver
+# jfield CustomUriResolver logUtil uriResolverStrings path basicURIResolver
+global CustomUriResolver__sinit = 0:i64
+# jsig CustomUriResolver__clinit -> i64
+fn CustomUriResolver__clinit ()
+    returning i64
+    if ((deref CustomUriResolver__sinit) != 0:i64)
+        return 0:i64
+    CustomUriResolver__sinit = 1:i64
+    (Object__clinit)
+    return 0:i64
+# jsig CustomUriResolver__initFields i64 -> i64
+fn CustomUriResolver__initFields (this)
+    returning i64
+    let this = (jI this)
+    (CustomUriResolver__uset_logUtil this (LogUtil__s_getInstance_0))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    (CustomUriResolver__uset_uriResolverStrings this (URIResolverStrings__s_getInstance_0))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return 0:i64
+# jsig CustomUriResolver__init_2 i64 i64 i64 -> i64
+fn CustomUriResolver__init_2 (this p_path p_basicURIResolver)
+    returning i64
+    let this = (jI this)
+    let p_path = (jI p_path)
+    let p_basicURIResolver = (jI p_basicURIResolver)
+    local l_path : i64 = p_path
+    local l_basicURIResolver : i64 = p_basicURIResolver
+    (Object__init_0 this)
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    (CustomUriResolver__initFields this)
+    (CustomUriResolver__uset_path this (deref l_path))
+    (CustomUriResolver__uset_basicURIResolver this (deref l_basicURIResolver))
+    return 0:i64
+# jsig CustomUriResolver__new_2 i64 i64 -> i64
+fn CustomUriResolver__new_2 (p_path p_basicURIResolver)
+    returning i64
+    let p_path = (jI p_path)
+    let p_basicURIResolver = (jI p_basicURIResolver)
+    (CustomUriResolver__clinit)
+    local this : i64 = (jnew (deref jcid_CustomUriResolver) (deref jsize_CustomUriResolver))
+    (CustomUriResolver__init_2 (deref this) p_path p_basicURIResolver)
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return (deref this)
+# jsig CustomUriResolver__m_resolve_2__pSS i64 i64 i64 -> i64
+fn CustomUriResolver__m_resolve_2__pSS (this p_href p_base)
+    returning i64
+    let this = (jI this)
+    let p_href = (jI p_href)
+    let p_base = (jI p_base)
+    local l_href : i64 = p_href
+    local l_base : i64 = p_base
+    loop ()
+        local l_stringBuffer : i64 = (StringMaker__new_0)
+        if ((deref jexc) != 0:i64)
+            break;
+        (jm_append_1__hS (deref l_stringBuffer) (CustomUriResolver__uget_path this))
+        if ((deref jexc) != 0:i64)
+            break;
+        (jm_append_1__hS (deref l_stringBuffer) (jgetf_SEPARATOR (AbPathData__s_getInstance_0)))
+        if ((deref jexc) != 0:i64)
+            break;
+        (jm_append_1__hS (deref l_stringBuffer) (deref l_href))
+        if ((deref jexc) != 0:i64)
+            break;
+        local l_fileAbPath : i64 = (AbFilePath__new_1 (jm_toString_0 (deref l_stringBuffer)))
+        if ((deref jexc) != 0:i64)
+            break;
+        if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_XMLLOGGING (LogConfigTypeFactory__s_getInstance_0))))
+            (jm_delete_2__hII (deref l_stringBuffer) 0:i64 (jm_length_0 (deref l_stringBuffer)))
+            if ((deref jexc) != 0:i64)
+                break;
+            (jm_append_1__hS (deref l_stringBuffer) (jgetf_ATTEMPT (CustomUriResolver__uget_uriResolverStrings this)))
+            if ((deref jexc) != 0:i64)
+                break;
+            (jm_append_1__hS (deref l_stringBuffer) (deref l_href))
+            if ((deref jexc) != 0:i64)
+                break;
+            (jm_append_1__hS (deref l_stringBuffer) (jgetf_BASE (CustomUriResolver__uget_uriResolverStrings this)))
+            if ((deref jexc) != 0:i64)
+                break;
+            (jm_append_1__hS (deref l_stringBuffer) (deref l_base))
+            if ((deref jexc) != 0:i64)
+                break;
+            (jm_append_1__hS (deref l_stringBuffer) (jgetf_NEW_PATH (CustomUriResolver__uget_uriResolverStrings this)))
+            if ((deref jexc) != 0:i64)
+                break;
+            (jm_append_1__hS (deref l_stringBuffer) (jm_toString_0 (deref l_fileAbPath)))
+            if ((deref jexc) != 0:i64)
+                break;
+            (jm_append_1__hS (deref l_stringBuffer) (jgetf_NOTE (CustomUriResolver__uget_uriResolverStrings this)))
+            if ((deref jexc) != 0:i64)
+                break;
+            (jm_append_1__hS (deref l_stringBuffer) (jgetf_XSLPATH (FREEBLISKET_PATH_GLOBALS__s_getInstance_0)))
+            if ((deref jexc) != 0:i64)
+                break;
+            (jm_append_1__hS (deref l_stringBuffer) (jgetf_URL_GLOBAL (CustomUriResolver__uget_uriResolverStrings this)))
+            if ((deref jexc) != 0:i64)
+                break;
+            (jm_append_1__hS (deref l_stringBuffer) (jgetf_REQUIRED_EXTENSION (CustomUriResolver__uget_uriResolverStrings this)))
+            if ((deref jexc) != 0:i64)
+                break;
+            (jm_append_1__hS (deref l_stringBuffer) (jm_getExtension_0 (CustomUriResolver__uget_basicURIResolver this)))
+            if ((deref jexc) != 0:i64)
+                break;
+            _;
+        return (StreamSource__new_1 (jm_getInputStream_1__hO (CryptFileReader__new_2 (jgetf_UNCRYPTED_EXTENSION (TransformInfoTemplateData__s_getInstance_0)) (jgetf_ENCRYPTED_EXTENSION (TransformInfoTemplateData__s_getInstance_0))) (deref l_fileAbPath)))
+    if (((deref jexc) != 0:i64) and (jr_catch (deref jcid_TransformerException)))
+        local l_e : i64 = (deref jexc)
+        jexc = 0:i64
+        (jthrow (deref l_e))
+        if ((deref jexc) != 0:i64)
+            return 0:i64
+        _;
+    else
+        if (((deref jexc) != 0:i64) and (jr_catch (deref jcid_Exception)))
+            local l_e : i64 = (deref jexc)
+            jexc = 0:i64
+            (jthrow (TransformerException__new_1 (deref l_e)))
+            if ((deref jexc) != 0:i64)
+                return 0:i64
+            _;
+        _;
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return 0:i64
+# jsig CustomUriResolver__m_toString_0 i64 -> i64
+fn CustomUriResolver__m_toString_0 (this)
+    returning i64
+    let this = (jI this)
+    return (CustomUriResolver__uget_path this)
+

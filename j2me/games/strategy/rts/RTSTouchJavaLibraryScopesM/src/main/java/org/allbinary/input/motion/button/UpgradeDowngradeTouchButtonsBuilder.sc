@@ -1,0 +1,101 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2007 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.button
+# jclass UpgradeDowngradeTouchButtonsBuilder extends BaseTouchInput
+# jfield UpgradeDowngradeTouchButtonsBuilder logUtil
+global UpgradeDowngradeTouchButtonsBuilder__sinit = 0:i64
+# jsig UpgradeDowngradeTouchButtonsBuilder__clinit -> i64
+fn UpgradeDowngradeTouchButtonsBuilder__clinit ()
+    returning i64
+    if ((deref UpgradeDowngradeTouchButtonsBuilder__sinit) != 0:i64)
+        return 0:i64
+    UpgradeDowngradeTouchButtonsBuilder__sinit = 1:i64
+    (BaseTouchInput__clinit)
+    return 0:i64
+# jsig UpgradeDowngradeTouchButtonsBuilder__initFields i64 -> i64
+fn UpgradeDowngradeTouchButtonsBuilder__initFields (this)
+    returning i64
+    let this = (jI this)
+    (UpgradeDowngradeTouchButtonsBuilder__uset_logUtil this (LogUtil__s_getInstance_0))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return 0:i64
+# jsig UpgradeDowngradeTouchButtonsBuilder__init_0 i64 -> i64
+fn UpgradeDowngradeTouchButtonsBuilder__init_0 (this)
+    returning i64
+    let this = (jI this)
+    (BaseTouchInput__init_0 this)
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return (UpgradeDowngradeTouchButtonsBuilder__initFields this)
+# jsig UpgradeDowngradeTouchButtonsBuilder__new_0 -> i64
+fn UpgradeDowngradeTouchButtonsBuilder__new_0 ()
+    returning i64
+    (UpgradeDowngradeTouchButtonsBuilder__clinit)
+    local this : i64 = (jnew (deref jcid_UpgradeDowngradeTouchButtonsBuilder) (deref jsize_UpgradeDowngradeTouchButtonsBuilder))
+    (UpgradeDowngradeTouchButtonsBuilder__init_0 (deref this))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return (deref this)
+# jsig UpgradeDowngradeTouchButtonsBuilder__m_getList_0 i64 -> i64
+fn UpgradeDowngradeTouchButtonsBuilder__m_getList_0 (this)
+    returning i64
+    let this = (jI this)
+    loop ()
+        (jm_putF_3__hSOS (UpgradeDowngradeTouchButtonsBuilder__uget_logUtil this) (jgetf_START (UpgradeDowngradeTouchButtonsBuilder__uget_commonStrings this)) this (jgetf_CONSTRUCTOR (UpgradeDowngradeTouchButtonsBuilder__uget_commonStrings this)))
+        if ((deref jexc) != 0:i64)
+            break;
+        local l_list : i64 = (BasicArrayListD__new_0)
+        if ((deref jexc) != 0:i64)
+            break;
+        local l_touchButtonLocationHelper : i64 = (TouchButtonLocationHelper__new_0)
+        if ((deref jexc) != 0:i64)
+            break;
+        local l_cellPositionFactory : i64 = (CellPositionFactory__s_getInstance_0)
+        if ((deref jexc) != 0:i64)
+            break;
+        local l_basicTouchButtonCellPositionFactory : i64 = (BasicTouchButtonCellPositionFactory__new_0)
+        if ((deref jexc) != 0:i64)
+            break;
+        if (jt (jb ((jt (jb ((jgetf_SECOND_FROM_TOP_LEFT (deref l_basicTouchButtonCellPositionFactory)) != (jgetf_NONE (deref l_cellPositionFactory))))) and (jt (jb ((jgetf_SECOND_FROM_TOP_RIGHT (deref l_basicTouchButtonCellPositionFactory)) != (jgetf_NONE (deref l_cellPositionFactory))))))))
+            local l_commonButtons : i64 = (CommonButtons__s_getInstance_0)
+            if ((deref jexc) != 0:i64)
+                break;
+            local l_UP : i64 = (TouchButton__s_createButton_6__hUUUUII (jgetf_SPECIAL_BUTTON_TWO (BasicTouchInputFactory__s_getInstance_0)) (TouchButtonUpgradeResource__s_getInstance_0) (jgetf_NORMAL_BUTTON (deref l_commonButtons)) (jgetf_SECOND_FROM_TOP_LEFT (deref l_basicTouchButtonCellPositionFactory)) (jm_getColumnsRemainderHalf_0 (deref l_touchButtonLocationHelper)) (jm_getRowsRemainderHalf_0 (deref l_touchButtonLocationHelper)))
+            if ((deref jexc) != 0:i64)
+                break;
+            local l_DOWN : i64 = (TouchButton__s_createButton_6__hUUUUII (jgetf_SPECIAL_BUTTON_ONE (BasicTouchInputFactory__s_getInstance_0)) (TouchButtonDowngradeResource__s_getInstance_0) (jgetf_NORMAL_BUTTON (deref l_commonButtons)) (jgetf_SECOND_FROM_TOP_RIGHT (deref l_basicTouchButtonCellPositionFactory)) (jm_getColumnsRemainderHalf_0 (deref l_touchButtonLocationHelper)) (jm_getRowsRemainderHalf_0 (deref l_touchButtonLocationHelper)))
+            if ((deref jexc) != 0:i64)
+                break;
+            (jm_add_1__hO (deref l_list) (deref l_UP))
+            if ((deref jexc) != 0:i64)
+                break;
+            (jm_add_1__hO (deref l_list) (deref l_DOWN))
+            if ((deref jexc) != 0:i64)
+                break;
+            _;
+        return (deref l_list)
+    if (((deref jexc) != 0:i64) and (jr_catch (deref jcid_Exception)))
+        local l_e : i64 = (deref jexc)
+        jexc = 0:i64
+        (jm_put_4__hSOSU (UpgradeDowngradeTouchButtonsBuilder__uget_logUtil this) (jgetf_EXCEPTION (UpgradeDowngradeTouchButtonsBuilder__uget_commonStrings this)) this (jgetf_CONSTRUCTOR (UpgradeDowngradeTouchButtonsBuilder__uget_commonStrings this)) (deref l_e))
+        if ((deref jexc) != 0:i64)
+            return 0:i64
+        return (jm_getImmutableInstance_0 (BasicArrayListUtil__s_getInstance_0))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return 0:i64
+

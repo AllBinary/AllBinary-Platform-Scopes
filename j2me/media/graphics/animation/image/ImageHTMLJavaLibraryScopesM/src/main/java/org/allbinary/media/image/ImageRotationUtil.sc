@@ -1,0 +1,117 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image
+# jclass ImageRotationUtil extends Object
+global ImageRotationUtil__sinit = 0:i64
+global ImageRotationUtil__sv_instance = 0:i64
+# jsig ImageRotationUtil__sget_instance -> i64
+fn ImageRotationUtil__sget_instance ()
+    returning i64
+    (ImageRotationUtil__clinit)
+    return (deref ImageRotationUtil__sv_instance)
+# jsig ImageRotationUtil__sset_instance i64 -> i64
+fn ImageRotationUtil__sset_instance (v)
+    returning i64
+    let v = (jI v)
+    (ImageRotationUtil__clinit)
+    ImageRotationUtil__sv_instance = v
+    return v
+# jsig ImageRotationUtil__clinit -> i64
+fn ImageRotationUtil__clinit ()
+    returning i64
+    if ((deref ImageRotationUtil__sinit) != 0:i64)
+        return 0:i64
+    ImageRotationUtil__sinit = 1:i64
+    (Object__clinit)
+    ImageRotationUtil__sv_instance = (ImageRotationUtil__new_0)
+    return 0:i64
+# jsig ImageRotationUtil__initFields i64 -> i64
+fn ImageRotationUtil__initFields (this)
+    returning i64
+    let this = (jI this)
+    return 0:i64
+# jsig ImageRotationUtil__s_getInstance_0 -> i64
+fn ImageRotationUtil__s_getInstance_0 ()
+    returning i64
+    (ImageRotationUtil__clinit)
+    return (ImageRotationUtil__sget_instance)
+# jsig ImageRotationUtil__init_0 i64 -> i64
+fn ImageRotationUtil__init_0 (this)
+    returning i64
+    let this = (jI this)
+    (Object__init_0 this)
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    (ImageRotationUtil__initFields this)
+    return 0:i64
+# jsig ImageRotationUtil__new_0 -> i64
+fn ImageRotationUtil__new_0 ()
+    returning i64
+    (ImageRotationUtil__clinit)
+    local this : i64 = (jnew (deref jcid_ImageRotationUtil) (deref jsize_ImageRotationUtil))
+    (ImageRotationUtil__init_0 (deref this))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return (deref this)
+# jsig ImageRotationUtil__m_createRotatedImage_2__pOI i64 i64 i64 -> i64
+fn ImageRotationUtil__m_createRotatedImage_2__pOI (this p_originalImage p_rotationInDegrees)
+    returning i64
+    let this = (jI this)
+    let p_originalImage = (jI p_originalImage)
+    let p_rotationInDegrees = (jI p_rotationInDegrees)
+    local l_originalImage : i64 = p_originalImage
+    local l_rotationInDegrees : i64 = p_rotationInDegrees
+    local l_image : i64 = (jm_getInstance_2__hII (ImageCreationUtil__s_getInstance_0) (jm_getWidth_0 (deref l_originalImage)) (jm_getHeight_0 (deref l_originalImage)))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    if (jt (jm_isMutable_0 (deref l_image)))
+        local l_originalPlayNImage : i64 = 0:i64
+        if (jt (jm_isMutable_0 (deref l_originalImage)))
+            local l_originalHTMLImage : i64 = (deref l_originalImage)
+            l_originalPlayNImage = (jm_getImage_0 (deref l_originalHTMLImage))
+            if ((deref jexc) != 0:i64)
+                return 0:i64
+            _;
+        else
+            local l_originalHTMLImage : i64 = (deref l_originalImage)
+            l_originalPlayNImage = (jm_getImage_0 (deref l_originalHTMLImage))
+            if ((deref jexc) != 0:i64)
+                return 0:i64
+            _;
+        local l_htmlImage : i64 = (deref l_image)
+        local l_canvasImage : i64 = (jm_getImage_0 (deref l_htmlImage))
+        if ((deref jexc) != 0:i64)
+            return 0:i64
+        local l_canvasSurface : i64 = (jm_getCanvasSurface_1__hO (deref l_htmlImage) (deref l_canvasImage))
+        if ((deref jexc) != 0:i64)
+            return 0:i64
+        (jm_translate_2__hUU (deref l_canvasSurface) (jidiv (jm_width_0 (deref l_originalPlayNImage)) 2:i64) (jidiv (jm_height_0 (deref l_originalPlayNImage)) 2:i64))
+        if ((deref jexc) != 0:i64)
+            return 0:i64
+        (jm_rotate_1__hD (deref l_canvasSurface) (jd2f (Math__s_toRadians_1 (jl2d (deref l_rotationInDegrees)))))
+        if ((deref jexc) != 0:i64)
+            return 0:i64
+        (jm_drawImage_3__hOUU (deref l_canvasSurface) (deref l_originalPlayNImage) (jidiv (ji (0:i64 - (jm_width_0 (deref l_originalPlayNImage)))) 2:i64) (jidiv (ji (0:i64 - (jm_height_0 (deref l_originalPlayNImage)))) 2:i64))
+        if ((deref jexc) != 0:i64)
+            return 0:i64
+        return (deref l_image)
+    else
+        (jthrow (Exception__new_1 (jr_str "Not Mutable")))
+        if ((deref jexc) != 0:i64)
+            return 0:i64
+        _;
+    return 0:i64
+

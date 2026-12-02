@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPScopes</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPScopes</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryScopesP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryScopesM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryScopesM</module>        
+
+        <module>../data/DataTableInterfacesScopesM</module>
+        
+        <module>../QueueJavaLibraryScopesM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryScopesM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryScopesM</module>
+
+        <module>../JavaUtilLibraryScopesM</module>
+        <module>../NullInitInfoJavaLibraryScopesM</module>        
+        <module>../InitInfoJavaLibraryScopesM</module>
+        <module>../PreLoaderHttpJavaLibraryScopesM</module>
+        
+        <module>../TagsBaseJavaLibraryScopesM</module>
+        <module>../CustomLoaderJavaLibraryScopesM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryScopesM</module>
+        <module>../logic/data/file/FileJavaLibraryScopesM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryScopesM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryScopesM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryScopesM</module>
+
+        <module>../VisualStyleJavaLibraryScopesM</module>
+
+        <module>../ConfigurationJavaLibraryScopesM</module>
+
+        <module>../VisualTransformBaseJavaLibraryScopesM</module>
+
+        <module>../CategoryBaseJavaLibraryScopesM</module>
+        <module>../CategoryJavaLibraryScopesM</module>
+
+        <module>../UserJavaLibraryScopesM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryScopesM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryScopesM</module>
+        <module>../PaymentGatewayJavaLibraryScopesM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryScopesM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryScopesM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryScopesM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryScopesM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryScopesM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryScopesM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryScopesM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryScopesM</module>
+        <module>../data/EntityVisualTransformJavaLibraryScopesM</module>
+        <module>../data/EntityUserJavaLibraryScopesM</module>
+        <module>../data/EntityWorkflowJavaLibraryScopesM</module>
+
+        <module>../SMTPConfigurationJavaLibraryScopesM</module>
+        <module>../SMTPBaseJavaLibraryScopesM</module>
+
+        <module>../VisualTransformJavaLibraryScopesM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryScopesM</module>
+        <module>../GatewayJavaLibraryScopesM</module>
+        
+        <module>../WorkflowBaseJavaLibraryScopesM</module>
+        <module>../WorkflowJavaLibraryScopesM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryScopesM</module>
+        <module>../BlisketPreVOJavaLibraryScopesM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryScopesM</module>
+
+        <module>../UserCommerceJavaLibraryScopesM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryScopesM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryScopesM</module>
+        <module>../BlisketBaseJavaLibraryScopesM</module>
+
+        <module>../logging/LoggingGAEAllScopesM</module>
+        <module>../BlisketJavaLibraryScopesM</module>
+        
+    </modules>
+
+</project>
+

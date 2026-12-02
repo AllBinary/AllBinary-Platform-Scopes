@@ -1,0 +1,174 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image
+# jclass ImageScaleUtil extends Object
+# jfield ImageScaleUtil playnUtil
+global ImageScaleUtil__sinit = 0:i64
+global ImageScaleUtil__sv_instance = 0:i64
+# jsig ImageScaleUtil__sget_instance -> i64
+fn ImageScaleUtil__sget_instance ()
+    returning i64
+    (ImageScaleUtil__clinit)
+    return (deref ImageScaleUtil__sv_instance)
+# jsig ImageScaleUtil__sset_instance i64 -> i64
+fn ImageScaleUtil__sset_instance (v)
+    returning i64
+    let v = (jI v)
+    (ImageScaleUtil__clinit)
+    ImageScaleUtil__sv_instance = v
+    return v
+# jsig ImageScaleUtil__clinit -> i64
+fn ImageScaleUtil__clinit ()
+    returning i64
+    if ((deref ImageScaleUtil__sinit) != 0:i64)
+        return 0:i64
+    ImageScaleUtil__sinit = 1:i64
+    (Object__clinit)
+    ImageScaleUtil__sv_instance = (ImageScaleUtil__new_0)
+    return 0:i64
+# jsig ImageScaleUtil__initFields i64 -> i64
+fn ImageScaleUtil__initFields (this)
+    returning i64
+    let this = (jI this)
+    (ImageScaleUtil__uset_playnUtil this (HTMLPlaynUtil__s_getInstance_0))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return 0:i64
+# jsig ImageScaleUtil__s_getInstance_0 -> i64
+fn ImageScaleUtil__s_getInstance_0 ()
+    returning i64
+    (ImageScaleUtil__clinit)
+    return (ImageScaleUtil__sget_instance)
+# jsig ImageScaleUtil__init_0 i64 -> i64
+fn ImageScaleUtil__init_0 (this)
+    returning i64
+    let this = (jI this)
+    (Object__init_0 this)
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    (ImageScaleUtil__initFields this)
+    return 0:i64
+# jsig ImageScaleUtil__new_0 -> i64
+fn ImageScaleUtil__new_0 ()
+    returning i64
+    (ImageScaleUtil__clinit)
+    local this : i64 = (jnew (deref jcid_ImageScaleUtil) (deref jsize_ImageScaleUtil))
+    (ImageScaleUtil__init_0 (deref this))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return (deref this)
+# jsig ImageScaleUtil__m_createImage2_7__pOODDDDZ i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn ImageScaleUtil__m_createImage2_7__pOODDDDZ (this p_imageCache p_originalImage p_scaleNominatorX p_scaleDenominatorX p_scaleNominatorY p_scaleDenominatorY p_cached)
+    returning i64
+    let this = (jI this)
+    let p_imageCache = (jI p_imageCache)
+    let p_originalImage = (jI p_originalImage)
+    let p_scaleNominatorX = (jI p_scaleNominatorX)
+    let p_scaleDenominatorX = (jI p_scaleDenominatorX)
+    let p_scaleNominatorY = (jI p_scaleNominatorY)
+    let p_scaleDenominatorY = (jI p_scaleDenominatorY)
+    let p_cached = (jI p_cached)
+    local l_imageCache : i64 = p_imageCache
+    local l_originalImage : i64 = p_originalImage
+    local l_scaleNominatorX : i64 = p_scaleNominatorX
+    local l_scaleDenominatorX : i64 = p_scaleDenominatorX
+    local l_scaleNominatorY : i64 = p_scaleNominatorY
+    local l_scaleDenominatorY : i64 = p_scaleDenominatorY
+    local l_cached : i64 = p_cached
+    return (jm_createImage3_8__hOODDDDZZ this (deref l_imageCache) (deref l_originalImage) (deref l_scaleNominatorX) (deref l_scaleDenominatorX) (deref l_scaleNominatorY) (deref l_scaleDenominatorY) (deref l_cached) 1:i64)
+# jsig ImageScaleUtil__m_createImage3_8__pOODDDDZZ i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn ImageScaleUtil__m_createImage3_8__pOODDDDZZ (this p_imageCache p_originalImage p_scaleNominatorX p_scaleDenominatorX p_scaleNominatorY p_scaleDenominatorY p_cached p_mutable)
+    returning i64
+    let this = (jI this)
+    let p_imageCache = (jI p_imageCache)
+    let p_originalImage = (jI p_originalImage)
+    let p_scaleNominatorX = (jI p_scaleNominatorX)
+    let p_scaleDenominatorX = (jI p_scaleDenominatorX)
+    let p_scaleNominatorY = (jI p_scaleNominatorY)
+    let p_scaleDenominatorY = (jI p_scaleDenominatorY)
+    let p_cached = (jI p_cached)
+    let p_mutable = (jI p_mutable)
+    local l_imageCache : i64 = p_imageCache
+    local l_originalImage : i64 = p_originalImage
+    local l_scaleNominatorX : i64 = p_scaleNominatorX
+    local l_scaleDenominatorX : i64 = p_scaleDenominatorX
+    local l_scaleNominatorY : i64 = p_scaleNominatorY
+    local l_scaleDenominatorY : i64 = p_scaleDenominatorY
+    local l_cached : i64 = p_cached
+    local l_mutable : i64 = p_mutable
+    local l_scaleX : i64 = (jd2f (jd ((jf (deref l_scaleNominatorX)) / (jf (deref l_scaleDenominatorX)))))
+    local l_scaleY : i64 = (jd2f (jd ((jf (deref l_scaleNominatorY)) / (jf (deref l_scaleDenominatorY)))))
+    return (jm_createImage_5__hOODDZ this (deref l_imageCache) (deref l_originalImage) (deref l_scaleX) (deref l_scaleY) (deref l_cached))
+# jsig ImageScaleUtil__m_createImage_5__pOODDZ i64 i64 i64 i64 i64 i64 -> i64
+fn ImageScaleUtil__m_createImage_5__pOODDZ (this p_imageCache p_originalImage p_scaleX p_scaleY p_cached)
+    returning i64
+    let this = (jI this)
+    let p_imageCache = (jI p_imageCache)
+    let p_originalImage = (jI p_originalImage)
+    let p_scaleX = (jI p_scaleX)
+    let p_scaleY = (jI p_scaleY)
+    let p_cached = (jI p_cached)
+    local l_imageCache : i64 = p_imageCache
+    local l_originalImage : i64 = p_originalImage
+    local l_scaleX : i64 = p_scaleX
+    local l_scaleY : i64 = p_scaleY
+    local l_cached : i64 = p_cached
+    return (jm_createImageInternal_3__hODD this (deref l_originalImage) (deref l_scaleX) (deref l_scaleY))
+# jsig ImageScaleUtil__m_createImageInternal_3__pODD i64 i64 i64 i64 -> i64
+fn ImageScaleUtil__m_createImageInternal_3__pODD (this p_originalImage p_scaleX p_scaleY)
+    returning i64
+    let this = (jI this)
+    let p_originalImage = (jI p_originalImage)
+    let p_scaleX = (jI p_scaleX)
+    let p_scaleY = (jI p_scaleY)
+    local l_originalImage : i64 = p_originalImage
+    local l_scaleX : i64 = p_scaleX
+    local l_scaleY : i64 = p_scaleY
+    local l_image : i64 = (jm_createImageWH_2__hII (ImageCreationUtil__s_getInstance_0) (jr_d2i (jd2f (jd ((jf (jd2f (jl2d (jm_getWidth_0 (deref l_originalImage))))) * (jf (deref l_scaleX)))))) (jr_d2i (jd2f (jd ((jf (jd2f (jl2d (jm_getHeight_0 (deref l_originalImage))))) * (jf (deref l_scaleY)))))))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    if (jt (jm_isMutable_0 (deref l_image)))
+        local l_originalPlayNImage : i64 = 0:i64
+        if (jt (jm_isMutable_0 (deref l_originalImage)))
+            local l_originalHTMLImage : i64 = (deref l_originalImage)
+            l_originalPlayNImage = (jm_getImage_0 (deref l_originalHTMLImage))
+            if ((deref jexc) != 0:i64)
+                return 0:i64
+            _;
+        else
+            local l_originalHTMLImage : i64 = (deref l_originalImage)
+            l_originalPlayNImage = (jm_getImage_0 (deref l_originalHTMLImage))
+            if ((deref jexc) != 0:i64)
+                return 0:i64
+            _;
+        local l_htmlImage : i64 = (deref l_image)
+        local l_canvasImage : i64 = (jm_getImage_0 (deref l_htmlImage))
+        if ((deref jexc) != 0:i64)
+            return 0:i64
+        local l_canvas : i64 = (jm_getCanvas_1__hO (ImageScaleUtil__uget_playnUtil this) (deref l_canvasImage))
+        if ((deref jexc) != 0:i64)
+            return 0:i64
+        (jm_drawScale_9__hOIIIIIIII (deref l_canvas) (deref l_originalPlayNImage) 0:i64 0:i64 (jm_getWidth_0 (deref l_image)) (jm_getHeight_0 (deref l_image)) 0:i64 0:i64 (jm_getWidth_0 (deref l_originalImage)) (jm_getHeight_0 (deref l_originalImage)))
+        if ((deref jexc) != 0:i64)
+            return 0:i64
+        return (deref l_image)
+    else
+        (jthrow (Exception__new_1 (jr_str "Not Mutable")))
+        if ((deref jexc) != 0:i64)
+            return 0:i64
+        _;
+    return 0:i64
+

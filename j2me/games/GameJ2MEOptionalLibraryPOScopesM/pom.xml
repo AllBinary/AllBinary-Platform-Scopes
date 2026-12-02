@@ -1,0 +1,76 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>GameJ2MEOptionalLibraryPOMScopes</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>GameJ2MEOptionalLibraryPOMScopes</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+        
+        <!--<module>../../ProgressLazyJ2MEJavaLibraryScopesM</module>-->
+        <!--
+                <module>../../games/GameScoresBaseHTMLLibraryScopesM</module>
+                <module>../../games/GameScoresJ2MEJavaLibraryScopesM</module>
+                <module>../../../allbinary_src/licensing/RemoteXmlRpcJavaLibraryScopesM</module>
+                <module>../../games/GameScoresLocalLibraryScopesM</module>
+                <module>../../games/GameScoresRemoteAndLocalLibraryScopesM</module>
+        -->
+<!-- in GameJ2MELibraryPOM <module>../../media/graphics/ImageCacheJ2MEJavaLibraryScopesM</module>-->
+        <!--<module>../../media/graphics/ImageCacheLazyJ2MEJavaLibraryScopesM</module>-->
+        <!--        <module>../../media/graphics/ImageCacheOpenGLESJavaLibraryScopesM</module>-->
+        <module>../../media/graphics/LazyGameResourceNoneJavaLibraryScopesM</module>
+
+<!-- in GameJ2MELibraryPOM <module>../../../graphics/opengl/OpenGLNoneJavaLibraryScopesM</module>-->
+
+        <!--
+                <module>../../../graphics/opengl/OpenGLESJavaLibraryScopesM</module>
+        -->
+
+<!-- in GameJ2MELibraryPOM <module>../../input/JSEGyroSensorJavaLibraryScopesM</module>-->
+        <!--        
+                <module>../../ProgressJ2MEJavaLibraryScopesM</module>
+        -->
+        <!--        
+                //At some point the GameInput libraries were here
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../workscopes/j2me/media/graphics/FormJMEJavaLibraryScopesM</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../workscopes/j2me/media/graphics/FormJSEJavaLibraryScopesM</module>
+        -->
+
+        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryScopesM</module>-->
+<!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryScopesM</module>-->
+        <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryScopesM</module>-->
+
+        <!--
+                <module>../../../../workscopes/j2me/ScreenCaptureAndroidJavaLibraryScopesM</module>
+        -->
+    </modules>
+
+</project>
+

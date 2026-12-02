@@ -1,0 +1,64 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.taghelpers
+# jclass BasicOptionItemsRequestHelperFactory extends TagHelperFactory
+# jfield BasicOptionItemsRequestHelperFactory logUtil
+global BasicOptionItemsRequestHelperFactory__sinit = 0:i64
+# jsig BasicOptionItemsRequestHelperFactory__clinit -> i64
+fn BasicOptionItemsRequestHelperFactory__clinit ()
+    returning i64
+    if ((deref BasicOptionItemsRequestHelperFactory__sinit) != 0:i64)
+        return 0:i64
+    BasicOptionItemsRequestHelperFactory__sinit = 1:i64
+    (TagHelperFactory__clinit)
+    return 0:i64
+# jsig BasicOptionItemsRequestHelperFactory__initFields i64 -> i64
+fn BasicOptionItemsRequestHelperFactory__initFields (this)
+    returning i64
+    let this = (jI this)
+    (BasicOptionItemsRequestHelperFactory__uset_logUtil this (LogUtil__s_getInstance_0))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return 0:i64
+# jsig BasicOptionItemsRequestHelperFactory__init_0 i64 -> i64
+fn BasicOptionItemsRequestHelperFactory__init_0 (this)
+    returning i64
+    let this = (jI this)
+    (TagHelperFactory__init_0 this)
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    (BasicOptionItemsRequestHelperFactory__initFields this)
+    return 0:i64
+# jsig BasicOptionItemsRequestHelperFactory__new_0 -> i64
+fn BasicOptionItemsRequestHelperFactory__new_0 ()
+    returning i64
+    (BasicOptionItemsRequestHelperFactory__clinit)
+    local this : i64 = (jnew (deref jcid_BasicOptionItemsRequestHelperFactory) (deref jsize_BasicOptionItemsRequestHelperFactory))
+    (BasicOptionItemsRequestHelperFactory__init_0 (deref this))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return (deref this)
+# jsig BasicOptionItemsRequestHelperFactory__m_getInstance_2__pOO i64 i64 i64 -> i64
+fn BasicOptionItemsRequestHelperFactory__m_getInstance_2__pOO (this p_hashMap p_pageContext)
+    returning i64
+    let this = (jI this)
+    let p_hashMap = (jI p_hashMap)
+    let p_pageContext = (jI p_pageContext)
+    local l_hashMap : i64 = p_hashMap
+    local l_pageContext : i64 = p_pageContext
+    loop ()
+        return (BasicOptionItemsRequestHelper__new_2 (deref l_hashMap) (deref l_pageContext))
+

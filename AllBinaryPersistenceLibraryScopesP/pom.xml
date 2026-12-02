@@ -1,0 +1,59 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryPersistenceLibraryPScopes</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryPersistenceLibraryPScopes</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        
+        <!--
+        -->
+        <module>../allbinary_src/cache/AllBinaryCacheLibraryScopesM</module>
+        <module>../allbinary_src/PermutationsJavaLibraryScopesM</module>
+        <module>../allbinary_src/logic/BasePreloaderFileJavaLibraryScopesM</module>
+        <module>../allbinary_src/logic/data/file/FileJavaLibraryScopesM</module>
+        <module>../allbinary_src/logic/data/file/FileJ2SEJavaLibraryScopesM</module>
+        <!--<module>../allbinary_src/data/DataJavaLibraryScopesM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileUnamedJavaLibraryScopesM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileAdvancedJavaLibraryScopesM</module>-->
+        <!--<module>../allbinary_src/PreLoaderJavaLibraryScopesM</module>-->
+        <!--<module>../allbinary_src/FileInitInfoJavaLibraryScopesM</module>-->
+        <!--<module>../allbinary_src/PreLoaderFileJavaLibraryScopesM</module>-->
+        <!--<module>../allbinary_src/PreLoaderLicenseJavaLibraryScopesM</module>-->
+        <module>../j2me/PCResourceLibraryScopesM</module>
+        <module>../j2me/ProgressJ2MEJavaLibraryScopesM</module>
+        <module>../allbinary_src/licensing/ClientInfoBaseJavaLibraryScopesM</module>
+        <!--<module>../allbinary_src/licensing/RemoteXmlRpcJavaLibraryScopesM</module>-->
+        <!--<module>../allbinary_src/licensing/LicenseClientJavaLibraryScopesM</module>-->
+
+        <!--
+        <module>../allbinary_src/PreLoaderLicenseJavaLibraryScopesM</module>
+        -->
+    </modules>
+
+</project>
+

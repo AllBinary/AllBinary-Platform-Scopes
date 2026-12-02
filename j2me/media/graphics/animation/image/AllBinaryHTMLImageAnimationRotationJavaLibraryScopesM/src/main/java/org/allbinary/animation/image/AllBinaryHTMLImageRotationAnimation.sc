@@ -1,0 +1,242 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation.image
+# jclass AllBinaryHTMLImageRotationAnimation extends ImageBaseRotationAnimation
+# jfield AllBinaryHTMLImageRotationAnimation imageRotationUtil imageModifierUtil originalImage twoImages canvasSurfaceArray imageToShow bufferedImageIndex alphaProcessor
+global AllBinaryHTMLImageRotationAnimation__sinit = 0:i64
+# jsig AllBinaryHTMLImageRotationAnimation__clinit -> i64
+fn AllBinaryHTMLImageRotationAnimation__clinit ()
+    returning i64
+    if ((deref AllBinaryHTMLImageRotationAnimation__sinit) != 0:i64)
+        return 0:i64
+    AllBinaryHTMLImageRotationAnimation__sinit = 1:i64
+    (ImageBaseRotationAnimation__clinit)
+    return 0:i64
+# jsig AllBinaryHTMLImageRotationAnimation__initFields i64 -> i64
+fn AllBinaryHTMLImageRotationAnimation__initFields (this)
+    returning i64
+    let this = (jI this)
+    (AllBinaryHTMLImageRotationAnimation__uset_imageRotationUtil this (ImageRotationUtil__s_getInstance_0))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    (AllBinaryHTMLImageRotationAnimation__uset_imageModifierUtil this (ImageModifierUtil__s_getInstanceOrCreate_0))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    (AllBinaryHTMLImageRotationAnimation__uset_twoImages this (jr_newArray 2:i64))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    (AllBinaryHTMLImageRotationAnimation__uset_canvasSurfaceArray this (jr_newArray 2:i64))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    (AllBinaryHTMLImageRotationAnimation__uset_alphaProcessor this (AlphaBaseProcessor__s_getInstance_0))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return 0:i64
+# jsig AllBinaryHTMLImageRotationAnimation__init_5 i64 i64 i64 i64 i64 i64 -> i64
+fn AllBinaryHTMLImageRotationAnimation__init_5 (this p_originalImage p_image p_angleInfo p_totalAngle p_animationBehavior)
+    returning i64
+    let this = (jI this)
+    let p_originalImage = (jI p_originalImage)
+    let p_image = (jI p_image)
+    let p_angleInfo = (jI p_angleInfo)
+    let p_totalAngle = (jI p_totalAngle)
+    let p_animationBehavior = (jI p_animationBehavior)
+    local l_originalImage : i64 = p_originalImage
+    local l_image : i64 = p_image
+    local l_angleInfo : i64 = p_angleInfo
+    local l_totalAngle : i64 = p_totalAngle
+    local l_animationBehavior : i64 = p_animationBehavior
+    (ImageBaseRotationAnimation__init_4 this (deref l_image) (deref l_angleInfo) (deref l_totalAngle) (deref l_animationBehavior))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    (AllBinaryHTMLImageRotationAnimation__initFields this)
+    (AllBinaryHTMLImageRotationAnimation__uset_originalImage this (deref l_originalImage))
+    (AllBinaryHTMLImageRotationAnimation__uset_imageToShow this (deref l_image))
+    (jr_aset (AllBinaryHTMLImageRotationAnimation__uget_twoImages this) 0:i64 (deref l_image))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    (jr_aset (AllBinaryHTMLImageRotationAnimation__uget_twoImages this) 1:i64 (jm_createImage_1__hO (ImageCopyUtil__s_getInstance_0) (deref l_image)))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    (jr_aset (AllBinaryHTMLImageRotationAnimation__uget_canvasSurfaceArray this) 0:i64 (jm_getCanvasSurface_1__hO this (jr_aget (AllBinaryHTMLImageRotationAnimation__uget_twoImages this) 0:i64)))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    (jr_aset (AllBinaryHTMLImageRotationAnimation__uget_canvasSurfaceArray this) 1:i64 (jm_getCanvasSurface_1__hO this (jr_aget (AllBinaryHTMLImageRotationAnimation__uget_twoImages this) 1:i64)))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return 0:i64
+# jsig AllBinaryHTMLImageRotationAnimation__new_5 i64 i64 i64 i64 i64 -> i64
+fn AllBinaryHTMLImageRotationAnimation__new_5 (p_originalImage p_image p_angleInfo p_totalAngle p_animationBehavior)
+    returning i64
+    let p_originalImage = (jI p_originalImage)
+    let p_image = (jI p_image)
+    let p_angleInfo = (jI p_angleInfo)
+    let p_totalAngle = (jI p_totalAngle)
+    let p_animationBehavior = (jI p_animationBehavior)
+    (AllBinaryHTMLImageRotationAnimation__clinit)
+    local this : i64 = (jnew (deref jcid_AllBinaryHTMLImageRotationAnimation) (deref jsize_AllBinaryHTMLImageRotationAnimation))
+    (AllBinaryHTMLImageRotationAnimation__init_5 (deref this) p_originalImage p_image p_angleInfo p_totalAngle p_animationBehavior)
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return (deref this)
+# jsig AllBinaryHTMLImageRotationAnimation__m_getCanvasSurface_1__pO i64 i64 -> i64
+fn AllBinaryHTMLImageRotationAnimation__m_getCanvasSurface_1__pO (this p_image)
+    returning i64
+    let this = (jI this)
+    let p_image = (jI p_image)
+    local l_image : i64 = p_image
+    local l_htmlImage : i64 = (deref l_image)
+    local l_canvasImage : i64 = (jm_getImage_0 (deref l_htmlImage))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    local l_canvasSurface : i64 = (jm_getCanvasSurface_1__hO (deref l_htmlImage) (deref l_canvasImage))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    (jm_translate_2__hII (deref l_canvasSurface) (jidiv (jm_getWidth_0 (AllBinaryHTMLImageRotationAnimation__uget_originalImage this)) 2:i64) (jidiv (jm_getHeight_0 (AllBinaryHTMLImageRotationAnimation__uget_originalImage this)) 2:i64))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return (deref l_canvasSurface)
+# jsig AllBinaryHTMLImageRotationAnimation__m_setBasicColorP_1__pO i64 i64 -> i64
+fn AllBinaryHTMLImageRotationAnimation__m_setBasicColorP_1__pO (this p_basicColor)
+    returning i64
+    let this = (jI this)
+    let p_basicColor = (jI p_basicColor)
+    local l_basicColor : i64 = p_basicColor
+    local l_changed : i64 = 0:i64
+    if (jt (jb ((jt (jb ((jm_getBasicColorP_0 this) == 0:i64))) or (jt (jb ((jm_intValue_0 (jm_getBasicColorP_0 this)) != (jm_intValue_0 (deref l_basicColor))))))))
+        l_changed = 1:i64
+        _;
+    (ImageBaseRotationAnimation__m_setBasicColorP_1__hO this (deref l_basicColor))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    if (jt (deref l_changed))
+        (jm_updateImage_0 this)
+        if ((deref jexc) != 0:i64)
+            return 0:i64
+        _;
+    return 0:i64
+# jsig AllBinaryHTMLImageRotationAnimation__m_setAlpha_1__pI i64 i64 -> i64
+fn AllBinaryHTMLImageRotationAnimation__m_setAlpha_1__pI (this p_alpha)
+    returning i64
+    let this = (jI this)
+    let p_alpha = (jI p_alpha)
+    local l_alpha : i64 = p_alpha
+    local l_changed : i64 = 0:i64
+    if (jt (jb ((AllBinaryHTMLImageRotationAnimation__uget_alphaP this) != (deref l_alpha))))
+        l_changed = 1:i64
+        _;
+    (ImageBaseRotationAnimation__m_setAlpha_1__hI this (deref l_alpha))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    if (jt (deref l_changed))
+        (AllBinaryHTMLImageRotationAnimation__uset_alphaProcessor this (AlphaProcessor__s_getInstance_0))
+        if ((deref jexc) != 0:i64)
+            return 0:i64
+        (jm_updateImage_0 this)
+        if ((deref jexc) != 0:i64)
+            return 0:i64
+        _;
+    return 0:i64
+# jsig AllBinaryHTMLImageRotationAnimation__m_nextRotation_0 i64 -> i64
+fn AllBinaryHTMLImageRotationAnimation__m_nextRotation_0 (this)
+    returning i64
+    let this = (jI this)
+    (ImageBaseRotationAnimation__m_nextRotation_0 this)
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    (jm_updateImage_0 this)
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return 0:i64
+# jsig AllBinaryHTMLImageRotationAnimation__m_previousRotation_0 i64 -> i64
+fn AllBinaryHTMLImageRotationAnimation__m_previousRotation_0 (this)
+    returning i64
+    let this = (jI this)
+    (ImageBaseRotationAnimation__m_previousRotation_0 this)
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    (jm_updateImage_0 this)
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return 0:i64
+# jsig AllBinaryHTMLImageRotationAnimation__m_updateImage_0 i64 -> i64
+fn AllBinaryHTMLImageRotationAnimation__m_updateImage_0 (this)
+    returning i64
+    let this = (jI this)
+    local l_canvasSurface : i64 = (jr_aget (AllBinaryHTMLImageRotationAnimation__uget_canvasSurfaceArray this) (AllBinaryHTMLImageRotationAnimation__uget_bufferedImageIndex this))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    (jm_save_0 (deref l_canvasSurface))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    (jm_rotateImageCanvasSurfaceClear_4__hOOOI (AllBinaryHTMLImageRotationAnimation__uget_imageRotationUtil this) (AllBinaryHTMLImageRotationAnimation__uget_originalImage this) (jr_aget (AllBinaryHTMLImageRotationAnimation__uget_twoImages this) (AllBinaryHTMLImageRotationAnimation__uget_bufferedImageIndex this)) (deref l_canvasSurface) (ji ((jm_getAngle_0 (AllBinaryHTMLImageRotationAnimation__uget_angleInfo this)) + 90:i64)))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    (jm_setAlpha_4__hOOOU (AllBinaryHTMLImageRotationAnimation__uget_alphaProcessor this) (AllBinaryHTMLImageRotationAnimation__uget_imageModifierUtil this) (AllBinaryHTMLImageRotationAnimation__uget_originalImage this) (jr_aget (AllBinaryHTMLImageRotationAnimation__uget_twoImages this) (AllBinaryHTMLImageRotationAnimation__uget_bufferedImageIndex this)) (AllBinaryHTMLImageRotationAnimation__uget_alphaP this))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    (jm_drawImage_3__hOOO (AllBinaryHTMLImageRotationAnimation__uget_imageRotationUtil this) (AllBinaryHTMLImageRotationAnimation__uget_originalImage this) (AllBinaryHTMLImageRotationAnimation__uget_imageToShow this) (deref l_canvasSurface))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    (jm_restore_0 (deref l_canvasSurface))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    (jm_swap_0 this)
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return 0:i64
+# jsig AllBinaryHTMLImageRotationAnimation__m_setFrame_1__pI i64 i64 -> i64
+fn AllBinaryHTMLImageRotationAnimation__m_setFrame_1__pI (this p_index)
+    returning i64
+    let this = (jI this)
+    let p_index = (jI p_index)
+    local l_index : i64 = p_index
+    (ImageBaseRotationAnimation__m_setFrame_1__hI this (deref l_index))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    (jm_updateImage_0 this)
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return 0:i64
+# jsig AllBinaryHTMLImageRotationAnimation__m_swap_0 i64 -> i64
+fn AllBinaryHTMLImageRotationAnimation__m_swap_0 (this)
+    returning i64
+    let this = (jI this)
+    (AllBinaryHTMLImageRotationAnimation__uset_imageToShow this (jr_aget (AllBinaryHTMLImageRotationAnimation__uget_twoImages this) (AllBinaryHTMLImageRotationAnimation__uget_bufferedImageIndex this)))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    if (jt (jb ((AllBinaryHTMLImageRotationAnimation__uget_bufferedImageIndex this) == 0:i64)))
+        (AllBinaryHTMLImageRotationAnimation__uset_bufferedImageIndex this 1:i64)
+        _;
+    else
+        (AllBinaryHTMLImageRotationAnimation__uset_bufferedImageIndex this 0:i64)
+        _;
+    return 0:i64
+# jsig AllBinaryHTMLImageRotationAnimation__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
+fn AllBinaryHTMLImageRotationAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
+    returning i64
+    let this = (jI this)
+    let p_graphics = (jI p_graphics)
+    let p_x = (jI p_x)
+    let p_y = (jI p_y)
+    local l_graphics : i64 = p_graphics
+    local l_x : i64 = p_x
+    local l_y : i64 = p_y
+    (jm_drawImage_4__hOIIU (deref l_graphics) (AllBinaryHTMLImageRotationAnimation__uget_imageToShow this) (deref l_x) (deref l_y) (AllBinaryHTMLImageRotationAnimation__uget_anchor this))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return 0:i64
+

@@ -1,0 +1,126 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.tags
+# jclass BasicTextEmailTag extends CustomTagSupport
+# jfield BasicTextEmailTag logUtil subject body
+global BasicTextEmailTag__sinit = 0:i64
+# jsig BasicTextEmailTag__clinit -> i64
+fn BasicTextEmailTag__clinit ()
+    returning i64
+    if ((deref BasicTextEmailTag__sinit) != 0:i64)
+        return 0:i64
+    BasicTextEmailTag__sinit = 1:i64
+    (CustomTagSupport__clinit)
+    return 0:i64
+# jsig BasicTextEmailTag__initFields i64 -> i64
+fn BasicTextEmailTag__initFields (this)
+    returning i64
+    let this = (jI this)
+    (BasicTextEmailTag__uset_logUtil this (LogUtil__s_getInstance_0))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return 0:i64
+# jsig BasicTextEmailTag__init_0 i64 -> i64
+fn BasicTextEmailTag__init_0 (this)
+    returning i64
+    let this = (jI this)
+    (CustomTagSupport__init_0 this)
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    (BasicTextEmailTag__initFields this)
+    return 0:i64
+# jsig BasicTextEmailTag__new_0 -> i64
+fn BasicTextEmailTag__new_0 ()
+    returning i64
+    (BasicTextEmailTag__clinit)
+    local this : i64 = (jnew (deref jcid_BasicTextEmailTag) (deref jsize_BasicTextEmailTag))
+    (BasicTextEmailTag__init_0 (deref this))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return (deref this)
+# jsig BasicTextEmailTag__m_setSubject_1__pS i64 i64 -> i64
+fn BasicTextEmailTag__m_setSubject_1__pS (this p_value)
+    returning i64
+    let this = (jI this)
+    let p_value = (jI p_value)
+    local l_value : i64 = p_value
+    (BasicTextEmailTag__uset_subject this (deref l_value))
+    return 0:i64
+# jsig BasicTextEmailTag__m_setBody_1__pS i64 i64 -> i64
+fn BasicTextEmailTag__m_setBody_1__pS (this p_value)
+    returning i64
+    let this = (jI this)
+    let p_value = (jI p_value)
+    local l_value : i64 = p_value
+    (BasicTextEmailTag__uset_body this (deref l_value))
+    return 0:i64
+# jsig BasicTextEmailTag__m_send_0 i64 -> i64
+fn BasicTextEmailTag__m_send_0 (this)
+    returning i64
+    let this = (jI this)
+    loop ()
+        local l_propertiesHashMap : i64 = (jm_createHashMap_0 (StdUtil__s_getInstance_0))
+        if ((deref jexc) != 0:i64)
+            break;
+        (jm_put_2__hSS (deref l_propertiesHashMap) (jr_str "Subject") (BasicTextEmailTag__uget_subject this))
+        if ((deref jexc) != 0:i64)
+            break;
+        (jm_put_2__hSS (deref l_propertiesHashMap) (jr_str "Body") (BasicTextEmailTag__uget_body this))
+        if ((deref jexc) != 0:i64)
+            break;
+        local l_anyType : i64 = (jm_getInstance_2__hOU (BasicTextEmailHelperFactory__new_0) (deref l_propertiesHashMap) (BasicTextEmailTag__uget_pageContext this))
+        if ((deref jexc) != 0:i64)
+            break;
+        local l_method : i64 = (jm_getMethod_2__hSN (jr_classNameOf (deref l_anyType)) (jr_str "send") 0:i64)
+        if ((deref jexc) != 0:i64)
+            break;
+        (jm_invoke_2__hON (deref l_method) (deref l_anyType) 0:i64)
+        if ((deref jexc) != 0:i64)
+            break;
+        return (jr_str "Email Sent")
+    if (((deref jexc) != 0:i64) and (jr_catch (deref jcid_Exception)))
+        local l_e : i64 = (deref jexc)
+        jexc = 0:i64
+        local l_error : i64 = (jr_str "Failed to Send Email.")
+        if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLTAGSERROR (LogConfigTypeFactory__s_getInstance_0))))
+            (jm_put_4__hSOSU (BasicTextEmailTag__uget_logUtil this) (jgetf_EXCEPTION (BasicTextEmailTag__uget_commonStrings this)) this (jr_str "send()") (deref l_e))
+            if ((deref jexc) != 0:i64)
+                return 0:i64
+            _;
+        return (deref l_error)
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return 0:i64
+# jsig BasicTextEmailTag__m_doStartTag_0 i64 -> i64
+fn BasicTextEmailTag__m_doStartTag_0 (this)
+    returning i64
+    let this = (jI this)
+    loop ()
+        (jm_print_1 (jm_getOut_0 (BasicTextEmailTag__uget_pageContext this)) (jr_strOf (jm_send_0 this)))
+        if ((deref jexc) != 0:i64)
+            break;
+        return (BasicTextEmailTag__uget_SKIP_BODY this)
+    if (((deref jexc) != 0:i64) and (jr_catch (deref jcid_Exception)))
+        local l_e : i64 = (deref jexc)
+        jexc = 0:i64
+        (AbResponseHandler__s_sendJspTagRedirect_2__hUU (BasicTextEmailTag__uget_pageContext this) (deref l_e))
+        if ((deref jexc) != 0:i64)
+            return 0:i64
+        return (BasicTextEmailTag__uget_SKIP_BODY this)
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return 0:i64
+
