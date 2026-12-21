@@ -63,7 +63,7 @@
         <module>../../../../workscopes/j2me/media/graphics/FormJSEJavaLibraryScopesM</module>
         -->
 
-        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryScopesM</module>-->
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryScopesM</module>
 <!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryScopesM</module>-->
         <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryScopesM</module>-->
 
