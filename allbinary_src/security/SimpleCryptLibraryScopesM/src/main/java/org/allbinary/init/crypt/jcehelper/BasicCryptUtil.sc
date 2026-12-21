@@ -75,8 +75,8 @@ fn BasicCryptUtil__s_getInstance_0 ()
     returning i64
     (BasicCryptUtil__clinit)
     return (BasicCryptUtil__sget_instance)
-# jsig BasicCryptUtil__m_getDecryptedInputStream_2__pOO i64 i64 i64 -> i64
-fn BasicCryptUtil__m_getDecryptedInputStream_2__pOO (this p_inputStream p_cryptInterface)
+# jsig BasicCryptUtil__m_getDecryptedInputStream_2__pOO__xInputStream_CryptInterface i64 i64 i64 -> i64
+fn BasicCryptUtil__m_getDecryptedInputStream_2__pOO__xInputStream_CryptInterface (this p_inputStream p_cryptInterface)
     returning i64
     let this = (jI this)
     let p_inputStream = (jI p_inputStream)

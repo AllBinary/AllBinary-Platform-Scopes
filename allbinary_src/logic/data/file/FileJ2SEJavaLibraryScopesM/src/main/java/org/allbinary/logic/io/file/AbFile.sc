@@ -223,32 +223,32 @@ fn AbFile__m_list_0 (this)
     returning i64
     let this = (jI this)
     return (jm_list_0 (AbFile__uget_file this))
-# jsig AbFile__m_listWithFilter_1__pO i64 i64 -> i64
-fn AbFile__m_listWithFilter_1__pO (this p_filter)
+# jsig AbFile__m_listWithFilter_1__pO__xFilenameFilter i64 i64 -> i64
+fn AbFile__m_listWithFilter_1__pO__xFilenameFilter (this p_filter)
     returning i64
     let this = (jI this)
     let p_filter = (jI p_filter)
     local l_filter : i64 = p_filter
-    return (jm_list_1__hO (AbFile__uget_file this) (deref l_filter))
+    return (jm_list_1__hO__xFilenameFilter (AbFile__uget_file this) (deref l_filter))
 # jsig AbFile__m_listFiles_0 i64 -> i64
 fn AbFile__m_listFiles_0 (this)
     returning i64
     let this = (jI this)
     return (jm_listFiles_0 (AbFile__uget_file this))
-# jsig AbFile__m_listFilesFileNameFilter_1__pO i64 i64 -> i64
-fn AbFile__m_listFilesFileNameFilter_1__pO (this p_filter)
+# jsig AbFile__m_listFilesFileNameFilter_1__pO__xFilenameFilter i64 i64 -> i64
+fn AbFile__m_listFilesFileNameFilter_1__pO__xFilenameFilter (this p_filter)
     returning i64
     let this = (jI this)
     let p_filter = (jI p_filter)
     local l_filter : i64 = p_filter
-    return (jm_listFiles_1__hO (AbFile__uget_file this) (deref l_filter))
-# jsig AbFile__m_listFilesFileFilter_1__pO i64 i64 -> i64
-fn AbFile__m_listFilesFileFilter_1__pO (this p_filter)
+    return (jm_listFiles_1__hO__xFilenameFilter (AbFile__uget_file this) (deref l_filter))
+# jsig AbFile__m_listFilesFileFilter_1__pO__xFileFilter i64 i64 -> i64
+fn AbFile__m_listFilesFileFilter_1__pO__xFileFilter (this p_filter)
     returning i64
     let this = (jI this)
     let p_filter = (jI p_filter)
     local l_filter : i64 = p_filter
-    return (jm_listFiles_1__hO (AbFile__uget_file this) (deref l_filter))
+    return (jm_listFiles_1__hO__xFileFilter (AbFile__uget_file this) (deref l_filter))
 # jsig AbFile__m_mkdir_0 i64 -> i64
 fn AbFile__m_mkdir_0 (this)
     returning i64
@@ -259,8 +259,8 @@ fn AbFile__m_mkdirs_0 (this)
     returning i64
     let this = (jI this)
     return (jm_mkdirs_0 (AbFile__uget_file this))
-# jsig AbFile__m_renameTo_1__pO i64 i64 -> i64
-fn AbFile__m_renameTo_1__pO (this p_dest)
+# jsig AbFile__m_renameTo_1__pO__xAbFile i64 i64 -> i64
+fn AbFile__m_renameTo_1__pO__xAbFile (this p_dest)
     returning i64
     let this = (jI this)
     let p_dest = (jI p_dest)
@@ -346,15 +346,15 @@ fn AbFile__m_getUsableSpace_0 (this)
     returning i64
     let this = (jI this)
     return (jm_getUsableSpace_0 (AbFile__uget_file this))
-# jsig AbFile__m_compareTo_1__pO i64 i64 -> i64
-fn AbFile__m_compareTo_1__pO (this p_pathname)
+# jsig AbFile__m_compareTo_1__pO__xFile i64 i64 -> i64
+fn AbFile__m_compareTo_1__pO__xFile (this p_pathname)
     returning i64
     let this = (jI this)
     let p_pathname = (jI p_pathname)
     local l_pathname : i64 = p_pathname
-    return (jm_compareTo_1__hO (AbFile__uget_file this) (deref l_pathname))
-# jsig AbFile__m_equals_1__pO i64 i64 -> i64
-fn AbFile__m_equals_1__pO (this p_obj)
+    return (jm_compareTo_1__hO__xFile (AbFile__uget_file this) (deref l_pathname))
+# jsig AbFile__m_equals_1__pO__xAny i64 i64 -> i64
+fn AbFile__m_equals_1__pO__xAny (this p_obj)
     returning i64
     let this = (jI this)
     let p_obj = (jI p_obj)

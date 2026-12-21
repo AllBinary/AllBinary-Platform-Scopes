@@ -57,14 +57,14 @@ fn StoreFrontsEntity__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig StoreFrontsEntity__m_insert_1__pO i64 i64 -> i64
-fn StoreFrontsEntity__m_insert_1__pO (this p_values)
+# jsig StoreFrontsEntity__m_insert_1__pO__xBasicArrayList i64 i64 -> i64
+fn StoreFrontsEntity__m_insert_1__pO__xBasicArrayList (this p_values)
     returning i64
     let this = (jI this)
     let p_values = (jI p_values)
     local l_values : i64 = p_values
     loop ()
-        (AbSqlBean__m_insert_1__hO this (deref l_values))
+        (AbSqlBean__m_insert_1__hO__xBasicArrayList this (deref l_values))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLLOGGING (LogConfigTypeFactory__s_getInstance_0))))
@@ -125,7 +125,7 @@ fn StoreFrontsEntity__m_getStoreFrontInterface_1__pS (this p_name)
     (jm_put_2__hSS (deref l_keysAndValues) (jgetf_NAME (StoreFrontData__s_getInstance_0)) (deref l_name))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_storeHashMap : i64 = (AbSqlBean__m_getRow_1__hO this (deref l_keysAndValues))
+    local l_storeHashMap : i64 = (AbSqlBean__m_getRow_1__hO__xHashMap this (deref l_keysAndValues))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_storeHashMap) != 0:i64)))
@@ -140,13 +140,13 @@ fn StoreFrontsEntity__m_getStoreFrontNames_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_storeFrontNames)
-# jsig StoreFrontsEntity__m_update_1__pO i64 i64 -> i64
-fn StoreFrontsEntity__m_update_1__pO (this p_updatedValues)
+# jsig StoreFrontsEntity__m_update_1__pO__xHashMap i64 i64 -> i64
+fn StoreFrontsEntity__m_update_1__pO__xHashMap (this p_updatedValues)
     returning i64
     let this = (jI this)
     let p_updatedValues = (jI p_updatedValues)
     local l_updatedValues : i64 = p_updatedValues
-    (AbSqlBean__m_updateWhere_3__hSOO this (jgetf_NAME (StoreFrontData__s_getInstance_0)) (jm_get_1__hS (deref l_updatedValues) (jgetf_NAME (StoreFrontData__s_getInstance_0))) (deref l_updatedValues))
+    (AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap this (jgetf_NAME (StoreFrontData__s_getInstance_0)) (jm_get_1__hS (deref l_updatedValues) (jgetf_NAME (StoreFrontData__s_getInstance_0))) (deref l_updatedValues))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

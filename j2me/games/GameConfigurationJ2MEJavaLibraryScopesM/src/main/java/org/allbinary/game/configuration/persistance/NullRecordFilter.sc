@@ -60,8 +60,8 @@ fn NullRecordFilter__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig NullRecordFilter__m_matches_1__pA i64 i64 -> i64
-fn NullRecordFilter__m_matches_1__pA (this p_candidate)
+# jsig NullRecordFilter__m_matches_1__pA__xbyteA i64 i64 -> i64
+fn NullRecordFilter__m_matches_1__pA__xbyteA (this p_candidate)
     returning i64
     let this = (jI this)
     let p_candidate = (jI p_candidate)

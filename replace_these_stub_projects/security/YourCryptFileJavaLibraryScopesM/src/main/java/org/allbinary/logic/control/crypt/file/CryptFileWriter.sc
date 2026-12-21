@@ -39,8 +39,8 @@ fn CryptFileWriter__new_2 (p_decryptedExtension p_encryptedExtension)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CryptFileWriter__m_write_2__pOO i64 i64 i64 -> i64
-fn CryptFileWriter__m_write_2__pOO (this p_fileAbPath p_document)
+# jsig CryptFileWriter__m_write_2__pOO__xAbPath_Document i64 i64 i64 -> i64
+fn CryptFileWriter__m_write_2__pOO__xAbPath_Document (this p_fileAbPath p_document)
     returning i64
     let this = (jI this)
     let p_fileAbPath = (jI p_fileAbPath)

@@ -86,8 +86,8 @@ fn AboutPaintable__new_2 (p_info p_developers)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AboutPaintable__m_updateMeasurement_1__pO i64 i64 -> i64
-fn AboutPaintable__m_updateMeasurement_1__pO (this p_graphics)
+# jsig AboutPaintable__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn AboutPaintable__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -142,13 +142,13 @@ fn AboutPaintable__m_getPaintableArrayInstance_0 (this)
     returning i64
     let this = (jI this)
     return (AboutPaintable__uget_paintableArray this)
-# jsig AboutPaintable__m_paint_1__pO i64 i64 -> i64
-fn AboutPaintable__m_paint_1__pO (this p_graphics)
+# jsig AboutPaintable__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn AboutPaintable__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_process_1__hO (AboutPaintable__uget_myFontProcessor this) (deref l_graphics))
+    (jm_process_1__hO__xGraphics (AboutPaintable__uget_myFontProcessor this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_halfWidth : i64 = (jm_getLastHalfWidth_0 (AboutPaintable__uget_displayInfoSingleton this))

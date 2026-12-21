@@ -43,7 +43,7 @@ fn AbstractInputRobot__init_1 (this p_helpSet)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (AbstractInputRobot__initFields this)
-    (jm_setHelpSet_1__hO this (deref l_helpSet))
+    (jm_setHelpSet_1__hO__xHelpSet this (deref l_helpSet))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -62,8 +62,8 @@ fn AbstractInputRobot__m_getHelpSet_0 (this)
     returning i64
     let this = (jI this)
     return (AbstractInputRobot__uget_helpSet this)
-# jsig AbstractInputRobot__m_mouseMove_1__pO i64 i64 -> i64
-fn AbstractInputRobot__m_mouseMove_1__pO (this p_point)
+# jsig AbstractInputRobot__m_mouseMove_1__pO__xPoint i64 i64 -> i64
+fn AbstractInputRobot__m_mouseMove_1__pO__xPoint (this p_point)
     returning i64
     let this = (jI this)
     let p_point = (jI p_point)
@@ -75,8 +75,8 @@ fn AbstractInputRobot__m_mouseMove_1__pO (this p_point)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AbstractInputRobot__m_mouseMoveToTarget_3__pOOO i64 i64 i64 i64 -> i64
-fn AbstractInputRobot__m_mouseMoveToTarget_3__pOOO (this p_rectangle p_x p_y)
+# jsig AbstractInputRobot__m_mouseMoveToTarget_3__pOOO__xRectangle_Integer_Integer i64 i64 i64 i64 -> i64
+fn AbstractInputRobot__m_mouseMoveToTarget_3__pOOO__xRectangle_Integer_Integer (this p_rectangle p_x p_y)
     returning i64
     let this = (jI this)
     let p_rectangle = (jI p_rectangle)
@@ -85,7 +85,7 @@ fn AbstractInputRobot__m_mouseMoveToTarget_3__pOOO (this p_rectangle p_x p_y)
     local l_rectangle : i64 = p_rectangle
     local l_x : i64 = p_x
     local l_y : i64 = p_y
-    local l_point : i64 = (PointHelper__s_getCenterPoint_1__hO (deref l_rectangle))
+    local l_point : i64 = (PointHelper__s_getCenterPoint_1__hO__xRectangle (deref l_rectangle))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_mouseMove_2__hUU this (jladd (jgetf_x (deref l_point)) (deref l_x)) (jladd (jgetf_y (deref l_point)) (deref l_y)))
@@ -95,18 +95,18 @@ fn AbstractInputRobot__m_mouseMoveToTarget_3__pOOO (this p_rectangle p_x p_y)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AbstractInputRobot__m_mouseMoveToTarget_1__pO i64 i64 -> i64
-fn AbstractInputRobot__m_mouseMoveToTarget_1__pO (this p_rectangle)
+# jsig AbstractInputRobot__m_mouseMoveToTarget_1__pO__xRectangle i64 i64 -> i64
+fn AbstractInputRobot__m_mouseMoveToTarget_1__pO__xRectangle (this p_rectangle)
     returning i64
     let this = (jI this)
     let p_rectangle = (jI p_rectangle)
     local l_rectangle : i64 = p_rectangle
-    (jm_mouseMoveToTarget_3__hOII this (deref l_rectangle) 0:i64 0:i64)
+    (jm_mouseMoveToTarget_3__hOII__xRectangle_int_int this (deref l_rectangle) 0:i64 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AbstractInputRobot__m_mouseMove_2__pOO i64 i64 i64 -> i64
-fn AbstractInputRobot__m_mouseMove_2__pOO (this p_x p_y)
+# jsig AbstractInputRobot__m_mouseMove_2__pOO__xInteger_Integer i64 i64 i64 -> i64
+fn AbstractInputRobot__m_mouseMove_2__pOO__xInteger_Integer (this p_x p_y)
     returning i64
     let this = (jI this)
     let p_x = (jI p_x)
@@ -117,8 +117,8 @@ fn AbstractInputRobot__m_mouseMove_2__pOO (this p_x p_y)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AbstractInputRobot__m_setHelpSet_1__pO i64 i64 -> i64
-fn AbstractInputRobot__m_setHelpSet_1__pO (this p_helpSet)
+# jsig AbstractInputRobot__m_setHelpSet_1__pO__xHelpSet i64 i64 -> i64
+fn AbstractInputRobot__m_setHelpSet_1__pO__xHelpSet (this p_helpSet)
     returning i64
     let this = (jI this)
     let p_helpSet = (jI p_helpSet)

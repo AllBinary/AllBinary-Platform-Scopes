@@ -63,7 +63,7 @@ fn ModDomHelper__s_createTextNode_3__pOSS (p_document p_name p_text)
     local l_newValueTextNode : i64 = (jm_createTextNode_1__hS (deref l_document) (deref l_text))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_newValueNode) (deref l_newValueTextNode))
+    (jm_appendChild_1__hO__xNode (deref l_newValueNode) (deref l_newValueTextNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_newValueNode)
@@ -75,7 +75,7 @@ fn ModDomHelper__s_createValueNode_2__pOS (p_document p_text)
     (ModDomHelper__clinit)
     local l_document : i64 = p_document
     local l_text : i64 = p_text
-    return (ModDomHelper__s_createTextNode_3__hOSS (deref l_document) (DomData__sget_VALUE) (deref l_text))
+    return (ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String (deref l_document) (DomData__sget_VALUE) (deref l_text))
 # jsig ModDomHelper__s_createNameNode_2__pOS i64 i64 -> i64
 fn ModDomHelper__s_createNameNode_2__pOS (p_document p_text)
     returning i64
@@ -84,7 +84,7 @@ fn ModDomHelper__s_createNameNode_2__pOS (p_document p_text)
     (ModDomHelper__clinit)
     local l_document : i64 = p_document
     local l_text : i64 = p_text
-    return (ModDomHelper__s_createTextNode_3__hOSS (deref l_document) (DomData__sget_NAME) (deref l_text))
+    return (ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String (deref l_document) (DomData__sget_NAME) (deref l_text))
 # jsig ModDomHelper__s_createIndexNode_2__pOI i64 i64 -> i64
 fn ModDomHelper__s_createIndexNode_2__pOI (p_document p_index)
     returning i64
@@ -93,7 +93,7 @@ fn ModDomHelper__s_createIndexNode_2__pOI (p_document p_index)
     (ModDomHelper__clinit)
     local l_document : i64 = p_document
     local l_index : i64 = p_index
-    return (ModDomHelper__s_createTextNode_3__hOSS (deref l_document) (DomData__sget_INDEX) (jm_toString_0 (Integer__new_1 (deref l_index))))
+    return (ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String (deref l_document) (DomData__sget_INDEX) (jm_toString_0 (Integer__new_1 (deref l_index))))
 # jsig ModDomHelper__s_createNameValueNodes_4__pOSSS i64 i64 i64 i64 -> i64
 fn ModDomHelper__s_createNameValueNodes_4__pOSSS (p_document p_elementName p_nameText p_valueText)
     returning i64
@@ -109,10 +109,10 @@ fn ModDomHelper__s_createNameValueNodes_4__pOSSS (p_document p_elementName p_nam
     local l_newNode : i64 = (jm_createElement_1__hS (deref l_document) (deref l_elementName))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hU (deref l_newNode) (ModDomHelper__s_createNameNode_2__hOS (deref l_document) (deref l_nameText)))
+    (jm_appendChild_1__hU (deref l_newNode) (ModDomHelper__s_createNameNode_2__hOS__xDocument_String (deref l_document) (deref l_nameText)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hU (deref l_newNode) (ModDomHelper__s_createValueNode_2__hOS (deref l_document) (deref l_valueText)))
+    (jm_appendChild_1__hU (deref l_newNode) (ModDomHelper__s_createValueNode_2__hOS__xDocument_String (deref l_document) (deref l_valueText)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_newNode)
@@ -126,7 +126,7 @@ fn ModDomHelper__s_createNameValueNodes_3__pOSS (p_document p_elementNameAndName
     local l_document : i64 = p_document
     local l_elementNameAndNameText : i64 = p_elementNameAndNameText
     local l_valueText : i64 = p_valueText
-    local l_newNode : i64 = (ModDomHelper__s_createNameValueNodes_4__hOSSS (deref l_document) (deref l_elementNameAndNameText) (deref l_elementNameAndNameText) (deref l_valueText))
+    local l_newNode : i64 = (ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String (deref l_document) (deref l_elementNameAndNameText) (deref l_elementNameAndNameText) (deref l_valueText))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_newNode)
@@ -142,10 +142,10 @@ fn ModDomHelper__s_createNameValueIndexNodes_4__pOSIS (p_document p_elementNameA
     local l_elementNameAndNameText : i64 = p_elementNameAndNameText
     local l_index : i64 = p_index
     local l_valueText : i64 = p_valueText
-    local l_newNode : i64 = (ModDomHelper__s_createNameValueNodes_3__hOSS (deref l_document) (deref l_elementNameAndNameText) (deref l_valueText))
+    local l_newNode : i64 = (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String (deref l_document) (deref l_elementNameAndNameText) (deref l_valueText))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hU (deref l_newNode) (ModDomHelper__s_createIndexNode_2__hOI (deref l_document) (deref l_index)))
+    (jm_appendChild_1__hU (deref l_newNode) (ModDomHelper__s_createIndexNode_2__hOI__xDocument_int (deref l_document) (deref l_index)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_newNode)
@@ -162,7 +162,7 @@ fn ModDomHelper__s_createNameValueNodes_3__pOSO (p_document p_rootNode p_hashMap
     local l_node : i64 = (jm_createElement_1__hS (deref l_document) (deref l_rootNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (ModDomHelper__s_createNameValueNodes_3__hOOO (deref l_document) (deref l_node) (deref l_hashMap))
+    return (ModDomHelper__s_createNameValueNodes_3__hOOO__xDocument_Node_HashMap (deref l_document) (deref l_node) (deref l_hashMap))
 # jsig ModDomHelper__s_createNameValueNodes_3__pOOO i64 i64 i64 -> i64
 fn ModDomHelper__s_createNameValueNodes_3__pOOO (p_document p_node p_hashMap)
     returning i64
@@ -184,44 +184,44 @@ fn ModDomHelper__s_createNameValueNodes_3__pOOO (p_document p_node p_hashMap)
         return 0:i64
     local l_size : i64 = (jr_alen (deref l_keyArray))
     local l_i : i64 = 0:i64
-    local jfirst_N69600 : bool = true
+    local jfirst_N70728 : bool = true
     loop ()
-        if (not (deref jfirst_N69600))
+        if (not (deref jfirst_N70728))
             l_i = (ji ((deref l_i) + 1:i64))
             _;
-        jfirst_N69600 = false
+        jfirst_N70728 = false
         if (not (jt (jb ((deref l_i) < (deref l_size)))))
             break;
         local l_objectKey : i64 = (jr_aget (deref l_keyArray) (deref l_i))
         if ((deref jexc) != 0:i64)
             break;
         local l_name : i64 = (deref l_objectKey)
-        local l_anyType : i64 = (jm_get_1__hO (deref l_hashMap) (deref l_objectKey))
+        local l_anyType : i64 = (jm_get_1__hO__xAny (deref l_hashMap) (deref l_objectKey))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_anyType) == 0:i64)))
             local l_value : i64 = (jgetf_EMPTY_STRING (deref l_stringUtil))
-            (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSS (deref l_document) (deref l_name) (deref l_value)))
+            (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String (deref l_document) (deref l_name) (deref l_value)))
             if ((deref jexc) != 0:i64)
                 break;
             _;
         else
             if (jt (jb (jisa (jclass (deref l_anyType)) (deref jcid_String))))
-                local l_value : i64 = (jm_getNonNull_1__hO (deref l_stringUtil) (deref l_anyType))
+                local l_value : i64 = (jm_getNonNull_1__hO__xString (deref l_stringUtil) (deref l_anyType))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSS (deref l_document) (deref l_name) (deref l_value)))
+                (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String (deref l_document) (deref l_name) (deref l_value)))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
             else
                 if (jt (jb (jisa (jclass (deref l_anyType)) (deref jcid_HashMap))))
-                    (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSO (deref l_document) (deref l_name) (deref l_hashMap)))
+                    (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap (deref l_document) (deref l_name) (deref l_hashMap)))
                     if ((deref jexc) != 0:i64)
                         break;
                     _;
                 else
-                    (jthrow (Exception__new_1 (jr_concat (jr_str "HashMap value is the wrong instance and is: ") (ClassUtil__s_viewAll_2__hOS (deref l_anyType) (jgetf_NEW_LINE (CommonSeps__s_getInstance_0))))))
+                    (jthrow (Exception__new_1 (jr_concat (jr_str "HashMap value is the wrong instance and is: ") (ClassUtil__s_viewAll_2__hOS__xAny_String (deref l_anyType) (jgetf_NEW_LINE (CommonSeps__s_getInstance_0))))))
                     if ((deref jexc) != 0:i64)
                         break;
                     _;
@@ -253,18 +253,18 @@ fn ModDomHelper__s_createNameValueNodes_4__pOSSO (p_document p_rootNodeName p_du
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_i : i64 = 0:i64
-    local jfirst_N70579 : bool = true
+    local jfirst_N71707 : bool = true
     loop ()
-        if (not (deref jfirst_N70579))
+        if (not (deref jfirst_N71707))
             l_i = (ji ((deref l_i) + 1:i64))
             _;
-        jfirst_N70579 = false
+        jfirst_N71707 = false
         if (not (jt (jb ((deref l_i) < (deref l_size)))))
             break;
-        local l_value : i64 = (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hI (deref l_valueVector) (deref l_i)))
+        local l_value : i64 = (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hI (deref l_valueVector) (deref l_i)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSS (deref l_document) (deref l_duplicateNodeName) (deref l_value)))
+        (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String (deref l_document) (deref l_duplicateNodeName) (deref l_value)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
@@ -293,18 +293,18 @@ fn ModDomHelper__s_createNameValueIndexNodes_4__pOSSO (p_document p_rootNodeName
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N71072 : bool = true
+    local jfirst_N72200 : bool = true
     loop ()
-        if (not (deref jfirst_N71072))
+        if (not (deref jfirst_N72200))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N71072 = false
+        jfirst_N72200 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
-        local l_value : i64 = (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hI (deref l_valueVector) (deref l_index)))
+        local l_value : i64 = (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hI (deref l_valueVector) (deref l_index)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueIndexNodes_4__hOSIS (deref l_document) (deref l_duplicateNodeName) (deref l_index) (deref l_value)))
+        (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueIndexNodes_4__hOSIS__xDocument_String_int_String (deref l_document) (deref l_duplicateNodeName) (deref l_index) (deref l_value)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
@@ -324,7 +324,7 @@ fn ModDomHelper__s_createNodeWithValueNodes_3__pOSO (p_document p_rootNode p_has
     local l_node : i64 = (jm_createElement_1__hS (deref l_document) (deref l_rootNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (ModDomHelper__s_createNodeWithValueNodes_3__hOOO (deref l_document) (deref l_node) (deref l_hashMap))
+    return (ModDomHelper__s_createNodeWithValueNodes_3__hOOO__xDocument_Node_HashMap (deref l_document) (deref l_node) (deref l_hashMap))
 # jsig ModDomHelper__s_createNodeWithValueNodes_3__pOOO i64 i64 i64 -> i64
 fn ModDomHelper__s_createNodeWithValueNodes_3__pOOO (p_document p_node p_hashMap)
     returning i64
@@ -346,12 +346,12 @@ fn ModDomHelper__s_createNodeWithValueNodes_3__pOOO (p_document p_node p_hashMap
         return 0:i64
     local l_size : i64 = (jr_alen (deref l_keyArray))
     local l_i : i64 = 0:i64
-    local jfirst_N71810 : bool = true
+    local jfirst_N72938 : bool = true
     loop ()
-        if (not (deref jfirst_N71810))
+        if (not (deref jfirst_N72938))
             l_i = (ji ((deref l_i) + 1:i64))
             _;
-        jfirst_N71810 = false
+        jfirst_N72938 = false
         if (not (jt (jb ((deref l_i) < (deref l_size)))))
             break;
         local l_name : i64 = (jr_aget (deref l_keyArray) (deref l_i))
@@ -360,10 +360,10 @@ fn ModDomHelper__s_createNodeWithValueNodes_3__pOOO (p_document p_node p_hashMap
         local l_anyType : i64 = (jm_get_1__hS (deref l_hashMap) (deref l_name))
         if ((deref jexc) != 0:i64)
             break;
-        local l_value : i64 = (jm_getNonNull_1__hO (deref l_stringUtil) (deref l_anyType))
+        local l_value : i64 = (jm_getNonNull_1__hO__xString (deref l_stringUtil) (deref l_anyType))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createTextNode_3__hOSS (deref l_document) (deref l_name) (deref l_value)))
+        (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String (deref l_document) (deref l_name) (deref l_value)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

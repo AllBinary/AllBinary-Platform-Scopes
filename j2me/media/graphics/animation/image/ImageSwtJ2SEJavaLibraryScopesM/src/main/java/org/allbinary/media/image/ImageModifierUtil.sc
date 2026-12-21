@@ -75,15 +75,15 @@ fn ImageModifierUtil__s_getInstanceOrCreate_0 ()
     returning i64
     (ImageModifierUtil__clinit)
     return (ImageModifierUtil__sget_instance)
-# jsig ImageModifierUtil__m_setBasicColorP_1__pO i64 i64 -> i64
-fn ImageModifierUtil__m_setBasicColorP_1__pO (this p_basicColor)
+# jsig ImageModifierUtil__m_setBasicColorP_1__pO__xBasicColor i64 i64 -> i64
+fn ImageModifierUtil__m_setBasicColorP_1__pO__xBasicColor (this p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)
     local l_basicColor : i64 = p_basicColor
     return 0:i64
-# jsig ImageModifierUtil__m_setColor_4__pOOIO i64 i64 i64 i64 i64 -> i64
-fn ImageModifierUtil__m_setColor_4__pOOIO (this p_unusedOriginalImage p_image p_imageIndex p_basicColor)
+# jsig ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor i64 i64 i64 i64 i64 -> i64
+fn ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor (this p_unusedOriginalImage p_image p_imageIndex p_basicColor)
     returning i64
     let this = (jI this)
     let p_unusedOriginalImage = (jI p_unusedOriginalImage)
@@ -125,21 +125,21 @@ fn ImageModifierUtil__m_setColor_4__pOOIO (this p_unusedOriginalImage p_image p_
         local l_bx : i64 = 0:i64
         local l_index3 : i64 = 0:i64
         local l_index : i64 = 0:i64
-        local jfirst_N74799 : bool = true
+        local jfirst_N75051 : bool = true
         loop ()
-            if (not (deref jfirst_N74799))
+            if (not (deref jfirst_N75051))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N74799 = false
+            jfirst_N75051 = false
             if (not (jt (jb ((deref l_index) < (deref l_width)))))
                 break;
             local l_index2 : i64 = 0:i64
-            local jfirst_N74807 : bool = true
+            local jfirst_N75059 : bool = true
             loop ()
-                if (not (deref jfirst_N74807))
+                if (not (deref jfirst_N75059))
                     l_index2 = (ji ((deref l_index2) + 1:i64))
                     _;
-                jfirst_N74807 = false
+                jfirst_N75059 = false
                 if (not (jt (jb ((deref l_index2) < (deref l_height)))))
                     break;
                 l_index3 = (ji ((ji ((deref l_index2) * (jgetf_bytesPerLine (deref l_imageData)))) + (ji ((deref l_index) * 4:i64))))
@@ -171,8 +171,8 @@ fn ImageModifierUtil__m_setColor_4__pOOIO (this p_unusedOriginalImage p_image p_
             return 0:i64
         _;
     return 0:i64
-# jsig ImageModifierUtil__m_changeColor_4__pOOIO i64 i64 i64 i64 i64 -> i64
-fn ImageModifierUtil__m_changeColor_4__pOOIO (this p_unusedOriginalImage p_image p_imageIndex p_basicColor)
+# jsig ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor i64 i64 i64 i64 i64 -> i64
+fn ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor (this p_unusedOriginalImage p_image p_imageIndex p_basicColor)
     returning i64
     let this = (jI this)
     let p_unusedOriginalImage = (jI p_unusedOriginalImage)
@@ -185,7 +185,7 @@ fn ImageModifierUtil__m_changeColor_4__pOOIO (this p_unusedOriginalImage p_image
     local l_basicColor : i64 = p_basicColor
     if (jt (jm_isFeature_1__hU (ImageModifierUtil__uget_features this) (jgetf_OPENGL (OpenGLFeatureFactory__s_getInstance_0))))
         if (jt (jb ((jm_getType_0 (deref l_image)) >= (OpenGLESImage__sget_TYPE))))
-            local l_openGLESImage : i64 = (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO (deref l_image))
+            local l_openGLESImage : i64 = (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage (deref l_image))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             (jsetf_imageProcessor (deref l_openGLESImage) (ModifierOpenGLESImageProcessor__s_getInstance_0))
@@ -228,12 +228,12 @@ fn ImageModifierUtil__m_changeColor_4__pOOIO (this p_unusedOriginalImage p_image
     if (jt (jb ((jgetf_depth (deref l_imageData)) == 24:i64)))
         local l_size : i64 = (jr_alen (jgetf_data (deref l_imageData)))
         local l_index : i64 = 0:i64
-        local jfirst_N76794 : bool = true
+        local jfirst_N77046 : bool = true
         loop ()
-            if (not (deref jfirst_N76794))
+            if (not (deref jfirst_N77046))
                 l_index = (ji ((deref l_index) + 4:i64))
                 _;
-            jfirst_N76794 = false
+            jfirst_N77046 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             l_rx = (jishl ((jr_aget (jgetf_data (deref l_imageData)) (deref l_index)) & 255:i64) 16:i64)
@@ -262,8 +262,8 @@ fn ImageModifierUtil__m_changeColor_4__pOOIO (this p_unusedOriginalImage p_image
             return 0:i64
         _;
     return 0:i64
-# jsig ImageModifierUtil__m_setAlpha_4__pOOII i64 i64 i64 i64 i64 -> i64
-fn ImageModifierUtil__m_setAlpha_4__pOOII (this p_unusedOriginalImage p_image p_imageIndex p_alphaInt)
+# jsig ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int i64 i64 i64 i64 i64 -> i64
+fn ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int (this p_unusedOriginalImage p_image p_imageIndex p_alphaInt)
     returning i64
     let this = (jI this)
     let p_unusedOriginalImage = (jI p_unusedOriginalImage)
@@ -276,7 +276,7 @@ fn ImageModifierUtil__m_setAlpha_4__pOOII (this p_unusedOriginalImage p_image p_
     local l_alphaInt : i64 = p_alphaInt
     if (jt (jm_isFeature_1__hU (ImageModifierUtil__uget_features this) (jgetf_OPENGL (OpenGLFeatureFactory__s_getInstance_0))))
         if (jt (jb ((jm_getType_0 (deref l_image)) >= (OpenGLESImage__sget_TYPE))))
-            local l_openGLESImage : i64 = (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO (deref l_image))
+            local l_openGLESImage : i64 = (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage (deref l_image))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             (jsetf_imageProcessor (deref l_openGLESImage) (ModifierOpenGLESImageProcessor__s_getInstance_0))
@@ -285,12 +285,12 @@ fn ImageModifierUtil__m_setAlpha_4__pOOII (this p_unusedOriginalImage p_image p_
             (jsetf_alphaf (jgetf_openGLESImageProperties (deref l_openGLESImage)) (jd2f (jd ((jf (jd2f (jl2d (deref l_alphaInt)))) / (jf (jd 255.0:f64))))))
             return 0:i64
         _;
-    (jm_setAlphaSWT_2__hOI this (deref l_image) (deref l_alphaInt))
+    (jm_setAlphaSWT_2__hOI__xImage_int this (deref l_image) (deref l_alphaInt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImageModifierUtil__m_setAlphaSWT_2__pOI i64 i64 i64 -> i64
-fn ImageModifierUtil__m_setAlphaSWT_2__pOI (this p_image p_alphaInt)
+# jsig ImageModifierUtil__m_setAlphaSWT_2__pOI__xImage_int i64 i64 i64 -> i64
+fn ImageModifierUtil__m_setAlphaSWT_2__pOI__xImage_int (this p_image p_alphaInt)
     returning i64
     let this = (jI this)
     let p_image = (jI p_image)
@@ -315,8 +315,8 @@ fn ImageModifierUtil__m_setAlphaSWT_2__pOI (this p_image p_alphaInt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImageModifierUtil__m_getImageArray_1__pA i64 i64 -> i64
-fn ImageModifierUtil__m_getImageArray_1__pA (this p_originalImageArray)
+# jsig ImageModifierUtil__m_getImageArray_1__pA__xImageA i64 i64 -> i64
+fn ImageModifierUtil__m_getImageArray_1__pA__xImageA (this p_originalImageArray)
     returning i64
     let this = (jI this)
     let p_originalImageArray = (jI p_originalImageArray)
@@ -328,18 +328,18 @@ fn ImageModifierUtil__m_getImageArray_1__pA (this p_originalImageArray)
         local l_size : i64 = (jr_alen (deref l_newImageArray))
         local l_originalImage : i64 = 0:i64
         local l_index : i64 = 0:i64
-        local jfirst_N78557 : bool = true
+        local jfirst_N78809 : bool = true
         loop ()
-            if (not (deref jfirst_N78557))
+            if (not (deref jfirst_N78809))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N78557 = false
+            jfirst_N78809 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             l_originalImage = (jr_aget (deref l_originalImageArray) (deref l_index))
             if ((deref jexc) != 0:i64)
                 break;
-            local l_image : i64 = (jm_createImage_1__hO (ImageModifierUtil__uget_imageCopyUtil this) (deref l_originalImage))
+            local l_image : i64 = (jm_createImage_1__hO__xImage (ImageModifierUtil__uget_imageCopyUtil this) (deref l_originalImage))
             if ((deref jexc) != 0:i64)
                 break;
             (jr_aset (deref l_newImageArray) (deref l_index) (deref l_image))
@@ -362,8 +362,8 @@ fn ImageModifierUtil__m_getImageArray_1__pA (this p_originalImageArray)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImageModifierUtil__m_handleImage_3__pAIO i64 i64 i64 i64 -> i64
-fn ImageModifierUtil__m_handleImage_3__pAIO (this p_imageArray p_index p_image)
+# jsig ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image i64 i64 i64 i64 -> i64
+fn ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image (this p_imageArray p_index p_image)
     returning i64
     let this = (jI this)
     let p_imageArray = (jI p_imageArray)

@@ -65,8 +65,8 @@ fn OpenGLESImageProcessor__s_getInstance_0 ()
     returning i64
     (OpenGLESImageProcessor__clinit)
     return (OpenGLESImageProcessor__sget_instance)
-# jsig OpenGLESImageProcessor__m_translate_3__pODD i64 i64 i64 i64 -> i64
-fn OpenGLESImageProcessor__m_translate_3__pODD (this p_gl p_translateX p_translateY)
+# jsig OpenGLESImageProcessor__m_translate_3__pODD__xGL10_float_float i64 i64 i64 i64 -> i64
+fn OpenGLESImageProcessor__m_translate_3__pODD__xGL10_float_float (this p_gl p_translateX p_translateY)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -79,8 +79,8 @@ fn OpenGLESImageProcessor__m_translate_3__pODD (this p_gl p_translateX p_transla
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OpenGLESImageProcessor__m_rotate_2__pOD i64 i64 i64 -> i64
-fn OpenGLESImageProcessor__m_rotate_2__pOD (this p_gl p_angle)
+# jsig OpenGLESImageProcessor__m_rotate_2__pOD__xGL10_float i64 i64 i64 -> i64
+fn OpenGLESImageProcessor__m_rotate_2__pOD__xGL10_float (this p_gl p_angle)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -91,8 +91,8 @@ fn OpenGLESImageProcessor__m_rotate_2__pOD (this p_gl p_angle)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OpenGLESImageProcessor__m_scale_3__pODD i64 i64 i64 i64 -> i64
-fn OpenGLESImageProcessor__m_scale_3__pODD (this p_gl p_scaleX p_scaleY)
+# jsig OpenGLESImageProcessor__m_scale_3__pODD__xGL10_float_float i64 i64 i64 i64 -> i64
+fn OpenGLESImageProcessor__m_scale_3__pODD__xGL10_float_float (this p_gl p_scaleX p_scaleY)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -105,8 +105,8 @@ fn OpenGLESImageProcessor__m_scale_3__pODD (this p_gl p_scaleX p_scaleY)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OpenGLESImageProcessor__m_colorMask_5__pODDDD i64 i64 i64 i64 i64 i64 -> i64
-fn OpenGLESImageProcessor__m_colorMask_5__pODDDD (this p_gl p_red p_green p_blue p_alpha)
+# jsig OpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float i64 i64 i64 i64 i64 i64 -> i64
+fn OpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float (this p_gl p_red p_green p_blue p_alpha)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)

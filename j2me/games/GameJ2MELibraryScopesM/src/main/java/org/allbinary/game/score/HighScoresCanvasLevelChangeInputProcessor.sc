@@ -66,8 +66,8 @@ fn HighScoresCanvasLevelChangeInputProcessor__new_1 (p_highScoresCanvas)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO i64 i64 -> i64
-fn HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO (this p_graphics)
+# jsig HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -109,18 +109,18 @@ fn HighScoresCanvasLevelChangeInputProcessor__m_update_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N79925 : bool = true
+    local jfirst_N80030 : bool = true
     loop ()
-        if (not (deref jfirst_N79925))
+        if (not (deref jfirst_N80030))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N79925 = false
+        jfirst_N80030 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_anyType : i64 = (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        local l_key : i64 = (GameKeyEventUtil__s_getKey_1__hO (deref l_anyType))
+        local l_key : i64 = (GameKeyEventUtil__s_getKey_1__hO__xAny (deref l_anyType))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_key) == (Canvas__sget_RIGHT))))
@@ -145,13 +145,13 @@ fn HighScoresCanvasLevelChangeInputProcessor__m_update_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO i64 i64 -> i64
-fn HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO (this p_graphics)
+# jsig HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_process_1__hO (HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor this) (deref l_graphics))
+    (jm_process_1__hO__xGraphics (HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_width : i64 = (jm_getLastWidth_0 (HighScoresCanvasLevelChangeInputProcessor__uget_displayInfoSingleton this))

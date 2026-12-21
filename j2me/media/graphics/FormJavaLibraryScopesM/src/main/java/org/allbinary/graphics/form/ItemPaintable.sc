@@ -46,8 +46,8 @@ fn ItemPaintable__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ItemPaintable__m_paint_4__pOIII i64 i64 i64 i64 i64 -> i64
-fn ItemPaintable__m_paint_4__pOIII (this p_graphics p_currentIndex p_x p_y)
+# jsig ItemPaintable__m_paint_4__pOIII__xGraphics_int_int_int i64 i64 i64 i64 i64 -> i64
+fn ItemPaintable__m_paint_4__pOIII__xGraphics_int_int_int (this p_graphics p_currentIndex p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

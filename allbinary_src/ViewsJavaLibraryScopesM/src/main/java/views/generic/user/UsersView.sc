@@ -54,8 +54,8 @@ fn UsersView__new_1 (p_transformInfoInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig UsersView__m_toXmlNode_1__pO i64 i64 -> i64
-fn UsersView__m_toXmlNode_1__pO (this p_document)
+# jsig UsersView__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn UsersView__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -68,22 +68,22 @@ fn UsersView__m_toXmlNode_1__pO (this p_document)
         if ((deref jexc) != 0:i64)
             break;
         local l_index : i64 = 0:i64
-        local jfirst_N73523 : bool = true
+        local jfirst_N73468 : bool = true
         loop ()
-            if (not (deref jfirst_N73523))
+            if (not (deref jfirst_N73468))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N73523 = false
+            jfirst_N73468 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             local l_userInterface : i64 = (jm_get_1__hI (UsersView__uget_userVector this) (deref l_index))
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jb ((deref l_userInterface) != 0:i64)))
-                local l_node : i64 = (jm_toXmlNode_1__hO (UserDomNode__new_1 (deref l_userInterface)) (deref l_document))
+                local l_node : i64 = (jm_toXmlNode_1__hO__xDocument (UserDomNode__new_1 (deref l_userInterface)) (deref l_document))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_appendChild_1__hO (deref l_usersNode) (deref l_node))
+                (jm_appendChild_1__hO__xNode (deref l_usersNode) (deref l_node))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
@@ -112,7 +112,7 @@ fn UsersView__m_toXmlNode_1__pO (this p_document)
 fn UsersView__m_addDomNodeInterfaces_0 (this)
     returning i64
     let this = (jI this)
-    (jm_addDomNodeInterface_1__hO this this)
+    (jm_addDomNodeInterface_1__hO__xDomNodeInterface this this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

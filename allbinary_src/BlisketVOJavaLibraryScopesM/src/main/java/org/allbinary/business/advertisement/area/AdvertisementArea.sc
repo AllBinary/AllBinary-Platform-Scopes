@@ -121,8 +121,8 @@ fn AdvertisementArea__m_setDescription_1__pS (this p_description)
     local l_description : i64 = p_description
     (AdvertisementArea__uset_description this (deref l_description))
     return 0:i64
-# jsig AdvertisementArea__m_setConstraints_1__pO i64 i64 -> i64
-fn AdvertisementArea__m_setConstraints_1__pO (this p_advertisementConstraintsInterface)
+# jsig AdvertisementArea__m_setConstraints_1__pO__xAdvertisementAreaConstraintsInterface i64 i64 -> i64
+fn AdvertisementArea__m_setConstraints_1__pO__xAdvertisementAreaConstraintsInterface (this p_advertisementConstraintsInterface)
     returning i64
     let this = (jI this)
     let p_advertisementConstraintsInterface = (jI p_advertisementConstraintsInterface)

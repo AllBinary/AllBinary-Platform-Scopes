@@ -64,7 +64,7 @@ fn CssStyleValidation__init_1 (this p_document)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (CssStyleValidation__initFields this)
-    (CssStyleValidation__uset_cssStyleElementVector this (jm_getInstance_1__hO (StylesValidationFactory__s_getInstance_0) (deref l_document)))
+    (CssStyleValidation__uset_cssStyleElementVector this (jm_getInstance_1__hO__xDocument (StylesValidationFactory__s_getInstance_0) (deref l_document)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -88,7 +88,7 @@ fn CssStyleValidation__init_b_1 (this p_hashMap)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (CssStyleValidation__initFields this)
-    (CssStyleValidation__uset_cssStyleElementVector this (StylesValidationFactory__s_getInstance_1__hO (deref l_hashMap)))
+    (CssStyleValidation__uset_cssStyleElementVector this (StylesValidationFactory__s_getInstance_1__hO__xHashMap (deref l_hashMap)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -117,12 +117,12 @@ fn CssStyleValidation__m_isValid_0 (this)
         if ((deref jexc) != 0:i64)
             break;
         local l_i : i64 = 0:i64
-        local jfirst_N70899 : bool = true
+        local jfirst_N72197 : bool = true
         loop ()
-            if (not (deref jfirst_N70899))
+            if (not (deref jfirst_N72197))
                 l_i = (ji ((deref l_i) + 1:i64))
                 _;
-            jfirst_N70899 = false
+            jfirst_N72197 = false
             if (not (jt (jb ((deref l_i) < (deref l_size)))))
                 break;
             local l_styleValidationInterface : i64 = (jm_get_1__hI (CssStyleValidation__uget_cssStyleElementVector this) (deref l_i))
@@ -178,15 +178,15 @@ fn CssStyleValidation__m_toValidationInfoDoc_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig CssStyleValidation__m_toValidationInfoNode_1__pO i64 i64 -> i64
-fn CssStyleValidation__m_toValidationInfoNode_1__pO (this p_document)
+# jsig CssStyleValidation__m_toValidationInfoNode_1__pO__xDocument i64 i64 -> i64
+fn CssStyleValidation__m_toValidationInfoNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
     local l_document : i64 = p_document
     return 0:i64
-# jsig CssStyleValidation__m_toXmlNode_1__pO i64 i64 -> i64
-fn CssStyleValidation__m_toXmlNode_1__pO (this p_document)
+# jsig CssStyleValidation__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn CssStyleValidation__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -197,25 +197,25 @@ fn CssStyleValidation__m_toXmlNode_1__pO (this p_document)
     local l_styleNode : i64 = (jm_createElement_1__hS (deref l_document) (jgetf_NAME (StyleData__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_node) (deref l_styleNode))
+    (jm_appendChild_1__hO__xNode (deref l_node) (deref l_styleNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_size : i64 = (jm_size_0 (CssStyleValidation__uget_cssStyleElementVector this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_i : i64 = 0:i64
-    local jfirst_N72013 : bool = true
+    local jfirst_N73311 : bool = true
     loop ()
-        if (not (deref jfirst_N72013))
+        if (not (deref jfirst_N73311))
             l_i = (ji ((deref l_i) + 1:i64))
             _;
-        jfirst_N72013 = false
+        jfirst_N73311 = false
         if (not (jt (jb ((deref l_i) < (deref l_size)))))
             break;
         local l_styleDomNodeInterface : i64 = (jm_get_1__hI (CssStyleValidation__uget_cssStyleElementVector this) (deref l_i))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hU (deref l_styleNode) (jm_toXmlNode_1__hO (deref l_styleDomNodeInterface) (deref l_document)))
+        (jm_appendChild_1__hU (deref l_styleNode) (jm_toXmlNode_1__hO__xDocument (deref l_styleDomNodeInterface) (deref l_document)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

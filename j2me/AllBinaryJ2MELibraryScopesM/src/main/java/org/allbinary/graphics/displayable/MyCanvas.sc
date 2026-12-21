@@ -126,38 +126,38 @@ fn MyCanvas__m_getCommandStack_0 (this)
     returning i64
     let this = (jI this)
     return (MyCanvas__uget_commandStack this)
-# jsig MyCanvas__m_isCommand_1__pO i64 i64 -> i64
-fn MyCanvas__m_isCommand_1__pO (this p_command)
+# jsig MyCanvas__m_isCommand_1__pO__xCommand i64 i64 -> i64
+fn MyCanvas__m_isCommand_1__pO__xCommand (this p_command)
     returning i64
     let this = (jI this)
     let p_command = (jI p_command)
     local l_command : i64 = p_command
-    return (jm_contains_1__hO (MyCanvas__uget_commandStack this) (deref l_command))
-# jsig MyCanvas__m_addCommand_1__pO i64 i64 -> i64
-fn MyCanvas__m_addCommand_1__pO (this p_command)
+    return (jm_contains_1__hO__xCommand (MyCanvas__uget_commandStack this) (deref l_command))
+# jsig MyCanvas__m_addCommand_1__pO__xCommand i64 i64 -> i64
+fn MyCanvas__m_addCommand_1__pO__xCommand (this p_command)
     returning i64
     let this = (jI this)
     let p_command = (jI p_command)
     local l_command : i64 = p_command
-    if (jt (jnot (jm_contains_1__hO (MyCanvas__uget_commandStack this) (deref l_command))))
-        (jm_push_1__hO (MyCanvas__uget_commandStack this) (deref l_command))
+    if (jt (jnot (jm_contains_1__hO__xCommand (MyCanvas__uget_commandStack this) (deref l_command))))
+        (jm_push_1__hO__xCommand (MyCanvas__uget_commandStack this) (deref l_command))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (Canvas__m_addCommand_1__hO this (deref l_command))
+        (Canvas__m_addCommand_1__hO__xCommand this (deref l_command))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     return 0:i64
-# jsig MyCanvas__m_removeCommand_1__pO i64 i64 -> i64
-fn MyCanvas__m_removeCommand_1__pO (this p_command)
+# jsig MyCanvas__m_removeCommand_1__pO__xCommand i64 i64 -> i64
+fn MyCanvas__m_removeCommand_1__pO__xCommand (this p_command)
     returning i64
     let this = (jI this)
     let p_command = (jI p_command)
     local l_command : i64 = p_command
-    (jm_removeElement_1__hO (MyCanvas__uget_commandStack this) (deref l_command))
+    (jm_removeElement_1__hO__xCommand (MyCanvas__uget_commandStack this) (deref l_command))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (Canvas__m_removeCommand_1__hO this (deref l_command))
+    (Canvas__m_removeCommand_1__hO__xCommand this (deref l_command))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -169,28 +169,28 @@ fn MyCanvas__m_removeAllCommands_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N80596 : bool = true
+    local jfirst_N80708 : bool = true
     loop ()
-        if (not (deref jfirst_N80596))
+        if (not (deref jfirst_N80708))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N80596 = false
+        jfirst_N80708 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
-        (Canvas__m_removeCommand_1__hO this (jm_pop_0 (MyCanvas__uget_commandStack this)))
+        (Canvas__m_removeCommand_1__hO__xCommand this (jm_pop_0 (MyCanvas__uget_commandStack this)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig MyCanvas__m_setCommandListener_1__pO i64 i64 -> i64
-fn MyCanvas__m_setCommandListener_1__pO (this p_l)
+# jsig MyCanvas__m_setCommandListener_1__pO__xCommandListener i64 i64 -> i64
+fn MyCanvas__m_setCommandListener_1__pO__xCommandListener (this p_l)
     returning i64
     let this = (jI this)
     let p_l = (jI p_l)
     local l_l : i64 = p_l
-    (Canvas__m_setCommandListener_1__hO this (deref l_l))
+    (Canvas__m_setCommandListener_1__hO__xCommandListener this (deref l_l))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (MyCanvas__uset_commandListener this (deref l_l))
@@ -255,22 +255,22 @@ fn MyCanvas__m_process_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig MyCanvas__m_paint_1__pO i64 i64 -> i64
-fn MyCanvas__m_paint_1__pO (this p_graphics)
+# jsig MyCanvas__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn MyCanvas__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
     return 0:i64
-# jsig MyCanvas__m_draw_1__pO i64 i64 -> i64
-fn MyCanvas__m_draw_1__pO (this p_graphics)
+# jsig MyCanvas__m_draw_1__pO__xGraphics i64 i64 -> i64
+fn MyCanvas__m_draw_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
     return 0:i64
-# jsig MyCanvas__m_hasChild_1__pO i64 i64 -> i64
-fn MyCanvas__m_hasChild_1__pO (this p_displayable)
+# jsig MyCanvas__m_hasChild_1__pO__xMyCanvas i64 i64 -> i64
+fn MyCanvas__m_hasChild_1__pO__xMyCanvas (this p_displayable)
     returning i64
     let this = (jI this)
     let p_displayable = (jI p_displayable)
@@ -355,8 +355,8 @@ fn MyCanvas__m_pointerReleased_2__pII (this p_x p_y)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig MyCanvas__m_nextSong_3__pOII i64 i64 i64 i64 -> i64
-fn MyCanvas__m_nextSong_3__pOII (this p_nextSongSound p_leftVolume p_rightVolume)
+# jsig MyCanvas__m_nextSong_3__pOII__xSound_int_int i64 i64 i64 i64 -> i64
+fn MyCanvas__m_nextSong_3__pOII__xSound_int_int (this p_nextSongSound p_leftVolume p_rightVolume)
     returning i64
     let this = (jI this)
     let p_nextSongSound = (jI p_nextSongSound)

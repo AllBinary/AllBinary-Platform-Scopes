@@ -61,16 +61,16 @@ fn TwoDimensionalConstraint__m_getWidth_0 (this)
     returning i64
     let this = (jI this)
     return (TwoDimensionalConstraint__uget_widthSizeConstraintInterface this)
-# jsig TwoDimensionalConstraint__m_setHeight_1__pO i64 i64 -> i64
-fn TwoDimensionalConstraint__m_setHeight_1__pO (this p_heightSizeConstraintInterface)
+# jsig TwoDimensionalConstraint__m_setHeight_1__pO__xSizeConstraintInterface i64 i64 -> i64
+fn TwoDimensionalConstraint__m_setHeight_1__pO__xSizeConstraintInterface (this p_heightSizeConstraintInterface)
     returning i64
     let this = (jI this)
     let p_heightSizeConstraintInterface = (jI p_heightSizeConstraintInterface)
     local l_heightSizeConstraintInterface : i64 = p_heightSizeConstraintInterface
     (TwoDimensionalConstraint__uset_heightSizeConstraintInterface this (deref l_heightSizeConstraintInterface))
     return 0:i64
-# jsig TwoDimensionalConstraint__m_setWidth_1__pO i64 i64 -> i64
-fn TwoDimensionalConstraint__m_setWidth_1__pO (this p_widthSizeConstraintInterface)
+# jsig TwoDimensionalConstraint__m_setWidth_1__pO__xSizeConstraintInterface i64 i64 -> i64
+fn TwoDimensionalConstraint__m_setWidth_1__pO__xSizeConstraintInterface (this p_widthSizeConstraintInterface)
     returning i64
     let this = (jI this)
     let p_widthSizeConstraintInterface = (jI p_widthSizeConstraintInterface)

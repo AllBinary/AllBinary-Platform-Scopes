@@ -72,8 +72,8 @@ fn InventoryColumnUtil__s_getInstance_0 ()
     returning i64
     (InventoryColumnUtil__clinit)
     return (InventoryColumnUtil__sget_instance)
-# jsig InventoryColumnUtil__m_getColumnWhereLike_3__pOSS i64 i64 i64 i64 -> i64
-fn InventoryColumnUtil__m_getColumnWhereLike_3__pOSS (this p_inventoryEntity p_category p_column)
+# jsig InventoryColumnUtil__m_getColumnWhereLike_3__pOSS__xInventoryEntity_String_String i64 i64 i64 i64 -> i64
+fn InventoryColumnUtil__m_getColumnWhereLike_3__pOSS__xInventoryEntity_String_String (this p_inventoryEntity p_category p_column)
     returning i64
     let this = (jI this)
     let p_inventoryEntity = (jI p_inventoryEntity)

@@ -41,7 +41,7 @@ fn HealLayerCircularStaticPool__init_2 (this p_allbinaryLayerFactoryInterface p_
     if ((deref jexc) != 0:i64)
         return 0:i64
     (HealLayerCircularStaticPool__initFields this)
-    (AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI this (deref l_allbinaryLayerFactoryInterface) (deref l_total))
+    (AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int this (deref l_allbinaryLayerFactoryInterface) (deref l_total))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -56,8 +56,8 @@ fn HealLayerCircularStaticPool__new_2 (p_allbinaryLayerFactoryInterface p_total)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig HealLayerCircularStaticPool__m_visit_1__pO i64 i64 -> i64
-fn HealLayerCircularStaticPool__m_visit_1__pO (this p_sourceLayerInterface)
+# jsig HealLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer i64 i64 -> i64
+fn HealLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer (this p_sourceLayerInterface)
     returning i64
     let this = (jI this)
     let p_sourceLayerInterface = (jI p_sourceLayerInterface)
@@ -69,7 +69,7 @@ fn HealLayerCircularStaticPool__m_visit_1__pO (this p_sourceLayerInterface)
     local l_healthInterface : i64 = (jm_getHealthInterface_0 (deref l_healthInterfaceCompositeInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_visit_1__hO (deref l_healLayer) (deref l_healthInterface))
+    (jm_visit_1__hO__xHealthInterface (deref l_healLayer) (deref l_healthInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

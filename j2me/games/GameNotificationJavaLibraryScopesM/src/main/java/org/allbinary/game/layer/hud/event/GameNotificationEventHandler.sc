@@ -80,7 +80,7 @@ fn GameNotificationEventHandler__m_removeAllListeners_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_eventListenerInterface) != (NullEventListener__sget_NULL_EVENT_LISTENER))))
-        (jm_addListenerInterface_1__hO this (deref l_eventListenerInterface))
+        (jm_addListenerInterface_1__hO__xEventListenerInterface this (deref l_eventListenerInterface))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -90,8 +90,8 @@ fn GameNotificationEventHandler__s_getInstance_0 ()
     returning i64
     (GameNotificationEventHandler__clinit)
     return (GameNotificationEventHandler__sget_instance)
-# jsig GameNotificationEventHandler__m_process_2__pOO i64 i64 i64 -> i64
-fn GameNotificationEventHandler__m_process_2__pOO (this p_eventObject p_eventListenerInterface)
+# jsig GameNotificationEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface i64 i64 i64 -> i64
+fn GameNotificationEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (this p_eventObject p_eventListenerInterface)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
@@ -101,7 +101,7 @@ fn GameNotificationEventHandler__m_process_2__pOO (this p_eventObject p_eventLis
     if (jt (jnot (GameNotificationEventHandler__uget_enabled this)))
         return 0:i64
     local l_gameNotificationListenerInterface : i64 = (deref l_eventListenerInterface)
-    (jm_onGameNotificationEvent_1__hO (deref l_gameNotificationListenerInterface) (deref l_eventObject))
+    (jm_onGameNotificationEvent_1__hO__xGameNotificationEvent (deref l_gameNotificationListenerInterface) (deref l_eventObject))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

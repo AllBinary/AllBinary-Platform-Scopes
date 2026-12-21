@@ -64,8 +64,8 @@ fn ImagePersistanceUtil__s_getInstance_0 ()
     returning i64
     (ImagePersistanceUtil__clinit)
     return (ImagePersistanceUtil__sget_instance)
-# jsig ImagePersistanceUtil__m_saveWithBatik_2__pOO i64 i64 i64 -> i64
-fn ImagePersistanceUtil__m_saveWithBatik_2__pOO (this p_file p_bufferedImage)
+# jsig ImagePersistanceUtil__m_saveWithBatik_2__pOO__xAbFile_BufferedImage i64 i64 i64 -> i64
+fn ImagePersistanceUtil__m_saveWithBatik_2__pOO__xAbFile_BufferedImage (this p_file p_bufferedImage)
     returning i64
     let this = (jI this)
     let p_file = (jI p_file)
@@ -75,24 +75,24 @@ fn ImagePersistanceUtil__m_saveWithBatik_2__pOO (this p_file p_bufferedImage)
     local l_batikPNGImageWriter : i64 = (PNGImageWriter__new_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_fileOutputStream : i64 = (AbFileOutputStream__s_createFromAbFile_1__hO (deref l_file))
+    local l_fileOutputStream : i64 = (AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile (deref l_file))
     if ((deref jexc) != 0:i64)
         return 0:i64
     loop ()
-        (jm_writeImage_2__hOO (deref l_batikPNGImageWriter) (deref l_bufferedImage) (deref l_fileOutputStream))
+        (jm_writeImage_2__hOO__xBufferedImage_AbFileOutputStream (deref l_batikPNGImageWriter) (deref l_bufferedImage) (deref l_fileOutputStream))
         if ((deref jexc) != 0:i64)
             break;
         break;
-    local jsave_N69321 : i64 = (deref jexc)
+    local jsave_N69347 : i64 = (deref jexc)
     jexc = 0:i64
     (jm_flush_0 (deref l_fileOutputStream))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_close_1__hO (StreamUtil__s_getInstance_0) (deref l_fileOutputStream))
+    (jm_close_1__hO__xAbFileOutputStream (StreamUtil__s_getInstance_0) (deref l_fileOutputStream))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if ((deref jexc) == 0:i64)
-        jexc = (deref jsave_N69321)
+        jexc = (deref jsave_N69347)
         _;
     if ((deref jexc) != 0:i64)
         return 0:i64
@@ -100,20 +100,20 @@ fn ImagePersistanceUtil__m_saveWithBatik_2__pOO (this p_file p_bufferedImage)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImagePersistanceUtil__m_saveWithImageIO_2__pSO i64 i64 i64 -> i64
-fn ImagePersistanceUtil__m_saveWithImageIO_2__pSO (this p_filePath p_bufferedImage)
+# jsig ImagePersistanceUtil__m_saveWithImageIO_2__pSO__xString_BufferedImage i64 i64 i64 -> i64
+fn ImagePersistanceUtil__m_saveWithImageIO_2__pSO__xString_BufferedImage (this p_filePath p_bufferedImage)
     returning i64
     let this = (jI this)
     let p_filePath = (jI p_filePath)
     let p_bufferedImage = (jI p_bufferedImage)
     local l_filePath : i64 = p_filePath
     local l_bufferedImage : i64 = p_bufferedImage
-    (jm_saveWithImageIO_2__hOO this (File__new_1 (deref l_filePath)) (deref l_bufferedImage))
+    (jm_saveWithImageIO_2__hOO__xFile_BufferedImage this (File__new_1 (deref l_filePath)) (deref l_bufferedImage))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImagePersistanceUtil__m_saveWithImageIO_2__pOO i64 i64 i64 -> i64
-fn ImagePersistanceUtil__m_saveWithImageIO_2__pOO (this p_file p_bufferedImage)
+# jsig ImagePersistanceUtil__m_saveWithImageIO_2__pOO__xFile_BufferedImage i64 i64 i64 -> i64
+fn ImagePersistanceUtil__m_saveWithImageIO_2__pOO__xFile_BufferedImage (this p_file p_bufferedImage)
     returning i64
     let this = (jI this)
     let p_file = (jI p_file)
@@ -134,10 +134,10 @@ fn ImagePersistanceUtil__m_saveWithImageIO_2__pOO (this p_file p_bufferedImage)
         l_writer = (jm_next_0 (deref l_iter))
         if ((deref jexc) != 0:i64)
             break;
-        l_ios = (ImageIO__s_createImageOutputStream_1__hO (deref l_file))
+        l_ios = (ImageIO__s_createImageOutputStream_1__hO__xFile (deref l_file))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_setOutput_1__hO (deref l_writer) (deref l_ios))
+        (jm_setOutput_1__hO__xImageOutputStream (deref l_writer) (deref l_ios))
         if ((deref jexc) != 0:i64)
             break;
         local l_iwp : i64 = (jm_getDefaultWriteParam_0 (deref l_writer))
@@ -163,7 +163,7 @@ fn ImagePersistanceUtil__m_saveWithImageIO_2__pOO (this p_file p_bufferedImage)
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    local jsave_N69786 : i64 = (deref jexc)
+    local jsave_N69812 : i64 = (deref jexc)
     jexc = 0:i64
     loop ()
         if (jt (jb ((deref l_ios) != 0:i64)))
@@ -172,7 +172,7 @@ fn ImagePersistanceUtil__m_saveWithImageIO_2__pOO (this p_file p_bufferedImage)
                 break;
             loop ()
                 if (jt (jb ((deref l_ios) != 0:i64)))
-                    (jm_putF_3__hSOS (ImagePersistanceUtil__uget_logUtil this) (jm_toString_0 (deref l_ios)) (deref l_ios) (jgetf_CLOSE (ImagePersistanceUtil__uget_commonStrings this)))
+                    (jm_putF_3__hSOS__xString_ImageOutputStream_String (ImagePersistanceUtil__uget_logUtil this) (jm_toString_0 (deref l_ios)) (deref l_ios) (jgetf_CLOSE (ImagePersistanceUtil__uget_commonStrings this)))
                     if ((deref jexc) != 0:i64)
                         break;
                     (jm_close_0 (deref l_ios))
@@ -206,7 +206,7 @@ fn ImagePersistanceUtil__m_saveWithImageIO_2__pOO (this p_file p_bufferedImage)
     if ((deref jexc) != 0:i64)
         return 0:i64
     if ((deref jexc) == 0:i64)
-        jexc = (deref jsave_N69786)
+        jexc = (deref jsave_N69812)
         _;
     if ((deref jexc) != 0:i64)
         return 0:i64

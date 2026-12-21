@@ -81,7 +81,7 @@ fn MineLayer__m_initXYZ_3__pIII (this p_x p_y p_z)
     (jm_setPosition_3__hIII this (ji ((deref l_x) + 5:i64)) (ji ((deref l_y) + 5:i64)) (deref l_z))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addListener_1__hO (MineLayer__uget_viewPositionEventHandler this) this)
+    (jm_addListener_1__hO__xAllBinaryLayer (MineLayer__uget_viewPositionEventHandler this) this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_add_1__hU (SecondaryPlayerQueueFactory__s_getInstance_0) (DropWeaponSound__s_getInstance_0))

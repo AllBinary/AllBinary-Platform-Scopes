@@ -90,8 +90,8 @@ fn ImageAnimation__m_getSize_0 (this)
     returning i64
     let this = (jI this)
     return 1:i64
-# jsig ImageAnimation__m_setSequence_1__pA i64 i64 -> i64
-fn ImageAnimation__m_setSequence_1__pA (this p_sequence)
+# jsig ImageAnimation__m_setSequence_1__pA__xintA i64 i64 -> i64
+fn ImageAnimation__m_setSequence_1__pA__xintA (this p_sequence)
     returning i64
     let this = (jI this)
     let p_sequence = (jI p_sequence)
@@ -102,8 +102,8 @@ fn ImageAnimation__m_getSequence_0 (this)
     returning i64
     let this = (jI this)
     return (PrimitiveIntUtil__s_getArrayInstance_0)
-# jsig ImageAnimation__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn ImageAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig ImageAnimation__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn ImageAnimation__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

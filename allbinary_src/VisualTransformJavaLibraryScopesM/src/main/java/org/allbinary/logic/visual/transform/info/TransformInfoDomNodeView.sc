@@ -119,8 +119,8 @@ fn TransformInfoDomNodeView__new_b_1 (p_name)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TransformInfoDomNodeView__m_toXmlNode_1__pO i64 i64 -> i64
-fn TransformInfoDomNodeView__m_toXmlNode_1__pO (this p_document)
+# jsig TransformInfoDomNodeView__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn TransformInfoDomNodeView__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -140,7 +140,7 @@ fn TransformInfoDomNodeView__m_toXmlNode_1__pO (this p_document)
     local l_componentNodeAttributes : i64 = (jm_getAttributes_0 (deref l_subViewNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setNamedItem_1__hO (deref l_componentNodeAttributes) (deref l_viewNameAttr))
+    (jm_setNamedItem_1__hO__xAttr (deref l_componentNodeAttributes) (deref l_viewNameAttr))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((jm_getMappedName_0 this) != 0:i64)))
@@ -150,7 +150,7 @@ fn TransformInfoDomNodeView__m_toXmlNode_1__pO (this p_document)
         (jm_setValue_1__hU (deref l_mappedNameAttr) (jm_getMappedName_0 this))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_setNamedItem_1__hO (deref l_componentNodeAttributes) (deref l_mappedNameAttr))
+        (jm_setNamedItem_1__hO__xAttr (deref l_componentNodeAttributes) (deref l_mappedNameAttr))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;

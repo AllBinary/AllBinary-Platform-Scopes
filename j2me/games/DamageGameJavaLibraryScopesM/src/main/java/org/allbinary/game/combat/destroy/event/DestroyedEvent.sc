@@ -46,7 +46,7 @@ fn DestroyedEvent__init_1 (this p_combatGameCanvas)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (DestroyedEvent__initFields this)
-    (jm_setAllBinaryGameCanvas_1__hO this (deref l_combatGameCanvas))
+    (jm_setAllBinaryGameCanvas_1__hO__xAllBinaryGameCanvas this (deref l_combatGameCanvas))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -70,16 +70,16 @@ fn DestroyedEvent__m_getLayerInterface_0 (this)
     returning i64
     let this = (jI this)
     return (DestroyedEvent__uget_allBinaryLayerInterface this)
-# jsig DestroyedEvent__m_setAllBinaryGameCanvas_1__pO i64 i64 -> i64
-fn DestroyedEvent__m_setAllBinaryGameCanvas_1__pO (this p_allBinaryGameCanvas)
+# jsig DestroyedEvent__m_setAllBinaryGameCanvas_1__pO__xAllBinaryGameCanvas i64 i64 -> i64
+fn DestroyedEvent__m_setAllBinaryGameCanvas_1__pO__xAllBinaryGameCanvas (this p_allBinaryGameCanvas)
     returning i64
     let this = (jI this)
     let p_allBinaryGameCanvas = (jI p_allBinaryGameCanvas)
     local l_allBinaryGameCanvas : i64 = p_allBinaryGameCanvas
     (DestroyedEvent__uset_allBinaryGameCanvas this (deref l_allBinaryGameCanvas))
     return 0:i64
-# jsig DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO i64 i64 -> i64
-fn DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO (this p_allBinaryLayerInterface)
+# jsig DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer i64 i64 -> i64
+fn DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer (this p_allBinaryLayerInterface)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerInterface = (jI p_allBinaryLayerInterface)

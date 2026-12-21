@@ -61,7 +61,7 @@ fn CreateUserFactory__s_getInstance_1__pO (p_hashMap)
             local l_role : i64 = (UserRoleB__s_getRole_1__hS (deref l_roleString))
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            return (jm_getInstance_1__hO (jm_getUserFactory_0 (deref l_role)) (deref l_hashMap))
+            return (jm_getInstance_1__hO__xHashMap (jm_getUserFactory_0 (deref l_role)) (deref l_hashMap))
         else
             (jthrow (Exception__new_1 (jr_str "No Role Specified")))
             if ((deref jexc) != 0:i64)

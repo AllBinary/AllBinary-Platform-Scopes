@@ -70,8 +70,8 @@ fn AbCryptUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AbCryptUtil__m_decrypt_2__pOS i64 i64 i64 -> i64
-fn AbCryptUtil__m_decrypt_2__pOS (this p_inputStream p_key)
+# jsig AbCryptUtil__m_decrypt_2__pOS__xInputStream_String i64 i64 i64 -> i64
+fn AbCryptUtil__m_decrypt_2__pOS__xInputStream_String (this p_inputStream p_key)
     returning i64
     let this = (jI this)
     let p_inputStream = (jI p_inputStream)
@@ -80,7 +80,7 @@ fn AbCryptUtil__m_decrypt_2__pOS (this p_inputStream p_key)
     local l_key : i64 = p_key
     local l_outputStream : i64 = 0:i64
     loop ()
-        l_outputStream = (jm_get_3__hOOA (AbCryptUtil__uget_streamUtil this) (deref l_inputStream) (ByteArrayOutputStream__new_0) (jr_newArray 16384:i64))
+        l_outputStream = (jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA (AbCryptUtil__uget_streamUtil this) (deref l_inputStream) (ByteArrayOutputStream__new_0) (jr_newArray 16384:i64))
         if ((deref jexc) != 0:i64)
             break;
         local l_abCrypt : i64 = (AbCrypt__new_1 (jgetf_DESEDE (KeySpecFactory__s_getInstance_0)))
@@ -92,10 +92,10 @@ fn AbCryptUtil__m_decrypt_2__pOS (this p_inputStream p_key)
         return (jm_decrypt_1__hU (deref l_abCrypt) (jm_toByteArray_0 (deref l_outputStream)))
     local jsave_N68465 : i64 = (deref jexc)
     jexc = 0:i64
-    (jm_close_1__hO (AbCryptUtil__uget_streamUtil this) (deref l_outputStream))
+    (jm_close_1__hO__xByteArrayOutputStream (AbCryptUtil__uget_streamUtil this) (deref l_outputStream))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_close_1__hO (AbCryptUtil__uget_streamUtil this) (deref l_inputStream))
+    (jm_close_1__hO__xInputStream (AbCryptUtil__uget_streamUtil this) (deref l_inputStream))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if ((deref jexc) == 0:i64)

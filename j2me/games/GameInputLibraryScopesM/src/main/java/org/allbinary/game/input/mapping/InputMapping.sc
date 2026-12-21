@@ -86,8 +86,8 @@ fn InputMapping__m_removeAll_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InputMapping__m_remove_2__pOO i64 i64 i64 -> i64
-fn InputMapping__m_remove_2__pOO (this p_input p_mappedToInput)
+# jsig InputMapping__m_remove_2__pOO__xInput_Input i64 i64 i64 -> i64
+fn InputMapping__m_remove_2__pOO__xInput_Input (this p_input p_mappedToInput)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
@@ -103,26 +103,26 @@ fn InputMapping__m_remove_2__pOO (this p_input p_mappedToInput)
     (jm_append_1__hS (deref l_stringBuffer) (jgetf_START_LABEL (CommonLabels__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_append_1__hS (deref l_stringBuffer) (jm_toString_1__hO (deref l_stringUtil) (deref l_input)))
+    (jm_append_1__hS (deref l_stringBuffer) (jm_toString_1__hO__xInput (deref l_stringUtil) (deref l_input)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_append_1__hS (deref l_stringBuffer) (jr_str " == "))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_append_1__hS (deref l_stringBuffer) (jm_toString_1__hO (deref l_stringUtil) (deref l_mappedToInput)))
+    (jm_append_1__hS (deref l_stringBuffer) (jm_toString_1__hO__xInput (deref l_stringUtil) (deref l_mappedToInput)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_putF_3__hSOS (InputMapping__uget_logUtil this) (jm_toString_0 (deref l_stringBuffer)) this (jr_str "InputMapping::remove"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_list : i64 = (jm_getMappedInput_1__hO this (deref l_input))
+    local l_list : i64 = (jm_getMappedInput_1__hO__xInput this (deref l_input))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    if (jt (jm_contains_1__hO (deref l_list) (deref l_mappedToInput)))
-        (jm_remove_1__hO (deref l_list) (deref l_mappedToInput))
+    if (jt (jm_contains_1__hO__xInput (deref l_list) (deref l_mappedToInput)))
+        (jm_remove_1__hO__xInput (deref l_list) (deref l_mappedToInput))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_remove_1__hO (InputMapping__uget_mappedList this) (deref l_mappedToInput))
+        (jm_remove_1__hO__xInput (InputMapping__uget_mappedList this) (deref l_mappedToInput))
         if ((deref jexc) != 0:i64)
             return 0:i64
         (jm_delete_2__hII (deref l_stringBuffer) 0:i64 (jm_length_0 (deref l_stringBuffer)))
@@ -131,13 +131,13 @@ fn InputMapping__m_remove_2__pOO (this p_input p_mappedToInput)
         (jm_append_1__hS (deref l_stringBuffer) (jr_str "Removed: "))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_append_1__hS (deref l_stringBuffer) (jm_toString_1__hO (deref l_stringUtil) (deref l_input)))
+        (jm_append_1__hS (deref l_stringBuffer) (jm_toString_1__hO__xInput (deref l_stringUtil) (deref l_input)))
         if ((deref jexc) != 0:i64)
             return 0:i64
         (jm_append_1__hS (deref l_stringBuffer) (jr_str " == "))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_append_1__hS (deref l_stringBuffer) (jm_toString_1__hO (deref l_stringUtil) (deref l_mappedToInput)))
+        (jm_append_1__hS (deref l_stringBuffer) (jm_toString_1__hO__xInput (deref l_stringUtil) (deref l_mappedToInput)))
         if ((deref jexc) != 0:i64)
             return 0:i64
         (jm_putF_3__hSOS (InputMapping__uget_logUtil this) (jm_toString_0 (deref l_stringBuffer)) this (jr_str "InputMapping::remove"))
@@ -151,13 +151,13 @@ fn InputMapping__m_remove_2__pOO (this p_input p_mappedToInput)
         (jm_append_1__hS (deref l_stringBuffer) (jr_str "Not Deleted: "))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_append_1__hS (deref l_stringBuffer) (jm_toString_1__hO (deref l_stringUtil) (deref l_input)))
+        (jm_append_1__hS (deref l_stringBuffer) (jm_toString_1__hO__xInput (deref l_stringUtil) (deref l_input)))
         if ((deref jexc) != 0:i64)
             return 0:i64
         (jm_append_1__hS (deref l_stringBuffer) (jr_str " == "))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_append_1__hS (deref l_stringBuffer) (jm_toString_1__hO (deref l_stringUtil) (deref l_mappedToInput)))
+        (jm_append_1__hS (deref l_stringBuffer) (jm_toString_1__hO__xInput (deref l_stringUtil) (deref l_mappedToInput)))
         if ((deref jexc) != 0:i64)
             return 0:i64
         (jm_putF_3__hSOS (InputMapping__uget_logUtil this) (jm_toString_0 (deref l_stringBuffer)) this (jr_str "InputMapping::remove"))
@@ -165,8 +165,8 @@ fn InputMapping__m_remove_2__pOO (this p_input p_mappedToInput)
             return 0:i64
         _;
     return 0:i64
-# jsig InputMapping__m_addMapping_1__pO i64 i64 -> i64
-fn InputMapping__m_addMapping_1__pO (this p_inputToGameKeyMapping)
+# jsig InputMapping__m_addMapping_1__pO__xInputToGameKeyMapping i64 i64 -> i64
+fn InputMapping__m_addMapping_1__pO__xInputToGameKeyMapping (this p_inputToGameKeyMapping)
     returning i64
     let this = (jI this)
     let p_inputToGameKeyMapping = (jI p_inputToGameKeyMapping)
@@ -175,47 +175,47 @@ fn InputMapping__m_addMapping_1__pO (this p_inputToGameKeyMapping)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InputMapping__m_add_2__pOO i64 i64 i64 -> i64
-fn InputMapping__m_add_2__pOO (this p_input p_mappedToInput)
+# jsig InputMapping__m_add_2__pOO__xInput_Input i64 i64 i64 -> i64
+fn InputMapping__m_add_2__pOO__xInput_Input (this p_input p_mappedToInput)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
     let p_mappedToInput = (jI p_mappedToInput)
     local l_input : i64 = p_input
     local l_mappedToInput : i64 = p_mappedToInput
-    local l_list : i64 = (jm_getMappedInput_1__hO this (deref l_input))
+    local l_list : i64 = (jm_getMappedInput_1__hO__xInput this (deref l_input))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    if (jt (jnot (jm_contains_1__hO (deref l_list) (deref l_mappedToInput))))
-        (jm_add_1__hO (deref l_list) (deref l_mappedToInput))
+    if (jt (jnot (jm_contains_1__hO__xInput (deref l_list) (deref l_mappedToInput))))
+        (jm_add_1__hO__xInput (deref l_list) (deref l_mappedToInput))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_add_1__hO (InputMapping__uget_mappedList this) (deref l_mappedToInput))
+        (jm_add_1__hO__xInput (InputMapping__uget_mappedList this) (deref l_mappedToInput))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     return 0:i64
-# jsig InputMapping__m_isMapped_1__pO i64 i64 -> i64
-fn InputMapping__m_isMapped_1__pO (this p_input)
+# jsig InputMapping__m_isMapped_1__pO__xInput i64 i64 -> i64
+fn InputMapping__m_isMapped_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
     local l_input : i64 = p_input
-    return (jm_contains_1__hO (InputMapping__uget_mappedList this) (deref l_input))
-# jsig InputMapping__m_getMappedInput_1__pO i64 i64 -> i64
-fn InputMapping__m_getMappedInput_1__pO (this p_id)
+    return (jm_contains_1__hO__xInput (InputMapping__uget_mappedList this) (deref l_input))
+# jsig InputMapping__m_getMappedInput_1__pO__xInput i64 i64 -> i64
+fn InputMapping__m_getMappedInput_1__pO__xInput (this p_id)
     returning i64
     let this = (jI this)
     let p_id = (jI p_id)
     local l_id : i64 = p_id
-    local l_mappingInputCanBeNullList : i64 = (jm_get_1__hO (InputMapping__uget_hashtable this) (deref l_id))
+    local l_mappingInputCanBeNullList : i64 = (jm_get_1__hO__xInput (InputMapping__uget_hashtable this) (deref l_id))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_mappingInputCanBeNullList) == 0:i64)))
         local l_list : i64 = (BasicArrayListD__new_0)
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_put_2__hOO (InputMapping__uget_hashtable this) (deref l_id) (deref l_list))
+        (jm_put_2__hOO__xInput_BasicArrayList (InputMapping__uget_hashtable this) (deref l_id) (deref l_list))
         if ((deref jexc) != 0:i64)
             return 0:i64
         return (deref l_list)

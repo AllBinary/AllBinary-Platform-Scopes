@@ -72,8 +72,8 @@ fn CanvasTrimUtil__s_getInstance_0 ()
     returning i64
     (CanvasTrimUtil__clinit)
     return (CanvasTrimUtil__sget_instance)
-# jsig CanvasTrimUtil__m_process_6__pOIIIIO i64 i64 i64 i64 i64 i64 i64 -> i64
-fn CanvasTrimUtil__m_process_6__pOIIIIO (this p_imageProcessorInput p_cutCanvasFromLeftReduction p_cutCanvasFromTopReduction p_cutCanvasFromRightReduction p_cutCanvasFromBottomReduction p_visitor)
+# jsig CanvasTrimUtil__m_process_6__pOIIIIO__xImageProcessorInput_int_int_int_int_ImageProcessedVisitor i64 i64 i64 i64 i64 i64 i64 -> i64
+fn CanvasTrimUtil__m_process_6__pOIIIIO__xImageProcessorInput_int_int_int_int_ImageProcessedVisitor (this p_imageProcessorInput p_cutCanvasFromLeftReduction p_cutCanvasFromTopReduction p_cutCanvasFromRightReduction p_cutCanvasFromBottomReduction p_visitor)
     returning i64
     let this = (jI this)
     let p_imageProcessorInput = (jI p_imageProcessorInput)

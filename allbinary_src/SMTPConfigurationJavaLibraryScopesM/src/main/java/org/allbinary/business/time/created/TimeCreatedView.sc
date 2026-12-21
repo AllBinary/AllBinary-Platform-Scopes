@@ -40,7 +40,7 @@ fn TimeCreatedView__init_1 (this p_timeCreated)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (TimeCreatedView__initFields this)
-    (jm_setTimeCreated_1__hO this (deref l_timeCreated))
+    (jm_setTimeCreated_1__hO__xTimeCreated this (deref l_timeCreated))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -64,7 +64,7 @@ fn TimeCreatedView__init_b_1 (this p_node)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (TimeCreatedView__initFields this)
-    (jm_setTimeCreated_1__hO this (TimeCreated__new_1 (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_node))))
+    (jm_setTimeCreated_1__hO__xTimeCreated this (TimeCreated__new_1 (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_node))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -78,20 +78,20 @@ fn TimeCreatedView__new_b_1 (p_node)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TimeCreatedView__m_toXmlNode_1__pO i64 i64 -> i64
-fn TimeCreatedView__m_toXmlNode_1__pO (this p_document)
+# jsig TimeCreatedView__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn TimeCreatedView__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
     local l_document : i64 = p_document
-    return (ModDomHelper__s_createTextNode_3__hOSS (deref l_document) (jgetf_TIMECREATED (EntryData__s_getInstance_0)) (jm_toString_0 (jm_getTimeCreated_0 this)))
+    return (ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String (deref l_document) (jgetf_TIMECREATED (EntryData__s_getInstance_0)) (jm_toString_0 (jm_getTimeCreated_0 this)))
 # jsig TimeCreatedView__m_getTimeCreated_0 i64 -> i64
 fn TimeCreatedView__m_getTimeCreated_0 (this)
     returning i64
     let this = (jI this)
     return (TimeCreatedView__uget_timeCreated this)
-# jsig TimeCreatedView__m_setTimeCreated_1__pO i64 i64 -> i64
-fn TimeCreatedView__m_setTimeCreated_1__pO (this p_timeCreated)
+# jsig TimeCreatedView__m_setTimeCreated_1__pO__xTimeCreated i64 i64 -> i64
+fn TimeCreatedView__m_setTimeCreated_1__pO__xTimeCreated (this p_timeCreated)
     returning i64
     let this = (jI this)
     let p_timeCreated = (jI p_timeCreated)

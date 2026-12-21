@@ -65,19 +65,19 @@ fn AlwaysActionScriptCondition__init_1 (this p_node)
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_index : i64 = 0:i64
-        local jfirst_N70228 : bool = true
+        local jfirst_N71526 : bool = true
         loop ()
-            if (not (deref jfirst_N70228))
+            if (not (deref jfirst_N71526))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N70228 = false
+            jfirst_N71526 = false
             if (not (jt (jb ((deref l_index) < (jm_getLength_0 (deref l_nodeList))))))
                 break;
             local l_childNode : i64 = (jm_item_1__hI (deref l_nodeList) (deref l_index))
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jb ((jm_compareTo_1__hS (jm_getNodeName_0 (deref l_childNode)) (AlwaysActionScriptConditionData__sget_IS_ON)) == 0:i64)))
-                local l_booleanString : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_childNode))
+                local l_booleanString : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_childNode))
                 if ((deref jexc) != 0:i64)
                     break;
                 (jm_setIsOn_1__hZ this (jm_booleanValue_0 (Boolean__new_1 (deref l_booleanString))))
@@ -176,27 +176,27 @@ fn AlwaysActionScriptCondition__m_toHashMap_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_hashMap)
-# jsig AlwaysActionScriptCondition__m_toXmlNode_1__pO i64 i64 -> i64
-fn AlwaysActionScriptCondition__m_toXmlNode_1__pO (this p_document)
+# jsig AlwaysActionScriptCondition__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn AlwaysActionScriptCondition__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
     local l_document : i64 = p_document
-    local l_node : i64 = (BasicProfileActionScriptCondition__m_toXmlNode_1__hO this (deref l_document))
+    local l_node : i64 = (BasicProfileActionScriptCondition__m_toXmlNode_1__hO__xDocument this (deref l_document))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNodeWithValueNodes_3__hOSO (deref l_document) (AlwaysActionScriptConditionData__sget_NAME) (jm_toHashMap_0 this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_node)
-# jsig AlwaysActionScriptCondition__m_shouldProcess_1__pO i64 i64 -> i64
-fn AlwaysActionScriptCondition__m_shouldProcess_1__pO (this p_frame)
+# jsig AlwaysActionScriptCondition__m_shouldProcess_1__pO__xLong i64 i64 -> i64
+fn AlwaysActionScriptCondition__m_shouldProcess_1__pO__xLong (this p_frame)
     returning i64
     let this = (jI this)
     let p_frame = (jI p_frame)
     local l_frame : i64 = p_frame
     if (jt (jm_isIsOn_0 this))
-        return (BasicProfileActionScriptCondition__m_shouldProcess_1__hO this (deref l_frame))
+        return (BasicProfileActionScriptCondition__m_shouldProcess_1__hO__xLong this (deref l_frame))
     return 0:i64
 # jsig AlwaysActionScriptCondition__m_log_0 i64 -> i64
 fn AlwaysActionScriptCondition__m_log_0 (this)

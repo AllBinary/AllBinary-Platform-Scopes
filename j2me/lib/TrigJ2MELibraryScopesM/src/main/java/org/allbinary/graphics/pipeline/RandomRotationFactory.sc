@@ -72,8 +72,8 @@ fn RandomRotationFactory__s_getInstance_0 ()
     returning i64
     (RandomRotationFactory__clinit)
     return (RandomRotationFactory__sget_instance)
-# jsig RandomRotationFactory__m_getInstanceList_2__pOI i64 i64 i64 -> i64
-fn RandomRotationFactory__m_getInstanceList_2__pOI (this p_vector p_howMuch)
+# jsig RandomRotationFactory__m_getInstanceList_2__pOI__xBasicArrayList_int i64 i64 i64 -> i64
+fn RandomRotationFactory__m_getInstanceList_2__pOI__xBasicArrayList_int (this p_vector p_howMuch)
     returning i64
     let this = (jI this)
     let p_vector = (jI p_vector)

@@ -80,13 +80,13 @@ fn EmailServerConfiguration__init_1 (this p_hashMap)
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    (jm_setAccountName_1__hO this (jm_get_1__hS (deref l_hashMap) (EmailServerConfigurationData__sget_ACCOUNT)))
+    (jm_setAccountName_1__hO__xString this (jm_get_1__hS (deref l_hashMap) (EmailServerConfigurationData__sget_ACCOUNT)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setPassword_1__hO this (jm_get_1__hS (deref l_hashMap) (EmailServerConfigurationData__sget_PASSWORD)))
+    (jm_setPassword_1__hO__xString this (jm_get_1__hS (deref l_hashMap) (EmailServerConfigurationData__sget_PASSWORD)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setSmtpServer_1__hO this (jm_get_1__hS (deref l_hashMap) (EmailServerConfigurationData__sget_SERVER)))
+    (jm_setSmtpServer_1__hO__xString this (jm_get_1__hS (deref l_hashMap) (EmailServerConfigurationData__sget_SERVER)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_log_0 this)

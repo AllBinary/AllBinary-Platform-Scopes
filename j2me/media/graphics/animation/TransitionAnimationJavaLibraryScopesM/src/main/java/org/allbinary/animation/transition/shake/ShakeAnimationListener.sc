@@ -61,8 +61,8 @@ fn ShakeAnimationListener__m_onLargeShakeEvent_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig ShakeAnimationListener__m_onShakeEvent_1__pO i64 i64 -> i64
-fn ShakeAnimationListener__m_onShakeEvent_1__pO (this p_shakeEvent)
+# jsig ShakeAnimationListener__m_onShakeEvent_1__pO__xShakeEvent i64 i64 -> i64
+fn ShakeAnimationListener__m_onShakeEvent_1__pO__xShakeEvent (this p_shakeEvent)
     returning i64
     let this = (jI this)
     let p_shakeEvent = (jI p_shakeEvent)

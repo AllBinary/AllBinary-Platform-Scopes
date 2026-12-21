@@ -208,8 +208,8 @@ fn Category__m_getPath_0 (this)
     returning i64
     let this = (jI this)
     return (jm_getPath_1__hO (Category__uget_categoryPropertiesInterface this) (Category__uget_categoryHierarchyInterface this))
-# jsig Category__m_addChildProperty_1__pO i64 i64 -> i64
-fn Category__m_addChildProperty_1__pO (this p_categoryPropertiesInterface)
+# jsig Category__m_addChildProperty_1__pO__xCategoryPropertiesInterface i64 i64 -> i64
+fn Category__m_addChildProperty_1__pO__xCategoryPropertiesInterface (this p_categoryPropertiesInterface)
     returning i64
     let this = (jI this)
     let p_categoryPropertiesInterface = (jI p_categoryPropertiesInterface)
@@ -217,14 +217,14 @@ fn Category__m_addChildProperty_1__pO (this p_categoryPropertiesInterface)
     (jm_add_1__hO (Category__uget_typeVector this) (Category__uget_PROPERTIES this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (jm_add_1__hO (Category__uget_childCategoryVector this) (deref l_categoryPropertiesInterface))
-# jsig Category__m_addChild_1__pO i64 i64 -> i64
-fn Category__m_addChild_1__pO (this p_categoryInterface)
+    return (jm_add_1__hO__xCategoryPropertiesInterface (Category__uget_childCategoryVector this) (deref l_categoryPropertiesInterface))
+# jsig Category__m_addChild_1__pO__xCategoryInterface i64 i64 -> i64
+fn Category__m_addChild_1__pO__xCategoryInterface (this p_categoryInterface)
     returning i64
     let this = (jI this)
     let p_categoryInterface = (jI p_categoryInterface)
     local l_categoryInterface : i64 = p_categoryInterface
-    (jm_removeDuplicateChild_1__hO this (deref l_categoryInterface))
+    (jm_removeDuplicateChild_1__hO__xCategoryInterface this (deref l_categoryInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_CATEGORY (LogConfigTypeFactory__s_getInstance_0))))
@@ -241,20 +241,20 @@ fn Category__m_addChild_1__pO (this p_categoryInterface)
     (jm_setRoot_1__hU (deref l_childCategoryHierarchyInterface) (jm_getRoot_0 (jm_getHierarchy_0 this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setHierarchy_1__hO (deref l_categoryInterface) (deref l_childCategoryHierarchyInterface))
+    (jm_setHierarchy_1__hO__xCategoryHierarchyInterface (deref l_categoryInterface) (deref l_childCategoryHierarchyInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_add_1__hO (Category__uget_typeVector this) (Category__uget_CATEGORY this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (jm_add_1__hO (Category__uget_childCategoryVector this) (deref l_categoryInterface))
+    return (jm_add_1__hO__xCategoryInterface (Category__uget_childCategoryVector this) (deref l_categoryInterface))
 # jsig Category__m_getChildNodes_0 i64 -> i64
 fn Category__m_getChildNodes_0 (this)
     returning i64
     let this = (jI this)
     return (Category__uget_childCategoryVector this)
-# jsig Category__m_removeChild_1__pO i64 i64 -> i64
-fn Category__m_removeChild_1__pO (this p_categoryInterface)
+# jsig Category__m_removeChild_1__pO__xCategoryInterface i64 i64 -> i64
+fn Category__m_removeChild_1__pO__xCategoryInterface (this p_categoryInterface)
     returning i64
     let this = (jI this)
     let p_categoryInterface = (jI p_categoryInterface)
@@ -267,12 +267,12 @@ fn Category__m_removeChild_1__pO (this p_categoryInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N73825 : bool = true
+    local jfirst_N75123 : bool = true
     loop ()
-        if (not (deref jfirst_N73825))
+        if (not (deref jfirst_N75123))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N73825 = false
+        jfirst_N75123 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         if (jt (jb ((Category__uget_CATEGORY this) == (jm_get_1__hI (Category__uget_typeVector this) (deref l_index)))))
@@ -281,7 +281,7 @@ fn Category__m_removeChild_1__pO (this p_categoryInterface)
                 break;
             local l_currentCategoryInterface : i64 = (deref l_anyType)
             if (jt (jb ((jm_compareTo_1__hS (jm_getValue_0 (jm_getProperties_0 (deref l_currentCategoryInterface))) (jm_getValue_0 (jm_getProperties_0 (deref l_categoryInterface)))) == 0:i64)))
-                (jm_add_1__hO (deref l_removalVector) (deref l_currentCategoryInterface))
+                (jm_add_1__hO__xCategoryInterface (deref l_removalVector) (deref l_currentCategoryInterface))
                 if ((deref jexc) != 0:i64)
                     break;
                 l_bool_return = 1:i64
@@ -290,12 +290,12 @@ fn Category__m_removeChild_1__pO (this p_categoryInterface)
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_removal_1__hO this (deref l_removalVector))
+    (jm_removal_1__hO__xBasicArrayList this (deref l_removalVector))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_bool_return)
-# jsig Category__m_removal_1__pO i64 i64 -> i64
-fn Category__m_removal_1__pO (this p_removalVector)
+# jsig Category__m_removal_1__pO__xBasicArrayList i64 i64 -> i64
+fn Category__m_removal_1__pO__xBasicArrayList (this p_removalVector)
     returning i64
     let this = (jI this)
     let p_removalVector = (jI p_removalVector)
@@ -304,18 +304,18 @@ fn Category__m_removal_1__pO (this p_removalVector)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N74329 : bool = true
+    local jfirst_N75627 : bool = true
     loop ()
-        if (not (deref jfirst_N74329))
+        if (not (deref jfirst_N75627))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N74329 = false
+        jfirst_N75627 = false
         if (not (jt (jb ((deref l_index) < (deref l_removalSize)))))
             break;
         local l_anyType : i64 = (jm_get_1__hI (deref l_removalVector) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        local l_objectIndex : i64 = (jm_indexOf_1__hO (Category__uget_childCategoryVector this) (deref l_anyType))
+        local l_objectIndex : i64 = (jm_indexOf_1__hO__xAny (Category__uget_childCategoryVector this) (deref l_anyType))
         if ((deref jexc) != 0:i64)
             break;
         (jm_removeAt_1 (Category__uget_typeVector this) (deref l_objectIndex))
@@ -328,8 +328,8 @@ fn Category__m_removal_1__pO (this p_removalVector)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig Category__m_removeDuplicateChild_1__pO i64 i64 -> i64
-fn Category__m_removeDuplicateChild_1__pO (this p_categoryInterface)
+# jsig Category__m_removeDuplicateChild_1__pO__xCategoryInterface i64 i64 -> i64
+fn Category__m_removeDuplicateChild_1__pO__xCategoryInterface (this p_categoryInterface)
     returning i64
     let this = (jI this)
     let p_categoryInterface = (jI p_categoryInterface)
@@ -342,12 +342,12 @@ fn Category__m_removeDuplicateChild_1__pO (this p_categoryInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N74749 : bool = true
+    local jfirst_N76047 : bool = true
     loop ()
-        if (not (deref jfirst_N74749))
+        if (not (deref jfirst_N76047))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N74749 = false
+        jfirst_N76047 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_anyType : i64 = (jm_get_1__hI (Category__uget_childCategoryVector this) (deref l_index))
@@ -356,7 +356,7 @@ fn Category__m_removeDuplicateChild_1__pO (this p_categoryInterface)
         if (jt (jb ((Category__uget_PROPERTIES this) == (jm_get_1__hI (Category__uget_typeVector this) (deref l_index)))))
             local l_categoryPropertiesInterface : i64 = (deref l_anyType)
             if (jt (jb ((jm_compareTo_1__hS (jm_getValue_0 (jm_getProperties_0 (deref l_categoryInterface))) (jm_getValue_0 (deref l_categoryPropertiesInterface))) == 0:i64)))
-                (jm_add_1__hO (deref l_removalVector) (deref l_categoryPropertiesInterface))
+                (jm_add_1__hO__xCategoryPropertiesInterface (deref l_removalVector) (deref l_categoryPropertiesInterface))
                 if ((deref jexc) != 0:i64)
                     break;
                 l_bool_return = 1:i64
@@ -369,7 +369,7 @@ fn Category__m_removeDuplicateChild_1__pO (this p_categoryInterface)
                 if ((deref jexc) != 0:i64)
                     break;
                 if (jt (jb ((jm_compareTo_1__hS (jm_getValue_0 (jm_getProperties_0 (deref l_categoryInterface))) (jm_getValue_0 (deref l_categoryPropertiesInterface))) == 0:i64)))
-                    (jm_add_1__hO (deref l_removalVector) (deref l_existingCategoryInterface))
+                    (jm_add_1__hO__xCategoryInterface (deref l_removalVector) (deref l_existingCategoryInterface))
                     if ((deref jexc) != 0:i64)
                         break;
                     l_bool_return = 1:i64
@@ -379,7 +379,7 @@ fn Category__m_removeDuplicateChild_1__pO (this p_categoryInterface)
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_removal_1__hO this (deref l_removalVector))
+    (jm_removal_1__hO__xBasicArrayList this (deref l_removalVector))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_bool_return)
@@ -401,8 +401,8 @@ fn Category__m_getProperties_0 (this)
     returning i64
     let this = (jI this)
     return (Category__uget_categoryPropertiesInterface this)
-# jsig Category__m_setProperties_1__pO i64 i64 -> i64
-fn Category__m_setProperties_1__pO (this p_categoryPropertiesInterface)
+# jsig Category__m_setProperties_1__pO__xCategoryPropertiesInterface i64 i64 -> i64
+fn Category__m_setProperties_1__pO__xCategoryPropertiesInterface (this p_categoryPropertiesInterface)
     returning i64
     let this = (jI this)
     let p_categoryPropertiesInterface = (jI p_categoryPropertiesInterface)
@@ -414,8 +414,8 @@ fn Category__m_getHierarchy_0 (this)
     returning i64
     let this = (jI this)
     return (Category__uget_categoryHierarchyInterface this)
-# jsig Category__m_setHierarchy_1__pO i64 i64 -> i64
-fn Category__m_setHierarchy_1__pO (this p_categoryHierarchyInterface)
+# jsig Category__m_setHierarchy_1__pO__xCategoryHierarchyInterface i64 i64 -> i64
+fn Category__m_setHierarchy_1__pO__xCategoryHierarchyInterface (this p_categoryHierarchyInterface)
     returning i64
     let this = (jI this)
     let p_categoryHierarchyInterface = (jI p_categoryHierarchyInterface)
@@ -432,12 +432,12 @@ fn Category__m_isValid_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N75971 : bool = true
+    local jfirst_N77269 : bool = true
     loop ()
-        if (not (deref jfirst_N75971))
+        if (not (deref jfirst_N77269))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N75971 = false
+        jfirst_N77269 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_anyType : i64 = (jm_get_1__hI (Category__uget_childCategoryVector this) (deref l_index))
@@ -464,8 +464,8 @@ fn Category__m_toValidationInfoDoc_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig Category__m_toValidationInfoNode_1__pO i64 i64 -> i64
-fn Category__m_toValidationInfoNode_1__pO (this p_document)
+# jsig Category__m_toValidationInfoNode_1__pO__xDocument i64 i64 -> i64
+fn Category__m_toValidationInfoNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)

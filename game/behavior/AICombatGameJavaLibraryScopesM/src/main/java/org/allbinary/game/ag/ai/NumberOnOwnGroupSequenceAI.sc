@@ -61,8 +61,8 @@ fn NumberOnOwnGroupSequenceAI__new_4 (p_numberOnSameTeam p_artificialIntelligenc
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig NumberOnOwnGroupSequenceAI__m_processAI_1__pO i64 i64 -> i64
-fn NumberOnOwnGroupSequenceAI__m_processAI_1__pO (this p_allBinaryLayerManager)
+# jsig NumberOnOwnGroupSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn NumberOnOwnGroupSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager (this p_allBinaryLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)
@@ -74,7 +74,7 @@ fn NumberOnOwnGroupSequenceAI__m_processAI_1__pO (this p_allBinaryLayerManager)
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((jr_alen (NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam this)) > (deref l_index))))
-        local l_size : i64 = (jm_getGroupSizeFromInterface_1__hO (GroupLayerManagerListener__s_getInstance_0) (deref l_layerInterface))
+        local l_size : i64 = (jm_getGroupSizeFromInterface_1__hO__xAllBinaryLayer (GroupLayerManagerListener__s_getInstance_0) (deref l_layerInterface))
         if ((deref jexc) != 0:i64)
             return 0:i64
         if (jt (jb ((jm_intValue_0 (jr_aget (NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam this) (deref l_index))) > (deref l_size))))
@@ -83,7 +83,7 @@ fn NumberOnOwnGroupSequenceAI__m_processAI_1__pO (this p_allBinaryLayerManager)
                 return 0:i64
             _;
         _;
-    (SequenceAI__m_processAI_1__hO this (deref l_allBinaryLayerManager))
+    (SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager this (deref l_allBinaryLayerManager))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

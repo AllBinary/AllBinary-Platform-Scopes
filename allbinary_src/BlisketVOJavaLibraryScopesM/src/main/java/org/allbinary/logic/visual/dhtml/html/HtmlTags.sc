@@ -58,13 +58,13 @@ fn HtmlTags__m_get_1__pI (this p_index)
     let p_index = (jI p_index)
     local l_index : i64 = p_index
     return (jm_get_1__hI (HtmlTags__uget_htmlTagVector this) (deref l_index))
-# jsig HtmlTags__m_add_1__pO i64 i64 -> i64
-fn HtmlTags__m_add_1__pO (this p_htmlTag)
+# jsig HtmlTags__m_add_1__pO__xHtmlTag i64 i64 -> i64
+fn HtmlTags__m_add_1__pO__xHtmlTag (this p_htmlTag)
     returning i64
     let this = (jI this)
     let p_htmlTag = (jI p_htmlTag)
     local l_htmlTag : i64 = p_htmlTag
-    (jm_add_1__hO (HtmlTags__uget_htmlTagVector this) (deref l_htmlTag))
+    (jm_add_1__hO__xHtmlTag (HtmlTags__uget_htmlTagVector this) (deref l_htmlTag))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

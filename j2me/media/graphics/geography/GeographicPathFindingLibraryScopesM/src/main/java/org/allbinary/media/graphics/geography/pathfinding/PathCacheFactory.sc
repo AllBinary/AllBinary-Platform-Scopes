@@ -78,25 +78,25 @@ fn PathCacheFactory__m_getSize_0 (this)
     returning i64
     let this = (jI this)
     return (jm_size_0 (PathCacheFactory__uget_hashtable this))
-# jsig PathCacheFactory__m_add_2__pOO i64 i64 i64 -> i64
-fn PathCacheFactory__m_add_2__pOO (this p_pathId p_list)
+# jsig PathCacheFactory__m_add_2__pOO__xInteger_BasicArrayList i64 i64 i64 -> i64
+fn PathCacheFactory__m_add_2__pOO__xInteger_BasicArrayList (this p_pathId p_list)
     returning i64
     let this = (jI this)
     let p_pathId = (jI p_pathId)
     let p_list = (jI p_list)
     local l_pathId : i64 = p_pathId
     local l_list : i64 = p_list
-    (jm_put_2__hOO (PathCacheFactory__uget_hashtable this) (deref l_pathId) (deref l_list))
+    (jm_put_2__hOO__xInteger_BasicArrayList (PathCacheFactory__uget_hashtable this) (deref l_pathId) (deref l_list))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PathCacheFactory__m_remove_1__pO i64 i64 -> i64
-fn PathCacheFactory__m_remove_1__pO (this p_pathId)
+# jsig PathCacheFactory__m_remove_1__pO__xInteger i64 i64 -> i64
+fn PathCacheFactory__m_remove_1__pO__xInteger (this p_pathId)
     returning i64
     let this = (jI this)
     let p_pathId = (jI p_pathId)
     local l_pathId : i64 = p_pathId
-    (jm_remove_1__hO (PathCacheFactory__uget_hashtable this) (deref l_pathId))
+    (jm_remove_1__hO__xInteger (PathCacheFactory__uget_hashtable this) (deref l_pathId))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -113,13 +113,13 @@ fn PathCacheFactory__m_removeAll_0 (this)
             return 0:i64
         _;
     return 0:i64
-# jsig PathCacheFactory__m_getOrCreate_1__pO i64 i64 -> i64
-fn PathCacheFactory__m_getOrCreate_1__pO (this p_pathIdInteger)
+# jsig PathCacheFactory__m_getOrCreate_1__pO__xInteger i64 i64 -> i64
+fn PathCacheFactory__m_getOrCreate_1__pO__xInteger (this p_pathIdInteger)
     returning i64
     let this = (jI this)
     let p_pathIdInteger = (jI p_pathIdInteger)
     local l_pathIdInteger : i64 = p_pathIdInteger
-    local l_listCanBeNull : i64 = (jm_get_1__hO (PathCacheFactory__uget_hashtable this) (deref l_pathIdInteger))
+    local l_listCanBeNull : i64 = (jm_get_1__hO__xInteger (PathCacheFactory__uget_hashtable this) (deref l_pathIdInteger))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_listCanBeNull) == 0:i64)))

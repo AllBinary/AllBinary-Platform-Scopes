@@ -96,25 +96,25 @@ fn BasicPlayer__m_close_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig BasicPlayer__m_addPlayerListener_1__pO i64 i64 -> i64
-fn BasicPlayer__m_addPlayerListener_1__pO (this p_playerListener)
+# jsig BasicPlayer__m_addPlayerListener_1__pO__xPlayerListener i64 i64 -> i64
+fn BasicPlayer__m_addPlayerListener_1__pO__xPlayerListener (this p_playerListener)
     returning i64
     let this = (jI this)
     let p_playerListener = (jI p_playerListener)
     local l_playerListener : i64 = p_playerListener
-    if (jt (jnot (jm_contains_1__hO (BasicPlayer__uget_listenersList this) (deref l_playerListener))))
-        (jm_add_1__hO (BasicPlayer__uget_listenersList this) (deref l_playerListener))
+    if (jt (jnot (jm_contains_1__hO__xPlayerListener (BasicPlayer__uget_listenersList this) (deref l_playerListener))))
+        (jm_add_1__hO__xPlayerListener (BasicPlayer__uget_listenersList this) (deref l_playerListener))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     return 0:i64
-# jsig BasicPlayer__m_removePlayerListener_1__pO i64 i64 -> i64
-fn BasicPlayer__m_removePlayerListener_1__pO (this p_playerListener)
+# jsig BasicPlayer__m_removePlayerListener_1__pO__xPlayerListener i64 i64 -> i64
+fn BasicPlayer__m_removePlayerListener_1__pO__xPlayerListener (this p_playerListener)
     returning i64
     let this = (jI this)
     let p_playerListener = (jI p_playerListener)
     local l_playerListener : i64 = p_playerListener
-    (jm_remove_1__hO (BasicPlayer__uget_listenersList this) (deref l_playerListener))
+    (jm_remove_1__hO__xPlayerListener (BasicPlayer__uget_listenersList this) (deref l_playerListener))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

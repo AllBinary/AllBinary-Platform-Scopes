@@ -73,8 +73,8 @@ fn PreGameSelectorPaintable__m_update_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PreGameSelectorPaintable__m_paint_1__pO i64 i64 -> i64
-fn PreGameSelectorPaintable__m_paint_1__pO (this p_graphics)
+# jsig PreGameSelectorPaintable__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn PreGameSelectorPaintable__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -82,10 +82,10 @@ fn PreGameSelectorPaintable__m_paint_1__pO (this p_graphics)
     (jm_setColor_1__hI (deref l_graphics) (jm_intValue_0 (jgetf_WHITE (BasicColorFactory__s_getInstance_0))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paint_3__hOSI (PreGameSelectorPaintable__uget_canvasDrawLineString this) (deref l_graphics) (PreGameSelectorPaintable__uget_title this) 0:i64)
+    (jm_paint_3__hOSI__xGraphics_String_int (PreGameSelectorPaintable__uget_canvasDrawLineString this) (deref l_graphics) (PreGameSelectorPaintable__uget_title this) 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paint_1__hO (jm_getPreGameSelectionForm_0 this) (deref l_graphics))
+    (jm_paint_1__hO__xGraphics (jm_getPreGameSelectionForm_0 this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

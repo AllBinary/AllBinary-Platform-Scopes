@@ -70,7 +70,7 @@ fn EndLevelTouchButtonsBuilder__m_getList_0 (this)
         (jm_addAllList_1__hU (deref l_list) (jm_getList_0 (UpgradeDowngradeTouchButtonsBuilder__new_0)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_addList_1__hO this (deref l_list))
+        (jm_addList_1__hO__xBasicArrayList this (deref l_list))
         if ((deref jexc) != 0:i64)
             break;
         return (deref l_list)

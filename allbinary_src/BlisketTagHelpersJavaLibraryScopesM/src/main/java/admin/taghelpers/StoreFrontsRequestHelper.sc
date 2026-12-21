@@ -93,7 +93,7 @@ fn StoreFrontsRequestHelper__m_update_0 (this)
         local l_hashMapData : i64 = (jm_toHashMap_0 (StoreFrontsRequestHelper__uget_modifyingStoreFrontInterface this))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_update_1__hO (jm_getStoreFrontsEntityInstance_0 (StoreFrontsEntityFactory__s_getInstance_0)) (deref l_hashMapData))
+        (jm_update_1__hO__xHashMap (jm_getStoreFrontsEntityInstance_0 (StoreFrontsEntityFactory__s_getInstance_0)) (deref l_hashMapData))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLTAGS (LogConfigTypeFactory__s_getInstance_0))))
@@ -249,7 +249,7 @@ fn StoreFrontsRequestHelper__m_insert_0 (this)
         local l_values : i64 = (jm_toVector_0 (StoreFrontsRequestHelper__uget_modifyingStoreFrontInterface this))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_insert_1__hO (jm_getStoreFrontsEntityInstance_0 (StoreFrontsEntityFactory__s_getInstance_0)) (deref l_values))
+        (jm_insert_1__hO__xBasicArrayList (jm_getStoreFrontsEntityInstance_0 (StoreFrontsEntityFactory__s_getInstance_0)) (deref l_values))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLTAGS (LogConfigTypeFactory__s_getInstance_0))))

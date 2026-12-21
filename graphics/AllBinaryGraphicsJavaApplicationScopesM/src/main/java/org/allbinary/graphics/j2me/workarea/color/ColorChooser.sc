@@ -58,7 +58,7 @@ fn ColorChooser__m_initComponents_0 (this)
     (ColorChooser__uset_jColorChooser1 this (JColorChooser__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (ColorChooser__u_setLayout_1__hO this (BorderLayout__new_0))
+    (ColorChooser__u_setLayout_1__hO__xBorderLayout this (BorderLayout__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (ColorChooser__u_add_2__hOU this (ColorChooser__uget_jColorChooser1 this) (BorderLayout__sget_CENTER))

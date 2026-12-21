@@ -63,8 +63,8 @@ fn GameAdStateFactory__m_getCurrentInstance_0 (this)
     returning i64
     let this = (jI this)
     return (GameAdStateFactory__uget_gameAdState this)
-# jsig GameAdStateFactory__m_getInstanceForApp_1__pO i64 i64 -> i64
-fn GameAdStateFactory__m_getInstanceForApp_1__pO (this p_softwareInformation)
+# jsig GameAdStateFactory__m_getInstanceForApp_1__pO__xSoftwareInformation i64 i64 -> i64
+fn GameAdStateFactory__m_getInstanceForApp_1__pO__xSoftwareInformation (this p_softwareInformation)
     returning i64
     let this = (jI this)
     let p_softwareInformation = (jI p_softwareInformation)

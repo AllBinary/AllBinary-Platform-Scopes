@@ -150,8 +150,8 @@ fn ThreadPool__m_runAPriorityTask_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ThreadPool__m_runTaskWithPriority_1__pO i64 i64 -> i64
-fn ThreadPool__m_runTaskWithPriority_1__pO (this p_task)
+# jsig ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable i64 i64 -> i64
+fn ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable (this p_task)
     returning i64
     let this = (jI this)
     let p_task = (jI p_task)
@@ -186,15 +186,15 @@ fn ThreadPool__m_runTaskWithPriority_1__pO (this p_task)
         if ((deref jexc) != 0:i64)
             return 0:i64
         if (jt (jb ((deref l_lowerPriorityRunnable) == (jgetf_NULL_PRIORITY_RUNNABLE (ThreadPool__uget_threadObjectUtil this)))))
-            (jm_add_1__hO (ThreadPool__uget_taskQueue this) (deref l_task))
+            (jm_add_1__hO__xPriorityRunnable (ThreadPool__uget_taskQueue this) (deref l_task))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
         else
-            local l_index : i64 = (jm_indexOf_1__hO (ThreadPool__uget_taskQueue this) (deref l_lowerPriorityRunnable))
+            local l_index : i64 = (jm_indexOf_1__hO__xPriorityRunnable (ThreadPool__uget_taskQueue this) (deref l_lowerPriorityRunnable))
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            (jm_addAt_2__hIO (ThreadPool__uget_taskQueue this) (deref l_index) (deref l_task))
+            (jm_addAt_2__hIO__xint_PriorityRunnable (ThreadPool__uget_taskQueue this) (deref l_index) (deref l_task))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -203,8 +203,8 @@ fn ThreadPool__m_runTaskWithPriority_1__pO (this p_task)
             return 0:i64
         _;
     return 0:i64
-# jsig ThreadPool__m_runTask_1__pO i64 i64 -> i64
-fn ThreadPool__m_runTask_1__pO (this p_task)
+# jsig ThreadPool__m_runTask_1__pO__xRunnable i64 i64 -> i64
+fn ThreadPool__m_runTask_1__pO__xRunnable (this p_task)
     returning i64
     let this = (jI this)
     let p_task = (jI p_task)
@@ -215,7 +215,7 @@ fn ThreadPool__m_runTask_1__pO (this p_task)
             return 0:i64
         _;
     if (jt (jb ((deref l_task) != 0:i64)))
-        (jm_add_1__hO (ThreadPool__uget_taskQueue this) (deref l_task))
+        (jm_add_1__hO__xRunnable (ThreadPool__uget_taskQueue this) (deref l_task))
         if ((deref jexc) != 0:i64)
             return 0:i64
         (jm_notify_0 this)
@@ -303,15 +303,15 @@ fn ThreadPool__m_threadStopped_0 (this)
             return 0:i64
         _;
     return 0:i64
-# jsig ThreadPool__m_startTask_1__pO i64 i64 -> i64
-fn ThreadPool__m_startTask_1__pO (this p_task)
+# jsig ThreadPool__m_startTask_1__pO__xRunnable i64 i64 -> i64
+fn ThreadPool__m_startTask_1__pO__xRunnable (this p_task)
     returning i64
     let this = (jI this)
     let p_task = (jI p_task)
     local l_task : i64 = p_task
     return 0:i64
-# jsig ThreadPool__m_completedTask_1__pO i64 i64 -> i64
-fn ThreadPool__m_completedTask_1__pO (this p_task)
+# jsig ThreadPool__m_completedTask_1__pO__xRunnable i64 i64 -> i64
+fn ThreadPool__m_completedTask_1__pO__xRunnable (this p_task)
     returning i64
     let this = (jI this)
     let p_task = (jI p_task)

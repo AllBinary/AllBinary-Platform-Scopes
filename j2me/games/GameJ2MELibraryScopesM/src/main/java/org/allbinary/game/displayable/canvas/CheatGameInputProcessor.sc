@@ -87,18 +87,18 @@ fn CheatGameInputProcessor__m_update_0 (this)
         if ((deref jexc) != 0:i64)
             break;
         local l_index : i64 = 0:i64
-        local jfirst_N83136 : bool = true
+        local jfirst_N83214 : bool = true
         loop ()
-            if (not (deref jfirst_N83136))
+            if (not (deref jfirst_N83214))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N83136 = false
+            jfirst_N83214 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             local l_anyType : i64 = (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index))
             if ((deref jexc) != 0:i64)
                 break;
-            local l_key : i64 = (GameKeyEventUtil__s_getKey_1__hO (deref l_anyType))
+            local l_key : i64 = (GameKeyEventUtil__s_getKey_1__hO__xAny (deref l_anyType))
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jb ((deref l_key) == (jm_getId_0 (jgetf_LEVEL_DOWN (CheatGameInputProcessor__uget_gameKeyFactory this))))))

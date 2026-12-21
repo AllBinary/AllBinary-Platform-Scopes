@@ -76,8 +76,8 @@ fn GeographicMapCellPositionArea__new_1 (p_layerInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig GeographicMapCellPositionArea__m_update_1__pO i64 i64 -> i64
-fn GeographicMapCellPositionArea__m_update_1__pO (this p_geographicMapInterface)
+# jsig GeographicMapCellPositionArea__m_update_1__pO__xBasicGeographicMap i64 i64 -> i64
+fn GeographicMapCellPositionArea__m_update_1__pO__xBasicGeographicMap (this p_geographicMapInterface)
     returning i64
     let this = (jI this)
     let p_geographicMapInterface = (jI p_geographicMapInterface)

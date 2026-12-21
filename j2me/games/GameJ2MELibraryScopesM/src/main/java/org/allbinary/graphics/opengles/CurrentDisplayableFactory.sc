@@ -124,36 +124,36 @@ fn CurrentDisplayableFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CurrentDisplayableFactory__m_setMyCanvas_1__pO i64 i64 -> i64
-fn CurrentDisplayableFactory__m_setMyCanvas_1__pO (this p_displayable)
+# jsig CurrentDisplayableFactory__m_setMyCanvas_1__pO__xMyCanvas i64 i64 -> i64
+fn CurrentDisplayableFactory__m_setMyCanvas_1__pO__xMyCanvas (this p_displayable)
     returning i64
     let this = (jI this)
     let p_displayable = (jI p_displayable)
     local l_displayable : i64 = p_displayable
     if (jt (jb (jisa (jclass (CurrentDisplayableFactory__uget_displayable this)) (deref jcid_MyCanvas))))
-        if (jt (jm_hasChild_1__hO (deref l_displayable) (CurrentDisplayableFactory__uget_displayable this)))
-            (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "Child Displayable is already set for: ")) (jm_toString_1__hO (CurrentDisplayableFactory__uget_stringUtil this) (deref l_displayable)))) this (CurrentDisplayableFactory__uget_SET_DISPLAYABLE this))
+        if (jt (jm_hasChild_1__hO__xMyCanvas (deref l_displayable) (CurrentDisplayableFactory__uget_displayable this)))
+            (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "Child Displayable is already set for: ")) (jm_toString_1__hO__xMyCanvas (CurrentDisplayableFactory__uget_stringUtil this) (deref l_displayable)))) this (CurrentDisplayableFactory__uget_SET_DISPLAYABLE this))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             return 0:i64
         _;
-    (jm_setDisplayable_1__hO this (deref l_displayable))
+    (jm_setDisplayable_1__hO__xMyCanvas this (deref l_displayable))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CurrentDisplayableFactory__m_setDisplayable_1__pO i64 i64 -> i64
-fn CurrentDisplayableFactory__m_setDisplayable_1__pO (this p_displayable)
+# jsig CurrentDisplayableFactory__m_setDisplayable_1__pO__xDisplayable i64 i64 -> i64
+fn CurrentDisplayableFactory__m_setDisplayable_1__pO__xDisplayable (this p_displayable)
     returning i64
     let this = (jI this)
     let p_displayable = (jI p_displayable)
     local l_displayable : i64 = p_displayable
     (CurrentDisplayableFactory__uset_displayable this (deref l_displayable))
-    (jm_setOpenGlReadydisplayable_1__hO this (deref l_displayable))
+    (jm_setOpenGlReadydisplayable_1__hO__xDisplayable this (deref l_displayable))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO i64 i64 -> i64
-fn CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO (this p_openGlReadydisplayable)
+# jsig CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO__xDisplayable i64 i64 -> i64
+fn CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO__xDisplayable (this p_openGlReadydisplayable)
     returning i64
     let this = (jI this)
     let p_openGlReadydisplayable = (jI p_openGlReadydisplayable)
@@ -168,13 +168,13 @@ fn CurrentDisplayableFactory__m_getOpenGlReadydisplayable_0 (this)
     returning i64
     let this = (jI this)
     return (CurrentDisplayableFactory__uget_openGlReadydisplayable this)
-# jsig CurrentDisplayableFactory__m_setRunnable_1__pO i64 i64 -> i64
-fn CurrentDisplayableFactory__m_setRunnable_1__pO (this p_runnable)
+# jsig CurrentDisplayableFactory__m_setRunnable_1__pO__xGameRunnable i64 i64 -> i64
+fn CurrentDisplayableFactory__m_setRunnable_1__pO__xGameRunnable (this p_runnable)
     returning i64
     let this = (jI this)
     let p_runnable = (jI p_runnable)
     local l_runnable : i64 = p_runnable
-    (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (CurrentDisplayableFactory__uget_RUNNABLE this)) (jm_toString_1__hO (CurrentDisplayableFactory__uget_stringUtil this) (deref l_runnable)))) this (CurrentDisplayableFactory__uget_SET_RUNNABLE this))
+    (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (CurrentDisplayableFactory__uget_RUNNABLE this)) (jm_toString_1__hO__xGameRunnable (CurrentDisplayableFactory__uget_stringUtil this) (deref l_runnable)))) this (CurrentDisplayableFactory__uget_SET_RUNNABLE this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (CurrentDisplayableFactory__uset_runnable this (deref l_runnable))
@@ -184,7 +184,7 @@ fn CurrentDisplayableFactory__m_setRunnable_1__pO (this p_runnable)
             return 0:i64
         _;
     else
-        (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (CurrentDisplayableFactory__uget_RUNNABLE_WAS_ALREADY_IN_USE this)) (jm_toString_1__hO (CurrentDisplayableFactory__uget_stringUtil this) (deref l_runnable)))) this (CurrentDisplayableFactory__uget_SET_RUNNABLE this))
+        (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (CurrentDisplayableFactory__uget_RUNNABLE_WAS_ALREADY_IN_USE this)) (jm_toString_1__hO__xGameRunnable (CurrentDisplayableFactory__uget_stringUtil this) (deref l_runnable)))) this (CurrentDisplayableFactory__uget_SET_RUNNABLE this))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -263,13 +263,13 @@ fn CurrentDisplayableFactory__m_getUsedRunnable_0 (this)
     returning i64
     let this = (jI this)
     return (CurrentDisplayableFactory__uget_usedRunnable this)
-# jsig CurrentDisplayableFactory__m_setUsedRunnable_1__pO i64 i64 -> i64
-fn CurrentDisplayableFactory__m_setUsedRunnable_1__pO (this p_usedRunnable)
+# jsig CurrentDisplayableFactory__m_setUsedRunnable_1__pO__xGameRunnable i64 i64 -> i64
+fn CurrentDisplayableFactory__m_setUsedRunnable_1__pO__xGameRunnable (this p_usedRunnable)
     returning i64
     let this = (jI this)
     let p_usedRunnable = (jI p_usedRunnable)
     local l_usedRunnable : i64 = p_usedRunnable
-    (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (CurrentDisplayableFactory__uget_RUNNABLE this)) (jm_toString_1__hO (CurrentDisplayableFactory__uget_stringUtil this) (CurrentDisplayableFactory__uget_runnable this))) (jgetf_COLON_SEP (CommonSeps__s_getInstance_0))) (jm_toString_1__hO (CurrentDisplayableFactory__uget_stringUtil this) (deref l_usedRunnable)))) this (CurrentDisplayableFactory__uget_SET_USED_RUNNABLE this))
+    (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (CurrentDisplayableFactory__uget_RUNNABLE this)) (jm_toString_1__hO (CurrentDisplayableFactory__uget_stringUtil this) (CurrentDisplayableFactory__uget_runnable this))) (jgetf_COLON_SEP (CommonSeps__s_getInstance_0))) (jm_toString_1__hO__xGameRunnable (CurrentDisplayableFactory__uget_stringUtil this) (deref l_usedRunnable)))) this (CurrentDisplayableFactory__uget_SET_USED_RUNNABLE this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (CurrentDisplayableFactory__uset_usedRunnable this (deref l_usedRunnable))

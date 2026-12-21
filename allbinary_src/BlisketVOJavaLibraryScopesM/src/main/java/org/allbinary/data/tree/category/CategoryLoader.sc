@@ -59,8 +59,8 @@ fn CategoryLoader__new_1 (p_categoryFactoryInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CategoryLoader__m_getDoc_1__pO i64 i64 -> i64
-fn CategoryLoader__m_getDoc_1__pO (this p_categoryInterface)
+# jsig CategoryLoader__m_getDoc_1__pO__xCategoryInterface i64 i64 -> i64
+fn CategoryLoader__m_getDoc_1__pO__xCategoryInterface (this p_categoryInterface)
     returning i64
     let this = (jI this)
     let p_categoryInterface = (jI p_categoryInterface)
@@ -80,7 +80,7 @@ fn CategoryLoader__m_getDoc_1__pO (this p_categoryInterface)
                         if ((deref jexc) != 0:i64)
                             break;
                         _;
-                    (jm_save_1__hO this (deref l_categoryInterface))
+                    (jm_save_1__hO__xCategoryInterface this (deref l_categoryInterface))
                     if ((deref jexc) != 0:i64)
                         break;
                     _;
@@ -91,7 +91,7 @@ fn CategoryLoader__m_getDoc_1__pO (this p_categoryInterface)
             local l_cryptFileReader : i64 = (CryptFileReader__new_2 (jgetf_UNCRYPTED_EXTENSION (CategoryData__s_getInstance_0)) (jgetf_ENCRYPTED_EXTENSION (CategoryData__s_getInstance_0)))
             if ((deref jexc) != 0:i64)
                 break;
-            local l_document : i64 = (DomDocumentHelper__s_create_1__hU (jm_get_1__hO (deref l_cryptFileReader) (deref l_fileAbPath)))
+            local l_document : i64 = (DomDocumentHelper__s_create_1__hU (jm_get_1__hO__xAbPath (deref l_cryptFileReader) (deref l_fileAbPath)))
             if ((deref jexc) != 0:i64)
                 break;
             return (deref l_document)
@@ -127,14 +127,14 @@ fn CategoryLoader__m_getDoc_1__pO (this p_categoryInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CategoryLoader__m_get_1__pO i64 i64 -> i64
-fn CategoryLoader__m_get_1__pO (this p_categoryInterface)
+# jsig CategoryLoader__m_get_1__pO__xCategoryInterface i64 i64 -> i64
+fn CategoryLoader__m_get_1__pO__xCategoryInterface (this p_categoryInterface)
     returning i64
     let this = (jI this)
     let p_categoryInterface = (jI p_categoryInterface)
     local l_categoryInterface : i64 = p_categoryInterface
     loop ()
-        local l_document : i64 = (jm_getDoc_1__hO this (deref l_categoryInterface))
+        local l_document : i64 = (jm_getDoc_1__hO__xCategoryInterface this (deref l_categoryInterface))
         if ((deref jexc) != 0:i64)
             break;
         local l_categoryNode : i64 = (DomSearchHelper__s_getNode_2__hSU (jgetf_NAME (CategoryData__s_getInstance_0)) (jm_getChildNodes_0 (deref l_document)))
@@ -153,8 +153,8 @@ fn CategoryLoader__m_get_1__pO (this p_categoryInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CategoryLoader__m_get_1__pO i64 i64 -> i64
-fn CategoryLoader__m_get_1__pO (this p_document)
+# jsig CategoryLoader__m_get_1__pO__xDocument i64 i64 -> i64
+fn CategoryLoader__m_get_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -163,7 +163,7 @@ fn CategoryLoader__m_get_1__pO (this p_document)
         local l_categoryNode : i64 = (DomSearchHelper__s_getNode_2__hSU (jgetf_NAME (CategoryData__s_getInstance_0)) (jm_getChildNodes_0 (deref l_document)))
         if ((deref jexc) != 0:i64)
             break;
-        local l_loadedCategoryInterface : i64 = (jm_getRootInstanceFromNode_1__hO (CategoryLoader__uget_categoryFactoryInterface this) (deref l_categoryNode))
+        local l_loadedCategoryInterface : i64 = (jm_getRootInstanceFromNode_1__hO__xNode (CategoryLoader__uget_categoryFactoryInterface this) (deref l_categoryNode))
         if ((deref jexc) != 0:i64)
             break;
         return (jm_addProperties_2__hOU this (deref l_loadedCategoryInterface) (jm_getChildNodes_0 (deref l_categoryNode)))
@@ -179,17 +179,17 @@ fn CategoryLoader__m_get_1__pO (this p_document)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CategoryLoader__m_getAll_1__pO i64 i64 -> i64
-fn CategoryLoader__m_getAll_1__pO (this p_categoryInterface)
+# jsig CategoryLoader__m_getAll_1__pO__xCategoryInterface i64 i64 -> i64
+fn CategoryLoader__m_getAll_1__pO__xCategoryInterface (this p_categoryInterface)
     returning i64
     let this = (jI this)
     let p_categoryInterface = (jI p_categoryInterface)
     local l_categoryInterface : i64 = p_categoryInterface
     loop ()
-        local l_document : i64 = (jm_getDoc_1__hO this (deref l_categoryInterface))
+        local l_document : i64 = (jm_getDoc_1__hO__xCategoryInterface this (deref l_categoryInterface))
         if ((deref jexc) != 0:i64)
             break;
-        return (jm_getAll_1__hO this (deref l_document))
+        return (jm_getAll_1__hO__xDocument this (deref l_document))
     if (((deref jexc) != 0:i64) and (jr_catch (deref jcid_Exception)))
         local l_e : i64 = (deref jexc)
         jexc = 0:i64
@@ -202,8 +202,8 @@ fn CategoryLoader__m_getAll_1__pO (this p_categoryInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CategoryLoader__m_getAll_1__pO i64 i64 -> i64
-fn CategoryLoader__m_getAll_1__pO (this p_document)
+# jsig CategoryLoader__m_getAll_1__pO__xDocument i64 i64 -> i64
+fn CategoryLoader__m_getAll_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -212,7 +212,7 @@ fn CategoryLoader__m_getAll_1__pO (this p_document)
         local l_categoryNode : i64 = (DomSearchHelper__s_getNode_2__hSU (jgetf_NAME (CategoryData__s_getInstance_0)) (jm_getChildNodes_0 (deref l_document)))
         if ((deref jexc) != 0:i64)
             break;
-        local l_loadedCategoryInterface : i64 = (jm_getRootInstanceFromNode_1__hO (CategoryLoader__uget_categoryFactoryInterface this) (deref l_categoryNode))
+        local l_loadedCategoryInterface : i64 = (jm_getRootInstanceFromNode_1__hO__xNode (CategoryLoader__uget_categoryFactoryInterface this) (deref l_categoryNode))
         if ((deref jexc) != 0:i64)
             break;
         return (jm_addProperties_2__hOU this (deref l_loadedCategoryInterface) (jm_getChildNodes_0 (deref l_categoryNode)))
@@ -228,8 +228,8 @@ fn CategoryLoader__m_getAll_1__pO (this p_document)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CategoryLoader__m_getAll_2__pOO i64 i64 i64 -> i64
-fn CategoryLoader__m_getAll_2__pOO (this p_parentCategoryInterface p_categoryNodeList)
+# jsig CategoryLoader__m_getAll_2__pOO__xCategoryInterface_NodeList i64 i64 i64 -> i64
+fn CategoryLoader__m_getAll_2__pOO__xCategoryInterface_NodeList (this p_parentCategoryInterface p_categoryNodeList)
     returning i64
     let this = (jI this)
     let p_parentCategoryInterface = (jI p_parentCategoryInterface)
@@ -239,12 +239,12 @@ fn CategoryLoader__m_getAll_2__pOO (this p_parentCategoryInterface p_categoryNod
     loop ()
         if (jt (jb ((deref l_categoryNodeList) != 0:i64)))
             local l_index : i64 = 0:i64
-            local jfirst_N74337 : bool = true
+            local jfirst_N75635 : bool = true
             loop ()
-                if (not (deref jfirst_N74337))
+                if (not (deref jfirst_N75635))
                     l_index = (ji ((deref l_index) + 1:i64))
                     _;
-                jfirst_N74337 = false
+                jfirst_N75635 = false
                 if (not (jt (jb ((deref l_index) < (jm_getLength_0 (deref l_categoryNodeList))))))
                     break;
                 local l_categoryNode : i64 = (jm_item_1__hI (deref l_categoryNodeList) (deref l_index))
@@ -254,7 +254,7 @@ fn CategoryLoader__m_getAll_2__pOO (this p_parentCategoryInterface p_categoryNod
                     local l_categoryInterface : i64 = (jm_getInstance_3__hUOO (CategoryLoader__uget_categoryFactoryInterface this) (jm_getRoot_0 (jm_getHierarchy_0 (deref l_parentCategoryInterface))) (deref l_parentCategoryInterface) (deref l_categoryNode))
                     if ((deref jexc) != 0:i64)
                         break;
-                    (jm_addChild_1__hO (deref l_parentCategoryInterface) (deref l_categoryInterface))
+                    (jm_addChild_1__hO__xCategoryInterface (deref l_parentCategoryInterface) (deref l_categoryInterface))
                     if ((deref jexc) != 0:i64)
                         break;
                     _;
@@ -275,8 +275,8 @@ fn CategoryLoader__m_getAll_2__pOO (this p_parentCategoryInterface p_categoryNod
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CategoryLoader__m_addProperties_2__pOO i64 i64 i64 -> i64
-fn CategoryLoader__m_addProperties_2__pOO (this p_loadedCategoryInterface p_categoryNodeList)
+# jsig CategoryLoader__m_addProperties_2__pOO__xCategoryInterface_NodeList i64 i64 i64 -> i64
+fn CategoryLoader__m_addProperties_2__pOO__xCategoryInterface_NodeList (this p_loadedCategoryInterface p_categoryNodeList)
     returning i64
     let this = (jI this)
     let p_loadedCategoryInterface = (jI p_loadedCategoryInterface)
@@ -286,12 +286,12 @@ fn CategoryLoader__m_addProperties_2__pOO (this p_loadedCategoryInterface p_cate
     loop ()
         if (jt (jb ((deref l_categoryNodeList) != 0:i64)))
             local l_index : i64 = 0:i64
-            local jfirst_N74993 : bool = true
+            local jfirst_N76291 : bool = true
             loop ()
-                if (not (deref jfirst_N74993))
+                if (not (deref jfirst_N76291))
                     l_index = (ji ((deref l_index) + 1:i64))
                     _;
-                jfirst_N74993 = false
+                jfirst_N76291 = false
                 if (not (jt (jb ((deref l_index) < (jm_getLength_0 (deref l_categoryNodeList))))))
                     break;
                 local l_categoryNode : i64 = (jm_item_1__hI (deref l_categoryNodeList) (deref l_index))
@@ -301,7 +301,7 @@ fn CategoryLoader__m_addProperties_2__pOO (this p_loadedCategoryInterface p_cate
                     local l_categoryPropertiesInterface : i64 = (CategoryProperties__new_1 (deref l_categoryNode))
                     if ((deref jexc) != 0:i64)
                         break;
-                    (jm_addChildProperty_1__hO (deref l_loadedCategoryInterface) (deref l_categoryPropertiesInterface))
+                    (jm_addChildProperty_1__hO__xCategoryPropertiesInterface (deref l_loadedCategoryInterface) (deref l_categoryPropertiesInterface))
                     if ((deref jexc) != 0:i64)
                         break;
                     _;

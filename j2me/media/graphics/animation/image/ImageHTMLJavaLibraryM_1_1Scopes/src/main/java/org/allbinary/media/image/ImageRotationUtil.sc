@@ -66,8 +66,8 @@ fn ImageRotationUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageRotationUtil__m_rotateImage_3__pOOI i64 i64 i64 i64 -> i64
-fn ImageRotationUtil__m_rotateImage_3__pOOI (this p_originalImage p_image p_totalAngle)
+# jsig ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int i64 i64 i64 i64 -> i64
+fn ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int (this p_originalImage p_image p_totalAngle)
     returning i64
     let this = (jI this)
     let p_originalImage = (jI p_originalImage)
@@ -81,23 +81,23 @@ fn ImageRotationUtil__m_rotateImage_3__pOOI (this p_originalImage p_image p_tota
         local l_canvasImage : i64 = (jm_getImage_0 (deref l_htmlImage))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        local l_canvasSurface : i64 = (jm_getCanvasSurface_1__hO (deref l_htmlImage) (deref l_canvasImage))
+        local l_canvasSurface : i64 = (jm_getCanvasSurface_1__hO__xCanvasImage (deref l_htmlImage) (deref l_canvasImage))
         if ((deref jexc) != 0:i64)
             return 0:i64
         (jm_translate_2__hII (deref l_canvasSurface) (jidiv (jm_getWidth_0 (deref l_originalImage)) 2:i64) (jidiv (jm_getHeight_0 (deref l_originalImage)) 2:i64))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        local l_image2 : i64 = (jm_rotateImageCanvasSurface_4__hOOOI this (deref l_originalImage) (deref l_image) (deref l_canvasSurface) (deref l_totalAngle))
+        local l_image2 : i64 = (jm_rotateImageCanvasSurface_4__hOOOI__xImage_Image_CanvasSurface_int this (deref l_originalImage) (deref l_image) (deref l_canvasSurface) (deref l_totalAngle))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_drawImage_3__hOOO this (deref l_originalImage) (deref l_image) (deref l_canvasSurface))
+        (jm_drawImage_3__hOOO__xImage_Image_CanvasSurface this (deref l_originalImage) (deref l_image) (deref l_canvasSurface))
         if ((deref jexc) != 0:i64)
             return 0:i64
         return (deref l_image2)
     else
         return 0:i64
-# jsig ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI i64 i64 i64 i64 i64 -> i64
-fn ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI (this p_originalImage p_image p_canvasSurface p_totalAngle)
+# jsig ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI__xImage_Image_CanvasSurface_int i64 i64 i64 i64 i64 -> i64
+fn ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI__xImage_Image_CanvasSurface_int (this p_originalImage p_image p_canvasSurface p_totalAngle)
     returning i64
     let this = (jI this)
     let p_originalImage = (jI p_originalImage)
@@ -118,11 +118,11 @@ fn ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI (this p_originalI
         (jm_translate_2__hII (deref l_canvasSurface) (jidiv (jm_getWidth_0 (deref l_originalImage)) 2:i64) (jidiv (jm_getHeight_0 (deref l_originalImage)) 2:i64))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        return (jm_rotateImageCanvasSurface_4__hOOOI this (deref l_originalImage) (deref l_image) (deref l_canvasSurface) (deref l_totalAngle))
+        return (jm_rotateImageCanvasSurface_4__hOOOI__xImage_Image_CanvasSurface_int this (deref l_originalImage) (deref l_image) (deref l_canvasSurface) (deref l_totalAngle))
     else
         return 0:i64
-# jsig ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI i64 i64 i64 i64 i64 -> i64
-fn ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI (this p_originalImage p_image p_canvasSurface p_totalAngle)
+# jsig ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI__xImage_Image_CanvasSurface_int i64 i64 i64 i64 i64 -> i64
+fn ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI__xImage_Image_CanvasSurface_int (this p_originalImage p_image p_canvasSurface p_totalAngle)
     returning i64
     let this = (jI this)
     let p_originalImage = (jI p_originalImage)
@@ -140,8 +140,8 @@ fn ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI (this p_originalImage 
         return (deref l_image)
     else
         return 0:i64
-# jsig ImageRotationUtil__m_drawImage_3__pOOO i64 i64 i64 i64 -> i64
-fn ImageRotationUtil__m_drawImage_3__pOOO (this p_originalImage p_image p_canvasSurface)
+# jsig ImageRotationUtil__m_drawImage_3__pOOO__xImage_Image_CanvasSurface i64 i64 i64 i64 -> i64
+fn ImageRotationUtil__m_drawImage_3__pOOO__xImage_Image_CanvasSurface (this p_originalImage p_image p_canvasSurface)
     returning i64
     let this = (jI this)
     let p_originalImage = (jI p_originalImage)
@@ -163,12 +163,12 @@ fn ImageRotationUtil__m_drawImage_3__pOOO (this p_originalImage p_image p_canvas
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    (jm_drawImage_3__hOII (deref l_canvasSurface) (deref l_originalPlayNImage) (jidiv (ji (0:i64 - (jm_getWidth_0 (deref l_originalImage)))) 2:i64) (jidiv (ji (0:i64 - (jm_getHeight_0 (deref l_originalImage)))) 2:i64))
+    (jm_drawImage_3__hOII__xImage_int_int (deref l_canvasSurface) (deref l_originalPlayNImage) (jidiv (ji (0:i64 - (jm_getWidth_0 (deref l_originalImage)))) 2:i64) (jidiv (ji (0:i64 - (jm_getHeight_0 (deref l_originalImage)))) 2:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImageRotationUtil__m_createRotatedImage_2__pOI i64 i64 i64 -> i64
-fn ImageRotationUtil__m_createRotatedImage_2__pOI (this p_originalImage p_rotationInDegrees)
+# jsig ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int i64 i64 i64 -> i64
+fn ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int (this p_originalImage p_rotationInDegrees)
     returning i64
     let this = (jI this)
     let p_originalImage = (jI p_originalImage)
@@ -178,7 +178,7 @@ fn ImageRotationUtil__m_createRotatedImage_2__pOI (this p_originalImage p_rotati
     local l_image : i64 = (jm_createImageWH_2__hII (ImageCreationUtil__s_getInstance_0) (jm_getWidth_0 (deref l_originalImage)) (jm_getHeight_0 (deref l_originalImage)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_rotatedImage : i64 = (jm_rotateImage_3__hOOI this (deref l_originalImage) (deref l_image) (deref l_rotationInDegrees))
+    local l_rotatedImage : i64 = (jm_rotateImage_3__hOOI__xImage_Image_int this (deref l_originalImage) (deref l_image) (deref l_rotationInDegrees))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_rotatedImage) == 0:i64)))

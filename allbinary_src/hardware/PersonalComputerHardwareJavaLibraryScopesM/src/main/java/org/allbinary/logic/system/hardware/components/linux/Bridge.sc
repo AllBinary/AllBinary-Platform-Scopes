@@ -52,8 +52,8 @@ fn Bridge__new_1 (p_data)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig Bridge__m_compareTo_1__pO i64 i64 -> i64
-fn Bridge__m_compareTo_1__pO (this p_componentInterface)
+# jsig Bridge__m_compareTo_1__pO__xHardwareComponentInterface i64 i64 -> i64
+fn Bridge__m_compareTo_1__pO__xHardwareComponentInterface (this p_componentInterface)
     returning i64
     let this = (jI this)
     let p_componentInterface = (jI p_componentInterface)

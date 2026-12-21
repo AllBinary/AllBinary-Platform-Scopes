@@ -65,8 +65,8 @@ fn TouchScreenTypeFactory__s_getInstance_0 ()
     returning i64
     (TouchScreenTypeFactory__clinit)
     return (TouchScreenTypeFactory__sget_instance)
-# jsig TouchScreenTypeFactory__m_update_1__pO i64 i64 -> i64
-fn TouchScreenTypeFactory__m_update_1__pO (this p_activity)
+# jsig TouchScreenTypeFactory__m_update_1__pO__xActivity i64 i64 -> i64
+fn TouchScreenTypeFactory__m_update_1__pO__xActivity (this p_activity)
     returning i64
     let this = (jI this)
     let p_activity = (jI p_activity)

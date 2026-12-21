@@ -68,13 +68,13 @@ fn GeologicalResourceInfoHudPaintable__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO i64 i64 -> i64
-fn GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO (this p_graphics)
+# jsig GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (WaypointInfoHudPaintable__m_updateMeasurement_1__hO this (deref l_graphics))
+    (WaypointInfoHudPaintable__m_updateMeasurement_1__hO__xGraphics this (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_font : i64 = (jm_getFont_0 (deref l_graphics))
@@ -97,9 +97,9 @@ fn GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0 (this)
         return 0:i64
     local l_total : i64 = 0:i64
     local l_index : i64 = (jm_size_0 (deref l_list))
-    local jfirst_N77123 : bool = true
+    local jfirst_N77144 : bool = true
     loop ()
-        jfirst_N77123 = false
+        jfirst_N77144 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
         local l_geographicMapCellPosition : i64 = (jm_get_1__hI (deref l_list) (deref l_index))
@@ -115,13 +115,13 @@ fn GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GeologicalResourceInfoHudPaintable__m_paint_1__pO i64 i64 -> i64
-fn GeologicalResourceInfoHudPaintable__m_paint_1__pO (this p_graphics)
+# jsig GeologicalResourceInfoHudPaintable__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn GeologicalResourceInfoHudPaintable__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (WaypointInfoHudPaintable__m_paint_1__hO this (deref l_graphics))
+    (WaypointInfoHudPaintable__m_paint_1__hO__xGraphics this (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_paint_2__hOU (GeologicalResourceInfoHudPaintable__uget_keyvalueDrawString this) (deref l_graphics) (ji ((GeologicalResourceInfoHudPaintable__uget_y this) + (GeologicalResourceInfoHudPaintable__uget_fontHeight this))))

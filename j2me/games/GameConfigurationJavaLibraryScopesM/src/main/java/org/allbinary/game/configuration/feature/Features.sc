@@ -87,41 +87,41 @@ fn Features__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig Features__m_addDefault_1__pO i64 i64 -> i64
-fn Features__m_addDefault_1__pO (this p_gameFeature)
+# jsig Features__m_addDefault_1__pO__xFeature i64 i64 -> i64
+fn Features__m_addDefault_1__pO__xFeature (this p_gameFeature)
     returning i64
     let this = (jI this)
     let p_gameFeature = (jI p_gameFeature)
     local l_gameFeature : i64 = p_gameFeature
-    (jm_add_1__hO this (deref l_gameFeature))
+    (jm_add_1__hO__xFeature this (deref l_gameFeature))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    if (jt (jnot (jm_contains_1__hO (Features__uget_defaultList this) (deref l_gameFeature))))
-        (jm_add_1__hO (Features__uget_defaultList this) (deref l_gameFeature))
+    if (jt (jnot (jm_contains_1__hO__xFeature (Features__uget_defaultList this) (deref l_gameFeature))))
+        (jm_add_1__hO__xFeature (Features__uget_defaultList this) (deref l_gameFeature))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     return 0:i64
-# jsig Features__m_add_1__pO i64 i64 -> i64
-fn Features__m_add_1__pO (this p_gameFeature)
+# jsig Features__m_add_1__pO__xFeature i64 i64 -> i64
+fn Features__m_add_1__pO__xFeature (this p_gameFeature)
     returning i64
     let this = (jI this)
     let p_gameFeature = (jI p_gameFeature)
     local l_gameFeature : i64 = p_gameFeature
-    if (jt (jnot (jm_contains_1__hO (Features__uget_list this) (deref l_gameFeature))))
+    if (jt (jnot (jm_contains_1__hO__xFeature (Features__uget_list this) (deref l_gameFeature))))
         (jm_putF_3__hSOS (Features__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_START_LABEL (CommonLabels__s_getInstance_0))) (jm_toString_0 (deref l_gameFeature)))) this (jgetf_ADD (Features__uget_commonStrings this)))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_add_1__hO (Features__uget_list this) (deref l_gameFeature))
+        (jm_add_1__hO__xFeature (Features__uget_list this) (deref l_gameFeature))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_fireEvent_1__hO (GameFeatureEventHandler__s_getInstance_0) (GameFeatureEvent__new_2 (deref l_gameFeature) (jm_toString_0 (deref l_gameFeature))))
+        (jm_fireEvent_1__hO__xGameFeatureEvent (GameFeatureEventHandler__s_getInstance_0) (GameFeatureEvent__new_2 (deref l_gameFeature) (jm_toString_0 (deref l_gameFeature))))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     return 0:i64
-# jsig Features__m_removeDefault_1__pO i64 i64 -> i64
-fn Features__m_removeDefault_1__pO (this p_gameFeature)
+# jsig Features__m_removeDefault_1__pO__xFeature i64 i64 -> i64
+fn Features__m_removeDefault_1__pO__xFeature (this p_gameFeature)
     returning i64
     let this = (jI this)
     let p_gameFeature = (jI p_gameFeature)
@@ -129,27 +129,27 @@ fn Features__m_removeDefault_1__pO (this p_gameFeature)
     (jm_putF_3__hSOS (Features__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_START_LABEL (CommonLabels__s_getInstance_0))) (jm_toString_0 (deref l_gameFeature)))) this (jr_str "removeDefault"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_remove_1__hO this (deref l_gameFeature))
+    (jm_remove_1__hO__xFeature this (deref l_gameFeature))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_remove_1__hO (Features__uget_defaultList this) (deref l_gameFeature))
+    (jm_remove_1__hO__xFeature (Features__uget_defaultList this) (deref l_gameFeature))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig Features__m_remove_1__pO i64 i64 -> i64
-fn Features__m_remove_1__pO (this p_gameFeature)
+# jsig Features__m_remove_1__pO__xFeature i64 i64 -> i64
+fn Features__m_remove_1__pO__xFeature (this p_gameFeature)
     returning i64
     let this = (jI this)
     let p_gameFeature = (jI p_gameFeature)
     local l_gameFeature : i64 = p_gameFeature
-    if (jt (jm_contains_1__hO (Features__uget_list this) (deref l_gameFeature)))
+    if (jt (jm_contains_1__hO__xFeature (Features__uget_list this) (deref l_gameFeature)))
         (jm_putF_3__hSOS (Features__uget_logUtil this) (jgetf_START (Features__uget_commonStrings this)) this (jgetf_REMOVE (Features__uget_commonStrings this)))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_remove_1__hO (Features__uget_list this) (deref l_gameFeature))
+        (jm_remove_1__hO__xFeature (Features__uget_list this) (deref l_gameFeature))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_fireEvent_1__hO (GameFeatureEventHandler__s_getInstance_0) (GameFeatureEvent__new_2 (deref l_gameFeature) (jm_toString_0 (deref l_gameFeature))))
+        (jm_fireEvent_1__hO__xGameFeatureEvent (GameFeatureEventHandler__s_getInstance_0) (GameFeatureEvent__new_2 (deref l_gameFeature) (jm_toString_0 (deref l_gameFeature))))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -234,33 +234,33 @@ fn Features__m_init_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig Features__m_isDefault_1__pO i64 i64 -> i64
-fn Features__m_isDefault_1__pO (this p_gameFeature)
+# jsig Features__m_isDefault_1__pO__xFeature i64 i64 -> i64
+fn Features__m_isDefault_1__pO__xFeature (this p_gameFeature)
     returning i64
     let this = (jI this)
     let p_gameFeature = (jI p_gameFeature)
     local l_gameFeature : i64 = p_gameFeature
-    return (jm_contains_1__hO (Features__uget_defaultList this) (deref l_gameFeature))
-# jsig Features__m_isFeature_1__pO i64 i64 -> i64
-fn Features__m_isFeature_1__pO (this p_gameFeature)
+    return (jm_contains_1__hO__xFeature (Features__uget_defaultList this) (deref l_gameFeature))
+# jsig Features__m_isFeature_1__pO__xFeature i64 i64 -> i64
+fn Features__m_isFeature_1__pO__xFeature (this p_gameFeature)
     returning i64
     let this = (jI this)
     let p_gameFeature = (jI p_gameFeature)
     local l_gameFeature : i64 = p_gameFeature
-    return (jm_contains_1__hO (Features__uget_list this) (deref l_gameFeature))
-# jsig Features__m_toggle_1__pO i64 i64 -> i64
-fn Features__m_toggle_1__pO (this p_gameFeature)
+    return (jm_contains_1__hO__xFeature (Features__uget_list this) (deref l_gameFeature))
+# jsig Features__m_toggle_1__pO__xFeature i64 i64 -> i64
+fn Features__m_toggle_1__pO__xFeature (this p_gameFeature)
     returning i64
     let this = (jI this)
     let p_gameFeature = (jI p_gameFeature)
     local l_gameFeature : i64 = p_gameFeature
-    if (jt (jm_isFeature_1__hO this (deref l_gameFeature)))
-        (jm_remove_1__hO this (deref l_gameFeature))
+    if (jt (jm_isFeature_1__hO__xFeature this (deref l_gameFeature)))
+        (jm_remove_1__hO__xFeature this (deref l_gameFeature))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     else
-        (jm_add_1__hO this (deref l_gameFeature))
+        (jm_add_1__hO__xFeature this (deref l_gameFeature))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;

@@ -68,8 +68,8 @@ fn NullRTSLayer__m_getName_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NullRTSLayer__m_processInput_1__pO i64 i64 -> i64
-fn NullRTSLayer__m_processInput_1__pO (this p_layerManager)
+# jsig NullRTSLayer__m_processInput_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn NullRTSLayer__m_processInput_1__pO__xAllBinaryLayerManager (this p_layerManager)
     returning i64
     let this = (jI this)
     let p_layerManager = (jI p_layerManager)
@@ -102,8 +102,8 @@ fn NullRTSLayer__m_getCurrentScrollSelectionForm_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO i64 i64 -> i64
-fn NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO (this p_currentScrollSelectionForm)
+# jsig NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO__xScrollSelectionForm i64 i64 -> i64
+fn NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO__xScrollSelectionForm (this p_currentScrollSelectionForm)
     returning i64
     let this = (jI this)
     let p_currentScrollSelectionForm = (jI p_currentScrollSelectionForm)
@@ -128,8 +128,8 @@ fn NullRTSLayer__m_getPlayerGameInput_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NullRTSLayer__m_onEvent_1__pO i64 i64 -> i64
-fn NullRTSLayer__m_onEvent_1__pO (this p_eventObject)
+# jsig NullRTSLayer__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn NullRTSLayer__m_onEvent_1__pO__xAllBinaryEventObject (this p_eventObject)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
@@ -138,8 +138,8 @@ fn NullRTSLayer__m_onEvent_1__pO (this p_eventObject)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NullRTSLayer__m_onDestroyed_1__pO i64 i64 -> i64
-fn NullRTSLayer__m_onDestroyed_1__pO (this p_destroyedEvent)
+# jsig NullRTSLayer__m_onDestroyed_1__pO__xDestroyedEvent i64 i64 -> i64
+fn NullRTSLayer__m_onDestroyed_1__pO__xDestroyedEvent (this p_destroyedEvent)
     returning i64
     let this = (jI this)
     let p_destroyedEvent = (jI p_destroyedEvent)
@@ -148,8 +148,8 @@ fn NullRTSLayer__m_onDestroyed_1__pO (this p_destroyedEvent)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NullRTSLayer__m_processTick_1__pO i64 i64 -> i64
-fn NullRTSLayer__m_processTick_1__pO (this p_allBinaryLayerManager)
+# jsig NullRTSLayer__m_processTick_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn NullRTSLayer__m_processTick_1__pO__xAllBinaryLayerManager (this p_allBinaryLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)
@@ -171,8 +171,8 @@ fn NullRTSLayer__m_getRTSFormInput_0 (this)
     returning i64
     let this = (jI this)
     return (NullRTSFormInputFactory__s_getInstance_0)
-# jsig NullRTSLayer__m_add_1__pO i64 i64 -> i64
-fn NullRTSLayer__m_add_1__pO (this p_sound)
+# jsig NullRTSLayer__m_add_1__pO__xSound i64 i64 -> i64
+fn NullRTSLayer__m_add_1__pO__xSound (this p_sound)
     returning i64
     let this = (jI this)
     let p_sound = (jI p_sound)

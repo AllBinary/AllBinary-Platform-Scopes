@@ -165,8 +165,8 @@ fn NullGameCanvas__m_unPause_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NullGameCanvas__m_initCommands_1__pO i64 i64 -> i64
-fn NullGameCanvas__m_initCommands_1__pO (this p_cmdListener)
+# jsig NullGameCanvas__m_initCommands_1__pO__xCommandListener i64 i64 -> i64
+fn NullGameCanvas__m_initCommands_1__pO__xCommandListener (this p_cmdListener)
     returning i64
     let this = (jI this)
     let p_cmdListener = (jI p_cmdListener)
@@ -174,7 +174,7 @@ fn NullGameCanvas__m_initCommands_1__pO (this p_cmdListener)
     (jm_removeAllCommands_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setCommandListener_1__hO this (deref l_cmdListener))
+    (jm_setCommandListener_1__hO__xCommandListener this (deref l_cmdListener))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -185,8 +185,8 @@ fn NullGameCanvas__m_buildGameInit_1__pZ (this p_isProgress)
     let p_isProgress = (jI p_isProgress)
     local l_isProgress : i64 = p_isProgress
     return 0:i64
-# jsig NullGameCanvas__m_draw_1__pO i64 i64 -> i64
-fn NullGameCanvas__m_draw_1__pO (this p_graphics)
+# jsig NullGameCanvas__m_draw_1__pO__xGraphics i64 i64 -> i64
+fn NullGameCanvas__m_draw_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

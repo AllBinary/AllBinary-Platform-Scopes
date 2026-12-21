@@ -76,8 +76,8 @@ fn LayerInterfaceFactoryImageItem__m_getLayerInterfaceFactoryInterface_0 (this)
     returning i64
     let this = (jI this)
     return (LayerInterfaceFactoryImageItem__uget_layerInterfaceFactoryInterface this)
-# jsig LayerInterfaceFactoryImageItem__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn LayerInterfaceFactoryImageItem__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig LayerInterfaceFactoryImageItem__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn LayerInterfaceFactoryImageItem__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -86,16 +86,16 @@ fn LayerInterfaceFactoryImageItem__m_paintXY_3__pOII (this p_graphics p_x p_y)
     local l_graphics : i64 = p_graphics
     local l_x : i64 = p_x
     local l_y : i64 = p_y
-    (ABCustomImageItem__m_paintXY_3__hOII this (deref l_graphics) (deref l_x) (deref l_y))
+    (ABCustomImageItem__m_paintXY_3__hOII__xGraphics_int_int this (deref l_graphics) (deref l_x) (deref l_y))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (jr_alen (LayerInterfaceFactoryImageItem__uget_animationArray this))
-    local jfirst_N75991 : bool = true
+    local jfirst_N76032 : bool = true
     loop ()
-        jfirst_N75991 = false
+        jfirst_N76032 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
-        (jm_paintXY_3__hOII (jr_aget (LayerInterfaceFactoryImageItem__uget_animationArray this) (deref l_index)) (deref l_graphics) (deref l_x) (deref l_y))
+        (jm_paintXY_3__hOII__xGraphics_int_int (jr_aget (LayerInterfaceFactoryImageItem__uget_animationArray this) (deref l_index)) (deref l_graphics) (deref l_x) (deref l_y))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

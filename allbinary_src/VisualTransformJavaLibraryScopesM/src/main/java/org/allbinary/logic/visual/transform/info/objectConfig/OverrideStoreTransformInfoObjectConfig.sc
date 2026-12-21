@@ -116,13 +116,13 @@ fn OverrideStoreTransformInfoObjectConfig__new_4 (p_abeClientInformation p_trans
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig OverrideStoreTransformInfoObjectConfig__m_generate_1__pO i64 i64 -> i64
-fn OverrideStoreTransformInfoObjectConfig__m_generate_1__pO (this p_objectConfigDocument)
+# jsig OverrideStoreTransformInfoObjectConfig__m_generate_1__pO__xDocument i64 i64 -> i64
+fn OverrideStoreTransformInfoObjectConfig__m_generate_1__pO__xDocument (this p_objectConfigDocument)
     returning i64
     let this = (jI this)
     let p_objectConfigDocument = (jI p_objectConfigDocument)
     local l_objectConfigDocument : i64 = p_objectConfigDocument
-    local l_newObjectConfigDocument : i64 = (GenericStoreTransformInfoObjectConfig__m_generate_1__hO this (deref l_objectConfigDocument))
+    local l_newObjectConfigDocument : i64 = (GenericStoreTransformInfoObjectConfig__m_generate_1__hO__xDocument this (deref l_objectConfigDocument))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_newObjectConfigDocument)

@@ -66,8 +66,8 @@ fn VectorAnimationUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI i64 i64 i64 -> i64
-fn VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI (this p_vector p_pointsPerFrame)
+# jsig VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI__xBasicArrayList_int i64 i64 i64 -> i64
+fn VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI__xBasicArrayList_int (this p_vector p_pointsPerFrame)
     returning i64
     let this = (jI this)
     let p_vector = (jI p_vector)
@@ -94,7 +94,7 @@ fn VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_
         l_nextBasicArrayList = (jr_aget (jgetf_objectArray (deref l_vector)) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        l_framePoints = (jm_toFrameArrayFromPointBasicArrayList_1__hO this (deref l_nextBasicArrayList))
+        l_framePoints = (jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList this (deref l_nextBasicArrayList))
         if ((deref jexc) != 0:i64)
             break;
         local l_pointIndex : i64 = 0:i64
@@ -119,8 +119,8 @@ fn VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_points)
-# jsig VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO i64 i64 -> i64
-fn VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO (this p_vector)
+# jsig VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBasicArrayList i64 i64 -> i64
+fn VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBasicArrayList (this p_vector)
     returning i64
     let this = (jI this)
     let p_vector = (jI p_vector)
@@ -145,7 +145,7 @@ fn VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO (this p_vect
         l_nextBasicArrayList = (jr_aget (jgetf_objectArray (deref l_vector)) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        l_framePoints = (jm_toFrameArrayFromPointBasicArrayList_1__hO this (deref l_nextBasicArrayList))
+        l_framePoints = (jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList this (deref l_nextBasicArrayList))
         if ((deref jexc) != 0:i64)
             break;
         (jr_aset (deref l_points) (deref l_index) (jr_newArray2 (jr_alen (deref l_framePoints)) 2:i64))
@@ -173,8 +173,8 @@ fn VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO (this p_vect
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_points)
-# jsig VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO i64 i64 -> i64
-fn VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO (this p_list)
+# jsig VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO__xBasicArrayList i64 i64 -> i64
+fn VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO__xBasicArrayList (this p_list)
     returning i64
     let this = (jI this)
     let p_list = (jI p_list)

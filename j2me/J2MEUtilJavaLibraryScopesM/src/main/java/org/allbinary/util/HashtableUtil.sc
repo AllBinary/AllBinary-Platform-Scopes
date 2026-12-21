@@ -69,8 +69,8 @@ fn HashtableUtil__s_getInstance_0 ()
     returning i64
     (HashtableUtil__clinit)
     return (HashtableUtil__sget_instance)
-# jsig HashtableUtil__m_putAll_2__pOO i64 i64 i64 -> i64
-fn HashtableUtil__m_putAll_2__pOO (this p_fromHashtable p_hashtable)
+# jsig HashtableUtil__m_putAll_2__pOO__xABHashtable_ABHashtable i64 i64 i64 -> i64
+fn HashtableUtil__m_putAll_2__pOO__xABHashtable_ABHashtable (this p_fromHashtable p_hashtable)
     returning i64
     let this = (jI this)
     let p_fromHashtable = (jI p_fromHashtable)
@@ -83,17 +83,17 @@ fn HashtableUtil__m_putAll_2__pOO (this p_fromHashtable p_hashtable)
     local l_keyCanBeNull : i64 = 0:i64
     local l_valueCanBeNull : i64 = 0:i64
     loop ()
-        if (jt (jm_hasMoreElements_1__hO (HashtableUtil__uget_enumerationUtil this) (deref l_enumeration)))
-            l_keyCanBeNull = (jm_nextElement_1__hO (HashtableUtil__uget_enumerationUtil this) (deref l_enumeration))
+        if (jt (jm_hasMoreElements_1__hO__xEnumeration (HashtableUtil__uget_enumerationUtil this) (deref l_enumeration)))
+            l_keyCanBeNull = (jm_nextElement_1__hO__xEnumeration (HashtableUtil__uget_enumerationUtil this) (deref l_enumeration))
             if ((deref jexc) != 0:i64)
                 break;
-            l_valueCanBeNull = (jm_get_1__hO (deref l_hashtable) (deref l_keyCanBeNull))
+            l_valueCanBeNull = (jm_get_1__hO__xAny (deref l_hashtable) (deref l_keyCanBeNull))
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jb ((deref l_valueCanBeNull) == 0:i64)))
                 _;
             else
-                (jm_put_2__hOO (deref l_hashtable) (deref l_keyCanBeNull) (deref l_valueCanBeNull))
+                (jm_put_2__hOO__xAny_Any (deref l_hashtable) (deref l_keyCanBeNull) (deref l_valueCanBeNull))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
@@ -103,8 +103,8 @@ fn HashtableUtil__m_putAll_2__pOO (this p_fromHashtable p_hashtable)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig HashtableUtil__m_getKeysAsArray_1__pO i64 i64 -> i64
-fn HashtableUtil__m_getKeysAsArray_1__pO (this p_hashtable)
+# jsig HashtableUtil__m_getKeysAsArray_1__pO__xABHashtable i64 i64 -> i64
+fn HashtableUtil__m_getKeysAsArray_1__pO__xABHashtable (this p_hashtable)
     returning i64
     let this = (jI this)
     let p_hashtable = (jI p_hashtable)
@@ -117,8 +117,8 @@ fn HashtableUtil__m_getKeysAsArray_1__pO (this p_hashtable)
     if ((deref jexc) != 0:i64)
         return 0:i64
     loop ()
-        if (jt (jm_hasMoreElements_1__hO (HashtableUtil__uget_enumerationUtil this) (deref l_enumeration)))
-            (jr_aset (deref l_objectArray) (do (let jo1 = (deref l_index)) (l_index = (ji (jo1 + 1:i64))) jo1) (jm_nextElement_1__hO (HashtableUtil__uget_enumerationUtil this) (deref l_enumeration)))
+        if (jt (jm_hasMoreElements_1__hO__xEnumeration (HashtableUtil__uget_enumerationUtil this) (deref l_enumeration)))
+            (jr_aset (deref l_objectArray) (do (let jo1 = (deref l_index)) (l_index = (ji (jo1 + 1:i64))) jo1) (jm_nextElement_1__hO__xEnumeration (HashtableUtil__uget_enumerationUtil this) (deref l_enumeration)))
             if ((deref jexc) != 0:i64)
                 break;
             repeat;
@@ -127,8 +127,8 @@ fn HashtableUtil__m_getKeysAsArray_1__pO (this p_hashtable)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_objectArray)
-# jsig HashtableUtil__m_getKeysAsList_1__pO i64 i64 -> i64
-fn HashtableUtil__m_getKeysAsList_1__pO (this p_hashtable)
+# jsig HashtableUtil__m_getKeysAsList_1__pO__xABHashtable i64 i64 -> i64
+fn HashtableUtil__m_getKeysAsList_1__pO__xABHashtable (this p_hashtable)
     returning i64
     let this = (jI this)
     let p_hashtable = (jI p_hashtable)
@@ -140,8 +140,8 @@ fn HashtableUtil__m_getKeysAsList_1__pO (this p_hashtable)
     if ((deref jexc) != 0:i64)
         return 0:i64
     loop ()
-        if (jt (jm_hasMoreElements_1__hO (HashtableUtil__uget_enumerationUtil this) (deref l_enumeration)))
-            (jm_add_1__hU (deref l_list) (jm_nextElement_1__hO (HashtableUtil__uget_enumerationUtil this) (deref l_enumeration)))
+        if (jt (jm_hasMoreElements_1__hO__xEnumeration (HashtableUtil__uget_enumerationUtil this) (deref l_enumeration)))
+            (jm_add_1__hU (deref l_list) (jm_nextElement_1__hO__xEnumeration (HashtableUtil__uget_enumerationUtil this) (deref l_enumeration)))
             if ((deref jexc) != 0:i64)
                 break;
             repeat;

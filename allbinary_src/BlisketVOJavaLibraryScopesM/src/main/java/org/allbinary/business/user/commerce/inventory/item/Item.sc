@@ -40,7 +40,7 @@ fn Item__init_1 (this p_itemHashMap)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (Item__initFields this)
-    (jm_setData_1__hO this (deref l_itemHashMap))
+    (jm_setData_1__hO__xHashMap this (deref l_itemHashMap))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -82,8 +82,8 @@ fn Item__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig Item__m_setData_1__pO i64 i64 -> i64
-fn Item__m_setData_1__pO (this p_itemHashMap)
+# jsig Item__m_setData_1__pO__xHashMap i64 i64 -> i64
+fn Item__m_setData_1__pO__xHashMap (this p_itemHashMap)
     returning i64
     let this = (jI this)
     let p_itemHashMap = (jI p_itemHashMap)
@@ -157,8 +157,8 @@ fn Item__m_setShippingCost_1__pS (this p_value)
     local l_value : i64 = p_value
     (Item__uset_shippingCost this (deref l_value))
     return 0:i64
-# jsig Item__m_setShippingAddress_1__pO i64 i64 -> i64
-fn Item__m_setShippingAddress_1__pO (this p_value)
+# jsig Item__m_setShippingAddress_1__pO__xStreetAddress i64 i64 -> i64
+fn Item__m_setShippingAddress_1__pO__xStreetAddress (this p_value)
     returning i64
     let this = (jI this)
     let p_value = (jI p_value)

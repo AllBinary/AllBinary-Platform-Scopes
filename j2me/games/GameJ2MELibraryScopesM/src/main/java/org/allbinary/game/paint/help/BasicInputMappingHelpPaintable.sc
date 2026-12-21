@@ -61,8 +61,8 @@ fn BasicInputMappingHelpPaintable__new_2 (p_gameInputMappingArray p_basicColor)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BasicInputMappingHelpPaintable__m_update_2__pOO i64 i64 i64 -> i64
-fn BasicInputMappingHelpPaintable__m_update_2__pOO (this p_selectedGameKey p_selectedInput)
+# jsig BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input i64 i64 i64 -> i64
+fn BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input (this p_selectedGameKey p_selectedInput)
     returning i64
     let this = (jI this)
     let p_selectedGameKey = (jI p_selectedGameKey)
@@ -98,24 +98,24 @@ fn BasicInputMappingHelpPaintable__m_update_2__pOO (this p_selectedGameKey p_sel
         l_gameKey = (jm_getGameKey_0 (deref l_gameInputMapping))
         if ((deref jexc) != 0:i64)
             break;
-        l_list = (jm_getMappedInput_1__hO (jm_getInputMapping_0 (deref l_gameKeyMapping)) (deref l_gameKey))
+        l_list = (jm_getMappedInput_1__hO__xGameKey (jm_getInputMapping_0 (deref l_gameKeyMapping)) (deref l_gameKey))
         if ((deref jexc) != 0:i64)
             break;
         (jm_delete_2__hII (deref l_stringMaker) 0:i64 (jm_length_0 (deref l_stringMaker)))
         if ((deref jexc) != 0:i64)
             break;
-        (jr_aset (deref l_keyInfo) (deref l_index) (jm_toString_0 (jm_append_1 (jm_append_1__hS (jm_append_1__hS (deref l_stringMaker) (jm_getName_0 (deref l_gameInputMapping))) (deref l_EQUAL)) (jr_strOf (jm_get_1__hO this (deref l_list))))))
+        (jr_aset (deref l_keyInfo) (deref l_index) (jm_toString_0 (jm_append_1 (jm_append_1__hS (jm_append_1__hS (deref l_stringMaker) (jm_getName_0 (deref l_gameInputMapping))) (deref l_EQUAL)) (jr_strOf (jm_get_1__hO__xBasicArrayList this (deref l_list))))))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (HelpPaintable__m_setInputInfoP_1__hA this (deref l_keyInfo))
+    (HelpPaintable__m_setInputInfoP_1__hA__xStringA this (deref l_keyInfo))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicInputMappingHelpPaintable__m_get_1__pO i64 i64 -> i64
-fn BasicInputMappingHelpPaintable__m_get_1__pO (this p_keyList)
+# jsig BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList i64 i64 -> i64
+fn BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList (this p_keyList)
     returning i64
     let this = (jI this)
     let p_keyList = (jI p_keyList)

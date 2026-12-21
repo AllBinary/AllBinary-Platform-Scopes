@@ -59,7 +59,7 @@ fn CommandCurrentSelectionForm__init_6 (this p_title p_items p_border p_moveForS
     (jm_initAnimations_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addAll_1__hA this (deref l_items))
+    (jm_addAll_1__hA__xABCustomItemA this (deref l_items))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -78,8 +78,8 @@ fn CommandCurrentSelectionForm__new_6 (p_title p_items p_border p_moveForSmallSc
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CommandCurrentSelectionForm__m_updateMeasurement_1__pO i64 i64 -> i64
-fn CommandCurrentSelectionForm__m_updateMeasurement_1__pO (this p_graphics)
+# jsig CommandCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn CommandCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -87,7 +87,7 @@ fn CommandCurrentSelectionForm__m_updateMeasurement_1__pO (this p_graphics)
     (jm_updateAll_2__hOU this (deref l_graphics) (jm_getAllitems_0 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (ScrollCurrentSelectionForm__m_updateMeasurement_1__hO this (deref l_graphics))
+    (ScrollCurrentSelectionForm__m_updateMeasurement_1__hO__xGraphics this (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -99,9 +99,9 @@ fn CommandCurrentSelectionForm__m_initAnimations_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (jr_alen (CommandCurrentSelectionForm__uget_selectedAnimationArray this))
-    local jfirst_N75324 : bool = true
+    local jfirst_N75437 : bool = true
     loop ()
-        jfirst_N75324 = false
+        jfirst_N75437 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
         (jr_aset (CommandCurrentSelectionForm__uget_selectedAnimationArray this) (deref l_index) (deref l_nullAnimation))
@@ -111,9 +111,9 @@ fn CommandCurrentSelectionForm__m_initAnimations_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (jr_alen (CommandCurrentSelectionForm__uget_unSelectedAnimationArray this))
-    local jfirst_N75438 : bool = true
+    local jfirst_N75551 : bool = true
     loop ()
-        jfirst_N75438 = false
+        jfirst_N75551 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
         (jr_aset (CommandCurrentSelectionForm__uget_unSelectedAnimationArray this) (deref l_index) (deref l_nullAnimation))
@@ -123,16 +123,16 @@ fn CommandCurrentSelectionForm__m_initAnimations_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CommandCurrentSelectionForm__m_addAll_1__pA i64 i64 -> i64
-fn CommandCurrentSelectionForm__m_addAll_1__pA (this p_items)
+# jsig CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA i64 i64 -> i64
+fn CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA (this p_items)
     returning i64
     let this = (jI this)
     let p_items = (jI p_items)
     local l_items : i64 = p_items
     local l_index : i64 = (jr_alen (deref l_items))
-    local jfirst_N75577 : bool = true
+    local jfirst_N75690 : bool = true
     loop ()
-        jfirst_N75577 = false
+        jfirst_N75690 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
         (jm_addAt_2__hIO this (deref l_index) (jr_aget (deref l_items) (deref l_index)))
@@ -142,8 +142,8 @@ fn CommandCurrentSelectionForm__m_addAll_1__pA (this p_items)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CommandCurrentSelectionForm__m_addAt_2__pIO i64 i64 i64 -> i64
-fn CommandCurrentSelectionForm__m_addAt_2__pIO (this p_index p_item)
+# jsig CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem i64 i64 i64 -> i64
+fn CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem (this p_index p_item)
     returning i64
     let this = (jI this)
     let p_index = (jI p_index)
@@ -187,8 +187,8 @@ fn CommandCurrentSelectionForm__m_addAt_2__pIO (this p_index p_item)
             return 0:i64
         _;
     return 0:i64
-# jsig CommandCurrentSelectionForm__m_updateAll_2__pOA i64 i64 i64 -> i64
-fn CommandCurrentSelectionForm__m_updateAll_2__pOA (this p_graphics p_items)
+# jsig CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA i64 i64 i64 -> i64
+fn CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA (this p_graphics p_items)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -196,12 +196,12 @@ fn CommandCurrentSelectionForm__m_updateAll_2__pOA (this p_graphics p_items)
     local l_graphics : i64 = p_graphics
     local l_items : i64 = p_items
     local l_index : i64 = (jr_alen (deref l_items))
-    local jfirst_N76762 : bool = true
+    local jfirst_N76875 : bool = true
     loop ()
-        jfirst_N76762 = false
+        jfirst_N76875 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
-        (jm_preMeasurement_1__hO (jr_aget (deref l_items) (deref l_index)) (deref l_graphics))
+        (jm_preMeasurement_1__hO__xGraphics (jr_aget (deref l_items) (deref l_index)) (deref l_graphics))
         if ((deref jexc) != 0:i64)
             break;
         (jm_updateAt_2__hIO this (deref l_index) (jr_aget (deref l_items) (deref l_index)))
@@ -211,8 +211,8 @@ fn CommandCurrentSelectionForm__m_updateAll_2__pOA (this p_graphics p_items)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CommandCurrentSelectionForm__m_updateAt_2__pIO i64 i64 i64 -> i64
-fn CommandCurrentSelectionForm__m_updateAt_2__pIO (this p_index p_item)
+# jsig CommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem i64 i64 i64 -> i64
+fn CommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem (this p_index p_item)
     returning i64
     let this = (jI this)
     let p_index = (jI p_index)
@@ -250,7 +250,7 @@ fn CommandCurrentSelectionForm__m_updateAt_2__pIO (this p_index p_item)
         (jm_setOffsetY_1__hI (deref l_rectangleAdjustedAnimation) (deref l_offset))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_setBasicColorP_1__hO (deref l_rectangleAdjustedAnimation) (deref l_selectedButtonColor))
+        (jm_setBasicColorP_1__hO__xBasicColor (deref l_rectangleAdjustedAnimation) (deref l_selectedButtonColor))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -270,7 +270,7 @@ fn CommandCurrentSelectionForm__m_updateAt_2__pIO (this p_index p_item)
         (jm_setOffsetY_1__hI (deref l_rectangleAdjustedAnimation) (deref l_offset))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_setBasicColorP_1__hO (deref l_rectangleAdjustedAnimation) (deref l_selectedButtonColor))
+        (jm_setBasicColorP_1__hO__xBasicColor (deref l_rectangleAdjustedAnimation) (deref l_selectedButtonColor))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -291,7 +291,7 @@ fn CommandCurrentSelectionForm__m_updateAt_2__pIO (this p_index p_item)
         (jm_setOffsetY_1__hI (deref l_rectangleAdjustedAnimation) (deref l_offset))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_setBasicColorP_1__hO (deref l_rectangleAdjustedAnimation) (deref l_buttonColor))
+        (jm_setBasicColorP_1__hO__xBasicColor (deref l_rectangleAdjustedAnimation) (deref l_buttonColor))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -311,7 +311,7 @@ fn CommandCurrentSelectionForm__m_updateAt_2__pIO (this p_index p_item)
         (jm_setOffsetY_1__hI (deref l_rectangleAdjustedAnimation) (deref l_offset))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_setBasicColorP_1__hO (deref l_rectangleAdjustedAnimation) (deref l_buttonColor))
+        (jm_setBasicColorP_1__hO__xBasicColor (deref l_rectangleAdjustedAnimation) (deref l_buttonColor))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -327,16 +327,16 @@ fn CommandCurrentSelectionForm__m_getSelectedCommand_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jm_getCommand_0 (deref l_commandTextItem))
-# jsig CommandCurrentSelectionForm__m_append_1__pO i64 i64 -> i64
-fn CommandCurrentSelectionForm__m_append_1__pO (this p_item)
+# jsig CommandCurrentSelectionForm__m_append_1__pO__xABCustomItem i64 i64 -> i64
+fn CommandCurrentSelectionForm__m_append_1__pO__xABCustomItem (this p_item)
     returning i64
     let this = (jI this)
     let p_item = (jI p_item)
     local l_item : i64 = p_item
-    local l_result : i64 = (ScrollCurrentSelectionForm__m_append_1__hO this (deref l_item))
+    local l_result : i64 = (ScrollCurrentSelectionForm__m_append_1__hO__xABCustomItem this (deref l_item))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addAt_2__hIO this (deref l_result) (deref l_item))
+    (jm_addAt_2__hIO__xint_ABCustomItem this (deref l_result) (deref l_item))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_result)
@@ -361,45 +361,45 @@ fn CommandCurrentSelectionForm__m_deleteAll_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CommandCurrentSelectionForm__m_insert_2__pIO i64 i64 i64 -> i64
-fn CommandCurrentSelectionForm__m_insert_2__pIO (this p_itemNum p_item)
+# jsig CommandCurrentSelectionForm__m_insert_2__pIO__xint_ABCustomItem i64 i64 i64 -> i64
+fn CommandCurrentSelectionForm__m_insert_2__pIO__xint_ABCustomItem (this p_itemNum p_item)
     returning i64
     let this = (jI this)
     let p_itemNum = (jI p_itemNum)
     let p_item = (jI p_item)
     local l_itemNum : i64 = p_itemNum
     local l_item : i64 = p_item
-    (ScrollCurrentSelectionForm__m_insert_2__hIO this (deref l_itemNum) (deref l_item))
+    (ScrollCurrentSelectionForm__m_insert_2__hIO__xint_ABCustomItem this (deref l_itemNum) (deref l_item))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CommandCurrentSelectionForm__m_set_2__pIO i64 i64 i64 -> i64
-fn CommandCurrentSelectionForm__m_set_2__pIO (this p_itemNum p_item)
+# jsig CommandCurrentSelectionForm__m_set_2__pIO__xint_ABCustomItem i64 i64 i64 -> i64
+fn CommandCurrentSelectionForm__m_set_2__pIO__xint_ABCustomItem (this p_itemNum p_item)
     returning i64
     let this = (jI this)
     let p_itemNum = (jI p_itemNum)
     let p_item = (jI p_item)
     local l_itemNum : i64 = p_itemNum
     local l_item : i64 = p_item
-    (ScrollCurrentSelectionForm__m_set_2__hIO this (deref l_itemNum) (deref l_item))
+    (ScrollCurrentSelectionForm__m_set_2__hIO__xint_ABCustomItem this (deref l_itemNum) (deref l_item))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CommandCurrentSelectionForm__m_paint_1__pO i64 i64 -> i64
-fn CommandCurrentSelectionForm__m_paint_1__pO (this p_graphics)
+# jsig CommandCurrentSelectionForm__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn CommandCurrentSelectionForm__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_process_1__hO (CommandCurrentSelectionForm__uget_myFontProcessor this) (deref l_graphics))
+    (jm_process_1__hO__xGraphics (CommandCurrentSelectionForm__uget_myFontProcessor this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (ScrollCurrentSelectionForm__m_paint_1__hO this (deref l_graphics))
+    (ScrollCurrentSelectionForm__m_paint_1__hO__xGraphics this (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CommandCurrentSelectionForm__m_paintItem_5__pOIOII i64 i64 i64 i64 i64 i64 -> i64
-fn CommandCurrentSelectionForm__m_paintItem_5__pOIOII (this p_graphics p_index p_item p_x p_y)
+# jsig CommandCurrentSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int i64 i64 i64 i64 i64 i64 -> i64
+fn CommandCurrentSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int (this p_graphics p_index p_item p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -412,12 +412,12 @@ fn CommandCurrentSelectionForm__m_paintItem_5__pOIOII (this p_graphics p_index p
     local l_item : i64 = p_item
     local l_x : i64 = p_x
     local l_y : i64 = p_y
-    (jm_paintXY_3__hOII (jr_aget (CommandCurrentSelectionForm__uget_selectedAnimationArray this) (deref l_index)) (deref l_graphics) (deref l_x) (deref l_y))
+    (jm_paintXY_3__hOII__xGraphics_int_int (jr_aget (CommandCurrentSelectionForm__uget_selectedAnimationArray this) (deref l_index)) (deref l_graphics) (deref l_x) (deref l_y))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (ScrollCurrentSelectionForm__m_paintItem_5__hOIOII this (deref l_graphics) (deref l_index) (deref l_item) (deref l_x) (deref l_y))
-# jsig CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII i64 i64 i64 i64 i64 i64 -> i64
-fn CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII (this p_graphics p_index p_item p_x p_y)
+    return (ScrollCurrentSelectionForm__m_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int this (deref l_graphics) (deref l_index) (deref l_item) (deref l_x) (deref l_y))
+# jsig CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int i64 i64 i64 i64 i64 i64 -> i64
+fn CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int (this p_graphics p_index p_item p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -430,8 +430,8 @@ fn CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII (this p_graphics
     local l_item : i64 = p_item
     local l_x : i64 = p_x
     local l_y : i64 = p_y
-    (jm_paintXY_3__hOII (jr_aget (CommandCurrentSelectionForm__uget_unSelectedAnimationArray this) (deref l_index)) (deref l_graphics) (deref l_x) (deref l_y))
+    (jm_paintXY_3__hOII__xGraphics_int_int (jr_aget (CommandCurrentSelectionForm__uget_unSelectedAnimationArray this) (deref l_index)) (deref l_graphics) (deref l_x) (deref l_y))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII this (deref l_graphics) (deref l_index) (deref l_item) (deref l_x) (deref l_y))
+    return (ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int this (deref l_graphics) (deref l_index) (deref l_item) (deref l_x) (deref l_y))
 

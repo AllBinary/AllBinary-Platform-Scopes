@@ -102,14 +102,14 @@ fn GameFeatureItemStateListener__s_add_1__pO (p_gameFeature)
     let p_gameFeature = (jI p_gameFeature)
     (GameFeatureItemStateListener__clinit)
     local l_gameFeature : i64 = p_gameFeature
-    if (jt (jnot (jm_contains_1__hO (GameFeatureItemStateListener__sget_toggleList) (deref l_gameFeature))))
-        (jm_add_1__hO (GameFeatureItemStateListener__sget_toggleList) (deref l_gameFeature))
+    if (jt (jnot (jm_contains_1__hO__xGameFeature (GameFeatureItemStateListener__sget_toggleList) (deref l_gameFeature))))
+        (jm_add_1__hO__xGameFeature (GameFeatureItemStateListener__sget_toggleList) (deref l_gameFeature))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     return 0:i64
-# jsig GameFeatureItemStateListener__m_itemStateChanged_1__pO i64 i64 -> i64
-fn GameFeatureItemStateListener__m_itemStateChanged_1__pO (this p_item)
+# jsig GameFeatureItemStateListener__m_itemStateChanged_1__pO__xLcduiItem i64 i64 -> i64
+fn GameFeatureItemStateListener__m_itemStateChanged_1__pO__xLcduiItem (this p_item)
     returning i64
     let this = (jI this)
     let p_item = (jI p_item)
@@ -132,12 +132,12 @@ fn GameFeatureItemStateListener__m_itemStateChanged_1__pO (this p_item)
                 if ((deref jexc) != 0:i64)
                     break;
                 if (jt (jm_isExclusive_1__hS (deref l_gameFeatureUtil) (deref l_itemLabel)))
-                    (jm_updateExclusiveForChoiceGroup_1__hO (deref l_gameFeatureUtil) (deref l_item))
+                    (jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup (deref l_gameFeatureUtil) (deref l_item))
                     if ((deref jexc) != 0:i64)
                         break;
                     _;
                 else
-                    (jm_updateMultiple_1__hO (deref l_gameFeatureUtil) (deref l_item))
+                    (jm_updateMultiple_1__hO__xChoiceGroup (deref l_gameFeatureUtil) (deref l_item))
                     if ((deref jexc) != 0:i64)
                         break;
                     _;

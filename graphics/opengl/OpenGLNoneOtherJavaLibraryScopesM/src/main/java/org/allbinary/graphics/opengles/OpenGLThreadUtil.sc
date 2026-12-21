@@ -51,8 +51,8 @@ fn OpenGLThreadUtil__s_getInstance_0 ()
     returning i64
     (OpenGLThreadUtil__clinit)
     return (OpenGLThreadUtil__sget_instance)
-# jsig OpenGLThreadUtil__m_set_1__pO i64 i64 -> i64
-fn OpenGLThreadUtil__m_set_1__pO (this p_glSurfaceView)
+# jsig OpenGLThreadUtil__m_set_1__pO__xAny i64 i64 -> i64
+fn OpenGLThreadUtil__m_set_1__pO__xAny (this p_glSurfaceView)
     returning i64
     let this = (jI this)
     let p_glSurfaceView = (jI p_glSurfaceView)

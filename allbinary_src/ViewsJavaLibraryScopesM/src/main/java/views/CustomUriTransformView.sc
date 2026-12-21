@@ -57,7 +57,7 @@ fn CustomUriTransformView__init_1 (this p_transformInfoInterface)
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    (jm_setTransformInfoInterface_1__hO this (deref l_transformInfoInterface))
+    (jm_setTransformInfoInterface_1__hO__xTransformInfoInterface this (deref l_transformInfoInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setTransformDocumentInterface_1__hU this (TransformDocumentFactory__s_getInstance_0))
@@ -84,8 +84,8 @@ fn CustomUriTransformView__m_getTransformInfoInterface_0 (this)
     returning i64
     let this = (jI this)
     return (CustomUriTransformView__uget_transformInfoInterface this)
-# jsig CustomUriTransformView__m_setTransformInfoInterface_1__pO i64 i64 -> i64
-fn CustomUriTransformView__m_setTransformInfoInterface_1__pO (this p_transformInfoInterface)
+# jsig CustomUriTransformView__m_setTransformInfoInterface_1__pO__xTransformInfoInterface i64 i64 -> i64
+fn CustomUriTransformView__m_setTransformInfoInterface_1__pO__xTransformInfoInterface (this p_transformInfoInterface)
     returning i64
     let this = (jI this)
     let p_transformInfoInterface = (jI p_transformInfoInterface)
@@ -97,8 +97,8 @@ fn CustomUriTransformView__m_getTransformDocumentInterface_0 (this)
     returning i64
     let this = (jI this)
     return (CustomUriTransformView__uget_transformDocumentInterface this)
-# jsig CustomUriTransformView__m_setTransformDocumentInterface_1__pO i64 i64 -> i64
-fn CustomUriTransformView__m_setTransformDocumentInterface_1__pO (this p_transformDocumentInterface)
+# jsig CustomUriTransformView__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface i64 i64 -> i64
+fn CustomUriTransformView__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface (this p_transformDocumentInterface)
     returning i64
     let this = (jI this)
     let p_transformDocumentInterface = (jI p_transformDocumentInterface)
@@ -121,7 +121,7 @@ fn CustomUriTransformView__m_getDoc_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_dataNode) != 0:i64)))
-        (jm_appendChild_1__hO (jm_getBaseNode_0 (jm_getTransformDocumentInterface_0 this)) (deref l_dataNode))
+        (jm_appendChild_1__hO__xNode (jm_getBaseNode_0 (jm_getTransformDocumentInterface_0 this)) (deref l_dataNode))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;

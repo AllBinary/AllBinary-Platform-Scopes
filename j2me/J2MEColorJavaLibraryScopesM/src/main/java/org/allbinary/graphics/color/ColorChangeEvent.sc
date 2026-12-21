@@ -54,8 +54,8 @@ fn ColorChangeEvent__new_1 (p_anyType)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ColorChangeEvent__m_setBasicColorP_1__pO i64 i64 -> i64
-fn ColorChangeEvent__m_setBasicColorP_1__pO (this p_basicColor)
+# jsig ColorChangeEvent__m_setBasicColorP_1__pO__xBasicColor i64 i64 -> i64
+fn ColorChangeEvent__m_setBasicColorP_1__pO__xBasicColor (this p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)

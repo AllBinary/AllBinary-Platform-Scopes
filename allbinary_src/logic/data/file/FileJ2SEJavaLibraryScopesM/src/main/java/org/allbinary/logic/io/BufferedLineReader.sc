@@ -40,7 +40,7 @@ fn BufferedLineReader__init_1 (this p_file)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (BufferedLineReader__initFields this)
-    (BufferedLineReader__uset_tmpIn this (BufferedReader__new_1 (FileReader__new_1 (AbFileNativeUtil__s_get_1__hO (deref l_file)))))
+    (BufferedLineReader__uset_tmpIn this (BufferedReader__new_1 (FileReader__new_1 (AbFileNativeUtil__s_get_1__hO__xAbFile (deref l_file)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

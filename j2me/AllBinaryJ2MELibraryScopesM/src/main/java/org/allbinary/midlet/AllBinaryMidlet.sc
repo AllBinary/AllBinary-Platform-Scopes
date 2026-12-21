@@ -96,8 +96,8 @@ fn AllBinaryMidlet__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AllBinaryMidlet__m_setDisplay_1__pO i64 i64 -> i64
-fn AllBinaryMidlet__m_setDisplay_1__pO (this p_newDisplay)
+# jsig AllBinaryMidlet__m_setDisplay_1__pO__xDisplayable i64 i64 -> i64
+fn AllBinaryMidlet__m_setDisplay_1__pO__xDisplayable (this p_newDisplay)
     returning i64
     let this = (jI this)
     let p_newDisplay = (jI p_newDisplay)
@@ -109,14 +109,14 @@ fn AllBinaryMidlet__m_setDisplay_1__pO (this p_newDisplay)
         l_title = (jm_getTitle_0 (deref l_newDisplay))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_putF_3__hSOS (AllBinaryMidlet__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (AllBinaryMidlet__uget_SETTING_ this)) (deref l_title)) (AllBinaryMidlet__uget__DISPLAY_ this)) (jm_toString_1__hO (StringUtil__s_getInstance_0) (deref l_newDisplay)))) this (AllBinaryMidlet__uget_SET_DISPLAY this))
+        (jm_putF_3__hSOS (AllBinaryMidlet__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (AllBinaryMidlet__uget_SETTING_ this)) (deref l_title)) (AllBinaryMidlet__uget__DISPLAY_ this)) (jm_toString_1__hO__xDisplayable (StringUtil__s_getInstance_0) (deref l_newDisplay)))) this (AllBinaryMidlet__uget_SET_DISPLAY this))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     local l_display : i64 = (jm_getDisplay_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setCurrent_1__hO (deref l_display) (deref l_newDisplay))
+    (jm_setCurrent_1__hO__xDisplayable (deref l_display) (deref l_newDisplay))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -196,13 +196,13 @@ fn AllBinaryMidlet__m_destroyApp_1__pZ (this p_unconditional)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AllBinaryMidlet__m_setStartStateHashtable_1__pO i64 i64 -> i64
-fn AllBinaryMidlet__m_setStartStateHashtable_1__pO (this p_hashtable)
+# jsig AllBinaryMidlet__m_setStartStateHashtable_1__pO__xABHashtable i64 i64 -> i64
+fn AllBinaryMidlet__m_setStartStateHashtable_1__pO__xABHashtable (this p_hashtable)
     returning i64
     let this = (jI this)
     let p_hashtable = (jI p_hashtable)
     local l_hashtable : i64 = p_hashtable
-    (jm_putF_3__hSOS (AllBinaryMidlet__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_START_LABEL (CommonLabels__s_getInstance_0))) (jm_toString_1__hO (StringUtil__s_getInstance_0) (deref l_hashtable)))) this (jr_str "setStartStateHashtable"))
+    (jm_putF_3__hSOS (AllBinaryMidlet__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_START_LABEL (CommonLabels__s_getInstance_0))) (jm_toString_1__hO__xABHashtable (StringUtil__s_getInstance_0) (deref l_hashtable)))) this (jr_str "setStartStateHashtable"))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (AllBinaryMidlet__uset_hashtable this (deref l_hashtable))
@@ -223,8 +223,8 @@ fn AllBinaryMidlet__m_getCurrentStateHashtable_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jgetf_NULL_TABLE (StdUtil__s_getInstance_0))
-# jsig AllBinaryMidlet__m_commandAction_2__pOO i64 i64 i64 -> i64
-fn AllBinaryMidlet__m_commandAction_2__pOO (this p_command p_displayable)
+# jsig AllBinaryMidlet__m_commandAction_2__pOO__xCommand_Displayable i64 i64 i64 -> i64
+fn AllBinaryMidlet__m_commandAction_2__pOO__xCommand_Displayable (this p_command p_displayable)
     returning i64
     let this = (jI this)
     let p_command = (jI p_command)

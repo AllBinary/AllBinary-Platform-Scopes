@@ -67,8 +67,8 @@ fn NullOutputStream__m_write_1__pI (this p_b)
     let p_b = (jI p_b)
     local l_b : i64 = p_b
     return 0:i64
-# jsig NullOutputStream__m_write_3__pAII i64 i64 i64 i64 -> i64
-fn NullOutputStream__m_write_3__pAII (this p_b p_off p_len)
+# jsig NullOutputStream__m_write_3__pAII__xbyteA_int_int i64 i64 i64 i64 -> i64
+fn NullOutputStream__m_write_3__pAII__xbyteA_int_int (this p_b p_off p_len)
     returning i64
     let this = (jI this)
     let p_b = (jI p_b)

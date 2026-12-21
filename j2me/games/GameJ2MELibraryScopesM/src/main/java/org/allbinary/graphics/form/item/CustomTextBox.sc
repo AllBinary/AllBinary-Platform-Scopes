@@ -149,7 +149,7 @@ fn CustomTextBox__m_keyPressedByDevice_2__pII (this p_keyCode p_deviceId)
     local l_keyCode : i64 = p_keyCode
     local l_deviceId : i64 = p_deviceId
     loop ()
-        (jm_putF_3__hSOU (CustomTextBox__uget_logUtil this) (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hU (StringMaker__new_0) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (deref l_keyCode))) this (jgetf_KEY_PRESSED (CustomTextBox__uget_gameInputStrings this)))
+        (jm_putF_3__hSOU (CustomTextBox__uget_logUtil this) (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (deref l_keyCode))) this (jgetf_KEY_PRESSED (CustomTextBox__uget_gameInputStrings this)))
         if ((deref jexc) != 0:i64)
             break;
         local l_platformKeyFactory : i64 = (PlatformKeyFactory__s_getInstance_0)
@@ -158,7 +158,7 @@ fn CustomTextBox__m_keyPressedByDevice_2__pII (this p_keyCode p_deviceId)
         local l_input : i64 = (jm_getInstanceById_1__hI (CustomTextBox__uget_inputFactory this) (deref l_keyCode))
         if ((deref jexc) != 0:i64)
             break;
-        if (jt (jm_isSubmission_1__hO (deref l_platformKeyFactory) (deref l_input)))
+        if (jt (jm_isSubmission_1__hO__xInput (deref l_platformKeyFactory) (deref l_input)))
             (jm_submit_0 this)
             if ((deref jexc) != 0:i64)
                 break;
@@ -188,8 +188,8 @@ fn CustomTextBox__m_keyReleasedByDevice_2__pII (this p_keyCode p_deviceId)
     local l_keyCode : i64 = p_keyCode
     local l_deviceId : i64 = p_deviceId
     return 0:i64
-# jsig CustomTextBox__m_paint_1__pO i64 i64 -> i64
-fn CustomTextBox__m_paint_1__pO (this p_graphics)
+# jsig CustomTextBox__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn CustomTextBox__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -208,15 +208,15 @@ fn CustomTextBox__m_paint_1__pO (this p_graphics)
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    (jm_paintXY_3__hOII this (deref l_graphics) 8:i64 (ji ((jm_getHeight_0 (jm_getFont_0 (deref l_graphics))) + 2:i64)))
+    (jm_paintXY_3__hOII__xGraphics_int_int this (deref l_graphics) 8:i64 (ji ((jm_getHeight_0 (jm_getFont_0 (deref l_graphics))) + 2:i64)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (GameCommandCanvas__m_paint_1__hO this (deref l_graphics))
+    (GameCommandCanvas__m_paint_1__hO__xGraphics this (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CustomTextBox__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn CustomTextBox__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig CustomTextBox__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn CustomTextBox__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -225,7 +225,7 @@ fn CustomTextBox__m_paintXY_3__pOII (this p_graphics p_x p_y)
     local l_graphics : i64 = p_graphics
     local l_x : i64 = p_x
     local l_y : i64 = p_y
-    (jm_paintXY_3__hOII (CustomTextBox__uget_textFieldItem this) (deref l_graphics) (deref l_x) (deref l_y))
+    (jm_paintXY_3__hOII__xGraphics_int_int (CustomTextBox__uget_textFieldItem this) (deref l_graphics) (deref l_x) (deref l_y))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

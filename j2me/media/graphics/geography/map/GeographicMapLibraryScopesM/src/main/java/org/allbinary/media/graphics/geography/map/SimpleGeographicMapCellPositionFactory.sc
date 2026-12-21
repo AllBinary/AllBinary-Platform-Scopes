@@ -60,8 +60,8 @@ fn SimpleGeographicMapCellPositionFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig SimpleGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn SimpleGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII (this p_geographicMapInterface p_i_column p_i_row p_columns p_rows p_width p_height)
+# jsig SimpleGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII__xBasicGeographicMap_int_int_int_int_int_int i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn SimpleGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII__xBasicGeographicMap_int_int_int_int_int_int (this p_geographicMapInterface p_i_column p_i_row p_columns p_rows p_width p_height)
     returning i64
     let this = (jI this)
     let p_geographicMapInterface = (jI p_geographicMapInterface)

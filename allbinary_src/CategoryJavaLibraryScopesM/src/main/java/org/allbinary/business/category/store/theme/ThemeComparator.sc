@@ -47,8 +47,8 @@ fn ThemeComparator__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ThemeComparator__m_compare_2__pOO i64 i64 i64 -> i64
-fn ThemeComparator__m_compare_2__pOO (this p_anyType p_object2)
+# jsig ThemeComparator__m_compare_2__pOO__xAny_Any i64 i64 i64 -> i64
+fn ThemeComparator__m_compare_2__pOO__xAny_Any (this p_anyType p_object2)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)

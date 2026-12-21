@@ -60,8 +60,8 @@ fn NullXmlRpcHandler__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig NullXmlRpcHandler__m_execute_2__pSO i64 i64 i64 -> i64
-fn NullXmlRpcHandler__m_execute_2__pSO (this p_method p_params)
+# jsig NullXmlRpcHandler__m_execute_2__pSO__xString_BasicArrayList i64 i64 i64 -> i64
+fn NullXmlRpcHandler__m_execute_2__pSO__xString_BasicArrayList (this p_method p_params)
     returning i64
     let this = (jI this)
     let p_method = (jI p_method)

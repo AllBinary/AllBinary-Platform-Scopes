@@ -50,7 +50,7 @@ fn TouchJ2ME__init_0 (this)
     local l_motionGesturesHandler : i64 = (jm_getMotionGesturesHandler_0 (jm_getMotionGestureRecognizer_0 (TouchJ2ME__uget_motionRecognizer this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addListenerInterface_1__hO (deref l_motionGesturesHandler) (GameMotionGestureListener__new_1 (MotionGestureReceiveInterfaceFactory__s_getInstance_0)))
+    (jm_addListenerInterface_1__hO__xGameMotionGestureListener (deref l_motionGesturesHandler) (GameMotionGestureListener__new_1 (MotionGestureReceiveInterfaceFactory__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

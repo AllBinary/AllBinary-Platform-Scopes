@@ -65,15 +65,15 @@ fn ActivityFractureUtilAPI1__s_getInstance_0 ()
     returning i64
     (ActivityFractureUtilAPI1__clinit)
     return (ActivityFractureUtilAPI1__sget_instance)
-# jsig ActivityFractureUtilAPI1__m_process_1__pO i64 i64 -> i64
-fn ActivityFractureUtilAPI1__m_process_1__pO (this p_activity)
+# jsig ActivityFractureUtilAPI1__m_process_1__pO__xActivity i64 i64 -> i64
+fn ActivityFractureUtilAPI1__m_process_1__pO__xActivity (this p_activity)
     returning i64
     let this = (jI this)
     let p_activity = (jI p_activity)
     local l_activity : i64 = p_activity
     return 0:i64
-# jsig ActivityFractureUtilAPI1__m_setFullScreen_1__pO i64 i64 -> i64
-fn ActivityFractureUtilAPI1__m_setFullScreen_1__pO (this p_activity)
+# jsig ActivityFractureUtilAPI1__m_setFullScreen_1__pO__xActivity i64 i64 -> i64
+fn ActivityFractureUtilAPI1__m_setFullScreen_1__pO__xActivity (this p_activity)
     returning i64
     let this = (jI this)
     let p_activity = (jI p_activity)

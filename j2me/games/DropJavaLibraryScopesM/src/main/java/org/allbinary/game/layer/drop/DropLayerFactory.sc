@@ -91,13 +91,13 @@ fn DropLayerFactory__m_getRandomInstance_0 (this)
     returning i64
     let this = (jI this)
     return (jm_getRandom_1__hO (DropLayerFactory__uget_basicArrayListUtil this) (DropLayerFactory__uget_list this))
-# jsig DropLayerFactory__m_add_1__pO i64 i64 -> i64
-fn DropLayerFactory__m_add_1__pO (this p_layerInterfaceFactoryInterface)
+# jsig DropLayerFactory__m_add_1__pO__xPickedUpLayerInterfaceFactoryInterface i64 i64 -> i64
+fn DropLayerFactory__m_add_1__pO__xPickedUpLayerInterfaceFactoryInterface (this p_layerInterfaceFactoryInterface)
     returning i64
     let this = (jI this)
     let p_layerInterfaceFactoryInterface = (jI p_layerInterfaceFactoryInterface)
     local l_layerInterfaceFactoryInterface : i64 = p_layerInterfaceFactoryInterface
-    (jm_add_1__hO (DropLayerFactory__uget_list this) (deref l_layerInterfaceFactoryInterface))
+    (jm_add_1__hO__xPickedUpLayerInterfaceFactoryInterface (DropLayerFactory__uget_list this) (deref l_layerInterfaceFactoryInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

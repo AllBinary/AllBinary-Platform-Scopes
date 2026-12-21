@@ -52,8 +52,8 @@ fn StoreFrontUsersStatisticsView__new_1 (p_storeFrontUsersStatisticsInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig StoreFrontUsersStatisticsView__m_toXmlNode_1__pO i64 i64 -> i64
-fn StoreFrontUsersStatisticsView__m_toXmlNode_1__pO (this p_document)
+# jsig StoreFrontUsersStatisticsView__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn StoreFrontUsersStatisticsView__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -61,7 +61,7 @@ fn StoreFrontUsersStatisticsView__m_toXmlNode_1__pO (this p_document)
     local l_hashMap : i64 = (jm_toHashMap_0 (StoreFrontUsersStatisticsView__uget_storeFrontUsersStatisticsInterface this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_node : i64 = (ModDomHelper__s_createNameValueNodes_3__hOSO (deref l_document) (jgetf_NAME (StoreFrontUsersStatisticsData__s_getInstance_0)) (deref l_hashMap))
+    local l_node : i64 = (ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap (deref l_document) (jgetf_NAME (StoreFrontUsersStatisticsData__s_getInstance_0)) (deref l_hashMap))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_node)

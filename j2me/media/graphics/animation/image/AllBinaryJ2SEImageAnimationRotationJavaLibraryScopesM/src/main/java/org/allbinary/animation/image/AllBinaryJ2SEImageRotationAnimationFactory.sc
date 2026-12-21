@@ -119,16 +119,16 @@ fn AllBinaryJ2SEImageRotationAnimationFactory__m_getInstance_1__pI (this p_insta
     local l_canvasImage : i64 = (jm_getCanvasImage_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_scaledImage : i64 = (jm_createImage_5__hOIIII (AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil this) (deref l_canvasImage) (jgetf_width (AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor this)) (jgetf_height (AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor this)) (jgetf_scaleWidth (AllBinaryJ2SEImageRotationAnimationFactory__uget_scaleProperties this)) (jgetf_scaleHeight (AllBinaryJ2SEImageRotationAnimationFactory__uget_scaleProperties this)))
+    local l_scaledImage : i64 = (jm_createImage_5__hOIIII__xImage_int_int_int_int (AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil this) (deref l_canvasImage) (jgetf_width (AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor this)) (jgetf_height (AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor this)) (jgetf_scaleWidth (AllBinaryJ2SEImageRotationAnimationFactory__uget_scaleProperties this)) (jgetf_scaleHeight (AllBinaryJ2SEImageRotationAnimationFactory__uget_scaleProperties this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_openGLUtil : i64 = (OpenGLUtil__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    l_scaledImage = (jm_addImage_1__hO (deref l_openGLUtil) (deref l_scaledImage))
+    l_scaledImage = (jm_addImage_1__hO__xImage (deref l_openGLUtil) (deref l_scaledImage))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_copyOfScaledImage : i64 = (jm_createImageForRotation_1__hO (deref l_imageCopyUtil) (deref l_scaledImage))
+    local l_copyOfScaledImage : i64 = (jm_createImageForRotation_1__hO__xImage (deref l_imageCopyUtil) (deref l_scaledImage))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((jt (jb ((jgetf_dx (AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor this)) != 0:i64))) or (jt (jb ((jgetf_dy (AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor this)) != 0:i64))))))

@@ -82,12 +82,12 @@ fn ShippingMethods__m_getShippingInterface_1__pS (this p_name)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N70384 : bool = true
+    local jfirst_N70486 : bool = true
     loop ()
-        if (not (deref jfirst_N70384))
+        if (not (deref jfirst_N70486))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N70384 = false
+        jfirst_N70486 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_shipping = (jm_get_1__hI (ShippingMethods__uget_shippingVector this) (deref l_index))

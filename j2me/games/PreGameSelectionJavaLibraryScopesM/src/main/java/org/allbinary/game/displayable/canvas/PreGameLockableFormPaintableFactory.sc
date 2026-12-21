@@ -52,8 +52,8 @@ fn PreGameLockableFormPaintableFactory__new_1 (p_lockedIndex)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PreGameLockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO i64 i64 -> i64
-fn PreGameLockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO (this p_paintableForm)
+# jsig PreGameLockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm i64 i64 -> i64
+fn PreGameLockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm (this p_paintableForm)
     returning i64
     let this = (jI this)
     let p_paintableForm = (jI p_paintableForm)

@@ -56,8 +56,8 @@ fn RealTimeStoreFrontStatisticsView__new_2 (p_storeFrontStatisticsInterface p_us
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig RealTimeStoreFrontStatisticsView__m_toXmlNode_1__pO i64 i64 -> i64
-fn RealTimeStoreFrontStatisticsView__m_toXmlNode_1__pO (this p_document)
+# jsig RealTimeStoreFrontStatisticsView__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn RealTimeStoreFrontStatisticsView__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -71,7 +71,7 @@ fn RealTimeStoreFrontStatisticsView__m_toXmlNode_1__pO (this p_document)
     local l_storeFrontAdvertisementsStatisticsDomNodeInterface : i64 = (StoreFrontAdvertisementsStatisticsView__new_1 (deref l_storeFrontAdvertisementsStatisticsInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO (deref l_storeFrontAdvertisementsStatisticsDomNodeInterface) (deref l_document)))
+    (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO__xDocument (deref l_storeFrontAdvertisementsStatisticsDomNodeInterface) (deref l_document)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_storeFrontInventoryStatisticsInterface : i64 = (jm_getInventory_0 (RealTimeStoreFrontStatisticsView__uget_storeFrontStatisticsInterface this))
@@ -80,7 +80,7 @@ fn RealTimeStoreFrontStatisticsView__m_toXmlNode_1__pO (this p_document)
     local l_storeFrontInventoryStatisticsDomNodeInterface : i64 = (StoreFrontInventoryStatisticsView__new_1 (deref l_storeFrontInventoryStatisticsInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO (deref l_storeFrontInventoryStatisticsDomNodeInterface) (deref l_document)))
+    (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO__xDocument (deref l_storeFrontInventoryStatisticsDomNodeInterface) (deref l_document)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_storeFrontOrdersHistoryStatisticsInterface : i64 = (jm_getOrders_0 (RealTimeStoreFrontStatisticsView__uget_storeFrontStatisticsInterface this))
@@ -89,7 +89,7 @@ fn RealTimeStoreFrontStatisticsView__m_toXmlNode_1__pO (this p_document)
     local l_storeFrontOrdersHistoryStatisticsDomNodeInterface : i64 = (StoreFrontOrdersHistoryStatisticsView__new_1 (deref l_storeFrontOrdersHistoryStatisticsInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO (deref l_storeFrontOrdersHistoryStatisticsDomNodeInterface) (deref l_document)))
+    (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO__xDocument (deref l_storeFrontOrdersHistoryStatisticsDomNodeInterface) (deref l_document)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((RealTimeStoreFrontStatisticsView__uget_userRole this) == (jgetf_ADMINISTRATOR (UserRoleFactory__s_getInstance_0)))))
@@ -99,7 +99,7 @@ fn RealTimeStoreFrontStatisticsView__m_toXmlNode_1__pO (this p_document)
         local l_storeFrontUsersStatisticsDomNodeInterface : i64 = (StoreFrontUsersStatisticsView__new_1 (deref l_storeFrontUsersStatisticsInterface))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO (deref l_storeFrontUsersStatisticsDomNodeInterface) (deref l_document)))
+        (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO__xDocument (deref l_storeFrontUsersStatisticsDomNodeInterface) (deref l_document)))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;

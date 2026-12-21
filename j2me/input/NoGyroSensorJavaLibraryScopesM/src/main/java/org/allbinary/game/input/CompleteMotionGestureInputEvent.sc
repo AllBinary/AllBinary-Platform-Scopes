@@ -55,7 +55,7 @@ fn CompleteMotionGestureInputEvent__init_2 (this p_name p_motionGestureInput)
     if ((deref jexc) != 0:i64)
         return 0:i64
     loop ()
-        (jm_setMotionGestureInput_1__hO this (deref l_motionGestureInput))
+        (jm_setMotionGestureInput_1__hO__xMotionGestureInput this (deref l_motionGestureInput))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -96,8 +96,8 @@ fn CompleteMotionGestureInputEvent__m_getName_0 (this)
     returning i64
     let this = (jI this)
     return (CompleteMotionGestureInputEvent__uget_name this)
-# jsig CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO i64 i64 -> i64
-fn CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO (this p_motionGestureInput)
+# jsig CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO__xMotionGestureInput i64 i64 -> i64
+fn CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO__xMotionGestureInput (this p_motionGestureInput)
     returning i64
     let this = (jI this)
     let p_motionGestureInput = (jI p_motionGestureInput)

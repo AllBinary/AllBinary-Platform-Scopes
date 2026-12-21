@@ -156,7 +156,7 @@ fn OrderTag__m_doStartTag_0 (this)
             (OrderTag__uset_propertiesHashMap this (jm_createHashMap_0 (StdUtil__s_getInstance_0)))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_put_2__hUS (OrderTag__uget_propertiesHashMap this) (jgetf_NAME (StoreFrontData__s_getInstance_0)) (OrderTag__uget_storeName this))
+            (jm_put_2__hSS (OrderTag__uget_propertiesHashMap this) (jgetf_NAME (StoreFrontData__s_getInstance_0)) (OrderTag__uget_storeName this))
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jb ((jm_compareTo_1__hS (OrderTag__uget_command this) (GLOBALS2__sget_PROCESS)) == 0:i64)))

@@ -65,15 +65,15 @@ fn FontDebugFactory__s_getInstance_0 ()
     returning i64
     (FontDebugFactory__clinit)
     return (FontDebugFactory__sget_instance)
-# jsig FontDebugFactory__m_setFont_2__pOO i64 i64 i64 -> i64
-fn FontDebugFactory__m_setFont_2__pOO (this p_font p_graphics)
+# jsig FontDebugFactory__m_setFont_2__pOO__xFont_Graphics i64 i64 i64 -> i64
+fn FontDebugFactory__m_setFont_2__pOO__xFont_Graphics (this p_font p_graphics)
     returning i64
     let this = (jI this)
     let p_font = (jI p_font)
     let p_graphics = (jI p_graphics)
     local l_font : i64 = p_font
     local l_graphics : i64 = p_graphics
-    (jm_setFont_1__hO (deref l_graphics) (deref l_font))
+    (jm_setFont_1__hO__xFont (deref l_graphics) (deref l_font))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

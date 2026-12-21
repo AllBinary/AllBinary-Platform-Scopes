@@ -79,8 +79,8 @@ fn VectorExplosionGenerator__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig VectorExplosionGenerator__m_createList_3__pOIO i64 i64 i64 i64 -> i64
-fn VectorExplosionGenerator__m_createList_3__pOIO (this p_list p_howMuch p_type)
+# jsig VectorExplosionGenerator__m_createList_3__pOIO__xBasicArrayList_int_VectorExplosionType i64 i64 i64 i64 -> i64
+fn VectorExplosionGenerator__m_createList_3__pOIO__xBasicArrayList_int_VectorExplosionType (this p_list p_howMuch p_type)
     returning i64
     let this = (jI this)
     let p_list = (jI p_list)
@@ -117,9 +117,9 @@ fn VectorExplosionGenerator__m_createList_3__pOIO (this p_list p_howMuch p_type)
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (jm_createListFromPoints_4__hOAIO this (deref l_list) (deref l_points) (deref l_howMuch) (deref l_type))
-# jsig VectorExplosionGenerator__m_getInstance_3__pAIO i64 i64 i64 i64 -> i64
-fn VectorExplosionGenerator__m_getInstance_3__pAIO (this p_points p_howMuch p_type)
+    return (jm_createListFromPoints_4__hOAIO__xBasicArrayList_intAA_int_VectorExplosionType this (deref l_list) (deref l_points) (deref l_howMuch) (deref l_type))
+# jsig VectorExplosionGenerator__m_getInstance_3__pAIO__xintAA_int_VectorExplosionType i64 i64 i64 i64 -> i64
+fn VectorExplosionGenerator__m_getInstance_3__pAIO__xintAA_int_VectorExplosionType (this p_points p_howMuch p_type)
     returning i64
     let this = (jI this)
     let p_points = (jI p_points)
@@ -128,18 +128,18 @@ fn VectorExplosionGenerator__m_getInstance_3__pAIO (this p_points p_howMuch p_ty
     local l_points : i64 = p_points
     local l_howMuch : i64 = p_howMuch
     local l_type : i64 = p_type
-    local l_pointsBasicArrayList : i64 = (jm_getInstanceStartFrame_4__hAIOZ this (deref l_points) (deref l_howMuch) (deref l_type) 1:i64)
+    local l_pointsBasicArrayList : i64 = (jm_getInstanceStartFrame_4__hAIOZ__xintAA_int_VectorExplosionType_boolean this (deref l_points) (deref l_howMuch) (deref l_type) 1:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_tempBasicArrayList : i64 = (jr_aget (jgetf_objectArray (deref l_pointsBasicArrayList)) 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_newPoints : i64 = (jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI (VectorExplosionGenerator__uget_vectorAnimationUtil this) (deref l_pointsBasicArrayList) (jm_size_0 (deref l_tempBasicArrayList)))
+    local l_newPoints : i64 = (jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int (VectorExplosionGenerator__uget_vectorAnimationUtil this) (deref l_pointsBasicArrayList) (jm_size_0 (deref l_tempBasicArrayList)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_newPoints)
-# jsig VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ i64 i64 i64 i64 i64 -> i64
-fn VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ (this p_points p_howMuch p_type p_startFrame)
+# jsig VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ__xintAA_int_VectorExplosionType_boolean i64 i64 i64 i64 i64 -> i64
+fn VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ__xintAA_int_VectorExplosionType_boolean (this p_points p_howMuch p_type p_startFrame)
     returning i64
     let this = (jI this)
     let p_points = (jI p_points)
@@ -154,7 +154,7 @@ fn VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ (this p_points p_h
         local l_pointsBasicArrayList : i64 = (BasicArrayListS__new_1 (deref l_howMuch))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (deref l_pointsBasicArrayList) (jm_createPointsBasicArrayList_1__hA this (deref l_points)))
+        (jm_add_1__hO (deref l_pointsBasicArrayList) (jm_createPointsBasicArrayList_1__hA__xintAA this (deref l_points)))
         if ((deref jexc) != 0:i64)
             break;
         local l_frameIndex : i64 = 0:i64
@@ -165,10 +165,10 @@ fn VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ (this p_points p_h
                 l_tempBasicArrayList = (jr_aget (jgetf_objectArray (deref l_pointsBasicArrayList)) (deref l_frameIndex))
                 if ((deref jexc) != 0:i64)
                     break;
-                l_pointBasicArrayList = (jm_createListFromPoints_4__hOAIO this (deref l_tempBasicArrayList) (deref l_points) (deref l_howMuch) (deref l_type))
+                l_pointBasicArrayList = (jm_createListFromPoints_4__hOAIO__xBasicArrayList_intAA_int_VectorExplosionType this (deref l_tempBasicArrayList) (deref l_points) (deref l_howMuch) (deref l_type))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_add_1__hO (deref l_pointsBasicArrayList) (deref l_pointBasicArrayList))
+                (jm_add_1__hO__xBasicArrayList (deref l_pointsBasicArrayList) (deref l_pointBasicArrayList))
                 if ((deref jexc) != 0:i64)
                     break;
                 l_frameIndex = (ji ((deref l_frameIndex) + 1:i64))
@@ -193,8 +193,8 @@ fn VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ (this p_points p_h
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig VectorExplosionGenerator__m_createListFromPoints_4__pOAIO i64 i64 i64 i64 i64 -> i64
-fn VectorExplosionGenerator__m_createListFromPoints_4__pOAIO (this p_tempBasicArrayList p_points p_howMuch p_type)
+# jsig VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayList_intAA_int_VectorExplosionType i64 i64 i64 i64 i64 -> i64
+fn VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayList_intAA_int_VectorExplosionType (this p_tempBasicArrayList p_points p_howMuch p_type)
     returning i64
     let this = (jI this)
     let p_tempBasicArrayList = (jI p_tempBasicArrayList)
@@ -228,11 +228,11 @@ fn VectorExplosionGenerator__m_createListFromPoints_4__pOAIO (this p_tempBasicAr
                     break;
             if ((deref jexc) != 0:i64)
                 break;
-            l_sectionBasicArrayList = (RandomTranslation__s_getInstance_2__hOI (deref l_sectionBasicArrayList) (deref l_howMuch))
+            l_sectionBasicArrayList = (RandomTranslation__s_getInstance_2__hOI__xBasicArrayList_int (deref l_sectionBasicArrayList) (deref l_howMuch))
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jb ((deref l_type) == (VectorExplosionGenerator__uget_ROTATION this))))
-                l_sectionBasicArrayList = (jm_getInstanceList_2__hOI (VectorExplosionGenerator__uget_randomRotationFactory this) (deref l_sectionBasicArrayList) (deref l_howMuch))
+                l_sectionBasicArrayList = (jm_getInstanceList_2__hOI__xBasicArrayList_int (VectorExplosionGenerator__uget_randomRotationFactory this) (deref l_sectionBasicArrayList) (deref l_howMuch))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
@@ -270,8 +270,8 @@ fn VectorExplosionGenerator__m_createListFromPoints_4__pOAIO (this p_tempBasicAr
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_pointBasicArrayList)
-# jsig VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA i64 i64 -> i64
-fn VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA (this p_points)
+# jsig VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA__xintAA i64 i64 -> i64
+fn VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA__xintAA (this p_points)
     returning i64
     let this = (jI this)
     let p_points = (jI p_points)

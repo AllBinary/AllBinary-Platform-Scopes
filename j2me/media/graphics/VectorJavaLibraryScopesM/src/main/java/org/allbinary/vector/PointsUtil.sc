@@ -65,8 +65,8 @@ fn PointsUtil__s_getInstance_0 ()
     returning i64
     (PointsUtil__clinit)
     return (PointsUtil__sget_instance)
-# jsig PointsUtil__m_adjustXY_3__pAII i64 i64 i64 i64 -> i64
-fn PointsUtil__m_adjustXY_3__pAII (this p_points p_x p_y)
+# jsig PointsUtil__m_adjustXY_3__pAII__xintAAA_int_int i64 i64 i64 i64 -> i64
+fn PointsUtil__m_adjustXY_3__pAII__xintAAA_int_int (this p_points p_x p_y)
     returning i64
     let this = (jI this)
     let p_points = (jI p_points)
@@ -126,17 +126,17 @@ fn PointsUtil__m_adjustXY_3__pAII (this p_points p_x p_y)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_newPoints)
-# jsig PointsUtil__m_adjust_2__pAI i64 i64 i64 -> i64
-fn PointsUtil__m_adjust_2__pAI (this p_points p_both)
+# jsig PointsUtil__m_adjust_2__pAI__xintAA_int i64 i64 i64 -> i64
+fn PointsUtil__m_adjust_2__pAI__xintAA_int (this p_points p_both)
     returning i64
     let this = (jI this)
     let p_points = (jI p_points)
     let p_both = (jI p_both)
     local l_points : i64 = p_points
     local l_both : i64 = p_both
-    return (jm_adjust_3__hAII this (deref l_points) (deref l_both) (deref l_both))
-# jsig PointsUtil__m_adjust_3__pAII i64 i64 i64 i64 -> i64
-fn PointsUtil__m_adjust_3__pAII (this p_points p_x p_y)
+    return (jm_adjust_3__hAII__xintAA_int_int this (deref l_points) (deref l_both) (deref l_both))
+# jsig PointsUtil__m_adjust_3__pAII__xintAA_int_int i64 i64 i64 i64 -> i64
+fn PointsUtil__m_adjust_3__pAII__xintAA_int_int (this p_points p_x p_y)
     returning i64
     let this = (jI this)
     let p_points = (jI p_points)

@@ -63,8 +63,8 @@ fn HighScoresPaintable__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig HighScoresPaintable__m_updateMeasurement_1__pO i64 i64 -> i64
-fn HighScoresPaintable__m_updateMeasurement_1__pO (this p_graphics)
+# jsig HighScoresPaintable__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn HighScoresPaintable__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -79,8 +79,8 @@ fn HighScoresPaintable__m_updateMeasurement_1__pO (this p_graphics)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig HighScoresPaintable__m_onEvent_1__pO i64 i64 -> i64
-fn HighScoresPaintable__m_onEvent_1__pO (this p_eventObject)
+# jsig HighScoresPaintable__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn HighScoresPaintable__m_onEvent_1__pO__xAllBinaryEventObject (this p_eventObject)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
@@ -90,13 +90,13 @@ fn HighScoresPaintable__m_onEvent_1__pO (this p_eventObject)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig HighScoresPaintable__m_paint_1__pO i64 i64 -> i64
-fn HighScoresPaintable__m_paint_1__pO (this p_graphics)
+# jsig HighScoresPaintable__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn HighScoresPaintable__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_process_1__hO (HighScoresPaintable__uget_myFontProcessor this) (deref l_graphics))
+    (jm_process_1__hO__xGraphics (HighScoresPaintable__uget_myFontProcessor this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_width : i64 = (jm_getLastWidth_0 (HighScoresPaintable__uget_displayInfoSingleton this))
@@ -177,8 +177,8 @@ fn HighScoresPaintable__m_paint_1__pO (this p_graphics)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig HighScoresPaintable__m_setBasicColorP_1__pO i64 i64 -> i64
-fn HighScoresPaintable__m_setBasicColorP_1__pO (this p_basicColor)
+# jsig HighScoresPaintable__m_setBasicColorP_1__pO__xBasicColor i64 i64 -> i64
+fn HighScoresPaintable__m_setBasicColorP_1__pO__xBasicColor (this p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)
@@ -190,8 +190,8 @@ fn HighScoresPaintable__m_getBasicColorP_0 (this)
     returning i64
     let this = (jI this)
     return (HighScoresPaintable__uget_basicColor this)
-# jsig HighScoresPaintable__m_setHighScores_1__pO i64 i64 -> i64
-fn HighScoresPaintable__m_setHighScores_1__pO (this p_highScores)
+# jsig HighScoresPaintable__m_setHighScores_1__pO__xHighScores i64 i64 -> i64
+fn HighScoresPaintable__m_setHighScores_1__pO__xHighScores (this p_highScores)
     returning i64
     let this = (jI this)
     let p_highScores = (jI p_highScores)

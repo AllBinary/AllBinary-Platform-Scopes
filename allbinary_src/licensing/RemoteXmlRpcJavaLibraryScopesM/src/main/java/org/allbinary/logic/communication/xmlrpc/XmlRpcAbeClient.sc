@@ -152,8 +152,8 @@ fn XmlRpcAbeClient__new_2 (p_clientInfo p_remoteMethod)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig XmlRpcAbeClient__m_get_1__pO i64 i64 -> i64
-fn XmlRpcAbeClient__m_get_1__pO (this p_anyType)
+# jsig XmlRpcAbeClient__m_get_1__pO__xAny i64 i64 -> i64
+fn XmlRpcAbeClient__m_get_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
@@ -162,8 +162,8 @@ fn XmlRpcAbeClient__m_get_1__pO (this p_anyType)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))
-# jsig XmlRpcAbeClient__m_tryAnother_1__pO i64 i64 -> i64
-fn XmlRpcAbeClient__m_tryAnother_1__pO (this p_anyType)
+# jsig XmlRpcAbeClient__m_tryAnother_1__pO__xAny i64 i64 -> i64
+fn XmlRpcAbeClient__m_tryAnother_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
@@ -179,7 +179,7 @@ fn XmlRpcAbeClient__m_tryAnother_1__pO (this p_anyType)
             return 0:i64
         _;
     if (jt (jb ((jt (jb ((XmlRpcAbeClient__u_getServer_0 this) != (XmlRpcAbeClient__u_getStart_0 this)))) and (jt (jnot (XmlRpcAbeClient__u_isIsDone_0 this))))))
-        return (jm_get_1__hO this (deref l_anyType))
+        return (jm_get_1__hO__xAny this (deref l_anyType))
     else
         (jm_setIsDone_1__hZ this 1:i64)
         if ((deref jexc) != 0:i64)
@@ -199,8 +199,8 @@ fn XmlRpcAbeClient__m_getClient_0 (this)
     returning i64
     let this = (jI this)
     return (XmlRpcAbeClient__uget_client this)
-# jsig XmlRpcAbeClient__m_setClient_1__pO i64 i64 -> i64
-fn XmlRpcAbeClient__m_setClient_1__pO (this p_client)
+# jsig XmlRpcAbeClient__m_setClient_1__pO__xXmlRpcClient i64 i64 -> i64
+fn XmlRpcAbeClient__m_setClient_1__pO__xXmlRpcClient (this p_client)
     returning i64
     let this = (jI this)
     let p_client = (jI p_client)

@@ -52,7 +52,7 @@ fn AdvancedRTSLayerFormFactory__init_2 (this p_label p_itemArrayFactoryInterface
         local l_items : i64 = (jm_getItems_0 (deref l_itemArrayFactoryInterface))
         if ((deref jexc) != 0:i64)
             break;
-        l_scrollSelectionForm = (RTSScrollSelectionFormFactory__s_getInstance_2__hSA (deref l_label) (deref l_items))
+        l_scrollSelectionForm = (RTSScrollSelectionFormFactory__s_getInstance_2__hSA__xString_ABCustomItemA (deref l_label) (deref l_items))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -81,8 +81,8 @@ fn AdvancedRTSLayerFormFactory__new_2 (p_label p_itemArrayFactoryInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AdvancedRTSLayerFormFactory__m_getInstance_1__pO i64 i64 -> i64
-fn AdvancedRTSLayerFormFactory__m_getInstance_1__pO (this p_rtsLayer)
+# jsig AdvancedRTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer i64 i64 -> i64
+fn AdvancedRTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer (this p_rtsLayer)
     returning i64
     let this = (jI this)
     let p_rtsLayer = (jI p_rtsLayer)

@@ -143,7 +143,7 @@ fn StaticPagesRequestHelper__m_generateStaticPages_0 (this)
         local l_searchRequest : i64 = (SearchRequest__new_6 0:i64 (StaticPagesRequestHelper__uget_searchParams this) (StaticPagesRequestHelper__uget_xslFile this) (deref l_contentType) (jm_getPropertiesHashMap_0 this) (jm_getPageContext_0 this))
         if ((deref jexc) != 0:i64)
             break;
-        local l_success : i64 = (jm_generateAll_1__hS (ProductListingFactory__s_getInstance_1__hO (deref l_searchRequest)) (StaticPagesRequestHelper__uget_storeName this))
+        local l_success : i64 = (jm_generateAll_1__hS (ProductListingFactory__s_getInstance_1__hO__xSearchRequest (deref l_searchRequest)) (StaticPagesRequestHelper__uget_storeName this))
         if ((deref jexc) != 0:i64)
             break;
         (jm_email_0 this)
@@ -182,7 +182,7 @@ fn StaticPagesRequestHelper__m_makePublic_0 (this)
         local l_toAbPath : i64 = (AbPath__new_2 (jr_concat (jr_concat (jr_concat (URLGLOBALS__s_getWebappPath_0) (jm_getName_0 (deref l_storeFrontInterface))) (jgetf_SEPARATOR (AbPathData__s_getInstance_0))) (jm_getStaticPath_0 (deref l_storeFrontInterface))) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_copy_2__hOO (FileUtil__s_getInstance_0) (deref l_fromAbPath) (deref l_toAbPath))
+        (jm_copy_2__hOO__xAbPath_AbPath (FileUtil__s_getInstance_0) (deref l_fromAbPath) (deref l_toAbPath))
         if ((deref jexc) != 0:i64)
             break;
         local l_success : i64 = (jr_str "Made Public")

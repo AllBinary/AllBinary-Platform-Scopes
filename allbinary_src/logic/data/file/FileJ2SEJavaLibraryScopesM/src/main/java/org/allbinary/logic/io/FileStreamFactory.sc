@@ -82,10 +82,10 @@ fn FileStreamFactory__m_getFileInputStreamInstance_2__pSS (this p_path p_fileNam
     local l_FILEABPATH : i64 = (AbPath__new_2 (deref l_path) (deref l_fileName))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_file : i64 = (AbFile__s_createAbFileFromAbPath_1__hO (deref l_FILEABPATH))
+    local l_file : i64 = (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath (deref l_FILEABPATH))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (AbFileInputStream__s_createFromAbFile_1__hO (deref l_file))
+    return (AbFileInputStream__s_createFromAbFile_1__hO__xAbFile (deref l_file))
 # jsig FileStreamFactory__m_getFileOutputStreamInstance_2__pSS i64 i64 i64 -> i64
 fn FileStreamFactory__m_getFileOutputStreamInstance_2__pSS (this p_path p_fileName)
     returning i64
@@ -97,7 +97,7 @@ fn FileStreamFactory__m_getFileOutputStreamInstance_2__pSS (this p_path p_fileNa
     local l_FILEABPATH : i64 = (AbPath__new_2 (deref l_path) (deref l_fileName))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_file : i64 = (AbFile__s_createAbFileFromAbPath_1__hO (deref l_FILEABPATH))
+    local l_file : i64 = (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath (deref l_FILEABPATH))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jm_exists_0 (deref l_file)))
@@ -108,7 +108,7 @@ fn FileStreamFactory__m_getFileOutputStreamInstance_2__pSS (this p_path p_fileNa
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    return (AbFileOutputStream__s_createFromAbFile_1__hO (deref l_file))
+    return (AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile (deref l_file))
 # jsig FileStreamFactory__m_delete_2__pSS i64 i64 i64 -> i64
 fn FileStreamFactory__m_delete_2__pSS (this p_path p_fileName)
     returning i64
@@ -120,7 +120,7 @@ fn FileStreamFactory__m_delete_2__pSS (this p_path p_fileName)
     local l_FILEABPATH : i64 = (AbPath__new_2 (deref l_path) (deref l_fileName))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_file : i64 = (AbFile__s_createAbFileFromAbPath_1__hO (deref l_FILEABPATH))
+    local l_file : i64 = (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath (deref l_FILEABPATH))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_delete_0 (deref l_file))

@@ -75,8 +75,8 @@ fn SelectionHudPaintable__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig SelectionHudPaintable__m_updateMeasurement_1__pO i64 i64 -> i64
-fn SelectionHudPaintable__m_updateMeasurement_1__pO (this p_graphics)
+# jsig SelectionHudPaintable__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn SelectionHudPaintable__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -136,8 +136,8 @@ fn SelectionHudPaintable__m_getPrimitiveLongUtil_0 (this)
     returning i64
     let this = (jI this)
     return (SelectionHudPaintable__uget_primitiveLongUtil this)
-# jsig SelectionHudPaintable__m_setAnimationInterface_1__pO i64 i64 -> i64
-fn SelectionHudPaintable__m_setAnimationInterface_1__pO (this p_animationInterface)
+# jsig SelectionHudPaintable__m_setAnimationInterface_1__pO__xAnimation i64 i64 -> i64
+fn SelectionHudPaintable__m_setAnimationInterface_1__pO__xAnimation (this p_animationInterface)
     returning i64
     let this = (jI this)
     let p_animationInterface = (jI p_animationInterface)
@@ -162,8 +162,8 @@ fn SelectionHudPaintable__m_getName_0 (this)
     returning i64
     let this = (jI this)
     return (SelectionHudPaintable__uget_name this)
-# jsig SelectionHudPaintable__m_setBasicColorP_1__pO i64 i64 -> i64
-fn SelectionHudPaintable__m_setBasicColorP_1__pO (this p_basicColor)
+# jsig SelectionHudPaintable__m_setBasicColorP_1__pO__xBasicColor i64 i64 -> i64
+fn SelectionHudPaintable__m_setBasicColorP_1__pO__xBasicColor (this p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)
@@ -214,13 +214,13 @@ fn SelectionHudPaintable__m_getX_0 (this)
     returning i64
     let this = (jI this)
     return (SelectionHudPaintable__uget_x this)
-# jsig SelectionHudPaintable__m_paint_1__pO i64 i64 -> i64
-fn SelectionHudPaintable__m_paint_1__pO (this p_graphics)
+# jsig SelectionHudPaintable__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn SelectionHudPaintable__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_process_1__hO (SelectionHudPaintable__uget_myFontProcessor this) (deref l_graphics))
+    (jm_process_1__hO__xGraphics (SelectionHudPaintable__uget_myFontProcessor this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setColor_1__hI (deref l_graphics) (SelectionHudPaintable__uget_backgroundColor this))

@@ -47,8 +47,8 @@ fn Movement__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig Movement__m_init_3__pOII i64 i64 i64 i64 -> i64
-fn Movement__m_init_3__pOII (this p_speedBasicDecimal p_angle p_otherAngle)
+# jsig Movement__m_init_3__pOII__xBasicDecimal_int_int i64 i64 i64 i64 -> i64
+fn Movement__m_init_3__pOII__xBasicDecimal_int_int (this p_speedBasicDecimal p_angle p_otherAngle)
     returning i64
     let this = (jI this)
     let p_speedBasicDecimal = (jI p_speedBasicDecimal)
@@ -58,8 +58,8 @@ fn Movement__m_init_3__pOII (this p_speedBasicDecimal p_angle p_otherAngle)
     local l_angle : i64 = p_angle
     local l_otherAngle : i64 = p_otherAngle
     return 0:i64
-# jsig Movement__m_process_1__pO i64 i64 -> i64
-fn Movement__m_process_1__pO (this p_layer)
+# jsig Movement__m_process_1__pO__xAllBinaryGameLayer i64 i64 -> i64
+fn Movement__m_process_1__pO__xAllBinaryGameLayer (this p_layer)
     returning i64
     let this = (jI this)
     let p_layer = (jI p_layer)

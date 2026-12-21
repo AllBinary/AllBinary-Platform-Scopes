@@ -149,7 +149,7 @@ fn WeaponProperties__init_5 (this p_reloadTime p_targetingTime p_speed p_damage 
     (jm_setDissipation_1__hI this (deref l_dissipation))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setSpeed_1__hO this (BasicDecimal__new_1 (deref l_speed)))
+    (jm_setSpeed_1__hO__xBasicDecimal this (BasicDecimal__new_1 (deref l_speed)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_dissipation) != (WeaponProperties__uget_ZERO this))))
@@ -210,8 +210,8 @@ fn WeaponProperties__m_getSpeed_0 (this)
     returning i64
     let this = (jI this)
     return (WeaponProperties__uget_speed this)
-# jsig WeaponProperties__m_setSpeed_1__pO i64 i64 -> i64
-fn WeaponProperties__m_setSpeed_1__pO (this p_speed)
+# jsig WeaponProperties__m_setSpeed_1__pO__xBasicDecimal i64 i64 -> i64
+fn WeaponProperties__m_setSpeed_1__pO__xBasicDecimal (this p_speed)
     returning i64
     let this = (jI this)
     let p_speed = (jI p_speed)

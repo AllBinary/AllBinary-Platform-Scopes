@@ -57,10 +57,10 @@ fn BufferedIOUtil__s_copy_2__pOO (p_backupFile p_backupFileBak)
     local l_line : i64 = (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_tmpOut : i64 = (BufferedWriter__new_1 (FileWriter__new_1 (AbFileNativeUtil__s_get_1__hO (deref l_backupFileBak))))
+    local l_tmpOut : i64 = (BufferedWriter__new_1 (FileWriter__new_1 (AbFileNativeUtil__s_get_1__hO__xAbFile (deref l_backupFileBak))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_tmpIn : i64 = (BufferedReader__new_1 (FileReader__new_1 (AbFileNativeUtil__s_get_1__hO (deref l_backupFile))))
+    local l_tmpIn : i64 = (BufferedReader__new_1 (FileReader__new_1 (AbFileNativeUtil__s_get_1__hO__xAbFile (deref l_backupFile))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     loop ()

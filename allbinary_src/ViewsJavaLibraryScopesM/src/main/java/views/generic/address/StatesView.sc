@@ -54,8 +54,8 @@ fn StatesView__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig StatesView__m_toXmlNode_1__pO i64 i64 -> i64
-fn StatesView__m_toXmlNode_1__pO (this p_document)
+# jsig StatesView__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn StatesView__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -75,7 +75,7 @@ fn StatesView__m_toXmlNode_1__pO (this p_document)
                 local l_option : i64 = (jm_next_0 (deref l_lineReader))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSS (deref l_document) (StreetAddressData__sget_STATE) (deref l_option)))
+                (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String (deref l_document) (StreetAddressData__sget_STATE) (deref l_option)))
                 if ((deref jexc) != 0:i64)
                     break;
                 repeat;

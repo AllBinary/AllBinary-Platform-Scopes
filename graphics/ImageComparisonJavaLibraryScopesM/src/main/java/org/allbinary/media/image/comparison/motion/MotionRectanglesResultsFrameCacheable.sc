@@ -43,7 +43,7 @@ fn MotionRectanglesResultsFrameCacheable__init_2 (this p_motionRectangles p_fram
         return 0:i64
     (MotionRectanglesResultsFrameCacheable__initFields this)
     (MotionRectanglesResultsFrameCacheable__uset_frame this (deref l_frame))
-    (jm_setMotionRectangles_1__hO this (deref l_motionRectangles))
+    (jm_setMotionRectangles_1__hO__xMotionRectangles this (deref l_motionRectangles))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -68,8 +68,8 @@ fn MotionRectanglesResultsFrameCacheable__m_getMotionRectangles_0 (this)
     returning i64
     let this = (jI this)
     return (MotionRectanglesResultsFrameCacheable__uget_motionRectangles this)
-# jsig MotionRectanglesResultsFrameCacheable__m_setMotionRectangles_1__pO i64 i64 -> i64
-fn MotionRectanglesResultsFrameCacheable__m_setMotionRectangles_1__pO (this p_motionRectangles)
+# jsig MotionRectanglesResultsFrameCacheable__m_setMotionRectangles_1__pO__xMotionRectangles i64 i64 -> i64
+fn MotionRectanglesResultsFrameCacheable__m_setMotionRectangles_1__pO__xMotionRectangles (this p_motionRectangles)
     returning i64
     let this = (jI this)
     let p_motionRectangles = (jI p_motionRectangles)

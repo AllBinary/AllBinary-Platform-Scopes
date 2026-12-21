@@ -88,8 +88,8 @@ fn OpenGLUtil__s_getInstance_0 ()
     returning i64
     (OpenGLUtil__clinit)
     return (OpenGLUtil__sget_instance)
-# jsig OpenGLUtil__m_onSurfaceCreated_1__pO i64 i64 -> i64
-fn OpenGLUtil__m_onSurfaceCreated_1__pO (this p_gl)
+# jsig OpenGLUtil__m_onSurfaceCreated_1__pO__xGL10 i64 i64 -> i64
+fn OpenGLUtil__m_onSurfaceCreated_1__pO__xGL10 (this p_gl)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -112,8 +112,8 @@ fn OpenGLUtil__m_onSurfaceCreated_1__pO (this p_gl)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OpenGLUtil__m_onSurfaceCreated_2__pOO i64 i64 i64 -> i64
-fn OpenGLUtil__m_onSurfaceCreated_2__pOO (this p_gl p_loadTextures)
+# jsig OpenGLUtil__m_onSurfaceCreated_2__pOO__xGL10_LoadTextures i64 i64 i64 -> i64
+fn OpenGLUtil__m_onSurfaceCreated_2__pOO__xGL10_LoadTextures (this p_gl p_loadTextures)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -121,10 +121,10 @@ fn OpenGLUtil__m_onSurfaceCreated_2__pOO (this p_gl p_loadTextures)
     local l_gl : i64 = p_gl
     local l_loadTextures : i64 = p_loadTextures
     loop ()
-        (jm_load_1__hO (deref l_loadTextures) (deref l_gl))
+        (jm_load_1__hO__xGL10 (deref l_loadTextures) (deref l_gl))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_logError_1__hO (OpenGLLogUtil__s_getInstance_0) (deref l_gl))
+        (jm_logError_1__hO__xGL10 (OpenGLLogUtil__s_getInstance_0) (deref l_gl))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -138,8 +138,8 @@ fn OpenGLUtil__m_onSurfaceCreated_2__pOO (this p_gl p_loadTextures)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OpenGLUtil__m_onSurfaceChanged_2__pOO i64 i64 i64 -> i64
-fn OpenGLUtil__m_onSurfaceChanged_2__pOO (this p_gl p_graphics)
+# jsig OpenGLUtil__m_onSurfaceChanged_2__pOO__xGL10_OpenGLESGraphics i64 i64 i64 -> i64
+fn OpenGLUtil__m_onSurfaceChanged_2__pOO__xGL10_OpenGLESGraphics (this p_gl p_graphics)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -158,30 +158,30 @@ fn OpenGLUtil__m_onSurfaceChanged_2__pOO (this p_gl p_graphics)
     local l_progressCanvas : i64 = (ProgressCanvasFactory__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_update_1__hO (deref l_progressCanvas) (deref l_graphics))
+    (jm_update_1__hO__xOpenGLESGraphics (deref l_progressCanvas) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_update_1__hO (OpenGLImageCacheFactory__s_getInstance_0) (deref l_gl))
+    (jm_update_1__hO__xGL10 (OpenGLImageCacheFactory__s_getInstance_0) (deref l_gl))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_processRunnables_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_set_1__hO this (deref l_gl))
+    (jm_set_1__hO__xGL10 this (deref l_gl))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OpenGLUtil__m_addImage_1__pO i64 i64 -> i64
-fn OpenGLUtil__m_addImage_1__pO (this p_image)
+# jsig OpenGLUtil__m_addImage_1__pO__xImage i64 i64 -> i64
+fn OpenGLUtil__m_addImage_1__pO__xImage (this p_image)
     returning i64
     let this = (jI this)
     let p_image = (jI p_image)
     local l_image : i64 = p_image
-    local l_encapsulateImage : i64 = (jm_encapsulate_1__hO (OpenGLUtil__uget_preResourceImageUtil this) (deref l_image))
+    local l_encapsulateImage : i64 = (jm_encapsulate_1__hO__xImage (OpenGLUtil__uget_preResourceImageUtil this) (deref l_image))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_encapsulateImage) != (deref l_image))))
-        (jm_add_1__hO (OpenGLUtil__uget_list this) (deref l_encapsulateImage))
+        (jm_add_1__hO__xImage (OpenGLUtil__uget_list this) (deref l_encapsulateImage))
         if ((deref jexc) != 0:i64)
             return 0:i64
         return (deref l_encapsulateImage)
@@ -194,14 +194,14 @@ fn OpenGLUtil__m_clear_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OpenGLUtil__m_addRunnable_1__pO i64 i64 -> i64
-fn OpenGLUtil__m_addRunnable_1__pO (this p_runnable)
+# jsig OpenGLUtil__m_addRunnable_1__pO__xRunnable i64 i64 -> i64
+fn OpenGLUtil__m_addRunnable_1__pO__xRunnable (this p_runnable)
     returning i64
     let this = (jI this)
     let p_runnable = (jI p_runnable)
     local l_runnable : i64 = p_runnable
-    if (jt (jnot (jm_contains_1__hO (OpenGLUtil__uget_runnableList this) (deref l_runnable))))
-        (jm_add_1__hO (OpenGLUtil__uget_runnableList this) (deref l_runnable))
+    if (jt (jnot (jm_contains_1__hO__xRunnable (OpenGLUtil__uget_runnableList this) (deref l_runnable))))
+        (jm_add_1__hO__xRunnable (OpenGLUtil__uget_runnableList this) (deref l_runnable))
         if ((deref jexc) != 0:i64)
             return 0:i64
         (jm_add_1__hS (OpenGLUtil__uget_displayInfoSingleton this) (jgetf_SCALED_IMAGES (OpenGLUtil__uget_canvasStrings this)))
@@ -218,12 +218,12 @@ fn OpenGLUtil__m_processRunnables_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N88818 : bool = true
+    local jfirst_N88931 : bool = true
     loop ()
-        if (not (deref jfirst_N88818))
+        if (not (deref jfirst_N88931))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N88818 = false
+        jfirst_N88931 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_runnable = (jm_get_1__hI (OpenGLUtil__uget_runnableList this) (deref l_index))
@@ -239,8 +239,8 @@ fn OpenGLUtil__m_processRunnables_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OpenGLUtil__m_set_1__pO i64 i64 -> i64
-fn OpenGLUtil__m_set_1__pO (this p_gl)
+# jsig OpenGLUtil__m_set_1__pO__xGL10 i64 i64 -> i64
+fn OpenGLUtil__m_set_1__pO__xGL10 (this p_gl)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -250,18 +250,18 @@ fn OpenGLUtil__m_set_1__pO (this p_gl)
         return 0:i64
     local l_image : i64 = 0:i64
     local l_index2 : i64 = 0:i64
-    local jfirst_N89117 : bool = true
+    local jfirst_N89230 : bool = true
     loop ()
-        if (not (deref jfirst_N89117))
+        if (not (deref jfirst_N89230))
             l_index2 = (ji ((deref l_index2) + 1:i64))
             _;
-        jfirst_N89117 = false
+        jfirst_N89230 = false
         if (not (jt (jb ((deref l_index2) < (deref l_size)))))
             break;
         l_image = (jm_get_1__hI (OpenGLUtil__uget_list this) (deref l_index2))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_set_1__hO (deref l_image) (deref l_gl))
+        (jm_set_1__hO__xGL10 (deref l_image) (deref l_gl))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

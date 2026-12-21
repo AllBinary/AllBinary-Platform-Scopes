@@ -56,8 +56,8 @@ fn HtmlMetaAttributeData__new_2 (p_id p_value)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig HtmlMetaAttributeData__m_equals_1__pO i64 i64 -> i64
-fn HtmlMetaAttributeData__m_equals_1__pO (this p_htmlMetaAttributeData)
+# jsig HtmlMetaAttributeData__m_equals_1__pO__xHtmlMetaAttributeData i64 i64 -> i64
+fn HtmlMetaAttributeData__m_equals_1__pO__xHtmlMetaAttributeData (this p_htmlMetaAttributeData)
     returning i64
     let this = (jI this)
     let p_htmlMetaAttributeData = (jI p_htmlMetaAttributeData)

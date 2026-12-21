@@ -47,8 +47,8 @@ fn OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI i64 i64 i64 i64 -> i64
-fn OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI (this p_allBinaryLayerManager p_layerInterface p_startIndex)
+# jsig OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int i64 i64 i64 i64 -> i64
+fn OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int (this p_allBinaryLayerManager p_layerInterface p_startIndex)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)
@@ -61,7 +61,7 @@ fn OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__p
     local l_collidableBase : i64 = (jm_getCollidableInferface_0 (deref l_collidableInterfaceCompositeInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    if (jt (jm_isCollidable_1__hO (deref l_collidableBase) (deref l_collidableInterfaceCompositeInterface)))
+    if (jt (jm_isCollidable_1__hO__xCollidableCompositeLayer (deref l_collidableBase) (deref l_collidableInterfaceCompositeInterface)))
         local l_layerManager : i64 = (jm_getLayerManager_0 this)
         if ((deref jexc) != 0:i64)
             return 0:i64
@@ -71,12 +71,12 @@ fn OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__p
         local l_collidableInterfaceCompositeInterface2 : i64 = 0:i64
         local l_collidableBase2 : i64 = 0:i64
         local l_index : i64 = (ji ((deref l_startIndex) + 1:i64))
-        local jfirst_N70569 : bool = true
+        local jfirst_N70590 : bool = true
         loop ()
-            if (not (deref jfirst_N70569))
+            if (not (deref jfirst_N70590))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N70569 = false
+            jfirst_N70590 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             l_collidableInterfaceCompositeInterface2 = (jm_getLayerAt_1__hI (deref l_layerManager) (deref l_index))
@@ -85,11 +85,11 @@ fn OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__p
             l_collidableBase2 = (jm_getCollidableInferface_0 (deref l_collidableInterfaceCompositeInterface2))
             if ((deref jexc) != 0:i64)
                 break;
-            if (jt (jb ((jt (jm_isCollidable_1__hO (deref l_collidableBase2) (deref l_collidableInterfaceCompositeInterface))) and (jt (jm_isCollision_2__hOO (deref l_collidableBase) (deref l_collidableInterfaceCompositeInterface) (deref l_collidableInterfaceCompositeInterface2))))))
-                (jm_collide_2__hOO (deref l_collidableBase) (deref l_collidableInterfaceCompositeInterface) (deref l_collidableInterfaceCompositeInterface2))
+            if (jt (jb ((jt (jm_isCollidable_1__hO__xCollidableCompositeLayer (deref l_collidableBase2) (deref l_collidableInterfaceCompositeInterface))) and (jt (jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer (deref l_collidableBase) (deref l_collidableInterfaceCompositeInterface) (deref l_collidableInterfaceCompositeInterface2))))))
+                (jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer (deref l_collidableBase) (deref l_collidableInterfaceCompositeInterface) (deref l_collidableInterfaceCompositeInterface2))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_collide_2__hOO (deref l_collidableBase2) (deref l_collidableInterfaceCompositeInterface2) (deref l_collidableInterfaceCompositeInterface))
+                (jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer (deref l_collidableBase2) (deref l_collidableInterfaceCompositeInterface2) (deref l_collidableInterfaceCompositeInterface))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
@@ -98,8 +98,8 @@ fn OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__p
             return 0:i64
         _;
     return 0:i64
-# jsig OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO i64 i64 -> i64
-fn OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO (this p_layerInterface)
+# jsig OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO__xAllBinaryLayer i64 i64 -> i64
+fn OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO__xAllBinaryLayer (this p_layerInterface)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)

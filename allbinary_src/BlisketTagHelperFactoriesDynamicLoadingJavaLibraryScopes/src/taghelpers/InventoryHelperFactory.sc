@@ -83,5 +83,5 @@ fn InventoryHelperFactory__s_getInstance_2__pOO (p_hashMap p_pageContext)
     (InventoryHelperFactory__clinit)
     local l_hashMap : i64 = p_hashMap
     local l_pageContext : i64 = p_pageContext
-    return (HelperFactory__s_getInstance_4__hSSOO (InventoryHelperFactory__uget_FACTORYNAME 0:i64) (InventoryHelperFactory__uget_CLASSNAME 0:i64) (deref l_hashMap) (deref l_pageContext))
+    return (HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext (InventoryHelperFactory__uget_FACTORYNAME 0:i64) (InventoryHelperFactory__uget_CLASSNAME 0:i64) (deref l_hashMap) (deref l_pageContext))
 

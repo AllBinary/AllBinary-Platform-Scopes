@@ -70,8 +70,8 @@ fn BasicPlatormGeographicMapCellTypeFactory__init_2 (this p_tileTypeToTileIdsMap
     local l_key : i64 = 0:i64
     local l_basicPlatormGeographicMapCellType : i64 = 0:i64
     loop ()
-        if (jt (jm_hasMoreElements_1__hO (BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil this) (deref l_enumeration)))
-            l_key = (jm_nextElement_1__hO (BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil this) (deref l_enumeration))
+        if (jt (jm_hasMoreElements_1__hO__xEnumeration (BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil this) (deref l_enumeration)))
+            l_key = (jm_nextElement_1__hO__xEnumeration (BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil this) (deref l_enumeration))
             if ((deref jexc) != 0:i64)
                 break;
             (jm_putF_3__hSOS (BasicPlatormGeographicMapCellTypeFactory__uget_logUtil this) (deref l_key) this (jgetf_INIT (deref l_commonStrings)))
@@ -133,8 +133,8 @@ fn BasicPlatormGeographicMapCellTypeFactory__m_getEmptyType_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO i64 i64 -> i64
-fn BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO (this p_cellType)
+# jsig BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType i64 i64 -> i64
+fn BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType (this p_cellType)
     returning i64
     let this = (jI this)
     let p_cellType = (jI p_cellType)

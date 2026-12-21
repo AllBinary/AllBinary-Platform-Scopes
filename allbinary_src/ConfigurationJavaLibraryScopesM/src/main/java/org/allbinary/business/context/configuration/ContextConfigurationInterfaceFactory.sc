@@ -66,8 +66,8 @@ fn ContextConfigurationInterfaceFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ContextConfigurationInterfaceFactory__m_getInstance_1__pO i64 i64 -> i64
-fn ContextConfigurationInterfaceFactory__m_getInstance_1__pO (this p_document)
+# jsig ContextConfigurationInterfaceFactory__m_getInstance_1__pO__xDocument i64 i64 -> i64
+fn ContextConfigurationInterfaceFactory__m_getInstance_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -91,11 +91,11 @@ fn ContextConfigurationInterfaceFactory__m_getInstance_1__pS (this p_contextName
     local l_contextConfigurationData : i64 = (ContextConfigurationData__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_documentString : i64 = (jm_get_1__hO (CryptFileReader__new_2 (jgetf_UNCRYPTED_EXTENSION (deref l_contextConfigurationData)) (jgetf_ENCRYPTED_EXTENSION (deref l_contextConfigurationData))) (deref l_abPath))
+    local l_documentString : i64 = (jm_get_1__hO__xAbPath (CryptFileReader__new_2 (jgetf_UNCRYPTED_EXTENSION (deref l_contextConfigurationData)) (jgetf_ENCRYPTED_EXTENSION (deref l_contextConfigurationData))) (deref l_abPath))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_document : i64 = (DomDocumentHelper__s_create_1__hS (deref l_documentString))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (jm_getInstance_1__hO this (deref l_document))
+    return (jm_getInstance_1__hO__xDocument this (deref l_document))
 

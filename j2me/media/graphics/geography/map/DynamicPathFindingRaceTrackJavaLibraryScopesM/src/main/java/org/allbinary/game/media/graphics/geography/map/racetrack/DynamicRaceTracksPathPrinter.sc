@@ -50,8 +50,8 @@ fn DynamicRaceTracksPathPrinter__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI i64 i64 i64 i64 -> i64
-fn DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI (this p_raceTrackGeographicMapInterfaceFactoryInterface p_pathFindingInfo p_size)
+# jsig DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI__xRaceTrackGeographicMapInterfaceFactoryInterface_PathFindingInfo_int i64 i64 i64 i64 -> i64
+fn DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI__xRaceTrackGeographicMapInterfaceFactoryInterface_PathFindingInfo_int (this p_raceTrackGeographicMapInterfaceFactoryInterface p_pathFindingInfo p_size)
     returning i64
     let this = (jI this)
     let p_raceTrackGeographicMapInterfaceFactoryInterface = (jI p_raceTrackGeographicMapInterfaceFactoryInterface)
@@ -79,7 +79,7 @@ fn DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI (this p_raceTrackGeogra
             (jr_println (jr_concat (jr_str "Track ") (jr_strOfLong (deref l_index))))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_printPaths_1__hO this (deref l_list))
+            (jm_printPaths_1__hO__xBasicArrayList this (deref l_list))
             if ((deref jexc) != 0:i64)
                 break;
             repeat;

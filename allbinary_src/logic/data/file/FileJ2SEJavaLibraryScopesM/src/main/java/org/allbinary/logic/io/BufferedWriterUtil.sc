@@ -124,12 +124,12 @@ fn BufferedWriterUtil__m_overwrite_2__pSS (this p_path p_data)
                 return 0:i64
             _;
         _;
-    (jm_write_2__hOS this (deref l_abFile) (deref l_data))
+    (jm_write_2__hOS__xAbFile_String this (deref l_abFile) (deref l_data))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BufferedWriterUtil__m_overwrite_2__pOS i64 i64 i64 -> i64
-fn BufferedWriterUtil__m_overwrite_2__pOS (this p_abFile p_data)
+# jsig BufferedWriterUtil__m_overwrite_2__pOS__xAbFile_String i64 i64 i64 -> i64
+fn BufferedWriterUtil__m_overwrite_2__pOS__xAbFile_String (this p_abFile p_data)
     returning i64
     let this = (jI this)
     let p_abFile = (jI p_abFile)
@@ -171,19 +171,19 @@ fn BufferedWriterUtil__m_overwrite_2__pOS (this p_abFile p_data)
                 return 0:i64
             _;
         _;
-    (jm_write_2__hOS this (deref l_abFile) (deref l_data))
+    (jm_write_2__hOS__xAbFile_String this (deref l_abFile) (deref l_data))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BufferedWriterUtil__m_write_2__pOS i64 i64 i64 -> i64
-fn BufferedWriterUtil__m_write_2__pOS (this p_abFile p_data)
+# jsig BufferedWriterUtil__m_write_2__pOS__xAbFile_String i64 i64 i64 -> i64
+fn BufferedWriterUtil__m_write_2__pOS__xAbFile_String (this p_abFile p_data)
     returning i64
     let this = (jI this)
     let p_abFile = (jI p_abFile)
     let p_data = (jI p_data)
     local l_abFile : i64 = p_abFile
     local l_data : i64 = p_data
-    local l_fileOut : i64 = (BufferedWriter__new_1 (FileWriter__new_1 (AbFileNativeUtil__s_get_1__hO (deref l_abFile))))
+    local l_fileOut : i64 = (BufferedWriter__new_1 (FileWriter__new_1 (AbFileNativeUtil__s_get_1__hO__xAbFile (deref l_abFile))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_write_3__hSII (deref l_fileOut) (deref l_data) 0:i64 (jm_length_0 (deref l_data)))

@@ -70,8 +70,8 @@ fn CustomizerUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CustomizerUtil__m_getTransformInfoInterfaceToCustomize_2__pOO i64 i64 i64 -> i64
-fn CustomizerUtil__m_getTransformInfoInterfaceToCustomize_2__pOO (this p_customizerTransformInfoInterface p_transformInfoInterface)
+# jsig CustomizerUtil__m_getTransformInfoInterfaceToCustomize_2__pOO__xTransformInfoInterface_TransformInfoInterface i64 i64 i64 -> i64
+fn CustomizerUtil__m_getTransformInfoInterfaceToCustomize_2__pOO__xTransformInfoInterface_TransformInfoInterface (this p_customizerTransformInfoInterface p_transformInfoInterface)
     returning i64
     let this = (jI this)
     let p_customizerTransformInfoInterface = (jI p_customizerTransformInfoInterface)
@@ -94,8 +94,8 @@ fn CustomizerUtil__m_getTransformInfoInterfaceToCustomize_2__pOO (this p_customi
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_customizedTransformInfoInterface)
-# jsig CustomizerUtil__m_getTransformInfoObjectConfigComponentNodesToCustomize_2__pOO i64 i64 i64 -> i64
-fn CustomizerUtil__m_getTransformInfoObjectConfigComponentNodesToCustomize_2__pOO (this p_customizerTransformInfoInterface p_transformInfoInterface)
+# jsig CustomizerUtil__m_getTransformInfoObjectConfigComponentNodesToCustomize_2__pOO__xTransformInfoInterface_TransformInfoInterface i64 i64 i64 -> i64
+fn CustomizerUtil__m_getTransformInfoObjectConfigComponentNodesToCustomize_2__pOO__xTransformInfoInterface_TransformInfoInterface (this p_customizerTransformInfoInterface p_transformInfoInterface)
     returning i64
     let this = (jI this)
     let p_customizerTransformInfoInterface = (jI p_customizerTransformInfoInterface)
@@ -117,9 +117,9 @@ fn CustomizerUtil__m_getTransformInfoObjectConfigComponentNodesToCustomize_2__pO
     local l_customizedTransformInfoInterface : i64 = (jm_get_3__hSUU (deref l_transformInfoEntityInterface) (deref l_viewName) (jm_getPropertiesHashMap_0 (deref l_httpTransformInfoInterface)) (jm_getPageContext_0 (deref l_httpTransformInfoInterface)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (jm_getTransformInfoObjectConfigComponentNodes_1__hO this (deref l_customizedTransformInfoInterface))
-# jsig CustomizerUtil__m_getTransformInfoObjectConfigComponentNodes_1__pO i64 i64 -> i64
-fn CustomizerUtil__m_getTransformInfoObjectConfigComponentNodes_1__pO (this p_transformInfoInterface)
+    return (jm_getTransformInfoObjectConfigComponentNodes_1__hO__xTransformInfoInterface this (deref l_customizedTransformInfoInterface))
+# jsig CustomizerUtil__m_getTransformInfoObjectConfigComponentNodes_1__pO__xTransformInfoInterface i64 i64 -> i64
+fn CustomizerUtil__m_getTransformInfoObjectConfigComponentNodes_1__pO__xTransformInfoInterface (this p_transformInfoInterface)
     returning i64
     let this = (jI this)
     let p_transformInfoInterface = (jI p_transformInfoInterface)
@@ -133,8 +133,8 @@ fn CustomizerUtil__m_getTransformInfoObjectConfigComponentNodes_1__pO (this p_tr
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jm_getTransforms_0 (deref l_transformInfoObjectConfigInterface))
-# jsig CustomizerUtil__m_getTransformInfoObjectConfigGroupComponentNodes_1__pO i64 i64 -> i64
-fn CustomizerUtil__m_getTransformInfoObjectConfigGroupComponentNodes_1__pO (this p_transformInfoInterface)
+# jsig CustomizerUtil__m_getTransformInfoObjectConfigGroupComponentNodes_1__pO__xTransformInfoInterface i64 i64 -> i64
+fn CustomizerUtil__m_getTransformInfoObjectConfigGroupComponentNodes_1__pO__xTransformInfoInterface (this p_transformInfoInterface)
     returning i64
     let this = (jI this)
     let p_transformInfoInterface = (jI p_transformInfoInterface)
@@ -148,8 +148,8 @@ fn CustomizerUtil__m_getTransformInfoObjectConfigGroupComponentNodes_1__pO (this
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jm_getGroupTransforms_0 (deref l_transformInfoObjectConfigInterface))
-# jsig CustomizerUtil__m_insert_2__pOO i64 i64 i64 -> i64
-fn CustomizerUtil__m_insert_2__pOO (this p_transformInfoInterface p_domNodeInterface)
+# jsig CustomizerUtil__m_insert_2__pOO__xTransformInfoInterface_DomNodeInterface i64 i64 i64 -> i64
+fn CustomizerUtil__m_insert_2__pOO__xTransformInfoInterface_DomNodeInterface (this p_transformInfoInterface p_domNodeInterface)
     returning i64
     let this = (jI this)
     let p_transformInfoInterface = (jI p_transformInfoInterface)
@@ -164,16 +164,16 @@ fn CustomizerUtil__m_insert_2__pOO (this p_transformInfoInterface p_domNodeInter
     local l_transformInfoEntityInterface : i64 = (TransformInfoEntityBuilder__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_allViewsToBeModified : i64 = (jm_getTransformInfoObjectConfigGroupComponentNodes_1__hO this (deref l_transformInfoInterface))
+    local l_allViewsToBeModified : i64 = (jm_getTransformInfoObjectConfigGroupComponentNodes_1__hO__xTransformInfoInterface this (deref l_transformInfoInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_document : i64 = (DomDocumentHelper__s_create_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hU (deref l_document) (jm_toXmlNode_1__hO (deref l_domNodeInterface) (deref l_document)))
+    (jm_appendChild_1__hU (deref l_document) (jm_toXmlNode_1__hO__xDocument (deref l_domNodeInterface) (deref l_document)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_documentString : i64 = (XmlDocumentHelper__s_toString_1__hO (deref l_document))
+    local l_documentString : i64 = (XmlDocumentHelper__s_toString_1__hO__xDocument (deref l_document))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_stringBuffer : i64 = (StringMaker__new_0)
@@ -203,12 +203,12 @@ fn CustomizerUtil__m_insert_2__pOO (this p_transformInfoInterface p_domNodeInter
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N75553 : bool = true
+    local jfirst_N76681 : bool = true
     loop ()
-        if (not (deref jfirst_N75553))
+        if (not (deref jfirst_N76681))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N75553 = false
+        jfirst_N76681 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_transformInfo : i64 = (jm_get_1__hI (deref l_allViewsToBeModified) (deref l_index))
@@ -289,7 +289,7 @@ fn CustomizerUtil__m_insert_2__pOO (this p_transformInfoInterface p_domNodeInter
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
-            (jm_write_2__hOS this (deref l_specifiedTransformInfoInterface) (deref l_documentString))
+            (jm_write_2__hOS__xTransformInfoInterface_String this (deref l_specifiedTransformInfoInterface) (deref l_documentString))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -297,8 +297,8 @@ fn CustomizerUtil__m_insert_2__pOO (this p_transformInfoInterface p_domNodeInter
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CustomizerUtil__m_write_2__pOS i64 i64 i64 -> i64
-fn CustomizerUtil__m_write_2__pOS (this p_specifiedTransformInfoInterface p_documentString)
+# jsig CustomizerUtil__m_write_2__pOS__xTransformInfoInterface_String i64 i64 i64 -> i64
+fn CustomizerUtil__m_write_2__pOS__xTransformInfoInterface_String (this p_specifiedTransformInfoInterface p_documentString)
     returning i64
     let this = (jI this)
     let p_specifiedTransformInfoInterface = (jI p_specifiedTransformInfoInterface)
@@ -320,8 +320,8 @@ fn CustomizerUtil__m_write_2__pOS (this p_specifiedTransformInfoInterface p_docu
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO i64 i64 -> i64
-fn CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO (this p_transformInfoInterface)
+# jsig CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO__xTransformInfoInterface i64 i64 -> i64
+fn CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO__xTransformInfoInterface (this p_transformInfoInterface)
     returning i64
     let this = (jI this)
     let p_transformInfoInterface = (jI p_transformInfoInterface)
@@ -344,12 +344,12 @@ fn CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO (this p_transf
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N77610 : bool = true
+    local jfirst_N78738 : bool = true
     loop ()
-        if (not (deref jfirst_N77610))
+        if (not (deref jfirst_N78738))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N77610 = false
+        jfirst_N78738 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_nextTransformInfoInterface : i64 = (jm_get_1__hI (deref l_allViewsToBeModified) (deref l_index))

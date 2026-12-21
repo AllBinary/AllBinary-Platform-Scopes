@@ -95,8 +95,8 @@ fn GameKeyEventHandler__m_removeAllListeners_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GameKeyEventHandler__m_addListenerForPlayer_2__pOI i64 i64 i64 -> i64
-fn GameKeyEventHandler__m_addListenerForPlayer_2__pOI (this p_eventListenerInterface p_playerInputId)
+# jsig GameKeyEventHandler__m_addListenerForPlayer_2__pOI__xEventListenerInterface_int i64 i64 i64 -> i64
+fn GameKeyEventHandler__m_addListenerForPlayer_2__pOI__xEventListenerInterface_int (this p_eventListenerInterface p_playerInputId)
     returning i64
     let this = (jI this)
     let p_eventListenerInterface = (jI p_eventListenerInterface)
@@ -106,18 +106,18 @@ fn GameKeyEventHandler__m_addListenerForPlayer_2__pOI (this p_eventListenerInter
     (jm_putF_3__hSOS (GameKeyEventHandler__uget_logUtil this) (jm_toString_0 (deref l_eventListenerInterface)) this (jgetf_ADD_LISTENER (GameKeyEventHandler__uget_commonStrings this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addListenerSingleThreaded_1__hO (GameKeyEventHandler__uget_pressGameKeyEventHandler this) (deref l_eventListenerInterface))
+    (jm_addListenerSingleThreaded_1__hO__xEventListenerInterface (GameKeyEventHandler__uget_pressGameKeyEventHandler this) (deref l_eventListenerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addListenerSingleThreaded_1__hO (jm_getInstanceForPlayer_1__hI (GameKeyEventHandler__uget_upGameKeyEventHandler this) (deref l_playerInputId)) (deref l_eventListenerInterface))
+    (jm_addListenerSingleThreaded_1__hO__xEventListenerInterface (jm_getInstanceForPlayer_1__hI (GameKeyEventHandler__uget_upGameKeyEventHandler this) (deref l_playerInputId)) (deref l_eventListenerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addListenerSingleThreaded_1__hO (jm_getInstanceForPlayer_1__hI (GameKeyEventHandler__uget_downGameKeyEventHandler this) (deref l_playerInputId)) (deref l_eventListenerInterface))
+    (jm_addListenerSingleThreaded_1__hO__xEventListenerInterface (jm_getInstanceForPlayer_1__hI (GameKeyEventHandler__uget_downGameKeyEventHandler this) (deref l_playerInputId)) (deref l_eventListenerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GameKeyEventHandler__m_addListener_1__pO i64 i64 -> i64
-fn GameKeyEventHandler__m_addListener_1__pO (this p_eventListenerInterface)
+# jsig GameKeyEventHandler__m_addListener_1__pO__xEventListenerInterface i64 i64 -> i64
+fn GameKeyEventHandler__m_addListener_1__pO__xEventListenerInterface (this p_eventListenerInterface)
     returning i64
     let this = (jI this)
     let p_eventListenerInterface = (jI p_eventListenerInterface)
@@ -125,18 +125,18 @@ fn GameKeyEventHandler__m_addListener_1__pO (this p_eventListenerInterface)
     (jm_putF_3__hSOS (GameKeyEventHandler__uget_logUtil this) (jm_toString_0 (deref l_eventListenerInterface)) this (jgetf_ADD_LISTENER (GameKeyEventHandler__uget_commonStrings this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addListenerSingleThreaded_1__hO (GameKeyEventHandler__uget_pressGameKeyEventHandler this) (deref l_eventListenerInterface))
+    (jm_addListenerSingleThreaded_1__hO__xEventListenerInterface (GameKeyEventHandler__uget_pressGameKeyEventHandler this) (deref l_eventListenerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addListenerSingleThreaded_1__hO (GameKeyEventHandler__uget_upGameKeyEventHandler this) (deref l_eventListenerInterface))
+    (jm_addListenerSingleThreaded_1__hO__xEventListenerInterface (GameKeyEventHandler__uget_upGameKeyEventHandler this) (deref l_eventListenerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addListenerSingleThreaded_1__hO (GameKeyEventHandler__uget_downGameKeyEventHandler this) (deref l_eventListenerInterface))
+    (jm_addListenerSingleThreaded_1__hO__xEventListenerInterface (GameKeyEventHandler__uget_downGameKeyEventHandler this) (deref l_eventListenerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GameKeyEventHandler__m_removeListener_1__pO i64 i64 -> i64
-fn GameKeyEventHandler__m_removeListener_1__pO (this p_eventListenerInterface)
+# jsig GameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface i64 i64 -> i64
+fn GameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface (this p_eventListenerInterface)
     returning i64
     let this = (jI this)
     let p_eventListenerInterface = (jI p_eventListenerInterface)
@@ -144,13 +144,13 @@ fn GameKeyEventHandler__m_removeListener_1__pO (this p_eventListenerInterface)
     (jm_putF_3__hSOS (GameKeyEventHandler__uget_logUtil this) (jm_toString_0 (deref l_eventListenerInterface)) this (jgetf_REMOVE_LISTENER (GameKeyEventHandler__uget_commonStrings this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_removeListenerSingleThreaded_1__hO (GameKeyEventHandler__uget_pressGameKeyEventHandler this) (deref l_eventListenerInterface))
+    (jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface (GameKeyEventHandler__uget_pressGameKeyEventHandler this) (deref l_eventListenerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_removeListenerSingleThreaded_1__hO (GameKeyEventHandler__uget_upGameKeyEventHandler this) (deref l_eventListenerInterface))
+    (jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface (GameKeyEventHandler__uget_upGameKeyEventHandler this) (deref l_eventListenerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_removeListenerSingleThreaded_1__hO (GameKeyEventHandler__uget_downGameKeyEventHandler this) (deref l_eventListenerInterface))
+    (jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface (GameKeyEventHandler__uget_downGameKeyEventHandler this) (deref l_eventListenerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

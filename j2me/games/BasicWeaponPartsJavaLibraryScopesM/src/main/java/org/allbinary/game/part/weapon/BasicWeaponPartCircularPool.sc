@@ -64,8 +64,8 @@ fn BasicWeaponPartCircularPool__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BasicWeaponPartCircularPool__m_init_1__pO i64 i64 -> i64
-fn BasicWeaponPartCircularPool__m_init_1__pO (this p_basicWeaponPartFactoryInterface)
+# jsig BasicWeaponPartCircularPool__m_init_1__pO__xBasicWeaponPartFactoryInterface i64 i64 -> i64
+fn BasicWeaponPartCircularPool__m_init_1__pO__xBasicWeaponPartFactoryInterface (this p_basicWeaponPartFactoryInterface)
     returning i64
     let this = (jI this)
     let p_basicWeaponPartFactoryInterface = (jI p_basicWeaponPartFactoryInterface)
@@ -74,8 +74,8 @@ fn BasicWeaponPartCircularPool__m_init_1__pO (this p_basicWeaponPartFactoryInter
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicWeaponPartCircularPool__m_getInstance_4__pOOOO i64 i64 i64 i64 i64 -> i64
-fn BasicWeaponPartCircularPool__m_getInstance_4__pOOOO (this p_sourceLayerInterface p_weaponProperties p_scoreableInterface p_relativeRelationship)
+# jsig BasicWeaponPartCircularPool__m_getInstance_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship i64 i64 i64 i64 i64 -> i64
+fn BasicWeaponPartCircularPool__m_getInstance_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship (this p_sourceLayerInterface p_weaponProperties p_scoreableInterface p_relativeRelationship)
     returning i64
     let this = (jI this)
     let p_sourceLayerInterface = (jI p_sourceLayerInterface)
@@ -86,7 +86,7 @@ fn BasicWeaponPartCircularPool__m_getInstance_4__pOOOO (this p_sourceLayerInterf
     local l_weaponProperties : i64 = p_weaponProperties
     local l_scoreableInterface : i64 = p_scoreableInterface
     local l_relativeRelationship : i64 = p_relativeRelationship
-    (jm_init_4__hOOOO (BasicWeaponPartCircularPool__uget_basicWeaponPart this) (deref l_sourceLayerInterface) (deref l_weaponProperties) (deref l_scoreableInterface) (deref l_relativeRelationship))
+    (jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship (BasicWeaponPartCircularPool__uget_basicWeaponPart this) (deref l_sourceLayerInterface) (deref l_weaponProperties) (deref l_scoreableInterface) (deref l_relativeRelationship))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (BasicWeaponPartCircularPool__uget_basicWeaponPart this)

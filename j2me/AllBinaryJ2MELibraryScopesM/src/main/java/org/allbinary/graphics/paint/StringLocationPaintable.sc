@@ -52,8 +52,8 @@ fn StringLocationPaintable__new_1 (p_value)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig StringLocationPaintable__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn StringLocationPaintable__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig StringLocationPaintable__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn StringLocationPaintable__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

@@ -85,8 +85,8 @@ fn ViewPositionBase__m_getZ2_0 (this)
     returning i64
     let this = (jI this)
     return (jm_getZ_0 this)
-# jsig ViewPositionBase__m_setAllbinaryLayer_1__pO i64 i64 -> i64
-fn ViewPositionBase__m_setAllbinaryLayer_1__pO (this p_allbinaryLayer)
+# jsig ViewPositionBase__m_setAllbinaryLayer_1__pO__xAny i64 i64 -> i64
+fn ViewPositionBase__m_setAllbinaryLayer_1__pO__xAny (this p_allbinaryLayer)
     returning i64
     let this = (jI this)
     let p_allbinaryLayer = (jI p_allbinaryLayer)

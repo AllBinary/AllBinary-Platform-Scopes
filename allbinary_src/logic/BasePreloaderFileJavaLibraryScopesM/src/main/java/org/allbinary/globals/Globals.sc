@@ -70,8 +70,8 @@ fn Globals__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig Globals__m_init_2__pOS i64 i64 i64 -> i64
-fn Globals__m_init_2__pOS (this p_classLoader p_pathString)
+# jsig Globals__m_init_2__pOS__xClassLoader_String i64 i64 i64 -> i64
+fn Globals__m_init_2__pOS__xClassLoader_String (this p_classLoader p_pathString)
     returning i64
     let this = (jI this)
     let p_classLoader = (jI p_classLoader)
@@ -87,10 +87,10 @@ fn Globals__m_init_2__pOS (this p_classLoader p_pathString)
     (jm_setWebappPath_1__hS (deref l_appUrlGlobals) (deref l_pathString))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (URLGLOBALS__s_init_1__hO (deref l_appUrlGlobals))
+    (URLGLOBALS__s_init_1__hO__xAppUrlGlobals (deref l_appUrlGlobals))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (WebappClassLoaderInfo__s_setLoader_1__hO (deref l_classLoader))
+    (WebappClassLoaderInfo__s_setLoader_1__hO__xClassLoader (deref l_classLoader))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_stringBuffer : i64 = (StringMaker__new_0)

@@ -106,8 +106,8 @@ fn BottomToTopImageAnimation__m_update_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BottomToTopImageAnimation__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn BottomToTopImageAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig BottomToTopImageAnimation__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn BottomToTopImageAnimation__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

@@ -77,8 +77,8 @@ fn ColorCompositeSpriteIndexedAnimationFactory__m_getInstance_1__pI (this p_inst
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (SpriteIndexedAnimation__new_4 (deref l_sprite) (jm_getImage_0 this) (ColorCompositeSpriteIndexedAnimationFactory__uget_basicColorArray this) (jm_getOrCreateInstance_0 (ColorCompositeSpriteIndexedAnimationFactory__uget_animationBehaviorFactory this)))
-# jsig ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO i64 i64 -> i64
-fn ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO (this p_animationInterface)
+# jsig ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation i64 i64 -> i64
+fn ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation (this p_animationInterface)
     returning i64
     let this = (jI this)
     let p_animationInterface = (jI p_animationInterface)

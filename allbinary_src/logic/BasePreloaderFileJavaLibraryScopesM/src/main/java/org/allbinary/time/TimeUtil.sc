@@ -79,8 +79,8 @@ fn TimeUtil__s_getInstance_0 ()
     returning i64
     (TimeUtil__clinit)
     return (TimeUtil__sget_instance)
-# jsig TimeUtil__m_setCalendar_5__pOSSSS i64 i64 i64 i64 i64 i64 -> i64
-fn TimeUtil__m_setCalendar_5__pOSSSS (this p_calendar p_yearString p_monthString p_dayString p_hourString)
+# jsig TimeUtil__m_setCalendar_5__pOSSSS__xCalendar_String_String_String_String i64 i64 i64 i64 i64 i64 -> i64
+fn TimeUtil__m_setCalendar_5__pOSSSS__xCalendar_String_String_String_String (this p_calendar p_yearString p_monthString p_dayString p_hourString)
     returning i64
     let this = (jI this)
     let p_calendar = (jI p_calendar)
@@ -109,8 +109,8 @@ fn TimeUtil__m_setCalendar_5__pOSSSS (this p_calendar p_yearString p_monthString
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig TimeUtil__m_setCalendarWithTime_7__pOSSSSSS i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn TimeUtil__m_setCalendarWithTime_7__pOSSSSSS (this p_calendar p_yearString p_monthString p_dayString p_hourString p_minuteString p_secondString)
+# jsig TimeUtil__m_setCalendarWithTime_7__pOSSSSSS__xCalendar_String_String_String_String_String_String i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn TimeUtil__m_setCalendarWithTime_7__pOSSSSSS__xCalendar_String_String_String_String_String_String (this p_calendar p_yearString p_monthString p_dayString p_hourString p_minuteString p_secondString)
     returning i64
     let this = (jI this)
     let p_calendar = (jI p_calendar)
@@ -149,8 +149,8 @@ fn TimeUtil__m_setCalendarWithTime_7__pOSSSSSS (this p_calendar p_yearString p_m
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig TimeUtil__m_setExpirationCalendar_7__pOSSSSSS i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn TimeUtil__m_setExpirationCalendar_7__pOSSSSSS (this p_calendar p_yearsString p_monthsString p_daysString p_hoursString p_minutesString p_secondsString)
+# jsig TimeUtil__m_setExpirationCalendar_7__pOSSSSSS__xCalendar_String_String_String_String_String_String i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn TimeUtil__m_setExpirationCalendar_7__pOSSSSSS__xCalendar_String_String_String_String_String_String (this p_calendar p_yearsString p_monthsString p_daysString p_hoursString p_minutesString p_secondsString)
     returning i64
     let this = (jI this)
     let p_calendar = (jI p_calendar)

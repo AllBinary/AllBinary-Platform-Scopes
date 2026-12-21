@@ -65,8 +65,8 @@ fn RaceTrackPickupLayer__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig RaceTrackPickupLayer__m_setTiledLayer_1__pO i64 i64 -> i64
-fn RaceTrackPickupLayer__m_setTiledLayer_1__pO (this p_tiledLayer)
+# jsig RaceTrackPickupLayer__m_setTiledLayer_1__pO__xAllBinaryTiledLayer i64 i64 -> i64
+fn RaceTrackPickupLayer__m_setTiledLayer_1__pO__xAllBinaryTiledLayer (this p_tiledLayer)
     returning i64
     let this = (jI this)
     let p_tiledLayer = (jI p_tiledLayer)
@@ -74,10 +74,10 @@ fn RaceTrackPickupLayer__m_setTiledLayer_1__pO (this p_tiledLayer)
     local l_viewPosition : i64 = (jm_getViewPosition_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setTiledLayer_1__hO (deref l_viewPosition) (deref l_tiledLayer))
+    (jm_setTiledLayer_1__hO__xAllBinaryTiledLayer (deref l_viewPosition) (deref l_tiledLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addListener_1__hO (RaceTrackPickupLayer__uget_viewPositionEventHandler this) this)
+    (jm_addListener_1__hO__xAllBinaryLayer (RaceTrackPickupLayer__uget_viewPositionEventHandler this) this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

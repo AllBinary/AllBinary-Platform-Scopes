@@ -46,8 +46,8 @@ fn TimedVectorAnimationFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TimedVectorAnimationFactory__m_getInstance_2__pAO i64 i64 i64 -> i64
-fn TimedVectorAnimationFactory__m_getInstance_2__pAO (this p_points p_basicColor)
+# jsig TimedVectorAnimationFactory__m_getInstance_2__pAO__xintAAA_BasicColor i64 i64 i64 -> i64
+fn TimedVectorAnimationFactory__m_getInstance_2__pAO__xintAAA_BasicColor (this p_points p_basicColor)
     returning i64
     let this = (jI this)
     let p_points = (jI p_points)

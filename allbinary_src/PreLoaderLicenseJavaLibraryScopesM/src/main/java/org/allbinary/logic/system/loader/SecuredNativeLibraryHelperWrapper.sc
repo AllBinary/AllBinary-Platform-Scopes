@@ -52,11 +52,11 @@ fn SecuredNativeLibraryHelperWrapper__new_1 (p_securedNativeLibraryInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig SecuredNativeLibraryHelperWrapper__m_unlock_1__pO i64 i64 -> i64
-fn SecuredNativeLibraryHelperWrapper__m_unlock_1__pO (this p_abeClientInformation)
+# jsig SecuredNativeLibraryHelperWrapper__m_unlock_1__pO__xAbeClientInformationInterface i64 i64 -> i64
+fn SecuredNativeLibraryHelperWrapper__m_unlock_1__pO__xAbeClientInformationInterface (this p_abeClientInformation)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
     local l_abeClientInformation : i64 = p_abeClientInformation
-    return (jm_unlock_1__hS (SecuredNativeLibraryHelperWrapper__uget_securedNativeLibraryInterface this) (jm_getKey_2__hOS (AbKeys__s_getInstance_0) (deref l_abeClientInformation) (jm_getName_0 (SecuredNativeLibraryHelperWrapper__uget_securedNativeLibraryInterface this))))
+    return (jm_unlock_1__hS (SecuredNativeLibraryHelperWrapper__uget_securedNativeLibraryInterface this) (jm_getKey_2__hOS__xAbeClientInformationInterface_String (AbKeys__s_getInstance_0) (deref l_abeClientInformation) (jm_getName_0 (SecuredNativeLibraryHelperWrapper__uget_securedNativeLibraryInterface this))))
 

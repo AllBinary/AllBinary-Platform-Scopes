@@ -92,7 +92,7 @@ fn OpenGLESImage__init_3 (this p_image p_bitmapFactory p_textureFactory)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (OpenGLESImage__initFields this)
-    (OpenGLESImage__uset_openGLBitmap this (jm_createBitmap_1__hO (deref l_bitmapFactory) (deref l_image)))
+    (OpenGLESImage__uset_openGLBitmap this (jm_createBitmap_1__hO__xImage (deref l_bitmapFactory) (deref l_image)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (OpenGLESImage__uset_textureFactory this (deref l_textureFactory))
@@ -109,8 +109,8 @@ fn OpenGLESImage__new_3 (p_image p_bitmapFactory p_textureFactory)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig OpenGLESImage__m_set_1__pO i64 i64 -> i64
-fn OpenGLESImage__m_set_1__pO (this p_gl)
+# jsig OpenGLESImage__m_set_1__pO__xGL i64 i64 -> i64
+fn OpenGLESImage__m_set_1__pO__xGL (this p_gl)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -119,15 +119,15 @@ fn OpenGLESImage__m_set_1__pO (this p_gl)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OpenGLESImage__m_initTexture_1__pO i64 i64 -> i64
-fn OpenGLESImage__m_initTexture_1__pO (this p_gl)
+# jsig OpenGLESImage__m_initTexture_1__pO__xGL10 i64 i64 -> i64
+fn OpenGLESImage__m_initTexture_1__pO__xGL10 (this p_gl)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
     local l_gl : i64 = p_gl
     return 0:i64
-# jsig OpenGLESImage__m_drawRegion_9__pOIDDDDIII i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn OpenGLESImage__m_drawRegion_9__pOIDDDDIII (this p_gl p_viewHeight p_x_src p_y_src p_width p_height p_x p_y p_z)
+# jsig OpenGLESImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn OpenGLESImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int (this p_gl p_viewHeight p_x_src p_y_src p_width p_height p_x p_y p_z)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -149,8 +149,8 @@ fn OpenGLESImage__m_drawRegion_9__pOIDDDDIII (this p_gl p_viewHeight p_x_src p_y
     local l_y : i64 = p_y
     local l_z : i64 = p_z
     return 0:i64
-# jsig OpenGLESImage__m_draw_4__pOIII i64 i64 i64 i64 i64 -> i64
-fn OpenGLESImage__m_draw_4__pOIII (this p_gl p_x p_y p_z)
+# jsig OpenGLESImage__m_draw_4__pOIII__xGL10_int_int_int i64 i64 i64 i64 i64 -> i64
+fn OpenGLESImage__m_draw_4__pOIII__xGL10_int_int_int (this p_gl p_x p_y p_z)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)

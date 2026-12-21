@@ -115,7 +115,7 @@ fn MirrorImageJPanel__m_initComponents_0 (this)
     local l_jPanel1Layout : i64 = (GroupLayout__new_1 (MirrorImageJPanel__uget_jPanel1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO (MirrorImageJPanel__uget_jPanel1 this) (deref l_jPanel1Layout))
+    (jm_setLayout_1__hO__xGroupLayout (MirrorImageJPanel__uget_jPanel1 this) (deref l_jPanel1Layout))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setHorizontalGroup_1__hU (deref l_jPanel1Layout) (jm_add_3__hIII (jm_createParallelGroup_1__hU (deref l_jPanel1Layout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) 0:i64 522:i64 (Short__sget_MAX_VALUE)))
@@ -142,13 +142,13 @@ fn MirrorImageJPanel__m_initComponents_0 (this)
     (jm_setText_1__hS (MirrorImageJPanel__uget_generateJButton this) (jr_str "Generate"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (MirrorImageJPanel__uget_generateJButton this) (MirrorImageJPanel_3__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (MirrorImageJPanel__uget_generateJButton this) (MirrorImageJPanel_3__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (MirrorImageJPanel__uget_renameJRadioButton this) (jr_str "Save As filename_mirror"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (MirrorImageJPanel__uget_renameJRadioButton this) (MirrorImageJPanel_4__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (MirrorImageJPanel__uget_renameJRadioButton this) (MirrorImageJPanel_4__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (MirrorImageJPanel__uget_writeOverOriginalJRadioButton this) (jr_str "Write Over Original"))
@@ -157,13 +157,13 @@ fn MirrorImageJPanel__m_initComponents_0 (this)
     local l_jPanel2Layout : i64 = (GroupLayout__new_1 (MirrorImageJPanel__uget_jPanel2 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO (MirrorImageJPanel__uget_jPanel2 this) (deref l_jPanel2Layout))
+    (jm_setLayout_1__hO__xGroupLayout (MirrorImageJPanel__uget_jPanel2 this) (deref l_jPanel2Layout))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setHorizontalGroup_1__hU (deref l_jPanel2Layout) (jm_add_1__hU (jm_createParallelGroup_1__hU (deref l_jPanel2Layout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (jm_add_3__hIII (jm_add_1__hO (jm_addPreferredGap_1__hU (jm_add_1__hO (jm_addPreferredGap_1__hU (jm_add_1__hO (jm_addPreferredGap_1__hU (jm_add_1__hO (jm_addPreferredGap_1__hU (jm_add_1__hO (jm_addContainerGap_2__hUI (jm_createSequentialGroup_0 (deref l_jPanel2Layout)) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (Short__sget_MAX_VALUE)) (MirrorImageJPanel__uget_verticleJCheckBox this)) (jgetf_UNRELATED (jgetf_LayoutStyle (jgetf_layout (org__sget_jdesktop))))) (MirrorImageJPanel__uget_horizontalJCheckBox this)) (jgetf_RELATED (jgetf_LayoutStyle (jgetf_layout (org__sget_jdesktop))))) (MirrorImageJPanel__uget_writeOverOriginalJRadioButton this)) (jgetf_UNRELATED (jgetf_LayoutStyle (jgetf_layout (org__sget_jdesktop))))) (MirrorImageJPanel__uget_renameJRadioButton this)) (jgetf_RELATED (jgetf_LayoutStyle (jgetf_layout (org__sget_jdesktop))))) (MirrorImageJPanel__uget_generateJButton this)) 37:i64 37:i64 37:i64)))
+    (jm_setHorizontalGroup_1__hU (deref l_jPanel2Layout) (jm_add_1__hU (jm_createParallelGroup_1__hU (deref l_jPanel2Layout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (jm_add_3__hIII (jm_add_1__hO__xJButton (jm_addPreferredGap_1__hU (jm_add_1__hO__xJRadioButton (jm_addPreferredGap_1__hU (jm_add_1__hO__xJRadioButton (jm_addPreferredGap_1__hU (jm_add_1__hO__xJCheckBox (jm_addPreferredGap_1__hU (jm_add_1__hO__xJCheckBox (jm_addContainerGap_2__hUI (jm_createSequentialGroup_0 (deref l_jPanel2Layout)) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (Short__sget_MAX_VALUE)) (MirrorImageJPanel__uget_verticleJCheckBox this)) (jgetf_UNRELATED (jgetf_LayoutStyle (jgetf_layout (org__sget_jdesktop))))) (MirrorImageJPanel__uget_horizontalJCheckBox this)) (jgetf_RELATED (jgetf_LayoutStyle (jgetf_layout (org__sget_jdesktop))))) (MirrorImageJPanel__uget_writeOverOriginalJRadioButton this)) (jgetf_UNRELATED (jgetf_LayoutStyle (jgetf_layout (org__sget_jdesktop))))) (MirrorImageJPanel__uget_renameJRadioButton this)) (jgetf_RELATED (jgetf_LayoutStyle (jgetf_layout (org__sget_jdesktop))))) (MirrorImageJPanel__uget_generateJButton this)) 37:i64 37:i64 37:i64)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setVerticalGroup_1__hU (deref l_jPanel2Layout) (jm_add_1__hU (jm_createParallelGroup_1__hU (deref l_jPanel2Layout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (jm_addContainerGap_0 (jm_add_1__hU (jm_createSequentialGroup_0 (deref l_jPanel2Layout)) (jm_add_1__hO (jm_add_1__hO (jm_add_1__hO (jm_add_1__hO (jm_add_1__hO (jm_createParallelGroup_1__hI (deref l_jPanel2Layout) (jgetf_BASELINE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (MirrorImageJPanel__uget_horizontalJCheckBox this)) (MirrorImageJPanel__uget_verticleJCheckBox this)) (MirrorImageJPanel__uget_writeOverOriginalJRadioButton this)) (MirrorImageJPanel__uget_renameJRadioButton this)) (MirrorImageJPanel__uget_generateJButton this))))))
+    (jm_setVerticalGroup_1__hU (deref l_jPanel2Layout) (jm_add_1__hU (jm_createParallelGroup_1__hU (deref l_jPanel2Layout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (jm_addContainerGap_0 (jm_add_1__hU (jm_createSequentialGroup_0 (deref l_jPanel2Layout)) (jm_add_1__hO__xJButton (jm_add_1__hO__xJRadioButton (jm_add_1__hO__xJRadioButton (jm_add_1__hO__xJCheckBox (jm_add_1__hO__xJCheckBox (jm_createParallelGroup_1__hI (deref l_jPanel2Layout) (jgetf_BASELINE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (MirrorImageJPanel__uget_horizontalJCheckBox this)) (MirrorImageJPanel__uget_verticleJCheckBox this)) (MirrorImageJPanel__uget_writeOverOriginalJRadioButton this)) (MirrorImageJPanel__uget_renameJRadioButton this)) (MirrorImageJPanel__uget_generateJButton this))))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (MirrorImageJPanel__uget_jLabel2 this) (jr_str "Results:"))
@@ -172,19 +172,19 @@ fn MirrorImageJPanel__m_initComponents_0 (this)
     local l_jPanel3Layout : i64 = (GroupLayout__new_1 (MirrorImageJPanel__uget_jPanel3 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO (MirrorImageJPanel__uget_jPanel3 this) (deref l_jPanel3Layout))
+    (jm_setLayout_1__hO__xGroupLayout (MirrorImageJPanel__uget_jPanel3 this) (deref l_jPanel3Layout))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setHorizontalGroup_1__hU (deref l_jPanel3Layout) (jm_add_1__hU (jm_createParallelGroup_1__hU (deref l_jPanel3Layout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (jm_addContainerGap_2__hII (jm_add_1__hO (jm_createSequentialGroup_0 (deref l_jPanel3Layout)) (MirrorImageJPanel__uget_jLabel2 this)) 433:i64 (Short__sget_MAX_VALUE))))
+    (jm_setHorizontalGroup_1__hU (deref l_jPanel3Layout) (jm_add_1__hU (jm_createParallelGroup_1__hU (deref l_jPanel3Layout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (jm_addContainerGap_2__hII (jm_add_1__hO__xJLabel (jm_createSequentialGroup_0 (deref l_jPanel3Layout)) (MirrorImageJPanel__uget_jLabel2 this)) 433:i64 (Short__sget_MAX_VALUE))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setVerticalGroup_1__hU (deref l_jPanel3Layout) (jm_add_1__hO (jm_createParallelGroup_1__hU (deref l_jPanel3Layout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (MirrorImageJPanel__uget_jLabel2 this)))
+    (jm_setVerticalGroup_1__hU (deref l_jPanel3Layout) (jm_add_1__hO__xJLabel (jm_createParallelGroup_1__hU (deref l_jPanel3Layout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (MirrorImageJPanel__uget_jLabel2 this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_layout : i64 = (GroupLayout__new_1 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO this (deref l_layout))
+    (jm_setLayout_1__hO__xGroupLayout this (deref l_layout))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setHorizontalGroup_1__hU (deref l_layout) (jm_add_1__hU (jm_add_4__hOUUI (jm_add_2__hUU (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (jgetf_TRAILING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jm_addContainerGap_0 (jm_add_4__hOUUI (jm_addContainerGap_0 (jm_createSequentialGroup_0 (deref l_layout))) (MirrorImageJPanel__uget_jPanel3 this) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (Short__sget_MAX_VALUE)))) (MirrorImageJPanel__uget_jPanel1 this) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (Short__sget_MAX_VALUE)) (jm_addContainerGap_2__hUI (jm_add_4__hOUUI (jm_createSequentialGroup_0 (deref l_layout)) (MirrorImageJPanel__uget_jPanel2 this) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (Short__sget_MAX_VALUE)) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (Short__sget_MAX_VALUE))))
@@ -194,8 +194,8 @@ fn MirrorImageJPanel__m_initComponents_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig MirrorImageJPanel__m_generateJButtonActionPerformed_1__pO i64 i64 -> i64
-fn MirrorImageJPanel__m_generateJButtonActionPerformed_1__pO (this p_evt)
+# jsig MirrorImageJPanel__m_generateJButtonActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn MirrorImageJPanel__m_generateJButtonActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -204,8 +204,8 @@ fn MirrorImageJPanel__m_generateJButtonActionPerformed_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig MirrorImageJPanel__m_renameJRadioButtonActionPerformed_1__pO i64 i64 -> i64
-fn MirrorImageJPanel__m_renameJRadioButtonActionPerformed_1__pO (this p_evt)
+# jsig MirrorImageJPanel__m_renameJRadioButtonActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn MirrorImageJPanel__m_renameJRadioButtonActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -216,8 +216,8 @@ fn MirrorImageJPanel__m_getImageProcessorInput_0 (this)
     returning i64
     let this = (jI this)
     return (MirrorImageJPanel__uget_imageProcessorInput this)
-# jsig MirrorImageJPanel__m_setImageProcessorInput_1__pO i64 i64 -> i64
-fn MirrorImageJPanel__m_setImageProcessorInput_1__pO (this p_imageProcessorInput)
+# jsig MirrorImageJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput i64 i64 -> i64
+fn MirrorImageJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput (this p_imageProcessorInput)
     returning i64
     let this = (jI this)
     let p_imageProcessorInput = (jI p_imageProcessorInput)
@@ -299,7 +299,7 @@ fn MirrorImageJPanel_1__m_run_0 (this)
                         break;
                     _;
                 _;
-            local l_isWritten : i64 = (ImageIO__s_write_3__hOSO (MirrorImageJPanel_1__uget_result this) (jgetf_PNG (MirrorImageJPanel_1__uget_imageStrings this)) (deref l_file))
+            local l_isWritten : i64 = (ImageIO__s_write_3__hOSO__xRenderedImage_String_File (MirrorImageJPanel_1__uget_result this) (jgetf_PNG (MirrorImageJPanel_1__uget_imageStrings this)) (deref l_file))
             if ((deref jexc) != 0:i64)
                 break;
             (jm_putF_3__hSOS (deref l_logUtil) (jr_concat (jr_concat (jr_concat (jr_str "File: ") (jr_strOf (deref l_file))) (jr_str " Wrote: ")) (jr_strOfBool (deref l_isWritten))) this (jgetf_RUN (MirrorImageJPanel_1__uget_commonStrings this)))
@@ -347,8 +347,8 @@ fn MirrorImageJPanel_2__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig MirrorImageJPanel_2__m_paint_1__pO i64 i64 -> i64
-fn MirrorImageJPanel_2__m_paint_1__pO (this p_graphics)
+# jsig MirrorImageJPanel_2__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn MirrorImageJPanel_2__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -384,13 +384,13 @@ fn MirrorImageJPanel_3__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig MirrorImageJPanel_3__m_actionPerformed_1__pO i64 i64 -> i64
-fn MirrorImageJPanel_3__m_actionPerformed_1__pO (this p_evt)
+# jsig MirrorImageJPanel_3__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn MirrorImageJPanel_3__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (MirrorImageJPanel_3__u_generateJButtonActionPerformed_1__hU this (deref l_evt))
+    (MirrorImageJPanel_3__u_generateJButtonActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -419,13 +419,13 @@ fn MirrorImageJPanel_4__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig MirrorImageJPanel_4__m_actionPerformed_1__pO i64 i64 -> i64
-fn MirrorImageJPanel_4__m_actionPerformed_1__pO (this p_evt)
+# jsig MirrorImageJPanel_4__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn MirrorImageJPanel_4__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (MirrorImageJPanel_4__u_renameJRadioButtonActionPerformed_1__hU this (deref l_evt))
+    (MirrorImageJPanel_4__u_renameJRadioButtonActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

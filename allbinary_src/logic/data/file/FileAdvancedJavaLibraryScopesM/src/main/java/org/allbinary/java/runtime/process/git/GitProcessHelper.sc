@@ -119,12 +119,12 @@ fn GitProcessHelper__m_trackedFiles_3__pSSS (this p_rootAsString p_pathspec p_su
     local l_start : i64 = 0:i64
     local l_relativePath : i64 = 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N78428 : bool = true
+    local jfirst_N78436 : bool = true
     loop ()
-        if (not (deref jfirst_N78428))
+        if (not (deref jfirst_N78436))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N78428 = false
+        jfirst_N78436 = false
         if (not (jt (jb ((deref l_index) < (jr_alen (deref l_output))))))
             break;
         if (jt (jb ((jr_aget (deref l_output) (deref l_index)) == 0:i64)))
@@ -142,14 +142,14 @@ fn GitProcessHelper__m_trackedFiles_3__pSSS (this p_rootAsString p_pathspec p_su
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_files)
-# jsig GitProcessHelper__m_isTracked_1__pO i64 i64 -> i64
-fn GitProcessHelper__m_isTracked_1__pO (this p_file)
+# jsig GitProcessHelper__m_isTracked_1__pO__xAbFile i64 i64 -> i64
+fn GitProcessHelper__m_isTracked_1__pO__xAbFile (this p_file)
     returning i64
     let this = (jI this)
     let p_file = (jI p_file)
     local l_file : i64 = p_file
     loop ()
-        local l_nativeFile : i64 = (AbFileNativeUtil__s_get_1__hO (deref l_file))
+        local l_nativeFile : i64 = (AbFileNativeUtil__s_get_1__hO__xAbFile (deref l_file))
         if ((deref jexc) != 0:i64)
             break;
         local l_parentFile : i64 = (jm_getParentFile_0 (deref l_nativeFile))

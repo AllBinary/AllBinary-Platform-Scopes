@@ -190,10 +190,10 @@ fn AllBinaryAndroidImageRotationAnimationFactory__m_getInstance_1__pI (this p_in
     local l_canvasImage : i64 = (jm_getCanvasImage_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_scaledImage : i64 = (jm_createImage_5__hOIIII (AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil this) (deref l_canvasImage) (jgetf_width (AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor this)) (jgetf_height (AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor this)) (jgetf_scaleWidth (AllBinaryAndroidImageRotationAnimationFactory__uget_scaleProperties this)) (jgetf_scaleHeight (AllBinaryAndroidImageRotationAnimationFactory__uget_scaleProperties this)))
+    local l_scaledImage : i64 = (jm_createImage_5__hOIIII__xImage_int_int_int_int (AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil this) (deref l_canvasImage) (jgetf_width (AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor this)) (jgetf_height (AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor this)) (jgetf_scaleWidth (AllBinaryAndroidImageRotationAnimationFactory__uget_scaleProperties this)) (jgetf_scaleHeight (AllBinaryAndroidImageRotationAnimationFactory__uget_scaleProperties this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_copyOfScaledImage : i64 = (jm_createImage_1__hO (ImageCopyUtil__s_getInstance_0) (deref l_scaledImage))
+    local l_copyOfScaledImage : i64 = (jm_createImage_1__hO__xImage (ImageCopyUtil__s_getInstance_0) (deref l_scaledImage))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((jt (jb ((jgetf_dx (AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor this)) != 0:i64))) or (jt (jb ((jgetf_dy (AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor this)) != 0:i64))))))

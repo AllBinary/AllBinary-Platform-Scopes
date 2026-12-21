@@ -76,8 +76,8 @@ fn SpecialGameInput__m_strafeRight_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig SpecialGameInput__m_fire_2__pOO i64 i64 i64 -> i64
-fn SpecialGameInput__m_fire_2__pOO (this p_layerManager p_gameKeyEvent)
+# jsig SpecialGameInput__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent i64 i64 i64 -> i64
+fn SpecialGameInput__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this p_layerManager p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_layerManager = (jI p_layerManager)
@@ -85,8 +85,8 @@ fn SpecialGameInput__m_fire_2__pOO (this p_layerManager p_gameKeyEvent)
     local l_layerManager : i64 = p_layerManager
     local l_gameKeyEvent : i64 = p_gameKeyEvent
     return 0:i64
-# jsig SpecialGameInput__m_special1_2__pOO i64 i64 i64 -> i64
-fn SpecialGameInput__m_special1_2__pOO (this p_layerManager p_gameKeyEvent)
+# jsig SpecialGameInput__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent i64 i64 i64 -> i64
+fn SpecialGameInput__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this p_layerManager p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_layerManager = (jI p_layerManager)
@@ -94,8 +94,8 @@ fn SpecialGameInput__m_special1_2__pOO (this p_layerManager p_gameKeyEvent)
     local l_layerManager : i64 = p_layerManager
     local l_gameKeyEvent : i64 = p_gameKeyEvent
     return 0:i64
-# jsig SpecialGameInput__m_special2_2__pOO i64 i64 i64 -> i64
-fn SpecialGameInput__m_special2_2__pOO (this p_layerManager p_gameKeyEvent)
+# jsig SpecialGameInput__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent i64 i64 i64 -> i64
+fn SpecialGameInput__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this p_layerManager p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_layerManager = (jI p_layerManager)
@@ -103,8 +103,8 @@ fn SpecialGameInput__m_special2_2__pOO (this p_layerManager p_gameKeyEvent)
     local l_layerManager : i64 = p_layerManager
     local l_gameKeyEvent : i64 = p_gameKeyEvent
     return 0:i64
-# jsig SpecialGameInput__m_special3_2__pOO i64 i64 i64 -> i64
-fn SpecialGameInput__m_special3_2__pOO (this p_layerManager p_gameKeyEvent)
+# jsig SpecialGameInput__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent i64 i64 i64 -> i64
+fn SpecialGameInput__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this p_layerManager p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_layerManager = (jI p_layerManager)
@@ -112,8 +112,8 @@ fn SpecialGameInput__m_special3_2__pOO (this p_layerManager p_gameKeyEvent)
     local l_layerManager : i64 = p_layerManager
     local l_gameKeyEvent : i64 = p_gameKeyEvent
     return 0:i64
-# jsig SpecialGameInput__m_special4_2__pOO i64 i64 i64 -> i64
-fn SpecialGameInput__m_special4_2__pOO (this p_layerManager p_gameKeyEvent)
+# jsig SpecialGameInput__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent i64 i64 i64 -> i64
+fn SpecialGameInput__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this p_layerManager p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_layerManager = (jI p_layerManager)
@@ -121,8 +121,8 @@ fn SpecialGameInput__m_special4_2__pOO (this p_layerManager p_gameKeyEvent)
     local l_layerManager : i64 = p_layerManager
     local l_gameKeyEvent : i64 = p_gameKeyEvent
     return 0:i64
-# jsig SpecialGameInput__m_special5_2__pOO i64 i64 i64 -> i64
-fn SpecialGameInput__m_special5_2__pOO (this p_layerManager p_gameKeyEvent)
+# jsig SpecialGameInput__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent i64 i64 i64 -> i64
+fn SpecialGameInput__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this p_layerManager p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_layerManager = (jI p_layerManager)
@@ -130,15 +130,15 @@ fn SpecialGameInput__m_special5_2__pOO (this p_layerManager p_gameKeyEvent)
     local l_layerManager : i64 = p_layerManager
     local l_gameKeyEvent : i64 = p_gameKeyEvent
     return 0:i64
-# jsig SpecialGameInput__m_paint_1__pO i64 i64 -> i64
-fn SpecialGameInput__m_paint_1__pO (this p_graphics)
+# jsig SpecialGameInput__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn SpecialGameInput__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
     return 0:i64
-# jsig SpecialGameInput__m_paintThreed_1__pO i64 i64 -> i64
-fn SpecialGameInput__m_paintThreed_1__pO (this p_graphics)
+# jsig SpecialGameInput__m_paintThreed_1__pO__xGraphics i64 i64 -> i64
+fn SpecialGameInput__m_paintThreed_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

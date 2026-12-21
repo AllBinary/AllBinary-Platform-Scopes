@@ -73,8 +73,8 @@ fn PaymentTransactionInterfaceRequestFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO i64 i64 -> i64
-fn PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO (this p_transformInfoInterface)
+# jsig PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO__xTransformInfoInterface i64 i64 -> i64
+fn PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO__xTransformInfoInterface (this p_transformInfoInterface)
     returning i64
     let this = (jI this)
     let p_transformInfoInterface = (jI p_transformInfoInterface)
@@ -91,7 +91,7 @@ fn PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO (this p_transf
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((jt (jb ((deref l_command) != 0:i64))) and (jt (jb ((jm_compareTo_1__hS (deref l_command) (GLOBALS2__sget_AUTHORIZEFORMEVALBODYONERROR)) == 0:i64))))))
-            return (jm_generateFromTestData_1__hO this (deref l_transformInfoInterface))
+            return (jm_generateFromTestData_1__hO__xTransformInfoInterface this (deref l_transformInfoInterface))
         else
             local l_propertiesHashMap : i64 = (jm_getPropertiesHashMap_0 (deref l_httpTransformInfoInterface))
             if ((deref jexc) != 0:i64)
@@ -123,7 +123,7 @@ fn PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO (this p_transf
             (jm_setTenderType_1__hS (deref l_orderPaymentInfo) (jm_toString_0 (jgetf_CREDITCARD (TenderTypeFactory__s_getInstance_0))))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_setPaymentInfo_1__hO (deref l_orderReview) (deref l_orderPaymentInfo))
+            (jm_setPaymentInfo_1__hO__xPayment (deref l_orderReview) (deref l_orderPaymentInfo))
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_PAYMENT (LogConfigTypeFactory__s_getInstance_0))))
@@ -131,7 +131,7 @@ fn PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO (this p_transf
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
-            local l_paymentTransactionInterface : i64 = (jm_getInstance_1__hO (PaymentTransactionInterfaceFactory__s_getInstance_0) (deref l_orderReview))
+            local l_paymentTransactionInterface : i64 = (jm_getInstance_1__hO__xOrderHistory (PaymentTransactionInterfaceFactory__s_getInstance_0) (deref l_orderReview))
             if ((deref jexc) != 0:i64)
                 break;
             return (deref l_paymentTransactionInterface)
@@ -150,8 +150,8 @@ fn PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO (this p_transf
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1__pO i64 i64 -> i64
-fn PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1__pO (this p_transformInfoInterface)
+# jsig PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1__pO__xTransformInfoInterface i64 i64 -> i64
+fn PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1__pO__xTransformInfoInterface (this p_transformInfoInterface)
     returning i64
     let this = (jI this)
     let p_transformInfoInterface = (jI p_transformInfoInterface)
@@ -302,10 +302,10 @@ fn PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1__pO (this
             local l_amount : i64 = (jm_getParameter_1__hS (deref l_httpServletRequest) (jr_str "amount"))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_setTotal_1__hO (deref l_orderReview) (Money__new_1 (deref l_amount)))
+            (jm_setTotal_1__hO__xMoney (deref l_orderReview) (Money__new_1 (deref l_amount)))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_setBillingAddress_1__hO (deref l_orderReview) (deref l_streetAddress))
+            (jm_setBillingAddress_1__hO__xStreetAddress (deref l_orderReview) (deref l_streetAddress))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -314,10 +314,10 @@ fn PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1__pO (this
             if ((deref jexc) != 0:i64)
                 break;
             _;
-        (jm_setPaymentInfo_1__hO (deref l_orderReview) (deref l_payment))
+        (jm_setPaymentInfo_1__hO__xPayment (deref l_orderReview) (deref l_payment))
         if ((deref jexc) != 0:i64)
             break;
-        local l_paymentTransactionInterface : i64 = (jm_getInstance_1__hO (PaymentTransactionInterfaceFactory__s_getInstance_0) (deref l_orderReview))
+        local l_paymentTransactionInterface : i64 = (jm_getInstance_1__hO__xOrderHistory (PaymentTransactionInterfaceFactory__s_getInstance_0) (deref l_orderReview))
         if ((deref jexc) != 0:i64)
             break;
         return (deref l_paymentTransactionInterface)

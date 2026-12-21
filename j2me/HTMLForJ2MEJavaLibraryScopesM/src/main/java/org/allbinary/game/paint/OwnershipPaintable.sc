@@ -71,8 +71,8 @@ fn OwnershipPaintable__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig OwnershipPaintable__m_updateMeasurement_1__pO i64 i64 -> i64
-fn OwnershipPaintable__m_updateMeasurement_1__pO (this p_graphics)
+# jsig OwnershipPaintable__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn OwnershipPaintable__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -90,8 +90,8 @@ fn OwnershipPaintable__m_updateMeasurement_1__pO (this p_graphics)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OwnershipPaintable__m_setBasicColorP_1__pO i64 i64 -> i64
-fn OwnershipPaintable__m_setBasicColorP_1__pO (this p_basicColor)
+# jsig OwnershipPaintable__m_setBasicColorP_1__pO__xBasicColor i64 i64 -> i64
+fn OwnershipPaintable__m_setBasicColorP_1__pO__xBasicColor (this p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)
@@ -106,13 +106,13 @@ fn OwnershipPaintable__m_getBasicColorP_0 (this)
     returning i64
     let this = (jI this)
     return (OwnershipPaintable__uget_basicColor this)
-# jsig OwnershipPaintable__m_paint_1__pO i64 i64 -> i64
-fn OwnershipPaintable__m_paint_1__pO (this p_graphics)
+# jsig OwnershipPaintable__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn OwnershipPaintable__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_process_1__hO (OwnershipPaintable__uget_myFontProcessor this) (deref l_graphics))
+    (jm_process_1__hO__xGraphics (OwnershipPaintable__uget_myFontProcessor this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setColor_1__hI (deref l_graphics) (OwnershipPaintable__uget_color this))

@@ -119,10 +119,10 @@ fn OrderStatusEmail__m_notifyStoreAdmin_0 (this)
         local l_storeAdminUserEmailEventHandler : i64 = (jm_getInstance_3__hOOO (StoreAdminUserEmailEventHandlerSingletons__s_getInstance_0) (deref l_userEmailEventNameData) (OrderStatusEmail__uget_abeClientInformation this) (OrderStatusEmail__uget_storeFrontInterface this))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_receiveEmailInfo_2__hOO (deref l_storeAdminUserEmailEventHandler) (deref l_userEmailEventNameData) (deref l_storeAdminEmailInfo))
+        (jm_receiveEmailInfo_2__hOO__xUserEmailEventNameData_EmailInfo (deref l_storeAdminUserEmailEventHandler) (deref l_userEmailEventNameData) (deref l_storeAdminEmailInfo))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_receiveEmailInfo_2__hOO (deref l_adminUserEmailEventHandler) (deref l_userEmailEventNameData) (deref l_adminEmailInfo))
+        (jm_receiveEmailInfo_2__hOO__xUserEmailEventNameData_EmailInfo (deref l_adminUserEmailEventHandler) (deref l_userEmailEventNameData) (deref l_adminEmailInfo))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -166,7 +166,7 @@ fn OrderStatusEmail__m_notifyUser_0 (this)
         local l_userEmailEventHandler : i64 = (jm_getInstance_3__hOOO (UserEmailEventHandlerSingletons__s_getInstance_0) (OrderStatusEmail__uget_abeClientInformation this) (deref l_userEmailEventNameData) (OrderStatusEmail__uget_user this))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_receiveEmailInfo_2__hOO (deref l_userEmailEventHandler) (deref l_userEmailEventNameData) (deref l_emailInfo))
+        (jm_receiveEmailInfo_2__hOO__xUserEmailEventNameData_EmailInfo (deref l_userEmailEventHandler) (deref l_userEmailEventNameData) (deref l_emailInfo))
         if ((deref jexc) != 0:i64)
             break;
         break;

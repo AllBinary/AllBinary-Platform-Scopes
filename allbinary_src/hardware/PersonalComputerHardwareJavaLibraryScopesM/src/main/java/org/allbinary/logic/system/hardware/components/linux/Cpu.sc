@@ -92,7 +92,7 @@ fn Cpu__m_init_1__pS (this p_filePath)
     local l_filePath : i64 = p_filePath
     local l_lineNumberReader : i64 = 0:i64
     loop ()
-        (jm_init_2__hOS this (deref l_lineNumberReader) (deref l_filePath))
+        (jm_init_2__hOS__xLineNumberReader_String this (deref l_lineNumberReader) (deref l_filePath))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -111,8 +111,8 @@ fn Cpu__m_init_1__pS (this p_filePath)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig Cpu__m_init_2__pOS i64 i64 i64 -> i64
-fn Cpu__m_init_2__pOS (this p_lineNumberReader p_filePath)
+# jsig Cpu__m_init_2__pOS__xLineNumberReader_String i64 i64 i64 -> i64
+fn Cpu__m_init_2__pOS__xLineNumberReader_String (this p_lineNumberReader p_filePath)
     returning i64
     let this = (jI this)
     let p_lineNumberReader = (jI p_lineNumberReader)
@@ -215,7 +215,7 @@ fn Cpu__m_init_2__pOS (this p_lineNumberReader p_filePath)
                 break;
             _;
         break;
-    local jsave_N89439 : i64 = (deref jexc)
+    local jsave_N89445 : i64 = (deref jexc)
     jexc = 0:i64
     if (jt (jb ((deref l_lineNumberReader) != 0:i64)))
         (jm_close_0 (deref l_lineNumberReader))
@@ -223,7 +223,7 @@ fn Cpu__m_init_2__pOS (this p_lineNumberReader p_filePath)
             return 0:i64
         _;
     if ((deref jexc) == 0:i64)
-        jexc = (deref jsave_N89439)
+        jexc = (deref jsave_N89445)
         _;
     if ((deref jexc) != 0:i64)
         return 0:i64
@@ -268,15 +268,15 @@ fn Cpu__m_getCacheSize_0 (this)
     returning i64
     let this = (jI this)
     return (jm_get_1__hU (Cpu__uget_cpuHashMap this) (CpuInfo__sget_CACHESIZE))
-# jsig Cpu__m_compareTo_1__pO i64 i64 -> i64
-fn Cpu__m_compareTo_1__pO (this p_cpuInterface)
+# jsig Cpu__m_compareTo_1__pO__xCpuInterface i64 i64 -> i64
+fn Cpu__m_compareTo_1__pO__xCpuInterface (this p_cpuInterface)
     returning i64
     let this = (jI this)
     let p_cpuInterface = (jI p_cpuInterface)
     local l_cpuInterface : i64 = p_cpuInterface
     return 1:i64
-# jsig Cpu__m_compareTo_1__pO i64 i64 -> i64
-fn Cpu__m_compareTo_1__pO (this p_componentInterface)
+# jsig Cpu__m_compareTo_1__pO__xHardwareComponentInterface i64 i64 -> i64
+fn Cpu__m_compareTo_1__pO__xHardwareComponentInterface (this p_componentInterface)
     returning i64
     let this = (jI this)
     let p_componentInterface = (jI p_componentInterface)

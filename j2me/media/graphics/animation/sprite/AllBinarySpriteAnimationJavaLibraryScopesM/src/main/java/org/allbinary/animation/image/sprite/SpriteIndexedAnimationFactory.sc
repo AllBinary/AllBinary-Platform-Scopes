@@ -155,8 +155,8 @@ fn SpriteIndexedAnimationFactory__m_getInstance_1__pI (this p_instanceId)
         return (AdjustedSpriteIndexedAnimation__new_6 (deref l_sprite) (jm_getImage_0 this) (SpriteIndexedAnimationFactory__uget_basicColorArray this) (jgetf_dx (SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor this)) (jgetf_dy (SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor this)) (jm_getOrCreateInstance_0 (SpriteIndexedAnimationFactory__uget_animationBehaviorFactory this)))
     else
         return (SpriteIndexedAnimation__new_4 (deref l_sprite) (jm_getImage_0 this) (SpriteIndexedAnimationFactory__uget_basicColorArray this) (jm_getOrCreateInstance_0 (SpriteIndexedAnimationFactory__uget_animationBehaviorFactory this)))
-# jsig SpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO i64 i64 -> i64
-fn SpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO (this p_animationInterface)
+# jsig SpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation i64 i64 -> i64
+fn SpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation (this p_animationInterface)
     returning i64
     let this = (jI this)
     let p_animationInterface = (jI p_animationInterface)

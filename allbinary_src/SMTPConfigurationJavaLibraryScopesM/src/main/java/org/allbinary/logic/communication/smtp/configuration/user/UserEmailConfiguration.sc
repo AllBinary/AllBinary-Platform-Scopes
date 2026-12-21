@@ -49,7 +49,7 @@ fn UserEmailConfiguration__init_0 (this)
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    (jm_setUserEmailEventsConfigurationInterface_1__hO this (UserEmailEventsConfiguration__new_0))
+    (jm_setUserEmailEventsConfigurationInterface_1__hO__xUserEmailEventsConfiguration this (UserEmailEventsConfiguration__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -77,7 +77,7 @@ fn UserEmailConfiguration__init_1 (this p_hashMap)
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    (jm_setUserEmailEventsConfigurationInterface_1__hO this (UserEmailEventsConfiguration__new_1 (deref l_hashMap)))
+    (jm_setUserEmailEventsConfigurationInterface_1__hO__xUserEmailEventsConfiguration this (UserEmailEventsConfiguration__new_1 (deref l_hashMap)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -96,8 +96,8 @@ fn UserEmailConfiguration__m_getUserEmailEventsConfigurationInterface_0 (this)
     returning i64
     let this = (jI this)
     return (UserEmailConfiguration__uget_userEmailEventsConfigurationInterface this)
-# jsig UserEmailConfiguration__m_setUserEmailEventsConfigurationInterface_1__pO i64 i64 -> i64
-fn UserEmailConfiguration__m_setUserEmailEventsConfigurationInterface_1__pO (this p_userEmailEventsConfigurationInterface)
+# jsig UserEmailConfiguration__m_setUserEmailEventsConfigurationInterface_1__pO__xUserEmailEventsConfigurationInterface i64 i64 -> i64
+fn UserEmailConfiguration__m_setUserEmailEventsConfigurationInterface_1__pO__xUserEmailEventsConfigurationInterface (this p_userEmailEventsConfigurationInterface)
     returning i64
     let this = (jI this)
     let p_userEmailEventsConfigurationInterface = (jI p_userEmailEventsConfigurationInterface)

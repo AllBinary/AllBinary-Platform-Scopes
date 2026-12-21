@@ -70,8 +70,8 @@ fn HttpFileUploadUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig HttpFileUploadUtil__m_isValid_1__pO i64 i64 -> i64
-fn HttpFileUploadUtil__m_isValid_1__pO (this p_anyType)
+# jsig HttpFileUploadUtil__m_isValid_1__pO__xAny i64 i64 -> i64
+fn HttpFileUploadUtil__m_isValid_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
@@ -80,14 +80,14 @@ fn HttpFileUploadUtil__m_isValid_1__pO (this p_anyType)
         if (jt (jb (jisa (jclass (deref l_anyType)) (deref jcid_FileItem))))
             return 1:i64
         else
-            (jthrow (Exception__new_1 (jr_concat (jr_str "Object Not Instance Of FileItem but is: ") (ClassUtil__s_viewAll_2__hOS (deref l_anyType) (jgetf_NEW_LINE (CommonSeps__s_getInstance_0))))))
+            (jthrow (Exception__new_1 (jr_concat (jr_str "Object Not Instance Of FileItem but is: ") (ClassUtil__s_viewAll_2__hOS__xAny_String (deref l_anyType) (jgetf_NEW_LINE (CommonSeps__s_getInstance_0))))))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
         _;
     return 0:i64
-# jsig HttpFileUploadUtil__s_log_1__pO i64 -> i64
-fn HttpFileUploadUtil__s_log_1__pO (p_fileItem)
+# jsig HttpFileUploadUtil__s_log_1__pO__xFileItemStream i64 -> i64
+fn HttpFileUploadUtil__s_log_1__pO__xFileItemStream (p_fileItem)
     returning i64
     let p_fileItem = (jI p_fileItem)
     (HttpFileUploadUtil__clinit)
@@ -146,8 +146,8 @@ fn HttpFileUploadUtil__s_log_1__pO (p_fileItem)
             return 0:i64
         _;
     return 0:i64
-# jsig HttpFileUploadUtil__s_log_1__pO i64 -> i64
-fn HttpFileUploadUtil__s_log_1__pO (p_fileItem)
+# jsig HttpFileUploadUtil__s_log_1__pO__xFileItem i64 -> i64
+fn HttpFileUploadUtil__s_log_1__pO__xFileItem (p_fileItem)
     returning i64
     let p_fileItem = (jI p_fileItem)
     (HttpFileUploadUtil__clinit)

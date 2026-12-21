@@ -58,8 +58,8 @@ fn PaymentGatewaysView__new_2 (p_transformInfoInterface p_gatewayVector)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PaymentGatewaysView__m_toXmlNode_1__pO i64 i64 -> i64
-fn PaymentGatewaysView__m_toXmlNode_1__pO (this p_document)
+# jsig PaymentGatewaysView__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn PaymentGatewaysView__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -75,12 +75,12 @@ fn PaymentGatewaysView__m_toXmlNode_1__pO (this p_document)
         if ((deref jexc) != 0:i64)
             break;
         local l_index : i64 = 0:i64
-        local jfirst_N71319 : bool = true
+        local jfirst_N72447 : bool = true
         loop ()
-            if (not (deref jfirst_N71319))
+            if (not (deref jfirst_N72447))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N71319 = false
+            jfirst_N72447 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             local l_paymentType : i64 = (jm_get_1__hI (PaymentGatewaysView__uget_paymentGatewayVector this) (deref l_index))
@@ -92,10 +92,10 @@ fn PaymentGatewaysView__m_toXmlNode_1__pO (this p_document)
             (jm_put_2__hSS (deref l_hashMap) (jgetf_DEFAULT (EntryData__s_getInstance_0)) (jm_getName_0 (jm_getBasicPaymentType_0 (jm_getDefault_1__hS (PaymentTypeUtil__s_getInstance_0) (deref l_storeName)))))
             if ((deref jexc) != 0:i64)
                 break;
-            local l_paymentGatewayNode : i64 = (ModDomHelper__s_createNodeWithValueNodes_3__hOSO (deref l_document) (jm_toString_0 (PaymentGatewayData__sget_NAME)) (deref l_hashMap))
+            local l_paymentGatewayNode : i64 = (ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap (deref l_document) (jm_toString_0 (PaymentGatewayData__sget_NAME)) (deref l_hashMap))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_appendChild_1__hO (deref l_paymentGatewaysNode) (deref l_paymentGatewayNode))
+            (jm_appendChild_1__hO__xNode (deref l_paymentGatewaysNode) (deref l_paymentGatewayNode))
             if ((deref jexc) != 0:i64)
                 break;
             repeat;
@@ -121,7 +121,7 @@ fn PaymentGatewaysView__m_toXmlNode_1__pO (this p_document)
 fn PaymentGatewaysView__m_addDomNodeInterfaces_0 (this)
     returning i64
     let this = (jI this)
-    (jm_addDomNodeInterface_1__hO this this)
+    (jm_addDomNodeInterface_1__hO__xDomNodeInterface this this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

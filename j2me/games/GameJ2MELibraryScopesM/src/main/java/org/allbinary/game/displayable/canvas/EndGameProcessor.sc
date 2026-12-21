@@ -73,7 +73,7 @@ fn EndGameProcessor__m_process_0 (this)
                     (jm_selectHighScores_0 (deref l_highScoresBase))
                     if ((deref jexc) != 0:i64)
                         return 0:i64
-                    (jm_setHighScores_1__hO (jm_getRealHighScoresPaintable_0 (EndGameProcessor__uget_gameCanvas this)) (deref l_highScores))
+                    (jm_setHighScores_1__hO__xHighScores (jm_getRealHighScoresPaintable_0 (EndGameProcessor__uget_gameCanvas this)) (deref l_highScores))
                     if ((deref jexc) != 0:i64)
                         return 0:i64
                     (jm_setGameState_1__hU (EndGameProcessor__uget_gameCanvas this) (jgetf_SHOW_HIGH_SCORE_GAME_STATE (EndGameProcessor__uget_gameStateFactory this)))

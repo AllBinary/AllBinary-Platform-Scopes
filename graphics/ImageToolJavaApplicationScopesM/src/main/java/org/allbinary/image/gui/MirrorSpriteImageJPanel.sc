@@ -112,7 +112,7 @@ fn MirrorSpriteImageJPanel__m_initComponents_0 (this)
     local l_jPanel1Layout : i64 = (GroupLayout__new_1 (MirrorSpriteImageJPanel__uget_jPanel1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO (MirrorSpriteImageJPanel__uget_jPanel1 this) (deref l_jPanel1Layout))
+    (jm_setLayout_1__hO__xGroupLayout (MirrorSpriteImageJPanel__uget_jPanel1 this) (deref l_jPanel1Layout))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setHorizontalGroup_1__hU (deref l_jPanel1Layout) (jm_add_3__hIII (jm_createParallelGroup_1__hU (deref l_jPanel1Layout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) 0:i64 507:i64 (Short__sget_MAX_VALUE)))
@@ -130,7 +130,7 @@ fn MirrorSpriteImageJPanel__m_initComponents_0 (this)
     (jm_setEnabled_1__hZ (MirrorSpriteImageJPanel__uget_imageHeightIsFrameSizeJCheckBox this) 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (MirrorSpriteImageJPanel__uget_imageHeightIsFrameSizeJCheckBox this) (MirrorSpriteImageJPanel_3__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (MirrorSpriteImageJPanel__uget_imageHeightIsFrameSizeJCheckBox this) (MirrorSpriteImageJPanel_3__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setSelected_1__hZ (MirrorSpriteImageJPanel__uget_horizontalJCheckBox this) 1:i64)
@@ -154,19 +154,19 @@ fn MirrorSpriteImageJPanel__m_initComponents_0 (this)
     (jm_setText_1__hS (MirrorSpriteImageJPanel__uget_generateJButton this) (jr_str "Generate"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (MirrorSpriteImageJPanel__uget_generateJButton this) (MirrorSpriteImageJPanel_4__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (MirrorSpriteImageJPanel__uget_generateJButton this) (MirrorSpriteImageJPanel_4__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_jPanel2Layout : i64 = (GroupLayout__new_1 (MirrorSpriteImageJPanel__uget_jPanel2 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO (MirrorSpriteImageJPanel__uget_jPanel2 this) (deref l_jPanel2Layout))
+    (jm_setLayout_1__hO__xGroupLayout (MirrorSpriteImageJPanel__uget_jPanel2 this) (deref l_jPanel2Layout))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setHorizontalGroup_1__hU (deref l_jPanel2Layout) (jm_add_1__hU (jm_createParallelGroup_1__hU (deref l_jPanel2Layout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (jm_add_1__hO (jm_addPreferredGap_1__hU (jm_add_1__hO (jm_addPreferredGap_1__hU (jm_add_1__hO (jm_addPreferredGap_1__hU (jm_add_1__hO (jm_addPreferredGap_1__hU (jm_add_1__hO (jm_addContainerGap_2__hUI (jm_createSequentialGroup_0 (deref l_jPanel2Layout)) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (Short__sget_MAX_VALUE)) (MirrorSpriteImageJPanel__uget_verticleJCheckBox this)) (jgetf_UNRELATED (jgetf_LayoutStyle (jgetf_layout (org__sget_jdesktop))))) (MirrorSpriteImageJPanel__uget_horizontalJCheckBox this)) (jgetf_RELATED (jgetf_LayoutStyle (jgetf_layout (org__sget_jdesktop))))) (MirrorSpriteImageJPanel__uget_imageHeightIsFrameSizeJCheckBox this)) (jgetf_RELATED (jgetf_LayoutStyle (jgetf_layout (org__sget_jdesktop))))) (MirrorSpriteImageJPanel__uget_writeOverOriginalJCheckBox this)) (jgetf_RELATED (jgetf_LayoutStyle (jgetf_layout (org__sget_jdesktop))))) (MirrorSpriteImageJPanel__uget_generateJButton this))))
+    (jm_setHorizontalGroup_1__hU (deref l_jPanel2Layout) (jm_add_1__hU (jm_createParallelGroup_1__hU (deref l_jPanel2Layout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (jm_add_1__hO__xJButton (jm_addPreferredGap_1__hU (jm_add_1__hO__xJCheckBox (jm_addPreferredGap_1__hU (jm_add_1__hO__xJCheckBox (jm_addPreferredGap_1__hU (jm_add_1__hO__xJCheckBox (jm_addPreferredGap_1__hU (jm_add_1__hO__xJCheckBox (jm_addContainerGap_2__hUI (jm_createSequentialGroup_0 (deref l_jPanel2Layout)) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (Short__sget_MAX_VALUE)) (MirrorSpriteImageJPanel__uget_verticleJCheckBox this)) (jgetf_UNRELATED (jgetf_LayoutStyle (jgetf_layout (org__sget_jdesktop))))) (MirrorSpriteImageJPanel__uget_horizontalJCheckBox this)) (jgetf_RELATED (jgetf_LayoutStyle (jgetf_layout (org__sget_jdesktop))))) (MirrorSpriteImageJPanel__uget_imageHeightIsFrameSizeJCheckBox this)) (jgetf_RELATED (jgetf_LayoutStyle (jgetf_layout (org__sget_jdesktop))))) (MirrorSpriteImageJPanel__uget_writeOverOriginalJCheckBox this)) (jgetf_RELATED (jgetf_LayoutStyle (jgetf_layout (org__sget_jdesktop))))) (MirrorSpriteImageJPanel__uget_generateJButton this))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setVerticalGroup_1__hU (deref l_jPanel2Layout) (jm_add_1__hU (jm_createParallelGroup_1__hU (deref l_jPanel2Layout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (jm_addContainerGap_0 (jm_add_1__hU (jm_createSequentialGroup_0 (deref l_jPanel2Layout)) (jm_add_4__hOUIU (jm_add_1__hO (jm_add_1__hO (jm_add_1__hO (jm_add_4__hOUUI (jm_createParallelGroup_1__hI (deref l_jPanel2Layout) (jgetf_BASELINE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (MirrorSpriteImageJPanel__uget_imageHeightIsFrameSizeJCheckBox this) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (Short__sget_MAX_VALUE)) (MirrorSpriteImageJPanel__uget_horizontalJCheckBox this)) (MirrorSpriteImageJPanel__uget_verticleJCheckBox this)) (MirrorSpriteImageJPanel__uget_writeOverOriginalJCheckBox this)) (MirrorSpriteImageJPanel__uget_generateJButton this) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) 25:i64 (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))))))))
+    (jm_setVerticalGroup_1__hU (deref l_jPanel2Layout) (jm_add_1__hU (jm_createParallelGroup_1__hU (deref l_jPanel2Layout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (jm_addContainerGap_0 (jm_add_1__hU (jm_createSequentialGroup_0 (deref l_jPanel2Layout)) (jm_add_4__hOUIU (jm_add_1__hO__xJCheckBox (jm_add_1__hO__xJCheckBox (jm_add_1__hO__xJCheckBox (jm_add_4__hOUUI (jm_createParallelGroup_1__hI (deref l_jPanel2Layout) (jgetf_BASELINE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (MirrorSpriteImageJPanel__uget_imageHeightIsFrameSizeJCheckBox this) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (Short__sget_MAX_VALUE)) (MirrorSpriteImageJPanel__uget_horizontalJCheckBox this)) (MirrorSpriteImageJPanel__uget_verticleJCheckBox this)) (MirrorSpriteImageJPanel__uget_writeOverOriginalJCheckBox this)) (MirrorSpriteImageJPanel__uget_generateJButton this) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) 25:i64 (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))))))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (MirrorSpriteImageJPanel__uget_jLabel2 this) (jr_str "Results:"))
@@ -175,19 +175,19 @@ fn MirrorSpriteImageJPanel__m_initComponents_0 (this)
     local l_jPanel3Layout : i64 = (GroupLayout__new_1 (MirrorSpriteImageJPanel__uget_jPanel3 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO (MirrorSpriteImageJPanel__uget_jPanel3 this) (deref l_jPanel3Layout))
+    (jm_setLayout_1__hO__xGroupLayout (MirrorSpriteImageJPanel__uget_jPanel3 this) (deref l_jPanel3Layout))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setHorizontalGroup_1__hU (deref l_jPanel3Layout) (jm_add_1__hU (jm_createParallelGroup_1__hU (deref l_jPanel3Layout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (jm_addContainerGap_2__hII (jm_add_1__hO (jm_createSequentialGroup_0 (deref l_jPanel3Layout)) (MirrorSpriteImageJPanel__uget_jLabel2 this)) 448:i64 (Short__sget_MAX_VALUE))))
+    (jm_setHorizontalGroup_1__hU (deref l_jPanel3Layout) (jm_add_1__hU (jm_createParallelGroup_1__hU (deref l_jPanel3Layout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (jm_addContainerGap_2__hII (jm_add_1__hO__xJLabel (jm_createSequentialGroup_0 (deref l_jPanel3Layout)) (MirrorSpriteImageJPanel__uget_jLabel2 this)) 448:i64 (Short__sget_MAX_VALUE))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setVerticalGroup_1__hU (deref l_jPanel3Layout) (jm_add_1__hO (jm_createParallelGroup_1__hU (deref l_jPanel3Layout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (MirrorSpriteImageJPanel__uget_jLabel2 this)))
+    (jm_setVerticalGroup_1__hU (deref l_jPanel3Layout) (jm_add_1__hO__xJLabel (jm_createParallelGroup_1__hU (deref l_jPanel3Layout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (MirrorSpriteImageJPanel__uget_jLabel2 this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_layout : i64 = (GroupLayout__new_1 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO this (deref l_layout))
+    (jm_setLayout_1__hO__xGroupLayout this (deref l_layout))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setHorizontalGroup_1__hU (deref l_layout) (jm_add_1__hU (jm_add_4__hOUUI (jm_add_2__hUU (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (jgetf_TRAILING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jm_addContainerGap_0 (jm_add_4__hOUUI (jm_addContainerGap_0 (jm_createSequentialGroup_0 (deref l_layout))) (MirrorSpriteImageJPanel__uget_jPanel3 this) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (Short__sget_MAX_VALUE)))) (MirrorSpriteImageJPanel__uget_jPanel1 this) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (Short__sget_MAX_VALUE)) (jm_addContainerGap_2__hUI (jm_add_4__hOUUU (jm_createSequentialGroup_0 (deref l_layout)) (MirrorSpriteImageJPanel__uget_jPanel2 this) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (Short__sget_MAX_VALUE))))
@@ -197,8 +197,8 @@ fn MirrorSpriteImageJPanel__m_initComponents_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig MirrorSpriteImageJPanel__m_generateJButtonActionPerformed_1__pO i64 i64 -> i64
-fn MirrorSpriteImageJPanel__m_generateJButtonActionPerformed_1__pO (this p_evt)
+# jsig MirrorSpriteImageJPanel__m_generateJButtonActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn MirrorSpriteImageJPanel__m_generateJButtonActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -207,8 +207,8 @@ fn MirrorSpriteImageJPanel__m_generateJButtonActionPerformed_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig MirrorSpriteImageJPanel__m_imageHeightIsFrameSizeJCheckBoxActionPerformed_1__pO i64 i64 -> i64
-fn MirrorSpriteImageJPanel__m_imageHeightIsFrameSizeJCheckBoxActionPerformed_1__pO (this p_evt)
+# jsig MirrorSpriteImageJPanel__m_imageHeightIsFrameSizeJCheckBoxActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn MirrorSpriteImageJPanel__m_imageHeightIsFrameSizeJCheckBoxActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -219,8 +219,8 @@ fn MirrorSpriteImageJPanel__m_getImageProcessorInput_0 (this)
     returning i64
     let this = (jI this)
     return (MirrorSpriteImageJPanel__uget_imageProcessorInput this)
-# jsig MirrorSpriteImageJPanel__m_setImageProcessorInput_1__pO i64 i64 -> i64
-fn MirrorSpriteImageJPanel__m_setImageProcessorInput_1__pO (this p_imageProcessorInput)
+# jsig MirrorSpriteImageJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput i64 i64 -> i64
+fn MirrorSpriteImageJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput (this p_imageProcessorInput)
     returning i64
     let this = (jI this)
     let p_imageProcessorInput = (jI p_imageProcessorInput)
@@ -279,7 +279,7 @@ fn MirrorSpriteImageJPanel_1__m_run_0 (this)
             l_generatedBufferedImageArray = (jm_getImages_3__hOUU (MirrorImageUtil__s_getInstance_0) (jr_aget (deref l_bufferedImageArray) (deref l_index)) (jm_isSelected_0 (MirrorSpriteImageJPanel_1__uget_verticleJCheckBox this)) (jm_isSelected_0 (MirrorSpriteImageJPanel_1__uget_horizontalJCheckBox this)))
             if ((deref jexc) != 0:i64)
                 break;
-            (MirrorSpriteImageJPanel_1__uset_result this (jm_createSpriteImage_1__hA (BufferedImageUtil2__s_getInstance_0) (deref l_generatedBufferedImageArray)))
+            (MirrorSpriteImageJPanel_1__uset_result this (jm_createSpriteImage_1__hA__xBufferedImageA (BufferedImageUtil2__s_getInstance_0) (deref l_generatedBufferedImageArray)))
             if ((deref jexc) != 0:i64)
                 break;
             (jm_repaint_0 (jm_getParent_0 (MirrorSpriteImageJPanel_1__uget_jouter this)))
@@ -305,7 +305,7 @@ fn MirrorSpriteImageJPanel_1__m_run_0 (this)
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
-            local l_isWritten : i64 = (ImageIO__s_write_3__hOSO (MirrorSpriteImageJPanel_1__uget_result this) (jgetf_PNG (MirrorSpriteImageJPanel_1__uget_imageStrings this)) (deref l_file))
+            local l_isWritten : i64 = (ImageIO__s_write_3__hOSO__xRenderedImage_String_File (MirrorSpriteImageJPanel_1__uget_result this) (jgetf_PNG (MirrorSpriteImageJPanel_1__uget_imageStrings this)) (deref l_file))
             if ((deref jexc) != 0:i64)
                 break;
             (jm_putF_3__hSOS (deref l_logUtil) (jr_concat (jr_concat (jr_concat (jr_str "File: ") (jr_strOf (deref l_file))) (jr_str " Wrote: ")) (jr_strOfBool (deref l_isWritten))) this (jgetf_RUN (MirrorSpriteImageJPanel_1__uget_commonStrings this)))
@@ -350,8 +350,8 @@ fn MirrorSpriteImageJPanel_2__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig MirrorSpriteImageJPanel_2__m_paint_1__pO i64 i64 -> i64
-fn MirrorSpriteImageJPanel_2__m_paint_1__pO (this p_graphics)
+# jsig MirrorSpriteImageJPanel_2__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn MirrorSpriteImageJPanel_2__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -387,13 +387,13 @@ fn MirrorSpriteImageJPanel_3__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig MirrorSpriteImageJPanel_3__m_actionPerformed_1__pO i64 i64 -> i64
-fn MirrorSpriteImageJPanel_3__m_actionPerformed_1__pO (this p_evt)
+# jsig MirrorSpriteImageJPanel_3__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn MirrorSpriteImageJPanel_3__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (MirrorSpriteImageJPanel_3__u_imageHeightIsFrameSizeJCheckBoxActionPerformed_1__hU this (deref l_evt))
+    (MirrorSpriteImageJPanel_3__u_imageHeightIsFrameSizeJCheckBoxActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -422,13 +422,13 @@ fn MirrorSpriteImageJPanel_4__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig MirrorSpriteImageJPanel_4__m_actionPerformed_1__pO i64 i64 -> i64
-fn MirrorSpriteImageJPanel_4__m_actionPerformed_1__pO (this p_evt)
+# jsig MirrorSpriteImageJPanel_4__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn MirrorSpriteImageJPanel_4__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (MirrorSpriteImageJPanel_4__u_generateJButtonActionPerformed_1__hU this (deref l_evt))
+    (MirrorSpriteImageJPanel_4__u_generateJButtonActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

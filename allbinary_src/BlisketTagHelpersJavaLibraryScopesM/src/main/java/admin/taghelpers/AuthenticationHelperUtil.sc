@@ -69,8 +69,8 @@ fn AuthenticationHelperUtil__s_getInstance_0 ()
     returning i64
     (AuthenticationHelperUtil__clinit)
     return (AuthenticationHelperUtil__sget_instance)
-# jsig AuthenticationHelperUtil__m_isAuthorized_2__pOS i64 i64 i64 -> i64
-fn AuthenticationHelperUtil__m_isAuthorized_2__pOS (this p_authenticationHelper p_filePath)
+# jsig AuthenticationHelperUtil__m_isAuthorized_2__pOS__xAuthenticationHelper_String i64 i64 i64 -> i64
+fn AuthenticationHelperUtil__m_isAuthorized_2__pOS__xAuthenticationHelper_String (this p_authenticationHelper p_filePath)
     returning i64
     let this = (jI this)
     let p_authenticationHelper = (jI p_authenticationHelper)
@@ -100,7 +100,7 @@ fn AuthenticationHelperUtil__m_isAuthorized_2__pOS (this p_authenticationHelper 
     local l_basicUserRole : i64 = (jm_getBasicUserRole_0 (deref l_userRole))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    if (jt (jm_contains_1__hO (deref l_userRoles) (deref l_basicUserRole)))
+    if (jt (jm_contains_1__hO__xBasicUserRole (deref l_userRoles) (deref l_basicUserRole)))
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_VIEW (LogConfigTypeFactory__s_getInstance_0))))
             (jm_putF_3__hSOS (AuthenticationHelperUtil__uget_logUtil this) (jr_str "Authorized") this (jr_str "isAuthorized()"))
             if ((deref jexc) != 0:i64)

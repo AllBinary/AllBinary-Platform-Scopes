@@ -41,7 +41,7 @@ fn LifeLayerCircularStaticPool__init_2 (this p_allbinaryLayerFactoryInterface p_
     if ((deref jexc) != 0:i64)
         return 0:i64
     (LifeLayerCircularStaticPool__initFields this)
-    (AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI this (deref l_allbinaryLayerFactoryInterface) (deref l_total))
+    (AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int this (deref l_allbinaryLayerFactoryInterface) (deref l_total))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -56,8 +56,8 @@ fn LifeLayerCircularStaticPool__new_2 (p_allbinaryLayerFactoryInterface p_total)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig LifeLayerCircularStaticPool__m_visit_1__pO i64 i64 -> i64
-fn LifeLayerCircularStaticPool__m_visit_1__pO (this p_sourceLayerInterface)
+# jsig LifeLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer i64 i64 -> i64
+fn LifeLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer (this p_sourceLayerInterface)
     returning i64
     let this = (jI this)
     let p_sourceLayerInterface = (jI p_sourceLayerInterface)
@@ -69,7 +69,7 @@ fn LifeLayerCircularStaticPool__m_visit_1__pO (this p_sourceLayerInterface)
     local l_lifeInterface : i64 = (jm_getLifeInterface_0 (deref l_lifeInterfaceCompositeInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_visit_1__hO (deref l_lifeLayer) (deref l_lifeInterface))
+    (jm_visit_1__hO__xLife (deref l_lifeLayer) (deref l_lifeInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

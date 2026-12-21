@@ -75,7 +75,7 @@ fn InventorySearch__m_searchSingleStaticPage_0 (this)
         local l_columnValueHashMap : i64 = (jm_get_0 (deref l_searchParams))
         if ((deref jexc) != 0:i64)
             break;
-        local l_file : i64 = (jm_getFile_2__hSS (StaticPagesEntity__new_0) (jm_getName_0 (deref l_storeFront)) (jm_all_1__hO (Replace__new_2 (jr_str "-") (jgetf_SPACE (CommonSeps__s_getInstance_0))) (jm_get_1__hS (deref l_columnValueHashMap) (jgetf_KEYWORDS (InventorySearch__uget_basicItemData this)))))
+        local l_file : i64 = (jm_getFile_2__hSS (StaticPagesEntity__new_0) (jm_getName_0 (deref l_storeFront)) (jm_all_1__hO__xString (Replace__new_2 (jr_str "-") (jgetf_SPACE (CommonSeps__s_getInstance_0))) (jm_get_1__hS (deref l_columnValueHashMap) (jgetf_KEYWORDS (InventorySearch__uget_basicItemData this)))))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_isEmpty_1__hS (StringValidationUtil__s_getInstance_0) (deref l_file)))
@@ -161,7 +161,7 @@ fn InventorySearch__m_search_0 (this)
     local l_vector : i64 = (jm_getBasicItemIdColumn_1__hO (deref l_inventorySearchUtil) (InventorySearch__uget_searchRequest this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (jm_search_3__hOOO (deref l_inventorySearchUtil) (deref l_abeClientInformation) (InventorySearch__uget_searchRequest this) (deref l_vector))
+    return (jm_search_3__hOOO__xAbeClientInformationInterface_SearchRequest_BasicArrayList (deref l_inventorySearchUtil) (deref l_abeClientInformation) (InventorySearch__uget_searchRequest this) (deref l_vector))
 # jsig InventorySearch__m_getProduct_1__pS i64 i64 -> i64
 fn InventorySearch__m_getProduct_1__pS (this p_product)
     returning i64

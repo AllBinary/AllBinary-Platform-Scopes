@@ -95,8 +95,8 @@ fn HighScoreNamePersistanceSingleton__m_clear_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO i64 i64 i64 -> i64
-fn HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO (this p_abeClientInformation p_gameInfo)
+# jsig HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO__xAbeClientInformationInterface_GameInfo i64 i64 i64 -> i64
+fn HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO__xAbeClientInformationInterface_GameInfo (this p_abeClientInformation p_gameInfo)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -118,7 +118,7 @@ fn HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO (this p_abeClientInform
         local l_integer : i64 = (jr_aget (jgetf_objectArray (HighScoreNamePersistanceSingleton__uget_nameBasicArrayList this)) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_delete_3__hOOI this (deref l_abeClientInformation) (deref l_gameInfo) (jm_intValue_0 (deref l_integer)))
+        (jm_delete_3__hOOI__xAbeClientInformationInterface_GameInfo_int this (deref l_abeClientInformation) (deref l_gameInfo) (jm_intValue_0 (deref l_integer)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
@@ -128,15 +128,15 @@ fn HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO (this p_abeClientInform
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig HighScoreNamePersistanceSingleton__m_getRecordId_1__pO i64 i64 -> i64
-fn HighScoreNamePersistanceSingleton__m_getRecordId_1__pO (this p_abeClientInformation)
+# jsig HighScoreNamePersistanceSingleton__m_getRecordId_1__pO__xAbeClientInformationInterface i64 i64 -> i64
+fn HighScoreNamePersistanceSingleton__m_getRecordId_1__pO__xAbeClientInformationInterface (this p_abeClientInformation)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
     local l_abeClientInformation : i64 = p_abeClientInformation
-    return (jm_getRecordId_2__hOS (HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil this) (deref l_abeClientInformation) (HighScoreNamePersistanceSingleton__uget_RECORD_ID this))
-# jsig HighScoreNamePersistanceSingleton__m_delete_3__pOOI i64 i64 i64 i64 -> i64
-fn HighScoreNamePersistanceSingleton__m_delete_3__pOOI (this p_abeClientInformation p_gameInfo p_deleteId)
+    return (jm_getRecordId_2__hOS__xAbeClientInformationInterface_String (HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil this) (deref l_abeClientInformation) (HighScoreNamePersistanceSingleton__uget_RECORD_ID this))
+# jsig HighScoreNamePersistanceSingleton__m_delete_3__pOOI__xAbeClientInformationInterface_GameInfo_int i64 i64 i64 i64 -> i64
+fn HighScoreNamePersistanceSingleton__m_delete_3__pOOI__xAbeClientInformationInterface_GameInfo_int (this p_abeClientInformation p_gameInfo p_deleteId)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -150,7 +150,7 @@ fn HighScoreNamePersistanceSingleton__m_delete_3__pOOI (this p_abeClientInformat
         (jm_putF_3__hSOS (HighScoreNamePersistanceSingleton__uget_logUtil this) (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jr_str "Deleting: ")) (deref l_deleteId))) this (jgetf_delete (HighScoreNamePersistanceSingleton__uget_commonStrings this)))
         if ((deref jexc) != 0:i64)
             break;
-        l_recordStore = (RecordStore__s_openRecordStore_2__hOZ (jm_getRecordId_1__hO this (deref l_abeClientInformation)) 1:i64)
+        l_recordStore = (RecordStore__s_openRecordStore_2__hOZ (jm_getRecordId_1__hO__xAbeClientInformationInterface this (deref l_abeClientInformation)) 1:i64)
         if ((deref jexc) != 0:i64)
             break;
         (jm_deleteRecord_1__hI (deref l_recordStore) (deref l_deleteId))
@@ -185,8 +185,8 @@ fn HighScoreNamePersistanceSingleton__m_getIds_0 (this)
     returning i64
     let this = (jI this)
     return (HighScoreNamePersistanceSingleton__uget_nameBasicArrayList this)
-# jsig HighScoreNamePersistanceSingleton__m_load_2__pOO i64 i64 i64 -> i64
-fn HighScoreNamePersistanceSingleton__m_load_2__pOO (this p_abeClientInformation p_gameInfo)
+# jsig HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformationInterface_GameInfo i64 i64 i64 -> i64
+fn HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformationInterface_GameInfo (this p_abeClientInformation p_gameInfo)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -197,7 +197,7 @@ fn HighScoreNamePersistanceSingleton__m_load_2__pOO (this p_abeClientInformation
     loop ()
         if (jt (jb ((HighScoreNamePersistanceSingleton__uget_name this) == (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)))))
             local l_LOADING_ID : i64 = (jr_str "Loading id: ")
-            l_recordStore = (RecordStore__s_openRecordStore_2__hOZ (jm_getRecordId_1__hO this (deref l_abeClientInformation)) 1:i64)
+            l_recordStore = (RecordStore__s_openRecordStore_2__hOZ (jm_getRecordId_1__hO__xAbeClientInformationInterface this (deref l_abeClientInformation)) 1:i64)
             if ((deref jexc) != 0:i64)
                 break;
             local l_recordEnum : i64 = (jm_enumerateRecords_3__hUUZ (deref l_recordStore) (NullRecordFilter__sget_NULL_RECORD_FILTER) (NullRecordComparator__sget_NULL_RECORD_COMPARATOR) 1:i64)
@@ -217,7 +217,7 @@ fn HighScoreNamePersistanceSingleton__m_load_2__pOO (this p_abeClientInformation
                     (jm_putF_3__hSOS (HighScoreNamePersistanceSingleton__uget_logUtil this) (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (deref l_LOADING_ID)) (deref l_id))) this (jgetf_LOAD (HighScoreNamePersistanceSingleton__uget_commonStrings this)))
                     if ((deref jexc) != 0:i64)
                         break;
-                    l_recordAsBytes = (jm_getRecord_2__hOI (HighScoreNamePersistanceSingleton__uget_tsUtil this) (deref l_recordStore) (deref l_id))
+                    l_recordAsBytes = (jm_getRecord_2__hOI__xRecordStore_int (HighScoreNamePersistanceSingleton__uget_tsUtil this) (deref l_recordStore) (deref l_id))
                     if ((deref jexc) != 0:i64)
                         break;
                     l_byteArrayInputStream = (ByteArrayInputStream__new_1 (deref l_recordAsBytes))
@@ -249,7 +249,7 @@ fn HighScoreNamePersistanceSingleton__m_load_2__pOO (this p_abeClientInformation
     if (((deref jexc) != 0:i64) and (jr_catch (deref jcid_Exception)))
         local l_e : i64 = (deref jexc)
         jexc = 0:i64
-        (jm_save_3__hOOS this (deref l_abeClientInformation) (deref l_gameInfo) (HighScoreNamePersistanceSingleton__uget_name this))
+        (jm_save_3__hOOS__xAbeClientInformationInterface_GameInfo_String this (deref l_abeClientInformation) (deref l_gameInfo) (HighScoreNamePersistanceSingleton__uget_name this))
         if ((deref jexc) != 0:i64)
             return 0:i64
         (jm_putF_3__hSOS (HighScoreNamePersistanceSingleton__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_EXCEPTION_LABEL (HighScoreNamePersistanceSingleton__uget_commonStrings this))) (jm_getStackTrace_1__hU (ExceptionUtil__s_getInstance_0) (deref l_e)))) this (jgetf_LOAD (HighScoreNamePersistanceSingleton__uget_commonStrings this)))
@@ -283,8 +283,8 @@ fn HighScoreNamePersistanceSingleton__m_load_2__pOO (this p_abeClientInformation
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (HighScoreNamePersistanceSingleton__uget_name this)
-# jsig HighScoreNamePersistanceSingleton__m_save_3__pOOS i64 i64 i64 i64 -> i64
-fn HighScoreNamePersistanceSingleton__m_save_3__pOOS (this p_abeClientInformation p_gameInfo p_name)
+# jsig HighScoreNamePersistanceSingleton__m_save_3__pOOS__xAbeClientInformationInterface_GameInfo_String i64 i64 i64 i64 -> i64
+fn HighScoreNamePersistanceSingleton__m_save_3__pOOS__xAbeClientInformationInterface_GameInfo_String (this p_abeClientInformation p_gameInfo p_name)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -298,7 +298,7 @@ fn HighScoreNamePersistanceSingleton__m_save_3__pOOS (this p_abeClientInformatio
         (jm_putF_3__hSOS (HighScoreNamePersistanceSingleton__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "Saving: ")) (deref l_name))) this (jgetf_SAVE (HighScoreNamePersistanceSingleton__uget_commonStrings this)))
         if ((deref jexc) != 0:i64)
             break;
-        l_recordStore = (RecordStore__s_openRecordStore_2__hOZ (jm_getRecordId_1__hO this (deref l_abeClientInformation)) 1:i64)
+        l_recordStore = (RecordStore__s_openRecordStore_2__hOZ (jm_getRecordId_1__hO__xAbeClientInformationInterface this (deref l_abeClientInformation)) 1:i64)
         if ((deref jexc) != 0:i64)
             break;
         local l_byteArrayOutputStream : i64 = (ByteArrayOutputStream__new_0)
@@ -313,7 +313,7 @@ fn HighScoreNamePersistanceSingleton__m_save_3__pOOS (this p_abeClientInformatio
         local l_savedGameBytes : i64 = (jm_toByteArray_0 (deref l_byteArrayOutputStream))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_addRecord_3__hAII (deref l_recordStore) (deref l_savedGameBytes) 0:i64 (jr_alen (deref l_savedGameBytes)))
+        (jm_addRecord_3__hAII__xbyteA_int_int (deref l_recordStore) (deref l_savedGameBytes) 0:i64 (jr_alen (deref l_savedGameBytes)))
         if ((deref jexc) != 0:i64)
             break;
         (HighScoreNamePersistanceSingleton__uset_name this (deref l_name))

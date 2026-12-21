@@ -132,8 +132,8 @@ fn Advertisement__m_getListPrice_0 (this)
     returning i64
     let this = (jI this)
     return (Advertisement__uget_listPrice this)
-# jsig Advertisement__m_setListPrice_1__pO i64 i64 -> i64
-fn Advertisement__m_setListPrice_1__pO (this p_listPrice)
+# jsig Advertisement__m_setListPrice_1__pO__xMoney i64 i64 -> i64
+fn Advertisement__m_setListPrice_1__pO__xMoney (this p_listPrice)
     returning i64
     let this = (jI this)
     let p_listPrice = (jI p_listPrice)
@@ -145,8 +145,8 @@ fn Advertisement__m_getOurPrice_0 (this)
     returning i64
     let this = (jI this)
     return (Advertisement__uget_ourPrice this)
-# jsig Advertisement__m_setOurPrice_1__pO i64 i64 -> i64
-fn Advertisement__m_setOurPrice_1__pO (this p_ourPrice)
+# jsig Advertisement__m_setOurPrice_1__pO__xMoney i64 i64 -> i64
+fn Advertisement__m_setOurPrice_1__pO__xMoney (this p_ourPrice)
     returning i64
     let this = (jI this)
     let p_ourPrice = (jI p_ourPrice)
@@ -171,8 +171,8 @@ fn Advertisement__m_getImage_0 (this)
     returning i64
     let this = (jI this)
     return (Advertisement__uget_image this)
-# jsig Advertisement__m_setImage_1__pO i64 i64 -> i64
-fn Advertisement__m_setImage_1__pO (this p_image)
+# jsig Advertisement__m_setImage_1__pO__xAdvertisementImageInterface i64 i64 -> i64
+fn Advertisement__m_setImage_1__pO__xAdvertisementImageInterface (this p_image)
     returning i64
     let this = (jI this)
     let p_image = (jI p_image)
@@ -184,8 +184,8 @@ fn Advertisement__m_getProduct_0 (this)
     returning i64
     let this = (jI this)
     return (Advertisement__uget_product this)
-# jsig Advertisement__m_setProduct_1__pO i64 i64 -> i64
-fn Advertisement__m_setProduct_1__pO (this p_product)
+# jsig Advertisement__m_setProduct_1__pO__xAdvertisementProductInterface i64 i64 -> i64
+fn Advertisement__m_setProduct_1__pO__xAdvertisementProductInterface (this p_product)
     returning i64
     let this = (jI this)
     let p_product = (jI p_product)
@@ -197,8 +197,8 @@ fn Advertisement__m_getThumbnail_0 (this)
     returning i64
     let this = (jI this)
     return (Advertisement__uget_thumbnail this)
-# jsig Advertisement__m_setThumbnail_1__pO i64 i64 -> i64
-fn Advertisement__m_setThumbnail_1__pO (this p_thumbnail)
+# jsig Advertisement__m_setThumbnail_1__pO__xAdvertisementThumbnailInterface i64 i64 -> i64
+fn Advertisement__m_setThumbnail_1__pO__xAdvertisementThumbnailInterface (this p_thumbnail)
     returning i64
     let this = (jI this)
     let p_thumbnail = (jI p_thumbnail)

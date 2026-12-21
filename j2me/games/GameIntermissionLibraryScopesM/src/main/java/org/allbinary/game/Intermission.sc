@@ -54,8 +54,8 @@ fn Intermission__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig Intermission__m_setListener_1__pO i64 i64 -> i64
-fn Intermission__m_setListener_1__pO (this p_enableListener)
+# jsig Intermission__m_setListener_1__pO__xIntermissionEnableListenerInterface i64 i64 -> i64
+fn Intermission__m_setListener_1__pO__xIntermissionEnableListenerInterface (this p_enableListener)
     returning i64
     let this = (jI this)
     let p_enableListener = (jI p_enableListener)

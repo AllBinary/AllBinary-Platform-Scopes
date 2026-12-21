@@ -75,8 +75,8 @@ fn DrawVerticalStringUtil__s_getInstance_0 ()
     returning i64
     (DrawVerticalStringUtil__clinit)
     return (DrawVerticalStringUtil__sget_instance)
-# jsig DrawVerticalStringUtil__m_updateMeasurement_2__pOS i64 i64 i64 -> i64
-fn DrawVerticalStringUtil__m_updateMeasurement_2__pOS (this p_graphics p_string)
+# jsig DrawVerticalStringUtil__m_updateMeasurement_2__pOS__xGraphics_String i64 i64 i64 -> i64
+fn DrawVerticalStringUtil__m_updateMeasurement_2__pOS__xGraphics_String (this p_graphics p_string)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -135,8 +135,8 @@ fn DrawVerticalStringUtil__m_updateMeasurement_2__pOS (this p_graphics p_string)
         return 0:i64
     (DrawVerticalStringUtil__uset_offsetXArray this (deref l_offsetXArray))
     return 0:i64
-# jsig DrawVerticalStringUtil__m_paintVerticle_5__pOSIII i64 i64 i64 i64 i64 i64 -> i64
-fn DrawVerticalStringUtil__m_paintVerticle_5__pOSIII (this p_graphics p_string p_x p_y p_anchor)
+# jsig DrawVerticalStringUtil__m_paintVerticle_5__pOSIII__xGraphics_String_int_int_int i64 i64 i64 i64 i64 i64 -> i64
+fn DrawVerticalStringUtil__m_paintVerticle_5__pOSIII__xGraphics_String_int_int_int (this p_graphics p_string p_x p_y p_anchor)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -172,8 +172,8 @@ fn DrawVerticalStringUtil__m_paintVerticle_5__pOSIII (this p_graphics p_string p
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII i64 i64 i64 i64 i64 i64 i64 -> i64
-fn DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII (this p_graphics p_string p_offset p_length p_x p_y)
+# jsig DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int i64 i64 i64 i64 i64 i64 i64 -> i64
+fn DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int (this p_graphics p_string p_offset p_length p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -206,8 +206,8 @@ fn DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII (this p_graphics p_stri
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII i64 i64 i64 i64 i64 i64 -> i64
-fn DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII (this p_graphics p_stringArray p_maxWidth p_x p_y)
+# jsig DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII__xGraphics_StringA_int_int_int i64 i64 i64 i64 i64 i64 -> i64
+fn DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII__xGraphics_StringA_int_int_int (this p_graphics p_stringArray p_maxWidth p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -267,7 +267,7 @@ fn DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII (this p_graphics p_stri
                             l_currentLength = (deref l_linePortion)
                             _;
                         _;
-                    (jm_drawCenterString_6__hOSIIII this (deref l_graphics) (deref l_string) (deref l_offset) (deref l_currentLength) (deref l_x) (ji ((deref l_y) + (ji ((ji ((deref l_index) + (do (let jo1 = (deref l_extraLines)) (l_extraLines = (ji (jo1 + 1:i64))) jo1))) * (DrawVerticalStringUtil__uget_charHeight this))))))
+                    (jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int this (deref l_graphics) (deref l_string) (deref l_offset) (deref l_currentLength) (deref l_x) (ji ((deref l_y) + (ji ((ji ((deref l_index) + (do (let jo1 = (deref l_extraLines)) (l_extraLines = (ji (jo1 + 1:i64))) jo1))) * (DrawVerticalStringUtil__uget_charHeight this))))))
                     if ((deref jexc) != 0:i64)
                         break;
                     l_offset = (ji ((deref l_offset) + (deref l_currentLength)))

@@ -109,8 +109,8 @@ fn ApplicationConfiguration__m_write_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig ApplicationConfiguration__m_update_1__pO i64 i64 -> i64
-fn ApplicationConfiguration__m_update_1__pO (this p_gameFeature)
+# jsig ApplicationConfiguration__m_update_1__pO__xFeature i64 i64 -> i64
+fn ApplicationConfiguration__m_update_1__pO__xFeature (this p_gameFeature)
     returning i64
     let this = (jI this)
     let p_gameFeature = (jI p_gameFeature)
@@ -119,7 +119,7 @@ fn ApplicationConfiguration__m_update_1__pO (this p_gameFeature)
         local l_features : i64 = (Features__s_getInstance_0)
         if ((deref jexc) != 0:i64)
             return 0:i64
-        if (jt (jm_isFeature_1__hO (deref l_features) (deref l_gameFeature)))
+        if (jt (jm_isFeature_1__hO__xFeature (deref l_features) (deref l_gameFeature)))
             if (jt (jnot (jm_isFullscreen_0 this)))
                 (jm_setFullscreen_1__hZ this 1:i64)
                 if ((deref jexc) != 0:i64)

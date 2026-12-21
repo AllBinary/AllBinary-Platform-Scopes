@@ -71,8 +71,8 @@ fn BasicGameResources__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BasicGameResources__m_init_2__pSA i64 i64 i64 -> i64
-fn BasicGameResources__m_init_2__pSA (this p_ROOT p_SIZE)
+# jsig BasicGameResources__m_init_2__pSA__xString_StringA i64 i64 i64 -> i64
+fn BasicGameResources__m_init_2__pSA__xString_StringA (this p_ROOT p_SIZE)
     returning i64
     let this = (jI this)
     let p_ROOT = (jI p_ROOT)

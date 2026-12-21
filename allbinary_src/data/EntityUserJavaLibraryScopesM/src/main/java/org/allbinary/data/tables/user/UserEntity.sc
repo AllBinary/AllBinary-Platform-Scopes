@@ -78,14 +78,14 @@ fn UserEntity__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig UserEntity__m_insert_1__pO i64 i64 -> i64
-fn UserEntity__m_insert_1__pO (this p_values)
+# jsig UserEntity__m_insert_1__pO__xBasicArrayList i64 i64 -> i64
+fn UserEntity__m_insert_1__pO__xBasicArrayList (this p_values)
     returning i64
     let this = (jI this)
     let p_values = (jI p_values)
     local l_values : i64 = p_values
     loop ()
-        (AbSqlBean__m_insert_1__hO this (deref l_values))
+        (AbSqlBean__m_insert_1__hO__xBasicArrayList this (deref l_values))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLLOGGING (LogConfigTypeFactory__s_getInstance_0))))
@@ -111,8 +111,8 @@ fn UserEntity__m_getAdministrators_0 (this)
     returning i64
     let this = (jI this)
     return (jm_getUsersWithRole_1__hU this (jgetf_ADMINISTRATOR (UserRoleFactory__s_getInstance_0)))
-# jsig UserEntity__m_getStoreManagers_1__pO i64 i64 -> i64
-fn UserEntity__m_getStoreManagers_1__pO (this p_storeFrontInterface)
+# jsig UserEntity__m_getStoreManagers_1__pO__xStoreFrontInterface i64 i64 -> i64
+fn UserEntity__m_getStoreManagers_1__pO__xStoreFrontInterface (this p_storeFrontInterface)
     returning i64
     let this = (jI this)
     let p_storeFrontInterface = (jI p_storeFrontInterface)
@@ -129,26 +129,26 @@ fn UserEntity__m_getStoreManagers_1__pO (this p_storeFrontInterface)
     (jm_put_2__hSS (deref l_keysAndValues) (UserData__sget_PERMISSIONS) (jm_getName_0 (deref l_storeFrontInterface)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_usersHashMapVector : i64 = (AbSqlBean__m_getRows_1__hO this (deref l_keysAndValues))
+    local l_usersHashMapVector : i64 = (AbSqlBean__m_getRows_1__hO__xHashMap this (deref l_keysAndValues))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_size : i64 = (jm_size_0 (deref l_usersHashMapVector))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_i : i64 = 0:i64
-    local jfirst_N79182 : bool = true
+    local jfirst_N79284 : bool = true
     loop ()
-        if (not (deref jfirst_N79182))
+        if (not (deref jfirst_N79284))
             l_i = (ji ((deref l_i) + 1:i64))
             _;
-        jfirst_N79182 = false
+        jfirst_N79284 = false
         if (not (jt (jb ((deref l_i) < (deref l_size)))))
             break;
         local l_userHashMap : i64 = (jm_get_1__hI (deref l_usersHashMapVector) (deref l_i))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_userHashMap) != 0:i64)))
-            (jm_add_1__hO (deref l_usersVector) (User__new_1 (deref l_userHashMap)))
+            (jm_add_1__hO__xUser (deref l_usersVector) (User__new_1 (deref l_userHashMap)))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -161,8 +161,8 @@ fn UserEntity__m_getCustomers_0 (this)
     returning i64
     let this = (jI this)
     return (jm_getUsersWithRole_1__hU this (jgetf_CUSTOMER (UserRoleFactory__s_getInstance_0)))
-# jsig UserEntity__m_getUsersWithRole_1__pO i64 i64 -> i64
-fn UserEntity__m_getUsersWithRole_1__pO (this p_userRole)
+# jsig UserEntity__m_getUsersWithRole_1__pO__xUserRole i64 i64 -> i64
+fn UserEntity__m_getUsersWithRole_1__pO__xUserRole (this p_userRole)
     returning i64
     let this = (jI this)
     let p_userRole = (jI p_userRole)
@@ -176,26 +176,26 @@ fn UserEntity__m_getUsersWithRole_1__pO (this p_userRole)
     (jm_put_2__hSS (deref l_keysAndValues) (jm_toString_0 (UserRoleData__sget_NAME)) (jm_toString_0 (deref l_userRole)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_usersHashMapVector : i64 = (AbSqlBean__m_getRows_1__hO this (deref l_keysAndValues))
+    local l_usersHashMapVector : i64 = (AbSqlBean__m_getRows_1__hO__xHashMap this (deref l_keysAndValues))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_size : i64 = (jm_size_0 (deref l_usersHashMapVector))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N79792 : bool = true
+    local jfirst_N79894 : bool = true
     loop ()
-        if (not (deref jfirst_N79792))
+        if (not (deref jfirst_N79894))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N79792 = false
+        jfirst_N79894 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_userHashMap : i64 = (jm_get_1__hI (deref l_usersHashMapVector) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_userHashMap) != 0:i64)))
-            (jm_add_1__hO (deref l_usersVector) (User__new_1 (deref l_userHashMap)))
+            (jm_add_1__hO__xUser (deref l_usersVector) (User__new_1 (deref l_userHashMap)))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -203,8 +203,8 @@ fn UserEntity__m_getUsersWithRole_1__pO (this p_userRole)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_usersVector)
-# jsig UserEntity__m_getUsers_1__pO i64 i64 -> i64
-fn UserEntity__m_getUsers_1__pO (this p_storeFrontInterface)
+# jsig UserEntity__m_getUsers_1__pO__xStoreFrontInterface i64 i64 -> i64
+fn UserEntity__m_getUsers_1__pO__xStoreFrontInterface (this p_storeFrontInterface)
     returning i64
     let this = (jI this)
     let p_storeFrontInterface = (jI p_storeFrontInterface)
@@ -218,26 +218,26 @@ fn UserEntity__m_getUsers_1__pO (this p_storeFrontInterface)
     (jm_put_2__hSS (deref l_keysAndValues) (jgetf_NAME (StoreFrontData__s_getInstance_0)) (jm_getName_0 (deref l_storeFrontInterface)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_usersHashMapVector : i64 = (AbSqlBean__m_getRows_1__hO this (deref l_keysAndValues))
+    local l_usersHashMapVector : i64 = (AbSqlBean__m_getRows_1__hO__xHashMap this (deref l_keysAndValues))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_size : i64 = (jm_size_0 (deref l_usersHashMapVector))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N80319 : bool = true
+    local jfirst_N80421 : bool = true
     loop ()
-        if (not (deref jfirst_N80319))
+        if (not (deref jfirst_N80421))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N80319 = false
+        jfirst_N80421 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_userHashMap : i64 = (jm_get_1__hI (deref l_usersHashMapVector) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_userHashMap) != 0:i64)))
-            (jm_add_1__hO (deref l_usersVector) (User__new_1 (deref l_userHashMap)))
+            (jm_add_1__hO__xUser (deref l_usersVector) (User__new_1 (deref l_userHashMap)))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -257,11 +257,11 @@ fn UserEntity__m_getUser_1__pS (this p_userName)
     (jm_put_2__hSS (deref l_row) (UserData__sget_USERNAME) (deref l_userName))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_userHashMap : i64 = (AbSqlBean__m_getRow_1__hO this (deref l_row))
+    local l_userHashMap : i64 = (AbSqlBean__m_getRow_1__hO__xHashMap this (deref l_row))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_userHashMap) != 0:i64)))
-        return (CreateUserFactory__s_getInstance_1__hO (deref l_userHashMap))
+        return (CreateUserFactory__s_getInstance_1__hO__xHashMap (deref l_userHashMap))
     else
         return 0:i64
 # jsig UserEntity__m_deleteWhere_2__pSS i64 i64 i64 -> i64
@@ -393,15 +393,15 @@ fn UserEntity__m_login_2__pSS (this p_userName p_password)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig UserEntity__m_update_2__pSO i64 i64 i64 -> i64
-fn UserEntity__m_update_2__pSO (this p_userName p_updatedValues)
+# jsig UserEntity__m_update_2__pSO__xString_HashMap i64 i64 i64 -> i64
+fn UserEntity__m_update_2__pSO__xString_HashMap (this p_userName p_updatedValues)
     returning i64
     let this = (jI this)
     let p_userName = (jI p_userName)
     let p_updatedValues = (jI p_updatedValues)
     local l_userName : i64 = p_userName
     local l_updatedValues : i64 = p_updatedValues
-    (AbSqlBean__m_updateWhere_3__hSSO this (UserData__sget_USERNAME) (deref l_userName) (deref l_updatedValues))
+    (AbSqlBean__m_updateWhere_3__hSSO__xString_String_HashMap this (UserData__sget_USERNAME) (deref l_userName) (deref l_updatedValues))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

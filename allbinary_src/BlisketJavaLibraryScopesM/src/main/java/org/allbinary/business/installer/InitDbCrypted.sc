@@ -233,7 +233,7 @@ fn InitDbCrypted__m_addDatabases_0 (this)
         (jm_createNewFile_0 (deref l_file))
         if ((deref jexc) != 0:i64)
             break;
-        local l_idOutData : i64 = (jm_getInstanceForAbFile_1__hO (DataOutputStreamFactory__s_getInstance_0) (deref l_file))
+        local l_idOutData : i64 = (jm_getInstanceForAbFile_1__hO__xAbFile (DataOutputStreamFactory__s_getInstance_0) (deref l_file))
         if ((deref jexc) != 0:i64)
             break;
         (jm_writeBytes_1__hS (deref l_idOutData) (jm_toString_0 (InitDbCrypted__uget_sqlCommandLog this)))

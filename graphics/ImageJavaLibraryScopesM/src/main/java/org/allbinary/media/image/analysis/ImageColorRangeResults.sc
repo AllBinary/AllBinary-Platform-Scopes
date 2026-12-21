@@ -38,7 +38,7 @@ fn ImageColorRangeResults__init_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (ImageColorRangeResults__initFields this)
-    (jm_setColorRangeInterface_1__hO this (ColorRange__new_0))
+    (jm_setColorRangeInterface_1__hO__xColorRangeInterface this (ColorRange__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -56,8 +56,8 @@ fn ImageColorRangeResults__m_getColorRangeInterface_0 (this)
     returning i64
     let this = (jI this)
     return (ImageColorRangeResults__uget_colorRangeInterface this)
-# jsig ImageColorRangeResults__m_setColorRangeInterface_1__pO i64 i64 -> i64
-fn ImageColorRangeResults__m_setColorRangeInterface_1__pO (this p_colorRangeInterface)
+# jsig ImageColorRangeResults__m_setColorRangeInterface_1__pO__xColorRangeInterface i64 i64 -> i64
+fn ImageColorRangeResults__m_setColorRangeInterface_1__pO__xColorRangeInterface (this p_colorRangeInterface)
     returning i64
     let this = (jI this)
     let p_colorRangeInterface = (jI p_colorRangeInterface)

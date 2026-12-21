@@ -59,8 +59,8 @@ fn BaseChangedGameFeatureListener__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BaseChangedGameFeatureListener__m_onEvent_1__pO i64 i64 -> i64
-fn BaseChangedGameFeatureListener__m_onEvent_1__pO (this p_eventObject)
+# jsig BaseChangedGameFeatureListener__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn BaseChangedGameFeatureListener__m_onEvent_1__pO__xAllBinaryEventObject (this p_eventObject)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
@@ -69,8 +69,8 @@ fn BaseChangedGameFeatureListener__m_onEvent_1__pO (this p_eventObject)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO i64 i64 -> i64
-fn BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO (this p_gameFeatureEvent)
+# jsig BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO__xGameFeatureEvent i64 i64 -> i64
+fn BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO__xGameFeatureEvent (this p_gameFeatureEvent)
     returning i64
     let this = (jI this)
     let p_gameFeatureEvent = (jI p_gameFeatureEvent)
@@ -85,23 +85,23 @@ fn BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO (this p_gameFeatu
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BaseChangedGameFeatureListener__m_add_1__pO i64 i64 -> i64
-fn BaseChangedGameFeatureListener__m_add_1__pO (this p_gameFeature)
+# jsig BaseChangedGameFeatureListener__m_add_1__pO__xFeature i64 i64 -> i64
+fn BaseChangedGameFeatureListener__m_add_1__pO__xFeature (this p_gameFeature)
     returning i64
     let this = (jI this)
     let p_gameFeature = (jI p_gameFeature)
     local l_gameFeature : i64 = p_gameFeature
-    (jm_add_1__hO (BaseChangedGameFeatureListener__uget_list this) (deref l_gameFeature))
+    (jm_add_1__hO__xFeature (BaseChangedGameFeatureListener__uget_list this) (deref l_gameFeature))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BaseChangedGameFeatureListener__m_remove_1__pO i64 i64 -> i64
-fn BaseChangedGameFeatureListener__m_remove_1__pO (this p_gameFeature)
+# jsig BaseChangedGameFeatureListener__m_remove_1__pO__xFeature i64 i64 -> i64
+fn BaseChangedGameFeatureListener__m_remove_1__pO__xFeature (this p_gameFeature)
     returning i64
     let this = (jI this)
     let p_gameFeature = (jI p_gameFeature)
     local l_gameFeature : i64 = p_gameFeature
-    (jm_remove_1__hO (BaseChangedGameFeatureListener__uget_list this) (deref l_gameFeature))
+    (jm_remove_1__hO__xFeature (BaseChangedGameFeatureListener__uget_list this) (deref l_gameFeature))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -118,13 +118,13 @@ fn BaseChangedGameFeatureListener__m_setChanged_1__pZ (this p_initialized)
             return 0:i64
         _;
     return 0:i64
-# jsig BaseChangedGameFeatureListener__m_isChangedFeature_1__pO i64 i64 -> i64
-fn BaseChangedGameFeatureListener__m_isChangedFeature_1__pO (this p_gameFeature)
+# jsig BaseChangedGameFeatureListener__m_isChangedFeature_1__pO__xFeature i64 i64 -> i64
+fn BaseChangedGameFeatureListener__m_isChangedFeature_1__pO__xFeature (this p_gameFeature)
     returning i64
     let this = (jI this)
     let p_gameFeature = (jI p_gameFeature)
     local l_gameFeature : i64 = p_gameFeature
-    local l_isChanged : i64 = (jm_contains_1__hO (BaseChangedGameFeatureListener__uget_list this) (deref l_gameFeature))
+    local l_isChanged : i64 = (jm_contains_1__hO__xFeature (BaseChangedGameFeatureListener__uget_list this) (deref l_gameFeature))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_stringBuffer : i64 = (StringMaker__new_0)
@@ -133,13 +133,13 @@ fn BaseChangedGameFeatureListener__m_isChangedFeature_1__pO (this p_gameFeature)
     (jm_append_1__hS (deref l_stringBuffer) (jr_str "GameFeature: "))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_append_1__hS (deref l_stringBuffer) (jm_toString_1__hO (StringUtil__s_getInstance_0) (deref l_gameFeature)))
+    (jm_append_1__hS (deref l_stringBuffer) (jm_toString_1__hO__xFeature (StringUtil__s_getInstance_0) (deref l_gameFeature)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_append_1__hS (deref l_stringBuffer) (jr_str " isFeature: "))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendboolean_1__hZ (deref l_stringBuffer) (jm_isFeature_1__hO (Features__s_getInstance_0) (deref l_gameFeature)))
+    (jm_appendboolean_1__hZ (deref l_stringBuffer) (jm_isFeature_1__hO__xFeature (Features__s_getInstance_0) (deref l_gameFeature)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_append_1__hS (deref l_stringBuffer) (jr_str " isChanged: "))

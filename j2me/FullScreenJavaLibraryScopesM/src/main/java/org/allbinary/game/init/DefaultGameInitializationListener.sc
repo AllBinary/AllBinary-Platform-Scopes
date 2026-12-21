@@ -53,7 +53,7 @@ fn DefaultGameInitializationListener__init_0 (this)
     (jm_removeAllListeners_0 (deref l_gameInitializedEventHandler))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addListenerInterface_1__hO (deref l_gameInitializedEventHandler) this)
+    (jm_addListenerInterface_1__hO__xGameInitializedListenerInterface (deref l_gameInitializedEventHandler) this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -66,8 +66,8 @@ fn DefaultGameInitializationListener__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig DefaultGameInitializationListener__m_onEvent_1__pO i64 i64 -> i64
-fn DefaultGameInitializationListener__m_onEvent_1__pO (this p_eventObject)
+# jsig DefaultGameInitializationListener__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn DefaultGameInitializationListener__m_onEvent_1__pO__xAllBinaryEventObject (this p_eventObject)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
@@ -76,8 +76,8 @@ fn DefaultGameInitializationListener__m_onEvent_1__pO (this p_eventObject)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig DefaultGameInitializationListener__m_onGameInitialized_1__pO i64 i64 -> i64
-fn DefaultGameInitializationListener__m_onGameInitialized_1__pO (this p_gameInitializedEvent)
+# jsig DefaultGameInitializationListener__m_onGameInitialized_1__pO__xGameInitializedEvent i64 i64 -> i64
+fn DefaultGameInitializationListener__m_onGameInitialized_1__pO__xGameInitializedEvent (this p_gameInitializedEvent)
     returning i64
     let this = (jI this)
     let p_gameInitializedEvent = (jI p_gameInitializedEvent)

@@ -52,13 +52,13 @@ fn StoreThemeCategoriesView__new_1 (p_categoryInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig StoreThemeCategoriesView__m_toXmlNode_1__pO i64 i64 -> i64
-fn StoreThemeCategoriesView__m_toXmlNode_1__pO (this p_document)
+# jsig StoreThemeCategoriesView__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn StoreThemeCategoriesView__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
     local l_document : i64 = p_document
-    local l_node : i64 = (jm_toXmlNode_1__hO (StoreThemeCategoryView__new_1 (StoreThemeCategoriesView__uget_categoryInterface this)) (deref l_document))
+    local l_node : i64 = (jm_toXmlNode_1__hO__xDocument (StoreThemeCategoryView__new_1 (StoreThemeCategoriesView__uget_categoryInterface this)) (deref l_document))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_childArray : i64 = (jm_toArray_0 (jm_getChildNodes_0 (StoreThemeCategoriesView__uget_categoryInterface this)))
@@ -66,21 +66,21 @@ fn StoreThemeCategoriesView__m_toXmlNode_1__pO (this p_document)
         return 0:i64
     local l_size : i64 = (jr_alen (deref l_childArray))
     local l_i : i64 = 0:i64
-    local jfirst_N68108 : bool = true
+    local jfirst_N69236 : bool = true
     loop ()
-        if (not (deref jfirst_N68108))
+        if (not (deref jfirst_N69236))
             l_i = (ji ((deref l_i) + 1:i64))
             _;
-        jfirst_N68108 = false
+        jfirst_N69236 = false
         if (not (jt (jb ((deref l_i) < (deref l_size)))))
             break;
         local l_childCategoryInterface : i64 = (jr_aget (deref l_childArray) (deref l_i))
         if ((deref jexc) != 0:i64)
             break;
-        local l_childCategoryNode : i64 = (jm_toXmlNode_1__hO (StoreThemeCategoriesView__new_1 (deref l_childCategoryInterface)) (deref l_document))
+        local l_childCategoryNode : i64 = (jm_toXmlNode_1__hO__xDocument (StoreThemeCategoriesView__new_1 (deref l_childCategoryInterface)) (deref l_document))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hO (deref l_node) (deref l_childCategoryNode))
+        (jm_appendChild_1__hO__xNode (deref l_node) (deref l_childCategoryNode))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

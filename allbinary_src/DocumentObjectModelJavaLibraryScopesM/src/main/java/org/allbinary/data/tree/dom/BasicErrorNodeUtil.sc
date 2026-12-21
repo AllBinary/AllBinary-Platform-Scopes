@@ -59,7 +59,7 @@ fn BasicErrorNodeUtil__s_get_2__pOS (p_document p_errorText)
         local l_node : i64 = (jm_createElement_1__hS (deref l_document) (jgetf_NAME (ErrorData__s_getInstance_0)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSS (deref l_document) (jgetf_TEXT (ErrorData__s_getInstance_0)) (deref l_errorText)))
+        (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String (deref l_document) (jgetf_TEXT (ErrorData__s_getInstance_0)) (deref l_errorText)))
         if ((deref jexc) != 0:i64)
             break;
         return (deref l_node)

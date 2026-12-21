@@ -53,7 +53,7 @@ fn TerrainPatrolAI__init_3 (this p_hashtable p_ownerLayerInterface p_gameInput)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (TerrainPatrolAI__initFields this)
-    (jm_addListener_1__hO (TerrainEventHandler__s_getInstance_1__hO (deref l_ownerLayerInterface)) (TerrainPatrolAI__uget_terrainEventListener this))
+    (jm_addListener_1__hO (TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer (deref l_ownerLayerInterface)) (TerrainPatrolAI__uget_terrainEventListener this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_onTerrainEvent_1__hU (TerrainPatrolAI__uget_terrainEventListener this) (jm_getNext_1__hO (TerrainEventCircularStaticPool__s_getInstance_0) (TerrainPatrolAI__uget_CLIFF this)))
@@ -94,12 +94,12 @@ fn TerrainPatrolAI__m_changeDirectionIfCliffReached_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N71593 : bool = true
+    local jfirst_N71657 : bool = true
     loop ()
-        if (not (deref jfirst_N71593))
+        if (not (deref jfirst_N71657))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N71593 = false
+        jfirst_N71657 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_terrainEvent : i64 = (jm_removeAt_1__hI (deref l_list) (deref l_index))

@@ -85,13 +85,13 @@ fn BasicEmail__m_toHashMap_0 (this)
     returning i64
     let this = (jI this)
     return (jm_toHashMap_0 (BasicEmail__uget_email this))
-# jsig BasicEmail__m_toXmlNode_1__pO i64 i64 -> i64
-fn BasicEmail__m_toXmlNode_1__pO (this p_document)
+# jsig BasicEmail__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn BasicEmail__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
     local l_document : i64 = p_document
-    return (jm_toXmlNode_1__hO (BasicEmail__uget_email this) (deref l_document))
+    return (jm_toXmlNode_1__hO__xDocument (BasicEmail__uget_email this) (deref l_document))
 # jsig BasicEmail__m_toXmlDoc_0 i64 -> i64
 fn BasicEmail__m_toXmlDoc_0 (this)
     returning i64

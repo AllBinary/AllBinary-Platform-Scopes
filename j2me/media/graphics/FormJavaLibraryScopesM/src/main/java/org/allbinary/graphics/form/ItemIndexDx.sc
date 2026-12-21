@@ -65,8 +65,8 @@ fn ItemIndexDx__s_getInstance_0 ()
     returning i64
     (ItemIndexDx__clinit)
     return (ItemIndexDx__sget_instance)
-# jsig ItemIndexDx__m_getDx_4__pIOII i64 i64 i64 i64 i64 -> i64
-fn ItemIndexDx__m_getDx_4__pIOII (this p_index p_item p_dx p_dy)
+# jsig ItemIndexDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int i64 i64 i64 i64 i64 -> i64
+fn ItemIndexDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int (this p_index p_item p_dx p_dy)
     returning i64
     let this = (jI this)
     let p_index = (jI p_index)

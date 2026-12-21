@@ -90,8 +90,8 @@ fn TrueTypeFontUtil__m_getCellSize_1__pI (this p_cellSize)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig TrueTypeFontUtil__m_getFontBitmap_4__pSIIO i64 i64 i64 i64 i64 -> i64
-fn TrueTypeFontUtil__m_getFontBitmap_4__pSIIO (this p_filename p_fontSize p_cellSize p_basicColor)
+# jsig TrueTypeFontUtil__m_getFontBitmap_4__pSIIO__xString_int_int_BasicColor i64 i64 i64 i64 i64 -> i64
+fn TrueTypeFontUtil__m_getFontBitmap_4__pSIIO__xString_int_int_BasicColor (this p_filename p_fontSize p_cellSize p_basicColor)
     returning i64
     let this = (jI this)
     let p_filename = (jI p_filename)
@@ -111,8 +111,8 @@ fn TrueTypeFontUtil__m_saveFontAtlasAsFile_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO i64 i64 i64 i64 i64 -> i64
-fn TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO (this p_gl p_filename p_cellSize p_basicColor)
+# jsig TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor i64 i64 i64 i64 i64 -> i64
+fn TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor (this p_gl p_filename p_cellSize p_basicColor)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)

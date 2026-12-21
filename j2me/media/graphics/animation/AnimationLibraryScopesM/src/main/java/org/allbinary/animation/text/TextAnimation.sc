@@ -78,8 +78,8 @@ fn TextAnimation__new_2 (p_text p_animationBehavior)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TextAnimation__m_updateMeasurement_1__pO i64 i64 -> i64
-fn TextAnimation__m_updateMeasurement_1__pO (this p_graphics)
+# jsig TextAnimation__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn TextAnimation__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -109,8 +109,8 @@ fn TextAnimation__m_nextFrame_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig TextAnimation__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn TextAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig TextAnimation__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn TextAnimation__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -119,15 +119,15 @@ fn TextAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
     local l_graphics : i64 = p_graphics
     local l_x : i64 = p_x
     local l_y : i64 = p_y
-    (jm_process_1__hO (TextAnimation__uget_myFontProcessor this) (deref l_graphics))
+    (jm_process_1__hO__xGraphics (TextAnimation__uget_myFontProcessor this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paintXYNoUpdate_3__hOII this (deref l_graphics) (deref l_x) (deref l_y))
+    (jm_paintXYNoUpdate_3__hOII__xGraphics_int_int this (deref l_graphics) (deref l_x) (deref l_y))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig TextAnimation__m_paintXYNoUpdate_3__pOII i64 i64 i64 i64 -> i64
-fn TextAnimation__m_paintXYNoUpdate_3__pOII (this p_graphics p_x p_y)
+# jsig TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -156,8 +156,8 @@ fn TextAnimation__m_paintXYNoUpdate_3__pOII (this p_graphics p_x p_y)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig TextAnimation__m_setTextWithOnMeasure_2__pSO i64 i64 i64 -> i64
-fn TextAnimation__m_setTextWithOnMeasure_2__pSO (this p_text p_textChangeListener)
+# jsig TextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener i64 i64 i64 -> i64
+fn TextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener (this p_text p_textChangeListener)
     returning i64
     let this = (jI this)
     let p_text = (jI p_text)

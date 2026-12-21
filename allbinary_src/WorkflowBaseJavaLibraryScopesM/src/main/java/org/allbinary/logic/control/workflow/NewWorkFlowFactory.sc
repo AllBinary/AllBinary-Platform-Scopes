@@ -70,8 +70,8 @@ fn NewWorkFlowFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig NewWorkFlowFactory__m_getInstance_3__pOOO i64 i64 i64 i64 -> i64
-fn NewWorkFlowFactory__m_getInstance_3__pOOO (this p_abeClientInformation p_hashMap p_pageContext)
+# jsig NewWorkFlowFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMap_PageContext i64 i64 i64 i64 -> i64
+fn NewWorkFlowFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMap_PageContext (this p_abeClientInformation p_hashMap p_pageContext)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -93,7 +93,7 @@ fn NewWorkFlowFactory__m_getInstance_3__pOOO (this p_abeClientInformation p_hash
         (jr_aset (deref l_classes) 0:i64 (jr_classNameOf (deref l_hashMap)))
         if ((deref jexc) != 0:i64)
             break;
-        (jr_aset (deref l_classes) 1:i64 (jm_getClass_2__hOS (AbeFactory__s_getInstance_0) (deref l_abeClientInformation) (jr_str "javax.servlet.jsp.PageContext")))
+        (jr_aset (deref l_classes) 1:i64 (jm_getClass_2__hOS__xAbeClientInformationInterface_String (AbeFactory__s_getInstance_0) (deref l_abeClientInformation) (jr_str "javax.servlet.jsp.PageContext")))
         if ((deref jexc) != 0:i64)
             break;
         (jr_aset (deref l_params) 0:i64 (deref l_hashMap))
@@ -102,7 +102,7 @@ fn NewWorkFlowFactory__m_getInstance_3__pOOO (this p_abeClientInformation p_hash
         (jr_aset (deref l_params) 1:i64 (deref l_pageContext))
         if ((deref jexc) != 0:i64)
             break;
-        local l_anyType : i64 = (jm_getInstance_4__hOSAA (AbeFactory__s_getInstance_0) (deref l_abeClientInformation) (deref l_className) (deref l_classes) (deref l_params))
+        local l_anyType : i64 = (jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA (AbeFactory__s_getInstance_0) (deref l_abeClientInformation) (deref l_className) (deref l_classes) (deref l_params))
         if ((deref jexc) != 0:i64)
             break;
         return (WorkFlowWrapper__new_1 (deref l_anyType))
@@ -141,8 +141,8 @@ fn NewWorkFlowFactory__m_getInstance_3__pOOO (this p_abeClientInformation p_hash
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NewWorkFlowFactory__m_getInstance_2__pOS i64 i64 i64 -> i64
-fn NewWorkFlowFactory__m_getInstance_2__pOS (this p_abeClientInformation p_className)
+# jsig NewWorkFlowFactory__m_getInstance_2__pOS__xAbeClientInformationInterface_String i64 i64 i64 -> i64
+fn NewWorkFlowFactory__m_getInstance_2__pOS__xAbeClientInformationInterface_String (this p_abeClientInformation p_className)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)

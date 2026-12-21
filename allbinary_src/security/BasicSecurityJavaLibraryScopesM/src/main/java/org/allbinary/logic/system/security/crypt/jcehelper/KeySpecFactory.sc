@@ -76,8 +76,8 @@ fn KeySpecFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig KeySpecFactory__m_getInstance_2__pSA i64 i64 i64 -> i64
-fn KeySpecFactory__m_getInstance_2__pSA (this p_algorithm p_keyData)
+# jsig KeySpecFactory__m_getInstance_2__pSA__xString_byteA i64 i64 i64 -> i64
+fn KeySpecFactory__m_getInstance_2__pSA__xString_byteA (this p_algorithm p_keyData)
     returning i64
     let this = (jI this)
     let p_algorithm = (jI p_algorithm)

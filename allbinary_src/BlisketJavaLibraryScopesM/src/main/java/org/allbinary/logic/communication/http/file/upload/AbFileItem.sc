@@ -112,8 +112,8 @@ fn AbFileItem__m_getString_0 (this)
     let this = (jI this)
     loop ()
         return (jm_getString_1__hA (FileItemUtil__s_getInstance_0) (AbFileItem__uget_byteArray this))
-# jsig AbFileItem__m_write_1__pO i64 i64 -> i64
-fn AbFileItem__m_write_1__pO (this p_file)
+# jsig AbFileItem__m_write_1__pO__xFile i64 i64 -> i64
+fn AbFileItem__m_write_1__pO__xFile (this p_file)
     returning i64
     let this = (jI this)
     let p_file = (jI p_file)
@@ -122,8 +122,8 @@ fn AbFileItem__m_write_1__pO (this p_file)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AbFileItem__m_write_1__pO i64 i64 -> i64
-fn AbFileItem__m_write_1__pO (this p_file)
+# jsig AbFileItem__m_write_1__pO__xAbFile i64 i64 -> i64
+fn AbFileItem__m_write_1__pO__xAbFile (this p_file)
     returning i64
     let this = (jI this)
     let p_file = (jI p_file)
@@ -184,8 +184,8 @@ fn AbFileItem__m_getHeaders_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AbFileItem__m_setHeaders_1__pO i64 i64 -> i64
-fn AbFileItem__m_setHeaders_1__pO (this p_fih)
+# jsig AbFileItem__m_setHeaders_1__pO__xFileItemHeaders i64 i64 -> i64
+fn AbFileItem__m_setHeaders_1__pO__xFileItemHeaders (this p_fih)
     returning i64
     let this = (jI this)
     let p_fih = (jI p_fih)

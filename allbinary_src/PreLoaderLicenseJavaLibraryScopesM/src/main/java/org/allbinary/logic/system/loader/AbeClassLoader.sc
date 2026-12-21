@@ -171,7 +171,7 @@ fn AbeClassLoader__m_loadClass_2__pSZ (this p_name p_resolve)
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
-            l_myClass = (AbeClassLoader__u_defineClass_4__hSAII this (deref l_name) (deref l_classBytes) 0:i64 (jr_alen (deref l_classBytes)))
+            l_myClass = (AbeClassLoader__u_defineClass_4__hSAII__xString_byteA_int_int this (deref l_name) (deref l_classBytes) 0:i64 (jr_alen (deref l_classBytes)))
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jb ((deref l_myClass) == 0:i64)))
@@ -179,7 +179,7 @@ fn AbeClassLoader__m_loadClass_2__pSZ (this p_name p_resolve)
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
-            (jm_put_2__hSO (AbeClassLoader__sget_classes) (deref l_name) (deref l_myClass))
+            (jm_put_2__hSO__xString_Class (AbeClassLoader__sget_classes) (deref l_name) (deref l_myClass))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -188,7 +188,7 @@ fn AbeClassLoader__m_loadClass_2__pSZ (this p_name p_resolve)
             if ((deref jexc) != 0:i64)
                 break;
             _;
-        (AbeClassLoader__u_resolveClass_1__hO this (deref l_myClass))
+        (AbeClassLoader__u_resolveClass_1__hO__xClass this (deref l_myClass))
         if ((deref jexc) != 0:i64)
             break;
         return (deref l_myClass)
@@ -224,7 +224,7 @@ fn AbeClassLoader__m_loadClassBytesFromFile_1__pS (this p_name)
         l_in = (FileInputStream__new_1 (deref l_cname))
         if ((deref jexc) != 0:i64)
             break;
-        local l_decrypted : i64 = (jm_decrypt_2__hOS (AbeClassLoader__uget_abCryptUtil this) (deref l_in) (AbeClassLoader__uget_key this))
+        local l_decrypted : i64 = (jm_decrypt_2__hOS__xFileInputStream_String (AbeClassLoader__uget_abCryptUtil this) (deref l_in) (AbeClassLoader__uget_key this))
         if ((deref jexc) != 0:i64)
             break;
         return (deref l_decrypted)
@@ -236,7 +236,7 @@ fn AbeClassLoader__m_loadClassBytesFromFile_1__pS (this p_name)
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
-        (jm_close_1__hO (StreamUtil__s_getInstance_0) (deref l_in))
+        (jm_close_1__hO__xFileInputStream (StreamUtil__s_getInstance_0) (deref l_in))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -331,7 +331,7 @@ fn AbeClassLoader__m_oldLoadClass_2__pSZ (this p_name p_resolve)
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
-            l_myClass = (AbeClassLoader__u_defineClass_4__hSAII this (deref l_name) (deref l_classBytes) 0:i64 (jr_alen (deref l_classBytes)))
+            l_myClass = (AbeClassLoader__u_defineClass_4__hSAII__xString_byteA_int_int this (deref l_name) (deref l_classBytes) 0:i64 (jr_alen (deref l_classBytes)))
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jb ((deref l_myClass) == 0:i64)))
@@ -339,7 +339,7 @@ fn AbeClassLoader__m_oldLoadClass_2__pSZ (this p_name p_resolve)
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
-            (jm_put_2__hSO (AbeClassLoader__sget_classes) (deref l_name) (deref l_myClass))
+            (jm_put_2__hSO__xString_Class (AbeClassLoader__sget_classes) (deref l_name) (deref l_myClass))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -350,7 +350,7 @@ fn AbeClassLoader__m_oldLoadClass_2__pSZ (this p_name p_resolve)
                     break;
                 _;
             _;
-        (AbeClassLoader__u_resolveClass_1__hO this (deref l_myClass))
+        (AbeClassLoader__u_resolveClass_1__hO__xClass this (deref l_myClass))
         if ((deref jexc) != 0:i64)
             break;
         return (deref l_myClass)

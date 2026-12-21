@@ -71,8 +71,8 @@ fn BasicRandomAI__new_4 (p_ownerLayerInterface p_gameInput p_inputProbability p_
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BasicRandomAI__m_processAI_1__pO i64 i64 -> i64
-fn BasicRandomAI__m_processAI_1__pO (this p_allBinaryLayerManager)
+# jsig BasicRandomAI__m_processAI_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn BasicRandomAI__m_processAI_1__pO__xAllBinaryLayerManager (this p_allBinaryLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)
@@ -98,12 +98,12 @@ fn BasicRandomAI__m_processAI_1__pO (this p_allBinaryLayerManager)
             local l_size : i64 = (jr_alen (BasicRandomAI__uget_keyArray this))
             local l_likelyhoodIntegerKeyArray : i64 = 0:i64
             local l_index : i64 = 0:i64
-            local jfirst_N78216 : bool = true
+            local jfirst_N78315 : bool = true
             loop ()
-                if (not (deref jfirst_N78216))
+                if (not (deref jfirst_N78315))
                     l_index = (ji ((deref l_index) + 1:i64))
                     _;
-                jfirst_N78216 = false
+                jfirst_N78315 = false
                 if (not (jt (jb ((deref l_index) < (deref l_size)))))
                     break;
                 local l_key : i64 = (jr_aget (BasicRandomAI__uget_keyArray this) (deref l_index))

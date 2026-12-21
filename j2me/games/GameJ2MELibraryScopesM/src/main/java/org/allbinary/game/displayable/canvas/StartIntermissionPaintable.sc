@@ -81,7 +81,7 @@ fn StartIntermissionPaintable__init_4 (this p_gameCanvas p_stringArray p_basicCo
     (StartIntermissionPaintable__uset_lastWidth this (jr_newArray (jr_alen (StartIntermissionPaintable__uget_stringArray this))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setBasicColorP_1__hO this (deref l_basicColor))
+    (jm_setBasicColorP_1__hO__xBasicColor this (deref l_basicColor))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (StartIntermissionPaintable__uset_color this (jm_intValue_0 (deref l_basicColor)))
@@ -105,8 +105,8 @@ fn StartIntermissionPaintable__new_4 (p_gameCanvas p_stringArray p_basicColor p_
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig StartIntermissionPaintable__m_updateMeasurement_1__pO i64 i64 -> i64
-fn StartIntermissionPaintable__m_updateMeasurement_1__pO (this p_graphics)
+# jsig StartIntermissionPaintable__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn StartIntermissionPaintable__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -121,13 +121,13 @@ fn StartIntermissionPaintable__m_updateMeasurement_1__pO (this p_graphics)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig StartIntermissionPaintable__m_paint_1__pO i64 i64 -> i64
-fn StartIntermissionPaintable__m_paint_1__pO (this p_graphics)
+# jsig StartIntermissionPaintable__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn StartIntermissionPaintable__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_process_1__hO (StartIntermissionPaintable__uget_myFontProcessor this) (deref l_graphics))
+    (jm_process_1__hO__xGraphics (StartIntermissionPaintable__uget_myFontProcessor this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_existingFont : i64 = (jm_getFont_0 (deref l_graphics))
@@ -144,12 +144,12 @@ fn StartIntermissionPaintable__m_paint_1__pO (this p_graphics)
         return 0:i64
     local l_beginWidth : i64 = 0:i64
     local l_index : i64 = (ji ((jr_alen (StartIntermissionPaintable__uget_lineYOffsetArray this)) - 1:i64))
-    local jfirst_N83722 : bool = true
+    local jfirst_N83800 : bool = true
     loop ()
-        if (not (deref jfirst_N83722))
+        if (not (deref jfirst_N83800))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N83722 = false
+        jfirst_N83800 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         if (jt (StartIntermissionPaintable__uget_hasChanged this))
@@ -167,7 +167,7 @@ fn StartIntermissionPaintable__m_paint_1__pO (this p_graphics)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (StartIntermissionPaintable__uset_hasChanged this 0:i64)
-    (jm_setFont_2__hOO (StartIntermissionPaintable__uget_fontDebugFactory this) (deref l_existingFont) (deref l_graphics))
+    (jm_setFont_2__hOO__xFont_Graphics (StartIntermissionPaintable__uget_fontDebugFactory this) (deref l_existingFont) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -182,12 +182,12 @@ fn StartIntermissionPaintable__m_update_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (ji ((jr_alen (StartIntermissionPaintable__uget_stringArray this)) - 1:i64))
-    local jfirst_N84468 : bool = true
+    local jfirst_N84546 : bool = true
     loop ()
-        if (not (deref jfirst_N84468))
+        if (not (deref jfirst_N84546))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N84468 = false
+        jfirst_N84546 = false
         if (not (jt (jb ((deref l_index) >= 1:i64))))
             break;
         (jr_aset (StartIntermissionPaintable__uget_stringArray this) (deref l_index) (StartIntermissionPaintable__uget_EMPTY_STRING this))
@@ -197,8 +197,8 @@ fn StartIntermissionPaintable__m_update_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig StartIntermissionPaintable__m_setBasicColorP_1__pO i64 i64 -> i64
-fn StartIntermissionPaintable__m_setBasicColorP_1__pO (this p_basicColor)
+# jsig StartIntermissionPaintable__m_setBasicColorP_1__pO__xBasicColor i64 i64 -> i64
+fn StartIntermissionPaintable__m_setBasicColorP_1__pO__xBasicColor (this p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)

@@ -57,8 +57,8 @@ fn NullCompleteMotionGestureReceiver__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO i64 i64 -> i64
-fn NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO (this p_list)
+# jsig NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO__xBasicArrayList i64 i64 -> i64
+fn NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO__xBasicArrayList (this p_list)
     returning i64
     let this = (jI this)
     let p_list = (jI p_list)

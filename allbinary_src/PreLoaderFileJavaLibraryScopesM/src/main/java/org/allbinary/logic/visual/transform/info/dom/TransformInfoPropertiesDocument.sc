@@ -46,7 +46,7 @@ fn TransformInfoPropertiesDocument__init_1 (this p_filePath)
     local l_xmlFile : i64 = (AbFile__s_createAbFile_1__hS (deref l_filePath))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (TransformInfoPropertiesDocument__uset_document this (DomDocumentFileHelper__s_createDocument_1__hO (deref l_xmlFile)))
+    (TransformInfoPropertiesDocument__uset_document this (DomDocumentFileHelper__s_createDocument_1__hO__xAbFile (deref l_xmlFile)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -74,7 +74,7 @@ fn TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0 (this)
         local l_transformInfosChildNodeList : i64 = (jm_getChildNodes_0 (deref l_transformInfosNode))
         if ((deref jexc) != 0:i64)
             break;
-        local l_transformInfoNodeVector : i64 = (DomSearchHelper__s_getAllNodes_2__hSO (jgetf_NAME (TransformInfoData__s_getInstance_0)) (deref l_transformInfosChildNodeList))
+        local l_transformInfoNodeVector : i64 = (DomSearchHelper__s_getAllNodes_2__hSO__xString_NodeList (jgetf_NAME (TransformInfoData__s_getInstance_0)) (deref l_transformInfosChildNodeList))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_VIEW (LogConfigTypeFactory__s_getInstance_0))))
@@ -88,21 +88,21 @@ fn TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0 (this)
         local l_node : i64 = 0:i64
         local l_transformInfoProperties : i64 = 0:i64
         local l_index : i64 = 0:i64
-        local jfirst_N71845 : bool = true
+        local jfirst_N73143 : bool = true
         loop ()
-            if (not (deref jfirst_N71845))
+            if (not (deref jfirst_N73143))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N71845 = false
+            jfirst_N73143 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             l_node = (jm_get_1__hI (deref l_transformInfoNodeVector) (deref l_index))
             if ((deref jexc) != 0:i64)
                 break;
-            l_transformInfoProperties = (jm_getInstance_1__hO (TransformInfoPropertiesFactory__s_getInstance_0) (deref l_node))
+            l_transformInfoProperties = (jm_getInstance_1__hO__xNode (TransformInfoPropertiesFactory__s_getInstance_0) (deref l_node))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_put_2__hSO (deref l_transformInfoPropertiesHashMap) (jm_getName_0 (deref l_transformInfoProperties)) (deref l_transformInfoProperties))
+            (jm_put_2__hSO__xString_TransformInfoProperties (deref l_transformInfoPropertiesHashMap) (jm_getName_0 (deref l_transformInfoProperties)) (deref l_transformInfoProperties))
             if ((deref jexc) != 0:i64)
                 break;
             repeat;

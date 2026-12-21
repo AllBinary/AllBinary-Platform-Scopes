@@ -157,7 +157,7 @@ fn RootStoreThemeCategoryProperties__m_initPath_0 (this)
     (RootStoreThemeCategoryProperties__uset_webAppAbPath this (AbPath__new_2 (jr_concat (jr_strOf (jm_getContextPath_0 (deref l_httpServletRequest))) (jm_toString_0 (deref l_abPath))) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setRootFilePath_1__hO this (AbPath__new_2 (jr_concat (URLGLOBALS__s_getMainPath_0) (jm_toString_0 (deref l_abPath))) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))))
+    (jm_setRootFilePath_1__hO__xAbPath this (AbPath__new_2 (jr_concat (URLGLOBALS__s_getMainPath_0) (jm_toString_0 (deref l_abPath))) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

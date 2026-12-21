@@ -60,8 +60,8 @@ fn PathFinderGraphHackVisitorFactory__new_3 (p_edgeMinimum p_minPathWeight p_max
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PathFinderGraphHackVisitorFactory__m_getInstance_1__pO i64 i64 -> i64
-fn PathFinderGraphHackVisitorFactory__m_getInstance_1__pO (this p_geographicMapInterface)
+# jsig PathFinderGraphHackVisitorFactory__m_getInstance_1__pO__xBasicGeographicMap i64 i64 -> i64
+fn PathFinderGraphHackVisitorFactory__m_getInstance_1__pO__xBasicGeographicMap (this p_geographicMapInterface)
     returning i64
     let this = (jI this)
     let p_geographicMapInterface = (jI p_geographicMapInterface)

@@ -65,8 +65,8 @@ fn NullReader__m_read_0 (this)
     returning i64
     let this = (jI this)
     return -1:i64
-# jsig NullReader__m_read_3__pAII i64 i64 i64 i64 -> i64
-fn NullReader__m_read_3__pAII (this p_cbuf p_off p_len)
+# jsig NullReader__m_read_3__pAII__xcharA_int_int i64 i64 i64 i64 -> i64
+fn NullReader__m_read_3__pAII__xcharA_int_int (this p_cbuf p_off p_len)
     returning i64
     let this = (jI this)
     let p_cbuf = (jI p_cbuf)

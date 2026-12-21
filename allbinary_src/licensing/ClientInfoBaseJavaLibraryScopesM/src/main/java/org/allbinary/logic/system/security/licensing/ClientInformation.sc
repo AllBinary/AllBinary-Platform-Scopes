@@ -168,7 +168,7 @@ fn ClientInformation__m_toHashtable_0 (this)
     (jm_put_2__hSS (deref l_clientInfoHashtable) (jgetf_OS (deref l_abeClientInformationData)) (jm_toString_0 (deref l_genericOperatingSystem)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_hardwareInterface : i64 = (jm_getInstance_1__hO (SystemHardwareFactory__s_getInstance_0) (deref l_genericOperatingSystem))
+    local l_hardwareInterface : i64 = (jm_getInstance_1__hO__xGenericOperatingSystem (SystemHardwareFactory__s_getInstance_0) (deref l_genericOperatingSystem))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_hardwareString : i64 = (jm_toString_0 (deref l_hardwareInterface))
@@ -188,8 +188,8 @@ fn ClientInformation__m_isSameId_1__pS (this p_alicenseId)
         return 1:i64
     else
         return 0:i64
-# jsig ClientInformation__m_isLargerOrDifferentServerList_1__pO i64 i64 -> i64
-fn ClientInformation__m_isLargerOrDifferentServerList_1__pO (this p_list)
+# jsig ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList i64 i64 -> i64
+fn ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList (this p_list)
     returning i64
     let this = (jI this)
     let p_list = (jI p_list)
@@ -203,24 +203,24 @@ fn ClientInformation__m_isLargerOrDifferentServerList_1__pO (this p_list)
     if (jt (jb ((deref l_size) > (deref l_currentSize))))
         return 1:i64
     local l_index : i64 = (deref l_size)
-    local jfirst_N89900 : bool = true
+    local jfirst_N89949 : bool = true
     loop ()
-        if (not (deref jfirst_N89900))
+        if (not (deref jfirst_N89949))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N89900 = false
+        jfirst_N89949 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         local l_newServerName : i64 = (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
         local l_index2 : i64 = (deref l_currentSize)
-        local jfirst_N89982 : bool = true
+        local jfirst_N90031 : bool = true
         loop ()
-            if (not (deref jfirst_N89982))
+            if (not (deref jfirst_N90031))
                 l_index2 = (ji ((deref l_index2) - 1:i64))
                 _;
-            jfirst_N89982 = false
+            jfirst_N90031 = false
             if (not (jt (jb ((deref l_index2) >= 0:i64))))
                 break;
             local l_nextOldServerName : i64 = (jr_aget (jgetf_objectArray (ClientInformation__uget_licenseServers this)) (deref l_index))
@@ -248,8 +248,8 @@ fn ClientInformation__m_isHardSale_0 (this)
     returning i64
     let this = (jI this)
     return (ClientInformation__uget_hardSale this)
-# jsig ClientInformation__m_setOperatingSystemInterface_1__pO i64 i64 -> i64
-fn ClientInformation__m_setOperatingSystemInterface_1__pO (this p_operatingSystemInterface)
+# jsig ClientInformation__m_setOperatingSystemInterface_1__pO__xGenericOperatingSystem i64 i64 -> i64
+fn ClientInformation__m_setOperatingSystemInterface_1__pO__xGenericOperatingSystem (this p_operatingSystemInterface)
     returning i64
     let this = (jI this)
     let p_operatingSystemInterface = (jI p_operatingSystemInterface)
@@ -264,8 +264,8 @@ fn ClientInformation__m_setLicenseId_1__pS (this p_licenseId)
     local l_licenseId : i64 = p_licenseId
     (ClientInformation__uset_licenseId this (deref l_licenseId))
     return 0:i64
-# jsig ClientInformation__m_setLicenseServers_1__pO i64 i64 -> i64
-fn ClientInformation__m_setLicenseServers_1__pO (this p_licenseServers)
+# jsig ClientInformation__m_setLicenseServers_1__pO__xBasicArrayList i64 i64 -> i64
+fn ClientInformation__m_setLicenseServers_1__pO__xBasicArrayList (this p_licenseServers)
     returning i64
     let this = (jI this)
     let p_licenseServers = (jI p_licenseServers)

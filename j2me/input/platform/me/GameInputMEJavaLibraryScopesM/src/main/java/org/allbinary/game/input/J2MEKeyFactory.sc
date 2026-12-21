@@ -91,8 +91,8 @@ fn J2MEKeyFactory__m_init_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig J2MEKeyFactory__m_isSubmission_1__pO i64 i64 -> i64
-fn J2MEKeyFactory__m_isSubmission_1__pO (this p_input)
+# jsig J2MEKeyFactory__m_isSubmission_1__pO__xInput i64 i64 -> i64
+fn J2MEKeyFactory__m_isSubmission_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
@@ -100,8 +100,8 @@ fn J2MEKeyFactory__m_isSubmission_1__pO (this p_input)
     if (jt (jb ((deref l_input) == (jgetf_FIRE (J2MEKeyFactory__uget_gameKeyFactory this)))))
         return 1:i64
     return 0:i64
-# jsig J2MEKeyFactory__m_isDelete_1__pO i64 i64 -> i64
-fn J2MEKeyFactory__m_isDelete_1__pO (this p_input)
+# jsig J2MEKeyFactory__m_isDelete_1__pO__xInput i64 i64 -> i64
+fn J2MEKeyFactory__m_isDelete_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
@@ -109,15 +109,15 @@ fn J2MEKeyFactory__m_isDelete_1__pO (this p_input)
     if (jt (jb ((deref l_input) == (jgetf_GAME_D (J2MEKeyFactory__uget_gameKeyFactory this)))))
         return 1:i64
     return 0:i64
-# jsig J2MEKeyFactory__m_isBackSpace_1__pO i64 i64 -> i64
-fn J2MEKeyFactory__m_isBackSpace_1__pO (this p_input)
+# jsig J2MEKeyFactory__m_isBackSpace_1__pO__xInput i64 i64 -> i64
+fn J2MEKeyFactory__m_isBackSpace_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
     local l_input : i64 = p_input
     return 0:i64
-# jsig J2MEKeyFactory__m_isUp_1__pO i64 i64 -> i64
-fn J2MEKeyFactory__m_isUp_1__pO (this p_input)
+# jsig J2MEKeyFactory__m_isUp_1__pO__xInput i64 i64 -> i64
+fn J2MEKeyFactory__m_isUp_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
@@ -125,8 +125,8 @@ fn J2MEKeyFactory__m_isUp_1__pO (this p_input)
     if (jt (jb ((deref l_input) == (jgetf_UP (J2MEKeyFactory__uget_gameKeyFactory this)))))
         return 1:i64
     return 0:i64
-# jsig J2MEKeyFactory__m_isDown_1__pO i64 i64 -> i64
-fn J2MEKeyFactory__m_isDown_1__pO (this p_input)
+# jsig J2MEKeyFactory__m_isDown_1__pO__xInput i64 i64 -> i64
+fn J2MEKeyFactory__m_isDown_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
@@ -134,8 +134,8 @@ fn J2MEKeyFactory__m_isDown_1__pO (this p_input)
     if (jt (jb ((deref l_input) == (jgetf_DOWN (J2MEKeyFactory__uget_gameKeyFactory this)))))
         return 1:i64
     return 0:i64
-# jsig J2MEKeyFactory__m_isLeft_1__pO i64 i64 -> i64
-fn J2MEKeyFactory__m_isLeft_1__pO (this p_input)
+# jsig J2MEKeyFactory__m_isLeft_1__pO__xInput i64 i64 -> i64
+fn J2MEKeyFactory__m_isLeft_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
@@ -143,8 +143,8 @@ fn J2MEKeyFactory__m_isLeft_1__pO (this p_input)
     if (jt (jb ((deref l_input) == (jgetf_LEFT (J2MEKeyFactory__uget_gameKeyFactory this)))))
         return 1:i64
     return 0:i64
-# jsig J2MEKeyFactory__m_isRight_1__pO i64 i64 -> i64
-fn J2MEKeyFactory__m_isRight_1__pO (this p_input)
+# jsig J2MEKeyFactory__m_isRight_1__pO__xInput i64 i64 -> i64
+fn J2MEKeyFactory__m_isRight_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
@@ -152,8 +152,8 @@ fn J2MEKeyFactory__m_isRight_1__pO (this p_input)
     if (jt (jb ((deref l_input) == (jgetf_RIGHT (J2MEKeyFactory__uget_gameKeyFactory this)))))
         return 1:i64
     return 0:i64
-# jsig J2MEKeyFactory__m_isEnter_1__pO i64 i64 -> i64
-fn J2MEKeyFactory__m_isEnter_1__pO (this p_input)
+# jsig J2MEKeyFactory__m_isEnter_1__pO__xInput i64 i64 -> i64
+fn J2MEKeyFactory__m_isEnter_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)

@@ -75,25 +75,25 @@ fn BasicArrayListUtil__s_getInstance_0 ()
     returning i64
     (BasicArrayListUtil__clinit)
     return (BasicArrayListUtil__sget_instance)
-# jsig BasicArrayListUtil__m_getRandom_1__pO i64 i64 -> i64
-fn BasicArrayListUtil__m_getRandom_1__pO (this p_list)
+# jsig BasicArrayListUtil__m_getRandom_1__pO__xBasicArrayList i64 i64 -> i64
+fn BasicArrayListUtil__m_getRandom_1__pO__xBasicArrayList (this p_list)
     returning i64
     let this = (jI this)
     let p_list = (jI p_list)
     local l_list : i64 = p_list
-    local l_i_random : i64 = (jm_getRandomIndex_1__hO this (deref l_list))
+    local l_i_random : i64 = (jm_getRandomIndex_1__hO__xBasicArrayList this (deref l_list))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jr_aget (jgetf_objectArray (deref l_list)) (deref l_i_random))
-# jsig BasicArrayListUtil__m_getRandomIndex_1__pO i64 i64 -> i64
-fn BasicArrayListUtil__m_getRandomIndex_1__pO (this p_list)
+# jsig BasicArrayListUtil__m_getRandomIndex_1__pO__xBasicArrayList i64 i64 -> i64
+fn BasicArrayListUtil__m_getRandomIndex_1__pO__xBasicArrayList (this p_list)
     returning i64
     let this = (jI this)
     let p_list = (jI p_list)
     local l_list : i64 = p_list
     return (jm_getAbsoluteNextInt_1__hI (BasicArrayListUtil__uget_myRandomFactory this) (jm_size_0 (deref l_list)))
-# jsig BasicArrayListUtil__m_reverse_1__pO i64 i64 -> i64
-fn BasicArrayListUtil__m_reverse_1__pO (this p_list)
+# jsig BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList i64 i64 -> i64
+fn BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList (this p_list)
     returning i64
     let this = (jI this)
     let p_list = (jI p_list)
@@ -120,15 +120,15 @@ fn BasicArrayListUtil__m_reverse_1__pO (this p_list)
         (jm_addAt_2__hIU (deref l_list) (deref l_index) (jm_removeAt_1__hI (deref l_list) (deref l_secondSwapIndex)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_addAt_2__hIO (deref l_list) (ji ((deref l_secondSwapIndex) + 1:i64)) (deref l_temp))
+        (jm_addAt_2__hIO__xint_Any (deref l_list) (ji ((deref l_secondSwapIndex) + 1:i64)) (deref l_temp))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicArrayListUtil__m_log_1__pO i64 i64 -> i64
-fn BasicArrayListUtil__m_log_1__pO (this p_list)
+# jsig BasicArrayListUtil__m_log_1__pO__xBasicArrayList i64 i64 -> i64
+fn BasicArrayListUtil__m_log_1__pO__xBasicArrayList (this p_list)
     returning i64
     let this = (jI this)
     let p_list = (jI p_list)
@@ -212,7 +212,7 @@ fn BasicArrayListUtil__s_main_1__pA (p_args)
     (jm_add_1__hS (deref l_list) (jgetf_NINE (deref l_commonPhoneStrings)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_reverse_1__hO (BasicArrayListUtil__s_getInstance_0) (deref l_list))
+    (jm_reverse_1__hO__xBasicArrayList (BasicArrayListUtil__s_getInstance_0) (deref l_list))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jr_println (jm_toString_0 (deref l_list)))

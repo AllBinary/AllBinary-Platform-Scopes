@@ -156,7 +156,7 @@ fn AuthenticationRequestHelper__m_newPassword_0 (this)
         local l_newPasswordHashMap : i64 = (jm_toPasswordHashMap_0 (deref l_userInterface))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_update_2__hSO (UserEntityFactory__s_getInstance_0) (deref l_userName) (deref l_newPasswordHashMap))
+        (jm_update_2__hSO__xString_HashMap (UserEntityFactory__s_getInstance_0) (deref l_userName) (deref l_newPasswordHashMap))
         if ((deref jexc) != 0:i64)
             break;
         (jm_process_0 (NewPasswordEmail__new_3 (AuthenticationRequestHelper__uget_abeClientInformation this) (deref l_userInterface) (deref l_newPassword)))
@@ -240,7 +240,7 @@ fn AuthenticationRequestHelper__m_changePassword_0 (this)
             local l_newPasswordHashMap : i64 = (jm_toHashMap_1__hN (deref l_password) 0:i64)
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_update_2__hSO (UserEntityFactory__s_getInstance_0) (deref l_userName) (deref l_newPasswordHashMap))
+            (jm_update_2__hSO__xString_HashMap (UserEntityFactory__s_getInstance_0) (deref l_userName) (deref l_newPasswordHashMap))
             if ((deref jexc) != 0:i64)
                 break;
             (jm_process_0 (NewPasswordEmail__new_3 (AuthenticationRequestHelper__uget_abeClientInformation this) (deref l_userInterface) (deref l_newPassword)))
@@ -265,8 +265,8 @@ fn AuthenticationRequestHelper__m_changePassword_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AuthenticationRequestHelper__m_isRoleValid_3__pSSO i64 i64 i64 i64 -> i64
-fn AuthenticationRequestHelper__m_isRoleValid_3__pSSO (this p_userName p_password p_roles)
+# jsig AuthenticationRequestHelper__m_isRoleValid_3__pSSO__xString_String_BasicArrayList i64 i64 i64 i64 -> i64
+fn AuthenticationRequestHelper__m_isRoleValid_3__pSSO__xString_String_BasicArrayList (this p_userName p_password p_roles)
     returning i64
     let this = (jI this)
     let p_userName = (jI p_userName)
@@ -294,19 +294,19 @@ fn AuthenticationRequestHelper__m_isRoleValid_3__pSSO (this p_userName p_passwor
             break;
         local l_size : i64 = (jr_alen (deref l_basicUserRoleArray))
         local l_index : i64 = 0:i64
-        local jfirst_N76388 : bool = true
+        local jfirst_N76490 : bool = true
         loop ()
-            if (not (deref jfirst_N76388))
+            if (not (deref jfirst_N76490))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N76388 = false
+            jfirst_N76490 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             local l_nextRole : i64 = (jr_aget (deref l_basicUserRoleArray) (deref l_index))
             if ((deref jexc) != 0:i64)
                 break;
-            if (jt (jm_equals_1__hO (jm_getBasicUserRole_0 (jm_getRole_0 (deref l_userInterface))) (deref l_nextRole)))
-                (jm_validateSession_1__hO (deref l_userInterface) (AuthenticationRequestHelper__uget_weblisketSession this))
+            if (jt (jm_equals_1__hO__xBasicUserRole (jm_getBasicUserRole_0 (jm_getRole_0 (deref l_userInterface))) (deref l_nextRole)))
+                (jm_validateSession_1__hO__xWeblisketSessionInterface (deref l_userInterface) (AuthenticationRequestHelper__uget_weblisketSession this))
                 if ((deref jexc) != 0:i64)
                     break;
                 (jm_removeAttribute_1__hS (AuthenticationRequestHelper__uget_request this) (WeblisketSessionData__sget_REMOVABLEUSERNAME))

@@ -47,8 +47,8 @@ fn ArtificialIntelligenceLayerProcessor__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ArtificialIntelligenceLayerProcessor__m_processAt_3__pOOI i64 i64 i64 i64 -> i64
-fn ArtificialIntelligenceLayerProcessor__m_processAt_3__pOOI (this p_allBinaryLayerManager p_layerInterface p_index)
+# jsig ArtificialIntelligenceLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int i64 i64 i64 i64 -> i64
+fn ArtificialIntelligenceLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int (this p_allBinaryLayerManager p_layerInterface p_index)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)
@@ -58,12 +58,12 @@ fn ArtificialIntelligenceLayerProcessor__m_processAt_3__pOOI (this p_allBinaryLa
     local l_layerInterface : i64 = p_layerInterface
     local l_index : i64 = p_index
     local l_artificialIntelligenceCompositeInterface : i64 = (deref l_layerInterface)
-    (jm_processAI_1__hO (jm_getArtificialIntelligenceInterface_0 (deref l_artificialIntelligenceCompositeInterface)) (deref l_allBinaryLayerManager))
+    (jm_processAI_1__hO__xAllBinaryLayerManager (jm_getArtificialIntelligenceInterface_0 (deref l_artificialIntelligenceCompositeInterface)) (deref l_allBinaryLayerManager))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ArtificialIntelligenceLayerProcessor__m_isProcessorLayer_1__pO i64 i64 -> i64
-fn ArtificialIntelligenceLayerProcessor__m_isProcessorLayer_1__pO (this p_layerInterface)
+# jsig ArtificialIntelligenceLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer i64 i64 -> i64
+fn ArtificialIntelligenceLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer (this p_layerInterface)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)

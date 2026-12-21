@@ -53,8 +53,8 @@ fn ScrollOverAtEndAI__new_2 (p_ownerLayerInterface p_gameInput)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ScrollOverAtEndAI__m_processAI_1__pO i64 i64 -> i64
-fn ScrollOverAtEndAI__m_processAI_1__pO (this p_allBinaryLayerManager)
+# jsig ScrollOverAtEndAI__m_processAI_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn ScrollOverAtEndAI__m_processAI_1__pO__xAllBinaryLayerManager (this p_allBinaryLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)

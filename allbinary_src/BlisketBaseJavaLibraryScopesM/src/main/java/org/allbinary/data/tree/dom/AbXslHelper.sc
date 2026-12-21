@@ -65,8 +65,8 @@ fn AbXslHelper__s_getInstance_0 ()
     returning i64
     (AbXslHelper__clinit)
     return (AbXslHelper__sget_instance)
-# jsig AbXslHelper__m_translate_2__pOO i64 i64 i64 -> i64
-fn AbXslHelper__m_translate_2__pOO (this p_xslFile p_xmlFile)
+# jsig AbXslHelper__m_translate_2__pOO__xAbFile_AbFile i64 i64 i64 -> i64
+fn AbXslHelper__m_translate_2__pOO__xAbFile_AbFile (this p_xslFile p_xmlFile)
     returning i64
     let this = (jI this)
     let p_xslFile = (jI p_xslFile)
@@ -74,8 +74,8 @@ fn AbXslHelper__m_translate_2__pOO (this p_xslFile p_xmlFile)
     local l_xslFile : i64 = p_xslFile
     local l_xmlFile : i64 = p_xmlFile
     return (jm_translate_2__hSS this (jm_getAbsolutePath_0 (deref l_xslFile)) (jm_getAbsolutePath_0 (deref l_xmlFile)))
-# jsig AbXslHelper__m_translate_2__pOO i64 i64 i64 -> i64
-fn AbXslHelper__m_translate_2__pOO (this p_xslPath p_xmlPath)
+# jsig AbXslHelper__m_translate_2__pOO__xAbPath_AbPath i64 i64 i64 -> i64
+fn AbXslHelper__m_translate_2__pOO__xAbPath_AbPath (this p_xslPath p_xmlPath)
     returning i64
     let this = (jI this)
     let p_xslPath = (jI p_xslPath)
@@ -95,7 +95,7 @@ fn AbXslHelper__m_translate_2__pSS (this p_xsltFilePath p_xmlFilePath)
         local l_outputStream : i64 = (ByteArrayOutputStream__new_0)
         if ((deref jexc) != 0:i64)
             break;
-        return (jm_toString_0 (jm_translate_3__hOOO (XslHelper__s_getInstance_0) (StreamSource__new_1 (deref l_xsltFilePath)) (StreamSource__new_1 (deref l_xmlFilePath)) (StreamResult__new_1 (deref l_outputStream))))
+        return (jm_toString_0 (jm_translate_3__hOOO__xStreamSource_StreamSource_StreamResult (XslHelper__s_getInstance_0) (StreamSource__new_1 (deref l_xsltFilePath)) (StreamSource__new_1 (deref l_xmlFilePath)) (StreamResult__new_1 (deref l_outputStream))))
     if (((deref jexc) != 0:i64) and (jr_catch (deref jcid_Exception)))
         local l_e : i64 = (deref jexc)
         jexc = 0:i64

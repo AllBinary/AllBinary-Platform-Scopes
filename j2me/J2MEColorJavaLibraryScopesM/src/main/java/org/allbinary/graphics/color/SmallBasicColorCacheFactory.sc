@@ -79,8 +79,8 @@ fn SmallBasicColorCacheFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig SmallBasicColorCacheFactory__m_add_1__pO i64 i64 -> i64
-fn SmallBasicColorCacheFactory__m_add_1__pO (this p_basicDefaultColor)
+# jsig SmallBasicColorCacheFactory__m_add_1__pO__xBasicColor i64 i64 -> i64
+fn SmallBasicColorCacheFactory__m_add_1__pO__xBasicColor (this p_basicDefaultColor)
     returning i64
     let this = (jI this)
     let p_basicDefaultColor = (jI p_basicDefaultColor)
@@ -118,7 +118,7 @@ fn SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI (this p_colorAsInt)
     l_basicColor = (jm_createInstanceAN_3__hIIS (BasicColorFactory__s_getInstance_0) ((deref l_colorAsInt) & (deref l_ALPHA_MASK)) ((deref l_colorAsInt) & 16777215:i64) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_1__hO this (deref l_basicColor))
+    (jm_add_1__hO__xBasicColor this (deref l_basicColor))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_basicColor)

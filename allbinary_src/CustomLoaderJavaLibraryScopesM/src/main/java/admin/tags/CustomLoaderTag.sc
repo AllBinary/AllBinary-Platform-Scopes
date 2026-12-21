@@ -82,10 +82,10 @@ fn CustomLoaderTag__m_setCustomLoaderWebappPath_0 (this)
         if ((deref jexc) != 0:i64)
             break;
         local l_methodArgs : i64 = (do (let ja2 = (jr_newArray 1:i64)) (jr_aput ja2 0:i64 (CustomLoaderTag__uget_webappPath this)) ja2)
-        local l_setMethod : i64 = (jm_getMethod_2__hSA (deref l_helperClass) (jr_str "setWebappPath") (deref l_methodParams))
+        local l_setMethod : i64 = (jm_getMethod_2__hSA__xString_ClassA (deref l_helperClass) (jr_str "setWebappPath") (deref l_methodParams))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_invoke_2__hOA (deref l_setMethod) (deref l_anyType) (deref l_methodArgs))
+        (jm_invoke_2__hOA__xAny_AnyA (deref l_setMethod) (deref l_anyType) (deref l_methodArgs))
         if ((deref jexc) != 0:i64)
             break;
         break;

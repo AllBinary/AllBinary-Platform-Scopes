@@ -109,202 +109,202 @@ fn ToolJPanel__m_initComponents_0 (this)
     (ToolJPanel__uset_colorJList this (JList__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO this (GridLayout__new_2 17:i64 1:i64))
+    (jm_setLayout_1__hO__xGridLayout this (GridLayout__new_2 17:i64 1:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setFont_1__hO (ToolJPanel__uget_lineJButton this) (Font__new_3 (jr_str "Dialog") 0:i64 10:i64))
+    (jm_setFont_1__hO__xFont (ToolJPanel__uget_lineJButton this) (Font__new_3 (jr_str "Dialog") 0:i64 10:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (ToolJPanel__uget_lineJButton this) (LinesGraphicItem__s_getStaticName_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addMouseListener_1__hO (ToolJPanel__uget_lineJButton this) (ToolJPanel_1__new_1 this))
+    (jm_addMouseListener_1__hO__xMouseAdapter (ToolJPanel__uget_lineJButton this) (ToolJPanel_1__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (ToolJPanel__u_add_1__hO this (ToolJPanel__uget_lineJButton this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setFont_1__hO (ToolJPanel__uget_rectJButton this) (Font__new_3 (jr_str "Dialog") 0:i64 10:i64))
+    (jm_setFont_1__hO__xFont (ToolJPanel__uget_rectJButton this) (Font__new_3 (jr_str "Dialog") 0:i64 10:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (ToolJPanel__uget_rectJButton this) (jr_str "Rect"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addMouseListener_1__hO (ToolJPanel__uget_rectJButton this) (ToolJPanel_2__new_1 this))
+    (jm_addMouseListener_1__hO__xMouseAdapter (ToolJPanel__uget_rectJButton this) (ToolJPanel_2__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (ToolJPanel__u_add_1__hO this (ToolJPanel__uget_rectJButton this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setFont_1__hO (ToolJPanel__uget_arcJButton this) (Font__new_3 (jr_str "Dialog") 0:i64 10:i64))
+    (jm_setFont_1__hO__xFont (ToolJPanel__uget_arcJButton this) (Font__new_3 (jr_str "Dialog") 0:i64 10:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (ToolJPanel__uget_arcJButton this) (jr_str "Arc"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addMouseListener_1__hO (ToolJPanel__uget_arcJButton this) (ToolJPanel_3__new_1 this))
+    (jm_addMouseListener_1__hO__xMouseAdapter (ToolJPanel__uget_arcJButton this) (ToolJPanel_3__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (ToolJPanel__u_add_1__hO this (ToolJPanel__uget_arcJButton this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setFont_1__hO (ToolJPanel__uget_stringJButton this) (Font__new_3 (jr_str "Dialog") 0:i64 10:i64))
+    (jm_setFont_1__hO__xFont (ToolJPanel__uget_stringJButton this) (Font__new_3 (jr_str "Dialog") 0:i64 10:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (ToolJPanel__uget_stringJButton this) (jr_str "String"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addMouseListener_1__hO (ToolJPanel__uget_stringJButton this) (ToolJPanel_4__new_1 this))
+    (jm_addMouseListener_1__hO__xMouseAdapter (ToolJPanel__uget_stringJButton this) (ToolJPanel_4__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (ToolJPanel__u_add_1__hO this (ToolJPanel__uget_stringJButton this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setFont_1__hO (ToolJPanel__uget_charJButton this) (Font__new_3 (jr_str "Dialog") 0:i64 10:i64))
+    (jm_setFont_1__hO__xFont (ToolJPanel__uget_charJButton this) (Font__new_3 (jr_str "Dialog") 0:i64 10:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (ToolJPanel__uget_charJButton this) (jr_str "Char"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addMouseListener_1__hO (ToolJPanel__uget_charJButton this) (ToolJPanel_5__new_1 this))
+    (jm_addMouseListener_1__hO__xMouseAdapter (ToolJPanel__uget_charJButton this) (ToolJPanel_5__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (ToolJPanel__u_add_1__hO this (ToolJPanel__uget_charJButton this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setFont_1__hO (ToolJPanel__uget_roundRectJButton this) (Font__new_3 (jr_str "Dialog") 0:i64 10:i64))
+    (jm_setFont_1__hO__xFont (ToolJPanel__uget_roundRectJButton this) (Font__new_3 (jr_str "Dialog") 0:i64 10:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (ToolJPanel__uget_roundRectJButton this) (jr_str "Round Rect"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addMouseListener_1__hO (ToolJPanel__uget_roundRectJButton this) (ToolJPanel_6__new_1 this))
+    (jm_addMouseListener_1__hO__xMouseAdapter (ToolJPanel__uget_roundRectJButton this) (ToolJPanel_6__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (ToolJPanel__u_add_1__hO this (ToolJPanel__uget_roundRectJButton this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setFont_1__hO (ToolJPanel__uget_imageJButton this) (Font__new_3 (jr_str "Dialog") 0:i64 10:i64))
+    (jm_setFont_1__hO__xFont (ToolJPanel__uget_imageJButton this) (Font__new_3 (jr_str "Dialog") 0:i64 10:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (ToolJPanel__uget_imageJButton this) (jr_str "Image"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addMouseListener_1__hO (ToolJPanel__uget_imageJButton this) (ToolJPanel_7__new_1 this))
+    (jm_addMouseListener_1__hO__xMouseAdapter (ToolJPanel__uget_imageJButton this) (ToolJPanel_7__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (ToolJPanel__u_add_1__hO this (ToolJPanel__uget_imageJButton this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setFont_1__hO (ToolJPanel__uget_fillArcJButton this) (Font__new_3 (jr_str "Dialog") 0:i64 10:i64))
+    (jm_setFont_1__hO__xFont (ToolJPanel__uget_fillArcJButton this) (Font__new_3 (jr_str "Dialog") 0:i64 10:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (ToolJPanel__uget_fillArcJButton this) (jr_str "Fill Arc"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addMouseListener_1__hO (ToolJPanel__uget_fillArcJButton this) (ToolJPanel_8__new_1 this))
+    (jm_addMouseListener_1__hO__xMouseAdapter (ToolJPanel__uget_fillArcJButton this) (ToolJPanel_8__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (ToolJPanel__u_add_1__hO this (ToolJPanel__uget_fillArcJButton this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setFont_1__hO (ToolJPanel__uget_fillRectJButton this) (Font__new_3 (jr_str "Dialog") 0:i64 10:i64))
+    (jm_setFont_1__hO__xFont (ToolJPanel__uget_fillRectJButton this) (Font__new_3 (jr_str "Dialog") 0:i64 10:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (ToolJPanel__uget_fillRectJButton this) (jr_str "Fill Rect"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addMouseListener_1__hO (ToolJPanel__uget_fillRectJButton this) (ToolJPanel_9__new_1 this))
+    (jm_addMouseListener_1__hO__xMouseAdapter (ToolJPanel__uget_fillRectJButton this) (ToolJPanel_9__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (ToolJPanel__u_add_1__hO this (ToolJPanel__uget_fillRectJButton this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setFont_1__hO (ToolJPanel__uget_fillRoundRectJButton this) (Font__new_3 (jr_str "Dialog") 0:i64 10:i64))
+    (jm_setFont_1__hO__xFont (ToolJPanel__uget_fillRoundRectJButton this) (Font__new_3 (jr_str "Dialog") 0:i64 10:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (ToolJPanel__uget_fillRoundRectJButton this) (jr_str "Fill Rnd Rect"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addMouseListener_1__hO (ToolJPanel__uget_fillRoundRectJButton this) (ToolJPanel_10__new_1 this))
+    (jm_addMouseListener_1__hO__xMouseAdapter (ToolJPanel__uget_fillRoundRectJButton this) (ToolJPanel_10__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (ToolJPanel__u_add_1__hO this (ToolJPanel__uget_fillRoundRectJButton this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setFont_1__hO (ToolJPanel__uget_dottedLineJButton this) (Font__new_3 (jr_str "Dialog") 0:i64 10:i64))
+    (jm_setFont_1__hO__xFont (ToolJPanel__uget_dottedLineJButton this) (Font__new_3 (jr_str "Dialog") 0:i64 10:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (ToolJPanel__uget_dottedLineJButton this) (jr_str "Dot Line"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addMouseListener_1__hO (ToolJPanel__uget_dottedLineJButton this) (ToolJPanel_11__new_1 this))
+    (jm_addMouseListener_1__hO__xMouseAdapter (ToolJPanel__uget_dottedLineJButton this) (ToolJPanel_11__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (ToolJPanel__u_add_1__hO this (ToolJPanel__uget_dottedLineJButton this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setFont_1__hO (ToolJPanel__uget_dottedRectButton this) (Font__new_3 (jr_str "Dialog") 0:i64 10:i64))
+    (jm_setFont_1__hO__xFont (ToolJPanel__uget_dottedRectButton this) (Font__new_3 (jr_str "Dialog") 0:i64 10:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (ToolJPanel__uget_dottedRectButton this) (jr_str "Dot Rect"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addMouseListener_1__hO (ToolJPanel__uget_dottedRectButton this) (ToolJPanel_12__new_1 this))
+    (jm_addMouseListener_1__hO__xMouseAdapter (ToolJPanel__uget_dottedRectButton this) (ToolJPanel_12__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (ToolJPanel__u_add_1__hO this (ToolJPanel__uget_dottedRectButton this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setFont_1__hO (ToolJPanel__uget_dottedArcJButton this) (Font__new_3 (jr_str "Dialog") 0:i64 10:i64))
+    (jm_setFont_1__hO__xFont (ToolJPanel__uget_dottedArcJButton this) (Font__new_3 (jr_str "Dialog") 0:i64 10:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (ToolJPanel__uget_dottedArcJButton this) (jr_str "Dot Arc"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addMouseListener_1__hO (ToolJPanel__uget_dottedArcJButton this) (ToolJPanel_13__new_1 this))
+    (jm_addMouseListener_1__hO__xMouseAdapter (ToolJPanel__uget_dottedArcJButton this) (ToolJPanel_13__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (ToolJPanel__u_add_1__hO this (ToolJPanel__uget_dottedArcJButton this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setFont_1__hO (ToolJPanel__uget_dottedFillRectJButton this) (Font__new_3 (jr_str "Dialog") 0:i64 10:i64))
+    (jm_setFont_1__hO__xFont (ToolJPanel__uget_dottedFillRectJButton this) (Font__new_3 (jr_str "Dialog") 0:i64 10:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (ToolJPanel__uget_dottedFillRectJButton this) (jr_str "Dot Fill Rect"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addMouseListener_1__hO (ToolJPanel__uget_dottedFillRectJButton this) (ToolJPanel_14__new_1 this))
+    (jm_addMouseListener_1__hO__xMouseAdapter (ToolJPanel__uget_dottedFillRectJButton this) (ToolJPanel_14__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (ToolJPanel__u_add_1__hO this (ToolJPanel__uget_dottedFillRectJButton this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setFont_1__hO (ToolJPanel__uget_dottedFillArcJButton this) (Font__new_3 (jr_str "Dialog") 0:i64 10:i64))
+    (jm_setFont_1__hO__xFont (ToolJPanel__uget_dottedFillArcJButton this) (Font__new_3 (jr_str "Dialog") 0:i64 10:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (ToolJPanel__uget_dottedFillArcJButton this) (jr_str "Dot Fill Arc"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addMouseListener_1__hO (ToolJPanel__uget_dottedFillArcJButton this) (ToolJPanel_15__new_1 this))
+    (jm_addMouseListener_1__hO__xMouseAdapter (ToolJPanel__uget_dottedFillArcJButton this) (ToolJPanel_15__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (ToolJPanel__u_add_1__hO this (ToolJPanel__uget_dottedFillArcJButton this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setFont_1__hO (ToolJPanel__uget_dottedFillRountRectJButton this) (Font__new_3 (jr_str "Dialog") 0:i64 10:i64))
+    (jm_setFont_1__hO__xFont (ToolJPanel__uget_dottedFillRountRectJButton this) (Font__new_3 (jr_str "Dialog") 0:i64 10:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (ToolJPanel__uget_dottedFillRountRectJButton this) (jr_str "Dot Fill Rnd Rect"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addMouseListener_1__hO (ToolJPanel__uget_dottedFillRountRectJButton this) (ToolJPanel_16__new_1 this))
+    (jm_addMouseListener_1__hO__xMouseAdapter (ToolJPanel__uget_dottedFillRountRectJButton this) (ToolJPanel_16__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (ToolJPanel__u_add_1__hO this (ToolJPanel__uget_dottedFillRountRectJButton this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO (ToolJPanel__uget_colorJPanel this) (GridLayout__new_2 1:i64 1:i64))
+    (jm_setLayout_1__hO__xGridLayout (ToolJPanel__uget_colorJPanel this) (GridLayout__new_2 1:i64 1:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_add_1__hO (ToolJPanel__uget_colorJPanel this) (ToolJPanel__uget_colorJList this))
@@ -314,8 +314,8 @@ fn ToolJPanel__m_initComponents_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ToolJPanel__m_dottedFillRountRectJButtonMousePressed_1__pO i64 i64 -> i64
-fn ToolJPanel__m_dottedFillRountRectJButtonMousePressed_1__pO (this p_evt)
+# jsig ToolJPanel__m_dottedFillRountRectJButtonMousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn ToolJPanel__m_dottedFillRountRectJButtonMousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -324,8 +324,8 @@ fn ToolJPanel__m_dottedFillRountRectJButtonMousePressed_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ToolJPanel__m_dottedFillArcJButtonMousePressed_1__pO i64 i64 -> i64
-fn ToolJPanel__m_dottedFillArcJButtonMousePressed_1__pO (this p_evt)
+# jsig ToolJPanel__m_dottedFillArcJButtonMousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn ToolJPanel__m_dottedFillArcJButtonMousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -334,8 +334,8 @@ fn ToolJPanel__m_dottedFillArcJButtonMousePressed_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ToolJPanel__m_dottedFillRectJButtonMousePressed_1__pO i64 i64 -> i64
-fn ToolJPanel__m_dottedFillRectJButtonMousePressed_1__pO (this p_evt)
+# jsig ToolJPanel__m_dottedFillRectJButtonMousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn ToolJPanel__m_dottedFillRectJButtonMousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -344,8 +344,8 @@ fn ToolJPanel__m_dottedFillRectJButtonMousePressed_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ToolJPanel__m_dottedArcJButtonMousePressed_1__pO i64 i64 -> i64
-fn ToolJPanel__m_dottedArcJButtonMousePressed_1__pO (this p_evt)
+# jsig ToolJPanel__m_dottedArcJButtonMousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn ToolJPanel__m_dottedArcJButtonMousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -354,8 +354,8 @@ fn ToolJPanel__m_dottedArcJButtonMousePressed_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ToolJPanel__m_dottedRectButtonMousePressed_1__pO i64 i64 -> i64
-fn ToolJPanel__m_dottedRectButtonMousePressed_1__pO (this p_evt)
+# jsig ToolJPanel__m_dottedRectButtonMousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn ToolJPanel__m_dottedRectButtonMousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -364,8 +364,8 @@ fn ToolJPanel__m_dottedRectButtonMousePressed_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ToolJPanel__m_dottedLineJButtonMousePressed_1__pO i64 i64 -> i64
-fn ToolJPanel__m_dottedLineJButtonMousePressed_1__pO (this p_evt)
+# jsig ToolJPanel__m_dottedLineJButtonMousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn ToolJPanel__m_dottedLineJButtonMousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -374,8 +374,8 @@ fn ToolJPanel__m_dottedLineJButtonMousePressed_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ToolJPanel__m_fillRoundRectJButtonMousePressed_1__pO i64 i64 -> i64
-fn ToolJPanel__m_fillRoundRectJButtonMousePressed_1__pO (this p_evt)
+# jsig ToolJPanel__m_fillRoundRectJButtonMousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn ToolJPanel__m_fillRoundRectJButtonMousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -384,8 +384,8 @@ fn ToolJPanel__m_fillRoundRectJButtonMousePressed_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ToolJPanel__m_fillRectJButtonMousePressed_1__pO i64 i64 -> i64
-fn ToolJPanel__m_fillRectJButtonMousePressed_1__pO (this p_evt)
+# jsig ToolJPanel__m_fillRectJButtonMousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn ToolJPanel__m_fillRectJButtonMousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -394,8 +394,8 @@ fn ToolJPanel__m_fillRectJButtonMousePressed_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ToolJPanel__m_fillArcJButtonMousePressed_1__pO i64 i64 -> i64
-fn ToolJPanel__m_fillArcJButtonMousePressed_1__pO (this p_evt)
+# jsig ToolJPanel__m_fillArcJButtonMousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn ToolJPanel__m_fillArcJButtonMousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -404,8 +404,8 @@ fn ToolJPanel__m_fillArcJButtonMousePressed_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ToolJPanel__m_imageJButtonMousePressed_1__pO i64 i64 -> i64
-fn ToolJPanel__m_imageJButtonMousePressed_1__pO (this p_evt)
+# jsig ToolJPanel__m_imageJButtonMousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn ToolJPanel__m_imageJButtonMousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -414,8 +414,8 @@ fn ToolJPanel__m_imageJButtonMousePressed_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ToolJPanel__m_roundRectJButtonMousePressed_1__pO i64 i64 -> i64
-fn ToolJPanel__m_roundRectJButtonMousePressed_1__pO (this p_evt)
+# jsig ToolJPanel__m_roundRectJButtonMousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn ToolJPanel__m_roundRectJButtonMousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -424,8 +424,8 @@ fn ToolJPanel__m_roundRectJButtonMousePressed_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ToolJPanel__m_charJButtonMousePressed_1__pO i64 i64 -> i64
-fn ToolJPanel__m_charJButtonMousePressed_1__pO (this p_evt)
+# jsig ToolJPanel__m_charJButtonMousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn ToolJPanel__m_charJButtonMousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -434,8 +434,8 @@ fn ToolJPanel__m_charJButtonMousePressed_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ToolJPanel__m_stringJButtonMousePressed_1__pO i64 i64 -> i64
-fn ToolJPanel__m_stringJButtonMousePressed_1__pO (this p_evt)
+# jsig ToolJPanel__m_stringJButtonMousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn ToolJPanel__m_stringJButtonMousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -444,8 +444,8 @@ fn ToolJPanel__m_stringJButtonMousePressed_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ToolJPanel__m_arcJButtonMousePressed_1__pO i64 i64 -> i64
-fn ToolJPanel__m_arcJButtonMousePressed_1__pO (this p_evt)
+# jsig ToolJPanel__m_arcJButtonMousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn ToolJPanel__m_arcJButtonMousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -454,8 +454,8 @@ fn ToolJPanel__m_arcJButtonMousePressed_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ToolJPanel__m_rectJButtonMouseClicked_1__pO i64 i64 -> i64
-fn ToolJPanel__m_rectJButtonMouseClicked_1__pO (this p_evt)
+# jsig ToolJPanel__m_rectJButtonMouseClicked_1__pO__xMouseEvent i64 i64 -> i64
+fn ToolJPanel__m_rectJButtonMouseClicked_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -464,8 +464,8 @@ fn ToolJPanel__m_rectJButtonMouseClicked_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ToolJPanel__m_lineJButtonMouseClicked_1__pO i64 i64 -> i64
-fn ToolJPanel__m_lineJButtonMouseClicked_1__pO (this p_evt)
+# jsig ToolJPanel__m_lineJButtonMouseClicked_1__pO__xMouseEvent i64 i64 -> i64
+fn ToolJPanel__m_lineJButtonMouseClicked_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -499,13 +499,13 @@ fn ToolJPanel_1__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ToolJPanel_1__m_mouseClicked_1__pO i64 i64 -> i64
-fn ToolJPanel_1__m_mouseClicked_1__pO (this p_evt)
+# jsig ToolJPanel_1__m_mouseClicked_1__pO__xMouseEvent i64 i64 -> i64
+fn ToolJPanel_1__m_mouseClicked_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (ToolJPanel_1__u_lineJButtonMouseClicked_1__hU this (deref l_evt))
+    (ToolJPanel_1__u_lineJButtonMouseClicked_1__hU__xMouseEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -534,13 +534,13 @@ fn ToolJPanel_2__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ToolJPanel_2__m_mouseClicked_1__pO i64 i64 -> i64
-fn ToolJPanel_2__m_mouseClicked_1__pO (this p_evt)
+# jsig ToolJPanel_2__m_mouseClicked_1__pO__xMouseEvent i64 i64 -> i64
+fn ToolJPanel_2__m_mouseClicked_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (ToolJPanel_2__u_rectJButtonMouseClicked_1__hU this (deref l_evt))
+    (ToolJPanel_2__u_rectJButtonMouseClicked_1__hU__xMouseEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -569,13 +569,13 @@ fn ToolJPanel_3__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ToolJPanel_3__m_mousePressed_1__pO i64 i64 -> i64
-fn ToolJPanel_3__m_mousePressed_1__pO (this p_evt)
+# jsig ToolJPanel_3__m_mousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn ToolJPanel_3__m_mousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (ToolJPanel_3__u_arcJButtonMousePressed_1__hU this (deref l_evt))
+    (ToolJPanel_3__u_arcJButtonMousePressed_1__hU__xMouseEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -604,13 +604,13 @@ fn ToolJPanel_4__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ToolJPanel_4__m_mousePressed_1__pO i64 i64 -> i64
-fn ToolJPanel_4__m_mousePressed_1__pO (this p_evt)
+# jsig ToolJPanel_4__m_mousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn ToolJPanel_4__m_mousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (ToolJPanel_4__u_stringJButtonMousePressed_1__hU this (deref l_evt))
+    (ToolJPanel_4__u_stringJButtonMousePressed_1__hU__xMouseEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -639,13 +639,13 @@ fn ToolJPanel_5__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ToolJPanel_5__m_mousePressed_1__pO i64 i64 -> i64
-fn ToolJPanel_5__m_mousePressed_1__pO (this p_evt)
+# jsig ToolJPanel_5__m_mousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn ToolJPanel_5__m_mousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (ToolJPanel_5__u_charJButtonMousePressed_1__hU this (deref l_evt))
+    (ToolJPanel_5__u_charJButtonMousePressed_1__hU__xMouseEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -674,13 +674,13 @@ fn ToolJPanel_6__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ToolJPanel_6__m_mousePressed_1__pO i64 i64 -> i64
-fn ToolJPanel_6__m_mousePressed_1__pO (this p_evt)
+# jsig ToolJPanel_6__m_mousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn ToolJPanel_6__m_mousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (ToolJPanel_6__u_roundRectJButtonMousePressed_1__hU this (deref l_evt))
+    (ToolJPanel_6__u_roundRectJButtonMousePressed_1__hU__xMouseEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -709,13 +709,13 @@ fn ToolJPanel_7__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ToolJPanel_7__m_mousePressed_1__pO i64 i64 -> i64
-fn ToolJPanel_7__m_mousePressed_1__pO (this p_evt)
+# jsig ToolJPanel_7__m_mousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn ToolJPanel_7__m_mousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (ToolJPanel_7__u_imageJButtonMousePressed_1__hU this (deref l_evt))
+    (ToolJPanel_7__u_imageJButtonMousePressed_1__hU__xMouseEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -744,13 +744,13 @@ fn ToolJPanel_8__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ToolJPanel_8__m_mousePressed_1__pO i64 i64 -> i64
-fn ToolJPanel_8__m_mousePressed_1__pO (this p_evt)
+# jsig ToolJPanel_8__m_mousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn ToolJPanel_8__m_mousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (ToolJPanel_8__u_fillArcJButtonMousePressed_1__hU this (deref l_evt))
+    (ToolJPanel_8__u_fillArcJButtonMousePressed_1__hU__xMouseEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -779,13 +779,13 @@ fn ToolJPanel_9__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ToolJPanel_9__m_mousePressed_1__pO i64 i64 -> i64
-fn ToolJPanel_9__m_mousePressed_1__pO (this p_evt)
+# jsig ToolJPanel_9__m_mousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn ToolJPanel_9__m_mousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (ToolJPanel_9__u_fillRectJButtonMousePressed_1__hU this (deref l_evt))
+    (ToolJPanel_9__u_fillRectJButtonMousePressed_1__hU__xMouseEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -814,13 +814,13 @@ fn ToolJPanel_10__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ToolJPanel_10__m_mousePressed_1__pO i64 i64 -> i64
-fn ToolJPanel_10__m_mousePressed_1__pO (this p_evt)
+# jsig ToolJPanel_10__m_mousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn ToolJPanel_10__m_mousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (ToolJPanel_10__u_fillRoundRectJButtonMousePressed_1__hU this (deref l_evt))
+    (ToolJPanel_10__u_fillRoundRectJButtonMousePressed_1__hU__xMouseEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -849,13 +849,13 @@ fn ToolJPanel_11__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ToolJPanel_11__m_mousePressed_1__pO i64 i64 -> i64
-fn ToolJPanel_11__m_mousePressed_1__pO (this p_evt)
+# jsig ToolJPanel_11__m_mousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn ToolJPanel_11__m_mousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (ToolJPanel_11__u_dottedLineJButtonMousePressed_1__hU this (deref l_evt))
+    (ToolJPanel_11__u_dottedLineJButtonMousePressed_1__hU__xMouseEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -884,13 +884,13 @@ fn ToolJPanel_12__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ToolJPanel_12__m_mousePressed_1__pO i64 i64 -> i64
-fn ToolJPanel_12__m_mousePressed_1__pO (this p_evt)
+# jsig ToolJPanel_12__m_mousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn ToolJPanel_12__m_mousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (ToolJPanel_12__u_dottedRectButtonMousePressed_1__hU this (deref l_evt))
+    (ToolJPanel_12__u_dottedRectButtonMousePressed_1__hU__xMouseEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -919,13 +919,13 @@ fn ToolJPanel_13__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ToolJPanel_13__m_mousePressed_1__pO i64 i64 -> i64
-fn ToolJPanel_13__m_mousePressed_1__pO (this p_evt)
+# jsig ToolJPanel_13__m_mousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn ToolJPanel_13__m_mousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (ToolJPanel_13__u_dottedArcJButtonMousePressed_1__hU this (deref l_evt))
+    (ToolJPanel_13__u_dottedArcJButtonMousePressed_1__hU__xMouseEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -954,13 +954,13 @@ fn ToolJPanel_14__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ToolJPanel_14__m_mousePressed_1__pO i64 i64 -> i64
-fn ToolJPanel_14__m_mousePressed_1__pO (this p_evt)
+# jsig ToolJPanel_14__m_mousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn ToolJPanel_14__m_mousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (ToolJPanel_14__u_dottedFillRectJButtonMousePressed_1__hU this (deref l_evt))
+    (ToolJPanel_14__u_dottedFillRectJButtonMousePressed_1__hU__xMouseEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -989,13 +989,13 @@ fn ToolJPanel_15__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ToolJPanel_15__m_mousePressed_1__pO i64 i64 -> i64
-fn ToolJPanel_15__m_mousePressed_1__pO (this p_evt)
+# jsig ToolJPanel_15__m_mousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn ToolJPanel_15__m_mousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (ToolJPanel_15__u_dottedFillArcJButtonMousePressed_1__hU this (deref l_evt))
+    (ToolJPanel_15__u_dottedFillArcJButtonMousePressed_1__hU__xMouseEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -1024,13 +1024,13 @@ fn ToolJPanel_16__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ToolJPanel_16__m_mousePressed_1__pO i64 i64 -> i64
-fn ToolJPanel_16__m_mousePressed_1__pO (this p_evt)
+# jsig ToolJPanel_16__m_mousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn ToolJPanel_16__m_mousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (ToolJPanel_16__u_dottedFillRountRectJButtonMousePressed_1__hU this (deref l_evt))
+    (ToolJPanel_16__u_dottedFillRountRectJButtonMousePressed_1__hU__xMouseEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

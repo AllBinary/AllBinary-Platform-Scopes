@@ -65,8 +65,8 @@ fn ShippingAddressView__m_getRequest_0 (this)
     returning i64
     let this = (jI this)
     return (ShippingAddressView__uget_request this)
-# jsig ShippingAddressView__m_toXmlNode_1__pO i64 i64 -> i64
-fn ShippingAddressView__m_toXmlNode_1__pO (this p_document)
+# jsig ShippingAddressView__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn ShippingAddressView__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -75,7 +75,7 @@ fn ShippingAddressView__m_toXmlNode_1__pO (this p_document)
         local l_formNode : i64 = (jm_createElement_1__hS (deref l_document) (StreetAddressData__sget_FORM))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hU (deref l_formNode) (jm_toXmlNode_1__hO (ShippingAddressView__uget_streetAddress this) (deref l_document)))
+        (jm_appendChild_1__hU (deref l_formNode) (jm_toXmlNode_1__hO__xDocument (ShippingAddressView__uget_streetAddress this) (deref l_document)))
         if ((deref jexc) != 0:i64)
             break;
         return (deref l_formNode)
@@ -98,10 +98,10 @@ fn ShippingAddressView__m_toXmlNode_1__pO (this p_document)
 fn ShippingAddressView__m_addDomNodeInterfaces_0 (this)
     returning i64
     let this = (jI this)
-    (jm_addDomNodeInterface_1__hO this this)
+    (jm_addDomNodeInterface_1__hO__xDomNodeInterface this this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addDomNodeInterface_1__hO this (StatesView__new_0))
+    (jm_addDomNodeInterface_1__hO__xDomNodeInterface this (StatesView__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

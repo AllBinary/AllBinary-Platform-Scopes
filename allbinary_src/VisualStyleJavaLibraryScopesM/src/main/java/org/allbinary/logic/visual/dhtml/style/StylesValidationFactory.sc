@@ -70,8 +70,8 @@ fn StylesValidationFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig StylesValidationFactory__m_getInstance_1__pO i64 i64 -> i64
-fn StylesValidationFactory__m_getInstance_1__pO (this p_document)
+# jsig StylesValidationFactory__m_getInstance_1__pO__xDocument i64 i64 -> i64
+fn StylesValidationFactory__m_getInstance_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -83,7 +83,7 @@ fn StylesValidationFactory__m_getInstance_1__pO (this p_document)
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_VIEW (LogConfigTypeFactory__s_getInstance_0))))
-        (jm_putF_3__hSOS (StylesValidationFactory__uget_logUtil this) (jr_concat (jr_str "Style Present: ") (XmlDocumentHelper__s_toString_1__hO (deref l_document))) this (jgetf_GET_INSTANCE (deref l_commonStrings)))
+        (jm_putF_3__hSOS (StylesValidationFactory__uget_logUtil this) (jr_concat (jr_str "Style Present: ") (XmlDocumentHelper__s_toString_1__hO__xDocument (deref l_document))) this (jgetf_GET_INSTANCE (deref l_commonStrings)))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -93,12 +93,12 @@ fn StylesValidationFactory__m_getInstance_1__pO (this p_document)
             return 0:i64
         _;
     local l_index : i64 = 0:i64
-    local jfirst_N70095 : bool = true
+    local jfirst_N71223 : bool = true
     loop ()
-        if (not (deref jfirst_N70095))
+        if (not (deref jfirst_N71223))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N70095 = false
+        jfirst_N71223 = false
         if (not (jt (jb ((deref l_index) < (jm_getLength_0 (deref l_nodeList))))))
             break;
         local l_stylesNode : i64 = (jm_item_1__hI (deref l_nodeList) (deref l_index))
@@ -113,12 +113,12 @@ fn StylesValidationFactory__m_getInstance_1__pO (this p_document)
                 break;
             _;
         local l_styleNodesIndex : i64 = 0:i64
-        local jfirst_N70379 : bool = true
+        local jfirst_N71507 : bool = true
         loop ()
-            if (not (deref jfirst_N70379))
+            if (not (deref jfirst_N71507))
                 l_styleNodesIndex = (ji ((deref l_styleNodesIndex) + 1:i64))
                 _;
-            jfirst_N70379 = false
+            jfirst_N71507 = false
             if (not (jt (jb ((deref l_styleNodesIndex) < (jm_size_0 (deref l_styleNodeList))))))
                 break;
             local l_styleNode : i64 = (jm_get_1__hI (deref l_styleNodeList) (deref l_styleNodesIndex))
@@ -132,7 +132,7 @@ fn StylesValidationFactory__m_getInstance_1__pO (this p_document)
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
-            return (CssElementsValidationFactory__s_getInstance_1__hO (deref l_cssElementStyleNodeList))
+            return (CssElementsValidationFactory__s_getInstance_1__hO__xBasicArrayList (deref l_cssElementStyleNodeList))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
@@ -144,8 +144,8 @@ fn StylesValidationFactory__m_getInstance_1__pO (this p_document)
             return 0:i64
         _;
     return (BasicArrayListD__new_0)
-# jsig StylesValidationFactory__s_getInstance_1__pO i64 -> i64
-fn StylesValidationFactory__s_getInstance_1__pO (p_hashMap)
+# jsig StylesValidationFactory__s_getInstance_1__pO__xHashMap i64 -> i64
+fn StylesValidationFactory__s_getInstance_1__pO__xHashMap (p_hashMap)
     returning i64
     let p_hashMap = (jI p_hashMap)
     (StylesValidationFactory__clinit)
@@ -153,5 +153,5 @@ fn StylesValidationFactory__s_getInstance_1__pO (p_hashMap)
     local l_stylesDocument : i64 = (jm_get_1__hS (deref l_hashMap) (NameSpaceRequestParamData__sget_DOCUMENT))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (jm_getInstance_1__hO (StylesValidationFactory__s_getInstance_0) (deref l_stylesDocument))
+    return (jm_getInstance_1__hO__xDocument (StylesValidationFactory__s_getInstance_0) (deref l_stylesDocument))
 

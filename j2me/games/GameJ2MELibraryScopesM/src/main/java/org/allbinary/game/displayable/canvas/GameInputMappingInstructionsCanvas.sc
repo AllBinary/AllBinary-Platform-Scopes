@@ -114,8 +114,8 @@ fn GameInputMappingInstructionsCanvas__new_2 (p_commandListener p_allBinaryGameL
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig GameInputMappingInstructionsCanvas__m_initCommands_1__pO i64 i64 -> i64
-fn GameInputMappingInstructionsCanvas__m_initCommands_1__pO (this p_cmdListener)
+# jsig GameInputMappingInstructionsCanvas__m_initCommands_1__pO__xCommandListener i64 i64 -> i64
+fn GameInputMappingInstructionsCanvas__m_initCommands_1__pO__xCommandListener (this p_cmdListener)
     returning i64
     let this = (jI this)
     let p_cmdListener = (jI p_cmdListener)
@@ -126,20 +126,20 @@ fn GameInputMappingInstructionsCanvas__m_initCommands_1__pO (this p_cmdListener)
     (jm_addCommand_1__hO this (GameInputMappingInstructionsCanvas__sget_CLOSE))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setCommandListener_1__hO this (deref l_cmdListener))
+    (jm_setCommandListener_1__hO__xCommandListener this (deref l_cmdListener))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GameInputMappingInstructionsCanvas__m_paint_1__pO i64 i64 -> i64
-fn GameInputMappingInstructionsCanvas__m_paint_1__pO (this p_graphics)
+# jsig GameInputMappingInstructionsCanvas__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn GameInputMappingInstructionsCanvas__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_process_1__hO (GameInputMappingInstructionsCanvas__uget_myFontProcessor this) (deref l_graphics))
+    (jm_process_1__hO__xGraphics (GameInputMappingInstructionsCanvas__uget_myFontProcessor this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paint_1__hO (GameInputMappingInstructionsCanvas__uget_colorFillPaintable this) (deref l_graphics))
+    (jm_paint_1__hO__xGraphics (GameInputMappingInstructionsCanvas__uget_colorFillPaintable this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_halfWidth : i64 = (jm_getLastHalfWidth_0 (GameInputMappingInstructionsCanvas__uget_displayInfo this))
@@ -157,7 +157,7 @@ fn GameInputMappingInstructionsCanvas__m_paint_1__pO (this p_graphics)
     (jm_drawCenterStrings_6__hOAIUIU (GameInputMappingInstructionsCanvas__uget_drawStringUtil this) (deref l_graphics) (GameInputMappingInstructionsCanvas__uget_instructions this) (jm_getLastWidth_0 (GameInputMappingInstructionsCanvas__uget_displayInfo this)) (GameInputMappingInstructionsCanvas__uget_fontHeight this) (deref l_halfWidth) (ji (3:i64 * (GameInputMappingInstructionsCanvas__uget_fontHeight this))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (GameCommandCanvas__m_paint_1__hO this (deref l_graphics))
+    (GameCommandCanvas__m_paint_1__hO__xGraphics this (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

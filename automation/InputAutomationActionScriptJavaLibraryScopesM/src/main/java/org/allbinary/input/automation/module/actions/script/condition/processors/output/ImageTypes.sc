@@ -65,19 +65,19 @@ fn ImageTypes__init_1 (this p_node)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N68504 : bool = true
+    local jfirst_N69802 : bool = true
     loop ()
-        if (not (deref jfirst_N68504))
+        if (not (deref jfirst_N69802))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N68504 = false
+        jfirst_N69802 = false
         if (not (jt (jb ((deref l_index) < (jm_getLength_0 (deref l_nodeList))))))
             break;
         local l_childNode : i64 = (jm_item_1__hI (deref l_nodeList) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((jm_compareTo_1__hS (jm_getNodeName_0 (deref l_childNode)) (ImageActionScriptOutputData__sget_TYPE)) == 0:i64)))
-            local l_nextImageTypeString : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_childNode))
+            local l_nextImageTypeString : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_childNode))
             if ((deref jexc) != 0:i64)
                 break;
             (jm_add_1__hU (jm_getVector_0 this) (InputImageType__s_getInstance_1__hS (deref l_nextImageTypeString)))
@@ -113,18 +113,18 @@ fn ImageTypes__s_valueOf_1__pA (p_anyType)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N68932 : bool = true
+    local jfirst_N70230 : bool = true
     loop ()
-        if (not (deref jfirst_N68932))
+        if (not (deref jfirst_N70230))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N68932 = false
+        jfirst_N70230 = false
         if (not (jt (jb ((deref l_index) < (jr_alen (deref l_anyType))))))
             break;
-        local l_imageType : i64 = (InputImageType__s_getInstance_1__hO (jr_aget (deref l_anyType) (deref l_index)))
+        local l_imageType : i64 = (InputImageType__s_getInstance_1__hO__xString (jr_aget (deref l_anyType) (deref l_index)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (jm_getVector_0 (deref l_imageTypes)) (deref l_imageType))
+        (jm_add_1__hO__xInputImageType (jm_getVector_0 (deref l_imageTypes)) (deref l_imageType))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
@@ -136,8 +136,8 @@ fn ImageTypes__m_getVector_0 (this)
     returning i64
     let this = (jI this)
     return (ImageTypes__uget_vector this)
-# jsig ImageTypes__m_toXmlNode_1__pO i64 i64 -> i64
-fn ImageTypes__m_toXmlNode_1__pO (this p_document)
+# jsig ImageTypes__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn ImageTypes__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -149,18 +149,18 @@ fn ImageTypes__m_toXmlNode_1__pO (this p_document)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N69369 : bool = true
+    local jfirst_N70667 : bool = true
     loop ()
-        if (not (deref jfirst_N69369))
+        if (not (deref jfirst_N70667))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N69369 = false
+        jfirst_N70667 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_imageType : i64 = (jm_get_1__hI (ImageTypes__uget_vector this) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hU (deref l_newNode) (ModDomHelper__s_createTextNode_3__hOSS (deref l_document) (ImageActionScriptOutputData__sget_TYPE) (jm_getName_0 (deref l_imageType))))
+        (jm_appendChild_1__hU (deref l_newNode) (ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String (deref l_document) (ImageActionScriptOutputData__sget_TYPE) (jm_getName_0 (deref l_imageType))))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
@@ -181,12 +181,12 @@ fn ImageTypes__m_toString_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N69789 : bool = true
+    local jfirst_N71087 : bool = true
     loop ()
-        if (not (deref jfirst_N69789))
+        if (not (deref jfirst_N71087))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N69789 = false
+        jfirst_N71087 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_imageType : i64 = (jm_get_1__hI (ImageTypes__uget_vector this) (deref l_index))

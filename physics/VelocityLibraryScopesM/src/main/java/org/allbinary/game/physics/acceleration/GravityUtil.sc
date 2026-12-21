@@ -72,8 +72,8 @@ fn GravityUtil__s_getInstance_0 ()
     returning i64
     (GravityUtil__clinit)
     return (GravityUtil__sget_instance)
-# jsig GravityUtil__m_process_2__pOI i64 i64 i64 -> i64
-fn GravityUtil__m_process_2__pOI (this p_velocityProperties p_customGravity)
+# jsig GravityUtil__m_process_2__pOI__xBasicVelocityProperties_int i64 i64 i64 -> i64
+fn GravityUtil__m_process_2__pOI__xBasicVelocityProperties_int (this p_velocityProperties p_customGravity)
     returning i64
     let this = (jI this)
     let p_velocityProperties = (jI p_velocityProperties)

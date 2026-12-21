@@ -116,8 +116,8 @@ fn BasicTopViewGeographicMapCellType__new_3 (p_name p_types p_cost)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BasicTopViewGeographicMapCellType__m_isType_1__pO i64 i64 -> i64
-fn BasicTopViewGeographicMapCellType__m_isType_1__pO (this p_type)
+# jsig BasicTopViewGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType i64 i64 -> i64
+fn BasicTopViewGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType (this p_type)
     returning i64
     let this = (jI this)
     let p_type = (jI p_type)

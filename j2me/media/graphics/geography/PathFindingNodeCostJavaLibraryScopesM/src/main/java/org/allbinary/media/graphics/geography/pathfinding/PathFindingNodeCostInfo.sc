@@ -105,8 +105,8 @@ fn PathFindingNodeCostInfo__m_addCostFromStart_1__pL (this p_cost)
     local l_cost : i64 = p_cost
     (PathFindingNodeCostInfo__uset_costFromStartP this (jladd (PathFindingNodeCostInfo__uget_costFromStartP this) (deref l_cost)))
     return 0:i64
-# jsig PathFindingNodeCostInfo__m_compareTo_1__pO i64 i64 -> i64
-fn PathFindingNodeCostInfo__m_compareTo_1__pO (this p_pathFindingNodeCostInfo)
+# jsig PathFindingNodeCostInfo__m_compareTo_1__pO__xPathFindingNodeCostInfo i64 i64 -> i64
+fn PathFindingNodeCostInfo__m_compareTo_1__pO__xPathFindingNodeCostInfo (this p_pathFindingNodeCostInfo)
     returning i64
     let this = (jI this)
     let p_pathFindingNodeCostInfo = (jI p_pathFindingNodeCostInfo)

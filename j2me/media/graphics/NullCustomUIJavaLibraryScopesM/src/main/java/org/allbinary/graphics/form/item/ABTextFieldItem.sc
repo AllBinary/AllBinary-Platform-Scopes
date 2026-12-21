@@ -101,15 +101,15 @@ fn ABTextFieldItem__m_getFontHeight_0 (this)
     returning i64
     let this = (jI this)
     return (jm_getHeight_0 (ABTextFieldItem__uget_font this))
-# jsig ABTextFieldItem__m_setBackgroundBasicColorP_1__pO i64 i64 -> i64
-fn ABTextFieldItem__m_setBackgroundBasicColorP_1__pO (this p_basicColor)
+# jsig ABTextFieldItem__m_setBackgroundBasicColorP_1__pO__xBasicColor i64 i64 -> i64
+fn ABTextFieldItem__m_setBackgroundBasicColorP_1__pO__xBasicColor (this p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)
     local l_basicColor : i64 = p_basicColor
     return 0:i64
-# jsig ABTextFieldItem__m_setForegroundBasicColorP_1__pO i64 i64 -> i64
-fn ABTextFieldItem__m_setForegroundBasicColorP_1__pO (this p_basicColor)
+# jsig ABTextFieldItem__m_setForegroundBasicColorP_1__pO__xBasicColor i64 i64 -> i64
+fn ABTextFieldItem__m_setForegroundBasicColorP_1__pO__xBasicColor (this p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)

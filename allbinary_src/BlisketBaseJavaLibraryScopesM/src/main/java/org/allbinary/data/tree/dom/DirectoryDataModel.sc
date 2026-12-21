@@ -43,7 +43,7 @@ fn DirectoryDataModel__init_1 (this p_file)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (DirectoryDataModel__initFields this)
-    (DirectoryDataModel__uset_fileBasicArrayList this (jm_search_1__hO (Directory__s_getInstance_0) (deref l_file)))
+    (DirectoryDataModel__uset_fileBasicArrayList this (jm_search_1__hO__xAbFile (Directory__s_getInstance_0) (deref l_file)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (DirectoryDataModel__uset_transformDocumentInterface this (TransformDocumentFactory__s_getInstance_0))
@@ -70,8 +70,8 @@ fn DirectoryDataModel__m_getTransformInfoInterface_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig DirectoryDataModel__m_setTransformDocumentInterface_1__pO i64 i64 -> i64
-fn DirectoryDataModel__m_setTransformDocumentInterface_1__pO (this p_transformDocumentInterface)
+# jsig DirectoryDataModel__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface i64 i64 -> i64
+fn DirectoryDataModel__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface (this p_transformDocumentInterface)
     returning i64
     let this = (jI this)
     let p_transformDocumentInterface = (jI p_transformDocumentInterface)
@@ -83,8 +83,8 @@ fn DirectoryDataModel__m_getTransformDocumentInterface_0 (this)
     returning i64
     let this = (jI this)
     return (DirectoryDataModel__uget_transformDocumentInterface this)
-# jsig DirectoryDataModel__m_toXmlNode_1__pO i64 i64 -> i64
-fn DirectoryDataModel__m_toXmlNode_1__pO (this p_document)
+# jsig DirectoryDataModel__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn DirectoryDataModel__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -98,21 +98,21 @@ fn DirectoryDataModel__m_toXmlNode_1__pO (this p_document)
     local l_nextFile : i64 = 0:i64
     local l_fileNode : i64 = 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N69687 : bool = true
+    local jfirst_N70985 : bool = true
     loop ()
-        if (not (deref jfirst_N69687))
+        if (not (deref jfirst_N70985))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N69687 = false
+        jfirst_N70985 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_nextFile = (jm_get_1__hI (DirectoryDataModel__uget_fileBasicArrayList this) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        l_fileNode = (jm_toXmlNode_1__hO (FileDomDataModel__new_1 (deref l_nextFile)) (deref l_document))
+        l_fileNode = (jm_toXmlNode_1__hO__xDocument (FileDomDataModel__new_1 (deref l_nextFile)) (deref l_document))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hO (deref l_dirNode) (deref l_fileNode))
+        (jm_appendChild_1__hO__xNode (deref l_dirNode) (deref l_fileNode))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
@@ -131,7 +131,7 @@ fn DirectoryDataModel__m_view_0 (this)
     local l_node : i64 = (jm_toXmlNode_1__hU this (jm_getDoc_0 (jm_getTransformDocumentInterface_0 this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (jm_getBaseNode_0 (jm_getTransformDocumentInterface_0 this)) (deref l_node))
+    (jm_appendChild_1__hO__xNode (jm_getBaseNode_0 (jm_getTransformDocumentInterface_0 this)) (deref l_node))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (XmlDocumentHelper__s_toString_1__hU (jm_getDoc_0 (jm_getTransformDocumentInterface_0 this)))

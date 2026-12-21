@@ -83,13 +83,13 @@ fn LayerCollisionUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig LayerCollisionUtil__m_isCollision_2__pOO i64 i64 i64 -> i64
-fn LayerCollisionUtil__m_isCollision_2__pOO (this p_myLayer p_myLayer2)
+# jsig LayerCollisionUtil__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer i64 i64 i64 -> i64
+fn LayerCollisionUtil__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer (this p_myLayer p_myLayer2)
     returning i64
     let this = (jI this)
     let p_myLayer = (jI p_myLayer)
     let p_myLayer2 = (jI p_myLayer2)
     local l_myLayer : i64 = p_myLayer
     local l_myLayer2 : i64 = p_myLayer2
-    return (jm_isCollision_2__hOO (LayerCollisionUtil__uget_collisionProcessor this) (deref l_myLayer) (deref l_myLayer2))
+    return (jm_isCollision_2__hOO__xAllBinaryLayer_AllBinaryLayer (LayerCollisionUtil__uget_collisionProcessor this) (deref l_myLayer) (deref l_myLayer2))
 

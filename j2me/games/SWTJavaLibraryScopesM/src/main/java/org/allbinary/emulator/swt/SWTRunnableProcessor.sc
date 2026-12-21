@@ -66,8 +66,8 @@ fn SWTRunnableProcessor__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig SWTRunnableProcessor__m_process_1__pO i64 i64 -> i64
-fn SWTRunnableProcessor__m_process_1__pO (this p_display)
+# jsig SWTRunnableProcessor__m_process_1__pO__xEclipseDisplay i64 i64 -> i64
+fn SWTRunnableProcessor__m_process_1__pO__xEclipseDisplay (this p_display)
     returning i64
     let this = (jI this)
     let p_display = (jI p_display)

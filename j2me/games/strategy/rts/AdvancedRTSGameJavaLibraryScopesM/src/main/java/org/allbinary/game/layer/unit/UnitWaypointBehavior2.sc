@@ -169,8 +169,8 @@ fn UnitWaypointBehavior2__m_isRunning_0 (this)
         return 1:i64
     else
         return 0:i64
-# jsig UnitWaypointBehavior2__m_processTick_1__pO i64 i64 -> i64
-fn UnitWaypointBehavior2__m_processTick_1__pO (this p_allBinaryLayerManager)
+# jsig UnitWaypointBehavior2__m_processTick_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn UnitWaypointBehavior2__m_processTick_1__pO__xAllBinaryLayerManager (this p_allBinaryLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)
@@ -187,7 +187,7 @@ fn UnitWaypointBehavior2__m_processTick_1__pO (this p_allBinaryLayerManager)
                 _;
             else
                 if (jt (UnitWaypointBehavior2__uget_waitingOnWaypointPath this))
-                    (jm_setWaypointPath_1__hO this (jm_getTargetLayer_0 (UnitWaypointBehavior2__uget_waypointPathRunnable this)))
+                    (jm_setWaypointPath_1__hO__xAdvancedRTSGameLayer this (jm_getTargetLayer_0 (UnitWaypointBehavior2__uget_waypointPathRunnable this)))
                     if ((deref jexc) != 0:i64)
                         return 0:i64
                     _;
@@ -226,8 +226,8 @@ fn UnitWaypointBehavior2__m_processTick_1__pO (this p_allBinaryLayerManager)
     else
         return 0:i64
     return 0:i64
-# jsig UnitWaypointBehavior2__m_onEnemyMovement_1__pO i64 i64 -> i64
-fn UnitWaypointBehavior2__m_onEnemyMovement_1__pO (this p_layerInterface)
+# jsig UnitWaypointBehavior2__m_onEnemyMovement_1__pO__xAdvancedRTSGameLayer i64 i64 -> i64
+fn UnitWaypointBehavior2__m_onEnemyMovement_1__pO__xAdvancedRTSGameLayer (this p_layerInterface)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)
@@ -241,13 +241,13 @@ fn UnitWaypointBehavior2__m_onEnemyMovement_1__pO (this p_layerInterface)
             return 0:i64
         _;
     else
-        (jm_processPossibleTarget_2__hOI this (deref l_layerInterface) (deref l_anotherTargetDistance))
+        (jm_processPossibleTarget_2__hOI__xAdvancedRTSGameLayer_int this (deref l_layerInterface) (deref l_anotherTargetDistance))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     return 0:i64
-# jsig UnitWaypointBehavior2__m_processPossibleTarget_2__pOI i64 i64 i64 -> i64
-fn UnitWaypointBehavior2__m_processPossibleTarget_2__pOI (this p_layerInterface p_anotherTargetDistance)
+# jsig UnitWaypointBehavior2__m_processPossibleTarget_2__pOI__xAdvancedRTSGameLayer_int i64 i64 i64 -> i64
+fn UnitWaypointBehavior2__m_processPossibleTarget_2__pOI__xAdvancedRTSGameLayer_int (this p_layerInterface p_anotherTargetDistance)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)
@@ -263,20 +263,20 @@ fn UnitWaypointBehavior2__m_processPossibleTarget_2__pOI (this p_layerInterface 
     (jm_processPossibleTarget_6__hUOOIZZ (jgetf_waypoint2LogHelperP (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer this)) (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer this) this (deref l_layerInterface) (deref l_anotherTargetDistance) (deref l_isShorterThanCurrentTargetDistance) (deref l_isCurrentTargetDestroyed))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    if (jt (jb ((jt (jb ((jt (jm_isWaypointListEmptyOrOnlyTargets_0 this)) and (jt (jm_isInSensorRange_2__hOI this (deref l_layerInterface) (deref l_anotherTargetDistance)))))) and (jt (jb ((jt (deref l_isShorterThanCurrentTargetDistance)) or (jt (deref l_isCurrentTargetDestroyed))))))))
+    if (jt (jb ((jt (jb ((jt (jm_isWaypointListEmptyOrOnlyTargets_0 this)) and (jt (jm_isInSensorRange_2__hOI__xAdvancedRTSGameLayer_int this (deref l_layerInterface) (deref l_anotherTargetDistance)))))) and (jt (jb ((jt (deref l_isShorterThanCurrentTargetDistance)) or (jt (deref l_isCurrentTargetDestroyed))))))))
         (jm_processSetTarget_4__hUOOI (jgetf_waypoint2LogHelperP (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer this)) (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer this) this (deref l_layerInterface) (deref l_anotherTargetDistance))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_setTarget_2__hOI this (deref l_layerInterface) (deref l_anotherTargetDistance))
+        (jm_setTarget_2__hOI__xAdvancedRTSGameLayer_int this (deref l_layerInterface) (deref l_anotherTargetDistance))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     else
-        if (jt (jb ((jt (jm_isCloseRange_2__hOI this (deref l_layerInterface) (deref l_anotherTargetDistance))) and (jt (jb ((jt (deref l_isShorterThanCurrentTargetDistance)) or (jt (deref l_isCurrentTargetDestroyed))))))))
+        if (jt (jb ((jt (jm_isCloseRange_2__hOI__xAdvancedRTSGameLayer_int this (deref l_layerInterface) (deref l_anotherTargetDistance))) and (jt (jb ((jt (deref l_isShorterThanCurrentTargetDistance)) or (jt (deref l_isCurrentTargetDestroyed))))))))
             (jm_processPossibleTargetCloser_4__hUOOI (jgetf_waypoint2LogHelperP (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer this)) (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer this) this (deref l_layerInterface) (deref l_anotherTargetDistance))
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            (jm_setTarget_2__hOI this (deref l_layerInterface) (deref l_anotherTargetDistance))
+            (jm_setTarget_2__hOI__xAdvancedRTSGameLayer_int this (deref l_layerInterface) (deref l_anotherTargetDistance))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -296,14 +296,14 @@ fn UnitWaypointBehavior2__m_teleportIfNoProgress_0 (this)
             local l_geographicMapCellPosition : i64 = (jm_get_1__hI (jm_getTracked_0 (UnitWaypointBehavior2__uget_currentGeographicMapCellHistoryP this)) (ji ((jm_getSize_0 (UnitWaypointBehavior2__uget_currentGeographicMapCellHistoryP this)) - 1:i64)))
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            (jm_teleportTo_1__hO (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer this) (deref l_geographicMapCellPosition))
+            (jm_teleportTo_1__hO__xGeographicMapCellPosition (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer this) (deref l_geographicMapCellPosition))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
         _;
     return 0:i64
-# jsig UnitWaypointBehavior2__m_setTarget_2__pOI i64 i64 i64 -> i64
-fn UnitWaypointBehavior2__m_setTarget_2__pOI (this p_layerInterface p_anotherTargetDistance)
+# jsig UnitWaypointBehavior2__m_setTarget_2__pOI__xAdvancedRTSGameLayer_int i64 i64 i64 -> i64
+fn UnitWaypointBehavior2__m_setTarget_2__pOI__xAdvancedRTSGameLayer_int (this p_layerInterface p_anotherTargetDistance)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)
@@ -322,7 +322,7 @@ fn UnitWaypointBehavior2__m_setTarget_2__pOI (this p_layerInterface p_anotherTar
     (jm_setCurrentTargetDistance_1__hI this (deref l_anotherTargetDistance))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setCurrentTargetLayerInterface_1__hO this (deref l_layerInterface))
+    (jm_setCurrentTargetLayerInterface_1__hO__xAdvancedRTSGameLayer this (deref l_layerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setTrackingWaypoint_1__hZ this 0:i64)
@@ -331,7 +331,7 @@ fn UnitWaypointBehavior2__m_setTarget_2__pOI (this p_layerInterface p_anotherTar
     (jm_clear_0 (UnitWaypointBehavior2__uget_targetList this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    if (jt (jb ((jt (jnot (jm_isCloseRange_2__hOI this (deref l_layerInterface) (deref l_anotherTargetDistance)))) and (jt (jm_canInsertWaypoint_2__hIU this 0:i64 (UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP this))))))
+    if (jt (jb ((jt (jnot (jm_isCloseRange_2__hOI__xAdvancedRTSGameLayer_int this (deref l_layerInterface) (deref l_anotherTargetDistance)))) and (jt (jm_canInsertWaypoint_2__hIU this 0:i64 (UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP this))))))
         local l_geographicMapCellPosition : i64 = (jm_getCurrentGeographicMapCellPosition_0 (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer this))
         if ((deref jexc) != 0:i64)
             return 0:i64
@@ -339,10 +339,10 @@ fn UnitWaypointBehavior2__m_setTarget_2__pOI (this p_layerInterface p_anotherTar
         local l_waypoint : i64 = (jm_getWaypoint_0 (jm_getWaypointBehavior_0 (deref l_pathFindingLayerInterface)))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        local l_list : i64 = (jm_getPathsListFromCacheOnly_1__hO (deref l_waypoint) (deref l_geographicMapCellPosition))
+        local l_list : i64 = (jm_getPathsListFromCacheOnly_1__hO__xGeographicMapCellPosition (deref l_waypoint) (deref l_geographicMapCellPosition))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_setWaypointPathsList_1__hO this (deref l_list))
+        (jm_setWaypointPathsList_1__hO__xBasicArrayList this (deref l_list))
         if ((deref jexc) != 0:i64)
             return 0:i64
         if (jt (jb ((UnitWaypointBehavior2__uget_waypointPathsListP this) == 0:i64)))
@@ -386,8 +386,8 @@ fn UnitWaypointBehavior2__m_setTargetPath_0 (this)
             _;
         _;
     return 0:i64
-# jsig UnitWaypointBehavior2__m_setGeographicMapCellHistoryPath_1__pO i64 i64 -> i64
-fn UnitWaypointBehavior2__m_setGeographicMapCellHistoryPath_1__pO (this p_geographicMapCellPositionBasicArrayList)
+# jsig UnitWaypointBehavior2__m_setGeographicMapCellHistoryPath_1__pO__xBasicArrayList i64 i64 -> i64
+fn UnitWaypointBehavior2__m_setGeographicMapCellHistoryPath_1__pO__xBasicArrayList (this p_geographicMapCellPositionBasicArrayList)
     returning i64
     let this = (jI this)
     let p_geographicMapCellPositionBasicArrayList = (jI p_geographicMapCellPositionBasicArrayList)
@@ -396,7 +396,7 @@ fn UnitWaypointBehavior2__m_setGeographicMapCellHistoryPath_1__pO (this p_geogra
     if ((deref jexc) != 0:i64)
         return 0:i64
     (UnitWaypointBehavior2__uset_nextUnvisitedPathGeographicMapCellPosition this (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION))
-    (UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__hO this (deref l_geographicMapCellPositionBasicArrayList))
+    (UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__hO__xBasicArrayList this (deref l_geographicMapCellPositionBasicArrayList))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -418,7 +418,7 @@ fn UnitWaypointBehavior2__m_processWaypoint_0 (this)
             (jm_update_2__hSU (jm_getCaptionAnimationHelper_0 (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer this)) (jgetf_WAYPOINT_DESTROYED_SHORT (UnitWaypointBehavior2__uget_unitWaypointStrings this)) (jgetf_YELLOW (UnitWaypointBehavior2__uget_basicColorFactory this)))
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            (jm_removeWaypoint_2__hOS this (deref l_targetLayer) (jgetf_WAYPOINT_DESTROYED (UnitWaypointBehavior2__uget_unitWaypointStrings this)))
+            (jm_removeWaypoint_2__hOS__xAdvancedRTSGameLayer_String this (deref l_targetLayer) (jgetf_WAYPOINT_DESTROYED (UnitWaypointBehavior2__uget_unitWaypointStrings this)))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -430,7 +430,7 @@ fn UnitWaypointBehavior2__m_processWaypoint_0 (this)
                 (jm_processWaypointTracked_2__hUO (jgetf_waypoint2LogHelperP (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer this)) (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer this) this)
                 if ((deref jexc) != 0:i64)
                     return 0:i64
-                if (jt (jm_visitIfAtMidPoint_1__hO this (deref l_geographicMapCellPosition)))
+                if (jt (jm_visitIfAtMidPoint_1__hO__xGeographicMapCellPosition this (deref l_geographicMapCellPosition)))
                     (jm_processWaypointTrackedVisit_2__hUO (jgetf_waypoint2LogHelperP (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer this)) (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer this) (deref l_geographicMapCellPosition))
                     if ((deref jexc) != 0:i64)
                         return 0:i64
@@ -443,17 +443,17 @@ fn UnitWaypointBehavior2__m_processWaypoint_0 (this)
                     (jm_update_2__hSU (jm_getCaptionAnimationHelper_0 (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer this)) (jgetf_ALL_VISITED_SHORT (UnitWaypointBehavior2__uget_unitWaypointStrings this)) (jgetf_GREEN (UnitWaypointBehavior2__uget_basicColorFactory this)))
                     if ((deref jexc) != 0:i64)
                         return 0:i64
-                    (jm_removeWaypoint_2__hOS this (UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP this) (jgetf_ALL_VISITED (UnitWaypointBehavior2__uget_unitWaypointStrings this)))
+                    (jm_removeWaypoint_2__hOS__xAdvancedRTSGameLayer_String this (UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP this) (jgetf_ALL_VISITED (UnitWaypointBehavior2__uget_unitWaypointStrings this)))
                     if ((deref jexc) != 0:i64)
                         return 0:i64
                     _;
                 _;
             else
                 if (jt (jb ((jt (jb ((UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP this) == 0:i64))) or (jt (UnitWaypointBehavior2__uget_waypointOverridesAttacking this)))))
-                    local l_list : i64 = (jm_getPathsListFromCacheOnly_1__hO (jm_getWaypoint_0 (jm_getWaypointBehavior_0 (deref l_targetLayer))) (deref l_geographicMapCellPosition))
+                    local l_list : i64 = (jm_getPathsListFromCacheOnly_1__hO__xGeographicMapCellPosition (jm_getWaypoint_0 (jm_getWaypointBehavior_0 (deref l_targetLayer))) (deref l_geographicMapCellPosition))
                     if ((deref jexc) != 0:i64)
                         return 0:i64
-                    (jm_setWaypointPathsList_1__hO this (deref l_list))
+                    (jm_setWaypointPathsList_1__hO__xBasicArrayList this (deref l_list))
                     if ((deref jexc) != 0:i64)
                         return 0:i64
                     if (jt (jb ((UnitWaypointBehavior2__uget_waypointPathsListP this) == 0:i64)))
@@ -461,11 +461,11 @@ fn UnitWaypointBehavior2__m_processWaypoint_0 (this)
                         (jm_update_2__hSU (jm_getCaptionAnimationHelper_0 (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer this)) (jgetf_THINKING (UnitWaypointBehavior2__uget_unitWaypointStrings this)) (jgetf_GREEN (UnitWaypointBehavior2__uget_basicColorFactory this)))
                         if ((deref jexc) != 0:i64)
                             return 0:i64
-                        (jm_runWaypointPathTask_1__hO this (deref l_targetLayer))
+                        (jm_runWaypointPathTask_1__hO__xAdvancedRTSGameLayer this (deref l_targetLayer))
                         if ((deref jexc) != 0:i64)
                             return 0:i64
                         return 0:i64
-                    (jm_setWaypointPath_1__hO this (deref l_targetLayer))
+                    (jm_setWaypointPath_1__hO__xAdvancedRTSGameLayer this (deref l_targetLayer))
                     if ((deref jexc) != 0:i64)
                         return 0:i64
                     _;
@@ -504,8 +504,8 @@ fn UnitWaypointBehavior2__m_wander_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO i64 i64 -> i64
-fn UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO (this p_geographicMapCellPosition)
+# jsig UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO__xGeographicMapCellPosition (this p_geographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_geographicMapCellPosition = (jI p_geographicMapCellPosition)
@@ -548,7 +548,7 @@ fn UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO (this p_geographicMapCellPos
                 _;
             _;
         if (jt (deref l_beyondMidPoint))
-            return (jm_visit_1__hO (UnitWaypointBehavior2__uget_currentGeographicMapCellHistoryP this) (deref l_geographicMapCellPosition))
+            return (jm_visit_1__hO__xGeographicMapCellPosition (UnitWaypointBehavior2__uget_currentGeographicMapCellHistoryP this) (deref l_geographicMapCellPosition))
         _;
     return 0:i64
 # jsig UnitWaypointBehavior2__m_processTargetList_0 i64 -> i64
@@ -559,24 +559,24 @@ fn UnitWaypointBehavior2__m_processTargetList_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (ji ((jm_size_0 (jm_getPossibleTargetList_0 this)) - 1:i64))
-    local jfirst_N88514 : bool = true
+    local jfirst_N88535 : bool = true
     loop ()
-        if (not (deref jfirst_N88514))
+        if (not (deref jfirst_N88535))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N88514 = false
+        jfirst_N88535 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         local l_layerInterface : i64 = (jm_get_1__hI (jm_getPossibleTargetList_0 this) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_isDestroyed_0 (deref l_layerInterface)))
-            (jm_remove_1__hO (jm_getPossibleTargetList_0 this) (deref l_layerInterface))
+            (jm_remove_1__hO__xAdvancedRTSGameLayer (jm_getPossibleTargetList_0 this) (deref l_layerInterface))
             if ((deref jexc) != 0:i64)
                 break;
             _;
         else
-            (jm_onEnemyMovement_1__hO this (deref l_layerInterface))
+            (jm_onEnemyMovement_1__hO__xAdvancedRTSGameLayer this (deref l_layerInterface))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -588,7 +588,7 @@ fn UnitWaypointBehavior2__m_processTargetList_0 (this)
         (jm_update_2__hSU (jm_getCaptionAnimationHelper_0 (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer this)) (jgetf_THINKING_ABOUT_TARGET (UnitWaypointBehavior2__uget_unitWaypointStrings this)) (jgetf_GREEN (UnitWaypointBehavior2__uget_basicColorFactory this)))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_runWaypointPathTask_1__hO this (UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP this))
+        (jm_runWaypointPathTask_1__hO__xAdvancedRTSGameLayer this (UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP this))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -686,14 +686,14 @@ fn UnitWaypointBehavior2__m_updateCurrentPathGeographicMapCellPosition_0 (this)
             return 0:i64
         _;
     return 0:i64
-# jsig UnitWaypointBehavior2__m_setWaypointPath_1__pO i64 i64 -> i64
-fn UnitWaypointBehavior2__m_setWaypointPath_1__pO (this p_waypointLayer)
+# jsig UnitWaypointBehavior2__m_setWaypointPath_1__pO__xAdvancedRTSGameLayer i64 i64 -> i64
+fn UnitWaypointBehavior2__m_setWaypointPath_1__pO__xAdvancedRTSGameLayer (this p_waypointLayer)
     returning i64
     let this = (jI this)
     let p_waypointLayer = (jI p_waypointLayer)
     local l_waypointLayer : i64 = p_waypointLayer
     if (jt (jb ((jm_size_0 (UnitWaypointBehavior2__uget_waypointPathsListP this)) != 0:i64)))
-        (jm_setCurrentTargetLayerInterface_1__hO this (deref l_waypointLayer))
+        (jm_setCurrentTargetLayerInterface_1__hO__xAdvancedRTSGameLayer this (deref l_waypointLayer))
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_MAX : i64 = (Integer__sget_MAX_VALUE)
@@ -711,13 +711,13 @@ fn UnitWaypointBehavior2__m_setWaypointPath_1__pO (this p_waypointLayer)
         (jm_update_2__hSU (jm_getCaptionAnimationHelper_0 (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer this)) (jgetf_ALREADY_THERE_SHORT (UnitWaypointBehavior2__uget_unitWaypointStrings this)) (jgetf_YELLOW (UnitWaypointBehavior2__uget_basicColorFactory this)))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_removeWaypoint_2__hOS this (deref l_waypointLayer) (jgetf_ALREADY_THERE (UnitWaypointBehavior2__uget_unitWaypointStrings this)))
+        (jm_removeWaypoint_2__hOS__xAdvancedRTSGameLayer_String this (deref l_waypointLayer) (jgetf_ALREADY_THERE (UnitWaypointBehavior2__uget_unitWaypointStrings this)))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     return 0:i64
-# jsig UnitWaypointBehavior2__m_runWaypointPathTask_1__pO i64 i64 -> i64
-fn UnitWaypointBehavior2__m_runWaypointPathTask_1__pO (this p_waypointLayer)
+# jsig UnitWaypointBehavior2__m_runWaypointPathTask_1__pO__xAdvancedRTSGameLayer i64 i64 -> i64
+fn UnitWaypointBehavior2__m_runWaypointPathTask_1__pO__xAdvancedRTSGameLayer (this p_waypointLayer)
     returning i64
     let this = (jI this)
     let p_waypointLayer = (jI p_waypointLayer)
@@ -736,15 +736,15 @@ fn UnitWaypointBehavior2__m_runWaypointPathTask_1__pO (this p_waypointLayer)
     (jm_setUnitLayer_1__hU (UnitWaypointBehavior2__uget_waypointPathRunnable this) (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setTargetLayer_1__hO (UnitWaypointBehavior2__uget_waypointPathRunnable this) (deref l_waypointLayer))
+    (jm_setTargetLayer_1__hO__xAdvancedRTSGameLayer (UnitWaypointBehavior2__uget_waypointPathRunnable this) (deref l_waypointLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_runTask_1__hO (UnitWaypointBehavior2__uget_pathFindingThreadPool this) (UnitWaypointBehavior2__uget_waypointPathRunnable this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig UnitWaypointBehavior2__m_removeWaypoint_2__pOS i64 i64 i64 -> i64
-fn UnitWaypointBehavior2__m_removeWaypoint_2__pOS (this p_waypointLayer p_reason)
+# jsig UnitWaypointBehavior2__m_removeWaypoint_2__pOS__xRTSLayer_String i64 i64 i64 -> i64
+fn UnitWaypointBehavior2__m_removeWaypoint_2__pOS__xRTSLayer_String (this p_waypointLayer p_reason)
     returning i64
     let this = (jI this)
     let p_waypointLayer = (jI p_waypointLayer)
@@ -754,7 +754,7 @@ fn UnitWaypointBehavior2__m_removeWaypoint_2__pOS (this p_waypointLayer p_reason
     (jm_removeWaypoint_4__hUOOS (jgetf_waypoint2LogHelperP (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer this)) (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer this) this (deref l_waypointLayer) (deref l_reason))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_remove_1__hO (UnitWaypointBehavior2__uget_targetList this) (deref l_waypointLayer))
+    (jm_remove_1__hO__xRTSLayer (UnitWaypointBehavior2__uget_targetList this) (deref l_waypointLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_removeWaypointList_3__hUOU (jgetf_waypoint2LogHelperP (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer this)) (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer this) this (UnitWaypointBehavior2__uget_targetList this))
@@ -798,12 +798,12 @@ fn UnitWaypointBehavior2__m_isWaypointListEmptyOrOnlyTargets_0 (this)
     if (jt (jb ((jm_size_0 (deref l_list)) == 0:i64)))
         return 1:i64
     local l_index : i64 = (ji ((jm_size_0 (deref l_list)) - 1:i64))
-    local jfirst_N91934 : bool = true
+    local jfirst_N91955 : bool = true
     loop ()
-        if (not (deref jfirst_N91934))
+        if (not (deref jfirst_N91955))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N91934 = false
+        jfirst_N91955 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         local l_layerInterface : i64 = (jm_get_1__hI (deref l_list) (deref l_index))
@@ -815,8 +815,8 @@ fn UnitWaypointBehavior2__m_isWaypointListEmptyOrOnlyTargets_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 1:i64
-# jsig UnitWaypointBehavior2__m_isCloseRange_2__pOI i64 i64 i64 -> i64
-fn UnitWaypointBehavior2__m_isCloseRange_2__pOI (this p_layerInterface p_targetDistance)
+# jsig UnitWaypointBehavior2__m_isCloseRange_2__pOI__xAdvancedRTSGameLayer_int i64 i64 i64 -> i64
+fn UnitWaypointBehavior2__m_isCloseRange_2__pOI__xAdvancedRTSGameLayer_int (this p_layerInterface p_targetDistance)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)
@@ -824,8 +824,8 @@ fn UnitWaypointBehavior2__m_isCloseRange_2__pOI (this p_layerInterface p_targetD
     local l_layerInterface : i64 = p_layerInterface
     local l_targetDistance : i64 = p_targetDistance
     return (jb ((deref l_targetDistance) < (ji ((UnitWaypointBehavior2__uget_closeRange this) + (jm_getHalfHeight_0 (deref l_layerInterface))))))
-# jsig UnitWaypointBehavior2__m_isInSensorRange_2__pOI i64 i64 i64 -> i64
-fn UnitWaypointBehavior2__m_isInSensorRange_2__pOI (this p_layerInterface p_targetDistance)
+# jsig UnitWaypointBehavior2__m_isInSensorRange_2__pOI__xCollidableDestroyableDamageableLayer_int i64 i64 i64 -> i64
+fn UnitWaypointBehavior2__m_isInSensorRange_2__pOI__xCollidableDestroyableDamageableLayer_int (this p_layerInterface p_targetDistance)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)
@@ -864,8 +864,8 @@ fn UnitWaypointBehavior2__m_getCurrentTargetingStateString_0 (this)
             return 0:i64
         _;
     return (jm_toString_0 (deref l_stringBuffer))
-# jsig UnitWaypointBehavior2__m_addWaypointFromUser_1__pO i64 i64 -> i64
-fn UnitWaypointBehavior2__m_addWaypointFromUser_1__pO (this p_advancedRTSGameLayer)
+# jsig UnitWaypointBehavior2__m_addWaypointFromUser_1__pO__xAdvancedRTSGameLayer i64 i64 -> i64
+fn UnitWaypointBehavior2__m_addWaypointFromUser_1__pO__xAdvancedRTSGameLayer (this p_advancedRTSGameLayer)
     returning i64
     let this = (jI this)
     let p_advancedRTSGameLayer = (jI p_advancedRTSGameLayer)
@@ -881,26 +881,26 @@ fn UnitWaypointBehavior2__m_addWaypointFromUser_1__pO (this p_advancedRTSGameLay
     (jm_clear_0 (UnitWaypointBehavior2__uget_targetList this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_1__hO (UnitWaypointBehavior2__uget_targetList this) (deref l_advancedRTSGameLayer))
+    (jm_add_1__hO__xAdvancedRTSGameLayer (UnitWaypointBehavior2__uget_targetList this) (deref l_advancedRTSGameLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_clearTarget_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig UnitWaypointBehavior2__m_addBuildingChase_2__pOO i64 i64 i64 -> i64
-fn UnitWaypointBehavior2__m_addBuildingChase_2__pOO (this p_allbinaryLayer p_cellPosition)
+# jsig UnitWaypointBehavior2__m_addBuildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition i64 i64 i64 -> i64
+fn UnitWaypointBehavior2__m_addBuildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition (this p_allbinaryLayer p_cellPosition)
     returning i64
     let this = (jI this)
     let p_allbinaryLayer = (jI p_allbinaryLayer)
     let p_cellPosition = (jI p_cellPosition)
     local l_allbinaryLayer : i64 = p_allbinaryLayer
     local l_cellPosition : i64 = p_cellPosition
-    if (jt (jnot (jm_contains_1__hO (jm_getList_0 (UnitWaypointBehavior2__uget_buildingSteeringVisitor this)) (deref l_allbinaryLayer))))
-        (jm_add_1__hO (jm_getList_0 (UnitWaypointBehavior2__uget_buildingSteeringVisitor this)) (deref l_allbinaryLayer))
+    if (jt (jnot (jm_contains_1__hO__xAllBinaryLayer (jm_getList_0 (UnitWaypointBehavior2__uget_buildingSteeringVisitor this)) (deref l_allbinaryLayer))))
+        (jm_add_1__hO__xAllBinaryLayer (jm_getList_0 (UnitWaypointBehavior2__uget_buildingSteeringVisitor this)) (deref l_allbinaryLayer))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_add_1__hO (jm_getPositionList_0 (UnitWaypointBehavior2__uget_buildingSteeringVisitor this)) (deref l_cellPosition))
+        (jm_add_1__hO__xGeographicMapCellPosition (jm_getPositionList_0 (UnitWaypointBehavior2__uget_buildingSteeringVisitor this)) (deref l_cellPosition))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -910,16 +910,16 @@ fn UnitWaypointBehavior2__m_addBuildingChase_2__pOO (this p_allbinaryLayer p_cel
             return 0:i64
         _;
     return 0:i64
-# jsig UnitWaypointBehavior2__m_buildingChase_2__pOO i64 i64 i64 -> i64
-fn UnitWaypointBehavior2__m_buildingChase_2__pOO (this p_allbinaryLayer p_cellPosition)
+# jsig UnitWaypointBehavior2__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition i64 i64 i64 -> i64
+fn UnitWaypointBehavior2__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition (this p_allbinaryLayer p_cellPosition)
     returning i64
     let this = (jI this)
     let p_allbinaryLayer = (jI p_allbinaryLayer)
     let p_cellPosition = (jI p_cellPosition)
     local l_allbinaryLayer : i64 = p_allbinaryLayer
     local l_cellPosition : i64 = p_cellPosition
-    return (jm_buildingChase_2__hOO (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer this) (deref l_allbinaryLayer) (deref l_cellPosition))
-# jclass BuildingSteeringVisitor extends UnitWaypointBehavior
+    return (jm_buildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer this) (deref l_allbinaryLayer) (deref l_cellPosition))
+# jclass BuildingSteeringVisitor extends SteeringVisitor
 # jfield BuildingSteeringVisitor jouter positionList
 # jouter BuildingSteeringVisitor UnitWaypointBehavior2
 global BuildingSteeringVisitor__sinit = 0:i64
@@ -929,7 +929,7 @@ fn BuildingSteeringVisitor__clinit ()
     if ((deref BuildingSteeringVisitor__sinit) != 0:i64)
         return 0:i64
     BuildingSteeringVisitor__sinit = 1:i64
-    (UnitWaypointBehavior__clinit)
+    (SteeringVisitor__clinit)
     return 0:i64
 # jsig BuildingSteeringVisitor__initFields i64 -> i64
 fn BuildingSteeringVisitor__initFields (this)
@@ -945,7 +945,7 @@ fn BuildingSteeringVisitor__init_1 (this p_jouter)
     let this = (jI this)
     let p_jouter = (jI p_jouter)
     (BuildingSteeringVisitor__uset_jouter this p_jouter)
-    (UnitWaypointBehavior__init_0 this)
+    (SteeringVisitor__init_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (BuildingSteeringVisitor__initFields this)
@@ -959,8 +959,8 @@ fn BuildingSteeringVisitor__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig UnitWaypointBehavior2__m_visit_1__pO i64 i64 -> i64
-fn UnitWaypointBehavior2__m_visit_1__pO (this p_anyType)
+# jsig BuildingSteeringVisitor__m_visit_1__pO__xAny i64 i64 -> i64
+fn BuildingSteeringVisitor__m_visit_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
@@ -976,14 +976,14 @@ fn UnitWaypointBehavior2__m_visit_1__pO (this p_anyType)
             local l_cellPosition : i64 = (jm_get_1__hI (jm_getPositionList_0 this) 0:i64)
             if ((deref jexc) != 0:i64)
                 break;
-            local l_clear : i64 = (jm_buildingChase_2__hOO this (deref l_allbinaryLayer) (deref l_cellPosition))
+            local l_clear : i64 = (jm_buildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition (BuildingSteeringVisitor__uget_jouter this) (deref l_allbinaryLayer) (deref l_cellPosition))
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (deref l_clear))
                 (jm_clear_0 (jm_getList_0 this))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_clear_0 (UnitWaypointBehavior2__uget_positionList this))
+                (jm_clear_0 (BuildingSteeringVisitor__uget_positionList this))
                 if ((deref jexc) != 0:i64)
                     break;
                 return (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))
@@ -1002,9 +1002,9 @@ fn UnitWaypointBehavior2__m_visit_1__pO (this p_anyType)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig UnitWaypointBehavior2__m_getPositionList_0 i64 -> i64
-fn UnitWaypointBehavior2__m_getPositionList_0 (this)
+# jsig BuildingSteeringVisitor__m_getPositionList_0 i64 -> i64
+fn BuildingSteeringVisitor__m_getPositionList_0 (this)
     returning i64
     let this = (jI this)
-    return (UnitWaypointBehavior2__uget_positionList this)
+    return (BuildingSteeringVisitor__uget_positionList this)
 

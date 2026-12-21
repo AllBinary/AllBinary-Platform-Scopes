@@ -71,19 +71,19 @@ fn MouseActionScriptInput__init_1 (this p_node)
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_index : i64 = 0:i64
-        local jfirst_N70923 : bool = true
+        local jfirst_N72221 : bool = true
         loop ()
-            if (not (deref jfirst_N70923))
+            if (not (deref jfirst_N72221))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N70923 = false
+            jfirst_N72221 = false
             if (not (jt (jb ((deref l_index) < (jm_getLength_0 (deref l_nodeList))))))
                 break;
             local l_childNode : i64 = (jm_item_1__hI (deref l_nodeList) (deref l_index))
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jb ((jm_compareTo_1__hS (jm_getNodeName_0 (deref l_childNode)) (MouseActionScriptInputData__sget_BUTTONS)) == 0:i64)))
-                local l_buttons : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_childNode))
+                local l_buttons : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_childNode))
                 if ((deref jexc) != 0:i64)
                     break;
                 (jm_setButtonClicks_1__hI this (jm_intValue_0 (Integer__s_valueOfString_1 (deref l_buttons))))
@@ -95,7 +95,7 @@ fn MouseActionScriptInput__init_1 (this p_node)
                     local l_mouseXNode : i64 = (DomSearchHelper__s_getNode_2__hSU (MouseActionScriptInputData__sget_MOVE_X) (jm_getChildNodes_0 (deref l_childNode)))
                     if ((deref jexc) != 0:i64)
                         break;
-                    local l_mouseXString : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_mouseXNode))
+                    local l_mouseXString : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_mouseXNode))
                     if ((deref jexc) != 0:i64)
                         break;
                     local l_mouseXInteger : i64 = (Integer__s_valueOfString_1 (deref l_mouseXString))
@@ -104,7 +104,7 @@ fn MouseActionScriptInput__init_1 (this p_node)
                     local l_mouseYNode : i64 = (DomSearchHelper__s_getNode_2__hSU (MouseActionScriptInputData__sget_MOVE_Y) (jm_getChildNodes_0 (deref l_childNode)))
                     if ((deref jexc) != 0:i64)
                         break;
-                    local l_mouseYString : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_mouseYNode))
+                    local l_mouseYString : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_mouseYNode))
                     if ((deref jexc) != 0:i64)
                         break;
                     local l_mouseYInteger : i64 = (Integer__s_valueOfString_1 (deref l_mouseYString))
@@ -113,7 +113,7 @@ fn MouseActionScriptInput__init_1 (this p_node)
                     local l_newPoint : i64 = (Point__new_2 (jm_intValue_0 (deref l_mouseXInteger)) (jm_intValue_0 (deref l_mouseYInteger)))
                     if ((deref jexc) != 0:i64)
                         break;
-                    (jm_setPoint_1__hO this (deref l_newPoint))
+                    (jm_setPoint_1__hO__xPoint this (deref l_newPoint))
                     if ((deref jexc) != 0:i64)
                         break;
                     _;
@@ -176,8 +176,8 @@ fn MouseActionScriptInput__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig MouseActionScriptInput__m_setPoint_1__pO i64 i64 -> i64
-fn MouseActionScriptInput__m_setPoint_1__pO (this p_point)
+# jsig MouseActionScriptInput__m_setPoint_1__pO__xPoint i64 i64 -> i64
+fn MouseActionScriptInput__m_setPoint_1__pO__xPoint (this p_point)
     returning i64
     let this = (jI this)
     let p_point = (jI p_point)
@@ -224,19 +224,19 @@ fn MouseActionScriptInput__m_toHashMap_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_hashMap)
-# jsig MouseActionScriptInput__m_toXmlNode_1__pO i64 i64 -> i64
-fn MouseActionScriptInput__m_toXmlNode_1__pO (this p_document)
+# jsig MouseActionScriptInput__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn MouseActionScriptInput__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
     local l_document : i64 = p_document
-    local l_node : i64 = (BasicProfileActionScriptInput__m_toXmlNode_1__hO this (deref l_document))
+    local l_node : i64 = (BasicProfileActionScriptInput__m_toXmlNode_1__hO__xDocument this (deref l_document))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_mouseNode : i64 = (ModDomHelper__s_createNodeWithValueNodes_3__hOSO (deref l_document) (MouseActionScriptInputData__sget_NAME) (jm_toHashMap_0 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_node) (deref l_mouseNode))
+    (jm_appendChild_1__hO__xNode (deref l_node) (deref l_mouseNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_hashMap : i64 = (jm_createHashMap_0 (StdUtil__s_getInstance_0))
@@ -248,12 +248,12 @@ fn MouseActionScriptInput__m_toXmlNode_1__pO (this p_document)
     (jm_put_2__hSS (deref l_hashMap) (MouseActionScriptInputData__sget_MOVE_Y) (jr_strOfLong (jgetf_y (jm_getPoint_0 this))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hU (deref l_mouseNode) (ModDomHelper__s_createNodeWithValueNodes_3__hOSO (deref l_document) (MouseActionScriptInputData__sget_MOVE) (deref l_hashMap)))
+    (jm_appendChild_1__hU (deref l_mouseNode) (ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap (deref l_document) (MouseActionScriptInputData__sget_MOVE) (deref l_hashMap)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_node)
-# jsig MouseActionScriptInput__m_process_1__pO i64 i64 -> i64
-fn MouseActionScriptInput__m_process_1__pO (this p_frame)
+# jsig MouseActionScriptInput__m_process_1__pO__xLong i64 i64 -> i64
+fn MouseActionScriptInput__m_process_1__pO__xLong (this p_frame)
     returning i64
     let this = (jI this)
     let p_frame = (jI p_frame)

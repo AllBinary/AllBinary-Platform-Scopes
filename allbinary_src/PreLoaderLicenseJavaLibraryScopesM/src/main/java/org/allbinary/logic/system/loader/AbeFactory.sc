@@ -73,8 +73,8 @@ fn AbeFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AbeFactory__m_getInstance_2__pOS i64 i64 i64 -> i64
-fn AbeFactory__m_getInstance_2__pOS (this p_abeClientInformation p_className)
+# jsig AbeFactory__m_getInstance_2__pOS__xAbeClientInformationInterface_String i64 i64 i64 -> i64
+fn AbeFactory__m_getInstance_2__pOS__xAbeClientInformationInterface_String (this p_abeClientInformation p_className)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -82,9 +82,9 @@ fn AbeFactory__m_getInstance_2__pOS (this p_abeClientInformation p_className)
     local l_abeClientInformation : i64 = p_abeClientInformation
     local l_className : i64 = p_className
     loop ()
-        return (jm_newInstance_0 (jm_getClass_2__hOS this (deref l_abeClientInformation) (deref l_className)))
-# jsig AbeFactory__m_getInstance_4__pOSAA i64 i64 i64 i64 i64 -> i64
-fn AbeFactory__m_getInstance_4__pOSAA (this p_abeClientInformation p_className p_classes p_params)
+        return (jm_newInstance_0 (jm_getClass_2__hOS__xAbeClientInformationInterface_String this (deref l_abeClientInformation) (deref l_className)))
+# jsig AbeFactory__m_getInstance_4__pOSAA__xAbeClientInformationInterface_String_ClassA_AnyA i64 i64 i64 i64 i64 -> i64
+fn AbeFactory__m_getInstance_4__pOSAA__xAbeClientInformationInterface_String_ClassA_AnyA (this p_abeClientInformation p_className p_classes p_params)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -101,24 +101,24 @@ fn AbeFactory__m_getInstance_4__pOSAA (this p_abeClientInformation p_className p
         if ((deref jexc) != 0:i64)
             break;
         if (jt (AbeFactory__uget_useCustomLoader this))
-            local l_loader : i64 = (AbeClassLoader__new_2 (deref l_parent) (jm_getKey_2__hOS (AbKeys__s_getInstance_0) (deref l_abeClientInformation) (deref l_className)))
+            local l_loader : i64 = (AbeClassLoader__new_2 (deref l_parent) (jm_getKey_2__hOS__xAbeClientInformationInterface_String (AbKeys__s_getInstance_0) (deref l_abeClientInformation) (deref l_className)))
             if ((deref jexc) != 0:i64)
                 break;
             local l_myClass : i64 = (jm_loadClass_1__hS (deref l_loader) (deref l_className))
             if ((deref jexc) != 0:i64)
                 break;
-            l_constructor = (jm_getConstructor_1__hA (deref l_myClass) (deref l_classes))
+            l_constructor = (jm_getConstructor_1__hA__xClassA (deref l_myClass) (deref l_classes))
             if ((deref jexc) != 0:i64)
                 break;
-            return (jm_newInstance_1__hA (deref l_constructor) (deref l_params))
+            return (jm_newInstance_1__hA__xAnyA (deref l_constructor) (deref l_params))
         else
             local l_myClass : i64 = (jm_loadClass_1__hS (deref l_parent) (deref l_className))
             if ((deref jexc) != 0:i64)
                 break;
-            l_constructor = (jm_getConstructor_1__hA (deref l_myClass) (deref l_classes))
+            l_constructor = (jm_getConstructor_1__hA__xClassA (deref l_myClass) (deref l_classes))
             if ((deref jexc) != 0:i64)
                 break;
-            return (jm_newInstance_1__hA (deref l_constructor) (deref l_params))
+            return (jm_newInstance_1__hA__xAnyA (deref l_constructor) (deref l_params))
     if (((deref jexc) != 0:i64) and (jr_catch (deref jcid_LicensingException)))
         local l_e : i64 = (deref jexc)
         jexc = 0:i64
@@ -135,7 +135,7 @@ fn AbeFactory__m_getInstance_4__pOSAA (this p_abeClientInformation p_className p
             (jm_append_1__hS (deref l_stringBuffer) (jgetf_SPACE (CommonSeps__s_getInstance_0)))
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            (jm_append_1__hS (deref l_stringBuffer) (ConstructorUtil__s_view_2__hOS (deref l_constructor) (jgetf_NEW_LINE (CommonSeps__s_getInstance_0))))
+            (jm_append_1__hS (deref l_stringBuffer) (ConstructorUtil__s_view_2__hOS__xConstructor_String (deref l_constructor) (jgetf_NEW_LINE (CommonSeps__s_getInstance_0))))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             (jm_put_4__hSOSU (AbeFactory__uget_logUtil this) (jm_toString_0 (deref l_stringBuffer)) this (jr_str "getInstance(className,params)") (deref l_e))
@@ -163,7 +163,7 @@ fn AbeFactory__m_getInstance_4__pOSAA (this p_abeClientInformation p_className p
                 (jm_append_1__hS (deref l_stringBuffer) (jgetf_SPACE (CommonSeps__s_getInstance_0)))
                 if ((deref jexc) != 0:i64)
                     return 0:i64
-                (jm_append_1__hS (deref l_stringBuffer) (ConstructorUtil__s_view_2__hOS (deref l_constructor) (jgetf_NEW_LINE (CommonSeps__s_getInstance_0))))
+                (jm_append_1__hS (deref l_stringBuffer) (ConstructorUtil__s_view_2__hOS__xConstructor_String (deref l_constructor) (jgetf_NEW_LINE (CommonSeps__s_getInstance_0))))
                 if ((deref jexc) != 0:i64)
                     return 0:i64
                 (jm_put_4__hSOSU (AbeFactory__uget_logUtil this) (jm_toString_0 (deref l_stringBuffer)) this (jr_str "getInstance(className,params)") (deref l_e))
@@ -175,8 +175,8 @@ fn AbeFactory__m_getInstance_4__pOSAA (this p_abeClientInformation p_className p
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AbeFactory__m_getClass_2__pOS i64 i64 i64 -> i64
-fn AbeFactory__m_getClass_2__pOS (this p_abeClientInformation p_className)
+# jsig AbeFactory__m_getClass_2__pOS__xAbeClientInformationInterface_String i64 i64 i64 -> i64
+fn AbeFactory__m_getClass_2__pOS__xAbeClientInformationInterface_String (this p_abeClientInformation p_className)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -188,7 +188,7 @@ fn AbeFactory__m_getClass_2__pOS (this p_abeClientInformation p_className)
         if ((deref jexc) != 0:i64)
             break;
         if (jt (AbeFactory__uget_useCustomLoader this))
-            local l_loader : i64 = (AbeClassLoader__new_2 (deref l_parent) (jm_getKey_2__hOS (AbKeys__s_getInstance_0) (deref l_abeClientInformation) (deref l_className)))
+            local l_loader : i64 = (AbeClassLoader__new_2 (deref l_parent) (jm_getKey_2__hOS__xAbeClientInformationInterface_String (AbKeys__s_getInstance_0) (deref l_abeClientInformation) (deref l_className)))
             if ((deref jexc) != 0:i64)
                 break;
             local l_c : i64 = (jm_loadClass_1__hS (deref l_loader) (deref l_className))

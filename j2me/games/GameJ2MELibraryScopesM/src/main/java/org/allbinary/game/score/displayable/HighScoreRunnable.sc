@@ -87,7 +87,7 @@ fn HighScoreRunnable__m_run_0 (this)
         (jm_putF_3__hSOS (deref l_logUtil) (jm_toString_0 (jm_appendlong_1__hL (jm_append_1__hS (deref l_stringMaker) (jr_str "HighScoresCanvas - Request repaint to be sure: ")) (deref l_currentTimeMillis))) this (jgetf_RUN (deref l_commonStrings)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_onChangeRepaint_1__hO (jgetf_repaintBehavior (deref l_highScoresCanvas)) (deref l_highScoresCanvas))
+        (jm_onChangeRepaint_1__hO__xHighScoresCanvas (jgetf_repaintBehavior (deref l_highScoresCanvas)) (deref l_highScoresCanvas))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jnot (deref l_isHTML)))

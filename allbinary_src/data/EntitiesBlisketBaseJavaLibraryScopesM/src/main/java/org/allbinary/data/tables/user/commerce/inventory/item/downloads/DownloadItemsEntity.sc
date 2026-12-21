@@ -60,14 +60,14 @@ fn DownloadItemsEntity__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig DownloadItemsEntity__m_insert_1__pO i64 i64 -> i64
-fn DownloadItemsEntity__m_insert_1__pO (this p_values)
+# jsig DownloadItemsEntity__m_insert_1__pO__xBasicArrayList i64 i64 -> i64
+fn DownloadItemsEntity__m_insert_1__pO__xBasicArrayList (this p_values)
     returning i64
     let this = (jI this)
     let p_values = (jI p_values)
     local l_values : i64 = p_values
     loop ()
-        (AbSqlBean__m_insert_1__hO this (deref l_values))
+        (AbSqlBean__m_insert_1__hO__xBasicArrayList this (deref l_values))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLLOGGING (LogConfigTypeFactory__s_getInstance_0))))
@@ -116,13 +116,13 @@ fn DownloadItemsEntity__m_delete_1__pS (this p_value)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig DownloadItemsEntity__m_update_1__pO i64 i64 -> i64
-fn DownloadItemsEntity__m_update_1__pO (this p_updatedValues)
+# jsig DownloadItemsEntity__m_update_1__pO__xHashMap i64 i64 -> i64
+fn DownloadItemsEntity__m_update_1__pO__xHashMap (this p_updatedValues)
     returning i64
     let this = (jI this)
     let p_updatedValues = (jI p_updatedValues)
     local l_updatedValues : i64 = p_updatedValues
-    (AbSqlBean__m_updateWhere_3__hSOO this (DownloadItemData__sget_ID) (jm_get_1__hS (deref l_updatedValues) (DownloadItemData__sget_ID)) (deref l_updatedValues))
+    (AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap this (DownloadItemData__sget_ID) (jm_get_1__hS (deref l_updatedValues) (DownloadItemData__sget_ID)) (deref l_updatedValues))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -141,7 +141,7 @@ fn DownloadItemsEntity__m_getForItem_1__pS (this p_id)
     (jm_put_2__hSS (deref l_keysAndValues) (jgetf_ID (DownloadItemsEntity__uget_basicItemData this)) (deref l_id))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_vector : i64 = (AbSqlBean__m_getRows_1__hO this (deref l_keysAndValues))
+    local l_vector : i64 = (AbSqlBean__m_getRows_1__hO__xHashMap this (deref l_keysAndValues))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_size : i64 = (jm_size_0 (deref l_vector))
@@ -159,7 +159,7 @@ fn DownloadItemsEntity__m_getForItem_1__pS (this p_id)
         local l_hashMap : i64 = (jm_get_1__hI (deref l_vector) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (deref l_returnVector) (DownloadableItem__new_1 (deref l_hashMap)))
+        (jm_add_1__hO__xDownloadableItem (deref l_returnVector) (DownloadableItem__new_1 (deref l_hashMap)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
@@ -191,7 +191,7 @@ fn DownloadItemsEntity__m_getForItem_2__pSS (this p_id p_downloadItemId)
     (jm_put_2__hSS (deref l_keysAndValues) (DownloadItemData__sget_ID) (deref l_downloadItemId))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_vector : i64 = (AbSqlBean__m_getRows_1__hO this (deref l_keysAndValues))
+    local l_vector : i64 = (AbSqlBean__m_getRows_1__hO__xHashMap this (deref l_keysAndValues))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_size : i64 = (jm_size_0 (deref l_vector))
@@ -209,7 +209,7 @@ fn DownloadItemsEntity__m_getForItem_2__pSS (this p_id p_downloadItemId)
         local l_hashMap : i64 = (jm_get_1__hI (deref l_vector) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (deref l_returnVector) (DownloadableItem__new_1 (deref l_hashMap)))
+        (jm_add_1__hO__xDownloadableItem (deref l_returnVector) (DownloadableItem__new_1 (deref l_hashMap)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

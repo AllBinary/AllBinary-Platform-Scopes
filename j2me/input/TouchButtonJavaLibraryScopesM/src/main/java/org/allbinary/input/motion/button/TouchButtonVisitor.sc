@@ -46,8 +46,8 @@ fn TouchButtonVisitor__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TouchButtonVisitor__m_process_2__pOS i64 i64 i64 -> i64
-fn TouchButtonVisitor__m_process_2__pOS (this p_touchButtonInput p_string)
+# jsig TouchButtonVisitor__m_process_2__pOS__xTouchButtonInput_String i64 i64 i64 -> i64
+fn TouchButtonVisitor__m_process_2__pOS__xTouchButtonInput_String (this p_touchButtonInput p_string)
     returning i64
     let this = (jI this)
     let p_touchButtonInput = (jI p_touchButtonInput)

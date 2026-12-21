@@ -180,29 +180,34 @@ fn AllBinaryLayer__m_isVisible_0 (this)
     returning i64
     let this = (jI this)
     return (Layer__m_isVisible_0 this)
-# jsig AllBinaryLayer__m_paint_1__pO i64 i64 -> i64
-fn AllBinaryLayer__m_paint_1__pO (this p_graphics)
+# jsig AllBinaryLayer__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn AllBinaryLayer__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (Layer__m_paint_1__hO this (deref l_graphics))
+    (Layer__m_paint_1__hO__xGraphics this (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AllBinaryLayer__m_onChangeEvent_1__pO i64 i64 -> i64
-fn AllBinaryLayer__m_onChangeEvent_1__pO (this p_layerManagerEvent)
+# jsig AllBinaryLayer__m_onChangeEvent_1__pO__xViewPositionEvent i64 i64 -> i64
+fn AllBinaryLayer__m_onChangeEvent_1__pO__xViewPositionEvent (this p_layerManagerEvent)
     returning i64
     let this = (jI this)
     let p_layerManagerEvent = (jI p_layerManagerEvent)
     local l_layerManagerEvent : i64 = p_layerManagerEvent
     return 0:i64
-# jsig AllBinaryLayer__m_paintThreed_1__pO i64 i64 -> i64
-fn AllBinaryLayer__m_paintThreed_1__pO (this p_graphics)
+# jsig AllBinaryLayer__m_paintThreed_1__pO__xGraphics i64 i64 -> i64
+fn AllBinaryLayer__m_paintThreed_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
+    return 0:i64
+# jsig AllBinaryLayer__m_release_0 i64 -> i64
+fn AllBinaryLayer__m_release_0 (this)
+    returning i64
+    let this = (jI this)
     return 0:i64
 # jsig AllBinaryLayer__m_getX2_0 i64 -> i64
 fn AllBinaryLayer__m_getX2_0 (this)
@@ -260,8 +265,8 @@ fn AllBinaryLayer__m_getViewPosition_0 (this)
     returning i64
     let this = (jI this)
     return (AllBinaryLayer__uget_viewPosition this)
-# jsig AllBinaryLayer__m_setViewPosition_1__pO i64 i64 -> i64
-fn AllBinaryLayer__m_setViewPosition_1__pO (this p_viewPosition)
+# jsig AllBinaryLayer__m_setViewPosition_1__pO__xViewPositionBase i64 i64 -> i64
+fn AllBinaryLayer__m_setViewPosition_1__pO__xViewPositionBase (this p_viewPosition)
     returning i64
     let this = (jI this)
     let p_viewPosition = (jI p_viewPosition)
@@ -308,8 +313,8 @@ fn AllBinaryLayer__m_getMultiPlayerType_0 (this)
     returning i64
     let this = (jI this)
     return -1:i64
-# jsig AllBinaryLayer__m_toStringAppend_1__pO i64 i64 -> i64
-fn AllBinaryLayer__m_toStringAppend_1__pO (this p_stringBuffer)
+# jsig AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker i64 i64 -> i64
+fn AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker (this p_stringBuffer)
     returning i64
     let this = (jI this)
     let p_stringBuffer = (jI p_stringBuffer)
@@ -388,7 +393,7 @@ fn AllBinaryLayer__m_toString_0 (this)
     local l_stringBuffer : i64 = (StringMaker__new_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_toStringAppend_1__hO this (deref l_stringBuffer))
+    (jm_toStringAppend_1__hO__xStringMaker this (deref l_stringBuffer))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jm_toString_0 (deref l_stringBuffer))

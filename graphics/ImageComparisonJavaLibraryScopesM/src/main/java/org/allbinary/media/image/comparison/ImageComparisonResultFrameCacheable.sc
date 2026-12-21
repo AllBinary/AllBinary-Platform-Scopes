@@ -42,7 +42,7 @@ fn ImageComparisonResultFrameCacheable__init_2 (this p_imageComparisonResult p_f
     if ((deref jexc) != 0:i64)
         return 0:i64
     (ImageComparisonResultFrameCacheable__initFields this)
-    (jm_setImageComparisonResult_1__hO this (deref l_imageComparisonResult))
+    (jm_setImageComparisonResult_1__hO__xImageComparisonResult this (deref l_imageComparisonResult))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (ImageComparisonResultFrameCacheable__uset_frame this (deref l_frame))
@@ -68,8 +68,8 @@ fn ImageComparisonResultFrameCacheable__m_getFrame_0 (this)
     returning i64
     let this = (jI this)
     return (ImageComparisonResultFrameCacheable__uget_frame this)
-# jsig ImageComparisonResultFrameCacheable__m_setFrame_1__pO i64 i64 -> i64
-fn ImageComparisonResultFrameCacheable__m_setFrame_1__pO (this p_frame)
+# jsig ImageComparisonResultFrameCacheable__m_setFrame_1__pO__xLong i64 i64 -> i64
+fn ImageComparisonResultFrameCacheable__m_setFrame_1__pO__xLong (this p_frame)
     returning i64
     let this = (jI this)
     let p_frame = (jI p_frame)
@@ -81,8 +81,8 @@ fn ImageComparisonResultFrameCacheable__m_getImageComparisonResult_0 (this)
     returning i64
     let this = (jI this)
     return (ImageComparisonResultFrameCacheable__uget_imageComparisonResult this)
-# jsig ImageComparisonResultFrameCacheable__m_setImageComparisonResult_1__pO i64 i64 -> i64
-fn ImageComparisonResultFrameCacheable__m_setImageComparisonResult_1__pO (this p_imageComparisonResult)
+# jsig ImageComparisonResultFrameCacheable__m_setImageComparisonResult_1__pO__xImageComparisonResult i64 i64 -> i64
+fn ImageComparisonResultFrameCacheable__m_setImageComparisonResult_1__pO__xImageComparisonResult (this p_imageComparisonResult)
     returning i64
     let this = (jI this)
     let p_imageComparisonResult = (jI p_imageComparisonResult)

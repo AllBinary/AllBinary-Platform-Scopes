@@ -57,8 +57,8 @@ fn CommonGameInitialization__new_2 (p_resourceInitializationArray p_portion)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CommonGameInitialization__m_init_3__pOOI i64 i64 i64 i64 -> i64
-fn CommonGameInitialization__m_init_3__pOOI (this p_abeClientInformation p_commandListener p_level)
+# jsig CommonGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int i64 i64 i64 i64 -> i64
+fn CommonGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int (this p_abeClientInformation p_commandListener p_level)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -67,7 +67,7 @@ fn CommonGameInitialization__m_init_3__pOOI (this p_abeClientInformation p_comma
     local l_abeClientInformation : i64 = p_abeClientInformation
     local l_commandListener : i64 = p_commandListener
     local l_level : i64 = p_level
-    (BaseGameInitialization__m_init_3__hOOI this (deref l_abeClientInformation) (deref l_commandListener) (deref l_level))
+    (BaseGameInitialization__m_init_3__hOOI__xAbeClientInformationInterface_CommandListener_int this (deref l_abeClientInformation) (deref l_commandListener) (deref l_level))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_resourceLoadingLevelFactory : i64 = (ResourceLoadingLevelFactory__s_getInstance_0)

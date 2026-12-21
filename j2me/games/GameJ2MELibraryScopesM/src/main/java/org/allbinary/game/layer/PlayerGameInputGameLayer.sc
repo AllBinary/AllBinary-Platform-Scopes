@@ -70,15 +70,15 @@ fn PlayerGameInputGameLayer__m_initInputProcessors_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig PlayerGameInputGameLayer__m_processInput_1__pO i64 i64 -> i64
-fn PlayerGameInputGameLayer__m_processInput_1__pO (this p_myManager)
+# jsig PlayerGameInputGameLayer__m_processInput_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn PlayerGameInputGameLayer__m_processInput_1__pO__xAllBinaryLayerManager (this p_myManager)
     returning i64
     let this = (jI this)
     let p_myManager = (jI p_myManager)
     local l_myManager : i64 = p_myManager
     return 0:i64
-# jsig PlayerGameInputGameLayer__m_paint_1__pO i64 i64 -> i64
-fn PlayerGameInputGameLayer__m_paint_1__pO (this p_graphics)
+# jsig PlayerGameInputGameLayer__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn PlayerGameInputGameLayer__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

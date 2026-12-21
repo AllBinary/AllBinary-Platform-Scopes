@@ -72,13 +72,13 @@ fn LivesHudWidget__new_4 (p_animationInterface p_lifeInterface p_location p_dire
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig LivesHudWidget__m_updateMeasurement_1__pO i64 i64 -> i64
-fn LivesHudWidget__m_updateMeasurement_1__pO (this p_graphics)
+# jsig LivesHudWidget__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn LivesHudWidget__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (BasicHud__m_updateMeasurement_1__hO this (deref l_graphics))
+    (BasicHud__m_updateMeasurement_1__hO__xGraphics this (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_maxLives : i64 = (jm_getMaxlives_0 (jm_getLifeInterface_0 this))
@@ -100,13 +100,13 @@ fn LivesHudWidget__m_updateMeasurement_1__pO (this p_graphics)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig LivesHudWidget__m_onDisplayChangeEvent_1__pO i64 i64 -> i64
-fn LivesHudWidget__m_onDisplayChangeEvent_1__pO (this p_displayChangeEvent)
+# jsig LivesHudWidget__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent i64 i64 -> i64
+fn LivesHudWidget__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent (this p_displayChangeEvent)
     returning i64
     let this = (jI this)
     let p_displayChangeEvent = (jI p_displayChangeEvent)
     local l_displayChangeEvent : i64 = p_displayChangeEvent
-    (BasicHud__m_onDisplayChangeEvent_1__hO this (deref l_displayChangeEvent))
+    (BasicHud__m_onDisplayChangeEvent_1__hO__xDisplayChangeEvent this (deref l_displayChangeEvent))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (LivesHudWidget__uset_myFontProcessor this (LivesHudWidget__uget_updateMyFontProcessor this))
@@ -122,13 +122,13 @@ fn LivesHudWidget__m_setX_1__pI (this p_x)
         return 0:i64
     (LivesHudWidget__uset_myFontProcessor this (LivesHudWidget__uget_updateMyFontProcessor this))
     return 0:i64
-# jsig LivesHudWidget__m_paint_1__pO i64 i64 -> i64
-fn LivesHudWidget__m_paint_1__pO (this p_graphics)
+# jsig LivesHudWidget__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn LivesHudWidget__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_process_1__hO (LivesHudWidget__uget_myFontProcessor this) (deref l_graphics))
+    (jm_process_1__hO__xGraphics (LivesHudWidget__uget_myFontProcessor this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (jm_get_0 (jm_getLifeInterface_0 this))
@@ -137,15 +137,15 @@ fn LivesHudWidget__m_paint_1__pO (this p_graphics)
         jfirst_N70275 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
-        (jm_paintXY_3__hOII (LivesHudWidget__uget_animationInterface this) (deref l_graphics) (jr_aget (LivesHudWidget__uget_xArray this) (deref l_index)) (jm_getY_0 this))
+        (jm_paintXY_3__hOII__xGraphics_int_int (LivesHudWidget__uget_animationInterface this) (deref l_graphics) (jr_aget (LivesHudWidget__uget_xArray this) (deref l_index)) (jm_getY_0 this))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig LivesHudWidget__m_paintThreed_1__pO i64 i64 -> i64
-fn LivesHudWidget__m_paintThreed_1__pO (this p_graphics)
+# jsig LivesHudWidget__m_paintThreed_1__pO__xGraphics i64 i64 -> i64
+fn LivesHudWidget__m_paintThreed_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

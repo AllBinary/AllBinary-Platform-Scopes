@@ -55,8 +55,8 @@ fn ToastUtil__s_getInstance_0 ()
     returning i64
     (ToastUtil__clinit)
     return (ToastUtil__sget_instance)
-# jsig ToastUtil__m_makeToast_4__pOOSI i64 i64 i64 i64 i64 -> i64
-fn ToastUtil__m_makeToast_4__pOOSI (this p_view p_context p_message p_time)
+# jsig ToastUtil__m_makeToast_4__pOOSI__xView_Context_String_int i64 i64 i64 i64 i64 -> i64
+fn ToastUtil__m_makeToast_4__pOOSI__xView_Context_String_int (this p_view p_context p_message p_time)
     returning i64
     let this = (jI this)
     let p_view = (jI p_view)
@@ -67,7 +67,7 @@ fn ToastUtil__m_makeToast_4__pOOSI (this p_view p_context p_message p_time)
     local l_context : i64 = p_context
     local l_message : i64 = p_message
     local l_time : i64 = p_time
-    (jm_post_1__hO (deref l_view) (MakeToast__new_3 (deref l_context) (deref l_message) (deref l_time)))
+    (jm_post_1__hO__xMakeToast (deref l_view) (MakeToast__new_3 (deref l_context) (deref l_message) (deref l_time)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -88,8 +88,8 @@ fn MakeToast__initFields (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig ToastUtil__init_3 i64 i64 i64 i64 -> i64
-fn ToastUtil__init_3 (this p_context p_string p_time)
+# jsig MakeToast__init_3 i64 i64 i64 i64 -> i64
+fn MakeToast__init_3 (this p_context p_string p_time)
     returning i64
     let this = (jI this)
     let p_context = (jI p_context)
@@ -101,32 +101,32 @@ fn ToastUtil__init_3 (this p_context p_string p_time)
     (Object__init_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (ToastUtil__initFields this)
-    (ToastUtil__uset_context this (deref l_context))
-    (ToastUtil__uset_string this (deref l_string))
-    (ToastUtil__uset_time this (deref l_time))
+    (MakeToast__initFields this)
+    (MakeToast__uset_context this (deref l_context))
+    (MakeToast__uset_string this (deref l_string))
+    (MakeToast__uset_time this (deref l_time))
     return 0:i64
-# jsig ToastUtil__new_3 i64 i64 i64 -> i64
-fn ToastUtil__new_3 (p_context p_string p_time)
+# jsig MakeToast__new_3 i64 i64 i64 -> i64
+fn MakeToast__new_3 (p_context p_string p_time)
     returning i64
     let p_context = (jI p_context)
     let p_string = (jI p_string)
     let p_time = (jI p_time)
-    (ToastUtil__clinit)
-    local this : i64 = (jnew (deref jcid_ToastUtil) (deref jsize_ToastUtil))
-    (ToastUtil__init_3 (deref this) p_context p_string p_time)
+    (MakeToast__clinit)
+    local this : i64 = (jnew (deref jcid_MakeToast) (deref jsize_MakeToast))
+    (MakeToast__init_3 (deref this) p_context p_string p_time)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ToastUtil__m_run_0 i64 -> i64
-fn ToastUtil__m_run_0 (this)
+# jsig MakeToast__m_run_0 i64 -> i64
+fn MakeToast__m_run_0 (this)
     returning i64
     let this = (jI this)
     local l_logUtil : i64 = (LogUtil__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
     loop ()
-        (jm_show_0 (Toast__s_makeText_3__hOSI (ToastUtil__uget_context this) (ToastUtil__uget_string this) (ToastUtil__uget_time this)))
+        (jm_show_0 (Toast__s_makeText_3__hOSI (MakeToast__uget_context this) (MakeToast__uget_string this) (MakeToast__uget_time this)))
         if ((deref jexc) != 0:i64)
             break;
         break;

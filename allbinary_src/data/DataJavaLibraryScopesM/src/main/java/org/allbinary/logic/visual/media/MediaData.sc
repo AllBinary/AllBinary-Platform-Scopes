@@ -88,8 +88,8 @@ fn MediaData__m_getExtension_0 (this)
     returning i64
     let this = (jI this)
     return (MediaData__uget_extension this)
-# jsig MediaData__m_isConvertableTo_1__pO i64 i64 -> i64
-fn MediaData__m_isConvertableTo_1__pO (this p_mediaData)
+# jsig MediaData__m_isConvertableTo_1__pO__xMediaData i64 i64 -> i64
+fn MediaData__m_isConvertableTo_1__pO__xMediaData (this p_mediaData)
     returning i64
     let this = (jI this)
     let p_mediaData = (jI p_mediaData)

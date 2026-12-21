@@ -117,8 +117,8 @@ fn BaseImageAnimationFactory__m_getSequenceArray_0 (this)
     returning i64
     let this = (jI this)
     return (BaseImageAnimationFactory__uget_sequenceArray this)
-# jsig BaseImageAnimationFactory__m_setInitialScale_1__pO i64 i64 -> i64
-fn BaseImageAnimationFactory__m_setInitialScale_1__pO (this p_scaleProperties)
+# jsig BaseImageAnimationFactory__m_setInitialScale_1__pO__xScaleProperties i64 i64 -> i64
+fn BaseImageAnimationFactory__m_setInitialScale_1__pO__xScaleProperties (this p_scaleProperties)
     returning i64
     let this = (jI this)
     let p_scaleProperties = (jI p_scaleProperties)

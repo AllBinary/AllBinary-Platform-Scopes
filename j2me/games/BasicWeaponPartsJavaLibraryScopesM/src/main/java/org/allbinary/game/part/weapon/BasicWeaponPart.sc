@@ -84,10 +84,10 @@ fn BasicWeaponPart__init_5 (this p_animationInterface p_sourceLayerInterface p_w
     if ((deref jexc) != 0:i64)
         return 0:i64
     (BasicWeaponPart__initFields this)
-    (jm_init_4__hOOOO this (deref l_sourceLayerInterface) (deref l_weaponProperties) (deref l_scoreableInterface) (deref l_relativeRelationship))
+    (jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship this (deref l_sourceLayerInterface) (deref l_weaponProperties) (deref l_scoreableInterface) (deref l_relativeRelationship))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setAnimationInterface_1__hO this (deref l_animationInterface))
+    (jm_setAnimationInterface_1__hO__xAnimation this (deref l_animationInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -105,8 +105,8 @@ fn BasicWeaponPart__new_5 (p_animationInterface p_sourceLayerInterface p_weaponP
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BasicWeaponPart__m_init_4__pOOOO i64 i64 i64 i64 i64 -> i64
-fn BasicWeaponPart__m_init_4__pOOOO (this p_sourceLayerInterface p_weaponProperties p_scoreableInterface p_relativeRelationship)
+# jsig BasicWeaponPart__m_init_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship i64 i64 i64 i64 i64 -> i64
+fn BasicWeaponPart__m_init_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship (this p_sourceLayerInterface p_weaponProperties p_scoreableInterface p_relativeRelationship)
     returning i64
     let this = (jI this)
     let p_sourceLayerInterface = (jI p_sourceLayerInterface)
@@ -117,17 +117,17 @@ fn BasicWeaponPart__m_init_4__pOOOO (this p_sourceLayerInterface p_weaponPropert
     local l_weaponProperties : i64 = p_weaponProperties
     local l_scoreableInterface : i64 = p_scoreableInterface
     local l_relativeRelationship : i64 = p_relativeRelationship
-    (jm_setOwnerLayerInterface_1__hO this (deref l_sourceLayerInterface))
+    (jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer this (deref l_sourceLayerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setWeaponProperties_1__hO this (deref l_weaponProperties))
+    (jm_setWeaponProperties_1__hO__xWeaponProperties this (deref l_weaponProperties))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (BasicWeaponPart__uset_scoreableInterface this (deref l_scoreableInterface))
     (BasicWeaponPart__uset_relativeRelationship this (deref l_relativeRelationship))
     return 0:i64
-# jsig BasicWeaponPart__m_process_3__pOII i64 i64 i64 i64 -> i64
-fn BasicWeaponPart__m_process_3__pOII (this p_allbinaryLayerManager p_angle p_otherAngle)
+# jsig BasicWeaponPart__m_process_3__pOII__xAllBinaryLayerManager_short_short i64 i64 i64 i64 -> i64
+fn BasicWeaponPart__m_process_3__pOII__xAllBinaryLayerManager_short_short (this p_allbinaryLayerManager p_angle p_otherAngle)
     returning i64
     let this = (jI this)
     let p_allbinaryLayerManager = (jI p_allbinaryLayerManager)
@@ -140,8 +140,8 @@ fn BasicWeaponPart__m_process_3__pOII (this p_allbinaryLayerManager p_angle p_ot
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicWeaponPart__m_processScore_5__pOIIOO i64 i64 i64 i64 i64 i64 -> i64
-fn BasicWeaponPart__m_processScore_5__pOIIOO (this p_allbinaryLayerManager p_angle p_otherAngle p_weaponProperties p_scoreableInterface)
+# jsig BasicWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface i64 i64 i64 i64 i64 i64 -> i64
+fn BasicWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface (this p_allbinaryLayerManager p_angle p_otherAngle p_weaponProperties p_scoreableInterface)
     returning i64
     let this = (jI this)
     let p_allbinaryLayerManager = (jI p_allbinaryLayerManager)
@@ -163,8 +163,8 @@ fn BasicWeaponPart__m_getOwnerLayerInterface_0 (this)
     returning i64
     let this = (jI this)
     return (BasicWeaponPart__uget_ownerLayerInterface this)
-# jsig BasicWeaponPart__m_setOwnerLayerInterface_1__pO i64 i64 -> i64
-fn BasicWeaponPart__m_setOwnerLayerInterface_1__pO (this p_ownerLayerInterface)
+# jsig BasicWeaponPart__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer i64 i64 -> i64
+fn BasicWeaponPart__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer (this p_ownerLayerInterface)
     returning i64
     let this = (jI this)
     let p_ownerLayerInterface = (jI p_ownerLayerInterface)
@@ -176,16 +176,16 @@ fn BasicWeaponPart__m_getAnimationInterface_0 (this)
     returning i64
     let this = (jI this)
     return (BasicWeaponPart__uget_animationInterface this)
-# jsig BasicWeaponPart__m_setAnimationInterface_1__pO i64 i64 -> i64
-fn BasicWeaponPart__m_setAnimationInterface_1__pO (this p_animationInterface)
+# jsig BasicWeaponPart__m_setAnimationInterface_1__pO__xAnimation i64 i64 -> i64
+fn BasicWeaponPart__m_setAnimationInterface_1__pO__xAnimation (this p_animationInterface)
     returning i64
     let this = (jI this)
     let p_animationInterface = (jI p_animationInterface)
     local l_animationInterface : i64 = p_animationInterface
     (BasicWeaponPart__uset_animationInterface this (deref l_animationInterface))
     return 0:i64
-# jsig BasicWeaponPart__m_paint_1__pO i64 i64 -> i64
-fn BasicWeaponPart__m_paint_1__pO (this p_graphics)
+# jsig BasicWeaponPart__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn BasicWeaponPart__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -199,12 +199,12 @@ fn BasicWeaponPart__m_paint_1__pO (this p_graphics)
     local l_viewY : i64 = (jm_getY_0 (deref l_viewPosition))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paintXY_3__hOII (BasicWeaponPart__uget_animationInterface this) (deref l_graphics) (deref l_viewX) (deref l_viewY))
+    (jm_paintXY_3__hOII__xGraphics_int_int (BasicWeaponPart__uget_animationInterface this) (deref l_graphics) (deref l_viewX) (deref l_viewY))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicWeaponPart__m_paintThreed_1__pO i64 i64 -> i64
-fn BasicWeaponPart__m_paintThreed_1__pO (this p_graphics)
+# jsig BasicWeaponPart__m_paintThreed_1__pO__xGraphics i64 i64 -> i64
+fn BasicWeaponPart__m_paintThreed_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -215,8 +215,8 @@ fn BasicWeaponPart__m_getWeaponProperties_0 (this)
     returning i64
     let this = (jI this)
     return (BasicWeaponPart__uget_weaponProperties this)
-# jsig BasicWeaponPart__m_setWeaponProperties_1__pO i64 i64 -> i64
-fn BasicWeaponPart__m_setWeaponProperties_1__pO (this p_weaponProperties)
+# jsig BasicWeaponPart__m_setWeaponProperties_1__pO__xWeaponProperties i64 i64 -> i64
+fn BasicWeaponPart__m_setWeaponProperties_1__pO__xWeaponProperties (this p_weaponProperties)
     returning i64
     let this = (jI this)
     let p_weaponProperties = (jI p_weaponProperties)

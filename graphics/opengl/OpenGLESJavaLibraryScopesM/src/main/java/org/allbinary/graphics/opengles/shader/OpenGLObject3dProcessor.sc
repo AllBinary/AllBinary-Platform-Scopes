@@ -36,8 +36,8 @@ fn OpenGLObject3dProcessor__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig OpenGLObject3dProcessor__m_process_2__pOO i64 i64 i64 -> i64
-fn OpenGLObject3dProcessor__m_process_2__pOO (this p_gl p_object3d)
+# jsig OpenGLObject3dProcessor__m_process_2__pOO__xGL10_Any i64 i64 i64 -> i64
+fn OpenGLObject3dProcessor__m_process_2__pOO__xGL10_Any (this p_gl p_object3d)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -45,8 +45,8 @@ fn OpenGLObject3dProcessor__m_process_2__pOO (this p_gl p_object3d)
     local l_gl : i64 = p_gl
     local l_object3d : i64 = p_object3d
     return 0:i64
-# jsig OpenGLObject3dProcessor__m_process_3__pOOI i64 i64 i64 i64 -> i64
-fn OpenGLObject3dProcessor__m_process_3__pOOI (this p_gl p_object3d p_index)
+# jsig OpenGLObject3dProcessor__m_process_3__pOOI__xGL10_Any_int i64 i64 i64 i64 -> i64
+fn OpenGLObject3dProcessor__m_process_3__pOOI__xGL10_Any_int (this p_gl p_object3d p_index)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)

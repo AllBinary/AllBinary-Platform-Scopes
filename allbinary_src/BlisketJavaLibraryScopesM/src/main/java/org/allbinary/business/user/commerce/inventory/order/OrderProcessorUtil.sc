@@ -69,8 +69,8 @@ fn OrderProcessorUtil__s_getInstance_0 ()
     returning i64
     (OrderProcessorUtil__clinit)
     return (OrderProcessorUtil__sget_instance)
-# jsig OrderProcessorUtil__m_process_2__pSO i64 i64 i64 -> i64
-fn OrderProcessorUtil__m_process_2__pSO (this p_userName p_order)
+# jsig OrderProcessorUtil__m_process_2__pSO__xString_Order i64 i64 i64 -> i64
+fn OrderProcessorUtil__m_process_2__pSO__xString_Order (this p_userName p_order)
     returning i64
     let this = (jI this)
     let p_userName = (jI p_userName)

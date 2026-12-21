@@ -139,11 +139,11 @@ fn CategoryRequestHelper__m_getXmlData_0 (this)
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_TAGHELPER (LogConfigTypeFactory__s_getInstance_0))))
-                (jm_putF_3__hSOS (CategoryRequestHelper__uget_logUtil this) (XmlDocumentHelper__s_toString_1__hO (deref l_document)) this (jr_str "getXmlData()"))
+                (jm_putF_3__hSOS (CategoryRequestHelper__uget_logUtil this) (XmlDocumentHelper__s_toString_1__hO__xDocument (deref l_document)) this (jr_str "getXmlData()"))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
-            (jm_setCategoryLoader_1__hO this (deref l_requestNode))
+            (jm_setCategoryLoader_1__hO__xNode this (deref l_requestNode))
             if ((deref jexc) != 0:i64)
                 break;
             local l_parentCategoryNode : i64 = (DomSearchHelper__s_getNode_2__hSU (jgetf_PARENT (deref l_categoryData)) (jm_getChildNodes_0 (deref l_requestNode)))
@@ -152,7 +152,7 @@ fn CategoryRequestHelper__m_getXmlData_0 (this)
             local l_categoryNode : i64 = (DomSearchHelper__s_getNode_2__hSU (jgetf_NAME (deref l_categoryData)) (jm_getChildNodes_0 (deref l_parentCategoryNode)))
             if ((deref jexc) != 0:i64)
                 break;
-            (CategoryRequestHelper__uset_categoryInterface this (jm_getRootInstanceFromNode_1__hO (StoreCategoryFactory__new_1 (CategoryRequestHelper__uget_transformInfoInterface this)) (deref l_categoryNode)))
+            (CategoryRequestHelper__uset_categoryInterface this (jm_getRootInstanceFromNode_1__hO__xNode (StoreCategoryFactory__new_1 (CategoryRequestHelper__uget_transformInfoInterface this)) (deref l_categoryNode)))
             if ((deref jexc) != 0:i64)
                 break;
             (CategoryRequestHelper__uset_categoryInterface this (jm_get_1__hO (CategoryRequestHelper__uget_categoryLoaderInterface this) (CategoryRequestHelper__uget_categoryInterface this)))
@@ -175,7 +175,7 @@ fn CategoryRequestHelper__m_getXmlData_0 (this)
                     if ((deref jexc) != 0:i64)
                         break;
                     _;
-                (CategoryRequestHelper__uset_childCategoryInterface this (jm_getInstance_1__hO (StoreCategoryFactory__new_1 (CategoryRequestHelper__uget_transformInfoInterface this)) (deref l_childCategoryNode)))
+                (CategoryRequestHelper__uset_childCategoryInterface this (jm_getInstance_1__hO__xNode (StoreCategoryFactory__new_1 (CategoryRequestHelper__uget_transformInfoInterface this)) (deref l_childCategoryNode)))
                 if ((deref jexc) != 0:i64)
                     break;
                 if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_TAGHELPER (LogConfigTypeFactory__s_getInstance_0))))
@@ -204,8 +204,8 @@ fn CategoryRequestHelper__m_getXmlData_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CategoryRequestHelper__m_setCategoryLoader_1__pO i64 i64 -> i64
-fn CategoryRequestHelper__m_setCategoryLoader_1__pO (this p_requestNode)
+# jsig CategoryRequestHelper__m_setCategoryLoader_1__pO__xNode i64 i64 -> i64
+fn CategoryRequestHelper__m_setCategoryLoader_1__pO__xNode (this p_requestNode)
     returning i64
     let this = (jI this)
     let p_requestNode = (jI p_requestNode)
@@ -214,7 +214,7 @@ fn CategoryRequestHelper__m_setCategoryLoader_1__pO (this p_requestNode)
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_storeNameNode) != 0:i64)))
-        local l_storeName : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_storeNameNode))
+        local l_storeName : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_storeNameNode))
         if ((deref jexc) != 0:i64)
             return 0:i64
         if (jt (jb ((deref l_storeName) != 0:i64)))
@@ -232,7 +232,7 @@ fn CategoryRequestHelper__m_setCategoryLoader_1__pO (this p_requestNode)
             local l_storeCategoryFactory : i64 = (StoreCategoryFactory__new_1 (CategoryRequestHelper__uget_transformInfoInterface this))
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            (CategoryRequestHelper__uset_categoryLoaderInterface this (CategoryLoaderFactory__s_getInstance_1__hO (deref l_storeCategoryFactory)))
+            (CategoryRequestHelper__uset_categoryLoaderInterface this (CategoryLoaderFactory__s_getInstance_1__hO__xStoreCategoryFactory (deref l_storeCategoryFactory)))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -335,7 +335,7 @@ fn CategoryRequestHelper__m_viewCategory_0 (this)
         local l_document : i64 = (jm_toXmlDoc_0 (CategoryComponent__new_1 (CategoryRequestHelper__uget_childCategoryInterface this)))
         if ((deref jexc) != 0:i64)
             break;
-        local l_xmlString : i64 = (XmlDocumentHelper__s_toString_1__hO (deref l_document))
+        local l_xmlString : i64 = (XmlDocumentHelper__s_toString_1__hO__xDocument (deref l_document))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLTAGS (LogConfigTypeFactory__s_getInstance_0))))

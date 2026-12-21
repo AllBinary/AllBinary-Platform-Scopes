@@ -70,8 +70,8 @@ fn UpdateValidationView__m_toValidationInfoDoc_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig UpdateValidationView__m_toValidationInfoNode_1__pO i64 i64 -> i64
-fn UpdateValidationView__m_toValidationInfoNode_1__pO (this p_document)
+# jsig UpdateValidationView__m_toValidationInfoNode_1__pO__xDocument i64 i64 -> i64
+fn UpdateValidationView__m_toValidationInfoNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)

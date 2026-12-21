@@ -162,11 +162,11 @@ fn AbSqlTableUtil__m_getOutputStream_2__pSS (this p_backupPath p_tableName)
         local l_backupFilePath : i64 = (AbPath__new_2 (deref l_backupPath) (deref l_fileName))
         if ((deref jexc) != 0:i64)
             break;
-        local l_backupFile : i64 = (AbFile__s_createAbFile_1__hO (deref l_backupFilePath))
+        local l_backupFile : i64 = (AbFile__s_createAbFile_1__hO__xAbPath (deref l_backupFilePath))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_exists_0 (deref l_backupFile)))
-            (jm_backupFile_3__hOSS this (deref l_backupFilePath) (deref l_backupPath) (deref l_tableName))
+            (jm_backupFile_3__hOSS__xAbPath_String_String this (deref l_backupFilePath) (deref l_backupPath) (deref l_tableName))
             if ((deref jexc) != 0:i64)
                 break;
             (jm_delete_0 (deref l_backupFile))
@@ -192,8 +192,8 @@ fn AbSqlTableUtil__m_getOutputStream_2__pSS (this p_backupPath p_tableName)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AbSqlTableUtil__m_backupFile_3__pOSS i64 i64 i64 i64 -> i64
-fn AbSqlTableUtil__m_backupFile_3__pOSS (this p_path p_backupPath p_tableName)
+# jsig AbSqlTableUtil__m_backupFile_3__pOSS__xAbPath_String_String i64 i64 i64 i64 -> i64
+fn AbSqlTableUtil__m_backupFile_3__pOSS__xAbPath_String_String (this p_path p_backupPath p_tableName)
     returning i64
     let this = (jI this)
     let p_path = (jI p_path)
@@ -248,7 +248,7 @@ fn AbSqlTableUtil__m_backupFile_3__pOSS (this p_path p_backupPath p_tableName)
             if ((deref jexc) != 0:i64)
                 break;
             _;
-        (Directory__s_create_1__hO (deref l_backupAbPath))
+        (Directory__s_create_1__hO__xAbPath (deref l_backupAbPath))
         if ((deref jexc) != 0:i64)
             break;
         local l_backupFileBak : i64 = (AbFile__s_createAbFile_1__hS (jm_toFileSystemString_0 (deref l_backupAbPath)))
@@ -257,7 +257,7 @@ fn AbSqlTableUtil__m_backupFile_3__pOSS (this p_path p_backupPath p_tableName)
         (jm_createNewFile_0 (deref l_backupFileBak))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_copy_2__hOO (FileUtil__s_getInstance_0) (deref l_path) (deref l_backupAbPath))
+        (jm_copy_2__hOO__xAbPath_AbPath (FileUtil__s_getInstance_0) (deref l_path) (deref l_backupAbPath))
         if ((deref jexc) != 0:i64)
             break;
         return 1:i64
@@ -314,8 +314,8 @@ fn AbSqlTableUtil__m_convertNewLines_1__pS (this p_value)
             return 0:i64
         _;
     return (jm_toString_0 (deref l_stringBuffer))
-# jsig AbSqlTableUtil__m_backupTable_1__pO i64 i64 -> i64
-fn AbSqlTableUtil__m_backupTable_1__pO (this p_abSqlTable)
+# jsig AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable i64 i64 -> i64
+fn AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable (this p_abSqlTable)
     returning i64
     let this = (jI this)
     let p_abSqlTable = (jI p_abSqlTable)
@@ -329,7 +329,7 @@ fn AbSqlTableUtil__m_backupTable_1__pO (this p_abSqlTable)
         local l_path : i64 = (jr_concat (URLGLOBALS__s_getMainPath_0) (jgetf_BACKUP_PATH (PATH_GLOBALS__s_getInstance_0)))
         if ((deref jexc) != 0:i64)
             break;
-        if (jt (jnot (Directory__s_create_1__hO (AbPath__new_1 (deref l_path)))))
+        if (jt (jnot (Directory__s_create_1__hO__xAbPath (AbPath__new_1 (deref l_path)))))
             if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLLOGGING (LogConfigTypeFactory__s_getInstance_0))))
                 (jm_putF_3__hSOS (AbSqlTableUtil__uget_logUtil this) (jr_concat (AbSqlTableUtil__uget_ERROR_CREATING this) (deref l_path)) this (AbSqlTableUtil__uget_METHOD_BACKUP_TABLE this))
                 if ((deref jexc) != 0:i64)
@@ -405,7 +405,7 @@ fn AbSqlTableUtil__m_backupTable_1__pO (this p_abSqlTable)
                 break;
         if ((deref jexc) != 0:i64)
             break;
-        (jm_close_1__hO (StreamUtil__s_getInstance_0) (deref l_outputStream))
+        (jm_close_1__hO__xOutputStream (StreamUtil__s_getInstance_0) (deref l_outputStream))
         if ((deref jexc) != 0:i64)
             break;
         return (jr_concat (jr_concat (AbSqlTableUtil__uget_TABLE_LABEL this) (deref l_tableName)) (AbSqlTableUtil__uget_BACKUP_SUCCESS this))
@@ -421,8 +421,8 @@ fn AbSqlTableUtil__m_backupTable_1__pO (this p_abSqlTable)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AbSqlTableUtil__m_restoreTable_2__pOO i64 i64 i64 -> i64
-fn AbSqlTableUtil__m_restoreTable_2__pOO (this p_abSqlTable p_portion)
+# jsig AbSqlTableUtil__m_restoreTable_2__pOO__xAbSqlTable_Portion i64 i64 i64 -> i64
+fn AbSqlTableUtil__m_restoreTable_2__pOO__xAbSqlTable_Portion (this p_abSqlTable p_portion)
     returning i64
     let this = (jI this)
     let p_abSqlTable = (jI p_abSqlTable)
@@ -440,7 +440,7 @@ fn AbSqlTableUtil__m_restoreTable_2__pOO (this p_abSqlTable p_portion)
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_current) == 0:i64)))
-            if (jt (Directory__s_create_1__hO (AbPath__new_1 (deref l_path))))
+            if (jt (Directory__s_create_1__hO__xAbPath (AbPath__new_1 (deref l_path))))
                 if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLLOGGING (LogConfigTypeFactory__s_getInstance_0))))
                     (jm_putF_3__hSOS (AbSqlTableUtil__uget_logUtil this) (jr_concat (AbSqlTableUtil__uget_ERROR_CREATING this) (deref l_path)) this (AbSqlTableUtil__uget_METHOD_RESTORE_TABLE this))
                     if ((deref jexc) != 0:i64)

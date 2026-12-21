@@ -46,8 +46,8 @@ fn RaceTracksPathPrinter__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig RaceTracksPathPrinter__m_printPath_1__pO i64 i64 -> i64
-fn RaceTracksPathPrinter__m_printPath_1__pO (this p_list)
+# jsig RaceTracksPathPrinter__m_printPath_1__pO__xBasicArrayList i64 i64 -> i64
+fn RaceTracksPathPrinter__m_printPath_1__pO__xBasicArrayList (this p_list)
     returning i64
     let this = (jI this)
     let p_list = (jI p_list)
@@ -74,8 +74,8 @@ fn RaceTracksPathPrinter__m_printPath_1__pO (this p_list)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RaceTracksPathPrinter__m_printPaths_1__pO i64 i64 -> i64
-fn RaceTracksPathPrinter__m_printPaths_1__pO (this p_list)
+# jsig RaceTracksPathPrinter__m_printPaths_1__pO__xBasicArrayList i64 i64 -> i64
+fn RaceTracksPathPrinter__m_printPaths_1__pO__xBasicArrayList (this p_list)
     returning i64
     let this = (jI this)
     let p_list = (jI p_list)
@@ -95,7 +95,7 @@ fn RaceTracksPathPrinter__m_printPaths_1__pO (this p_list)
         (jr_println (jm_toString_0 (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jr_str " Path ")) (deref l_index)) (jgetf_COLON_SEP (CommonLabels__s_getInstance_0)))))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_printPath_1__hO this (jm_get_1__hI (deref l_list) (deref l_index)))
+        (jm_printPath_1__hO__xBasicArrayList this (jm_get_1__hI (deref l_list) (deref l_index)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

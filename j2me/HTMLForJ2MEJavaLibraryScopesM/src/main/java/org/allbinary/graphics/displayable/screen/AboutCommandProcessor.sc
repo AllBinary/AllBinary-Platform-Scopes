@@ -65,8 +65,8 @@ fn AboutCommandProcessor__s_getInstance_0 ()
     returning i64
     (AboutCommandProcessor__clinit)
     return (AboutCommandProcessor__sget_instance)
-# jsig AboutCommandProcessor__m_process_3__pOOO i64 i64 i64 i64 -> i64
-fn AboutCommandProcessor__m_process_3__pOOO (this p_midletCommandListener p_command p_canvas)
+# jsig AboutCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas i64 i64 i64 i64 -> i64
+fn AboutCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas (this p_midletCommandListener p_command p_canvas)
     returning i64
     let this = (jI this)
     let p_midletCommandListener = (jI p_midletCommandListener)
@@ -75,7 +75,7 @@ fn AboutCommandProcessor__m_process_3__pOOO (this p_midletCommandListener p_comm
     local l_midletCommandListener : i64 = p_midletCommandListener
     local l_command : i64 = p_command
     local l_canvas : i64 = p_canvas
-    (jm_commandAction_2__hOO (deref l_midletCommandListener) (deref l_command) (deref l_canvas))
+    (jm_commandAction_2__hOO__xCommand_Canvas (deref l_midletCommandListener) (deref l_command) (deref l_canvas))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

@@ -70,7 +70,7 @@ fn WorkAreaJPanel__init_4 (this p_name p_dimension p_x p_y)
         if ((deref jexc) != 0:i64)
             break;
         (WorkAreaJPanel__uset_name this (deref l_name))
-        (jm_initMyComponents_1__hO this (deref l_dimension))
+        (jm_initMyComponents_1__hO__xDimension this (deref l_dimension))
         if ((deref jexc) != 0:i64)
             break;
         (WorkAreaJPanel__uset_workAreaJTreeJPanel this (WorkAreaJTreeJPanel__new_1 (WorkAreaJPanel__uget_name this)))
@@ -79,14 +79,14 @@ fn WorkAreaJPanel__init_4 (this p_name p_dimension p_x p_y)
         local l_canvasJPanel : i64 = (CanvasJPanel__new_4 (WorkAreaJPanel__uget_workAreaJTreeJPanel this) (jm_getSize_0 this) (deref l_x) (deref l_y))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (WorkAreaJPanel__uget_canvasJPanelList this) (deref l_canvasJPanel))
+        (jm_add_1__hO__xCanvasJPanel (WorkAreaJPanel__uget_canvasJPanelList this) (deref l_canvasJPanel))
         if ((deref jexc) != 0:i64)
             break;
         (WorkAreaJPanel__uset_selectedFrame this 0:i64)
         (jm_set_1__hO (WorkAreaJPanel__uget_propertiesJPanel this) (WorkAreaJPanel__uget_workAreaJTreeJPanel this))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (WorkAreaJPanel__uget_canvasHolderJPanel this) (deref l_canvasJPanel))
+        (jm_add_1__hO__xComponent (WorkAreaJPanel__uget_canvasHolderJPanel this) (deref l_canvasJPanel))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -132,7 +132,7 @@ fn WorkAreaJPanel__init_2 (this p_workAreaDom p_dimension)
         (WorkAreaJPanel__uset_name this (jm_getName_0 (deref l_workAreaDom)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_initMyComponents_1__hO this (deref l_dimension))
+        (jm_initMyComponents_1__hO__xDimension this (deref l_dimension))
         if ((deref jexc) != 0:i64)
             break;
         local l_canvasNodeList : i64 = (jm_getCanvasNodes_0 (deref l_workAreaDom))
@@ -142,12 +142,12 @@ fn WorkAreaJPanel__init_2 (this p_workAreaDom p_dimension)
         if ((deref jexc) != 0:i64)
             break;
         local l_index : i64 = 0:i64
-        local jfirst_N75398 : bool = true
+        local jfirst_N75513 : bool = true
         loop ()
-            if (not (deref jfirst_N75398))
+            if (not (deref jfirst_N75513))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N75398 = false
+            jfirst_N75513 = false
             if (not (jt (jb ((deref l_index) < (deref l_numberOfFrames)))))
                 break;
             local l_node : i64 = (jm_get_1__hI (deref l_canvasNodeList) (deref l_index))
@@ -156,14 +156,14 @@ fn WorkAreaJPanel__init_2 (this p_workAreaDom p_dimension)
             local l_canvasJPanel : i64 = (CanvasJPanel__new_3 (WorkAreaJPanel__uget_workAreaJTreeJPanel this) (jm_getSize_0 this) (CanvasDom__new_1 (deref l_node)))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_add_1__hO (WorkAreaJPanel__uget_canvasJPanelList this) (deref l_canvasJPanel))
+            (jm_add_1__hO__xCanvasJPanel (WorkAreaJPanel__uget_canvasJPanelList this) (deref l_canvasJPanel))
             if ((deref jexc) != 0:i64)
                 break;
             repeat;
         if ((deref jexc) != 0:i64)
             break;
         (WorkAreaJPanel__uset_selectedFrame this 0:i64)
-        (jm_add_1__hO (WorkAreaJPanel__uget_canvasHolderJPanel this) (jm_getCurrentFrame_0 this))
+        (jm_add_1__hO__xComponent (WorkAreaJPanel__uget_canvasHolderJPanel this) (jm_getCurrentFrame_0 this))
         if ((deref jexc) != 0:i64)
             break;
         (jm_set_1__hO (WorkAreaJPanel__uget_propertiesJPanel this) (WorkAreaJPanel__uget_workAreaJTreeJPanel this))
@@ -196,8 +196,8 @@ fn WorkAreaJPanel__new_2 (p_workAreaDom p_dimension)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig WorkAreaJPanel__m_initMyComponents_1__pO i64 i64 -> i64
-fn WorkAreaJPanel__m_initMyComponents_1__pO (this p_dimension)
+# jsig WorkAreaJPanel__m_initMyComponents_1__pO__xDimension i64 i64 -> i64
+fn WorkAreaJPanel__m_initMyComponents_1__pO__xDimension (this p_dimension)
     returning i64
     let this = (jI this)
     let p_dimension = (jI p_dimension)
@@ -208,13 +208,13 @@ fn WorkAreaJPanel__m_initMyComponents_1__pO (this p_dimension)
     (WorkAreaJPanel__uset_canvasHolderJPanel this (JPanel__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setSize_1__hO (WorkAreaJPanel__uget_canvasHolderJPanel this) (deref l_dimension))
+    (jm_setSize_1__hO__xDimension (WorkAreaJPanel__uget_canvasHolderJPanel this) (deref l_dimension))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO (WorkAreaJPanel__uget_canvasHolderJPanel this) (GridLayout__new_2 1:i64 1:i64))
+    (jm_setLayout_1__hO__xGridLayout (WorkAreaJPanel__uget_canvasHolderJPanel this) (GridLayout__new_2 1:i64 1:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setSize_1__hO this (deref l_dimension))
+    (jm_setSize_1__hO__xDimension this (deref l_dimension))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (WorkAreaJPanel__uset_canvasJPanelList this (LinkedList__new_0))
@@ -226,7 +226,7 @@ fn WorkAreaJPanel__m_initMyComponents_1__pO (this p_dimension)
     local l_gridBagConstraints : i64 = (GridBagConstraints__new_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO (WorkAreaJPanel__uget_innerJPanel this) (deref l_gridBagLayout))
+    (jm_setLayout_1__hO__xGridBagLayout (WorkAreaJPanel__uget_innerJPanel this) (deref l_gridBagLayout))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jsetf_gridx (deref l_gridBagConstraints) 0:i64)
@@ -238,10 +238,10 @@ fn WorkAreaJPanel__m_initMyComponents_1__pO (this p_dimension)
     local l_toolJPanel : i64 = (ToolJPanel__new_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setConstraints_2__hOO (deref l_gridBagLayout) (deref l_toolJPanel) (deref l_gridBagConstraints))
+    (jm_setConstraints_2__hOO__xToolJPanel_GridBagConstraints (deref l_gridBagLayout) (deref l_toolJPanel) (deref l_gridBagConstraints))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_1__hO (WorkAreaJPanel__uget_innerJPanel this) (deref l_toolJPanel))
+    (jm_add_1__hO__xToolJPanel (WorkAreaJPanel__uget_innerJPanel this) (deref l_toolJPanel))
     if ((deref jexc) != 0:i64)
         return 0:i64
     l_gridBagConstraints = (GridBagConstraints__new_0)
@@ -277,7 +277,7 @@ fn WorkAreaJPanel__m_initMyComponents_1__pO (this p_dimension)
     (jm_add_1__hO (WorkAreaJPanel__uget_innerJPanel this) (WorkAreaJPanel__uget_propertiesJPanel this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (MyCanvasEventService__s_addListener_1__hO this)
+    (MyCanvasEventService__s_addListener_1__hO__xMyCanvasEventListener this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -292,12 +292,12 @@ fn WorkAreaJPanel__m_getCanvasHashMap_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N77447 : bool = true
+    local jfirst_N77562 : bool = true
     loop ()
-        if (not (deref jfirst_N77447))
+        if (not (deref jfirst_N77562))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N77447 = false
+        jfirst_N77562 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_canvasJPanel : i64 = (jm_get_1__hI (WorkAreaJPanel__uget_canvasJPanelList this) (deref l_index))
@@ -352,7 +352,7 @@ fn WorkAreaJPanel__m_disableCanvas_0 (this)
 fn WorkAreaJPanel__m_enableCanvas_0 (this)
     returning i64
     let this = (jI this)
-    (jm_add_1__hO (WorkAreaJPanel__uget_canvasHolderJPanel this) (jm_getCurrentFrame_0 this))
+    (jm_add_1__hO__xComponent (WorkAreaJPanel__uget_canvasHolderJPanel this) (jm_getCurrentFrame_0 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -392,12 +392,12 @@ fn WorkAreaJPanel__m_changeZoom_1__pI (this p_factor)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N78385 : bool = true
+    local jfirst_N78500 : bool = true
     loop ()
-        if (not (deref jfirst_N78385))
+        if (not (deref jfirst_N78500))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N78385 = false
+        jfirst_N78500 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_canvasJPanel : i64 = (jm_get_1__hI (WorkAreaJPanel__uget_canvasJPanelList this) (deref l_index))
@@ -415,14 +415,14 @@ fn WorkAreaJPanel__m_getCurrentFrame_0 (this)
     returning i64
     let this = (jI this)
     return (jm_get_1__hI (WorkAreaJPanel__uget_canvasJPanelList this) (WorkAreaJPanel__uget_selectedFrame this))
-# jsig WorkAreaJPanel__m_initDuplicate_1__pO i64 i64 -> i64
-fn WorkAreaJPanel__m_initDuplicate_1__pO (this p_newCanvasJPanel)
+# jsig WorkAreaJPanel__m_initDuplicate_1__pO__xCanvasJPanel i64 i64 -> i64
+fn WorkAreaJPanel__m_initDuplicate_1__pO__xCanvasJPanel (this p_newCanvasJPanel)
     returning i64
     let this = (jI this)
     let p_newCanvasJPanel = (jI p_newCanvasJPanel)
     local l_newCanvasJPanel : i64 = p_newCanvasJPanel
     if (jt (jb ((deref l_newCanvasJPanel) != 0:i64)))
-        (jm_add_1__hO (WorkAreaJPanel__uget_canvasJPanelList this) (deref l_newCanvasJPanel))
+        (jm_add_1__hO__xCanvasJPanel (WorkAreaJPanel__uget_canvasJPanelList this) (deref l_newCanvasJPanel))
         if ((deref jexc) != 0:i64)
             return 0:i64
         (jm_select_1__hI this (ji ((jm_size_0 (WorkAreaJPanel__uget_canvasJPanelList this)) - 1:i64)))
@@ -430,8 +430,8 @@ fn WorkAreaJPanel__m_initDuplicate_1__pO (this p_newCanvasJPanel)
             return 0:i64
         _;
     return 0:i64
-# jsig WorkAreaJPanel__m_duplicate_1__pO i64 i64 -> i64
-fn WorkAreaJPanel__m_duplicate_1__pO (this p_treeNode)
+# jsig WorkAreaJPanel__m_duplicate_1__pO__xMutableTreeNode i64 i64 -> i64
+fn WorkAreaJPanel__m_duplicate_1__pO__xMutableTreeNode (this p_treeNode)
     returning i64
     let this = (jI this)
     let p_treeNode = (jI p_treeNode)
@@ -439,8 +439,8 @@ fn WorkAreaJPanel__m_duplicate_1__pO (this p_treeNode)
     local l_canvasJPanelHashMap : i64 = (jm_getCanvasHashMap_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    if (jt (jm_containsKey_1__hO (deref l_canvasJPanelHashMap) (deref l_treeNode)))
-        local l_frameInteger : i64 = (jm_get_1__hO (deref l_canvasJPanelHashMap) (deref l_treeNode))
+    if (jt (jm_containsKey_1__hO__xMutableTreeNode (deref l_canvasJPanelHashMap) (deref l_treeNode)))
+        local l_frameInteger : i64 = (jm_get_1__hO__xMutableTreeNode (deref l_canvasJPanelHashMap) (deref l_treeNode))
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_canvasJPanel : i64 = (jm_get_1__hI (WorkAreaJPanel__uget_canvasJPanelList this) (jm_intValue_0 (deref l_frameInteger)))
@@ -461,12 +461,12 @@ fn WorkAreaJPanel__m_autoRotate_2__pII (this p_increments p_totalAngle)
     local l_totalAngle : i64 = p_totalAngle
     local l_incrementAngle : i64 = (jidiv (deref l_totalAngle) (deref l_increments))
     local l_index : i64 = 1:i64
-    local jfirst_N79237 : bool = true
+    local jfirst_N79352 : bool = true
     loop ()
-        if (not (deref jfirst_N79237))
+        if (not (deref jfirst_N79352))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N79237 = false
+        jfirst_N79352 = false
         if (not (jt (jb ((deref l_index) < (deref l_increments)))))
             break;
         local l_canvasJPanel : i64 = (jm_getCurrentFrame_0 this)
@@ -478,7 +478,7 @@ fn WorkAreaJPanel__m_autoRotate_2__pII (this p_increments p_totalAngle)
         (jm_setAngle_1__hI (deref l_newCanvasJPanel) (ji ((deref l_incrementAngle) * (deref l_index))))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_initDuplicate_1__hO this (deref l_newCanvasJPanel))
+        (jm_initDuplicate_1__hO__xCanvasJPanel this (deref l_newCanvasJPanel))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
@@ -505,12 +505,12 @@ fn WorkAreaJPanel__m_autoExplode_2__pII (this p_numberOfFrames p_explodeType)
     local l_numberOfFrames : i64 = p_numberOfFrames
     local l_explodeType : i64 = p_explodeType
     local l_index : i64 = 1:i64
-    local jfirst_N79638 : bool = true
+    local jfirst_N79753 : bool = true
     loop ()
-        if (not (deref jfirst_N79638))
+        if (not (deref jfirst_N79753))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N79638 = false
+        jfirst_N79753 = false
         if (not (jt (jb ((deref l_index) < (deref l_numberOfFrames)))))
             break;
         local l_canvasJPanel : i64 = (jm_getCurrentFrame_0 this)
@@ -522,7 +522,7 @@ fn WorkAreaJPanel__m_autoExplode_2__pII (this p_numberOfFrames p_explodeType)
         (jm_explode_2__hII (deref l_newCanvasJPanel) (ji ((deref l_index) + 1:i64)) (deref l_explodeType))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_initDuplicate_1__hO this (deref l_newCanvasJPanel))
+        (jm_initDuplicate_1__hO__xCanvasJPanel this (deref l_newCanvasJPanel))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
@@ -542,7 +542,7 @@ fn WorkAreaJPanel__m_autoMirror_0 (this)
     (jm_mirror_0 (deref l_newCanvasJPanel))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_initDuplicate_1__hO this (deref l_newCanvasJPanel))
+    (jm_initDuplicate_1__hO__xCanvasJPanel this (deref l_newCanvasJPanel))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -560,7 +560,7 @@ fn WorkAreaJPanel__m_select_1__pI (this p_index)
             (jm_removeAll_0 (WorkAreaJPanel__uget_canvasHolderJPanel this))
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            (jm_add_1__hO (WorkAreaJPanel__uget_canvasHolderJPanel this) (deref l_canvasJPanel))
+            (jm_add_1__hO__xCanvasJPanel (WorkAreaJPanel__uget_canvasHolderJPanel this) (deref l_canvasJPanel))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             (WorkAreaJPanel__uset_selectedFrame this (deref l_index))
@@ -576,8 +576,8 @@ fn WorkAreaJPanel__m_select_1__pI (this p_index)
             _;
         _;
     return 0:i64
-# jsig WorkAreaJPanel__m_select_1__pO i64 i64 -> i64
-fn WorkAreaJPanel__m_select_1__pO (this p_treeNode)
+# jsig WorkAreaJPanel__m_select_1__pO__xMutableTreeNode i64 i64 -> i64
+fn WorkAreaJPanel__m_select_1__pO__xMutableTreeNode (this p_treeNode)
     returning i64
     let this = (jI this)
     let p_treeNode = (jI p_treeNode)
@@ -585,7 +585,7 @@ fn WorkAreaJPanel__m_select_1__pO (this p_treeNode)
     local l_canvasJPanelHashMap : i64 = (jm_getCanvasHashMap_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_frameInteger : i64 = (jm_get_1__hO (deref l_canvasJPanelHashMap) (deref l_treeNode))
+    local l_frameInteger : i64 = (jm_get_1__hO__xMutableTreeNode (deref l_canvasJPanelHashMap) (deref l_treeNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_frameInteger) != 0:i64)))
@@ -615,7 +615,7 @@ fn WorkAreaJPanel__m_toDocument_0 (this)
     local l_nameTextNode : i64 = (jm_createTextNode_1__hS (WorkAreaJPanel__sget_document) (WorkAreaJPanel__uget_name this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_nameNode) (deref l_nameTextNode))
+    (jm_appendChild_1__hO__xNode (deref l_nameNode) (deref l_nameTextNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_framesNode : i64 = (jm_createElement_1__hS (WorkAreaJPanel__sget_document) (WorkAreaDom__sget_FRAMES))
@@ -625,12 +625,12 @@ fn WorkAreaJPanel__m_toDocument_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N81123 : bool = true
+    local jfirst_N81238 : bool = true
     loop ()
-        if (not (deref jfirst_N81123))
+        if (not (deref jfirst_N81238))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N81123 = false
+        jfirst_N81238 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_canvasJPanel : i64 = (jm_get_1__hI (WorkAreaJPanel__uget_canvasJPanelList this) (deref l_index))
@@ -642,13 +642,13 @@ fn WorkAreaJPanel__m_toDocument_0 (this)
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_workAreaNode) (deref l_nameNode))
+    (jm_appendChild_1__hO__xNode (deref l_workAreaNode) (deref l_nameNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_workAreaNode) (deref l_framesNode))
+    (jm_appendChild_1__hO__xNode (deref l_workAreaNode) (deref l_framesNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (WorkAreaJPanel__sget_document) (deref l_workAreaNode))
+    (jm_appendChild_1__hO__xNode (WorkAreaJPanel__sget_document) (deref l_workAreaNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (WorkAreaJPanel__uget_document this)
@@ -659,18 +659,18 @@ fn WorkAreaJPanel__m_initComponents_0 (this)
     (WorkAreaJPanel__uset_innerJPanel this (JPanel__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (WorkAreaJPanel__u_setLayout_1__hO this (GridLayout__new_2 1:i64 1:i64))
+    (WorkAreaJPanel__u_setLayout_1__hO__xGridLayout this (GridLayout__new_2 1:i64 1:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addKeyListener_1__hO (WorkAreaJPanel__uget_innerJPanel this) (WorkAreaJPanel_1__new_1 this))
+    (jm_addKeyListener_1__hO__xKeyAdapter (WorkAreaJPanel__uget_innerJPanel this) (WorkAreaJPanel_1__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (WorkAreaJPanel__u_add_1__hO this (WorkAreaJPanel__uget_innerJPanel this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WorkAreaJPanel__m_innerJPanelKeyReleased_1__pO i64 i64 -> i64
-fn WorkAreaJPanel__m_innerJPanelKeyReleased_1__pO (this p_evt)
+# jsig WorkAreaJPanel__m_innerJPanelKeyReleased_1__pO__xAwtKeyEvent i64 i64 -> i64
+fn WorkAreaJPanel__m_innerJPanelKeyReleased_1__pO__xAwtKeyEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -679,8 +679,8 @@ fn WorkAreaJPanel__m_innerJPanelKeyReleased_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WorkAreaJPanel__m_innerJPanelKeyPressed_1__pO i64 i64 -> i64
-fn WorkAreaJPanel__m_innerJPanelKeyPressed_1__pO (this p_evt)
+# jsig WorkAreaJPanel__m_innerJPanelKeyPressed_1__pO__xAwtKeyEvent i64 i64 -> i64
+fn WorkAreaJPanel__m_innerJPanelKeyPressed_1__pO__xAwtKeyEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -689,8 +689,8 @@ fn WorkAreaJPanel__m_innerJPanelKeyPressed_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WorkAreaJPanel__m_innerJPanelKeyTyped_1__pO i64 i64 -> i64
-fn WorkAreaJPanel__m_innerJPanelKeyTyped_1__pO (this p_evt)
+# jsig WorkAreaJPanel__m_innerJPanelKeyTyped_1__pO__xAwtKeyEvent i64 i64 -> i64
+fn WorkAreaJPanel__m_innerJPanelKeyTyped_1__pO__xAwtKeyEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -699,32 +699,32 @@ fn WorkAreaJPanel__m_innerJPanelKeyTyped_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WorkAreaJPanel__m_keyPressed_1__pO i64 i64 -> i64
-fn WorkAreaJPanel__m_keyPressed_1__pO (this p_keyEvent)
+# jsig WorkAreaJPanel__m_keyPressed_1__pO__xAwtKeyEvent i64 i64 -> i64
+fn WorkAreaJPanel__m_keyPressed_1__pO__xAwtKeyEvent (this p_keyEvent)
     returning i64
     let this = (jI this)
     let p_keyEvent = (jI p_keyEvent)
     local l_keyEvent : i64 = p_keyEvent
-    (jm_keyPressed_1__hO (jm_getCurrentFrame_0 this) (deref l_keyEvent))
+    (jm_keyPressed_1__hO__xAwtKeyEvent (jm_getCurrentFrame_0 this) (deref l_keyEvent))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WorkAreaJPanel__m_keyReleased_1__pO i64 i64 -> i64
-fn WorkAreaJPanel__m_keyReleased_1__pO (this p_keyEvent)
+# jsig WorkAreaJPanel__m_keyReleased_1__pO__xAwtKeyEvent i64 i64 -> i64
+fn WorkAreaJPanel__m_keyReleased_1__pO__xAwtKeyEvent (this p_keyEvent)
     returning i64
     let this = (jI this)
     let p_keyEvent = (jI p_keyEvent)
     local l_keyEvent : i64 = p_keyEvent
     return 0:i64
-# jsig WorkAreaJPanel__m_keyTyped_1__pO i64 i64 -> i64
-fn WorkAreaJPanel__m_keyTyped_1__pO (this p_keyEvent)
+# jsig WorkAreaJPanel__m_keyTyped_1__pO__xAwtKeyEvent i64 i64 -> i64
+fn WorkAreaJPanel__m_keyTyped_1__pO__xAwtKeyEvent (this p_keyEvent)
     returning i64
     let this = (jI this)
     let p_keyEvent = (jI p_keyEvent)
     local l_keyEvent : i64 = p_keyEvent
     return 0:i64
-# jsig WorkAreaJPanel__m_delete_1__pO i64 i64 -> i64
-fn WorkAreaJPanel__m_delete_1__pO (this p_evt)
+# jsig WorkAreaJPanel__m_delete_1__pO__xMyCanvasEvent i64 i64 -> i64
+fn WorkAreaJPanel__m_delete_1__pO__xMyCanvasEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -747,8 +747,8 @@ fn WorkAreaJPanel__m_delete_1__pO (this p_evt)
             return 0:i64
         _;
     return 0:i64
-# jsig WorkAreaJPanel__m_duplicate_1__pO i64 i64 -> i64
-fn WorkAreaJPanel__m_duplicate_1__pO (this p_evt)
+# jsig WorkAreaJPanel__m_duplicate_1__pO__xMyCanvasEvent i64 i64 -> i64
+fn WorkAreaJPanel__m_duplicate_1__pO__xMyCanvasEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -757,8 +757,8 @@ fn WorkAreaJPanel__m_duplicate_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WorkAreaJPanel__m_select_1__pO i64 i64 -> i64
-fn WorkAreaJPanel__m_select_1__pO (this p_evt)
+# jsig WorkAreaJPanel__m_select_1__pO__xMyCanvasEvent i64 i64 -> i64
+fn WorkAreaJPanel__m_select_1__pO__xMyCanvasEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -770,8 +770,8 @@ fn WorkAreaJPanel__m_select_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WorkAreaJPanel__m_rotate_1__pO i64 i64 -> i64
-fn WorkAreaJPanel__m_rotate_1__pO (this p_evt)
+# jsig WorkAreaJPanel__m_rotate_1__pO__xMyCanvasEvent i64 i64 -> i64
+fn WorkAreaJPanel__m_rotate_1__pO__xMyCanvasEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -800,8 +800,8 @@ fn WorkAreaJPanel__m_rotate_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WorkAreaJPanel__m_explode_1__pO i64 i64 -> i64
-fn WorkAreaJPanel__m_explode_1__pO (this p_evt)
+# jsig WorkAreaJPanel__m_explode_1__pO__xMyCanvasEvent i64 i64 -> i64
+fn WorkAreaJPanel__m_explode_1__pO__xMyCanvasEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -810,8 +810,8 @@ fn WorkAreaJPanel__m_explode_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WorkAreaJPanel__m_autoExplode_1__pO i64 i64 -> i64
-fn WorkAreaJPanel__m_autoExplode_1__pO (this p_evt)
+# jsig WorkAreaJPanel__m_autoExplode_1__pO__xMyCanvasEvent i64 i64 -> i64
+fn WorkAreaJPanel__m_autoExplode_1__pO__xMyCanvasEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -831,8 +831,8 @@ fn WorkAreaJPanel__m_center_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WorkAreaJPanel__m_center_1__pO i64 i64 -> i64
-fn WorkAreaJPanel__m_center_1__pO (this p_evt)
+# jsig WorkAreaJPanel__m_center_1__pO__xMyCanvasEvent i64 i64 -> i64
+fn WorkAreaJPanel__m_center_1__pO__xMyCanvasEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -853,12 +853,12 @@ fn WorkAreaJPanel__m_run_0 (this)
                     if ((deref jexc) != 0:i64)
                         break;
                     local l_index : i64 = 0:i64
-                    local jfirst_N83661 : bool = true
+                    local jfirst_N83776 : bool = true
                     loop ()
-                        if (not (deref jfirst_N83661))
+                        if (not (deref jfirst_N83776))
                             l_index = (ji ((deref l_index) + 1:i64))
                             _;
-                        jfirst_N83661 = false
+                        jfirst_N83776 = false
                         if (not (jt (jb ((deref l_index) < (deref l_size)))))
                             break;
                         if (jt (jnot (jm_isPlaying_0 this)))
@@ -919,33 +919,33 @@ fn WorkAreaJPanel_1__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig WorkAreaJPanel_1__m_keyTyped_1__pO i64 i64 -> i64
-fn WorkAreaJPanel_1__m_keyTyped_1__pO (this p_evt)
+# jsig WorkAreaJPanel_1__m_keyTyped_1__pO__xAwtKeyEvent i64 i64 -> i64
+fn WorkAreaJPanel_1__m_keyTyped_1__pO__xAwtKeyEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (WorkAreaJPanel_1__u_innerJPanelKeyTyped_1__hU this (deref l_evt))
+    (WorkAreaJPanel_1__u_innerJPanelKeyTyped_1__hU__xAwtKeyEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WorkAreaJPanel_1__m_keyPressed_1__pO i64 i64 -> i64
-fn WorkAreaJPanel_1__m_keyPressed_1__pO (this p_evt)
+# jsig WorkAreaJPanel_1__m_keyPressed_1__pO__xAwtKeyEvent i64 i64 -> i64
+fn WorkAreaJPanel_1__m_keyPressed_1__pO__xAwtKeyEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (WorkAreaJPanel_1__u_innerJPanelKeyPressed_1__hU this (deref l_evt))
+    (WorkAreaJPanel_1__u_innerJPanelKeyPressed_1__hU__xAwtKeyEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WorkAreaJPanel_1__m_keyReleased_1__pO i64 i64 -> i64
-fn WorkAreaJPanel_1__m_keyReleased_1__pO (this p_evt)
+# jsig WorkAreaJPanel_1__m_keyReleased_1__pO__xAwtKeyEvent i64 i64 -> i64
+fn WorkAreaJPanel_1__m_keyReleased_1__pO__xAwtKeyEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (WorkAreaJPanel_1__u_innerJPanelKeyReleased_1__hU this (deref l_evt))
+    (WorkAreaJPanel_1__u_innerJPanelKeyReleased_1__hU__xAwtKeyEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

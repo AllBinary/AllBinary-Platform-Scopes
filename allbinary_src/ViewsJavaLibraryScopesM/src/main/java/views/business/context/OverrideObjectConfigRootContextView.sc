@@ -105,7 +105,7 @@ fn OverrideObjectConfigRootContextView__m_view_0 (this)
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_VIEW (LogConfigTypeFactory__s_getInstance_0))))
-            (jm_putF_3__hSOS (OverrideObjectConfigRootContextView__uget_logUtil this) (jr_concat (jr_str "Retrieved OverrideObjectConfig: ") (XmlDocumentHelper__s_toString_1__hO (deref l_overrideObjectConfigDocument))) this (jr_str "view()"))
+            (jm_putF_3__hSOS (OverrideObjectConfigRootContextView__uget_logUtil this) (jr_concat (jr_str "Retrieved OverrideObjectConfig: ") (XmlDocumentHelper__s_toString_1__hO__xDocument (deref l_overrideObjectConfigDocument))) this (jr_str "view()"))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -122,7 +122,7 @@ fn OverrideObjectConfigRootContextView__m_view_0 (this)
         local l_transformInfoObjectConfigInterface : i64 = (jm_getInstance_3__hUUO (TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0) (OverrideObjectConfigRootContextView__uget_abeClientInformation this) (jm_getTransformInfoInterface_0 (deref l_componentInterface)) (deref l_overrideObjectConfigDocument))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_setObjectConfigInterface_1__hO (jm_getTransformInfoInterface_0 (deref l_componentInterface)) (deref l_transformInfoObjectConfigInterface))
+        (jm_setObjectConfigInterface_1__hO__xTransformInfoObjectConfigInterface (jm_getTransformInfoInterface_0 (deref l_componentInterface)) (deref l_transformInfoObjectConfigInterface))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_VIEW (LogConfigTypeFactory__s_getInstance_0))))

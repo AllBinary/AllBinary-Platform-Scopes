@@ -72,13 +72,13 @@ fn GameKeyCompleteMotionGestureInputEventFactory__s_getInstance_0 ()
     returning i64
     (GameKeyCompleteMotionGestureInputEventFactory__clinit)
     return (GameKeyCompleteMotionGestureInputEventFactory__sget_SINGLETON)
-# jsig GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO i64 i64 -> i64
-fn GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO (this p_gameKeyCompleteMotionGestureInputEvent)
+# jsig GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO__xGameKeyCompleteMotionGestureInputEvent i64 i64 -> i64
+fn GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO__xGameKeyCompleteMotionGestureInputEvent (this p_gameKeyCompleteMotionGestureInputEvent)
     returning i64
     let this = (jI this)
     let p_gameKeyCompleteMotionGestureInputEvent = (jI p_gameKeyCompleteMotionGestureInputEvent)
     local l_gameKeyCompleteMotionGestureInputEvent : i64 = p_gameKeyCompleteMotionGestureInputEvent
-    (jm_add_1__hO (GameKeyCompleteMotionGestureInputEventFactory__uget_eventList this) (deref l_gameKeyCompleteMotionGestureInputEvent))
+    (jm_add_1__hO__xGameKeyCompleteMotionGestureInputEvent (GameKeyCompleteMotionGestureInputEventFactory__uget_eventList this) (deref l_gameKeyCompleteMotionGestureInputEvent))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

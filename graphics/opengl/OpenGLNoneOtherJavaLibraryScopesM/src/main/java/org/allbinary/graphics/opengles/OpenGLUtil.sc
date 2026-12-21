@@ -51,8 +51,8 @@ fn OpenGLUtil__s_getInstance_0 ()
     returning i64
     (OpenGLUtil__clinit)
     return (OpenGLUtil__sget_instance)
-# jsig OpenGLUtil__m_addImage_1__pO i64 i64 -> i64
-fn OpenGLUtil__m_addImage_1__pO (this p_image)
+# jsig OpenGLUtil__m_addImage_1__pO__xImage i64 i64 -> i64
+fn OpenGLUtil__m_addImage_1__pO__xImage (this p_image)
     returning i64
     let this = (jI this)
     let p_image = (jI p_image)
@@ -63,8 +63,8 @@ fn OpenGLUtil__m_clear_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig OpenGLUtil__m_addRunnable_1__pO i64 i64 -> i64
-fn OpenGLUtil__m_addRunnable_1__pO (this p_runnable)
+# jsig OpenGLUtil__m_addRunnable_1__pO__xRunnable i64 i64 -> i64
+fn OpenGLUtil__m_addRunnable_1__pO__xRunnable (this p_runnable)
     returning i64
     let this = (jI this)
     let p_runnable = (jI p_runnable)

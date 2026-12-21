@@ -54,7 +54,7 @@ fn ImageArrayBaseRotationAnimation__init_3 (this p_originalImageArray p_angleInf
         return 0:i64
     (ImageArrayBaseRotationAnimation__initFields this)
     (ImageArrayBaseRotationAnimation__uset_originalImageArray this (deref l_originalImageArray))
-    (jm_setImageArray_1__hU this (jm_getImageArray_1__hA (ImageArrayBaseRotationAnimation__uget_imageModifierUtil this) (deref l_originalImageArray)))
+    (jm_setImageArray_1__hU this (jm_getImageArray_1__hA__xImageA (ImageArrayBaseRotationAnimation__uget_imageModifierUtil this) (deref l_originalImageArray)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (ImageArrayBaseRotationAnimation__uset_currentImage this (jr_aget (ImageArrayBaseRotationAnimation__uget_imageArray this) (jm_getIndex_0 (ImageArrayBaseRotationAnimation__uget_circularIndexUtil this))))
@@ -152,8 +152,8 @@ fn ImageArrayBaseRotationAnimation__m_setFrame_1__pI (this p_index2)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImageArrayBaseRotationAnimation__m_setSequence_1__pA i64 i64 -> i64
-fn ImageArrayBaseRotationAnimation__m_setSequence_1__pA (this p_sequence)
+# jsig ImageArrayBaseRotationAnimation__m_setSequence_1__pA__xintA i64 i64 -> i64
+fn ImageArrayBaseRotationAnimation__m_setSequence_1__pA__xintA (this p_sequence)
     returning i64
     let this = (jI this)
     let p_sequence = (jI p_sequence)
@@ -164,8 +164,8 @@ fn ImageArrayBaseRotationAnimation__m_getSequence_0 (this)
     returning i64
     let this = (jI this)
     return (PrimitiveIntUtil__s_getArrayInstance_0)
-# jsig ImageArrayBaseRotationAnimation__m_setImageArray_1__pA i64 i64 -> i64
-fn ImageArrayBaseRotationAnimation__m_setImageArray_1__pA (this p_imageArray)
+# jsig ImageArrayBaseRotationAnimation__m_setImageArray_1__pA__xImageA i64 i64 -> i64
+fn ImageArrayBaseRotationAnimation__m_setImageArray_1__pA__xImageA (this p_imageArray)
     returning i64
     let this = (jI this)
     let p_imageArray = (jI p_imageArray)
@@ -176,8 +176,8 @@ fn ImageArrayBaseRotationAnimation__m_setImageArray_1__pA (this p_imageArray)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImageArrayBaseRotationAnimation__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn ImageArrayBaseRotationAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig ImageArrayBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn ImageArrayBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -199,12 +199,12 @@ fn ImageArrayBaseRotationAnimation__m_close_0 (this)
         return 0:i64
     local l_size2 : i64 = (jr_alen (ImageArrayBaseRotationAnimation__uget_imageArray this))
     local l_index : i64 = 0:i64
-    local jfirst_N75155 : bool = true
+    local jfirst_N75182 : bool = true
     loop ()
-        if (not (deref jfirst_N75155))
+        if (not (deref jfirst_N75182))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N75155 = false
+        jfirst_N75182 = false
         if (not (jt (jb ((deref l_index) < (deref l_size2)))))
             break;
         (jm_disposeImage_1__hO (deref l_disposalUtil) (jr_aget (ImageArrayBaseRotationAnimation__uget_imageArray this) (deref l_index)))
@@ -215,12 +215,12 @@ fn ImageArrayBaseRotationAnimation__m_close_0 (this)
         return 0:i64
     local l_size : i64 = (jr_alen (ImageArrayBaseRotationAnimation__uget_originalImageArray this))
     local l_index : i64 = 0:i64
-    local jfirst_N75324 : bool = true
+    local jfirst_N75351 : bool = true
     loop ()
-        if (not (deref jfirst_N75324))
+        if (not (deref jfirst_N75351))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N75324 = false
+        jfirst_N75351 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         (jm_disposeImage_1__hO (deref l_disposalUtil) (jr_aget (ImageArrayBaseRotationAnimation__uget_originalImageArray this) (deref l_index)))
@@ -242,12 +242,12 @@ fn ImageArrayBaseRotationAnimation__m_finalize_0 (this)
         return 0:i64
     local l_size2 : i64 = (jr_alen (ImageArrayBaseRotationAnimation__uget_imageArray this))
     local l_index : i64 = 0:i64
-    local jfirst_N75613 : bool = true
+    local jfirst_N75640 : bool = true
     loop ()
-        if (not (deref jfirst_N75613))
+        if (not (deref jfirst_N75640))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N75613 = false
+        jfirst_N75640 = false
         if (not (jt (jb ((deref l_index) < (deref l_size2)))))
             break;
         (jm_disposeImage_1__hO (deref l_disposalUtil) (jr_aget (ImageArrayBaseRotationAnimation__uget_imageArray this) (deref l_index)))
@@ -258,12 +258,12 @@ fn ImageArrayBaseRotationAnimation__m_finalize_0 (this)
         return 0:i64
     local l_size : i64 = (jr_alen (ImageArrayBaseRotationAnimation__uget_originalImageArray this))
     local l_index : i64 = 0:i64
-    local jfirst_N75782 : bool = true
+    local jfirst_N75809 : bool = true
     loop ()
-        if (not (deref jfirst_N75782))
+        if (not (deref jfirst_N75809))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N75782 = false
+        jfirst_N75809 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         (jm_disposeImage_1__hO (deref l_disposalUtil) (jr_aget (ImageArrayBaseRotationAnimation__uget_originalImageArray this) (deref l_index)))

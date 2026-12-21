@@ -72,8 +72,8 @@ fn TouchButtonInput__new_2 (p_id p_name)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TouchButtonInput__m_update_1__pO i64 i64 -> i64
-fn TouchButtonInput__m_update_1__pO (this p_inputToGameKeyMapping)
+# jsig TouchButtonInput__m_update_1__pO__xInputToGameKeyMapping i64 i64 -> i64
+fn TouchButtonInput__m_update_1__pO__xInputToGameKeyMapping (this p_inputToGameKeyMapping)
     returning i64
     let this = (jI this)
     let p_inputToGameKeyMapping = (jI p_inputToGameKeyMapping)

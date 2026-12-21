@@ -124,8 +124,8 @@ fn AdjustedCircleAnimation__m_init_1__pI (this p_innerWidth)
         (AdjustedCircleAnimation__uset_yAdjustment this (AdjustedCircleAnimation__uget_xAdjustment this))
         _;
     return 0:i64
-# jsig AdjustedCircleAnimation__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn AdjustedCircleAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig AdjustedCircleAnimation__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn AdjustedCircleAnimation__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

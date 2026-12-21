@@ -76,8 +76,8 @@ fn GeographicMapDirectionUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO i64 i64 i64 -> i64
-fn GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO (this p_fromGeographicMapCellPosition p_toGeographicMapCellPosition)
+# jsig GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition i64 i64 i64 -> i64
+fn GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition (this p_fromGeographicMapCellPosition p_toGeographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_fromGeographicMapCellPosition = (jI p_fromGeographicMapCellPosition)
@@ -125,8 +125,8 @@ fn GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosit
             _;
         _;
     return (jgetf_NOT_BORDERED_WITH (deref l_directionFactory))
-# jsig GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO i64 i64 i64 -> i64
-fn GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO (this p_fromGeographicMapCellPosition p_toGeographicMapCellPosition)
+# jsig GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition i64 i64 i64 -> i64
+fn GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition (this p_fromGeographicMapCellPosition p_toGeographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_fromGeographicMapCellPosition = (jI p_fromGeographicMapCellPosition)
@@ -192,8 +192,8 @@ fn GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCell
             _;
         _;
     return (jgetf_NOT_BORDERED_WITH (deref l_directionFactory))
-# jsig GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO i64 i64 i64 -> i64
-fn GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO (this p_fromGeographicMapCellPosition p_toGeographicMapCellPosition)
+# jsig GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition i64 i64 i64 -> i64
+fn GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition (this p_fromGeographicMapCellPosition p_toGeographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_fromGeographicMapCellPosition = (jI p_fromGeographicMapCellPosition)
@@ -232,7 +232,7 @@ fn GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__p
     local l_stringMaker : i64 = (StringMaker__new_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_string : i64 = (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (deref l_stringMaker) (CellPosition__s_toStringCellPosition_1__hO (deref l_fromGeographicMapCellPosition))) (jr_str " == ")) (CellPosition__s_toStringCellPosition_1__hO (deref l_toGeographicMapCellPosition))))
+    local l_string : i64 = (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (deref l_stringMaker) (CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition (deref l_fromGeographicMapCellPosition))) (jr_str " == ")) (CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition (deref l_toGeographicMapCellPosition))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_delete_2__hII (deref l_stringMaker) 0:i64 (jm_length_0 (deref l_stringMaker)))
@@ -242,8 +242,8 @@ fn GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__p
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO i64 i64 i64 -> i64
-fn GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO (this p_fromGeographicMapCellPosition p_toGeographicMapCellPosition)
+# jsig GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition i64 i64 i64 -> i64
+fn GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition (this p_fromGeographicMapCellPosition p_toGeographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_fromGeographicMapCellPosition = (jI p_fromGeographicMapCellPosition)
@@ -311,13 +311,13 @@ fn GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition
     (jm_append_1__hS (deref l_stringBuffer) (GeographicMapDirectionUtil__uget_ERROR this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_append_1__hS (deref l_stringBuffer) (CellPosition__s_toStringCellPosition_1__hO (deref l_fromGeographicMapCellPosition)))
+    (jm_append_1__hS (deref l_stringBuffer) (CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition (deref l_fromGeographicMapCellPosition)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_append_1__hS (deref l_stringBuffer) (GeographicMapDirectionUtil__uget_EQUAL this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_append_1__hS (deref l_stringBuffer) (CellPosition__s_toStringCellPosition_1__hO (deref l_toGeographicMapCellPosition)))
+    (jm_append_1__hS (deref l_stringBuffer) (CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition (deref l_toGeographicMapCellPosition)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jthrow (Exception__new_1 (jm_toString_0 (deref l_stringBuffer))))

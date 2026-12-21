@@ -42,10 +42,10 @@ fn JListSwingWorker__init_2 (this p_jList p_listModel)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (JListSwingWorker__initFields this)
-    (jm_setJList_1__hO this (deref l_jList))
+    (jm_setJList_1__hO__xJList this (deref l_jList))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setListModel_1__hO this (deref l_listModel))
+    (jm_setListModel_1__hO__xListModel this (deref l_listModel))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -78,8 +78,8 @@ fn JListSwingWorker__m_getJList_0 (this)
     returning i64
     let this = (jI this)
     return (JListSwingWorker__uget_jList this)
-# jsig JListSwingWorker__m_setJList_1__pO i64 i64 -> i64
-fn JListSwingWorker__m_setJList_1__pO (this p_jList)
+# jsig JListSwingWorker__m_setJList_1__pO__xJList i64 i64 -> i64
+fn JListSwingWorker__m_setJList_1__pO__xJList (this p_jList)
     returning i64
     let this = (jI this)
     let p_jList = (jI p_jList)
@@ -91,8 +91,8 @@ fn JListSwingWorker__m_getListModel_0 (this)
     returning i64
     let this = (jI this)
     return (JListSwingWorker__uget_listModel this)
-# jsig JListSwingWorker__m_setListModel_1__pO i64 i64 -> i64
-fn JListSwingWorker__m_setListModel_1__pO (this p_listModel)
+# jsig JListSwingWorker__m_setListModel_1__pO__xListModel i64 i64 -> i64
+fn JListSwingWorker__m_setListModel_1__pO__xListModel (this p_listModel)
     returning i64
     let this = (jI this)
     let p_listModel = (jI p_listModel)

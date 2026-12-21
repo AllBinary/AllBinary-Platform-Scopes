@@ -66,7 +66,7 @@ fn DeleteValidationView__m_isValid_0 (this)
     local l_billingAddressesEntity : i64 = (BillingAddressesEntity__new_1 (jm_getUserName_0 (jm_getWeblisketSession_0 this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (DeleteValidationView__uset_streetAddress this (jm_get_1__hO (deref l_billingAddressesEntity) (Integer__new_1 (DeleteValidationView__uget_value this))))
+    (DeleteValidationView__uset_streetAddress this (jm_get_1__hO__xInteger (deref l_billingAddressesEntity) (Integer__new_1 (DeleteValidationView__uget_value this))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((DeleteValidationView__uget_streetAddress this) == 0:i64)))
@@ -82,8 +82,8 @@ fn DeleteValidationView__m_toValidationInfoDoc_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig DeleteValidationView__m_toValidationInfoNode_1__pO i64 i64 -> i64
-fn DeleteValidationView__m_toValidationInfoNode_1__pO (this p_document)
+# jsig DeleteValidationView__m_toValidationInfoNode_1__pO__xDocument i64 i64 -> i64
+fn DeleteValidationView__m_toValidationInfoNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)

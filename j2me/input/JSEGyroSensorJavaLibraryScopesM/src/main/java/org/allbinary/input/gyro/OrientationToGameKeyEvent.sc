@@ -61,8 +61,8 @@ fn OrientationToGameKeyEvent__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO i64 i64 -> i64
-fn OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO (this p_allBinaryGyroSensor)
+# jsig OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO__xAllBinaryOrientationSensor i64 i64 -> i64
+fn OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO__xAllBinaryOrientationSensor (this p_allBinaryGyroSensor)
     returning i64
     let this = (jI this)
     let p_allBinaryGyroSensor = (jI p_allBinaryGyroSensor)
@@ -79,8 +79,8 @@ fn OrientationToGameKeyEvent__m_process_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII i64 i64 i64 i64 i64 -> i64
-fn OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII (this p_orientation p_yaw p_pitch p_roll)
+# jsig OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII__xOrientation_int_int_int i64 i64 i64 i64 i64 -> i64
+fn OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII__xOrientation_int_int_int (this p_orientation p_yaw p_pitch p_roll)
     returning i64
     let this = (jI this)
     let p_orientation = (jI p_orientation)

@@ -75,8 +75,8 @@ fn WebCommandProcessor__s_getInstance_0 ()
     returning i64
     (WebCommandProcessor__clinit)
     return (WebCommandProcessor__sget_instance)
-# jsig WebCommandProcessor__m_process_3__pOOO i64 i64 i64 i64 -> i64
-fn WebCommandProcessor__m_process_3__pOOO (this p_midletCommandListener p_command p_canvas)
+# jsig WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas i64 i64 i64 i64 -> i64
+fn WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas (this p_midletCommandListener p_command p_canvas)
     returning i64
     let this = (jI this)
     let p_midletCommandListener = (jI p_midletCommandListener)

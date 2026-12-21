@@ -60,8 +60,8 @@ fn OpenGLImageFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig OpenGLImageFactory__m_getInstance_3__pOOO i64 i64 i64 i64 -> i64
-fn OpenGLImageFactory__m_getInstance_3__pOOO (this p_image p_bitmapFactory p_textureFactory)
+# jsig OpenGLImageFactory__m_getInstance_3__pOOO__xImage_PlatformBitmapBaseFactory_PlatformTextureBaseFactory i64 i64 i64 i64 -> i64
+fn OpenGLImageFactory__m_getInstance_3__pOOO__xImage_PlatformBitmapBaseFactory_PlatformTextureBaseFactory (this p_image p_bitmapFactory p_textureFactory)
     returning i64
     let this = (jI this)
     let p_image = (jI p_image)

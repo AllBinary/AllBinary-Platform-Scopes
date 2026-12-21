@@ -46,15 +46,15 @@ fn PlatformImage__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PlatformImage__m_getImage_1__pO i64 i64 -> i64
-fn PlatformImage__m_getImage_1__pO (this p_graphicsSurface2)
+# jsig PlatformImage__m_getImage_1__pO__xAny i64 i64 -> i64
+fn PlatformImage__m_getImage_1__pO__xAny (this p_graphicsSurface2)
     returning i64
     let this = (jI this)
     let p_graphicsSurface2 = (jI p_graphicsSurface2)
     local l_graphicsSurface2 : i64 = p_graphicsSurface2
     return (NullImage__sget_NULL_IMAGE)
-# jsig PlatformImage__m_getSurfaceWidth_2__pOI i64 i64 i64 -> i64
-fn PlatformImage__m_getSurfaceWidth_2__pOI (this p_graphicsSurface2 p_width)
+# jsig PlatformImage__m_getSurfaceWidth_2__pOI__xAny_int i64 i64 i64 -> i64
+fn PlatformImage__m_getSurfaceWidth_2__pOI__xAny_int (this p_graphicsSurface2 p_width)
     returning i64
     let this = (jI this)
     let p_graphicsSurface2 = (jI p_graphicsSurface2)
@@ -62,8 +62,8 @@ fn PlatformImage__m_getSurfaceWidth_2__pOI (this p_graphicsSurface2 p_width)
     local l_graphicsSurface2 : i64 = p_graphicsSurface2
     local l_width : i64 = p_width
     return (deref l_width)
-# jsig PlatformImage__m_getSurfaceHeight_2__pOI i64 i64 i64 -> i64
-fn PlatformImage__m_getSurfaceHeight_2__pOI (this p_graphicsSurface2 p_height)
+# jsig PlatformImage__m_getSurfaceHeight_2__pOI__xAny_int i64 i64 i64 -> i64
+fn PlatformImage__m_getSurfaceHeight_2__pOI__xAny_int (this p_graphicsSurface2 p_height)
     returning i64
     let this = (jI this)
     let p_graphicsSurface2 = (jI p_graphicsSurface2)
@@ -71,8 +71,8 @@ fn PlatformImage__m_getSurfaceHeight_2__pOI (this p_graphicsSurface2 p_height)
     local l_graphicsSurface2 : i64 = p_graphicsSurface2
     local l_height : i64 = p_height
     return (deref l_height)
-# jsig PlatformImage__m_getWidth_2__pOI i64 i64 i64 -> i64
-fn PlatformImage__m_getWidth_2__pOI (this p_image p_width)
+# jsig PlatformImage__m_getWidth_2__pOI__xImage_int i64 i64 i64 -> i64
+fn PlatformImage__m_getWidth_2__pOI__xImage_int (this p_image p_width)
     returning i64
     let this = (jI this)
     let p_image = (jI p_image)
@@ -80,8 +80,8 @@ fn PlatformImage__m_getWidth_2__pOI (this p_image p_width)
     local l_image : i64 = p_image
     local l_width : i64 = p_width
     return (deref l_width)
-# jsig PlatformImage__m_getHeight_2__pOI i64 i64 i64 -> i64
-fn PlatformImage__m_getHeight_2__pOI (this p_image p_height)
+# jsig PlatformImage__m_getHeight_2__pOI__xImage_int i64 i64 i64 -> i64
+fn PlatformImage__m_getHeight_2__pOI__xImage_int (this p_image p_height)
     returning i64
     let this = (jI this)
     let p_image = (jI p_image)
@@ -89,8 +89,8 @@ fn PlatformImage__m_getHeight_2__pOI (this p_image p_height)
     local l_image : i64 = p_image
     local l_height : i64 = p_height
     return (deref l_height)
-# jsig PlatformImage__m_getGraphics_4__pOIIO i64 i64 i64 i64 i64 -> i64
-fn PlatformImage__m_getGraphics_4__pOIIO (this p_graphicsSurface p_width p_height p_image)
+# jsig PlatformImage__m_getGraphics_4__pOIIO__xAny_int_int_Image i64 i64 i64 i64 i64 -> i64
+fn PlatformImage__m_getGraphics_4__pOIIO__xAny_int_int_Image (this p_graphicsSurface p_width p_height p_image)
     returning i64
     let this = (jI this)
     let p_graphicsSurface = (jI p_graphicsSurface)
@@ -105,8 +105,8 @@ fn PlatformImage__m_getGraphics_4__pOIIO (this p_graphicsSurface p_width p_heigh
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PlatformImage__m_drawImage_6__pOIIIOO i64 i64 i64 i64 i64 i64 i64 -> i64
-fn PlatformImage__m_drawImage_6__pOIIIOO (this p_image p_x p_y p_anchor p_g2 p_g)
+# jsig PlatformImage__m_drawImage_6__pOIIIOO__xImage_int_int_int_Graphics_Any i64 i64 i64 i64 i64 i64 i64 -> i64
+fn PlatformImage__m_drawImage_6__pOIIIOO__xImage_int_int_int_Graphics_Any (this p_image p_x p_y p_anchor p_g2 p_g)
     returning i64
     let this = (jI this)
     let p_image = (jI p_image)
@@ -122,8 +122,8 @@ fn PlatformImage__m_drawImage_6__pOIIIOO (this p_image p_x p_y p_anchor p_g2 p_g
     local l_g2 : i64 = p_g2
     local l_g : i64 = p_g
     return 0:i64
-# jsig PlatformImage__m_drawRegion_10__pOIIIIIIIIO i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn PlatformImage__m_drawRegion_10__pOIIIIIIIIO (this p_image p_x_src p_y_src p_width p_height p_transform p_x_dst p_y_dst p_anchor p_g)
+# jsig PlatformImage__m_drawRegion_10__pOIIIIIIIIO__xImage_int_int_int_int_int_int_int_int_Graphics i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn PlatformImage__m_drawRegion_10__pOIIIIIIIIO__xImage_int_int_int_int_int_int_int_int_Graphics (this p_image p_x_src p_y_src p_width p_height p_transform p_x_dst p_y_dst p_anchor p_g)
     returning i64
     let this = (jI this)
     let p_image = (jI p_image)
@@ -147,8 +147,8 @@ fn PlatformImage__m_drawRegion_10__pOIIIIIIIIO (this p_image p_x_src p_y_src p_w
     local l_anchor : i64 = p_anchor
     local l_g : i64 = p_g
     return 0:i64
-# jsig PlatformImage__m_getRGB_8__pAIIIIIIO i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn PlatformImage__m_getRGB_8__pAIIIIIIO (this p_argb p_offset p_scanlength p_x p_y p_width p_height p_image)
+# jsig PlatformImage__m_getRGB_8__pAIIIIIIO__xintA_int_int_int_int_int_int_Image i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn PlatformImage__m_getRGB_8__pAIIIIIIO__xintA_int_int_int_int_int_int_Image (this p_argb p_offset p_scanlength p_x p_y p_width p_height p_image)
     returning i64
     let this = (jI this)
     let p_argb = (jI p_argb)
@@ -168,8 +168,8 @@ fn PlatformImage__m_getRGB_8__pAIIIIIIO (this p_argb p_offset p_scanlength p_x p
     local l_height : i64 = p_height
     local l_image : i64 = p_image
     return 0:i64
-# jsig PlatformImage__m_setRGB_8__pAIIIIIIO i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn PlatformImage__m_setRGB_8__pAIIIIIIO (this p_argb p_offset p_scanlength p_x p_y p_width p_height p_image)
+# jsig PlatformImage__m_setRGB_8__pAIIIIIIO__xintA_int_int_int_int_int_int_Image i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn PlatformImage__m_setRGB_8__pAIIIIIIO__xintA_int_int_int_int_int_int_Image (this p_argb p_offset p_scanlength p_x p_y p_width p_height p_image)
     returning i64
     let this = (jI this)
     let p_argb = (jI p_argb)
@@ -189,8 +189,8 @@ fn PlatformImage__m_setRGB_8__pAIIIIIIO (this p_argb p_offset p_scanlength p_x p
     local l_height : i64 = p_height
     local l_image : i64 = p_image
     return 0:i64
-# jsig PlatformImage__m_getData_1__pO i64 i64 -> i64
-fn PlatformImage__m_getData_1__pO (this p_image)
+# jsig PlatformImage__m_getData_1__pO__xImage i64 i64 -> i64
+fn PlatformImage__m_getData_1__pO__xImage (this p_image)
     returning i64
     let this = (jI this)
     let p_image = (jI p_image)

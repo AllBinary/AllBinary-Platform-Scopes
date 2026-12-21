@@ -71,19 +71,19 @@ fn ColorAtActionScriptCondition__init_1 (this p_node)
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_index : i64 = 0:i64
-        local jfirst_N72220 : bool = true
+        local jfirst_N73518 : bool = true
         loop ()
-            if (not (deref jfirst_N72220))
+            if (not (deref jfirst_N73518))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N72220 = false
+            jfirst_N73518 = false
             if (not (jt (jb ((deref l_index) < (jm_getLength_0 (deref l_nodeList))))))
                 break;
             local l_childNode : i64 = (jm_item_1__hI (deref l_nodeList) (deref l_index))
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jb ((jm_compareTo_1__hS (jm_getNodeName_0 (deref l_childNode)) (ColorAtActionScriptConditionData__sget_LOCATION_X)) == 0:i64)))
-                local l_locationX : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_childNode))
+                local l_locationX : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_childNode))
                 if ((deref jexc) != 0:i64)
                     break;
                 (jsetf_x (ColorAtActionScriptCondition__uget_point this) (Integer__s_valueOfString_1 (deref l_locationX)))
@@ -92,7 +92,7 @@ fn ColorAtActionScriptCondition__init_1 (this p_node)
                 _;
             else
                 if (jt (jb ((jm_compareTo_1__hS (jm_getNodeName_0 (deref l_childNode)) (ColorAtActionScriptConditionData__sget_LOCATION_Y)) == 0:i64)))
-                    local l_locationY : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_childNode))
+                    local l_locationY : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_childNode))
                     if ((deref jexc) != 0:i64)
                         break;
                     (jsetf_y (ColorAtActionScriptCondition__uget_point this) (Integer__s_valueOfString_1 (deref l_locationY)))
@@ -101,7 +101,7 @@ fn ColorAtActionScriptCondition__init_1 (this p_node)
                     _;
                 else
                     if (jt (jb ((jm_compareTo_1__hS (jm_getNodeName_0 (deref l_childNode)) (ColorAtActionScriptConditionData__sget_MIN_RED)) == 0:i64)))
-                        local l_string : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_childNode))
+                        local l_string : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_childNode))
                         if ((deref jexc) != 0:i64)
                             break;
                         (jm_setMinRed_1__hU (jm_getColorRangeInterface_0 this) (Integer__s_valueOfString_1 (deref l_string)))
@@ -110,7 +110,7 @@ fn ColorAtActionScriptCondition__init_1 (this p_node)
                         _;
                     else
                         if (jt (jb ((jm_compareTo_1__hS (jm_getNodeName_0 (deref l_childNode)) (ColorAtActionScriptConditionData__sget_MAX_RED)) == 0:i64)))
-                            local l_string : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_childNode))
+                            local l_string : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_childNode))
                             if ((deref jexc) != 0:i64)
                                 break;
                             (jm_setMaxRed_1__hU (jm_getColorRangeInterface_0 this) (Integer__s_valueOfString_1 (deref l_string)))
@@ -119,7 +119,7 @@ fn ColorAtActionScriptCondition__init_1 (this p_node)
                             _;
                         else
                             if (jt (jb ((jm_compareTo_1__hS (jm_getNodeName_0 (deref l_childNode)) (ColorAtActionScriptConditionData__sget_MIN_GREEN)) == 0:i64)))
-                                local l_string : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_childNode))
+                                local l_string : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_childNode))
                                 if ((deref jexc) != 0:i64)
                                     break;
                                 (jm_setMinGreen_1__hU (jm_getColorRangeInterface_0 this) (Integer__s_valueOfString_1 (deref l_string)))
@@ -128,7 +128,7 @@ fn ColorAtActionScriptCondition__init_1 (this p_node)
                                 _;
                             else
                                 if (jt (jb ((jm_compareTo_1__hS (jm_getNodeName_0 (deref l_childNode)) (ColorAtActionScriptConditionData__sget_MAX_GREEN)) == 0:i64)))
-                                    local l_string : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_childNode))
+                                    local l_string : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_childNode))
                                     if ((deref jexc) != 0:i64)
                                         break;
                                     (jm_setMaxGreen_1__hU (jm_getColorRangeInterface_0 this) (Integer__s_valueOfString_1 (deref l_string)))
@@ -137,7 +137,7 @@ fn ColorAtActionScriptCondition__init_1 (this p_node)
                                     _;
                                 else
                                     if (jt (jb ((jm_compareTo_1__hS (jm_getNodeName_0 (deref l_childNode)) (ColorAtActionScriptConditionData__sget_MIN_BLUE)) == 0:i64)))
-                                        local l_string : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_childNode))
+                                        local l_string : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_childNode))
                                         if ((deref jexc) != 0:i64)
                                             break;
                                         (jm_setMinBlue_1__hU (jm_getColorRangeInterface_0 this) (Integer__s_valueOfString_1 (deref l_string)))
@@ -146,7 +146,7 @@ fn ColorAtActionScriptCondition__init_1 (this p_node)
                                         _;
                                     else
                                         if (jt (jb ((jm_compareTo_1__hS (jm_getNodeName_0 (deref l_childNode)) (ColorAtActionScriptConditionData__sget_MAX_BLUE)) == 0:i64)))
-                                            local l_string : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_childNode))
+                                            local l_string : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_childNode))
                                             if ((deref jexc) != 0:i64)
                                                 break;
                                             (jm_setMaxBlue_1__hU (jm_getColorRangeInterface_0 this) (Integer__s_valueOfString_1 (deref l_string)))
@@ -220,8 +220,8 @@ fn ColorAtActionScriptCondition__m_getPoint_0 (this)
     returning i64
     let this = (jI this)
     return (ColorAtActionScriptCondition__uget_point this)
-# jsig ColorAtActionScriptCondition__m_setPoint_1__pO i64 i64 -> i64
-fn ColorAtActionScriptCondition__m_setPoint_1__pO (this p_point)
+# jsig ColorAtActionScriptCondition__m_setPoint_1__pO__xPoint i64 i64 -> i64
+fn ColorAtActionScriptCondition__m_setPoint_1__pO__xPoint (this p_point)
     returning i64
     let this = (jI this)
     let p_point = (jI p_point)
@@ -271,13 +271,13 @@ fn ColorAtActionScriptCondition__m_toHashMap_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_hashMap)
-# jsig ColorAtActionScriptCondition__m_toXmlNode_1__pO i64 i64 -> i64
-fn ColorAtActionScriptCondition__m_toXmlNode_1__pO (this p_document)
+# jsig ColorAtActionScriptCondition__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn ColorAtActionScriptCondition__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
     local l_document : i64 = p_document
-    local l_node : i64 = (BasicProfileActionScriptCondition__m_toXmlNode_1__hO this (deref l_document))
+    local l_node : i64 = (BasicProfileActionScriptCondition__m_toXmlNode_1__hO__xDocument this (deref l_document))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNodeWithValueNodes_3__hOSO (deref l_document) (ColorAtActionScriptConditionData__sget_NAME) (jm_toHashMap_0 this)))
@@ -302,13 +302,13 @@ fn ColorAtActionScriptCondition__m_shouldProcess_1__pL (this p_frame)
     local l_colorInteger : i64 = (Integer__s_valueOf_1__hU (jm_getRGB_2__hII (deref l_bufferedImage) (jgetf_x (jm_getPoint_0 this)) (jgetf_y (jm_getPoint_0 this))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_colorCacheable : i64 = (jm_get_1__hO (deref l_automaticCacheInterface) (deref l_colorInteger))
+    local l_colorCacheable : i64 = (jm_get_1__hO__xInteger (deref l_automaticCacheInterface) (deref l_colorInteger))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_color : i64 = (jm_getColor_0 (deref l_colorCacheable))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    if (jt (jm_isInRange_1__hO (ColorAtActionScriptCondition__uget_colorRangeInterface this) (deref l_color)))
+    if (jt (jm_isInRange_1__hO__xColor (ColorAtActionScriptCondition__uget_colorRangeInterface this) (deref l_color)))
         return (BasicProfileActionScriptCondition__m_shouldProcess_1__hL this (deref l_frame))
     return 0:i64
 # jsig ColorAtActionScriptCondition__m_log_0 i64 -> i64
@@ -327,8 +327,8 @@ fn ColorAtActionScriptCondition__m_getColorRangeInterface_0 (this)
     returning i64
     let this = (jI this)
     return (ColorAtActionScriptCondition__uget_colorRangeInterface this)
-# jsig ColorAtActionScriptCondition__m_setColorRangeInterface_1__pO i64 i64 -> i64
-fn ColorAtActionScriptCondition__m_setColorRangeInterface_1__pO (this p_colorRangeInterface)
+# jsig ColorAtActionScriptCondition__m_setColorRangeInterface_1__pO__xColorRangeInterface i64 i64 -> i64
+fn ColorAtActionScriptCondition__m_setColorRangeInterface_1__pO__xColorRangeInterface (this p_colorRangeInterface)
     returning i64
     let this = (jI this)
     let p_colorRangeInterface = (jI p_colorRangeInterface)

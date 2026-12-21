@@ -256,8 +256,8 @@ fn Order__m_viewOrder_1__pS (this p_paymentMethod)
     let p_paymentMethod = (jI p_paymentMethod)
     local l_paymentMethod : i64 = p_paymentMethod
     return (jr_str "Create your own Order.viewOrder")
-# jsig Order__m_emailOrder_3__pSSO i64 i64 i64 i64 -> i64
-fn Order__m_emailOrder_3__pSSO (this p_userName p_paymentMethod p_storeFrontInterface)
+# jsig Order__m_emailOrder_3__pSSO__xString_String_StoreFrontInterface i64 i64 i64 i64 -> i64
+fn Order__m_emailOrder_3__pSSO__xString_String_StoreFrontInterface (this p_userName p_paymentMethod p_storeFrontInterface)
     returning i64
     let this = (jI this)
     let p_userName = (jI p_userName)
@@ -302,8 +302,8 @@ fn Order__m_toHashMapOrder_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_hashMap)
-# jsig Order__m_toXmlNode_1__pO i64 i64 -> i64
-fn Order__m_toXmlNode_1__pO (this p_document)
+# jsig Order__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn Order__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -322,12 +322,12 @@ fn Order__m_toXmlNode_1__pO (this p_document)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_i : i64 = 0:i64
-    local jfirst_N73811 : bool = true
+    local jfirst_N75109 : bool = true
     loop ()
-        if (not (deref jfirst_N73811))
+        if (not (deref jfirst_N75109))
             l_i = (ji ((deref l_i) + 1:i64))
             _;
-        jfirst_N73811 = false
+        jfirst_N75109 = false
         if (not (jt (jb ((deref l_i) < (deref l_size)))))
             break;
         local l_name : i64 = (jr_aget (deref l_keyArray) (deref l_i))
@@ -339,7 +339,7 @@ fn Order__m_toXmlNode_1__pO (this p_document)
         l_value = (jm_getNonNull_1__hS (StringUtil__s_getInstance_0) (deref l_value))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSS (deref l_document) (deref l_name) (deref l_value)))
+        (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String (deref l_document) (deref l_name) (deref l_value)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

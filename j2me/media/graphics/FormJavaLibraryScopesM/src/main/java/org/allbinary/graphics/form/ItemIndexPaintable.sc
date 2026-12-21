@@ -65,8 +65,8 @@ fn ItemIndexPaintable__s_getInstance_0 ()
     returning i64
     (ItemIndexPaintable__clinit)
     return (ItemIndexPaintable__sget_instance)
-# jsig ItemIndexPaintable__m_paint_5__pOIOII i64 i64 i64 i64 i64 i64 -> i64
-fn ItemIndexPaintable__m_paint_5__pOIOII (this p_graphics p_index p_item p_dx p_dy)
+# jsig ItemIndexPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int i64 i64 i64 i64 i64 i64 -> i64
+fn ItemIndexPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int (this p_graphics p_index p_item p_dx p_dy)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

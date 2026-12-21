@@ -81,8 +81,8 @@ fn StoreAdminUserEmailEventHandlerSingletons__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig StoreAdminUserEmailEventHandlerSingletons__m_getInstance_3__pOOO i64 i64 i64 i64 -> i64
-fn StoreAdminUserEmailEventHandlerSingletons__m_getInstance_3__pOOO (this p_userEmailEventNameData p_abeClientInformation p_storeFrontInterface)
+# jsig StoreAdminUserEmailEventHandlerSingletons__m_getInstance_3__pOOO__xUserEmailEventNameData_AbeClientInformationInterface_StoreFrontInterface i64 i64 i64 i64 -> i64
+fn StoreAdminUserEmailEventHandlerSingletons__m_getInstance_3__pOOO__xUserEmailEventNameData_AbeClientInformationInterface_StoreFrontInterface (this p_userEmailEventNameData p_abeClientInformation p_storeFrontInterface)
     returning i64
     let this = (jI this)
     let p_userEmailEventNameData = (jI p_userEmailEventNameData)
@@ -96,7 +96,7 @@ fn StoreAdminUserEmailEventHandlerSingletons__m_getInstance_3__pOOO (this p_user
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    local l_userEmailEventHandler : i64 = (jm_get_1__hO (StoreAdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap this) (deref l_userEmailEventNameData))
+    local l_userEmailEventHandler : i64 = (jm_get_1__hO__xUserEmailEventNameData (StoreAdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap this) (deref l_userEmailEventNameData))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_userEmailEventHandler) == 0:i64)))
@@ -105,13 +105,13 @@ fn StoreAdminUserEmailEventHandlerSingletons__m_getInstance_3__pOOO (this p_user
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
-        local l_userVector : i64 = (jm_getStoreManagers_1__hO (UserEntityFactory__s_getInstance_0) (deref l_storeFrontInterface))
+        local l_userVector : i64 = (jm_getStoreManagers_1__hO__xStoreFrontInterface (UserEntityFactory__s_getInstance_0) (deref l_storeFrontInterface))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        local l_newUserEmailEventHandler : i64 = (jm_getEventHandler_3__hOOO (EmailEventHandlerUtil__s_getInstance_0) (deref l_abeClientInformation) (deref l_userEmailEventNameData) (deref l_userVector))
+        local l_newUserEmailEventHandler : i64 = (jm_getEventHandler_3__hOOO__xAbeClientInformationInterface_UserEmailEventNameData_BasicArrayList (EmailEventHandlerUtil__s_getInstance_0) (deref l_abeClientInformation) (deref l_userEmailEventNameData) (deref l_userVector))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_put_2__hOO (StoreAdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap this) (deref l_userEmailEventNameData) (deref l_newUserEmailEventHandler))
+        (jm_put_2__hOO__xUserEmailEventNameData_UserEmailEventHandler (StoreAdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap this) (deref l_userEmailEventNameData) (deref l_newUserEmailEventHandler))
         if ((deref jexc) != 0:i64)
             return 0:i64
         return (deref l_newUserEmailEventHandler)

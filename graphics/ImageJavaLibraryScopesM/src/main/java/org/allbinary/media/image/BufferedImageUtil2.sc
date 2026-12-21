@@ -55,8 +55,8 @@ fn BufferedImageUtil2__s_getInstance_0 ()
     returning i64
     (BufferedImageUtil2__clinit)
     return (BufferedImageUtil2__sget_instance)
-# jsig BufferedImageUtil2__m_createSpriteImage_1__pA i64 i64 -> i64
-fn BufferedImageUtil2__m_createSpriteImage_1__pA (this p_bufferedImageArray)
+# jsig BufferedImageUtil2__m_createSpriteImage_1__pA__xBufferedImageA i64 i64 -> i64
+fn BufferedImageUtil2__m_createSpriteImage_1__pA__xBufferedImageA (this p_bufferedImageArray)
     returning i64
     let this = (jI this)
     let p_bufferedImageArray = (jI p_bufferedImageArray)

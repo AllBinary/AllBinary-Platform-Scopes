@@ -55,7 +55,7 @@ fn Payment__init_1 (this p_payment)
     (Payment__uset_encryption this (jm_get_1__hS (deref l_payment) (jgetf_ENCRYPTION (EntryData__s_getInstance_0))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (Payment__uset_number this (jm_decrypt_1__hO (SuperCrypt__new_1 (jm_intValue_0 (Integer__new_1 (Payment__uget_encryption this)))) (jm_get_1__hS (deref l_payment) (PaymentData__sget_NUMBER))))
+    (Payment__uset_number this (jm_decrypt_1__hO__xString (SuperCrypt__new_1 (jm_intValue_0 (Integer__new_1 (Payment__uget_encryption this)))) (jm_get_1__hS (deref l_payment) (PaymentData__sget_NUMBER))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (Payment__uset_id this (jm_get_1__hS (deref l_payment) (PaymentData__sget_ID)))
@@ -465,8 +465,8 @@ fn Payment__m_toHashMap_0 (this)
             return 0:i64
         _;
     return (deref l_hashMap)
-# jsig Payment__m_toXmlNode_1__pO i64 i64 -> i64
-fn Payment__m_toXmlNode_1__pO (this p_document)
+# jsig Payment__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn Payment__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -474,7 +474,7 @@ fn Payment__m_toXmlNode_1__pO (this p_document)
     local l_hashMap : i64 = (jm_toHashMap_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_node : i64 = (ModDomHelper__s_createNameValueNodes_3__hOSO (deref l_document) (PaymentData__sget_PAYMENT) (deref l_hashMap))
+    local l_node : i64 = (ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap (deref l_document) (PaymentData__sget_PAYMENT) (deref l_hashMap))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_node)
@@ -493,8 +493,8 @@ fn Payment__m_toValidationInfoDoc_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig Payment__m_toValidationInfoNode_1__pO i64 i64 -> i64
-fn Payment__m_toValidationInfoNode_1__pO (this p_document)
+# jsig Payment__m_toValidationInfoNode_1__pO__xDocument i64 i64 -> i64
+fn Payment__m_toValidationInfoNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)

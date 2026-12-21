@@ -74,29 +74,29 @@ fn DemoGameBehavior__m_init_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig DemoGameBehavior__m_pause_1__pO i64 i64 -> i64
-fn DemoGameBehavior__m_pause_1__pO (this p_allBinaryGameCanvas)
+# jsig DemoGameBehavior__m_pause_1__pO__xAllBinaryGameCanvas i64 i64 -> i64
+fn DemoGameBehavior__m_pause_1__pO__xAllBinaryGameCanvas (this p_allBinaryGameCanvas)
     returning i64
     let this = (jI this)
     let p_allBinaryGameCanvas = (jI p_allBinaryGameCanvas)
     local l_allBinaryGameCanvas : i64 = p_allBinaryGameCanvas
     return 0:i64
-# jsig DemoGameBehavior__m_unPause_1__pO i64 i64 -> i64
-fn DemoGameBehavior__m_unPause_1__pO (this p_allBinaryGameCanvas)
+# jsig DemoGameBehavior__m_unPause_1__pO__xAllBinaryGameCanvas i64 i64 -> i64
+fn DemoGameBehavior__m_unPause_1__pO__xAllBinaryGameCanvas (this p_allBinaryGameCanvas)
     returning i64
     let this = (jI this)
     let p_allBinaryGameCanvas = (jI p_allBinaryGameCanvas)
     local l_allBinaryGameCanvas : i64 = p_allBinaryGameCanvas
     return 0:i64
-# jsig DemoGameBehavior__m_updateTouch_1__pO i64 i64 -> i64
-fn DemoGameBehavior__m_updateTouch_1__pO (this p_allBinaryGameCanvas)
+# jsig DemoGameBehavior__m_updateTouch_1__pO__xAllBinaryGameCanvas i64 i64 -> i64
+fn DemoGameBehavior__m_updateTouch_1__pO__xAllBinaryGameCanvas (this p_allBinaryGameCanvas)
     returning i64
     let this = (jI this)
     let p_allBinaryGameCanvas = (jI p_allBinaryGameCanvas)
     local l_allBinaryGameCanvas : i64 = p_allBinaryGameCanvas
     return 0:i64
-# jsig DemoGameBehavior__m_updateScreenButtonPaintable_1__pO i64 i64 -> i64
-fn DemoGameBehavior__m_updateScreenButtonPaintable_1__pO (this p_allBinaryGameCanvas)
+# jsig DemoGameBehavior__m_updateScreenButtonPaintable_1__pO__xAllBinaryGameCanvas i64 i64 -> i64
+fn DemoGameBehavior__m_updateScreenButtonPaintable_1__pO__xAllBinaryGameCanvas (this p_allBinaryGameCanvas)
     returning i64
     let this = (jI this)
     let p_allBinaryGameCanvas = (jI p_allBinaryGameCanvas)
@@ -105,36 +105,36 @@ fn DemoGameBehavior__m_updateScreenButtonPaintable_1__pO (this p_allBinaryGameCa
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig DemoGameBehavior__m_setGameState_1__pO i64 i64 -> i64
-fn DemoGameBehavior__m_setGameState_1__pO (this p_allBinaryGameCanvas)
+# jsig DemoGameBehavior__m_setGameState_1__pO__xAllBinaryGameCanvas i64 i64 -> i64
+fn DemoGameBehavior__m_setGameState_1__pO__xAllBinaryGameCanvas (this p_allBinaryGameCanvas)
     returning i64
     let this = (jI this)
     let p_allBinaryGameCanvas = (jI p_allBinaryGameCanvas)
     local l_allBinaryGameCanvas : i64 = p_allBinaryGameCanvas
     return 0:i64
-# jsig DemoGameBehavior__m_removeAllGameKeyInputListeners_1__pO i64 i64 -> i64
-fn DemoGameBehavior__m_removeAllGameKeyInputListeners_1__pO (this p_allBinaryGameCanvas)
+# jsig DemoGameBehavior__m_removeAllGameKeyInputListeners_1__pO__xAllBinaryGameCanvas i64 i64 -> i64
+fn DemoGameBehavior__m_removeAllGameKeyInputListeners_1__pO__xAllBinaryGameCanvas (this p_allBinaryGameCanvas)
     returning i64
     let this = (jI this)
     let p_allBinaryGameCanvas = (jI p_allBinaryGameCanvas)
     local l_allBinaryGameCanvas : i64 = p_allBinaryGameCanvas
     return 0:i64
-# jsig DemoGameBehavior__m_updateEndGameProcessor_1__pO i64 i64 -> i64
-fn DemoGameBehavior__m_updateEndGameProcessor_1__pO (this p_allBinaryGameCanvas)
+# jsig DemoGameBehavior__m_updateEndGameProcessor_1__pO__xAllBinaryGameCanvas i64 i64 -> i64
+fn DemoGameBehavior__m_updateEndGameProcessor_1__pO__xAllBinaryGameCanvas (this p_allBinaryGameCanvas)
     returning i64
     let this = (jI this)
     let p_allBinaryGameCanvas = (jI p_allBinaryGameCanvas)
     local l_allBinaryGameCanvas : i64 = p_allBinaryGameCanvas
     return 0:i64
-# jsig DemoGameBehavior__m_buildGame_1__pO i64 i64 -> i64
-fn DemoGameBehavior__m_buildGame_1__pO (this p_allBinaryGameCanvas)
+# jsig DemoGameBehavior__m_buildGame_1__pO__xAllBinaryGameCanvas i64 i64 -> i64
+fn DemoGameBehavior__m_buildGame_1__pO__xAllBinaryGameCanvas (this p_allBinaryGameCanvas)
     returning i64
     let this = (jI this)
     let p_allBinaryGameCanvas = (jI p_allBinaryGameCanvas)
     local l_allBinaryGameCanvas : i64 = p_allBinaryGameCanvas
     return 0:i64
-# jsig DemoGameBehavior__m_run_1__pO i64 i64 -> i64
-fn DemoGameBehavior__m_run_1__pO (this p_allBinaryGameCanvas)
+# jsig DemoGameBehavior__m_run_1__pO__xAllBinaryGameCanvas i64 i64 -> i64
+fn DemoGameBehavior__m_run_1__pO__xAllBinaryGameCanvas (this p_allBinaryGameCanvas)
     returning i64
     let this = (jI this)
     let p_allBinaryGameCanvas = (jI p_allBinaryGameCanvas)
@@ -146,8 +146,8 @@ fn DemoGameBehavior__m_run_1__pO (this p_allBinaryGameCanvas)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig DemoGameBehavior__m_setHighScore_6__pOOSLZZ i64 i64 i64 i64 i64 i64 i64 -> i64
-fn DemoGameBehavior__m_setHighScore_6__pOOSLZZ (this p_abeClientInformation p_allBinaryGameCanvas p_name p_score p_autoSubmit p_isLast)
+# jsig DemoGameBehavior__m_setHighScore_6__pOOSLZZ__xAbeClientInformationInterface_AllBinaryGameCanvas_String_long_boolean_boolean i64 i64 i64 i64 i64 i64 i64 -> i64
+fn DemoGameBehavior__m_setHighScore_6__pOOSLZZ__xAbeClientInformationInterface_AllBinaryGameCanvas_String_long_boolean_boolean (this p_abeClientInformation p_allBinaryGameCanvas p_name p_score p_autoSubmit p_isLast)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)

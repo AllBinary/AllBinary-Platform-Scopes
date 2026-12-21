@@ -123,8 +123,8 @@ fn BasicTouchInputFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BasicTouchInputFactory__m_init_1__pO i64 i64 -> i64
-fn BasicTouchInputFactory__m_init_1__pO (this p_inputToGameKeyMapping)
+# jsig BasicTouchInputFactory__m_init_1__pO__xInputToGameKeyMapping i64 i64 -> i64
+fn BasicTouchInputFactory__m_init_1__pO__xInputToGameKeyMapping (this p_inputToGameKeyMapping)
     returning i64
     let this = (jI this)
     let p_inputToGameKeyMapping = (jI p_inputToGameKeyMapping)
@@ -175,8 +175,8 @@ fn BasicTouchInputFactory__m_init_1__pO (this p_inputToGameKeyMapping)
             return 0:i64
         _;
     return 0:i64
-# jsig BasicTouchInputFactory__m_updateAll_1__pO i64 i64 -> i64
-fn BasicTouchInputFactory__m_updateAll_1__pO (this p_inputToGameKeyMapping)
+# jsig BasicTouchInputFactory__m_updateAll_1__pO__xInputToGameKeyMapping i64 i64 -> i64
+fn BasicTouchInputFactory__m_updateAll_1__pO__xInputToGameKeyMapping (this p_inputToGameKeyMapping)
     returning i64
     let this = (jI this)
     let p_inputToGameKeyMapping = (jI p_inputToGameKeyMapping)
@@ -185,8 +185,8 @@ fn BasicTouchInputFactory__m_updateAll_1__pO (this p_inputToGameKeyMapping)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicTouchInputFactory__m_updateAllFromList_2__pOO i64 i64 i64 -> i64
-fn BasicTouchInputFactory__m_updateAllFromList_2__pOO (this p_list p_inputToGameKeyMapping)
+# jsig BasicTouchInputFactory__m_updateAllFromList_2__pOO__xBasicArrayList_InputToGameKeyMapping i64 i64 i64 -> i64
+fn BasicTouchInputFactory__m_updateAllFromList_2__pOO__xBasicArrayList_InputToGameKeyMapping (this p_list p_inputToGameKeyMapping)
     returning i64
     let this = (jI this)
     let p_list = (jI p_list)
@@ -209,7 +209,7 @@ fn BasicTouchInputFactory__m_updateAllFromList_2__pOO (this p_list p_inputToGame
         l_touchButtonInput = (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_update_1__hO (deref l_touchButtonInput) (deref l_inputToGameKeyMapping))
+        (jm_update_1__hO__xInputToGameKeyMapping (deref l_touchButtonInput) (deref l_inputToGameKeyMapping))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

@@ -72,8 +72,8 @@ fn VectorCenterGenerator__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig VectorCenterGenerator__m_calculate_1__pO i64 i64 -> i64
-fn VectorCenterGenerator__m_calculate_1__pO (this p_hashMap)
+# jsig VectorCenterGenerator__m_calculate_1__pO__xHashMap i64 i64 -> i64
+fn VectorCenterGenerator__m_calculate_1__pO__xHashMap (this p_hashMap)
     returning i64
     let this = (jI this)
     let p_hashMap = (jI p_hashMap)
@@ -83,12 +83,12 @@ fn VectorCenterGenerator__m_calculate_1__pO (this p_hashMap)
         return 0:i64
     local l_size : i64 = (jr_alen (deref l_graphicItemArray))
     local l_index : i64 = 0:i64
-    local jfirst_N69946 : bool = true
+    local jfirst_N70048 : bool = true
     loop ()
-        if (not (deref jfirst_N69946))
+        if (not (deref jfirst_N70048))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N69946 = false
+        jfirst_N70048 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_item : i64 = (jm_get_1__hO (deref l_hashMap) (jr_aget (deref l_graphicItemArray) (deref l_index)))
@@ -138,13 +138,13 @@ fn VectorCenterGenerator__m_calculate_1__pO (this p_hashMap)
     (VectorCenterGenerator__uset_dx this (ji ((deref l_middle) - (deref l_currentMiddleX))))
     (VectorCenterGenerator__uset_dy this (ji ((deref l_middle) - (deref l_currentMiddleY))))
     return 0:i64
-# jsig VectorCenterGenerator__m_transform_1__pO i64 i64 -> i64
-fn VectorCenterGenerator__m_transform_1__pO (this p_hashMap)
+# jsig VectorCenterGenerator__m_transform_1__pO__xHashMap i64 i64 -> i64
+fn VectorCenterGenerator__m_transform_1__pO__xHashMap (this p_hashMap)
     returning i64
     let this = (jI this)
     let p_hashMap = (jI p_hashMap)
     local l_hashMap : i64 = p_hashMap
-    (jm_calculate_1__hO this (deref l_hashMap))
+    (jm_calculate_1__hO__xHashMap this (deref l_hashMap))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_putF_3__hSOS (VectorCenterGenerator__uget_logUtil this) (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jr_str " dx: ")) (VectorCenterGenerator__uget_dx this)) (jr_str " dy: ")) (VectorCenterGenerator__uget_dy this))) this (jgetf_GET_INSTANCE (VectorCenterGenerator__uget_commonStrings this)))
@@ -155,12 +155,12 @@ fn VectorCenterGenerator__m_transform_1__pO (this p_hashMap)
         return 0:i64
     local l_size : i64 = (jr_alen (deref l_graphicItemArray))
     local l_index : i64 = 0:i64
-    local jfirst_N71412 : bool = true
+    local jfirst_N71514 : bool = true
     loop ()
-        if (not (deref jfirst_N71412))
+        if (not (deref jfirst_N71514))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N71412 = false
+        jfirst_N71514 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_item : i64 = (jm_get_1__hO (deref l_hashMap) (jr_aget (deref l_graphicItemArray) (deref l_index)))
@@ -172,18 +172,18 @@ fn VectorCenterGenerator__m_transform_1__pO (this p_hashMap)
         local l_newPoints : i64 = (Points__new_0)
         if ((deref jexc) != 0:i64)
             break;
-        (jm_addPoints_1__hO (deref l_newPoints) (deref l_list))
+        (jm_addPoints_1__hO__xBasicArrayList (deref l_newPoints) (deref l_list))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_setPointsInterface_1__hO (deref l_item) (deref l_newPoints))
+        (jm_setPointsInterface_1__hO__xPoints (deref l_item) (deref l_newPoints))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig VectorCenterGenerator__m_getInstance_1__pO i64 i64 -> i64
-fn VectorCenterGenerator__m_getInstance_1__pO (this p_pointVector)
+# jsig VectorCenterGenerator__m_getInstance_1__pO__xBasicArrayList i64 i64 -> i64
+fn VectorCenterGenerator__m_getInstance_1__pO__xBasicArrayList (this p_pointVector)
     returning i64
     let this = (jI this)
     let p_pointVector = (jI p_pointVector)
@@ -193,12 +193,12 @@ fn VectorCenterGenerator__m_getInstance_1__pO (this p_pointVector)
         if ((deref jexc) != 0:i64)
             break;
         local l_index : i64 = 0:i64
-        local jfirst_N71861 : bool = true
+        local jfirst_N71963 : bool = true
         loop ()
-            if (not (deref jfirst_N71861))
+            if (not (deref jfirst_N71963))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N71861 = false
+            jfirst_N71963 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             local l_point : i64 = (jm_get_1__hI (deref l_pointVector) (deref l_index))

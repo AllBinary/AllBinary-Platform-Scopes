@@ -51,8 +51,8 @@ fn BaseDropCellPositionGenerator__m_getName_0 (this)
     returning i64
     let this = (jI this)
     return (jr_classNameOf this)
-# jsig BaseDropCellPositionGenerator__m_update_2__pOO i64 i64 i64 -> i64
-fn BaseDropCellPositionGenerator__m_update_2__pOO (this p_allBinaryGameLayerManager p_geographicMapInterface)
+# jsig BaseDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap i64 i64 i64 -> i64
+fn BaseDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap (this p_allBinaryGameLayerManager p_geographicMapInterface)
     returning i64
     let this = (jI this)
     let p_allBinaryGameLayerManager = (jI p_allBinaryGameLayerManager)
@@ -60,15 +60,15 @@ fn BaseDropCellPositionGenerator__m_update_2__pOO (this p_allBinaryGameLayerMana
     local l_allBinaryGameLayerManager : i64 = p_allBinaryGameLayerManager
     local l_geographicMapInterface : i64 = p_geographicMapInterface
     return 0:i64
-# jsig BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO i64 i64 -> i64
-fn BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO (this p_geographicMapCellPosition)
+# jsig BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition (this p_geographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_geographicMapCellPosition = (jI p_geographicMapCellPosition)
     local l_geographicMapCellPosition : i64 = p_geographicMapCellPosition
     return 1:i64
-# jsig BaseDropCellPositionGenerator__m_processTick_1__pO i64 i64 -> i64
-fn BaseDropCellPositionGenerator__m_processTick_1__pO (this p_allBinaryLayerManager)
+# jsig BaseDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn BaseDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager (this p_allBinaryLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)

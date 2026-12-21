@@ -69,8 +69,8 @@ fn MediaPlayerUtil__s_getInstance_0 ()
     returning i64
     (MediaPlayerUtil__clinit)
     return (MediaPlayerUtil__sget_instance)
-# jsig MediaPlayerUtil__m_waitForMediaPlayer_1__pO i64 i64 -> i64
-fn MediaPlayerUtil__m_waitForMediaPlayer_1__pO (this p_mediaPlayer)
+# jsig MediaPlayerUtil__m_waitForMediaPlayer_1__pO__xMediaPlayer i64 i64 -> i64
+fn MediaPlayerUtil__m_waitForMediaPlayer_1__pO__xMediaPlayer (this p_mediaPlayer)
     returning i64
     let this = (jI this)
     let p_mediaPlayer = (jI p_mediaPlayer)

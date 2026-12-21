@@ -103,8 +103,8 @@ fn MotionGestureRecognizer__new_1 (p_id)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII i64 i64 i64 i64 -> i64
-fn MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII (this p_current p_deviceId p_button)
+# jsig MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII__xGPoint_int_int i64 i64 i64 i64 -> i64
+fn MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII__xGPoint_int_int (this p_current p_deviceId p_button)
     returning i64
     let this = (jI this)
     let p_current = (jI p_current)
@@ -121,15 +121,15 @@ fn MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII (this p_current 
     (jm_setPreviousPoint_1__hO (deref l_event) (MotionGestureRecognizer__uget_previous this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setCurrentPoint_1__hO (deref l_event) (deref l_current))
+    (jm_setCurrentPoint_1__hO__xGPoint (deref l_event) (deref l_current))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_fireEvent_1__hO (MotionGestureRecognizer__uget_motionGesturesHandler this) (deref l_event))
+    (jm_fireEvent_1__hO__xMotionGestureEvent (MotionGestureRecognizer__uget_motionGesturesHandler this) (deref l_event))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 1:i64
-# jsig MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII i64 i64 i64 i64 -> i64
-fn MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII (this p_current p_deviceId p_button)
+# jsig MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII__xGPoint_int_int i64 i64 i64 i64 -> i64
+fn MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII__xGPoint_int_int (this p_current p_deviceId p_button)
     returning i64
     let this = (jI this)
     let p_current = (jI p_current)
@@ -144,15 +144,15 @@ fn MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII (this p_current
     (jm_setPreviousPoint_1__hO (deref l_event) (MotionGestureRecognizer__uget_previous this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setCurrentPoint_1__hO (deref l_event) (deref l_current))
+    (jm_setCurrentPoint_1__hO__xGPoint (deref l_event) (deref l_current))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_fireEvent_1__hO (MotionGestureRecognizer__uget_motionGesturesHandler this) (deref l_event))
+    (jm_fireEvent_1__hO__xMotionGestureEvent (MotionGestureRecognizer__uget_motionGesturesHandler this) (deref l_event))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 1:i64
-# jsig MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII i64 i64 i64 i64 -> i64
-fn MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII (this p_current p_deviceId p_buttonMask)
+# jsig MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII__xGPoint_int_int i64 i64 i64 i64 -> i64
+fn MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII__xGPoint_int_int (this p_current p_deviceId p_buttonMask)
     returning i64
     let this = (jI this)
     let p_current = (jI p_current)
@@ -168,7 +168,7 @@ fn MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII (this p_current 
     (jm_setP1_1__hO (MotionGestureRecognizer__uget_line this) (MotionGestureRecognizer__uget_previous this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setP2_1__hO (MotionGestureRecognizer__uget_line this) (deref l_current))
+    (jm_setP2_1__hO__xGPoint (MotionGestureRecognizer__uget_line this) (deref l_current))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_minimumMotionGesture : i64 = (jm_getMinimumMotionGesture_0 (MotionGestureConfigurationFactory__s_getInstance_0))
@@ -238,21 +238,21 @@ fn MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII (this p_current 
         _;
     (MotionGestureRecognizer__uset_previous this (deref l_current))
     (MotionGestureRecognizer__uset_intermediate this (deref l_current))
-    local l_event : i64 = (jm_getInstance_1__hO (MotionGestureRecognizer__uget_motionEventCircularPool this) (deref l_newMotionGesture))
+    local l_event : i64 = (jm_getInstance_1__hO__xMotionGestureInput (MotionGestureRecognizer__uget_motionEventCircularPool this) (deref l_newMotionGesture))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setPreviousPoint_1__hO (deref l_event) (MotionGestureRecognizer__uget_previous this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setCurrentPoint_1__hO (deref l_event) (deref l_current))
+    (jm_setCurrentPoint_1__hO__xGPoint (deref l_event) (deref l_current))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_fireEvent_1__hO (MotionGestureRecognizer__uget_motionGesturesHandler this) (deref l_event))
+    (jm_fireEvent_1__hO__xMotionGestureEvent (MotionGestureRecognizer__uget_motionGesturesHandler this) (deref l_event))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII i64 i64 i64 i64 -> i64
-fn MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII (this p_current p_deviceId p_button)
+# jsig MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII__xGPoint_int_int i64 i64 i64 i64 -> i64
+fn MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII__xGPoint_int_int (this p_current p_deviceId p_button)
     returning i64
     let this = (jI this)
     let p_current = (jI p_current)
@@ -267,15 +267,15 @@ fn MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII (this p_current p_
     (jm_setPreviousPoint_1__hO (deref l_event) (MotionGestureRecognizer__uget_previous this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setCurrentPoint_1__hO (deref l_event) (deref l_current))
+    (jm_setCurrentPoint_1__hO__xGPoint (deref l_event) (deref l_current))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_fireEvent_1__hO (MotionGestureRecognizer__uget_movedMotionGesturesHandler this) (deref l_event))
+    (jm_fireEvent_1__hO__xMotionGestureEvent (MotionGestureRecognizer__uget_movedMotionGesturesHandler this) (deref l_event))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 1:i64
-# jsig MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII i64 i64 i64 i64 -> i64
-fn MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII (this p_current p_deviceId p_button)
+# jsig MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII__xGPoint_int_int i64 i64 i64 i64 -> i64
+fn MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII__xGPoint_int_int (this p_current p_deviceId p_button)
     returning i64
     let this = (jI this)
     let p_current = (jI p_current)
@@ -296,16 +296,16 @@ fn MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII (this p_current
             l_newMotionGesture = (jgetf_SCROLL_DOWN (deref l_touchMotionGestureFactory))
             _;
         _;
-    local l_event : i64 = (jm_getInstance_1__hO (MotionGestureRecognizer__uget_motionEventCircularPool this) (deref l_newMotionGesture))
+    local l_event : i64 = (jm_getInstance_1__hO__xMotionGestureInput (MotionGestureRecognizer__uget_motionEventCircularPool this) (deref l_newMotionGesture))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setPreviousPoint_1__hO (deref l_event) (MotionGestureRecognizer__uget_previous this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setCurrentPoint_1__hO (deref l_event) (deref l_current))
+    (jm_setCurrentPoint_1__hO__xGPoint (deref l_event) (deref l_current))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_fireEvent_1__hO (MotionGestureRecognizer__uget_scrolledMotionGesturesHandler this) (deref l_event))
+    (jm_fireEvent_1__hO__xMotionGestureEvent (MotionGestureRecognizer__uget_scrolledMotionGesturesHandler this) (deref l_event))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 1:i64

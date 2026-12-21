@@ -68,8 +68,8 @@ fn AdjustedSpriteIndexedAnimation__new_6 (p_sprite p_image p_basicColorArray p_d
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII i64 i64 i64 i64 i64 -> i64
-fn AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII (this p_graphics p_frame p_x p_y)
+# jsig AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int i64 i64 i64 i64 i64 -> i64
+fn AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int (this p_graphics p_frame p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -86,12 +86,12 @@ fn AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII (this p_graphics p_fram
     (jm_setPosition_2__hII (AdjustedSpriteIndexedAnimation__uget_sprite this) (ji ((deref l_x) + (AdjustedSpriteIndexedAnimation__uget_dx this))) (ji ((deref l_y) + (AdjustedSpriteIndexedAnimation__uget_dy this))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (SpriteIndexedAnimation__m_paint_1__hO this (deref l_graphics))
+    (SpriteIndexedAnimation__m_paint_1__hO__xGraphics this (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII (this p_g p_x p_y)
+# jsig AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int (this p_g p_x p_y)
     returning i64
     let this = (jI this)
     let p_g = (jI p_g)
@@ -103,12 +103,12 @@ fn AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII (this p_g p_x p_y)
     (jm_setPosition_2__hII (AdjustedSpriteIndexedAnimation__uget_sprite this) (ji ((deref l_x) + (AdjustedSpriteIndexedAnimation__uget_dx this))) (ji ((deref l_y) + (AdjustedSpriteIndexedAnimation__uget_dy this))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (SpriteIndexedAnimation__m_paint_1__hO this (deref l_g))
+    (SpriteIndexedAnimation__m_paint_1__hO__xGraphics this (deref l_g))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AdjustedSpriteIndexedAnimation__m_paint_1__pO i64 i64 -> i64
-fn AdjustedSpriteIndexedAnimation__m_paint_1__pO (this p_g)
+# jsig AdjustedSpriteIndexedAnimation__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn AdjustedSpriteIndexedAnimation__m_paint_1__pO__xGraphics (this p_g)
     returning i64
     let this = (jI this)
     let p_g = (jI p_g)
@@ -116,7 +116,7 @@ fn AdjustedSpriteIndexedAnimation__m_paint_1__pO (this p_g)
     (jm_setPosition_2__hII (AdjustedSpriteIndexedAnimation__uget_sprite this) (AdjustedSpriteIndexedAnimation__uget_dx this) (AdjustedSpriteIndexedAnimation__uget_dy this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (SpriteIndexedAnimation__m_paint_1__hO this (deref l_g))
+    (SpriteIndexedAnimation__m_paint_1__hO__xGraphics this (deref l_g))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

@@ -65,15 +65,15 @@ fn SimulatedBuildingPropertiesFactory__s_getInstance_0 ()
     returning i64
     (SimulatedBuildingPropertiesFactory__clinit)
     return (SimulatedBuildingPropertiesFactory__sget_instanceC)
-# jsig SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO i64 i64 -> i64
-fn SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO (this p_buildingLayer)
+# jsig SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO__xBuildingLayer i64 i64 -> i64
+fn SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO__xBuildingLayer (this p_buildingLayer)
     returning i64
     let this = (jI this)
     let p_buildingLayer = (jI p_buildingLayer)
     local l_buildingLayer : i64 = p_buildingLayer
     return 0:i64
-# jsig SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO i64 i64 -> i64
-fn SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO (this p_buildingLayer)
+# jsig SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO__xBuildingLayer i64 i64 -> i64
+fn SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO__xBuildingLayer (this p_buildingLayer)
     returning i64
     let this = (jI this)
     let p_buildingLayer = (jI p_buildingLayer)
@@ -83,8 +83,8 @@ fn SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO (this p_buildin
         return 0:i64
     (SimulatedBuildingPropertiesFactory__uset_damageFloatersPaintableInterface this (deref l_damageFloaters))
     return (deref l_damageFloaters)
-# jsig SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO i64 i64 -> i64
-fn SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO (this p_buildingLayer)
+# jsig SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO__xBuildingLayer i64 i64 -> i64
+fn SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO__xBuildingLayer (this p_buildingLayer)
     returning i64
     let this = (jI this)
     let p_buildingLayer = (jI p_buildingLayer)
@@ -95,8 +95,8 @@ fn SimulatedBuildingPropertiesFactory__m_getHashtable_0 (this)
     returning i64
     let this = (jI this)
     return (jgetf_NULL_TABLE (StdUtil__s_getInstance_0))
-# jsig SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO i64 i64 -> i64
-fn SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO (this p_buildingLayer)
+# jsig SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO__xBuildingLayer i64 i64 -> i64
+fn SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO__xBuildingLayer (this p_buildingLayer)
     returning i64
     let this = (jI this)
     let p_buildingLayer = (jI p_buildingLayer)

@@ -83,14 +83,14 @@ fn CssElementView__init_1 (this p_node)
         local l_valueNode : i64 = (DomSearchHelper__s_getNode_2__hSU (DomData__sget_VALUE) (jm_getChildNodes_0 (deref l_node)))
         if ((deref jexc) != 0:i64)
             break;
-        (CssElementView__uset_value this (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_valueNode)))
+        (CssElementView__uset_value this (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_valueNode)))
         if ((deref jexc) != 0:i64)
             break;
         local l_titleValueNode : i64 = (DomSearchHelper__s_getNodeNoThrow_2__hSU (CssElementView__uget_TITLE this) (jm_getChildNodes_0 (deref l_node)))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_titleValueNode) != 0:i64)))
-            (CssElementView__uset_title this (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_titleValueNode)))
+            (CssElementView__uset_title this (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_titleValueNode)))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -104,7 +104,7 @@ fn CssElementView__init_1 (this p_node)
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_descriptionValueNode) != 0:i64)))
-            (CssElementView__uset_description this (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_descriptionValueNode)))
+            (CssElementView__uset_description this (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_descriptionValueNode)))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -126,13 +126,13 @@ fn CssElementView__init_1 (this p_node)
             if ((deref jexc) != 0:i64)
                 break;
             _;
-        (CssElementView__uset_cssElementVector this (CssElementsValidationFactory__s_getInstance_1__hO (deref l_cssElementStyleNodeVector)))
+        (CssElementView__uset_cssElementVector this (CssElementsValidationFactory__s_getInstance_1__hO__xBasicArrayList (deref l_cssElementStyleNodeVector)))
         if ((deref jexc) != 0:i64)
             break;
         local l_nodeList : i64 = (jm_getChildNodes_0 (deref l_node))
         if ((deref jexc) != 0:i64)
             break;
-        (CssElementView__uset_cssPropertyVector this (CssPropertiesValidationFactory__s_getInstance_1__hO (deref l_nodeList)))
+        (CssElementView__uset_cssPropertyVector this (CssPropertiesValidationFactory__s_getInstance_1__hO__xNodeList (deref l_nodeList)))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -183,8 +183,8 @@ fn CssElementView__m_toHashMap_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_hashMap)
-# jsig CssElementView__m_toXmlNode_1__pO i64 i64 -> i64
-fn CssElementView__m_toXmlNode_1__pO (this p_document)
+# jsig CssElementView__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn CssElementView__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -197,25 +197,25 @@ fn CssElementView__m_toXmlNode_1__pO (this p_document)
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    local l_node : i64 = (ModDomHelper__s_createNodeWithValueNodes_3__hOSO (deref l_document) (jgetf_NAME (CssElementData__s_getInstance_0)) (deref l_hashMap))
+    local l_node : i64 = (ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap (deref l_document) (jgetf_NAME (CssElementData__s_getInstance_0)) (deref l_hashMap))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_size : i64 = (jm_size_0 (CssElementView__uget_cssPropertyVector this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N73196 : bool = true
+    local jfirst_N74494 : bool = true
     loop ()
-        if (not (deref jfirst_N73196))
+        if (not (deref jfirst_N74494))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N73196 = false
+        jfirst_N74494 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_cssPropertyDomNodeInterface : i64 = (jm_get_1__hI (CssElementView__uget_cssPropertyVector this) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO (deref l_cssPropertyDomNodeInterface) (deref l_document)))
+        (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO__xDocument (deref l_cssPropertyDomNodeInterface) (deref l_document)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
@@ -225,18 +225,18 @@ fn CssElementView__m_toXmlNode_1__pO (this p_document)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N73438 : bool = true
+    local jfirst_N74736 : bool = true
     loop ()
-        if (not (deref jfirst_N73438))
+        if (not (deref jfirst_N74736))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N73438 = false
+        jfirst_N74736 = false
         if (not (jt (jb ((deref l_index) < (deref l_size2)))))
             break;
         local l_cssElementDomNodeInterface : i64 = (jm_get_1__hI (CssElementView__uget_cssElementVector this) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO (deref l_cssElementDomNodeInterface) (deref l_document)))
+        (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO__xDocument (deref l_cssElementDomNodeInterface) (deref l_document)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

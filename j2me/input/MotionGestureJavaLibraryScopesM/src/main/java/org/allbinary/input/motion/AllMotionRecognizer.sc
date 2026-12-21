@@ -114,7 +114,7 @@ fn AllMotionRecognizer__m_processStartMotionEvent_4__pIIII (this p_x p_y p_devic
         (jm_setY_1__hI (deref l_point) (deref l_y))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_processPressedMotionEvent_3__hOII (AllMotionRecognizer__uget_motionGestureRecognizer this) (deref l_point) (deref l_deviceId) (deref l_modifiers))
+        (jm_processPressedMotionEvent_3__hOII__xCustomGPoint_int_int (AllMotionRecognizer__uget_motionGestureRecognizer this) (deref l_point) (deref l_deviceId) (deref l_modifiers))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -143,7 +143,7 @@ fn AllMotionRecognizer__m_processEndMotionEvent_4__pIIII (this p_x p_y p_deviceI
         (jm_setY_1__hI (deref l_point) (deref l_y))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_processReleasedMotionEvent_3__hOII (AllMotionRecognizer__uget_motionGestureRecognizer this) (deref l_point) (deref l_deviceId) (deref l_modifiers))
+        (jm_processReleasedMotionEvent_3__hOII__xCustomGPoint_int_int (AllMotionRecognizer__uget_motionGestureRecognizer this) (deref l_point) (deref l_deviceId) (deref l_modifiers))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -178,7 +178,7 @@ fn AllMotionRecognizer__m_processDraggedMotionEvent_4__pIIII (this p_x p_y p_dev
         (jm_setY_1__hI (deref l_point) (deref l_y))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_processDraggedMotionEvent_3__hOII (AllMotionRecognizer__uget_motionGestureRecognizer this) (deref l_point) (deref l_deviceId) (deref l_modifiers))
+        (jm_processDraggedMotionEvent_3__hOII__xCustomGPoint_int_int (AllMotionRecognizer__uget_motionGestureRecognizer this) (deref l_point) (deref l_deviceId) (deref l_modifiers))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -207,7 +207,7 @@ fn AllMotionRecognizer__m_processMovedMotionEvent_4__pIIII (this p_x p_y p_devic
         (jm_setY_1__hI (deref l_point) (deref l_y))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_processMovedMotionEvent_3__hOII (AllMotionRecognizer__uget_motionGestureRecognizer this) (deref l_point) (deref l_deviceId) (deref l_modifiers))
+        (jm_processMovedMotionEvent_3__hOII__xCustomGPoint_int_int (AllMotionRecognizer__uget_motionGestureRecognizer this) (deref l_point) (deref l_deviceId) (deref l_modifiers))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -233,7 +233,7 @@ fn AllMotionRecognizer__m_processScrolledMotionEvent_4__pIIII (this p_x p_y p_de
     (jm_setY_1__hI (deref l_point) (deref l_y))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_processScrolledMotionEvent_3__hOII (AllMotionRecognizer__uget_motionGestureRecognizer this) (deref l_point) (deref l_deviceId) (deref l_modifiers))
+    (jm_processScrolledMotionEvent_3__hOII__xCustomGPoint_int_int (AllMotionRecognizer__uget_motionGestureRecognizer this) (deref l_point) (deref l_deviceId) (deref l_modifiers))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

@@ -56,8 +56,8 @@ fn AllBinaryEventCircularPool__new_1 (p_max)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO i64 i64 -> i64
-fn AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO (this p_allBinaryEventObjectFactoryInterface)
+# jsig AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO__xAllBinaryEventObjectFactoryInterface i64 i64 -> i64
+fn AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO__xAllBinaryEventObjectFactoryInterface (this p_allBinaryEventObjectFactoryInterface)
     returning i64
     let this = (jI this)
     let p_allBinaryEventObjectFactoryInterface = (jI p_allBinaryEventObjectFactoryInterface)

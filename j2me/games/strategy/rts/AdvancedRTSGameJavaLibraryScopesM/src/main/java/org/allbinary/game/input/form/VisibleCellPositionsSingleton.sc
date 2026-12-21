@@ -91,8 +91,8 @@ fn VisibleCellPositionsSingleton__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig VisibleCellPositionsSingleton__m_init_1__pO i64 i64 -> i64
-fn VisibleCellPositionsSingleton__m_init_1__pO (this p_simpleTiledLayer)
+# jsig VisibleCellPositionsSingleton__m_init_1__pO__xSimpleTiledLayer i64 i64 -> i64
+fn VisibleCellPositionsSingleton__m_init_1__pO__xSimpleTiledLayer (this p_simpleTiledLayer)
     returning i64
     let this = (jI this)
     let p_simpleTiledLayer = (jI p_simpleTiledLayer)
@@ -114,12 +114,12 @@ fn VisibleCellPositionsSingleton__m_init_1__pO (this p_simpleTiledLayer)
     (VisibleCellPositionsSingleton__uset_currentlyVisibleCellPositions this (jr_newArray2 (deref l_rows) (deref l_columns)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setSimpleTiledLayer_1__hO this (deref l_simpleTiledLayer))
+    (jm_setSimpleTiledLayer_1__hO__xSimpleTiledLayer this (deref l_simpleTiledLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig VisibleCellPositionsSingleton__m_onEvent_1__pO i64 i64 -> i64
-fn VisibleCellPositionsSingleton__m_onEvent_1__pO (this p_eventObject)
+# jsig VisibleCellPositionsSingleton__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn VisibleCellPositionsSingleton__m_onEvent_1__pO__xAllBinaryEventObject (this p_eventObject)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
@@ -128,16 +128,16 @@ fn VisibleCellPositionsSingleton__m_onEvent_1__pO (this p_eventObject)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig VisibleCellPositionsSingleton__m_onBuildingEvent_1__pO i64 i64 -> i64
-fn VisibleCellPositionsSingleton__m_onBuildingEvent_1__pO (this p_event)
+# jsig VisibleCellPositionsSingleton__m_onBuildingEvent_1__pO__xRTSLayerEvent i64 i64 -> i64
+fn VisibleCellPositionsSingleton__m_onBuildingEvent_1__pO__xRTSLayerEvent (this p_event)
     returning i64
     let this = (jI this)
     let p_event = (jI p_event)
     local l_event : i64 = p_event
     (VisibleCellPositionsSingleton__uset_paintSimpleTiledLayer this (VisibleCellPositionsSingleton__uget_simpleTiledLayer this))
     return 0:i64
-# jsig VisibleCellPositionsSingleton__m_onMoveEvent_1__pO i64 i64 -> i64
-fn VisibleCellPositionsSingleton__m_onMoveEvent_1__pO (this p_scrollMapEvent)
+# jsig VisibleCellPositionsSingleton__m_onMoveEvent_1__pO__xScrollMapEvent i64 i64 -> i64
+fn VisibleCellPositionsSingleton__m_onMoveEvent_1__pO__xScrollMapEvent (this p_scrollMapEvent)
     returning i64
     let this = (jI this)
     let p_scrollMapEvent = (jI p_scrollMapEvent)
@@ -146,8 +146,8 @@ fn VisibleCellPositionsSingleton__m_onMoveEvent_1__pO (this p_scrollMapEvent)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO i64 i64 -> i64
-fn VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO (this p_list)
+# jsig VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO__xBasicArrayList i64 i64 -> i64
+fn VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO__xBasicArrayList (this p_list)
     returning i64
     let this = (jI this)
     let p_list = (jI p_list)
@@ -171,8 +171,8 @@ fn VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO (this p_lis
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO i64 i64 -> i64
-fn VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO (this p_list)
+# jsig VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO__xBasicArrayList i64 i64 -> i64
+fn VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO__xBasicArrayList (this p_list)
     returning i64
     let this = (jI this)
     let p_list = (jI p_list)
@@ -245,8 +245,8 @@ fn VisibleCellPositionsSingleton__m_shouldProcess_0 (this)
         return 1:i64
     else
         return 0:i64
-# jsig VisibleCellPositionsSingleton__m_addCellPositions_1__pO i64 i64 -> i64
-fn VisibleCellPositionsSingleton__m_addCellPositions_1__pO (this p_list)
+# jsig VisibleCellPositionsSingleton__m_addCellPositions_1__pO__xBasicArrayList i64 i64 -> i64
+fn VisibleCellPositionsSingleton__m_addCellPositions_1__pO__xBasicArrayList (this p_list)
     returning i64
     let this = (jI this)
     let p_list = (jI p_list)
@@ -270,8 +270,8 @@ fn VisibleCellPositionsSingleton__m_addCellPositions_1__pO (this p_list)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig VisibleCellPositionsSingleton__m_isVisible_1__pO i64 i64 -> i64
-fn VisibleCellPositionsSingleton__m_isVisible_1__pO (this p_cellPosition)
+# jsig VisibleCellPositionsSingleton__m_isVisible_1__pO__xCellPosition i64 i64 -> i64
+fn VisibleCellPositionsSingleton__m_isVisible_1__pO__xCellPosition (this p_cellPosition)
     returning i64
     let this = (jI this)
     let p_cellPosition = (jI p_cellPosition)
@@ -292,8 +292,8 @@ fn VisibleCellPositionsSingleton__m_move_2__pII (this p_dx p_dy)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig VisibleCellPositionsSingleton__m_paint_1__pO i64 i64 -> i64
-fn VisibleCellPositionsSingleton__m_paint_1__pO (this p_graphics)
+# jsig VisibleCellPositionsSingleton__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn VisibleCellPositionsSingleton__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -302,8 +302,8 @@ fn VisibleCellPositionsSingleton__m_paint_1__pO (this p_graphics)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig VisibleCellPositionsSingleton__m_setSimpleTiledLayer_1__pO i64 i64 -> i64
-fn VisibleCellPositionsSingleton__m_setSimpleTiledLayer_1__pO (this p_simpleTiledLayer)
+# jsig VisibleCellPositionsSingleton__m_setSimpleTiledLayer_1__pO__xSimpleTiledLayer i64 i64 -> i64
+fn VisibleCellPositionsSingleton__m_setSimpleTiledLayer_1__pO__xSimpleTiledLayer (this p_simpleTiledLayer)
     returning i64
     let this = (jI this)
     let p_simpleTiledLayer = (jI p_simpleTiledLayer)

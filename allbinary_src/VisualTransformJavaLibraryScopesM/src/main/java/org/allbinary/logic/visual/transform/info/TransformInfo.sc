@@ -135,8 +135,8 @@ fn TransformInfo__new_5 (p_name p_objectFileName p_objectConfigFileName p_templa
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TransformInfo__m_override_1__pO i64 i64 -> i64
-fn TransformInfo__m_override_1__pO (this p_hashMap)
+# jsig TransformInfo__m_override_1__pO__xHashMap i64 i64 -> i64
+fn TransformInfo__m_override_1__pO__xHashMap (this p_hashMap)
     returning i64
     let this = (jI this)
     let p_hashMap = (jI p_hashMap)
@@ -212,20 +212,20 @@ fn TransformInfo__m_override_1__pO (this p_hashMap)
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
-        local l_fileDataString : i64 = (jm_get_1__hO (CryptFileReader__new_2 (jgetf_UNCRYPTED_EXTENSION (TransformInfoObjectData__s_getInstance_0)) (jgetf_ENCRYPTED_EXTENSION (TransformInfoObjectData__s_getInstance_0))) (AbPath__new_2 (jm_toString_0 (deref l_fileAbPath)) (deref l_aObject)))
+        local l_fileDataString : i64 = (jm_get_1__hO__xAbPath (CryptFileReader__new_2 (jgetf_UNCRYPTED_EXTENSION (TransformInfoObjectData__s_getInstance_0)) (jgetf_ENCRYPTED_EXTENSION (TransformInfoObjectData__s_getInstance_0))) (AbPath__new_2 (jm_toString_0 (deref l_fileAbPath)) (deref l_aObject)))
         if ((deref jexc) != 0:i64)
             return 0:i64
         if (jt (jb ((deref l_fileDataString) != 0:i64)))
             (TransformInfo__uset_anyType this (deref l_fileDataString))
             _;
         _;
-    if (jt (jnot (jm_isEmpty_1__hO (deref l_stringValidationUtil) (jm_get_1__hS (deref l_hashMap) (jgetf_OBJECTCONFIG (deref l_transformInfoData))))))
+    if (jt (jnot (jm_isEmpty_1__hO__xString (deref l_stringValidationUtil) (jm_get_1__hS (deref l_hashMap) (jgetf_OBJECTCONFIG (deref l_transformInfoData))))))
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_VIEW (LogConfigTypeFactory__s_getInstance_0))))
             (jm_putF_3__hSOS (TransformInfo__uget_logUtil this) (jr_concat (jr_str "TransformInfo override ObjectConfig for: ") (jm_getName_0 this)) this (jr_str "override(HashMap hashMap)"))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
-        (jm_setObjectConfig_1__hO this (jm_get_1__hS (deref l_hashMap) (jgetf_OBJECTCONFIG (deref l_transformInfoData))))
+        (jm_setObjectConfig_1__hO__xString this (jm_get_1__hS (deref l_hashMap) (jgetf_OBJECTCONFIG (deref l_transformInfoData))))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -247,7 +247,7 @@ fn TransformInfo__m_override_1__pO (this p_hashMap)
         return 0:i64
     if (jt (jnot (jm_isEmpty_1__hS (deref l_stringValidationUtil) (deref l_type))))
         if (jt (jb ((jm_getObjectConfigInterface_0 this) == 0:i64)))
-            (jm_setObjectConfigInterface_1__hO this (TransformInfoObjectConfig__new_1 this))
+            (jm_setObjectConfigInterface_1__hO__xTransformInfoObjectConfig this (TransformInfoObjectConfig__new_1 this))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -270,7 +270,7 @@ fn TransformInfo__m_override_1__pO (this p_hashMap)
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
-        local l_fileDataString : i64 = (jm_get_1__hO (CryptFileReader__new_2 (jgetf_UNCRYPTED_EXTENSION (TransformInfoTemplateData__s_getInstance_0)) (jgetf_ENCRYPTED_EXTENSION (TransformInfoTemplateData__s_getInstance_0))) (AbPath__new_2 (jm_toString_0 (deref l_fileAbPath)) (deref l_aTemplate)))
+        local l_fileDataString : i64 = (jm_get_1__hO__xAbPath (CryptFileReader__new_2 (jgetf_UNCRYPTED_EXTENSION (TransformInfoTemplateData__s_getInstance_0)) (jgetf_ENCRYPTED_EXTENSION (TransformInfoTemplateData__s_getInstance_0))) (AbPath__new_2 (jm_toString_0 (deref l_fileAbPath)) (deref l_aTemplate)))
         if ((deref jexc) != 0:i64)
             return 0:i64
         if (jt (jnot (jm_isEmpty_1__hS (deref l_stringValidationUtil) (deref l_fileDataString))))
@@ -292,7 +292,7 @@ fn TransformInfo__m_override_1__pO (this p_hashMap)
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
-        local l_fileDataString : i64 = (jm_get_1__hO (CryptFileReader__new_2 (jgetf_UNCRYPTED_EXTENSION (TransformInfoDataData__s_getInstance_0)) (jgetf_ENCRYPTED_EXTENSION (TransformInfoDataData__s_getInstance_0))) (AbPath__new_2 (jm_toString_0 (deref l_fileAbPath)) (deref l_aData)))
+        local l_fileDataString : i64 = (jm_get_1__hO__xAbPath (CryptFileReader__new_2 (jgetf_UNCRYPTED_EXTENSION (TransformInfoDataData__s_getInstance_0)) (jgetf_ENCRYPTED_EXTENSION (TransformInfoDataData__s_getInstance_0))) (AbPath__new_2 (jm_toString_0 (deref l_fileAbPath)) (deref l_aData)))
         if ((deref jexc) != 0:i64)
             return 0:i64
         if (jt (jnot (jm_isEmpty_1__hS (deref l_stringValidationUtil) (deref l_fileDataString))))
@@ -435,8 +435,8 @@ fn TransformInfo__m_getStoreName_0 (this)
     returning i64
     let this = (jI this)
     return (TransformInfo__uget_storeName this)
-# jsig TransformInfo__m_setObject_1__pO i64 i64 -> i64
-fn TransformInfo__m_setObject_1__pO (this p_anyType)
+# jsig TransformInfo__m_setObject_1__pO__xAny i64 i64 -> i64
+fn TransformInfo__m_setObject_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
@@ -795,8 +795,8 @@ fn TransformInfo__m_getObjectConfigInterface_0 (this)
     returning i64
     let this = (jI this)
     return (TransformInfo__uget_objectConfigInterface this)
-# jsig TransformInfo__m_setObjectConfigInterface_1__pO i64 i64 -> i64
-fn TransformInfo__m_setObjectConfigInterface_1__pO (this p_objectConfigInterface)
+# jsig TransformInfo__m_setObjectConfigInterface_1__pO__xTransformInfoObjectConfigInterface i64 i64 -> i64
+fn TransformInfo__m_setObjectConfigInterface_1__pO__xTransformInfoObjectConfigInterface (this p_objectConfigInterface)
     returning i64
     let this = (jI this)
     let p_objectConfigInterface = (jI p_objectConfigInterface)

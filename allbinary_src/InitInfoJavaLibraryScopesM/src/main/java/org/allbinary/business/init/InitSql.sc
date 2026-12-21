@@ -91,7 +91,7 @@ fn InitSql__init_1 (this p_databaseConnectionInfoInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (InitSql__initFields this)
-    (jm_setDatabaseConnectionInfoInterface_1__hO this (deref l_databaseConnectionInfoInterface))
+    (jm_setDatabaseConnectionInfoInterface_1__hO__xDbConnectionInfo this (deref l_databaseConnectionInfoInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -113,8 +113,8 @@ fn InitSql__m_setTable_1__pS (this p_tableName)
     local l_tableName : i64 = p_tableName
     (InitSql__uset_tableName this (deref l_tableName))
     return 0:i64
-# jsig InitSql__m_setDatabaseConnectionInfoInterface_1__pO i64 i64 -> i64
-fn InitSql__m_setDatabaseConnectionInfoInterface_1__pO (this p_databaseConnectionInfoInterface)
+# jsig InitSql__m_setDatabaseConnectionInfoInterface_1__pO__xDbConnectionInfo i64 i64 -> i64
+fn InitSql__m_setDatabaseConnectionInfoInterface_1__pO__xDbConnectionInfo (this p_databaseConnectionInfoInterface)
     returning i64
     let this = (jI this)
     let p_databaseConnectionInfoInterface = (jI p_databaseConnectionInfoInterface)
@@ -178,8 +178,8 @@ fn InitSql__m_dropTable_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InitSql__m_getRow_1__pO i64 i64 -> i64
-fn InitSql__m_getRow_1__pO (this p_keysAndValues)
+# jsig InitSql__m_getRow_1__pO__xHashMap i64 i64 -> i64
+fn InitSql__m_getRow_1__pO__xHashMap (this p_keysAndValues)
     returning i64
     let this = (jI this)
     let p_keysAndValues = (jI p_keysAndValues)
@@ -206,12 +206,12 @@ fn InitSql__m_getRow_1__pO (this p_keysAndValues)
             break;
         local l_size : i64 = (jr_alen (deref l_keyArray))
         local l_i : i64 = 0:i64
-        local jfirst_N76551 : bool = true
+        local jfirst_N76585 : bool = true
         loop ()
-            if (not (deref jfirst_N76551))
+            if (not (deref jfirst_N76585))
                 l_i = (ji ((deref l_i) + 1:i64))
                 _;
-            jfirst_N76551 = false
+            jfirst_N76585 = false
             if (not (jt (jb ((deref l_i) < (deref l_size)))))
                 break;
             local l_key : i64 = (jr_aget (deref l_keyArray) (deref l_i))
@@ -263,12 +263,12 @@ fn InitSql__m_getRow_1__pO (this p_keysAndValues)
                 if ((deref jexc) != 0:i64)
                     break;
                 local l_index : i64 = 1:i64
-                local jfirst_N77366 : bool = true
+                local jfirst_N77400 : bool = true
                 loop ()
-                    if (not (deref jfirst_N77366))
+                    if (not (deref jfirst_N77400))
                         l_index = (ji ((deref l_index) + 1:i64))
                         _;
-                    jfirst_N77366 = false
+                    jfirst_N77400 = false
                     if (not (jt (jb ((deref l_index) <= (deref l_columnCount)))))
                         break;
                     local l_columnName : i64 = (jm_getColumnName_1__hI (deref l_resultSetMetaData) (deref l_index))
@@ -311,8 +311,8 @@ fn InitSql__m_getRow_1__pO (this p_keysAndValues)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InitSql__m_updateWhere_3__pSSO i64 i64 i64 i64 -> i64
-fn InitSql__m_updateWhere_3__pSSO (this p_key p_value p_updatedKeyValuePairs)
+# jsig InitSql__m_updateWhere_3__pSSO__xString_String_HashMap i64 i64 i64 i64 -> i64
+fn InitSql__m_updateWhere_3__pSSO__xString_String_HashMap (this p_key p_value p_updatedKeyValuePairs)
     returning i64
     let this = (jI this)
     let p_key = (jI p_key)
@@ -339,12 +339,12 @@ fn InitSql__m_updateWhere_3__pSSO (this p_key p_value p_updatedKeyValuePairs)
             break;
         local l_size : i64 = (jr_alen (deref l_columnArray))
         local l_i : i64 = 0:i64
-        local jfirst_N78372 : bool = true
+        local jfirst_N78406 : bool = true
         loop ()
-            if (not (deref jfirst_N78372))
+            if (not (deref jfirst_N78406))
                 l_i = (ji ((deref l_i) + 1:i64))
                 _;
-            jfirst_N78372 = false
+            jfirst_N78406 = false
             if (not (jt (jb ((deref l_i) < (deref l_size)))))
                 break;
             local l_columnName : i64 = (jm_toString_0 (jr_aget (deref l_columnArray) (deref l_i)))
@@ -420,8 +420,8 @@ fn InitSql__m_updateWhere_3__pSSO (this p_key p_value p_updatedKeyValuePairs)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InitSql__m_insert_1__pO i64 i64 -> i64
-fn InitSql__m_insert_1__pO (this p_values)
+# jsig InitSql__m_insert_1__pO__xBasicArrayList i64 i64 -> i64
+fn InitSql__m_insert_1__pO__xBasicArrayList (this p_values)
     returning i64
     let this = (jI this)
     let p_values = (jI p_values)
@@ -443,15 +443,15 @@ fn InitSql__m_insert_1__pO (this p_values)
         if ((deref jexc) != 0:i64)
             break;
         local l_i : i64 = 0:i64
-        local jfirst_N79780 : bool = true
+        local jfirst_N79814 : bool = true
         loop ()
-            if (not (deref jfirst_N79780))
+            if (not (deref jfirst_N79814))
                 l_i = (ji ((deref l_i) + 1:i64))
                 _;
-            jfirst_N79780 = false
+            jfirst_N79814 = false
             if (not (jt (jb ((deref l_i) < (ji ((deref l_size) - 1:i64))))))
                 break;
-            local l_value : i64 = (jm_getValue_1__hO this (jm_get_1__hI (deref l_values) (deref l_i)))
+            local l_value : i64 = (jm_getValue_1__hO__xString this (jm_get_1__hI (deref l_values) (deref l_i)))
             if ((deref jexc) != 0:i64)
                 break;
             (jm_append_1__hS (deref l_stringBuffer) (deref l_value))
@@ -463,7 +463,7 @@ fn InitSql__m_insert_1__pO (this p_values)
             repeat;
         if ((deref jexc) != 0:i64)
             break;
-        local l_value : i64 = (jm_getValue_1__hO this (jm_get_1__hI (deref l_values) (ji ((jm_size_0 (deref l_values)) - 1:i64))))
+        local l_value : i64 = (jm_getValue_1__hO__xString this (jm_get_1__hI (deref l_values) (ji ((jm_size_0 (deref l_values)) - 1:i64))))
         if ((deref jexc) != 0:i64)
             break;
         (jm_append_1__hS (deref l_stringBuffer) (deref l_value))

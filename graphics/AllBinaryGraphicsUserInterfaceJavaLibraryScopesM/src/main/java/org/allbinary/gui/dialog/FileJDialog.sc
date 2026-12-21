@@ -87,8 +87,8 @@ fn FileJDialog__new_2 (p_parent p_modal)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig FileJDialog__m_addFinishedListener_1__pO i64 i64 -> i64
-fn FileJDialog__m_addFinishedListener_1__pO (this p_finishedListenerInterface)
+# jsig FileJDialog__m_addFinishedListener_1__pO__xFileJDialogListenerInterface i64 i64 -> i64
+fn FileJDialog__m_addFinishedListener_1__pO__xFileJDialogListenerInterface (this p_finishedListenerInterface)
     returning i64
     let this = (jI this)
     let p_finishedListenerInterface = (jI p_finishedListenerInterface)
@@ -105,13 +105,13 @@ fn FileJDialog__m_initComponents_0 (this)
     (FileJDialog__u_setDefaultCloseOperation_1__hU this (WindowConstants__sget_DISPOSE_ON_CLOSE))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (FileJDialog__uget_jFileChooser1 this) (FileJDialog_1__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (FileJDialog__uget_jFileChooser1 this) (FileJDialog_1__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_layout : i64 = (GroupLayout__new_1 (FileJDialog__u_getContentPane_0 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO (FileJDialog__u_getContentPane_0 this) (deref l_layout))
+    (jm_setLayout_1__hO__xGroupLayout (FileJDialog__u_getContentPane_0 this) (deref l_layout))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setHorizontalGroup_1__hU (deref l_layout) (jm_add_2__hUU (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (jgetf_TRAILING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jm_addContainerGap_0 (jm_add_4__hOUUU (jm_addContainerGap_2__hUI (jm_createSequentialGroup_0 (deref l_layout)) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (Short__sget_MAX_VALUE)) (FileJDialog__uget_jFileChooser1 this) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))))))
@@ -124,8 +124,8 @@ fn FileJDialog__m_initComponents_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig FileJDialog__m_jFileChooser1ActionPerformed_1__pO i64 i64 -> i64
-fn FileJDialog__m_jFileChooser1ActionPerformed_1__pO (this p_evt)
+# jsig FileJDialog__m_jFileChooser1ActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn FileJDialog__m_jFileChooser1ActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -143,7 +143,7 @@ fn FileJDialog__m_jFileChooser1ActionPerformed_1__pO (this p_evt)
         _;
     if (jt (jb ((jm_getActionCommand_0 (deref l_evt)) == (jgetf_APPROVE_SELECTION (jm_getJFileChooser1_0 this)))))
         if (jt (jb ((jt (jb ((deref l_files) != 0:i64))) and (jt (jb ((jr_alen (deref l_files)) > 0:i64))))))
-            (jm_onFiles_1__hA (FileJDialog__uget_finishedListenerInterface this) (deref l_files))
+            (jm_onFiles_1__hA__xFileA (FileJDialog__uget_finishedListenerInterface this) (deref l_files))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -155,7 +155,7 @@ fn FileJDialog__s_main_1__pA (p_args)
     let p_args = (jI p_args)
     (FileJDialog__clinit)
     local l_args : i64 = p_args
-    (EventQueue__s_invokeLater_1__hO (FileJDialog_2__new_1 0:i64))
+    (EventQueue__s_invokeLater_1__hO__xARunnable (FileJDialog_2__new_1 0:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -164,8 +164,8 @@ fn FileJDialog__m_getJFileChooser1_0 (this)
     returning i64
     let this = (jI this)
     return (FileJDialog__uget_jFileChooser1 this)
-# jsig FileJDialog__m_setJFileChooser1_1__pO i64 i64 -> i64
-fn FileJDialog__m_setJFileChooser1_1__pO (this p_jFileChooser1)
+# jsig FileJDialog__m_setJFileChooser1_1__pO__xJFileChooser i64 i64 -> i64
+fn FileJDialog__m_setJFileChooser1_1__pO__xJFileChooser (this p_jFileChooser1)
     returning i64
     let this = (jI this)
     let p_jFileChooser1 = (jI p_jFileChooser1)
@@ -197,13 +197,13 @@ fn FileJDialog_1__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig FileJDialog_1__m_actionPerformed_1__pO i64 i64 -> i64
-fn FileJDialog_1__m_actionPerformed_1__pO (this p_evt)
+# jsig FileJDialog_1__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn FileJDialog_1__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (FileJDialog_1__u_jFileChooser1ActionPerformed_1__hU this (deref l_evt))
+    (FileJDialog_1__u_jFileChooser1ActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

@@ -61,14 +61,14 @@ fn TerrainEventHandler__s_getInstance_1__pO (p_anyType)
     let p_anyType = (jI p_anyType)
     (TerrainEventHandler__clinit)
     local l_anyType : i64 = p_anyType
-    local l_eventHandlerCanBeNull : i64 = (jm_get_1__hO (TerrainEventHandler__sget_hashtable) (deref l_anyType))
+    local l_eventHandlerCanBeNull : i64 = (jm_get_1__hO__xAny (TerrainEventHandler__sget_hashtable) (deref l_anyType))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_eventHandlerCanBeNull) == 0:i64)))
         l_eventHandlerCanBeNull = (TerrainEventHandler__new_0)
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_put_2__hOO (TerrainEventHandler__sget_hashtable) (deref l_anyType) (deref l_eventHandlerCanBeNull))
+        (jm_put_2__hOO__xAny_Any (TerrainEventHandler__sget_hashtable) (deref l_anyType) (deref l_eventHandlerCanBeNull))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -91,14 +91,14 @@ fn TerrainEventHandler__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TerrainEventHandler__m_addListener_1__pO i64 i64 -> i64
-fn TerrainEventHandler__m_addListener_1__pO (this p_terrainEventListener)
+# jsig TerrainEventHandler__m_addListener_1__pO__xTerrainEventListener i64 i64 -> i64
+fn TerrainEventHandler__m_addListener_1__pO__xTerrainEventListener (this p_terrainEventListener)
     returning i64
     let this = (jI this)
     let p_terrainEventListener = (jI p_terrainEventListener)
     local l_terrainEventListener : i64 = p_terrainEventListener
-    if (jt (jnot (jm_contains_1__hO (TerrainEventHandler__uget_list this) (deref l_terrainEventListener))))
-        (jm_add_1__hO (TerrainEventHandler__uget_list this) (deref l_terrainEventListener))
+    if (jt (jnot (jm_contains_1__hO__xTerrainEventListener (TerrainEventHandler__uget_list this) (deref l_terrainEventListener))))
+        (jm_add_1__hO__xTerrainEventListener (TerrainEventHandler__uget_list this) (deref l_terrainEventListener))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -114,36 +114,36 @@ fn TerrainEventHandler__m_removeAllListeners_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig TerrainEventHandler__m_removeListener_1__pO i64 i64 -> i64
-fn TerrainEventHandler__m_removeListener_1__pO (this p_eventListenerInterface)
+# jsig TerrainEventHandler__m_removeListener_1__pO__xEventListenerInterface i64 i64 -> i64
+fn TerrainEventHandler__m_removeListener_1__pO__xEventListenerInterface (this p_eventListenerInterface)
     returning i64
     let this = (jI this)
     let p_eventListenerInterface = (jI p_eventListenerInterface)
     local l_eventListenerInterface : i64 = p_eventListenerInterface
-    (jm_remove_1__hO (TerrainEventHandler__uget_list this) (deref l_eventListenerInterface))
+    (jm_remove_1__hO__xEventListenerInterface (TerrainEventHandler__uget_list this) (deref l_eventListenerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (BasicEventHandler__m_removeListener_1__hO this (deref l_eventListenerInterface))
+    (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface this (deref l_eventListenerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig TerrainEventHandler__m_fireEvent_1__pO i64 i64 -> i64
-fn TerrainEventHandler__m_fireEvent_1__pO (this p_eventObject)
+# jsig TerrainEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn TerrainEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject (this p_eventObject)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
     local l_eventObject : i64 = p_eventObject
     local l_index : i64 = (jm_size_0 (TerrainEventHandler__uget_list this))
-    local jfirst_N69420 : bool = true
+    local jfirst_N69463 : bool = true
     loop ()
-        jfirst_N69420 = false
+        jfirst_N69463 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
         loop ()
             local l_terrainEventListener : i64 = (jm_get_1__hI (TerrainEventHandler__uget_list this) (deref l_index))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_onTerrainEvent_1__hO (deref l_terrainEventListener) (deref l_eventObject))
+            (jm_onTerrainEvent_1__hO__xTerrainEvent (deref l_terrainEventListener) (deref l_eventObject))
             if ((deref jexc) != 0:i64)
                 break;
             break;
@@ -159,12 +159,12 @@ fn TerrainEventHandler__m_fireEvent_1__pO (this p_eventObject)
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (BasicEventHandler__m_fireEvent_1__hO this (deref l_eventObject))
+    (BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject this (deref l_eventObject))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig TerrainEventHandler__m_process_2__pOO i64 i64 i64 -> i64
-fn TerrainEventHandler__m_process_2__pOO (this p_eventObject p_eventListenerInterface)
+# jsig TerrainEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface i64 i64 i64 -> i64
+fn TerrainEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (this p_eventObject p_eventListenerInterface)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
@@ -172,7 +172,7 @@ fn TerrainEventHandler__m_process_2__pOO (this p_eventObject p_eventListenerInte
     local l_eventObject : i64 = p_eventObject
     local l_eventListenerInterface : i64 = p_eventListenerInterface
     local l_terrainEventListenerInterface : i64 = (deref l_eventListenerInterface)
-    (jm_onTerrainEvent_1__hO (deref l_terrainEventListenerInterface) (deref l_eventObject))
+    (jm_onTerrainEvent_1__hO__xTerrainEvent (deref l_terrainEventListenerInterface) (deref l_eventObject))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

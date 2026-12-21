@@ -66,22 +66,22 @@ fn NoMenuInputProcessor__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO i64 i64 -> i64
-fn NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO (this p_gameKeyEvent)
+# jsig NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent i64 i64 -> i64
+fn NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent (this p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_gameKeyEvent = (jI p_gameKeyEvent)
     local l_gameKeyEvent : i64 = p_gameKeyEvent
     return 0:i64
-# jsig NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO i64 i64 -> i64
-fn NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO (this p_gameKeyEvent)
+# jsig NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent i64 i64 -> i64
+fn NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent (this p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_gameKeyEvent = (jI p_gameKeyEvent)
     local l_gameKeyEvent : i64 = p_gameKeyEvent
     return 0:i64
-# jsig NoMenuInputProcessor__m_onMotionGestureEvent_1__pO i64 i64 -> i64
-fn NoMenuInputProcessor__m_onMotionGestureEvent_1__pO (this p_motionGestureEvent)
+# jsig NoMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent i64 i64 -> i64
+fn NoMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent (this p_motionGestureEvent)
     returning i64
     let this = (jI this)
     let p_motionGestureEvent = (jI p_motionGestureEvent)

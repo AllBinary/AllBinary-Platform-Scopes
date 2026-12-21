@@ -53,8 +53,8 @@ fn HighScoresHelper2__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig HighScoresHelper2__m_setSelectedHighScores_1__pO i64 i64 -> i64
-fn HighScoresHelper2__m_setSelectedHighScores_1__pO (this p_selectedHighScores)
+# jsig HighScoresHelper2__m_setSelectedHighScores_1__pO__xHighScores i64 i64 -> i64
+fn HighScoresHelper2__m_setSelectedHighScores_1__pO__xHighScores (this p_selectedHighScores)
     returning i64
     let this = (jI this)
     let p_selectedHighScores = (jI p_selectedHighScores)
@@ -66,13 +66,13 @@ fn HighScoresHelper2__m_getSelectedHighScores_0 (this)
     returning i64
     let this = (jI this)
     return (HighScoresHelper2__uget_selectedHighScores this)
-# jsig HighScoresHelper2__m_setHighScoresArray_1__pA i64 i64 -> i64
-fn HighScoresHelper2__m_setHighScoresArray_1__pA (this p_highScoresArrayP)
+# jsig HighScoresHelper2__m_setHighScoresArray_1__pA__xHighScoresA i64 i64 -> i64
+fn HighScoresHelper2__m_setHighScoresArray_1__pA__xHighScoresA (this p_highScoresArrayP)
     returning i64
     let this = (jI this)
     let p_highScoresArrayP = (jI p_highScoresArrayP)
     local l_highScoresArrayP : i64 = p_highScoresArrayP
-    (HighScoresHelperBase__m_setHighScoresArray_1__hA this (deref l_highScoresArrayP))
+    (HighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA this (deref l_highScoresArrayP))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setSize_1__hI (HighScoresHelper2__uget_circularIndexUtil this) (jr_alen (HighScoresHelper2__uget_highScoresArrayP this)))
@@ -109,7 +109,7 @@ fn HighScoresHelper2__m_selectHighScores_0 (this)
             break;
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setSelectedHighScores_1__hO this (deref l_highScores))
+    (jm_setSelectedHighScores_1__hO__xHighScores this (deref l_highScores))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

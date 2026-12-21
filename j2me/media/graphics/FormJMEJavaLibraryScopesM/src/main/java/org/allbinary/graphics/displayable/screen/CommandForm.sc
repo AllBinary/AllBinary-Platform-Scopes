@@ -110,8 +110,8 @@ fn CommandForm__new_4 (p_commandListener p_formTitle p_backgrounBasicColor p_for
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CommandForm__m_initCommands_1__pO i64 i64 -> i64
-fn CommandForm__m_initCommands_1__pO (this p_cmdListener)
+# jsig CommandForm__m_initCommands_1__pO__xCommandListener i64 i64 -> i64
+fn CommandForm__m_initCommands_1__pO__xCommandListener (this p_cmdListener)
     returning i64
     let this = (jI this)
     let p_cmdListener = (jI p_cmdListener)
@@ -146,16 +146,16 @@ fn CommandForm__m_getSourceId_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig CommandForm__m_addCommand_1__pO i64 i64 -> i64
-fn CommandForm__m_addCommand_1__pO (this p_command)
+# jsig CommandForm__m_addCommand_1__pO__xCommand i64 i64 -> i64
+fn CommandForm__m_addCommand_1__pO__xCommand (this p_command)
     returning i64
     let this = (jI this)
     let p_command = (jI p_command)
     local l_command : i64 = p_command
-    (jm_push_1__hO (CommandForm__uget_commandStack this) (deref l_command))
+    (jm_push_1__hO__xCommand (CommandForm__uget_commandStack this) (deref l_command))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (Form__m_addCommand_1__hO this (deref l_command))
+    (Form__m_addCommand_1__hO__xCommand this (deref l_command))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -167,15 +167,15 @@ fn CommandForm__m_removeAllCommands_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N77903 : bool = true
+    local jfirst_N78666 : bool = true
     loop ()
-        if (not (deref jfirst_N77903))
+        if (not (deref jfirst_N78666))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N77903 = false
+        jfirst_N78666 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
-        (Form__m_removeCommand_1__hO this (jm_pop_0 (CommandForm__uget_commandStack this)))
+        (Form__m_removeCommand_1__hO__xCommand this (jm_pop_0 (CommandForm__uget_commandStack this)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

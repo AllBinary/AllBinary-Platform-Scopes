@@ -64,34 +64,34 @@ fn BasicPaintablesCanvas__new_4 (p_cmdListener p_name p_allBinaryGameLayerManage
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BasicPaintablesCanvas__m_paint_1__pO i64 i64 -> i64
-fn BasicPaintablesCanvas__m_paint_1__pO (this p_graphics)
+# jsig BasicPaintablesCanvas__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn BasicPaintablesCanvas__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_paint_1__hO (BasicPaintablesCanvas__uget_colorFillPaintable this) (deref l_graphics))
+    (jm_paint_1__hO__xGraphics (BasicPaintablesCanvas__uget_colorFillPaintable this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setColor_1__hU (deref l_graphics) (BasicPaintablesCanvas__uget_foregroundColor this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (ji ((jr_alen (BasicPaintablesCanvas__uget_paintableArray this)) - 1:i64))
-    local jfirst_N78999 : bool = true
+    local jfirst_N79104 : bool = true
     loop ()
-        if (not (deref jfirst_N78999))
+        if (not (deref jfirst_N79104))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N78999 = false
+        jfirst_N79104 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
-        (jm_paint_1__hO (jr_aget (BasicPaintablesCanvas__uget_paintableArray this) (deref l_index)) (deref l_graphics))
+        (jm_paint_1__hO__xGraphics (jr_aget (BasicPaintablesCanvas__uget_paintableArray this) (deref l_index)) (deref l_graphics))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (GameCommandCanvas__m_paint_1__hO this (deref l_graphics))
+    (GameCommandCanvas__m_paint_1__hO__xGraphics this (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

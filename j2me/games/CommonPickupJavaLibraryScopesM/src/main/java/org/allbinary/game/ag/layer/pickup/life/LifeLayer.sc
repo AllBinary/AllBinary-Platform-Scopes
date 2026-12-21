@@ -47,15 +47,15 @@ fn LifeLayer__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig LifeLayer__m_paint_1__pO i64 i64 -> i64
-fn LifeLayer__m_paint_1__pO (this p_graphics)
+# jsig LifeLayer__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn LifeLayer__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
     return 0:i64
-# jsig LifeLayer__m_visit_1__pO i64 i64 -> i64
-fn LifeLayer__m_visit_1__pO (this p_lifeInterface)
+# jsig LifeLayer__m_visit_1__pO__xLife i64 i64 -> i64
+fn LifeLayer__m_visit_1__pO__xLife (this p_lifeInterface)
     returning i64
     let this = (jI this)
     let p_lifeInterface = (jI p_lifeInterface)

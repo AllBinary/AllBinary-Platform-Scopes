@@ -91,8 +91,8 @@ fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI (this p_l
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI i64 i64 i64 -> i64
-fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI (this p_imageCache p_level)
+# jsig BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int i64 i64 i64 -> i64
+fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int (this p_imageCache p_level)
     returning i64
     let this = (jI this)
     let p_imageCache = (jI p_imageCache)
@@ -100,20 +100,20 @@ fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pO
     local l_imageCache : i64 = p_imageCache
     local l_level : i64 = p_level
     return 0:i64
-# jsig BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO i64 i64 i64 -> i64
-fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO (this p_resource p_animationInterfaceFactoryInterface)
+# jsig BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO__xString_BasicAnimationInterfaceFactoryInterface i64 i64 i64 -> i64
+fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO__xString_BasicAnimationInterfaceFactoryInterface (this p_resource p_animationInterfaceFactoryInterface)
     returning i64
     let this = (jI this)
     let p_resource = (jI p_resource)
     let p_animationInterfaceFactoryInterface = (jI p_animationInterfaceFactoryInterface)
     local l_resource : i64 = p_resource
     local l_animationInterfaceFactoryInterface : i64 = p_animationInterfaceFactoryInterface
-    if (jt (jm_containsKey_1__hO (BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable this) (deref l_resource)))
+    if (jt (jm_containsKey_1__hO__xAny (BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable this) (deref l_resource)))
         (jthrow (Exception__new_1 (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "Resource Already Created: ")) (deref l_resource)))))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    (jm_put_2__hSO (BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable this) (deref l_resource) (deref l_animationInterfaceFactoryInterface))
+    (jm_put_2__hSO__xString_BasicAnimationInterfaceFactoryInterface (BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable this) (deref l_resource) (deref l_animationInterfaceFactoryInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -141,15 +141,15 @@ fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1__pS (
     if (jt (jb ((deref l_rectangleCanBeNull) == 0:i64)))
         return (RectangleFactory__sget_SINGLETON)
     return (deref l_rectangleCanBeNull)
-# jsig BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO i64 i64 i64 -> i64
-fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO (this p_resource p_rectangle)
+# jsig BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO__xString_Rectangle i64 i64 i64 -> i64
+fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO__xString_Rectangle (this p_resource p_rectangle)
     returning i64
     let this = (jI this)
     let p_resource = (jI p_resource)
     let p_rectangle = (jI p_rectangle)
     local l_resource : i64 = p_resource
     local l_rectangle : i64 = p_rectangle
-    (jm_put_2__hSO (BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable this) (deref l_resource) (deref l_rectangle))
+    (jm_put_2__hSO__xString_Rectangle (BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable this) (deref l_resource) (deref l_rectangle))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -167,15 +167,15 @@ fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleArrayOfA
         return (deref l_rectangleArrayOfArrays)
     else
         return (RectangleFactory__sget_ARRAY_OF_ARRAYS)
-# jsig BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA i64 i64 i64 -> i64
-fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA (this p_resource p_rectangleArrayOfArrays)
+# jsig BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA__xString_RectangleAA i64 i64 i64 -> i64
+fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA__xString_RectangleAA (this p_resource p_rectangleArrayOfArrays)
     returning i64
     let this = (jI this)
     let p_resource = (jI p_resource)
     let p_rectangleArrayOfArrays = (jI p_rectangleArrayOfArrays)
     local l_resource : i64 = p_resource
     local l_rectangleArrayOfArrays : i64 = p_rectangleArrayOfArrays
-    (jm_put_2__hSA (BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable this) (deref l_resource) (deref l_rectangleArrayOfArrays))
+    (jm_put_2__hSA__xString_RectangleAA (BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable this) (deref l_resource) (deref l_rectangleArrayOfArrays))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

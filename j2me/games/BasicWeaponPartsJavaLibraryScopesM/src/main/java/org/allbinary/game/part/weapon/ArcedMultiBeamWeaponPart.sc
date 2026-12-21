@@ -74,8 +74,8 @@ fn ArcedMultiBeamWeaponPart__new_7 (p_animationInterface p_sourceLayerInterface 
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO i64 i64 i64 i64 i64 i64 -> i64
-fn ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO (this p_allbinaryLayerManager p_angle p_otherAngle p_weaponProperties p_scoreableInterface)
+# jsig ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface i64 i64 i64 i64 i64 i64 -> i64
+fn ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface (this p_allbinaryLayerManager p_angle p_otherAngle p_weaponProperties p_scoreableInterface)
     returning i64
     let this = (jI this)
     let p_allbinaryLayerManager = (jI p_allbinaryLayerManager)
@@ -93,12 +93,12 @@ fn ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO (this p_allbinaryLayerMana
     local l_next : i64 = 0:i64
     local l_weaponLayer : i64 = 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N73847 : bool = true
+    local jfirst_N73868 : bool = true
     loop ()
-        if (not (deref jfirst_N73847))
+        if (not (deref jfirst_N73868))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N73847 = false
+        jfirst_N73868 = false
         if (not (jt (jb ((deref l_index) < (ArcedMultiBeamWeaponPart__uget_total this)))))
             break;
         l_weaponLayer = (jm_getInstanceWeaponLayer_8__hUIIIIIOO (ArcedMultiBeamWeaponPart__uget_weaponLayerCircularStaticPool this) (jm_getOwnerLayerInterface_0 this) (jm_getX_0 (ArcedMultiBeamWeaponPart__uget_relativeRelationship this)) (jm_getY_0 (ArcedMultiBeamWeaponPart__uget_relativeRelationship this)) 0:i64 (ji ((deref l_minAngle) + (deref l_increment))) (deref l_otherAngle) (deref l_weaponProperties) (deref l_scoreableInterface))

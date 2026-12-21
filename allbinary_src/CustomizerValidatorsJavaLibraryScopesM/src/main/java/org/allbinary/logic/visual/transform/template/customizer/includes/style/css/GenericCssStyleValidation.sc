@@ -85,7 +85,7 @@ fn GenericCssStyleValidation__init_b_1 (this p_hashMap)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (GenericCssStyleValidation__initFields this)
-    (jm_getFormData_1__hO this (deref l_hashMap))
+    (jm_getFormData_1__hO__xHashMap this (deref l_hashMap))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -99,8 +99,8 @@ fn GenericCssStyleValidation__new_b_1 (p_hashMap)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig GenericCssStyleValidation__m_getFormData_1__pO i64 i64 -> i64
-fn GenericCssStyleValidation__m_getFormData_1__pO (this p_hashMap)
+# jsig GenericCssStyleValidation__m_getFormData_1__pO__xHashMap i64 i64 -> i64
+fn GenericCssStyleValidation__m_getFormData_1__pO__xHashMap (this p_hashMap)
     returning i64
     let this = (jI this)
     let p_hashMap = (jI p_hashMap)
@@ -161,20 +161,20 @@ fn GenericCssStyleValidation__m_toValidationInfoDoc_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig GenericCssStyleValidation__m_toValidationInfoNode_1__pO i64 i64 -> i64
-fn GenericCssStyleValidation__m_toValidationInfoNode_1__pO (this p_document)
+# jsig GenericCssStyleValidation__m_toValidationInfoNode_1__pO__xDocument i64 i64 -> i64
+fn GenericCssStyleValidation__m_toValidationInfoNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
     local l_document : i64 = p_document
     return 0:i64
-# jsig GenericCssStyleValidation__m_toXmlNode_1__pO i64 i64 -> i64
-fn GenericCssStyleValidation__m_toXmlNode_1__pO (this p_document)
+# jsig GenericCssStyleValidation__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn GenericCssStyleValidation__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
     local l_document : i64 = p_document
-    local l_node : i64 = (ModDomHelper__s_createNameValueNodes_3__hOSS (deref l_document) (jgetf_NAME (BodyData__s_getInstance_0)) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)))
+    local l_node : i64 = (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String (deref l_document) (jgetf_NAME (BodyData__s_getInstance_0)) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_node)

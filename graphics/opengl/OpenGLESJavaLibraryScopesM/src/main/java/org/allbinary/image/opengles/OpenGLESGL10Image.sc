@@ -101,14 +101,14 @@ fn OpenGLESGL10Image__m_initVertices_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OpenGLESGL10Image__m_set_1__pO i64 i64 -> i64
-fn OpenGLESGL10Image__m_set_1__pO (this p_gl)
+# jsig OpenGLESGL10Image__m_set_1__pO__xGL i64 i64 -> i64
+fn OpenGLESGL10Image__m_set_1__pO__xGL (this p_gl)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
     local l_gl : i64 = p_gl
     local l_gl10 : i64 = (deref l_gl)
-    if (jt (OpenGLESImage__m_initTexture_1__hO this (deref l_gl10)))
+    if (jt (OpenGLESImage__m_initTexture_1__hO__xGL10 this (deref l_gl10)))
         (jm_load_6__hOIIOIZ (OpenGLESGL10Image__uget_textureFactory this) (deref l_gl10) (GL10__sget_GL_TEXTURE_2D) 0:i64 this 0:i64 1:i64)
         if ((deref jexc) != 0:i64)
             return 0:i64
@@ -121,8 +121,8 @@ fn OpenGLESGL10Image__m_set_1__pO (this p_gl)
             return 0:i64
         _;
     return 0:i64
-# jsig OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII (this p_gl p_viewHeight p_x_src p_y_src p_width p_height p_x p_y p_z)
+# jsig OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int (this p_gl p_viewHeight p_x_src p_y_src p_width p_height p_x p_y p_z)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -143,12 +143,12 @@ fn OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII (this p_gl p_viewHeight p_x_src
     local l_x : i64 = p_x
     local l_y : i64 = p_y
     local l_z : i64 = p_z
-    (jm_drawRegion_9__hOIDDDDIII (OpenGLESGL10Image__uget_openGLESImageDraw this) (deref l_gl) (deref l_viewHeight) (deref l_x_src) (deref l_y_src) (deref l_width) (deref l_height) (deref l_x) (deref l_y) (deref l_z))
+    (jm_drawRegion_9__hOIDDDDIII__xGL10_int_float_float_float_float_int_int_int (OpenGLESGL10Image__uget_openGLESImageDraw this) (deref l_gl) (deref l_viewHeight) (deref l_x_src) (deref l_y_src) (deref l_width) (deref l_height) (deref l_x) (deref l_y) (deref l_z))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OpenGLESGL10Image__m_draw_4__pOIII i64 i64 i64 i64 i64 -> i64
-fn OpenGLESGL10Image__m_draw_4__pOIII (this p_gl p_x p_y p_z)
+# jsig OpenGLESGL10Image__m_draw_4__pOIII__xGL10_int_int_int i64 i64 i64 i64 i64 -> i64
+fn OpenGLESGL10Image__m_draw_4__pOIII__xGL10_int_int_int (this p_gl p_x p_y p_z)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -159,7 +159,7 @@ fn OpenGLESGL10Image__m_draw_4__pOIII (this p_gl p_x p_y p_z)
     local l_x : i64 = p_x
     local l_y : i64 = p_y
     local l_z : i64 = p_z
-    (jm_draw_4__hOIII (OpenGLESGL10Image__uget_openGLESImageDraw this) (deref l_gl) (deref l_x) (deref l_y) (deref l_z))
+    (jm_draw_4__hOIII__xGL10_int_int_int (OpenGLESGL10Image__uget_openGLESImageDraw this) (deref l_gl) (deref l_x) (deref l_y) (deref l_z))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -212,8 +212,8 @@ fn OpenGLESGL10Image_1__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII (this p_gl p_viewHeight p_x_src p_y_src p_width p_height p_x p_y p_z)
+# jsig OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int (this p_gl p_viewHeight p_x_src p_y_src p_width p_height p_x p_y p_z)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -298,10 +298,10 @@ fn OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII (this p_gl p_viewHeight p_x_s
     (jm_translate_4__hUODD (OpenGLESGL10Image_1__uget_openGLESImageTranslate this) (deref l_gl) (OpenGLESGL10Image_1__uget_jouter this) (jd2f (jl2d (deref l_x))) (jd2f (jl2d (ji (0:i64 - (deref l_y))))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_scale_3__hUDD (deref l_imageProcessor) (deref l_gl) (jgetf_scaleX (OpenGLESGL10Image_1__uget_openGLESImageProperties this)) (jgetf_scaleY (OpenGLESGL10Image_1__uget_openGLESImageProperties this)))
+    (jm_scale_3__hUDD__xGL10_float_float (deref l_imageProcessor) (deref l_gl) (jgetf_scaleX (OpenGLESGL10Image_1__uget_openGLESImageProperties this)) (jgetf_scaleY (OpenGLESGL10Image_1__uget_openGLESImageProperties this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_colorMask_5__hUDDDD (deref l_imageProcessor) (deref l_gl) (jgetf_redf (OpenGLESGL10Image_1__uget_openGLESImageProperties this)) (jgetf_greenf (OpenGLESGL10Image_1__uget_openGLESImageProperties this)) (jgetf_bluef (OpenGLESGL10Image_1__uget_openGLESImageProperties this)) (jgetf_alphaf (OpenGLESGL10Image_1__uget_openGLESImageProperties this)))
+    (jm_colorMask_5__hUDDDD__xGL10_float_float_float_float (deref l_imageProcessor) (deref l_gl) (jgetf_redf (OpenGLESGL10Image_1__uget_openGLESImageProperties this)) (jgetf_greenf (OpenGLESGL10Image_1__uget_openGLESImageProperties this)) (jgetf_bluef (OpenGLESGL10Image_1__uget_openGLESImageProperties this)) (jgetf_alphaf (OpenGLESGL10Image_1__uget_openGLESImageProperties this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_translate2_2__hUO (OpenGLESGL10Image_1__uget_openGLESImageTranslate this) (deref l_gl) (OpenGLESGL10Image_1__uget_jouter this))
@@ -353,8 +353,8 @@ fn OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII (this p_gl p_viewHeight p_x_s
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OpenGLESGL10Image_1__m_draw_4__pOIII i64 i64 i64 i64 i64 -> i64
-fn OpenGLESGL10Image_1__m_draw_4__pOIII (this p_gl p_x p_y p_z)
+# jsig OpenGLESGL10Image_1__m_draw_4__pOIII__xGL10_int_int_int i64 i64 i64 i64 i64 -> i64
+fn OpenGLESGL10Image_1__m_draw_4__pOIII__xGL10_int_int_int (this p_gl p_x p_y p_z)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -420,10 +420,10 @@ fn OpenGLESGL10Image_1__m_draw_4__pOIII (this p_gl p_x p_y p_z)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_imageProcessor : i64 = (OpenGLESGL10Image_1__uget_imageProcessor this)
-    (jm_scale_3__hUDD (deref l_imageProcessor) (deref l_gl) (jgetf_scaleX (OpenGLESGL10Image_1__uget_openGLESImageProperties this)) (jgetf_scaleY (OpenGLESGL10Image_1__uget_openGLESImageProperties this)))
+    (jm_scale_3__hUDD__xGL10_float_float (deref l_imageProcessor) (deref l_gl) (jgetf_scaleX (OpenGLESGL10Image_1__uget_openGLESImageProperties this)) (jgetf_scaleY (OpenGLESGL10Image_1__uget_openGLESImageProperties this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_colorMask_5__hUDDDD (deref l_imageProcessor) (deref l_gl) (jgetf_redf (OpenGLESGL10Image_1__uget_openGLESImageProperties this)) (jgetf_greenf (OpenGLESGL10Image_1__uget_openGLESImageProperties this)) (jgetf_bluef (OpenGLESGL10Image_1__uget_openGLESImageProperties this)) (jgetf_alphaf (OpenGLESGL10Image_1__uget_openGLESImageProperties this)))
+    (jm_colorMask_5__hUDDDD__xGL10_float_float_float_float (deref l_imageProcessor) (deref l_gl) (jgetf_redf (OpenGLESGL10Image_1__uget_openGLESImageProperties this)) (jgetf_greenf (OpenGLESGL10Image_1__uget_openGLESImageProperties this)) (jgetf_bluef (OpenGLESGL10Image_1__uget_openGLESImageProperties this)) (jgetf_alphaf (OpenGLESGL10Image_1__uget_openGLESImageProperties this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_translate2_2__hUO (OpenGLESGL10Image_1__uget_openGLESImageTranslate this) (deref l_gl) (OpenGLESGL10Image_1__uget_jouter this))

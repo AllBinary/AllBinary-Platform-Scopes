@@ -126,12 +126,12 @@ fn TouchButtonAndroidResources__m_init_0 (this)
             return 0:i64
         _;
     local l_index : i64 = 0:i64
-    local jfirst_N70302 : bool = true
+    local jfirst_N70449 : bool = true
     loop ()
-        if (not (deref jfirst_N70302))
+        if (not (deref jfirst_N70449))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N70302 = false
+        jfirst_N70449 = false
         if (not (jt (jb ((deref l_index) < (jr_alen (deref l_RESOURCE_ARRAY))))))
             break;
         (jm_addResource_2__hSU (deref l_resourceUtil) (jgetf_RESOURCE (jr_aget (deref l_RESOURCE_STRING_ARRAY) (deref l_index))) (Integer__s_valueOf_1__hI (jr_aget (deref l_RESOURCE_ARRAY) (deref l_index))))

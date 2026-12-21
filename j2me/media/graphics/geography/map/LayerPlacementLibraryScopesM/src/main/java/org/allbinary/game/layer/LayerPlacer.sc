@@ -59,8 +59,8 @@ fn LayerPlacer__new_2 (p_layerInterfaceVisitor p_dimension)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig LayerPlacer__m_processList_1__pO i64 i64 -> i64
-fn LayerPlacer__m_processList_1__pO (this p_list)
+# jsig LayerPlacer__m_processList_1__pO__xBasicArrayList i64 i64 -> i64
+fn LayerPlacer__m_processList_1__pO__xBasicArrayList (this p_list)
     returning i64
     let this = (jI this)
     let p_list = (jI p_list)
@@ -70,31 +70,31 @@ fn LayerPlacer__m_processList_1__pO (this p_list)
         return 0:i64
     local l_layerPlacementInterface : i64 = 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N70008 : bool = true
+    local jfirst_N70072 : bool = true
     loop ()
-        if (not (deref jfirst_N70008))
+        if (not (deref jfirst_N70072))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N70008 = false
+        jfirst_N70072 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_layerPlacementInterface = (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_process_1__hO this (deref l_layerPlacementInterface))
+        (jm_process_1__hO__xLayerPlacementInterface this (deref l_layerPlacementInterface))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig LayerPlacer__m_process_1__pO i64 i64 -> i64
-fn LayerPlacer__m_process_1__pO (this p_layerPlacementInterface)
+# jsig LayerPlacer__m_process_1__pO__xLayerPlacementInterface i64 i64 -> i64
+fn LayerPlacer__m_process_1__pO__xLayerPlacementInterface (this p_layerPlacementInterface)
     returning i64
     let this = (jI this)
     let p_layerPlacementInterface = (jI p_layerPlacementInterface)
     local l_layerPlacementInterface : i64 = p_layerPlacementInterface
-    local l_relativePoint : i64 = (jm_getPoint_1__hO this (deref l_layerPlacementInterface))
+    local l_relativePoint : i64 = (jm_getPoint_1__hO__xLayerPlacementInterface this (deref l_layerPlacementInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_layerInterfaceFactory : i64 = (LayerInterfaceFactory__s_getInstance_0)
@@ -113,11 +113,11 @@ fn LayerPlacer__m_process_1__pO (this p_layerPlacementInterface)
     local l_z : i64 = 0:i64
     local l_layerInterface : i64 = 0:i64
     loop ()
-        if (jt (jm_hasMoreElements_1__hO (LayerPlacer__uget_enumerationUtil this) (deref l_enumeration)))
-            l_point = (jm_nextElement_1__hO (LayerPlacer__uget_enumerationUtil this) (deref l_enumeration))
+        if (jt (jm_hasMoreElements_1__hO__xEnumeration (LayerPlacer__uget_enumerationUtil this) (deref l_enumeration)))
+            l_point = (jm_nextElement_1__hO__xEnumeration (LayerPlacer__uget_enumerationUtil this) (deref l_enumeration))
             if ((deref jexc) != 0:i64)
                 break;
-            l_layerHashtable = (jm_get_1__hO (deref l_hashtable) (deref l_point))
+            l_layerHashtable = (jm_get_1__hO__xGPoint (deref l_hashtable) (deref l_point))
             if ((deref jexc) != 0:i64)
                 break;
             l_x = (ji ((jm_getX_0 (deref l_point)) + (jm_getX_0 (deref l_relativePoint))))
@@ -129,10 +129,10 @@ fn LayerPlacer__m_process_1__pO (this p_layerPlacementInterface)
             l_z = (ji ((jm_getZ_0 (deref l_point)) + (jm_getZ_0 (deref l_relativePoint))))
             if ((deref jexc) != 0:i64)
                 break;
-            l_layerInterface = (jm_getNexInstance_4__hOIII (deref l_layerInterfaceFactory) (deref l_layerHashtable) (deref l_x) (deref l_y) (deref l_z))
+            l_layerInterface = (jm_getNexInstance_4__hOIII__xABHashtable_int_int_int (deref l_layerInterfaceFactory) (deref l_layerHashtable) (deref l_x) (deref l_y) (deref l_z))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_visit_1__hO (LayerPlacer__uget_layerInterfaceVisitor this) (deref l_layerInterface))
+            (jm_visit_1__hO__xAllBinaryLayer (LayerPlacer__uget_layerInterfaceVisitor this) (deref l_layerInterface))
             if ((deref jexc) != 0:i64)
                 break;
             repeat;
@@ -141,8 +141,8 @@ fn LayerPlacer__m_process_1__pO (this p_layerPlacementInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig LayerPlacer__m_getPoint_1__pO i64 i64 -> i64
-fn LayerPlacer__m_getPoint_1__pO (this p_layerPlacementInterface)
+# jsig LayerPlacer__m_getPoint_1__pO__xLayerPlacementInterface i64 i64 -> i64
+fn LayerPlacer__m_getPoint_1__pO__xLayerPlacementInterface (this p_layerPlacementInterface)
     returning i64
     let this = (jI this)
     let p_layerPlacementInterface = (jI p_layerPlacementInterface)

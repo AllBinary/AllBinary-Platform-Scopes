@@ -83,8 +83,8 @@ fn AllBinaryTiledLayer__new_5 (p_dataId p_width p_height p_cellWidth p_cellHeigh
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AllBinaryTiledLayer__m_setCells_1__pA i64 i64 -> i64
-fn AllBinaryTiledLayer__m_setCells_1__pA (this p_mapTwoDArray)
+# jsig AllBinaryTiledLayer__m_setCells_1__pA__xintAA i64 i64 -> i64
+fn AllBinaryTiledLayer__m_setCells_1__pA__xintAA (this p_mapTwoDArray)
     returning i64
     let this = (jI this)
     let p_mapTwoDArray = (jI p_mapTwoDArray)
@@ -153,8 +153,8 @@ fn AllBinaryTiledLayer__m_setCells_1__pA (this p_mapTwoDArray)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AllBinaryTiledLayer__m_updateCells_3__pAII i64 i64 i64 i64 -> i64
-fn AllBinaryTiledLayer__m_updateCells_3__pAII (this p_mapTwoDArray p_fromTileId p_toTileId)
+# jsig AllBinaryTiledLayer__m_updateCells_3__pAII__xintAA_int_int i64 i64 i64 i64 -> i64
+fn AllBinaryTiledLayer__m_updateCells_3__pAII__xintAA_int_int (this p_mapTwoDArray p_fromTileId p_toTileId)
     returning i64
     let this = (jI this)
     let p_mapTwoDArray = (jI p_mapTwoDArray)
@@ -207,15 +207,15 @@ fn AllBinaryTiledLayer__m_getName_0 (this)
     returning i64
     let this = (jI this)
     return (jr_classNameOf this)
-# jsig AllBinaryTiledLayer__m_paint_1__pO i64 i64 -> i64
-fn AllBinaryTiledLayer__m_paint_1__pO (this p_graphics)
+# jsig AllBinaryTiledLayer__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn AllBinaryTiledLayer__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
     return 0:i64
-# jsig AllBinaryTiledLayer__m_paintThreed_1__pO i64 i64 -> i64
-fn AllBinaryTiledLayer__m_paintThreed_1__pO (this p_graphics)
+# jsig AllBinaryTiledLayer__m_paintThreed_1__pO__xGraphics i64 i64 -> i64
+fn AllBinaryTiledLayer__m_paintThreed_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

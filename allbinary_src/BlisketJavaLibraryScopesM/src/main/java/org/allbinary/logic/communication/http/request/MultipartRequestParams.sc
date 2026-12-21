@@ -46,7 +46,7 @@ fn MultipartRequestParams__init_1 (this p_request)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (MultipartRequestParams__initFields this)
-    (jm_processMultipartRequest_1__hO this (deref l_request))
+    (jm_processMultipartRequest_1__hO__xHttpServletRequest this (deref l_request))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -70,7 +70,7 @@ fn MultipartRequestParams__init_b_1 (this p_pageContext)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (MultipartRequestParams__initFields this)
-    (jm_processMultipartRequest_1__hO this (jm_getRequest_0 (deref l_pageContext)))
+    (jm_processMultipartRequest_1__hO__xHttpServletRequest this (jm_getRequest_0 (deref l_pageContext)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -90,8 +90,8 @@ fn MultipartRequestParams__m_setSpecial_0 (this)
     let this = (jI this)
     (MultipartRequestParams__uset_special this 1:i64)
     return 0:i64
-# jsig MultipartRequestParams__m_processMultipartRequest_1__pO i64 i64 -> i64
-fn MultipartRequestParams__m_processMultipartRequest_1__pO (this p_request)
+# jsig MultipartRequestParams__m_processMultipartRequest_1__pO__xHttpServletRequest i64 i64 -> i64
+fn MultipartRequestParams__m_processMultipartRequest_1__pO__xHttpServletRequest (this p_request)
     returning i64
     let this = (jI this)
     let p_request = (jI p_request)
@@ -100,7 +100,7 @@ fn MultipartRequestParams__m_processMultipartRequest_1__pO (this p_request)
         local l_specialRequest : i64 = (jm_createHashMap_0 (StdUtil__s_getInstance_0))
         if ((deref jexc) != 0:i64)
             break;
-        local l_multipartRequestList : i64 = (jm_getFileItemStreamList_1__hO (AbFileUploadFactory__s_getInstance_0) (deref l_request))
+        local l_multipartRequestList : i64 = (jm_getFileItemStreamList_1__hO__xHttpServletRequest (AbFileUploadFactory__s_getInstance_0) (deref l_request))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_multipartRequestList) != 0:i64)))
@@ -114,12 +114,12 @@ fn MultipartRequestParams__m_processMultipartRequest_1__pO (this p_request)
                 break;
             local l_size : i64 = (jr_alen (deref l_fileItemArray))
             local l_index : i64 = 0:i64
-            local jfirst_N79135 : bool = true
+            local jfirst_N79245 : bool = true
             loop ()
-                if (not (deref jfirst_N79135))
+                if (not (deref jfirst_N79245))
                     l_index = (ji ((deref l_index) + 1:i64))
                     _;
-                jfirst_N79135 = false
+                jfirst_N79245 = false
                 if (not (jt (jb ((deref l_index) < (deref l_size)))))
                     break;
                 local l_fileItem : i64 = (jr_aget (deref l_fileItemArray) (deref l_index))
@@ -149,7 +149,7 @@ fn MultipartRequestParams__m_processMultipartRequest_1__pO (this p_request)
             (jm_setSpecial_0 this)
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_setMap_1__hO this (deref l_specialRequest))
+            (jm_setMap_1__hO__xHashMap this (deref l_specialRequest))
             if ((deref jexc) != 0:i64)
                 break;
             _;

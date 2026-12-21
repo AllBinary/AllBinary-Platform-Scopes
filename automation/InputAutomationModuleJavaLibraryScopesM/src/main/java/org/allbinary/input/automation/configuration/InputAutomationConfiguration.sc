@@ -101,10 +101,10 @@ fn InputAutomationConfiguration__m_save_0 (this)
     local l_file : i64 = (File__new_1 (InputAutomationConfiguration__uget_FILENAME this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_copy_2__hOO (FileUtil__s_getInstance_0) (AbPath__new_2 (jm_getAbsolutePath_0 (deref l_file)) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))) (AbPath__new_2 (jr_concat (jm_getAbsolutePath_0 (deref l_file)) (jr_str ".bak.xml")) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))))
+    (jm_copy_2__hOO__xAbPath_AbPath (FileUtil__s_getInstance_0) (AbPath__new_2 (jm_getAbsolutePath_0 (deref l_file)) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))) (AbPath__new_2 (jr_concat (jm_getAbsolutePath_0 (deref l_file)) (jr_str ".bak.xml")) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_jaxbContext : i64 = (JAXBContext__s_newInstance_1__hU (jr_str "InputAutomationConfiguration"))
+    local l_jaxbContext : i64 = (JAXBContext__s_newInstance_1__hU__xClass (jr_str "InputAutomationConfiguration"))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_marshaller : i64 = (jm_createMarshaller_0 (deref l_jaxbContext))
@@ -116,7 +116,7 @@ fn InputAutomationConfiguration__m_save_0 (this)
     (jm_marshal_2__hOO (deref l_marshaller) this (deref l_document))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (DomDocumentFileHelper__s_save_2__hUO (FileWrapperUtil__s_wrapFile_1__hO (deref l_file)) (deref l_document))
+    (DomDocumentFileHelper__s_save_2__hUO (FileWrapperUtil__s_wrapFile_1__hO__xFile (deref l_file)) (deref l_document))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

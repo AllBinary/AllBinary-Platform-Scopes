@@ -54,13 +54,13 @@ fn WaypointInfoHudPaintable__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig WaypointInfoHudPaintable__m_updateMeasurement_1__pO i64 i64 -> i64
-fn WaypointInfoHudPaintable__m_updateMeasurement_1__pO (this p_graphics)
+# jsig WaypointInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn WaypointInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (SelectionHudPaintable__m_updateMeasurement_1__hO this (deref l_graphics))
+    (SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics this (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_font : i64 = (jm_getFont_0 (deref l_graphics))
@@ -85,8 +85,8 @@ fn WaypointInfoHudPaintable__m_updateSelectionInfo_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WaypointInfoHudPaintable__m_setRtsLayer_1__pO i64 i64 -> i64
-fn WaypointInfoHudPaintable__m_setRtsLayer_1__pO (this p_rtsLayer)
+# jsig WaypointInfoHudPaintable__m_setRtsLayer_1__pO__xRTSLayer i64 i64 -> i64
+fn WaypointInfoHudPaintable__m_setRtsLayer_1__pO__xRTSLayer (this p_rtsLayer)
     returning i64
     let this = (jI this)
     let p_rtsLayer = (jI p_rtsLayer)
@@ -98,16 +98,16 @@ fn WaypointInfoHudPaintable__m_getRtsLayer_0 (this)
     returning i64
     let this = (jI this)
     return (WaypointInfoHudPaintable__uget_rtsLayerP this)
-# jsig WaypointInfoHudPaintable__m_paint_1__pO i64 i64 -> i64
-fn WaypointInfoHudPaintable__m_paint_1__pO (this p_graphics)
+# jsig WaypointInfoHudPaintable__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn WaypointInfoHudPaintable__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (SelectionHudPaintable__m_paint_1__hO this (deref l_graphics))
+    (SelectionHudPaintable__m_paint_1__hO__xGraphics this (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paint_2__hOI (WaypointInfoHudPaintable__uget_keyvalueDrawString this) (deref l_graphics) (WaypointInfoHudPaintable__uget_textLine2Y this))
+    (jm_paint_2__hOI__xGraphics_int (WaypointInfoHudPaintable__uget_keyvalueDrawString this) (deref l_graphics) (WaypointInfoHudPaintable__uget_textLine2Y this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_paintXY_3__hOUU (jm_getAnimationInterface_0 this) (deref l_graphics) (WaypointInfoHudPaintable__uget_imageX this) (WaypointInfoHudPaintable__uget_y this))

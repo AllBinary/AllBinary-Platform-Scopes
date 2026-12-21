@@ -83,8 +83,8 @@ fn NumberStringHud__new_6 (p_prependString p_max p_location p_direction p_buffer
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig NumberStringHud__m_updateMeasurement_1__pO i64 i64 -> i64
-fn NumberStringHud__m_updateMeasurement_1__pO (this p_graphics)
+# jsig NumberStringHud__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn NumberStringHud__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -92,10 +92,10 @@ fn NumberStringHud__m_updateMeasurement_1__pO (this p_graphics)
     local l_font : i64 = (jm_getFont_0 (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (NumberStringHud__uset_offset this (ji ((jm_stringWidth_1__hS (deref l_font) (NumberStringHud__uget_prependString this)) + (MyFontProcessor__s_defaultCharWidth_1__hO (deref l_font)))))
+    (NumberStringHud__uset_offset this (ji ((jm_stringWidth_1__hS (deref l_font) (NumberStringHud__uget_prependString this)) + (MyFontProcessor__s_defaultCharWidth_1__hO__xFont (deref l_font)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (BasicHud__m_updateMeasurement_1__hO this (deref l_graphics))
+    (BasicHud__m_updateMeasurement_1__hO__xGraphics this (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -141,8 +141,8 @@ fn NumberStringHud__m_reduce_1__pI (this p_value)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NumberStringHud__m_paint_1__pO i64 i64 -> i64
-fn NumberStringHud__m_paint_1__pO (this p_graphics)
+# jsig NumberStringHud__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn NumberStringHud__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -151,8 +151,8 @@ fn NumberStringHud__m_paint_1__pO (this p_graphics)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NumberStringHud__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn NumberStringHud__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig NumberStringHud__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn NumberStringHud__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -161,7 +161,7 @@ fn NumberStringHud__m_paintXY_3__pOII (this p_graphics p_x p_y)
     local l_graphics : i64 = p_graphics
     local l_x : i64 = p_x
     local l_y : i64 = p_y
-    (jm_process_1__hO (NumberStringHud__uget_myFontProcessor this) (deref l_graphics))
+    (jm_process_1__hO__xGraphics (NumberStringHud__uget_myFontProcessor this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_charArray : i64 = (NumberStringHud__uget_PREPEND_STRING this)
@@ -171,15 +171,15 @@ fn NumberStringHud__m_paintXY_3__pOII (this p_graphics p_x p_y)
     (jm_setBasicColorP_2__hOU (NumberStringHud__uget_basicSetColorUtil this) (deref l_graphics) (jm_getBasicColorP_0 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_drawChars_6__hAIIIII (deref l_graphics) (deref l_charArray) 0:i64 (deref l_len) (deref l_x) (deref l_y) 0:i64)
+    (jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int (deref l_graphics) (deref l_charArray) 0:i64 (deref l_len) (deref l_x) (deref l_y) 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_drawChars_6__hAIIIII (deref l_graphics) (deref l_charArray2) 0:i64 (deref l_len2) (ji ((deref l_x) - (NumberStringHud__uget_offset this))) (deref l_y) 0:i64)
+    (jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int (deref l_graphics) (deref l_charArray2) 0:i64 (deref l_len2) (ji ((deref l_x) - (NumberStringHud__uget_offset this))) (deref l_y) 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NumberStringHud__m_paintThreed_1__pO i64 i64 -> i64
-fn NumberStringHud__m_paintThreed_1__pO (this p_graphics)
+# jsig NumberStringHud__m_paintThreed_1__pO__xGraphics i64 i64 -> i64
+fn NumberStringHud__m_paintThreed_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

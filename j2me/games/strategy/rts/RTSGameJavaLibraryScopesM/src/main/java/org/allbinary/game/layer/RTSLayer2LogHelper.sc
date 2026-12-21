@@ -65,38 +65,29 @@ fn RTSLayer2LogHelper__s_getInstance_0 ()
     returning i64
     (RTSLayer2LogHelper__clinit)
     return (RTSLayer2LogHelper__sget_instance)
-# jsig RTSLayer2LogHelper__m_steeringUp_1__pO i64 i64 -> i64
-fn RTSLayer2LogHelper__m_steeringUp_1__pO (this p_pathFindingLayerInterface)
+# jsig RTSLayer2LogHelper__m_steeringUp_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn RTSLayer2LogHelper__m_steeringUp_1__pO__xPathFindingLayerInterface (this p_pathFindingLayerInterface)
     returning i64
     let this = (jI this)
     let p_pathFindingLayerInterface = (jI p_pathFindingLayerInterface)
     local l_pathFindingLayerInterface : i64 = p_pathFindingLayerInterface
     return 0:i64
-# jsig RTSLayer2LogHelper__m_steeringFireOrStop_1__pO i64 i64 -> i64
-fn RTSLayer2LogHelper__m_steeringFireOrStop_1__pO (this p_pathFindingLayerInterface)
+# jsig RTSLayer2LogHelper__m_steeringFireOrStop_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn RTSLayer2LogHelper__m_steeringFireOrStop_1__pO__xPathFindingLayerInterface (this p_pathFindingLayerInterface)
     returning i64
     let this = (jI this)
     let p_pathFindingLayerInterface = (jI p_pathFindingLayerInterface)
     local l_pathFindingLayerInterface : i64 = p_pathFindingLayerInterface
     return 0:i64
-# jsig RTSLayer2LogHelper__m_buildingAbove_1__pO i64 i64 -> i64
-fn RTSLayer2LogHelper__m_buildingAbove_1__pO (this p_pathFindingLayerInterface)
+# jsig RTSLayer2LogHelper__m_buildingAbove_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn RTSLayer2LogHelper__m_buildingAbove_1__pO__xPathFindingLayerInterface (this p_pathFindingLayerInterface)
     returning i64
     let this = (jI this)
     let p_pathFindingLayerInterface = (jI p_pathFindingLayerInterface)
     local l_pathFindingLayerInterface : i64 = p_pathFindingLayerInterface
     return 0:i64
-# jsig RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI i64 i64 i64 -> i64
-fn RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI (this p_pathFindingLayerInterface p_angle)
-    returning i64
-    let this = (jI this)
-    let p_pathFindingLayerInterface = (jI p_pathFindingLayerInterface)
-    let p_angle = (jI p_angle)
-    local l_pathFindingLayerInterface : i64 = p_pathFindingLayerInterface
-    local l_angle : i64 = p_angle
-    return 0:i64
-# jsig RTSLayer2LogHelper__m_buildingChaseRight_2__pOI i64 i64 i64 -> i64
-fn RTSLayer2LogHelper__m_buildingChaseRight_2__pOI (this p_pathFindingLayerInterface p_angle)
+# jsig RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI__xPathFindingLayerInterface_int i64 i64 i64 -> i64
+fn RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI__xPathFindingLayerInterface_int (this p_pathFindingLayerInterface p_angle)
     returning i64
     let this = (jI this)
     let p_pathFindingLayerInterface = (jI p_pathFindingLayerInterface)
@@ -104,15 +95,8 @@ fn RTSLayer2LogHelper__m_buildingChaseRight_2__pOI (this p_pathFindingLayerInter
     local l_pathFindingLayerInterface : i64 = p_pathFindingLayerInterface
     local l_angle : i64 = p_angle
     return 0:i64
-# jsig RTSLayer2LogHelper__m_buildingDown_1__pO i64 i64 -> i64
-fn RTSLayer2LogHelper__m_buildingDown_1__pO (this p_pathFindingLayerInterface)
-    returning i64
-    let this = (jI this)
-    let p_pathFindingLayerInterface = (jI p_pathFindingLayerInterface)
-    local l_pathFindingLayerInterface : i64 = p_pathFindingLayerInterface
-    return 0:i64
-# jsig RTSLayer2LogHelper__m_buildingChaseDown_2__pOI i64 i64 i64 -> i64
-fn RTSLayer2LogHelper__m_buildingChaseDown_2__pOI (this p_pathFindingLayerInterface p_angle)
+# jsig RTSLayer2LogHelper__m_buildingChaseRight_2__pOI__xPathFindingLayerInterface_int i64 i64 i64 -> i64
+fn RTSLayer2LogHelper__m_buildingChaseRight_2__pOI__xPathFindingLayerInterface_int (this p_pathFindingLayerInterface p_angle)
     returning i64
     let this = (jI this)
     let p_pathFindingLayerInterface = (jI p_pathFindingLayerInterface)
@@ -120,8 +104,24 @@ fn RTSLayer2LogHelper__m_buildingChaseDown_2__pOI (this p_pathFindingLayerInterf
     local l_pathFindingLayerInterface : i64 = p_pathFindingLayerInterface
     local l_angle : i64 = p_angle
     return 0:i64
-# jsig RTSLayer2LogHelper__m_buildingChaseUp_2__pOI i64 i64 i64 -> i64
-fn RTSLayer2LogHelper__m_buildingChaseUp_2__pOI (this p_pathFindingLayerInterface p_angle)
+# jsig RTSLayer2LogHelper__m_buildingDown_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn RTSLayer2LogHelper__m_buildingDown_1__pO__xPathFindingLayerInterface (this p_pathFindingLayerInterface)
+    returning i64
+    let this = (jI this)
+    let p_pathFindingLayerInterface = (jI p_pathFindingLayerInterface)
+    local l_pathFindingLayerInterface : i64 = p_pathFindingLayerInterface
+    return 0:i64
+# jsig RTSLayer2LogHelper__m_buildingChaseDown_2__pOI__xPathFindingLayerInterface_int i64 i64 i64 -> i64
+fn RTSLayer2LogHelper__m_buildingChaseDown_2__pOI__xPathFindingLayerInterface_int (this p_pathFindingLayerInterface p_angle)
+    returning i64
+    let this = (jI this)
+    let p_pathFindingLayerInterface = (jI p_pathFindingLayerInterface)
+    let p_angle = (jI p_angle)
+    local l_pathFindingLayerInterface : i64 = p_pathFindingLayerInterface
+    local l_angle : i64 = p_angle
+    return 0:i64
+# jsig RTSLayer2LogHelper__m_buildingChaseUp_2__pOI__xPathFindingLayerInterface_int i64 i64 i64 -> i64
+fn RTSLayer2LogHelper__m_buildingChaseUp_2__pOI__xPathFindingLayerInterface_int (this p_pathFindingLayerInterface p_angle)
     returning i64
     let this = (jI this)
     let p_pathFindingLayerInterface = (jI p_pathFindingLayerInterface)

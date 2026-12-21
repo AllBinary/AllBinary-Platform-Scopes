@@ -46,15 +46,15 @@ fn ThirdPartyInApplicationPurchase__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ThirdPartyInApplicationPurchase__m_isPurchased_1__pO i64 i64 -> i64
-fn ThirdPartyInApplicationPurchase__m_isPurchased_1__pO (this p_lockableFeature)
+# jsig ThirdPartyInApplicationPurchase__m_isPurchased_1__pO__xLockableFeature i64 i64 -> i64
+fn ThirdPartyInApplicationPurchase__m_isPurchased_1__pO__xLockableFeature (this p_lockableFeature)
     returning i64
     let this = (jI this)
     let p_lockableFeature = (jI p_lockableFeature)
     local l_lockableFeature : i64 = p_lockableFeature
     return 0:i64
-# jsig ThirdPartyInApplicationPurchase__m_onCreate_2__pOO i64 i64 i64 -> i64
-fn ThirdPartyInApplicationPurchase__m_onCreate_2__pOO (this p_anyType p_stateObject)
+# jsig ThirdPartyInApplicationPurchase__m_onCreate_2__pOO__xAny_Any i64 i64 i64 -> i64
+fn ThirdPartyInApplicationPurchase__m_onCreate_2__pOO__xAny_Any (this p_anyType p_stateObject)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
@@ -72,8 +72,8 @@ fn ThirdPartyInApplicationPurchase__m_onStart_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO i64 i64 i64 i64 -> i64
-fn ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO (this p_requestCode p_resultCode p_dataObject)
+# jsig ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO__xint_int_Any i64 i64 i64 i64 -> i64
+fn ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO__xint_int_Any (this p_requestCode p_resultCode p_dataObject)
     returning i64
     let this = (jI this)
     let p_requestCode = (jI p_requestCode)
@@ -83,8 +83,8 @@ fn ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO (this p_requestCo
     local l_resultCode : i64 = p_resultCode
     local l_dataObject : i64 = p_dataObject
     return 0:i64
-# jsig ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO i64 i64 -> i64
-fn ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO (this p_anyType)
+# jsig ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO__xAny i64 i64 -> i64
+fn ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
@@ -95,8 +95,8 @@ fn ThirdPartyInApplicationPurchase__m_onStop_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO i64 i64 -> i64
-fn ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO (this p_lockableFeature)
+# jsig ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO__xLockableFeature i64 i64 -> i64
+fn ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO__xLockableFeature (this p_lockableFeature)
     returning i64
     let this = (jI this)
     let p_lockableFeature = (jI p_lockableFeature)
@@ -107,8 +107,8 @@ fn ThirdPartyInApplicationPurchase__m_requestReceipts_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig ThirdPartyInApplicationPurchase__m_add_1__pO i64 i64 -> i64
-fn ThirdPartyInApplicationPurchase__m_add_1__pO (this p_lockableFeature)
+# jsig ThirdPartyInApplicationPurchase__m_add_1__pO__xLockableFeature i64 i64 -> i64
+fn ThirdPartyInApplicationPurchase__m_add_1__pO__xLockableFeature (this p_lockableFeature)
     returning i64
     let this = (jI this)
     let p_lockableFeature = (jI p_lockableFeature)

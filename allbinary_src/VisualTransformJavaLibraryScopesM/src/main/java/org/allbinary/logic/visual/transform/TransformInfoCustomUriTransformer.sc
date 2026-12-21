@@ -41,10 +41,10 @@ fn TransformInfoCustomUriTransformer__init_2 (this p_abeClientInformation p_tran
     if ((deref jexc) != 0:i64)
         return 0:i64
     (TransformInfoCustomUriTransformer__initFields this)
-    local l_transformInfoObjectConfigInterface : i64 = (jm_getInstance_2__hOO (TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0) (deref l_abeClientInformation) (deref l_transformInfoInterface))
+    local l_transformInfoObjectConfigInterface : i64 = (jm_getInstance_2__hOO__xAbeClientInformationInterface_TransformInfoInterface (TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0) (deref l_abeClientInformation) (deref l_transformInfoInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setURIResolver_1__hO this (CustomUriResolver__new_2 (jm_getImportUriPath_0 (deref l_transformInfoObjectConfigInterface)) (jm_getURIResolver_0 this)))
+    (jm_setURIResolver_1__hO__xURIResolver this (CustomUriResolver__new_2 (jm_getImportUriPath_0 (deref l_transformInfoObjectConfigInterface)) (jm_getURIResolver_0 this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

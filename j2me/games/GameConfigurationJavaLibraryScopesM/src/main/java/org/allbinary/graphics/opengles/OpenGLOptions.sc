@@ -60,7 +60,7 @@ fn OpenGLOptions__m_init_0 (this)
         (jm_add_1__hU (deref l_openGLMultipleList) (jgetf_OPENGL (deref l_openGLFeatureFactory)))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_add_2__hSO (GameFeatureChoiceGroups__s_getMultipleInstance_0) (jr_str "OpenGL (Complete Restart)") (deref l_openGLMultipleList))
+        (jm_add_2__hSO__xString_BasicArrayList (GameFeatureChoiceGroups__s_getMultipleInstance_0) (jr_str "OpenGL (Complete Restart)") (deref l_openGLMultipleList))
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_openGLVersionSelectorMultipleList : i64 = (BasicArrayListD__new_0)
@@ -72,7 +72,7 @@ fn OpenGLOptions__m_init_0 (this)
         (jm_add_1__hU (deref l_openGLVersionSelectorMultipleList) (jgetf_OPENGL_MINIMUM (deref l_openGLFeatureFactory)))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_add_2__hSO (GameFeatureChoiceGroups__s_getExclusiveInstance_0) (jr_str "OpenGL Version Selector") (deref l_openGLVersionSelectorMultipleList))
+        (jm_add_2__hSO__xString_BasicArrayList (GameFeatureChoiceGroups__s_getExclusiveInstance_0) (jr_str "OpenGL Version Selector") (deref l_openGLVersionSelectorMultipleList))
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_openGLImageColorMultipleList : i64 = (BasicArrayListD__new_0)
@@ -84,7 +84,7 @@ fn OpenGLOptions__m_init_0 (this)
         (jm_add_1__hU (deref l_openGLImageColorMultipleList) (jgetf_IMAGE_COLOR_DEPTH_8888 (deref l_openGLFeatureFactory)))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_add_2__hSO (GameFeatureChoiceGroups__s_getExclusiveInstance_0) (jr_str "OpenGL Image Color RGBA") (deref l_openGLImageColorMultipleList))
+        (jm_add_2__hSO__xString_BasicArrayList (GameFeatureChoiceGroups__s_getExclusiveInstance_0) (jr_str "OpenGL Image Color RGBA") (deref l_openGLImageColorMultipleList))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;

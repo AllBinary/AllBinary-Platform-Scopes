@@ -74,8 +74,8 @@ fn DestroyedLayerProcessor__s_getInstance_0 ()
     returning i64
     (DestroyedLayerProcessor__clinit)
     return (DestroyedLayerProcessor__sget_DESTROYED_LAYER_PROCESSOR)
-# jsig DestroyedLayerProcessor__m_process_1__pO i64 i64 -> i64
-fn DestroyedLayerProcessor__m_process_1__pO (this p_allBinaryLayerManager)
+# jsig DestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn DestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager (this p_allBinaryLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)
@@ -95,12 +95,12 @@ fn DestroyedLayerProcessor__m_process_1__pO (this p_allBinaryLayerManager)
     local l_destroyedEvent : i64 = 0:i64
     local l_layerInterface : i64 = 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N74046 : bool = true
+    local jfirst_N74067 : bool = true
     loop ()
-        if (not (deref jfirst_N74046))
+        if (not (deref jfirst_N74067))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N74046 = false
+        jfirst_N74067 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_layerInterfaceCanBeNull : i64 = (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index))
@@ -108,13 +108,16 @@ fn DestroyedLayerProcessor__m_process_1__pO (this p_allBinaryLayerManager)
             break;
         if (jt (jb ((deref l_layerInterfaceCanBeNull) != 0:i64)))
             l_layerInterface = (deref l_layerInterfaceCanBeNull)
-            (jm_remove_1__hO (deref l_allBinaryLayerManager) (deref l_layerInterface))
+            (jm_remove_1__hO__xAllBinaryLayer (deref l_allBinaryLayerManager) (deref l_layerInterface))
             if ((deref jexc) != 0:i64)
                 break;
-            l_destroyedEvent = (jm_getInstanceForLayer_1__hO (deref l_destroyEventCircularStaticPool) (deref l_layerInterface))
+            l_destroyedEvent = (jm_getInstanceForLayer_1__hO__xAllBinaryLayer (deref l_destroyEventCircularStaticPool) (deref l_layerInterface))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_fireEvent_1__hO (deref l_destroyedEventHandler) (deref l_destroyedEvent))
+            (jm_fireEvent_1__hO__xDestroyedEvent (deref l_destroyedEventHandler) (deref l_destroyedEvent))
+            if ((deref jexc) != 0:i64)
+                break;
+            (jm_release_0 (deref l_layerInterface))
             if ((deref jexc) != 0:i64)
                 break;
             _;

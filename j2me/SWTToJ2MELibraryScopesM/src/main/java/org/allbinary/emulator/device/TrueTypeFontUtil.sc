@@ -84,8 +84,8 @@ fn TrueTypeFontUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO i64 i64 i64 i64 i64 -> i64
-fn TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO (this p_gl p_filename p_cellSize p_basicColor)
+# jsig TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor i64 i64 i64 i64 i64 -> i64
+fn TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor (this p_gl p_filename p_cellSize p_basicColor)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -112,7 +112,7 @@ fn TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO (this p_gl p_filename p_cellSize
                 (jm_setName_1__hS (deref l_image) (jgetf_FONT_ATLAS (deref l_canvasStrings)))
                 if ((deref jexc) != 0:i64)
                     break;
-                (TrueTypeFontUtil__uset_fontImage this (jm_encapsulate_1__hO (TrueTypeFontUtil__uget_preResourceImageUtil this) (deref l_image)))
+                (TrueTypeFontUtil__uset_fontImage this (jm_encapsulate_1__hO__xImage (TrueTypeFontUtil__uget_preResourceImageUtil this) (deref l_image)))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
@@ -125,7 +125,7 @@ fn TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO (this p_gl p_filename p_cellSize
                     (jm_setName_1__hS (deref l_image) (jgetf_FONT_ATLAS (deref l_canvasStrings)))
                     if ((deref jexc) != 0:i64)
                         break;
-                    (TrueTypeFontUtil__uset_fontImage this (jm_encapsulate_1__hO (TrueTypeFontUtil__uget_preResourceImageUtil this) (deref l_image)))
+                    (TrueTypeFontUtil__uset_fontImage this (jm_encapsulate_1__hO__xImage (TrueTypeFontUtil__uget_preResourceImageUtil this) (deref l_image)))
                     if ((deref jexc) != 0:i64)
                         break;
                     _;
@@ -137,7 +137,7 @@ fn TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO (this p_gl p_filename p_cellSize
                     (jm_setName_1__hS (deref l_image) (jgetf_FONT_ATLAS (deref l_canvasStrings)))
                     if ((deref jexc) != 0:i64)
                         break;
-                    (TrueTypeFontUtil__uset_fontImage this (jm_encapsulate_1__hO (TrueTypeFontUtil__uget_preResourceImageUtil this) (deref l_image)))
+                    (TrueTypeFontUtil__uset_fontImage this (jm_encapsulate_1__hO__xImage (TrueTypeFontUtil__uget_preResourceImageUtil this) (deref l_image)))
                     if ((deref jexc) != 0:i64)
                         break;
                     _;
@@ -180,19 +180,19 @@ fn TrueTypeFontUtil__m_saveFontAtlasAsFile_0 (this)
     local l_pixels : i64 = (jr_newArray (ji ((deref l_width) * (deref l_height))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_getRGB_7__hAIIIIII (deref l_image) (deref l_pixels) 0:i64 (deref l_width) 0:i64 0:i64 (deref l_width) (deref l_height))
+    (jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int (deref l_image) (deref l_pixels) 0:i64 (deref l_width) 0:i64 0:i64 (deref l_width) (deref l_height))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_imageData : i64 = (ImageData__new_4 (deref l_width) (deref l_height) 32:i64 (PaletteData__new_3 16711680:i64 65280:i64 255:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N81788 : bool = true
+    local jfirst_N81920 : bool = true
     loop ()
-        if (not (deref jfirst_N81788))
+        if (not (deref jfirst_N81920))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N81788 = false
+        jfirst_N81920 = false
         if (not (jt (jb ((deref l_index) < (jr_alen (deref l_pixels))))))
             break;
         (jr_aset (deref l_pixels) (deref l_index) ((jr_aget (deref l_pixels) (deref l_index)) & 16777215:i64))
@@ -202,15 +202,15 @@ fn TrueTypeFontUtil__m_saveFontAtlasAsFile_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_row : i64 = 0:i64
-    local jfirst_N81903 : bool = true
+    local jfirst_N82035 : bool = true
     loop ()
-        if (not (deref jfirst_N81903))
+        if (not (deref jfirst_N82035))
             l_row = (ji ((deref l_row) + 1:i64))
             _;
-        jfirst_N81903 = false
+        jfirst_N82035 = false
         if (not (jt (jb ((deref l_row) < (deref l_height)))))
             break;
-        (jm_setPixels_5__hIIIAI (deref l_imageData) 0:i64 (deref l_row) (deref l_width) (deref l_pixels) (ji ((deref l_row) * (deref l_width))))
+        (jm_setPixels_5__hIIIAI__xint_int_int_intA_int (deref l_imageData) 0:i64 (deref l_row) (deref l_width) (deref l_pixels) (ji ((deref l_row) * (deref l_width))))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
@@ -226,8 +226,8 @@ fn TrueTypeFontUtil__m_saveFontAtlasAsFile_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig TrueTypeFontUtil__m_getFontBitmap_3__pSIO i64 i64 i64 i64 -> i64
-fn TrueTypeFontUtil__m_getFontBitmap_3__pSIO (this p_filename p_cellSize p_basicColor)
+# jsig TrueTypeFontUtil__m_getFontBitmap_3__pSIO__xString_int_BasicColor i64 i64 i64 i64 -> i64
+fn TrueTypeFontUtil__m_getFontBitmap_3__pSIO__xString_int_BasicColor (this p_filename p_cellSize p_basicColor)
     returning i64
     let this = (jI this)
     let p_filename = (jI p_filename)
@@ -258,12 +258,12 @@ fn TrueTypeFontUtil__m_getFontBitmap_3__pSIO (this p_filename p_cellSize p_basic
     local l_x : i64 = 0:i64
     local l_y : i64 = 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N82923 : bool = true
+    local jfirst_N83055 : bool = true
     loop ()
-        if (not (deref jfirst_N82923))
+        if (not (deref jfirst_N83055))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N82923 = false
+        jfirst_N83055 = false
         if (not (jt (jb ((deref l_index) < (TrueTypeFontUtil__uget_size this)))))
             break;
         (jr_aset (TrueTypeFontUtil__uget_characterArray this) 0:i64 (jm_charAt_1__hI (TrueTypeFontUtil__uget_pattern this) (deref l_index)))
@@ -325,12 +325,12 @@ fn TrueTypeFontUtil__m_getFontWidths_2__pSI (this p_filename p_fontSize)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N84071 : bool = true
+    local jfirst_N84203 : bool = true
     loop ()
-        if (not (deref jfirst_N84071))
+        if (not (deref jfirst_N84203))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N84071 = false
+        jfirst_N84203 = false
         if (not (jt (jb ((deref l_index) < (TrueTypeFontUtil__uget_size this)))))
             break;
         (jr_aset (TrueTypeFontUtil__uget_characterArray this) 0:i64 (jm_charAt_1__hI (TrueTypeFontUtil__uget_pattern this) (deref l_index)))

@@ -61,12 +61,12 @@ fn KeySingletonFactory__clinit ()
     local l_STATIC_BLOCK : i64 = (jr_str "Static Block")
     loop ()
         local l_index : i64 = 0:i64
-        local jfirst_N72130 : bool = true
+        local jfirst_N72173 : bool = true
         loop ()
-            if (not (deref jfirst_N72130))
+            if (not (deref jfirst_N72173))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N72130 = false
+            jfirst_N72173 = false
             if (not (jt (jb ((deref l_index) < (jr_alen (KeySingletonFactory__uget_keyArray 0:i64))))))
                 break;
             local l_keyAsString : i64 = (AwtKeyEvent__s_getKeyText_1__hO (jr_aget (KeySingletonFactory__uget_keyArray 0:i64) (deref l_index)))

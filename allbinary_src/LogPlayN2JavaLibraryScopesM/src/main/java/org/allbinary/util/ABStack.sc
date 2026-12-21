@@ -46,13 +46,13 @@ fn ABStack__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ABStack__m_push_1__pO i64 i64 -> i64
-fn ABStack__m_push_1__pO (this p_item)
+# jsig ABStack__m_push_1__pO__xE i64 i64 -> i64
+fn ABStack__m_push_1__pO__xE (this p_item)
     returning i64
     let this = (jI this)
     let p_item = (jI p_item)
     local l_item : i64 = p_item
-    return (Stack__m_push_1__hO this (deref l_item))
+    return (Stack__m_push_1__hO__xE this (deref l_item))
 # jsig ABStack__m_pop_0 i64 -> i64
 fn ABStack__m_pop_0 (this)
     returning i64
@@ -68,18 +68,18 @@ fn ABStack__m_empty_0 (this)
     returning i64
     let this = (jI this)
     return (Stack__m_empty_0 this)
-# jsig ABStack__m_search_1__pO i64 i64 -> i64
-fn ABStack__m_search_1__pO (this p_obj)
+# jsig ABStack__m_search_1__pO__xAny i64 i64 -> i64
+fn ABStack__m_search_1__pO__xAny (this p_obj)
     returning i64
     let this = (jI this)
     let p_obj = (jI p_obj)
     local l_obj : i64 = p_obj
-    return (Stack__m_search_1__hO this (deref l_obj))
-# jsig ABStack__m_removeElement_1__pO i64 i64 -> i64
-fn ABStack__m_removeElement_1__pO (this p_obj)
+    return (Stack__m_search_1__hO__xAny this (deref l_obj))
+# jsig ABStack__m_removeElement_1__pO__xAny i64 i64 -> i64
+fn ABStack__m_removeElement_1__pO__xAny (this p_obj)
     returning i64
     let this = (jI this)
     let p_obj = (jI p_obj)
     local l_obj : i64 = p_obj
-    return (Stack__m_removeElement_1__hO this (deref l_obj))
+    return (Stack__m_removeElement_1__hO__xAny this (deref l_obj))
 

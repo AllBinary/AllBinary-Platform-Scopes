@@ -83,7 +83,7 @@ fn GraphicsPipeline__m_rotateTheta_1__pD (this p_aTheta)
         local l_point : i64 = (jm_createXY_2__hII (PointFactory__s_getInstance_0) (jr_d2i (deref l_secondX)) (jr_d2i (deref l_secondY)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (deref l_newVector) (deref l_point))
+        (jm_add_1__hO__xGPoint (deref l_newVector) (deref l_point))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

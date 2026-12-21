@@ -48,7 +48,7 @@ fn VectorAnimationInterfaceFactory__init_3 (this p_currentPoints p_basicColor p_
         return 0:i64
     (VectorAnimationInterfaceFactory__initFields this)
     (VectorAnimationInterfaceFactory__uset_currentPoints this (deref l_currentPoints))
-    (jm_setBasicColorP_1__hO this (deref l_basicColor))
+    (jm_setBasicColorP_1__hO__xBasicColor this (deref l_basicColor))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (VectorAnimationInterfaceFactory__uset_animationBehaviorFactory this (deref l_animationBehaviorFactory))
@@ -72,8 +72,8 @@ fn VectorAnimationInterfaceFactory__m_getInstance_1__pI (this p_instanceId)
     let p_instanceId = (jI p_instanceId)
     local l_instanceId : i64 = p_instanceId
     return (VectorAnimation__new_3 (VectorAnimationInterfaceFactory__uget_currentPoints this) (jm_getBasicColorP_0 this) (jm_getOrCreateInstance_0 (VectorAnimationInterfaceFactory__uget_animationBehaviorFactory this)))
-# jsig VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO i64 i64 -> i64
-fn VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO (this p_basicColor)
+# jsig VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor i64 i64 -> i64
+fn VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor (this p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)
@@ -85,8 +85,8 @@ fn VectorAnimationInterfaceFactory__m_getBasicColorP_0 (this)
     returning i64
     let this = (jI this)
     return (VectorAnimationInterfaceFactory__uget_basicColor this)
-# jsig VectorAnimationInterfaceFactory__m_setInitialScale_1__pO i64 i64 -> i64
-fn VectorAnimationInterfaceFactory__m_setInitialScale_1__pO (this p_scaleProperties)
+# jsig VectorAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties i64 i64 -> i64
+fn VectorAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties (this p_scaleProperties)
     returning i64
     let this = (jI this)
     let p_scaleProperties = (jI p_scaleProperties)

@@ -133,8 +133,8 @@ fn ImageCaptionIndexedAnimationFactory__m_getInstance_1__pI (this p_instanceId)
             return 0:i64
         _;
     return (CaptionIndexedAnimation__new_9 (deref l_animationInterface) (deref l_movieIndexedAnimationInterface) (deref l_player) (ImageCaptionIndexedAnimationFactory__uget_captionDx this) (ImageCaptionIndexedAnimationFactory__uget_captionDy this) (ImageCaptionIndexedAnimationFactory__uget_dx this) (ImageCaptionIndexedAnimationFactory__uget_dy this) (ImageCaptionIndexedAnimationFactory__uget_time this) (jm_getOrCreateInstance_0 (ImageCaptionIndexedAnimationFactory__uget_animationBehaviorFactory this)))
-# jsig ImageCaptionIndexedAnimationFactory__m_setInitialScale_1__pO i64 i64 -> i64
-fn ImageCaptionIndexedAnimationFactory__m_setInitialScale_1__pO (this p_scaleProperties)
+# jsig ImageCaptionIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties i64 i64 -> i64
+fn ImageCaptionIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties (this p_scaleProperties)
     returning i64
     let this = (jI this)
     let p_scaleProperties = (jI p_scaleProperties)

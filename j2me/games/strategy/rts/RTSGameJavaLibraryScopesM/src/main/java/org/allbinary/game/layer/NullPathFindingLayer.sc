@@ -100,8 +100,8 @@ fn NullPathFindingLayer__m_getHudPaintable_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NullPathFindingLayer__m_handleCost_1__pO i64 i64 -> i64
-fn NullPathFindingLayer__m_handleCost_1__pO (this p_ownerLayer)
+# jsig NullPathFindingLayer__m_handleCost_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn NullPathFindingLayer__m_handleCost_1__pO__xPathFindingLayerInterface (this p_ownerLayer)
     returning i64
     let this = (jI this)
     let p_ownerLayer = (jI p_ownerLayer)
@@ -126,8 +126,8 @@ fn NullPathFindingLayer__m_getRTSLayer2LogHelper_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NullPathFindingLayer__m_setTarget_1__pO i64 i64 -> i64
-fn NullPathFindingLayer__m_setTarget_1__pO (this p_targetGameLayer)
+# jsig NullPathFindingLayer__m_setTarget_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn NullPathFindingLayer__m_setTarget_1__pO__xPathFindingLayerInterface (this p_targetGameLayer)
     returning i64
     let this = (jI this)
     let p_targetGameLayer = (jI p_targetGameLayer)
@@ -136,8 +136,8 @@ fn NullPathFindingLayer__m_setTarget_1__pO (this p_targetGameLayer)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NullPathFindingLayer__m_init_2__pOO i64 i64 i64 -> i64
-fn NullPathFindingLayer__m_init_2__pOO (this p_geographicMapCellHistory p_geographicMapCellPositionBasicArrayList)
+# jsig NullPathFindingLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList i64 i64 i64 -> i64
+fn NullPathFindingLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList (this p_geographicMapCellHistory p_geographicMapCellPositionBasicArrayList)
     returning i64
     let this = (jI this)
     let p_geographicMapCellHistory = (jI p_geographicMapCellHistory)
@@ -148,8 +148,8 @@ fn NullPathFindingLayer__m_init_2__pOO (this p_geographicMapCellHistory p_geogra
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO i64 i64 -> i64
-fn NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO (this p_geographicMapCellPosition)
+# jsig NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition (this p_geographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_geographicMapCellPosition = (jI p_geographicMapCellPosition)
@@ -158,8 +158,8 @@ fn NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO (this p_geographicMap
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO i64 i64 -> i64
-fn NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO (this p_pathsList)
+# jsig NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList i64 i64 -> i64
+fn NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList (this p_pathsList)
     returning i64
     let this = (jI this)
     let p_pathsList = (jI p_pathsList)
@@ -168,8 +168,8 @@ fn NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO (this p_path
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NullPathFindingLayer__m_teleportTo_1__pO i64 i64 -> i64
-fn NullPathFindingLayer__m_teleportTo_1__pO (this p_geographicMapCellPosition)
+# jsig NullPathFindingLayer__m_teleportTo_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn NullPathFindingLayer__m_teleportTo_1__pO__xGeographicMapCellPosition (this p_geographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_geographicMapCellPosition = (jI p_geographicMapCellPosition)
@@ -242,8 +242,8 @@ fn NullPathFindingLayer__m_trackToDXY_2__pII (this p_dx p_dy)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NullPathFindingLayer__m_buildingChase_2__pOO i64 i64 i64 -> i64
-fn NullPathFindingLayer__m_buildingChase_2__pOO (this p_allbinaryLayer p_cellPosition)
+# jsig NullPathFindingLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition i64 i64 i64 -> i64
+fn NullPathFindingLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition (this p_allbinaryLayer p_cellPosition)
     returning i64
     let this = (jI this)
     let p_allbinaryLayer = (jI p_allbinaryLayer)

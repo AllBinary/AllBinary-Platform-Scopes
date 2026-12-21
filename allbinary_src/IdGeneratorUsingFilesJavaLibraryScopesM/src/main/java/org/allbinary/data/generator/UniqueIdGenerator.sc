@@ -155,10 +155,10 @@ fn UniqueIdGenerator__m_getNext_0 (this)
         return (jr_str "Error")
     local jsave_N73346 : i64 = (deref jexc)
     jexc = 0:i64
-    (jm_close_1__hO (StreamUtil__s_getInstance_0) (deref l_idData))
+    (jm_close_1__hO__xAbDataInputStream (StreamUtil__s_getInstance_0) (deref l_idData))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_close_1__hO (StreamUtil__s_getInstance_0) (deref l_idOutData))
+    (jm_close_1__hO__xAbDataOutputStream (StreamUtil__s_getInstance_0) (deref l_idOutData))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if ((deref jexc) == 0:i64)

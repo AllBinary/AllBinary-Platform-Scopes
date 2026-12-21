@@ -51,8 +51,8 @@ fn PGUtil__s_getInstance_0 ()
     returning i64
     (PGUtil__clinit)
     return (PGUtil__sget_instance)
-# jsig PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI (this p_x0 p_y0 p_x1 p_y1 p_x2 p_y2 p_x3 p_y3 p_outX p_outY p_count p_maxPoints)
+# jsig PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int (this p_x0 p_y0 p_x1 p_y1 p_x2 p_y2 p_x3 p_y3 p_outX p_outY p_count p_maxPoints)
     returning i64
     let this = (jI this)
     let p_x0 = (jI p_x0)

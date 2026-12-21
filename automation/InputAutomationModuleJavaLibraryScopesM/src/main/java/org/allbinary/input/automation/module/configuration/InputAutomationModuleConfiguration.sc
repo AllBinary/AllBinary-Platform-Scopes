@@ -66,7 +66,7 @@ fn InputAutomationModuleConfiguration__init_2 (this p_abeClientInformation p_nod
     if ((deref jexc) != 0:i64)
         return 0:i64
     (InputAutomationModuleConfiguration__initFields this)
-    (jm_init_2__hOO this (deref l_abeClientInformation) (deref l_node))
+    (jm_init_2__hOO__xAbeClientInformationInterface_Node this (deref l_abeClientInformation) (deref l_node))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -101,7 +101,7 @@ fn InputAutomationModuleConfiguration__init_3 (this p_abeClientInformation p_nam
     (jm_setClassName_1__hS this (deref l_className))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_init_1__hO this (deref l_abeClientInformation))
+    (jm_init_1__hO__xAbeClientInformationInterface this (deref l_abeClientInformation))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -127,7 +127,7 @@ fn InputAutomationModuleConfiguration__init_1 (this p_inputAutomationModuleInter
     if ((deref jexc) != 0:i64)
         return 0:i64
     (InputAutomationModuleConfiguration__initFields this)
-    (jm_setInputAutomationModuleInterface_1__hO this (deref l_inputAutomationModuleInterface))
+    (jm_setInputAutomationModuleInterface_1__hO__xInputAutomationModuleFactoryInterface this (deref l_inputAutomationModuleInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setClassName_1__hS this (jr_classNameOf (InputAutomationModuleConfiguration__uget_inputAutomationModuleInterface this)))
@@ -144,8 +144,8 @@ fn InputAutomationModuleConfiguration__new_1 (p_inputAutomationModuleInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig InputAutomationModuleConfiguration__m_init_2__pOO i64 i64 i64 -> i64
-fn InputAutomationModuleConfiguration__m_init_2__pOO (this p_abeClientInformation p_node)
+# jsig InputAutomationModuleConfiguration__m_init_2__pOO__xAbeClientInformationInterface_Node i64 i64 i64 -> i64
+fn InputAutomationModuleConfiguration__m_init_2__pOO__xAbeClientInformationInterface_Node (this p_abeClientInformation p_node)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -156,14 +156,14 @@ fn InputAutomationModuleConfiguration__m_init_2__pOO (this p_abeClientInformatio
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_nodeList) != 0:i64)))
-        local l_classNameNode : i64 = (DomSearchHelper__s_getNode_2__hSO (DynamicObjectData__sget_NAME) (deref l_nodeList))
+        local l_classNameNode : i64 = (DomSearchHelper__s_getNode_2__hSO__xString_NodeList (DynamicObjectData__sget_NAME) (deref l_nodeList))
         if ((deref jexc) != 0:i64)
             return 0:i64
         if (jt (jb ((deref l_classNameNode) != 0:i64)))
-            (jm_setClassName_1__hS this (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_classNameNode)))
+            (jm_setClassName_1__hS this (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_classNameNode)))
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            (jm_init_1__hO this (deref l_abeClientInformation))
+            (jm_init_1__hO__xAbeClientInformationInterface this (deref l_abeClientInformation))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -179,8 +179,8 @@ fn InputAutomationModuleConfiguration__m_init_2__pOO (this p_abeClientInformatio
             return 0:i64
         _;
     return 0:i64
-# jsig InputAutomationModuleConfiguration__m_init_1__pO i64 i64 -> i64
-fn InputAutomationModuleConfiguration__m_init_1__pO (this p_abeClientInformation)
+# jsig InputAutomationModuleConfiguration__m_init_1__pO__xAbeClientInformationInterface i64 i64 -> i64
+fn InputAutomationModuleConfiguration__m_init_1__pO__xAbeClientInformationInterface (this p_abeClientInformation)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -192,7 +192,7 @@ fn InputAutomationModuleConfiguration__m_init_1__pO (this p_abeClientInformation
         (jm_putF_3__hSOS (InputAutomationModuleConfiguration__uget_logUtil this) (jr_concat (jr_str "ClassName: ") (InputAutomationModuleConfiguration__uget_className this)) this (jgetf_INIT (InputAutomationModuleConfiguration__uget_commonStrings this)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_setInputAutomationModuleInterface_1__hO this (jm_getInstance_2__hOO (jm_getInstance_0 (AbeFactory__s_getInstance_0)) (deref l_abeClientInformation) (InputAutomationModuleConfiguration__u_getClassName_0 this)))
+        (jm_setInputAutomationModuleInterface_1__hO__xInputAutomationModuleFactoryInterface this (jm_getInstance_2__hOO (jm_getInstance_0 (AbeFactory__s_getInstance_0)) (deref l_abeClientInformation) (InputAutomationModuleConfiguration__u_getClassName_0 this)))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -209,8 +209,8 @@ fn InputAutomationModuleConfiguration__m_init_1__pO (this p_abeClientInformation
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InputAutomationModuleConfiguration__m_toDomNode_1__pO i64 i64 -> i64
-fn InputAutomationModuleConfiguration__m_toDomNode_1__pO (this p_document)
+# jsig InputAutomationModuleConfiguration__m_toDomNode_1__pO__xDocument i64 i64 -> i64
+fn InputAutomationModuleConfiguration__m_toDomNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -221,7 +221,7 @@ fn InputAutomationModuleConfiguration__m_toDomNode_1__pO (this p_document)
     local l_classNameNode : i64 = (ModDomHelper__s_createTextNode_3__hOSO (deref l_document) (DynamicObjectData__sget_NAME) (jm_getClassName_0 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_node) (deref l_classNameNode))
+    (jm_appendChild_1__hO__xNode (deref l_node) (deref l_classNameNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_node)
@@ -262,8 +262,8 @@ fn InputAutomationModuleConfiguration__m_getInputAutomationModuleInterface_0 (th
     returning i64
     let this = (jI this)
     return (InputAutomationModuleConfiguration__uget_inputAutomationModuleInterface this)
-# jsig InputAutomationModuleConfiguration__m_setInputAutomationModuleInterface_1__pO i64 i64 -> i64
-fn InputAutomationModuleConfiguration__m_setInputAutomationModuleInterface_1__pO (this p_inputAutomationModuleInterface)
+# jsig InputAutomationModuleConfiguration__m_setInputAutomationModuleInterface_1__pO__xInputAutomationModuleFactoryInterface i64 i64 -> i64
+fn InputAutomationModuleConfiguration__m_setInputAutomationModuleInterface_1__pO__xInputAutomationModuleFactoryInterface (this p_inputAutomationModuleInterface)
     returning i64
     let this = (jI this)
     let p_inputAutomationModuleInterface = (jI p_inputAutomationModuleInterface)

@@ -62,29 +62,29 @@ fn ServiceReferenceMap__m_isEmpty_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig ServiceReferenceMap__m_containsKey_1__pO i64 i64 -> i64
-fn ServiceReferenceMap__m_containsKey_1__pO (this p_key)
+# jsig ServiceReferenceMap__m_containsKey_1__pO__xAny i64 i64 -> i64
+fn ServiceReferenceMap__m_containsKey_1__pO__xAny (this p_key)
     returning i64
     let this = (jI this)
     let p_key = (jI p_key)
     local l_key : i64 = p_key
     return 0:i64
-# jsig ServiceReferenceMap__m_containsValue_1__pO i64 i64 -> i64
-fn ServiceReferenceMap__m_containsValue_1__pO (this p_value)
+# jsig ServiceReferenceMap__m_containsValue_1__pO__xAny i64 i64 -> i64
+fn ServiceReferenceMap__m_containsValue_1__pO__xAny (this p_value)
     returning i64
     let this = (jI this)
     let p_value = (jI p_value)
     local l_value : i64 = p_value
     return 0:i64
-# jsig ServiceReferenceMap__m_get_1__pO i64 i64 -> i64
-fn ServiceReferenceMap__m_get_1__pO (this p_key)
+# jsig ServiceReferenceMap__m_get_1__pO__xAny i64 i64 -> i64
+fn ServiceReferenceMap__m_get_1__pO__xAny (this p_key)
     returning i64
     let this = (jI this)
     let p_key = (jI p_key)
     local l_key : i64 = p_key
-    return (jm_getProperty_1__hO (ServiceReferenceMap__uget_serviceReference this) (deref l_key))
-# jsig ServiceReferenceMap__m_put_2__pOO i64 i64 i64 -> i64
-fn ServiceReferenceMap__m_put_2__pOO (this p_key p_value)
+    return (jm_getProperty_1__hO__xString (ServiceReferenceMap__uget_serviceReference this) (deref l_key))
+# jsig ServiceReferenceMap__m_put_2__pOO__xAny_Any i64 i64 i64 -> i64
+fn ServiceReferenceMap__m_put_2__pOO__xAny_Any (this p_key p_value)
     returning i64
     let this = (jI this)
     let p_key = (jI p_key)
@@ -92,15 +92,15 @@ fn ServiceReferenceMap__m_put_2__pOO (this p_key p_value)
     local l_key : i64 = p_key
     local l_value : i64 = p_value
     return 0:i64
-# jsig ServiceReferenceMap__m_remove_1__pO i64 i64 -> i64
-fn ServiceReferenceMap__m_remove_1__pO (this p_key)
+# jsig ServiceReferenceMap__m_remove_1__pO__xAny i64 i64 -> i64
+fn ServiceReferenceMap__m_remove_1__pO__xAny (this p_key)
     returning i64
     let this = (jI this)
     let p_key = (jI p_key)
     local l_key : i64 = p_key
     return 0:i64
-# jsig ServiceReferenceMap__m_putAll_1__pO i64 i64 -> i64
-fn ServiceReferenceMap__m_putAll_1__pO (this p_m)
+# jsig ServiceReferenceMap__m_putAll_1__pO__xMap i64 i64 -> i64
+fn ServiceReferenceMap__m_putAll_1__pO__xMap (this p_m)
     returning i64
     let this = (jI this)
     let p_m = (jI p_m)

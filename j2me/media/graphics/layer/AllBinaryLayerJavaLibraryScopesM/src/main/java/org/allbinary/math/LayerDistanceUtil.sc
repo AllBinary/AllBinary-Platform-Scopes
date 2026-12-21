@@ -69,8 +69,8 @@ fn LayerDistanceUtil__s_getInstance_0 ()
     returning i64
     (LayerDistanceUtil__clinit)
     return (LayerDistanceUtil__sget_instance)
-# jsig LayerDistanceUtil__m_getDistance_2__pOO i64 i64 i64 -> i64
-fn LayerDistanceUtil__m_getDistance_2__pOO (this p_layerInterface p_layerInterface2)
+# jsig LayerDistanceUtil__m_getDistance_2__pOO__xAllBinaryLayer_AllBinaryLayer i64 i64 i64 -> i64
+fn LayerDistanceUtil__m_getDistance_2__pOO__xAllBinaryLayer_AllBinaryLayer (this p_layerInterface p_layerInterface2)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)
@@ -84,8 +84,8 @@ fn LayerDistanceUtil__m_getDistance_2__pOO (this p_layerInterface p_layerInterfa
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jm_sqrt_1__hI (LayerDistanceUtil__uget_mathUtil this) (ji ((ji ((deref l_dx) * (deref l_dx))) + (ji ((deref l_dy) * (deref l_dy))))))
-# jsig LayerDistanceUtil__m_getDistance3D_2__pOO i64 i64 i64 -> i64
-fn LayerDistanceUtil__m_getDistance3D_2__pOO (this p_layerInterface p_layerInterface2)
+# jsig LayerDistanceUtil__m_getDistance3D_2__pOO__xAllBinaryLayer_AllBinaryLayer i64 i64 i64 -> i64
+fn LayerDistanceUtil__m_getDistance3D_2__pOO__xAllBinaryLayer_AllBinaryLayer (this p_layerInterface p_layerInterface2)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)
@@ -102,8 +102,8 @@ fn LayerDistanceUtil__m_getDistance3D_2__pOO (this p_layerInterface p_layerInter
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jm_sqrt_1__hI (LayerDistanceUtil__uget_mathUtil this) (ji ((ji ((ji ((deref l_dx) * (deref l_dx))) + (ji ((deref l_dy) * (deref l_dy))))) + (ji ((deref l_dz) * (deref l_dz))))))
-# jsig LayerDistanceUtil__m_getDistanceAt_2__pOO i64 i64 i64 -> i64
-fn LayerDistanceUtil__m_getDistanceAt_2__pOO (this p_layerInterface p_point)
+# jsig LayerDistanceUtil__m_getDistanceAt_2__pOO__xAllBinaryLayer_GPoint i64 i64 i64 -> i64
+fn LayerDistanceUtil__m_getDistanceAt_2__pOO__xAllBinaryLayer_GPoint (this p_layerInterface p_point)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)

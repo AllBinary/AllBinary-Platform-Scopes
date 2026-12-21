@@ -72,10 +72,10 @@ fn AllBinaryMediaManagerShutdown__s_shutdown_1__pO (p_soundsFactoryInterface)
     local l_commonStrings : i64 = (CommonStrings__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_putF_3__hSOS (deref l_logUtil) (jgetf_START (deref l_commonStrings)) (AllBinaryMediaManagerShutdown__uget_instance 0:i64) (jr_str "shutdown"))
+    (jm_putF_3__hSOS__xString_AllBinaryMediaManagerShutdown_String (deref l_logUtil) (jgetf_START (deref l_commonStrings)) (AllBinaryMediaManagerShutdown__uget_instance 0:i64) (jr_str "shutdown"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (AllBinaryMediaManager__s_shutdown_1__hO (deref l_soundsFactoryInterface))
+    (AllBinaryMediaManager__s_shutdown_1__hO__xSoundsFactoryInterface (deref l_soundsFactoryInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

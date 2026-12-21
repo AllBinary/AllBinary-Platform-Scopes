@@ -72,8 +72,8 @@ fn WaypointRunnableSelectedLogHelper__s_getInstance_0 ()
     returning i64
     (WaypointRunnableSelectedLogHelper__clinit)
     return (WaypointRunnableSelectedLogHelper__sget_instanceC)
-# jsig WaypointRunnableSelectedLogHelper__m_start_1__pO i64 i64 -> i64
-fn WaypointRunnableSelectedLogHelper__m_start_1__pO (this p_pathFindingLayerInterface)
+# jsig WaypointRunnableSelectedLogHelper__m_start_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn WaypointRunnableSelectedLogHelper__m_start_1__pO__xPathFindingLayerInterface (this p_pathFindingLayerInterface)
     returning i64
     let this = (jI this)
     let p_pathFindingLayerInterface = (jI p_pathFindingLayerInterface)
@@ -82,8 +82,8 @@ fn WaypointRunnableSelectedLogHelper__m_start_1__pO (this p_pathFindingLayerInte
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WaypointRunnableSelectedLogHelper__m_end_1__pO i64 i64 -> i64
-fn WaypointRunnableSelectedLogHelper__m_end_1__pO (this p_pathFindingLayerInterface)
+# jsig WaypointRunnableSelectedLogHelper__m_end_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn WaypointRunnableSelectedLogHelper__m_end_1__pO__xPathFindingLayerInterface (this p_pathFindingLayerInterface)
     returning i64
     let this = (jI this)
     let p_pathFindingLayerInterface = (jI p_pathFindingLayerInterface)

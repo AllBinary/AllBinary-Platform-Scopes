@@ -103,20 +103,20 @@ fn DbInitInfo__m_write_0 (this)
     local l_PATH : i64 = (AbPath__new_2 (jr_concat (URLGLOBALS__s_getWebappPath_0) (DbInitInfo__uget_PACKAGE this)) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_create_1__hO (DbInitInfo__uget_directory this) (deref l_PATH))
+    (jm_create_1__hO__xAbPath (DbInitInfo__uget_directory this) (deref l_PATH))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_FILEABPATH : i64 = (AbPath__new_2 (jr_concat (URLGLOBALS__s_getWebappPath_0) (DbInitInfo__uget_PACKAGE this)) (DbInitInfo__uget_initFileName this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     loop ()
-        local l_newFile : i64 = (AbFile__s_createAbFileFromAbPath_1__hO (deref l_FILEABPATH))
+        local l_newFile : i64 = (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath (deref l_FILEABPATH))
         if ((deref jexc) != 0:i64)
             break;
         (jm_createNewFile_0 (deref l_newFile))
         if ((deref jexc) != 0:i64)
             break;
-        local l_dataOutputStream : i64 = (jm_getInstanceForAbFile_1__hO (DataOutputStreamFactory__s_getInstance_0) (deref l_newFile))
+        local l_dataOutputStream : i64 = (jm_getInstanceForAbFile_1__hO__xAbFile (DataOutputStreamFactory__s_getInstance_0) (deref l_newFile))
         if ((deref jexc) != 0:i64)
             break;
         loop ()
@@ -141,32 +141,32 @@ fn DbInitInfo__m_write_0 (this)
             local l_cryptedPort : i64 = (jm_getBytes_0 (jm_encrypt_1__hO (WeakCrypt__new_1 7:i64) (jm_getPort_0 this)))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_writeUTF_1__hS (deref l_dataOutputStream) (DatabaseEncoder__s_encode_1__hA (deref l_cryptedJdbcDriver)))
+            (jm_writeUTF_1__hS (deref l_dataOutputStream) (DatabaseEncoder__s_encode_1__hA__xbyteA (deref l_cryptedJdbcDriver)))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_writeUTF_1__hS (deref l_dataOutputStream) (DatabaseEncoder__s_encode_1__hA (deref l_cryptedName)))
+            (jm_writeUTF_1__hS (deref l_dataOutputStream) (DatabaseEncoder__s_encode_1__hA__xbyteA (deref l_cryptedName)))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_writeUTF_1__hS (deref l_dataOutputStream) (DatabaseEncoder__s_encode_1__hA (deref l_cryptedUserName)))
+            (jm_writeUTF_1__hS (deref l_dataOutputStream) (DatabaseEncoder__s_encode_1__hA__xbyteA (deref l_cryptedUserName)))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_writeUTF_1__hS (deref l_dataOutputStream) (DatabaseEncoder__s_encode_1__hA (deref l_cryptedPassword)))
+            (jm_writeUTF_1__hS (deref l_dataOutputStream) (DatabaseEncoder__s_encode_1__hA__xbyteA (deref l_cryptedPassword)))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_writeUTF_1__hS (deref l_dataOutputStream) (DatabaseEncoder__s_encode_1__hA (deref l_cryptedSchema)))
+            (jm_writeUTF_1__hS (deref l_dataOutputStream) (DatabaseEncoder__s_encode_1__hA__xbyteA (deref l_cryptedSchema)))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_writeUTF_1__hS (deref l_dataOutputStream) (DatabaseEncoder__s_encode_1__hA (deref l_cryptedServer)))
+            (jm_writeUTF_1__hS (deref l_dataOutputStream) (DatabaseEncoder__s_encode_1__hA__xbyteA (deref l_cryptedServer)))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_writeUTF_1__hS (deref l_dataOutputStream) (DatabaseEncoder__s_encode_1__hA (deref l_cryptedPort)))
+            (jm_writeUTF_1__hS (deref l_dataOutputStream) (DatabaseEncoder__s_encode_1__hA__xbyteA (deref l_cryptedPort)))
             if ((deref jexc) != 0:i64)
                 break;
             (DbInitInfo__uset_hasRead this 0:i64)
             break;
         local jsave_N73701 : i64 = (deref jexc)
         jexc = 0:i64
-        (jm_close_1__hO (StreamUtil__s_getInstance_0) (deref l_dataOutputStream))
+        (jm_close_1__hO__xAbDataOutputStream (StreamUtil__s_getInstance_0) (deref l_dataOutputStream))
         if ((deref jexc) != 0:i64)
             break;
         if ((deref jexc) == 0:i64)
@@ -195,11 +195,11 @@ fn DbInitInfo__m_load_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     loop ()
-        local l_file : i64 = (AbFile__s_createAbFileFromAbPath_1__hO (deref l_FILEABPATH))
+        local l_file : i64 = (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath (deref l_FILEABPATH))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_isFile_0 (deref l_file)))
-            local l_iFile : i64 = (AbFileInputStream__s_createFromAbFile_1__hO (deref l_file))
+            local l_iFile : i64 = (AbFileInputStream__s_createFromAbFile_1__hO__xAbFile (deref l_file))
             if ((deref jexc) != 0:i64)
                 break;
             local l_iData : i64 = (AbDataInputStream__new_1 (deref l_iFile))
@@ -254,7 +254,7 @@ fn DbInitInfo__m_load_0 (this)
                 break;
             local jsave_N75381 : i64 = (deref jexc)
             jexc = 0:i64
-            (jm_close_1__hO (StreamUtil__s_getInstance_0) (deref l_iData))
+            (jm_close_1__hO__xAbDataInputStream (StreamUtil__s_getInstance_0) (deref l_iData))
             if ((deref jexc) != 0:i64)
                 break;
             if ((deref jexc) == 0:i64)

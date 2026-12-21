@@ -92,8 +92,8 @@ fn DomHelper__m_createDocument_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig DomHelper__m_createDocument_1__pO i64 i64 -> i64
-fn DomHelper__m_createDocument_1__pO (this p_xmlFile)
+# jsig DomHelper__m_createDocument_1__pO__xFile i64 i64 -> i64
+fn DomHelper__m_createDocument_1__pO__xFile (this p_xmlFile)
     returning i64
     let this = (jI this)
     let p_xmlFile = (jI p_xmlFile)
@@ -105,7 +105,7 @@ fn DomHelper__m_createDocument_1__pO (this p_xmlFile)
         local l_builder : i64 = (jm_newDocumentBuilder_0 (deref l_factory))
         if ((deref jexc) != 0:i64)
             break;
-        local l_document : i64 = (jm_parse_1__hO (deref l_builder) (deref l_xmlFile))
+        local l_document : i64 = (jm_parse_1__hO__xFile (deref l_builder) (deref l_xmlFile))
         if ((deref jexc) != 0:i64)
             break;
         return (deref l_document)
@@ -119,8 +119,8 @@ fn DomHelper__m_createDocument_1__pO (this p_xmlFile)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig DomHelper__m_toString_1__pO i64 i64 -> i64
-fn DomHelper__m_toString_1__pO (this p_document)
+# jsig DomHelper__m_toString_1__pO__xDocument i64 i64 -> i64
+fn DomHelper__m_toString_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -141,7 +141,7 @@ fn DomHelper__m_toString_1__pO (this p_document)
         local l_copyTransformer : i64 = (jm_newTransformer_0 (deref l_copyTransformerFactory))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_transform_2__hOO (deref l_copyTransformer) (deref l_domSource) (deref l_streamResult))
+        (jm_transform_2__hOO__xDOMSource_StreamResult (deref l_copyTransformer) (deref l_domSource) (deref l_streamResult))
         if ((deref jexc) != 0:i64)
             break;
         return (jm_toString_0 (deref l_byteArrayOutputStream))
@@ -155,8 +155,8 @@ fn DomHelper__m_toString_1__pO (this p_document)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig DomHelper__m_save_2__pOO i64 i64 i64 -> i64
-fn DomHelper__m_save_2__pOO (this p_file p_document)
+# jsig DomHelper__m_save_2__pOO__xFile_Document i64 i64 i64 -> i64
+fn DomHelper__m_save_2__pOO__xFile_Document (this p_file p_document)
     returning i64
     let this = (jI this)
     let p_file = (jI p_file)
@@ -179,7 +179,7 @@ fn DomHelper__m_save_2__pOO (this p_file p_document)
         local l_streamResult : i64 = (StreamResult__new_1 (deref l_file))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_transform_2__hOO (deref l_copyTransformer) (deref l_domSource) (deref l_streamResult))
+        (jm_transform_2__hOO__xDOMSource_StreamResult (deref l_copyTransformer) (deref l_domSource) (deref l_streamResult))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -193,8 +193,8 @@ fn DomHelper__m_save_2__pOO (this p_file p_document)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig DomHelper__m_getChildNodeList_2__pSO i64 i64 i64 -> i64
-fn DomHelper__m_getChildNodeList_2__pSO (this p_nodeName p_nodeList)
+# jsig DomHelper__m_getChildNodeList_2__pSO__xString_NodeList i64 i64 i64 -> i64
+fn DomHelper__m_getChildNodeList_2__pSO__xString_NodeList (this p_nodeName p_nodeList)
     returning i64
     let this = (jI this)
     let p_nodeName = (jI p_nodeName)
@@ -205,12 +205,12 @@ fn DomHelper__m_getChildNodeList_2__pSO (this p_nodeName p_nodeList)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N70216 : bool = true
+    local jfirst_N71514 : bool = true
     loop ()
-        if (not (deref jfirst_N70216))
+        if (not (deref jfirst_N71514))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N70216 = false
+        jfirst_N71514 = false
         if (not (jt (jb ((deref l_index) < (deref l_numberOfNodes)))))
             break;
         local l_node : i64 = (jm_item_1__hI (deref l_nodeList) (deref l_index))
@@ -225,8 +225,8 @@ fn DomHelper__m_getChildNodeList_2__pSO (this p_nodeName p_nodeList)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig DomHelper__m_getChildrenWithoutTextNodes_2__pSO i64 i64 i64 -> i64
-fn DomHelper__m_getChildrenWithoutTextNodes_2__pSO (this p_nodeName p_nodeList)
+# jsig DomHelper__m_getChildrenWithoutTextNodes_2__pSO__xString_NodeList i64 i64 i64 -> i64
+fn DomHelper__m_getChildrenWithoutTextNodes_2__pSO__xString_NodeList (this p_nodeName p_nodeList)
     returning i64
     let this = (jI this)
     let p_nodeName = (jI p_nodeName)
@@ -236,26 +236,26 @@ fn DomHelper__m_getChildrenWithoutTextNodes_2__pSO (this p_nodeName p_nodeList)
     local l_list : i64 = (BasicArrayListD__new_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_childNodeList : i64 = (jm_getChildNodeList_2__hSO this (deref l_nodeName) (deref l_nodeList))
+    local l_childNodeList : i64 = (jm_getChildNodeList_2__hSO__xString_NodeList this (deref l_nodeName) (deref l_nodeList))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_numberOfChildren : i64 = (jm_getLength_0 (deref l_childNodeList))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N70668 : bool = true
+    local jfirst_N71966 : bool = true
     loop ()
-        if (not (deref jfirst_N70668))
+        if (not (deref jfirst_N71966))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N70668 = false
+        jfirst_N71966 = false
         if (not (jt (jb ((deref l_index) < (deref l_numberOfChildren)))))
             break;
         local l_node : i64 = (jm_item_1__hI (deref l_childNodeList) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((jm_getNodeType_0 (deref l_node)) != (Node__sget_TEXT_NODE))))
-            (jm_add_1__hO (deref l_list) (deref l_node))
+            (jm_add_1__hO__xNode (deref l_list) (deref l_node))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -263,8 +263,8 @@ fn DomHelper__m_getChildrenWithoutTextNodes_2__pSO (this p_nodeName p_nodeList)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_list)
-# jsig DomHelper__m_getWithoutTextNodes_1__pO i64 i64 -> i64
-fn DomHelper__m_getWithoutTextNodes_1__pO (this p_nodeList)
+# jsig DomHelper__m_getWithoutTextNodes_1__pO__xNodeList i64 i64 -> i64
+fn DomHelper__m_getWithoutTextNodes_1__pO__xNodeList (this p_nodeList)
     returning i64
     let this = (jI this)
     let p_nodeList = (jI p_nodeList)
@@ -276,19 +276,19 @@ fn DomHelper__m_getWithoutTextNodes_1__pO (this p_nodeList)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N71043 : bool = true
+    local jfirst_N72341 : bool = true
     loop ()
-        if (not (deref jfirst_N71043))
+        if (not (deref jfirst_N72341))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N71043 = false
+        jfirst_N72341 = false
         if (not (jt (jb ((deref l_index) < (deref l_numberOfChildren)))))
             break;
         local l_node : i64 = (jm_item_1__hI (deref l_nodeList) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((jm_getNodeType_0 (deref l_node)) != (Node__sget_TEXT_NODE))))
-            (jm_add_1__hO (deref l_list) (deref l_node))
+            (jm_add_1__hO__xNode (deref l_list) (deref l_node))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -296,8 +296,8 @@ fn DomHelper__m_getWithoutTextNodes_1__pO (this p_nodeList)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_list)
-# jsig DomHelper__m_searchNodeList_2__pSO i64 i64 i64 -> i64
-fn DomHelper__m_searchNodeList_2__pSO (this p_nodeName p_nodeList)
+# jsig DomHelper__m_searchNodeList_2__pSO__xString_NodeList i64 i64 i64 -> i64
+fn DomHelper__m_searchNodeList_2__pSO__xString_NodeList (this p_nodeName p_nodeList)
     returning i64
     let this = (jI this)
     let p_nodeName = (jI p_nodeName)
@@ -308,12 +308,12 @@ fn DomHelper__m_searchNodeList_2__pSO (this p_nodeName p_nodeList)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N71362 : bool = true
+    local jfirst_N72660 : bool = true
     loop ()
-        if (not (deref jfirst_N71362))
+        if (not (deref jfirst_N72660))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N71362 = false
+        jfirst_N72660 = false
         if (not (jt (jb ((deref l_index) < (deref l_numberOfNodes)))))
             break;
         local l_node : i64 = (jm_item_1__hI (deref l_nodeList) (deref l_index))
@@ -331,8 +331,8 @@ fn DomHelper__m_searchNodeList_2__pSO (this p_nodeName p_nodeList)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig DomHelper__m_searchNodeList_2__pSO i64 i64 i64 -> i64
-fn DomHelper__m_searchNodeList_2__pSO (this p_nodeName p_nodeList)
+# jsig DomHelper__m_searchNodeList_2__pSO__xString_BasicArrayList i64 i64 i64 -> i64
+fn DomHelper__m_searchNodeList_2__pSO__xString_BasicArrayList (this p_nodeName p_nodeList)
     returning i64
     let this = (jI this)
     let p_nodeName = (jI p_nodeName)
@@ -343,12 +343,12 @@ fn DomHelper__m_searchNodeList_2__pSO (this p_nodeName p_nodeList)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N71768 : bool = true
+    local jfirst_N73066 : bool = true
     loop ()
-        if (not (deref jfirst_N71768))
+        if (not (deref jfirst_N73066))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N71768 = false
+        jfirst_N73066 = false
         if (not (jt (jb ((deref l_index) < (deref l_numberOfNodes)))))
             break;
         local l_node : i64 = (jm_get_1__hI (deref l_nodeList) (deref l_index))

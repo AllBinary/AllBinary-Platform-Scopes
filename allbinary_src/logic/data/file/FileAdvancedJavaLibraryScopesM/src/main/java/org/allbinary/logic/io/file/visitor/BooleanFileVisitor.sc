@@ -43,7 +43,7 @@ fn BooleanFileVisitor__init_1 (this p_filterStringBasicArrayList)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (BooleanFileVisitor__initFields this)
-    (jm_setFilterStringBasicArrayList_1__hO this (deref l_filterStringBasicArrayList))
+    (jm_setFilterStringBasicArrayList_1__hO__xBasicArrayList this (deref l_filterStringBasicArrayList))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (PreLogUtil__s_put_3__hSOS (jr_concat (jr_str "Filter BasicArrayList: ") (jm_toString_0 (jm_getFilterStringBasicArrayList_0 this))) this (jgetf_CONSTRUCTOR (BooleanFileVisitor__uget_commonStrings this)))
@@ -60,15 +60,15 @@ fn BooleanFileVisitor__new_1 (p_filterStringBasicArrayList)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BooleanFileVisitor__m_visit_1__pO i64 i64 -> i64
-fn BooleanFileVisitor__m_visit_1__pO (this p_anyType)
+# jsig BooleanFileVisitor__m_visit_1__pO__xAny i64 i64 -> i64
+fn BooleanFileVisitor__m_visit_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
     local l_anyType : i64 = p_anyType
-    return (jm_visit_1__hO this (deref l_anyType))
-# jsig BooleanFileVisitor__m_visit_1__pO i64 i64 -> i64
-fn BooleanFileVisitor__m_visit_1__pO (this p_file)
+    return (jm_visit_1__hO__xAbFile this (deref l_anyType))
+# jsig BooleanFileVisitor__m_visit_1__pO__xAbFile i64 i64 -> i64
+fn BooleanFileVisitor__m_visit_1__pO__xAbFile (this p_file)
     returning i64
     let this = (jI this)
     let p_file = (jI p_file)
@@ -92,7 +92,7 @@ fn BooleanFileVisitor__m_visit_1__pO (this p_file)
         l_nextFileFilterString = (jm_get_1__hI (deref l_list) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        if (jt (jm_booleanValue_0 (jm_visit_2__hOS this (deref l_file) (deref l_nextFileFilterString))))
+        if (jt (jm_booleanValue_0 (jm_visit_2__hOS__xAbFile_String this (deref l_file) (deref l_nextFileFilterString))))
             return 1:i64
         repeat;
     if ((deref jexc) != 0:i64)
@@ -103,16 +103,16 @@ fn BooleanFileVisitor__m_getFilterStringBasicArrayList_0 (this)
     returning i64
     let this = (jI this)
     return (BooleanFileVisitor__uget_filterStringBasicArrayList this)
-# jsig BooleanFileVisitor__m_setFilterStringBasicArrayList_1__pO i64 i64 -> i64
-fn BooleanFileVisitor__m_setFilterStringBasicArrayList_1__pO (this p_filterStringBasicArrayList)
+# jsig BooleanFileVisitor__m_setFilterStringBasicArrayList_1__pO__xBasicArrayList i64 i64 -> i64
+fn BooleanFileVisitor__m_setFilterStringBasicArrayList_1__pO__xBasicArrayList (this p_filterStringBasicArrayList)
     returning i64
     let this = (jI this)
     let p_filterStringBasicArrayList = (jI p_filterStringBasicArrayList)
     local l_filterStringBasicArrayList : i64 = p_filterStringBasicArrayList
     (BooleanFileVisitor__uset_filterStringBasicArrayList this (deref l_filterStringBasicArrayList))
     return 0:i64
-# jsig BooleanFileVisitor__m_visit_2__pOS i64 i64 i64 -> i64
-fn BooleanFileVisitor__m_visit_2__pOS (this p_file p_fileNameString)
+# jsig BooleanFileVisitor__m_visit_2__pOS__xAbFile_String i64 i64 i64 -> i64
+fn BooleanFileVisitor__m_visit_2__pOS__xAbFile_String (this p_file p_fileNameString)
     returning i64
     let this = (jI this)
     let p_file = (jI p_file)

@@ -77,7 +77,7 @@ fn ScreenScavangerRobot__m_getScreenAsBufferedImages_0 (this)
     local l_inputRobotInterface : i64 = (jm_get_1__hS (deref l_robotHashtable) (jr_str "Java Robot"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jr_aset (deref l_bufferedImageArray) (deref l_index) (jm_createScreenCapture_1__hO (deref l_inputRobotInterface) (deref l_rectScreenSize)))
+    (jr_aset (deref l_bufferedImageArray) (deref l_index) (jm_createScreenCapture_1__hO__xRectangle (deref l_inputRobotInterface) (deref l_rectScreenSize)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_putF_3__hSOS (ScreenScavangerRobot__uget_logUtil this) (jr_str "Finish") this (jr_str "getScreenAsBufferedImages"))

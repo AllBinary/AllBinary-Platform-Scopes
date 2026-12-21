@@ -148,7 +148,7 @@ fn PaymentTransactionResultHelper__m_backup_0 (this)
     let this = (jI this)
     loop ()
         local l_success : i64 = (jr_str "Restore Successful")
-        local l_result : i64 = (jm_backupTable_1__hO (AbSqlTableUtil__s_getInstance_0) (TransactionResultEntity__new_0))
+        local l_result : i64 = (jm_backupTable_1__hO__xTransactionResultEntity (AbSqlTableUtil__s_getInstance_0) (TransactionResultEntity__new_0))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLTAGS (LogConfigTypeFactory__s_getInstance_0))))

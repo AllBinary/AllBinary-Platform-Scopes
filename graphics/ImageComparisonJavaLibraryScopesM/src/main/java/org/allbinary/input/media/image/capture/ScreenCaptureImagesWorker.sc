@@ -86,8 +86,8 @@ fn ScreenCaptureImagesWorker__m_setRunning_1__pZ (this p_running)
     local l_running : i64 = p_running
     (ScreenCaptureImagesWorker__uset_running this (deref l_running))
     return 0:i64
-# jsig ScreenCaptureImagesWorker__m_setThread_1__pO i64 i64 -> i64
-fn ScreenCaptureImagesWorker__m_setThread_1__pO (this p_thread)
+# jsig ScreenCaptureImagesWorker__m_setThread_1__pO__xThread i64 i64 -> i64
+fn ScreenCaptureImagesWorker__m_setThread_1__pO__xThread (this p_thread)
     returning i64
     let this = (jI this)
     let p_thread = (jI p_thread)
@@ -119,13 +119,13 @@ fn ScreenCaptureImagesWorker__m_run_0 (this)
                 if ((deref jexc) != 0:i64)
                     break;
                 (ScreenCaptureImagesWorker__sset_index (jladd (ScreenCaptureImagesWorker__sget_index) 1:i64))
-                (jm_add_1__hO (CapturedBufferedImagesCacheSingleton__s_getInstance_0) (BufferedImageFrameCacheable__new_2 (deref l_bufferedImage) (deref l_frame)))
+                (jm_add_1__hO__xBufferedImageFrameCacheable (CapturedBufferedImagesCacheSingleton__s_getInstance_0) (BufferedImageFrameCacheable__new_2 (deref l_bufferedImage) (deref l_frame)))
                 if ((deref jexc) != 0:i64)
                     break;
                 local l_capturedImageEvent : i64 = (CapturedImageWorkerResultsEvent__new_3 this (deref l_frame) (deref l_bufferedImage))
                 if ((deref jexc) != 0:i64)
                     break;
-                (ScreenCaptureImagesWorker__u_fireEvent_1__hO this (deref l_capturedImageEvent))
+                (ScreenCaptureImagesWorker__u_fireEvent_1__hO__xCapturedImageWorkerResultsEvent this (deref l_capturedImageEvent))
                 if ((deref jexc) != 0:i64)
                     break;
                 (jm_putF_3__hSOS (ScreenCaptureImagesWorker__uget_logUtil this) (jr_concat (jgetf_ELAPSED (CommonLabels__s_getInstance_0)) (jr_strOfLong (jm_getElapsedTNT_0 (deref l_timeHelper)))) this (jgetf_RUN (ScreenCaptureImagesWorker__uget_commonStrings this)))

@@ -108,15 +108,15 @@ fn ThemesValidation__m_toValidationInfoDoc_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig ThemesValidation__m_toValidationInfoNode_1__pO i64 i64 -> i64
-fn ThemesValidation__m_toValidationInfoNode_1__pO (this p_document)
+# jsig ThemesValidation__m_toValidationInfoNode_1__pO__xDocument i64 i64 -> i64
+fn ThemesValidation__m_toValidationInfoNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
     local l_document : i64 = p_document
     return 0:i64
-# jsig ThemesValidation__m_toXmlNode_1__pO i64 i64 -> i64
-fn ThemesValidation__m_toXmlNode_1__pO (this p_document)
+# jsig ThemesValidation__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn ThemesValidation__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -128,18 +128,18 @@ fn ThemesValidation__m_toXmlNode_1__pO (this p_document)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_i : i64 = 0:i64
-    local jfirst_N68921 : bool = true
+    local jfirst_N70219 : bool = true
     loop ()
-        if (not (deref jfirst_N68921))
+        if (not (deref jfirst_N70219))
             l_i = (ji ((deref l_i) + 1:i64))
             _;
-        jfirst_N68921 = false
+        jfirst_N70219 = false
         if (not (jt (jb ((deref l_i) < (deref l_size)))))
             break;
         local l_themeDomNodeInterface : i64 = (jm_get_1__hI (ThemesValidation__uget_themeVector this) (deref l_i))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO (deref l_themeDomNodeInterface) (deref l_document)))
+        (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO__xDocument (deref l_themeDomNodeInterface) (deref l_document)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

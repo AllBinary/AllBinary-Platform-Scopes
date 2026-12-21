@@ -72,8 +72,8 @@ fn AssignWaypointsUtil__s_getInstance_0 ()
     returning i64
     (AssignWaypointsUtil__clinit)
     return (AssignWaypointsUtil__sget_instance)
-# jsig AssignWaypointsUtil__m_set_2__pOO i64 i64 i64 -> i64
-fn AssignWaypointsUtil__m_set_2__pOO (this p_unitLayer p_ownerAdvancedRTSGameLayer)
+# jsig AssignWaypointsUtil__m_set_2__pOO__xUnitLayer_AdvancedRTSGameLayer i64 i64 i64 -> i64
+fn AssignWaypointsUtil__m_set_2__pOO__xUnitLayer_AdvancedRTSGameLayer (this p_unitLayer p_ownerAdvancedRTSGameLayer)
     returning i64
     let this = (jI this)
     let p_unitLayer = (jI p_unitLayer)
@@ -88,18 +88,18 @@ fn AssignWaypointsUtil__m_set_2__pOO (this p_unitLayer p_ownerAdvancedRTSGameLay
         if ((deref jexc) != 0:i64)
             break;
         local l_index : i64 = (ji ((jm_size_0 (deref l_list)) - 1:i64))
-        local jfirst_N79143 : bool = true
+        local jfirst_N79164 : bool = true
         loop ()
-            if (not (deref jfirst_N79143))
+            if (not (deref jfirst_N79164))
                 l_index = (ji ((deref l_index) - 1:i64))
                 _;
-            jfirst_N79143 = false
+            jfirst_N79164 = false
             if (not (jt (jb ((deref l_index) >= 0:i64))))
                 break;
             local l_ownedWaypointLayer : i64 = (jm_get_1__hI (deref l_list) (deref l_index))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_setRtsLayer_1__hO (AssignWaypointsUtil__uget_WAYPOINT_EVENT this) (deref l_ownedWaypointLayer))
+            (jm_setRtsLayer_1__hO__xRTSLayer (AssignWaypointsUtil__uget_WAYPOINT_EVENT this) (deref l_ownedWaypointLayer))
             if ((deref jexc) != 0:i64)
                 break;
             (jm_onWaypointEvent_1__hO (deref l_unitWaypointBehavior) (AssignWaypointsUtil__uget_WAYPOINT_EVENT this))
@@ -112,7 +112,7 @@ fn AssignWaypointsUtil__m_set_2__pOO (this p_unitLayer p_ownerAdvancedRTSGameLay
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_waypointLayer) != (NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER))))
-            (jm_setRtsLayer_1__hO (AssignWaypointsUtil__uget_WAYPOINT_EVENT this) (deref l_waypointLayer))
+            (jm_setRtsLayer_1__hO__xPathFindingLayerInterface (AssignWaypointsUtil__uget_WAYPOINT_EVENT this) (deref l_waypointLayer))
             if ((deref jexc) != 0:i64)
                 break;
             (jm_onWaypointEvent_1__hO (deref l_unitWaypointBehavior) (AssignWaypointsUtil__uget_WAYPOINT_EVENT this))

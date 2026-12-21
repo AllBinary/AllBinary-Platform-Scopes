@@ -47,15 +47,15 @@ fn HealLayer__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig HealLayer__m_paint_1__pO i64 i64 -> i64
-fn HealLayer__m_paint_1__pO (this p_graphics)
+# jsig HealLayer__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn HealLayer__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
     return 0:i64
-# jsig HealLayer__m_visit_1__pO i64 i64 -> i64
-fn HealLayer__m_visit_1__pO (this p_healthInterface)
+# jsig HealLayer__m_visit_1__pO__xHealthInterface i64 i64 -> i64
+fn HealLayer__m_visit_1__pO__xHealthInterface (this p_healthInterface)
     returning i64
     let this = (jI this)
     let p_healthInterface = (jI p_healthInterface)

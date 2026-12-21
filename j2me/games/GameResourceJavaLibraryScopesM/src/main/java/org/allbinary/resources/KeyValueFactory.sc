@@ -75,7 +75,7 @@ fn KeyValueFactory__m_get_1__pS (this p_key)
     let this = (jI this)
     let p_key = (jI p_key)
     local l_key : i64 = p_key
-    if (jt (jnot (jm_containsKey_1__hO (KeyValueFactory__uget_MAP this) (deref l_key))))
+    if (jt (jnot (jm_containsKey_1__hO__xAny (KeyValueFactory__uget_MAP this) (deref l_key))))
         return (deref l_key)
-    return (jm_get_1__hO (KeyValueFactory__uget_MAP this) (deref l_key))
+    return (jm_get_1__hO__xAny (KeyValueFactory__uget_MAP this) (deref l_key))
 

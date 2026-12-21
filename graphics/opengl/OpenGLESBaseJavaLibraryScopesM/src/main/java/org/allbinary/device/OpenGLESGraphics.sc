@@ -40,15 +40,15 @@ fn OpenGLESGraphics__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig OpenGLESGraphics__m_updateGL_1__pO i64 i64 -> i64
-fn OpenGLESGraphics__m_updateGL_1__pO (this p_gl)
+# jsig OpenGLESGraphics__m_updateGL_1__pO__xGL i64 i64 -> i64
+fn OpenGLESGraphics__m_updateGL_1__pO__xGL (this p_gl)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
     local l_gl : i64 = p_gl
     return 0:i64
-# jsig OpenGLESGraphics__m_set_1__pO i64 i64 -> i64
-fn OpenGLESGraphics__m_set_1__pO (this p_gl)
+# jsig OpenGLESGraphics__m_set_1__pO__xGL i64 i64 -> i64
+fn OpenGLESGraphics__m_set_1__pO__xGL (this p_gl)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -79,8 +79,8 @@ fn OpenGLESGraphics__m_getGl10_0 (this)
     returning i64
     let this = (jI this)
     return (OpenGLESGraphics__uget_gl this)
-# jsig OpenGLESGraphics__m_setFontDebug_2__pOO i64 i64 i64 -> i64
-fn OpenGLESGraphics__m_setFontDebug_2__pOO (this p_font p_fontDebug)
+# jsig OpenGLESGraphics__m_setFontDebug_2__pOO__xFont_FontDebugBase i64 i64 i64 -> i64
+fn OpenGLESGraphics__m_setFontDebug_2__pOO__xFont_FontDebugBase (this p_font p_fontDebug)
     returning i64
     let this = (jI this)
     let p_font = (jI p_font)

@@ -86,15 +86,15 @@ fn ABCustomForm__m_delete_1__pI (this p_itemNum)
     let p_itemNum = (jI p_itemNum)
     local l_itemNum : i64 = p_itemNum
     return 0:i64
-# jsig ABCustomForm__m_append_1__pO i64 i64 -> i64
-fn ABCustomForm__m_append_1__pO (this p_item)
+# jsig ABCustomForm__m_append_1__pO__xABCustomItem i64 i64 -> i64
+fn ABCustomForm__m_append_1__pO__xABCustomItem (this p_item)
     returning i64
     let this = (jI this)
     let p_item = (jI p_item)
     local l_item : i64 = p_item
     return -1:i64
-# jsig ABCustomForm__m_insert_2__pIO i64 i64 i64 -> i64
-fn ABCustomForm__m_insert_2__pIO (this p_itemNum p_item)
+# jsig ABCustomForm__m_insert_2__pIO__xint_ABCustomItem i64 i64 i64 -> i64
+fn ABCustomForm__m_insert_2__pIO__xint_ABCustomItem (this p_itemNum p_item)
     returning i64
     let this = (jI this)
     let p_itemNum = (jI p_itemNum)
@@ -102,8 +102,8 @@ fn ABCustomForm__m_insert_2__pIO (this p_itemNum p_item)
     local l_itemNum : i64 = p_itemNum
     local l_item : i64 = p_item
     return 0:i64
-# jsig ABCustomForm__m_set_2__pIO i64 i64 i64 -> i64
-fn ABCustomForm__m_set_2__pIO (this p_itemNum p_item)
+# jsig ABCustomForm__m_set_2__pIO__xint_ABCustomItem i64 i64 i64 -> i64
+fn ABCustomForm__m_set_2__pIO__xint_ABCustomItem (this p_itemNum p_item)
     returning i64
     let this = (jI this)
     let p_itemNum = (jI p_itemNum)
@@ -126,8 +126,8 @@ fn ABCustomForm__m_getWidth_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ABCustomForm__m_paint_1__pO i64 i64 -> i64
-fn ABCustomForm__m_paint_1__pO (this p_graphics)
+# jsig ABCustomForm__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn ABCustomForm__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

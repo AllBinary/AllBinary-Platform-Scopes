@@ -90,15 +90,15 @@ fn AbPathUtilOld__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AbPathUtilOld__m_getExtension_1__pO i64 i64 -> i64
-fn AbPathUtilOld__m_getExtension_1__pO (this p_abFilePath)
+# jsig AbPathUtilOld__m_getExtension_1__pO__xAbFilePath i64 i64 -> i64
+fn AbPathUtilOld__m_getExtension_1__pO__xAbFilePath (this p_abFilePath)
     returning i64
     let this = (jI this)
     let p_abFilePath = (jI p_abFilePath)
     local l_abFilePath : i64 = p_abFilePath
     return (jm_getExtension_1__hS this (jm_toString_0 (deref l_abFilePath)))
-# jsig AbPathUtilOld__m_getExtension_1__pO i64 i64 -> i64
-fn AbPathUtilOld__m_getExtension_1__pO (this p_abPath)
+# jsig AbPathUtilOld__m_getExtension_1__pO__xAbPath i64 i64 -> i64
+fn AbPathUtilOld__m_getExtension_1__pO__xAbPath (this p_abPath)
     returning i64
     let this = (jI this)
     let p_abPath = (jI p_abPath)
@@ -127,15 +127,15 @@ fn AbPathUtilOld__m_getExtension_1__pS (this p_filePath)
             return 0:i64
         _;
     return (deref l_extension)
-# jsig AbPathUtilOld__m_getWithoutExtension_1__pO i64 i64 -> i64
-fn AbPathUtilOld__m_getWithoutExtension_1__pO (this p_abFilePath)
+# jsig AbPathUtilOld__m_getWithoutExtension_1__pO__xAbFilePath i64 i64 -> i64
+fn AbPathUtilOld__m_getWithoutExtension_1__pO__xAbFilePath (this p_abFilePath)
     returning i64
     let this = (jI this)
     let p_abFilePath = (jI p_abFilePath)
     local l_abFilePath : i64 = p_abFilePath
     return (jm_getWithoutExtension_1__hS this (jm_toString_0 (deref l_abFilePath)))
-# jsig AbPathUtilOld__m_getWithoutExtension_1__pO i64 i64 -> i64
-fn AbPathUtilOld__m_getWithoutExtension_1__pO (this p_abPath)
+# jsig AbPathUtilOld__m_getWithoutExtension_1__pO__xAbPath i64 i64 -> i64
+fn AbPathUtilOld__m_getWithoutExtension_1__pO__xAbPath (this p_abPath)
     returning i64
     let this = (jI this)
     let p_abPath = (jI p_abPath)

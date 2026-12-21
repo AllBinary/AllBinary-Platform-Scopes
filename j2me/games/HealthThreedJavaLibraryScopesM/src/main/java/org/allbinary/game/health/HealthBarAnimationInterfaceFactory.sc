@@ -47,8 +47,8 @@ fn HealthBarAnimationInterfaceFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig HealthBarAnimationInterfaceFactory__m_getInstanceByLocation_2__pOI i64 i64 i64 -> i64
-fn HealthBarAnimationInterfaceFactory__m_getInstanceByLocation_2__pOI (this p_layerInterface p_location)
+# jsig HealthBarAnimationInterfaceFactory__m_getInstanceByLocation_2__pOI__xAllBinaryLayer_int i64 i64 i64 -> i64
+fn HealthBarAnimationInterfaceFactory__m_getInstanceByLocation_2__pOI__xAllBinaryLayer_int (this p_layerInterface p_location)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)
@@ -63,15 +63,15 @@ fn HealthBarAnimationInterfaceFactory__m_getInstance_1__pI (this p_instanceId)
     let p_instanceId = (jI p_instanceId)
     local l_instanceId : i64 = p_instanceId
     return 0:i64
-# jsig HealthBarAnimationInterfaceFactory__m_getInstanceAnimation_1__pO i64 i64 -> i64
-fn HealthBarAnimationInterfaceFactory__m_getInstanceAnimation_1__pO (this p_animationInterface)
+# jsig HealthBarAnimationInterfaceFactory__m_getInstanceAnimation_1__pO__xAnimation i64 i64 -> i64
+fn HealthBarAnimationInterfaceFactory__m_getInstanceAnimation_1__pO__xAnimation (this p_animationInterface)
     returning i64
     let this = (jI this)
     let p_animationInterface = (jI p_animationInterface)
     local l_animationInterface : i64 = p_animationInterface
     return 0:i64
-# jsig HealthBarAnimationInterfaceFactory__m_setInitialScale_1__pO i64 i64 -> i64
-fn HealthBarAnimationInterfaceFactory__m_setInitialScale_1__pO (this p_scaleProperties)
+# jsig HealthBarAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties i64 i64 -> i64
+fn HealthBarAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties (this p_scaleProperties)
     returning i64
     let this = (jI this)
     let p_scaleProperties = (jI p_scaleProperties)

@@ -84,8 +84,8 @@ fn SelectionTool__new_1 (p_canvasJPanel)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig SelectionTool__m_setColor_1__pO i64 i64 -> i64
-fn SelectionTool__m_setColor_1__pO (this p_color)
+# jsig SelectionTool__m_setColor_1__pO__xColor i64 i64 -> i64
+fn SelectionTool__m_setColor_1__pO__xColor (this p_color)
     returning i64
     let this = (jI this)
     let p_color = (jI p_color)
@@ -101,8 +101,8 @@ fn SelectionTool__m_getPointsInterface_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig SelectionTool__m_setPointsInterface_1__pO i64 i64 -> i64
-fn SelectionTool__m_setPointsInterface_1__pO (this p_points)
+# jsig SelectionTool__m_setPointsInterface_1__pO__xPoints i64 i64 -> i64
+fn SelectionTool__m_setPointsInterface_1__pO__xPoints (this p_points)
     returning i64
     let this = (jI this)
     let p_points = (jI p_points)
@@ -128,8 +128,8 @@ fn SelectionTool__m_activate_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig SelectionTool__m_setFulcrumPoint_1__pO i64 i64 -> i64
-fn SelectionTool__m_setFulcrumPoint_1__pO (this p_point)
+# jsig SelectionTool__m_setFulcrumPoint_1__pO__xGPoint i64 i64 -> i64
+fn SelectionTool__m_setFulcrumPoint_1__pO__xGPoint (this p_point)
     returning i64
     let this = (jI this)
     let p_point = (jI p_point)
@@ -201,12 +201,12 @@ fn SelectionTool__m_makeSelection_0 (this)
         return 0:i64
     local l_size : i64 = (jr_alen (deref l_graphicItemArray))
     local l_index : i64 = 0:i64
-    local jfirst_N77172 : bool = true
+    local jfirst_N78300 : bool = true
     loop ()
-        if (not (deref jfirst_N77172))
+        if (not (deref jfirst_N78300))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N77172 = false
+        jfirst_N78300 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_item : i64 = (jm_get_1__hO (deref l_hashMap) (jr_aget (deref l_graphicItemArray) (deref l_index)))
@@ -268,8 +268,8 @@ fn SelectionTool__m_getYRect_0 (this)
             return 0:i64
         _;
     return (deref l_yRect)
-# jsig SelectionTool__m_paint_5__pOOOII i64 i64 i64 i64 i64 i64 -> i64
-fn SelectionTool__m_paint_5__pOOOII (this p_g p_canvasAngle p_dimension p_x p_y)
+# jsig SelectionTool__m_paint_5__pOOOII__xGraphics_Double_IntegerDimension_int_int i64 i64 i64 i64 i64 i64 -> i64
+fn SelectionTool__m_paint_5__pOOOII__xGraphics_Double_IntegerDimension_int_int (this p_g p_canvasAngle p_dimension p_x p_y)
     returning i64
     let this = (jI this)
     let p_g = (jI p_g)
@@ -301,8 +301,8 @@ fn SelectionTool__m_paint_5__pOOOII (this p_g p_canvasAngle p_dimension p_x p_y)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig SelectionTool__m_toDom_1__pO i64 i64 -> i64
-fn SelectionTool__m_toDom_1__pO (this p_canvasDom)
+# jsig SelectionTool__m_toDom_1__pO__xCanvasDom i64 i64 -> i64
+fn SelectionTool__m_toDom_1__pO__xCanvasDom (this p_canvasDom)
     returning i64
     let this = (jI this)
     let p_canvasDom = (jI p_canvasDom)
@@ -313,8 +313,8 @@ fn SelectionTool__m_removePoint_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig SelectionTool__m_addPoint_1__pO i64 i64 -> i64
-fn SelectionTool__m_addPoint_1__pO (this p_point)
+# jsig SelectionTool__m_addPoint_1__pO__xGPoint i64 i64 -> i64
+fn SelectionTool__m_addPoint_1__pO__xGPoint (this p_point)
     returning i64
     let this = (jI this)
     let p_point = (jI p_point)
@@ -330,8 +330,8 @@ fn SelectionTool__s_getStaticName_0 ()
     returning i64
     (SelectionTool__clinit)
     return (SelectionTool__sget_NAME)
-# jsig SelectionTool__m_mouseClicked_3__pOII i64 i64 i64 i64 -> i64
-fn SelectionTool__m_mouseClicked_3__pOII (this p_mouseEvent p_xPixelsPerCell p_yPixelsPerCell)
+# jsig SelectionTool__m_mouseClicked_3__pOII__xMouseEvent_int_int i64 i64 i64 i64 -> i64
+fn SelectionTool__m_mouseClicked_3__pOII__xMouseEvent_int_int (this p_mouseEvent p_xPixelsPerCell p_yPixelsPerCell)
     returning i64
     let this = (jI this)
     let p_mouseEvent = (jI p_mouseEvent)
@@ -341,8 +341,8 @@ fn SelectionTool__m_mouseClicked_3__pOII (this p_mouseEvent p_xPixelsPerCell p_y
     local l_xPixelsPerCell : i64 = p_xPixelsPerCell
     local l_yPixelsPerCell : i64 = p_yPixelsPerCell
     return 0:i64
-# jsig SelectionTool__m_mouseMoved_3__pOII i64 i64 i64 i64 -> i64
-fn SelectionTool__m_mouseMoved_3__pOII (this p_mouseEvent p_xPixelsPerCell p_yPixelsPerCell)
+# jsig SelectionTool__m_mouseMoved_3__pOII__xMouseEvent_int_int i64 i64 i64 i64 -> i64
+fn SelectionTool__m_mouseMoved_3__pOII__xMouseEvent_int_int (this p_mouseEvent p_xPixelsPerCell p_yPixelsPerCell)
     returning i64
     let this = (jI this)
     let p_mouseEvent = (jI p_mouseEvent)
@@ -352,22 +352,22 @@ fn SelectionTool__m_mouseMoved_3__pOII (this p_mouseEvent p_xPixelsPerCell p_yPi
     local l_xPixelsPerCell : i64 = p_xPixelsPerCell
     local l_yPixelsPerCell : i64 = p_yPixelsPerCell
     return 0:i64
-# jsig SelectionTool__m_mouseEntered_1__pO i64 i64 -> i64
-fn SelectionTool__m_mouseEntered_1__pO (this p_mouseEvent)
+# jsig SelectionTool__m_mouseEntered_1__pO__xMouseEvent i64 i64 -> i64
+fn SelectionTool__m_mouseEntered_1__pO__xMouseEvent (this p_mouseEvent)
     returning i64
     let this = (jI this)
     let p_mouseEvent = (jI p_mouseEvent)
     local l_mouseEvent : i64 = p_mouseEvent
     return 0:i64
-# jsig SelectionTool__m_mouseExited_1__pO i64 i64 -> i64
-fn SelectionTool__m_mouseExited_1__pO (this p_mouseEvent)
+# jsig SelectionTool__m_mouseExited_1__pO__xMouseEvent i64 i64 -> i64
+fn SelectionTool__m_mouseExited_1__pO__xMouseEvent (this p_mouseEvent)
     returning i64
     let this = (jI this)
     let p_mouseEvent = (jI p_mouseEvent)
     local l_mouseEvent : i64 = p_mouseEvent
     return 0:i64
-# jsig SelectionTool__m_mousePressed_3__pOII i64 i64 i64 i64 -> i64
-fn SelectionTool__m_mousePressed_3__pOII (this p_mouseEvent p_xPixelsPerCell p_yPixelsPerCell)
+# jsig SelectionTool__m_mousePressed_3__pOII__xMouseEvent_int_int i64 i64 i64 i64 -> i64
+fn SelectionTool__m_mousePressed_3__pOII__xMouseEvent_int_int (this p_mouseEvent p_xPixelsPerCell p_yPixelsPerCell)
     returning i64
     let this = (jI this)
     let p_mouseEvent = (jI p_mouseEvent)
@@ -384,8 +384,8 @@ fn SelectionTool__m_mousePressed_3__pOII (this p_mouseEvent p_xPixelsPerCell p_y
         return 0:i64
     (SelectionTool__uset_endPoint this (SelectionTool__uget_startPoint this))
     return 0:i64
-# jsig SelectionTool__m_mouseReleased_3__pOII i64 i64 i64 i64 -> i64
-fn SelectionTool__m_mouseReleased_3__pOII (this p_mouseEvent p_xPixelsPerCell p_yPixelsPerCell)
+# jsig SelectionTool__m_mouseReleased_3__pOII__xMouseEvent_int_int i64 i64 i64 i64 -> i64
+fn SelectionTool__m_mouseReleased_3__pOII__xMouseEvent_int_int (this p_mouseEvent p_xPixelsPerCell p_yPixelsPerCell)
     returning i64
     let this = (jI this)
     let p_mouseEvent = (jI p_mouseEvent)
@@ -405,8 +405,8 @@ fn SelectionTool__m_mouseReleased_3__pOII (this p_mouseEvent p_xPixelsPerCell p_
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig SelectionTool__m_mouseDragged_3__pOII i64 i64 i64 i64 -> i64
-fn SelectionTool__m_mouseDragged_3__pOII (this p_mouseEvent p_xPixelsPerCell p_yPixelsPerCell)
+# jsig SelectionTool__m_mouseDragged_3__pOII__xMouseEvent_int_int i64 i64 i64 i64 -> i64
+fn SelectionTool__m_mouseDragged_3__pOII__xMouseEvent_int_int (this p_mouseEvent p_xPixelsPerCell p_yPixelsPerCell)
     returning i64
     let this = (jI this)
     let p_mouseEvent = (jI p_mouseEvent)
@@ -419,8 +419,8 @@ fn SelectionTool__m_mouseDragged_3__pOII (this p_mouseEvent p_xPixelsPerCell p_y
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig SelectionTool__m_keyPressed_1__pO i64 i64 -> i64
-fn SelectionTool__m_keyPressed_1__pO (this p_keyEvent)
+# jsig SelectionTool__m_keyPressed_1__pO__xAwtKeyEvent i64 i64 -> i64
+fn SelectionTool__m_keyPressed_1__pO__xAwtKeyEvent (this p_keyEvent)
     returning i64
     let this = (jI this)
     let p_keyEvent = (jI p_keyEvent)
@@ -429,8 +429,8 @@ fn SelectionTool__m_keyPressed_1__pO (this p_keyEvent)
         (SelectionTool__uset_controlIdDown this 1:i64)
         _;
     return 0:i64
-# jsig SelectionTool__m_keyReleased_1__pO i64 i64 -> i64
-fn SelectionTool__m_keyReleased_1__pO (this p_keyEvent)
+# jsig SelectionTool__m_keyReleased_1__pO__xAwtKeyEvent i64 i64 -> i64
+fn SelectionTool__m_keyReleased_1__pO__xAwtKeyEvent (this p_keyEvent)
     returning i64
     let this = (jI this)
     let p_keyEvent = (jI p_keyEvent)
@@ -439,8 +439,8 @@ fn SelectionTool__m_keyReleased_1__pO (this p_keyEvent)
         (SelectionTool__uset_controlIdDown this 0:i64)
         _;
     return 0:i64
-# jsig SelectionTool__m_keyTyped_1__pO i64 i64 -> i64
-fn SelectionTool__m_keyTyped_1__pO (this p_keyEvent)
+# jsig SelectionTool__m_keyTyped_1__pO__xAwtKeyEvent i64 i64 -> i64
+fn SelectionTool__m_keyTyped_1__pO__xAwtKeyEvent (this p_keyEvent)
     returning i64
     let this = (jI this)
     let p_keyEvent = (jI p_keyEvent)

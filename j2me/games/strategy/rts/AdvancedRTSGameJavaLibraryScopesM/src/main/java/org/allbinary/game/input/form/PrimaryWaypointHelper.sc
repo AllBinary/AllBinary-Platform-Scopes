@@ -75,8 +75,8 @@ fn PrimaryWaypointHelper__m_getWaypointLayer_0 (this)
     returning i64
     let this = (jI this)
     return (PrimaryWaypointHelper__uget_waypointLayer this)
-# jsig PrimaryWaypointHelper__m_setWaypointLayer_1__pO i64 i64 -> i64
-fn PrimaryWaypointHelper__m_setWaypointLayer_1__pO (this p_waypointLayer)
+# jsig PrimaryWaypointHelper__m_setWaypointLayer_1__pO__xWaypointLayer i64 i64 -> i64
+fn PrimaryWaypointHelper__m_setWaypointLayer_1__pO__xWaypointLayer (this p_waypointLayer)
     returning i64
     let this = (jI this)
     let p_waypointLayer = (jI p_waypointLayer)

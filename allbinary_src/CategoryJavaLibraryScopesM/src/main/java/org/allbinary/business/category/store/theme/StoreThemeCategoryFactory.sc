@@ -84,14 +84,14 @@ fn StoreThemeCategoryFactory__m_getRootInstance_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig StoreThemeCategoryFactory__m_getRootInstance_1__pO i64 i64 -> i64
-fn StoreThemeCategoryFactory__m_getRootInstance_1__pO (this p_categoryAbPath)
+# jsig StoreThemeCategoryFactory__m_getRootInstance_1__pO__xAbPath i64 i64 -> i64
+fn StoreThemeCategoryFactory__m_getRootInstance_1__pO__xAbPath (this p_categoryAbPath)
     returning i64
     let this = (jI this)
     let p_categoryAbPath = (jI p_categoryAbPath)
     local l_categoryAbPath : i64 = p_categoryAbPath
     loop ()
-        local l_level : i64 = (CategoryUtil__s_getPathLevel_1__hO (deref l_categoryAbPath))
+        local l_level : i64 = (CategoryUtil__s_getPathLevel_1__hO__xAbPath (deref l_categoryAbPath))
         if ((deref jexc) != 0:i64)
             break;
         local l_categoryPropertiesFactoryInterface : i64 = (RootStoreThemeCategoryPropertiesFactory__new_2 (StoreThemeCategoryFactory__uget_transformInfoInterface this) (deref l_categoryAbPath))
@@ -110,8 +110,8 @@ fn StoreThemeCategoryFactory__m_getRootInstance_1__pO (this p_categoryAbPath)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig StoreThemeCategoryFactory__m_getRootInstanceFromNode_1__pO i64 i64 -> i64
-fn StoreThemeCategoryFactory__m_getRootInstanceFromNode_1__pO (this p_node)
+# jsig StoreThemeCategoryFactory__m_getRootInstanceFromNode_1__pO__xNode i64 i64 -> i64
+fn StoreThemeCategoryFactory__m_getRootInstanceFromNode_1__pO__xNode (this p_node)
     returning i64
     let this = (jI this)
     let p_node = (jI p_node)
@@ -120,10 +120,10 @@ fn StoreThemeCategoryFactory__m_getRootInstanceFromNode_1__pO (this p_node)
         local l_categoryPropertiesFactoryInterface : i64 = (RootStoreThemeCategoryPropertiesFactory__new_2 (StoreThemeCategoryFactory__uget_transformInfoInterface this) (deref l_node))
         if ((deref jexc) != 0:i64)
             break;
-        local l_categoryPath : i64 = (AbPath__new_2 (CategoryUtil__s_getNameFromNode_1__hO (deref l_node)) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)))
+        local l_categoryPath : i64 = (AbPath__new_2 (CategoryUtil__s_getNameFromNode_1__hO__xNode (deref l_node)) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)))
         if ((deref jexc) != 0:i64)
             break;
-        local l_level : i64 = (CategoryUtil__s_getPathLevel_1__hO (deref l_categoryPath))
+        local l_level : i64 = (CategoryUtil__s_getPathLevel_1__hO__xAbPath (deref l_categoryPath))
         if ((deref jexc) != 0:i64)
             break;
         return (StoreThemeCategory__new_4 (StoreThemeCategoryFactory__uget_transformInfoInterface this) (deref l_node) (deref l_categoryPropertiesFactoryInterface) (deref l_level))
@@ -164,8 +164,8 @@ fn StoreThemeCategoryFactory__m_getInstance_2__pSI (this p_categoryPath p_level)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig StoreThemeCategoryFactory__m_getInstance_3__pOOS i64 i64 i64 i64 -> i64
-fn StoreThemeCategoryFactory__m_getInstance_3__pOOS (this p_rootCategoryInterface p_parentCategoryInterface p_categoryPath)
+# jsig StoreThemeCategoryFactory__m_getInstance_3__pOOS__xCategoryInterface_CategoryInterface_String i64 i64 i64 i64 -> i64
+fn StoreThemeCategoryFactory__m_getInstance_3__pOOS__xCategoryInterface_CategoryInterface_String (this p_rootCategoryInterface p_parentCategoryInterface p_categoryPath)
     returning i64
     let this = (jI this)
     let p_rootCategoryInterface = (jI p_rootCategoryInterface)
@@ -191,8 +191,8 @@ fn StoreThemeCategoryFactory__m_getInstance_3__pOOS (this p_rootCategoryInterfac
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig StoreThemeCategoryFactory__m_getInstance_2__pOI i64 i64 i64 -> i64
-fn StoreThemeCategoryFactory__m_getInstance_2__pOI (this p_node p_level)
+# jsig StoreThemeCategoryFactory__m_getInstance_2__pOI__xNode_int i64 i64 i64 -> i64
+fn StoreThemeCategoryFactory__m_getInstance_2__pOI__xNode_int (this p_node p_level)
     returning i64
     let this = (jI this)
     let p_node = (jI p_node)
@@ -216,8 +216,8 @@ fn StoreThemeCategoryFactory__m_getInstance_2__pOI (this p_node p_level)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig StoreThemeCategoryFactory__m_getInstance_3__pOOO i64 i64 i64 i64 -> i64
-fn StoreThemeCategoryFactory__m_getInstance_3__pOOO (this p_rootCategoryInterface p_parentCategoryInterface p_node)
+# jsig StoreThemeCategoryFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_Node i64 i64 i64 i64 -> i64
+fn StoreThemeCategoryFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_Node (this p_rootCategoryInterface p_parentCategoryInterface p_node)
     returning i64
     let this = (jI this)
     let p_rootCategoryInterface = (jI p_rootCategoryInterface)
@@ -243,8 +243,8 @@ fn StoreThemeCategoryFactory__m_getInstance_3__pOOO (this p_rootCategoryInterfac
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig StoreThemeCategoryFactory__m_getInstance_2__pOI i64 i64 i64 -> i64
-fn StoreThemeCategoryFactory__m_getInstance_2__pOI (this p_categoryPropertiesHashMap p_level)
+# jsig StoreThemeCategoryFactory__m_getInstance_2__pOI__xHashMap_int i64 i64 i64 -> i64
+fn StoreThemeCategoryFactory__m_getInstance_2__pOI__xHashMap_int (this p_categoryPropertiesHashMap p_level)
     returning i64
     let this = (jI this)
     let p_categoryPropertiesHashMap = (jI p_categoryPropertiesHashMap)
@@ -268,8 +268,8 @@ fn StoreThemeCategoryFactory__m_getInstance_2__pOI (this p_categoryPropertiesHas
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig StoreThemeCategoryFactory__m_getInstance_3__pOOO i64 i64 i64 i64 -> i64
-fn StoreThemeCategoryFactory__m_getInstance_3__pOOO (this p_rootCategoryInterface p_parentCategoryInterface p_categoryPropertiesHashMap)
+# jsig StoreThemeCategoryFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_HashMap i64 i64 i64 i64 -> i64
+fn StoreThemeCategoryFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_HashMap (this p_rootCategoryInterface p_parentCategoryInterface p_categoryPropertiesHashMap)
     returning i64
     let this = (jI this)
     let p_rootCategoryInterface = (jI p_rootCategoryInterface)

@@ -72,8 +72,8 @@ fn CanvasExpandUtil__s_getInstance_0 ()
     returning i64
     (CanvasExpandUtil__clinit)
     return (CanvasExpandUtil__sget_instance)
-# jsig CanvasExpandUtil__m_process_4__pOIIO i64 i64 i64 i64 i64 -> i64
-fn CanvasExpandUtil__m_process_4__pOIIO (this p_imageProcessorInput p_increaseX p_increaseY p_visitor)
+# jsig CanvasExpandUtil__m_process_4__pOIIO__xImageProcessorInput_int_int_ImageProcessedVisitor i64 i64 i64 i64 i64 -> i64
+fn CanvasExpandUtil__m_process_4__pOIIO__xImageProcessorInput_int_int_ImageProcessedVisitor (this p_imageProcessorInput p_increaseX p_increaseY p_visitor)
     returning i64
     let this = (jI this)
     let p_imageProcessorInput = (jI p_imageProcessorInput)
@@ -107,7 +107,7 @@ fn CanvasExpandUtil__m_process_4__pOIIO (this p_imageProcessorInput p_increaseX 
         l_bufferedImage = (jr_aget (deref l_bufferedImageArray) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jr_aset (deref l_subBufferedImageArray) (deref l_index) (jm_createBufferedImage_4__hOIIZ (deref l_imageUtil) (deref l_bufferedImage) (ji ((jm_getWidth_0 (deref l_bufferedImage)) + (deref l_increaseX))) (ji ((jm_getHeight_0 (deref l_bufferedImage)) + (deref l_increaseY))) 0:i64))
+        (jr_aset (deref l_subBufferedImageArray) (deref l_index) (jm_createBufferedImage_4__hOIIZ__xBufferedImage_int_int_boolean (deref l_imageUtil) (deref l_bufferedImage) (ji ((jm_getWidth_0 (deref l_bufferedImage)) + (deref l_increaseX))) (ji ((jm_getHeight_0 (deref l_bufferedImage)) + (deref l_increaseY))) 0:i64))
         if ((deref jexc) != 0:i64)
             break;
         (jm_visit_3__hOSI (deref l_visitor) (jr_aget (deref l_subBufferedImageArray) (deref l_index)) (jgetf_EMPTY_STRING (CanvasExpandUtil__uget_stringUtil this)) (deref l_index))

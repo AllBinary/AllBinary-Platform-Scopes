@@ -73,8 +73,8 @@ fn TopViewGameLayerBehavior__m_gravity_0 (this)
         (TopViewGameLayerBehavior__uset_isFallingWithoutJumpAttempt this 1:i64)
         _;
     return 0:i64
-# jsig TopViewGameLayerBehavior__m_land_1__pO i64 i64 -> i64
-fn TopViewGameLayerBehavior__m_land_1__pO (this p_velocityProperties)
+# jsig TopViewGameLayerBehavior__m_land_1__pO__xVelocityProperties i64 i64 -> i64
+fn TopViewGameLayerBehavior__m_land_1__pO__xVelocityProperties (this p_velocityProperties)
     returning i64
     let this = (jI this)
     let p_velocityProperties = (jI p_velocityProperties)
@@ -95,8 +95,8 @@ fn TopViewGameLayerBehavior__m_landReset_0 (this)
     (TopViewGameLayerBehavior__uset_isJumpAction this 1:i64)
     (TopViewGameLayerBehavior__uset_isJumpOver this 0:i64)
     return 0:i64
-# jsig TopViewGameLayerBehavior__m_up_4__pOOOI i64 i64 i64 i64 i64 -> i64
-fn TopViewGameLayerBehavior__m_up_4__pOOOI (this p_velocityProperties p_acceleration p_jumpBehavior p_accelerationMultiplier)
+# jsig TopViewGameLayerBehavior__m_up_4__pOOOI__xVelocityProperties_BasicAccelerationProperties_InitialJumpBehavior_int i64 i64 i64 i64 i64 -> i64
+fn TopViewGameLayerBehavior__m_up_4__pOOOI__xVelocityProperties_BasicAccelerationProperties_InitialJumpBehavior_int (this p_velocityProperties p_acceleration p_jumpBehavior p_accelerationMultiplier)
     returning i64
     let this = (jI this)
     let p_velocityProperties = (jI p_velocityProperties)
@@ -132,8 +132,8 @@ fn TopViewGameLayerBehavior__m_up_4__pOOOI (this p_velocityProperties p_accelera
         (TopViewGameLayerBehavior__uset_isJumpAction this 0:i64)
         _;
     return 0:i64
-# jsig TopViewGameLayerBehavior__m_inputFrames_1__pO i64 i64 -> i64
-fn TopViewGameLayerBehavior__m_inputFrames_1__pO (this p_velocityProperties)
+# jsig TopViewGameLayerBehavior__m_inputFrames_1__pO__xVelocityProperties i64 i64 -> i64
+fn TopViewGameLayerBehavior__m_inputFrames_1__pO__xVelocityProperties (this p_velocityProperties)
     returning i64
     let this = (jI this)
     let p_velocityProperties = (jI p_velocityProperties)

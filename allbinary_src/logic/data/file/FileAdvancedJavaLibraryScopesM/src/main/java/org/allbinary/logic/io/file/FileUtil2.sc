@@ -76,8 +76,8 @@ fn FileUtil2__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig FileUtil2__m_loadFileAsList_3__pOIA i64 i64 i64 i64 -> i64
-fn FileUtil2__m_loadFileAsList_3__pOIA (this p_file p_max p_byteArray1)
+# jsig FileUtil2__m_loadFileAsList_3__pOIA__xAbFile_int_byteA i64 i64 i64 i64 -> i64
+fn FileUtil2__m_loadFileAsList_3__pOIA__xAbFile_int_byteA (this p_file p_max p_byteArray1)
     returning i64
     let this = (jI this)
     let p_file = (jI p_file)
@@ -88,7 +88,7 @@ fn FileUtil2__m_loadFileAsList_3__pOIA (this p_file p_max p_byteArray1)
     local l_byteArray1 : i64 = p_byteArray1
     local l_inputStream : i64 = 0:i64
     loop ()
-        l_inputStream = (AbFileInputStream__s_createFromAbFile_1__hO (deref l_file))
+        l_inputStream = (AbFileInputStream__s_createFromAbFile_1__hO__xAbFile (deref l_file))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -101,5 +101,5 @@ fn FileUtil2__m_loadFileAsList_3__pOIA (this p_file p_max p_byteArray1)
         _;
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (jm_loadFileAsList_3__hOIA (SimpleFileUtil__s_getInstance_0) (deref l_inputStream) (deref l_max) (deref l_byteArray1))
+    return (jm_loadFileAsList_3__hOIA__xAbFileInputStream_int_byteA (SimpleFileUtil__s_getInstance_0) (deref l_inputStream) (deref l_max) (deref l_byteArray1))
 

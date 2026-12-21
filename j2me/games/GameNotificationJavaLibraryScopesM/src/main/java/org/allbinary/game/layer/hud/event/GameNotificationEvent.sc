@@ -58,7 +58,7 @@ fn GameNotificationEvent__init_5 (this p_anyType p_string p_seconds p_basicColor
     if ((deref jexc) != 0:i64)
         return 0:i64
     (GameNotificationEvent__uset_seconds this (deref l_seconds))
-    (jm_setBasicColorP_1__hO this (deref l_basicColor))
+    (jm_setBasicColorP_1__hO__xBasicColor this (deref l_basicColor))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (GameNotificationEvent__uset_removeable this (deref l_permanent))
@@ -105,8 +105,8 @@ fn GameNotificationEvent__m_setString_1__pS (this p_string)
     local l_string : i64 = p_string
     (GameNotificationEvent__uset_string this (deref l_string))
     return 0:i64
-# jsig GameNotificationEvent__m_setBasicColorP_1__pO i64 i64 -> i64
-fn GameNotificationEvent__m_setBasicColorP_1__pO (this p_basicColor)
+# jsig GameNotificationEvent__m_setBasicColorP_1__pO__xBasicColor i64 i64 -> i64
+fn GameNotificationEvent__m_setBasicColorP_1__pO__xBasicColor (this p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)

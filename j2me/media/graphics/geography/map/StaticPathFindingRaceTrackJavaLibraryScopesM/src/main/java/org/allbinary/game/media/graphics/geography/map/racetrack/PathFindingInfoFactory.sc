@@ -66,8 +66,8 @@ fn PathFindingInfoFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA i64 i64 i64 -> i64
-fn PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA (this p_geographicMapInterface p_graphArray)
+# jsig PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA i64 i64 i64 -> i64
+fn PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA (this p_geographicMapInterface p_graphArray)
     returning i64
     let this = (jI this)
     let p_geographicMapInterface = (jI p_geographicMapInterface)
@@ -86,7 +86,7 @@ fn PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA (this p_geographi
     (jm_init_0 (RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_init_3__hOOA this (deref l_geographicMapInterface) (deref l_pathFindingInfo) (deref l_graphArray))
+    (jm_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA this (deref l_geographicMapInterface) (deref l_pathFindingInfo) (deref l_graphArray))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_pathFindingInfo)

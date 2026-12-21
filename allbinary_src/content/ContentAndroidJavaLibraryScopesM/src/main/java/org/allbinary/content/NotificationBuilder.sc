@@ -60,8 +60,8 @@ fn NotificationBuilder__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig NotificationBuilder__m_build_5__pOOSOO i64 i64 i64 i64 i64 i64 -> i64
-fn NotificationBuilder__m_build_5__pOOSOO (this p_context p_command p_message p_integer p_pendingIntent)
+# jsig NotificationBuilder__m_build_5__pOOSOO__xContext_Command_String_Integer_PendingIntent i64 i64 i64 i64 i64 i64 -> i64
+fn NotificationBuilder__m_build_5__pOOSOO__xContext_Command_String_Integer_PendingIntent (this p_context p_command p_message p_integer p_pendingIntent)
     returning i64
     let this = (jI this)
     let p_context = (jI p_context)

@@ -55,7 +55,7 @@ fn LoadGameForm__init_4 (this p_commandListener p_title p_backgrounBasicColor p_
     (jm_update_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_initCommands_1__hO this (deref l_commandListener))
+    (jm_initCommands_1__hO__xCommandListener this (deref l_commandListener))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -72,8 +72,8 @@ fn LoadGameForm__new_4 (p_commandListener p_title p_backgrounBasicColor p_foregr
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig LoadGameForm__m_initCommands_1__pO i64 i64 -> i64
-fn LoadGameForm__m_initCommands_1__pO (this p_cmdListener)
+# jsig LoadGameForm__m_initCommands_1__pO__xCommandListener i64 i64 -> i64
+fn LoadGameForm__m_initCommands_1__pO__xCommandListener (this p_cmdListener)
     returning i64
     let this = (jI this)
     let p_cmdListener = (jI p_cmdListener)
@@ -93,7 +93,7 @@ fn LoadGameForm__m_initCommands_1__pO (this p_cmdListener)
     (jm_addCommand_1__hU this (jgetf_CLOSE_AND_SHOW_GAME_CANVAS (deref l_gameCommandsFactory)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setCommandListener_1__hO this (deref l_cmdListener))
+    (jm_setCommandListener_1__hO__xCommandListener this (deref l_cmdListener))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -108,7 +108,7 @@ fn LoadGameForm__m_update_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((jm_size_0 (deref l_list)) > 0:i64)))
-        (jm_add_3__hOSI this (deref l_list) (jr_str "Select A Saved Game") (Choice__sget_EXCLUSIVE))
+        (jm_add_3__hOSI__xBasicArrayList_String_int this (deref l_list) (jr_str "Select A Saved Game") (Choice__sget_EXCLUSIVE))
         if ((deref jexc) != 0:i64)
             return 0:i64
         (LoadGameForm__uset_areChoices this 1:i64)
@@ -123,8 +123,8 @@ fn LoadGameForm__m_update_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig LoadGameForm__m_add_3__pOSI i64 i64 i64 i64 -> i64
-fn LoadGameForm__m_add_3__pOSI (this p_list p_name p_option)
+# jsig LoadGameForm__m_add_3__pOSI__xBasicArrayList_String_int i64 i64 i64 i64 -> i64
+fn LoadGameForm__m_add_3__pOSI__xBasicArrayList_String_int (this p_list p_name p_option)
     returning i64
     let this = (jI this)
     let p_list = (jI p_list)
@@ -133,7 +133,7 @@ fn LoadGameForm__m_add_3__pOSI (this p_list p_name p_option)
     local l_list : i64 = p_list
     local l_name : i64 = p_name
     local l_option : i64 = p_option
-    local l_choiceGroup : i64 = (jm_getChoiceGroup_3__hOSI this (deref l_list) (deref l_name) (deref l_option))
+    local l_choiceGroup : i64 = (jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int this (deref l_list) (deref l_name) (deref l_option))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((jm_size_0 (deref l_list)) > 0:i64)))
@@ -145,8 +145,8 @@ fn LoadGameForm__m_add_3__pOSI (this p_list p_name p_option)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig LoadGameForm__m_getChoiceGroup_3__pOSI i64 i64 i64 i64 -> i64
-fn LoadGameForm__m_getChoiceGroup_3__pOSI (this p_list p_name p_option)
+# jsig LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int i64 i64 i64 i64 -> i64
+fn LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int (this p_list p_name p_option)
     returning i64
     let this = (jI this)
     let p_list = (jI p_list)
@@ -164,12 +164,12 @@ fn LoadGameForm__m_getChoiceGroup_3__pOSI (this p_list p_name p_option)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N80747 : bool = true
+    local jfirst_N81226 : bool = true
     loop ()
-        if (not (deref jfirst_N80747))
+        if (not (deref jfirst_N81226))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N80747 = false
+        jfirst_N81226 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_anyType : i64 = (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index))

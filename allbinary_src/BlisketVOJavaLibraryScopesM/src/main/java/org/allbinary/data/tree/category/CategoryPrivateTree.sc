@@ -63,8 +63,8 @@ fn CategoryPrivateTree__new_1 (p_categoryFactoryInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CategoryPrivateTree__m_save_1__pO i64 i64 -> i64
-fn CategoryPrivateTree__m_save_1__pO (this p_categoryInterface)
+# jsig CategoryPrivateTree__m_save_1__pO__xCategoryInterface i64 i64 -> i64
+fn CategoryPrivateTree__m_save_1__pO__xCategoryInterface (this p_categoryInterface)
     returning i64
     let this = (jI this)
     let p_categoryInterface = (jI p_categoryInterface)
@@ -89,8 +89,8 @@ fn CategoryPrivateTree__m_save_1__pO (this p_categoryInterface)
             return 0:i64
         _;
     return 0:i64
-# jsig CategoryPrivateTree__m_delete_1__pO i64 i64 -> i64
-fn CategoryPrivateTree__m_delete_1__pO (this p_categoryInterface)
+# jsig CategoryPrivateTree__m_delete_1__pO__xCategoryInterface i64 i64 -> i64
+fn CategoryPrivateTree__m_delete_1__pO__xCategoryInterface (this p_categoryInterface)
     returning i64
     let this = (jI this)
     let p_categoryInterface = (jI p_categoryInterface)

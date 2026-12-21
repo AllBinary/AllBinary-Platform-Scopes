@@ -59,10 +59,10 @@ fn ContextConfigurationDomDocumentMapping__m_toXmlDoc_0 (this)
     local l_document : i64 = (DomDocumentHelper__s_create_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_node : i64 = (jm_toXmlNode_1__hO (ContextConfigurationView__new_1 (ContextConfigurationDomDocumentMapping__uget_contextConfigurationInterface this)) (deref l_document))
+    local l_node : i64 = (jm_toXmlNode_1__hO__xDocument (ContextConfigurationView__new_1 (ContextConfigurationDomDocumentMapping__uget_contextConfigurationInterface this)) (deref l_document))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_document) (deref l_node))
+    (jm_appendChild_1__hO__xNode (deref l_document) (deref l_node))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_document)

@@ -46,7 +46,7 @@ fn StoreFrontInventoryStatistics__init_1 (this p_storeFrontInterface)
     local l_inventoryEntityInterface : i64 = (jm_getInventoryEntityInstance_0 (InventoryEntityFactory__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_itemVector : i64 = (jm_getItems_1__hO (deref l_inventoryEntityInterface) (deref l_storeFrontInterface))
+    local l_itemVector : i64 = (jm_getItems_1__hO__xStoreFrontInterface (deref l_inventoryEntityInterface) (deref l_storeFrontInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_size : i64 = (jm_size_0 (deref l_itemVector))

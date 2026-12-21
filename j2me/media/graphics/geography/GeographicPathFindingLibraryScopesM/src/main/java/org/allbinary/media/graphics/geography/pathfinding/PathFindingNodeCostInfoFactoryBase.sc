@@ -60,8 +60,8 @@ fn PathFindingNodeCostInfoFactoryBase__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL i64 i64 i64 i64 i64 i64 -> i64
-fn PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL (this p_geographicMapInterface p_comingFromGeographicMapCellPosition p_geographicMapCellPosition p_costFromStart p_costToEnd)
+# jsig PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long i64 i64 i64 i64 i64 i64 -> i64
+fn PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long (this p_geographicMapInterface p_comingFromGeographicMapCellPosition p_geographicMapCellPosition p_costFromStart p_costToEnd)
     returning i64
     let this = (jI this)
     let p_geographicMapInterface = (jI p_geographicMapInterface)
@@ -78,8 +78,8 @@ fn PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL (this p_geographicMapI
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PathFindingNodeCostInfoFactoryBase__m_getTotalCost_3__pOOO i64 i64 i64 i64 -> i64
-fn PathFindingNodeCostInfoFactoryBase__m_getTotalCost_3__pOOO (this p_geographicMapInterface p_comingFromGeographicMapCellPosition p_geographicMapCellPosition)
+# jsig PathFindingNodeCostInfoFactoryBase__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition i64 i64 i64 i64 -> i64
+fn PathFindingNodeCostInfoFactoryBase__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition (this p_geographicMapInterface p_comingFromGeographicMapCellPosition p_geographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_geographicMapInterface = (jI p_geographicMapInterface)

@@ -79,8 +79,8 @@ fn DisplayPointScalar__m_processY_1__pI (this p_value)
     let p_value = (jI p_value)
     local l_value : i64 = p_value
     return (deref l_value)
-# jsig DisplayPointScalar__m_process_1__pO i64 i64 -> i64
-fn DisplayPointScalar__m_process_1__pO (this p_point)
+# jsig DisplayPointScalar__m_process_1__pO__xGPoint i64 i64 -> i64
+fn DisplayPointScalar__m_process_1__pO__xGPoint (this p_point)
     returning i64
     let this = (jI this)
     let p_point = (jI p_point)

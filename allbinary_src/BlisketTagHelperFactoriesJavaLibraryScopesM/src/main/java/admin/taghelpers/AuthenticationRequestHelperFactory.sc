@@ -51,8 +51,8 @@ fn AuthenticationRequestHelperFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AuthenticationRequestHelperFactory__m_getInstance_2__pOO i64 i64 i64 -> i64
-fn AuthenticationRequestHelperFactory__m_getInstance_2__pOO (this p_hashMap p_pageContext)
+# jsig AuthenticationRequestHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext i64 i64 i64 -> i64
+fn AuthenticationRequestHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext (this p_hashMap p_pageContext)
     returning i64
     let this = (jI this)
     let p_hashMap = (jI p_hashMap)
@@ -61,8 +61,8 @@ fn AuthenticationRequestHelperFactory__m_getInstance_2__pOO (this p_hashMap p_pa
     local l_pageContext : i64 = p_pageContext
     loop ()
         return (AuthenticationRequestHelper__new_2 (deref l_hashMap) (deref l_pageContext))
-# jsig AuthenticationRequestHelperFactory__m_getInstance_2__pOO i64 i64 i64 -> i64
-fn AuthenticationRequestHelperFactory__m_getInstance_2__pOO (this p_hashMap p_httpServletRequest)
+# jsig AuthenticationRequestHelperFactory__m_getInstance_2__pOO__xHashMap_HttpServletRequest i64 i64 i64 -> i64
+fn AuthenticationRequestHelperFactory__m_getInstance_2__pOO__xHashMap_HttpServletRequest (this p_hashMap p_httpServletRequest)
     returning i64
     let this = (jI this)
     let p_hashMap = (jI p_hashMap)

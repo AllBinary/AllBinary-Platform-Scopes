@@ -76,17 +76,17 @@ fn ImageJ2SERotationUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageJ2SERotationUtil__m_getRotatedImage_2__pOI i64 i64 i64 -> i64
-fn ImageJ2SERotationUtil__m_getRotatedImage_2__pOI (this p_bufferedImage p_totalAngle)
+# jsig ImageJ2SERotationUtil__m_getRotatedImage_2__pOI__xImage_int i64 i64 i64 -> i64
+fn ImageJ2SERotationUtil__m_getRotatedImage_2__pOI__xImage_int (this p_bufferedImage p_totalAngle)
     returning i64
     let this = (jI this)
     let p_bufferedImage = (jI p_bufferedImage)
     let p_totalAngle = (jI p_totalAngle)
     local l_bufferedImage : i64 = p_bufferedImage
     local l_totalAngle : i64 = p_totalAngle
-    return (jm_getRotatedImageRadians_2__hOD this (deref l_bufferedImage) (jd ((jf (jd ((jf (ImageJ2SERotationUtil__uget_TWO_PIE this)) * (jf (jl2d (deref l_totalAngle)))))) / (jf (jd 360.0:f64)))))
-# jsig ImageJ2SERotationUtil__m_getRotatedImageRadians_2__pOD i64 i64 i64 -> i64
-fn ImageJ2SERotationUtil__m_getRotatedImageRadians_2__pOD (this p_bufferedImage p_radians)
+    return (jm_getRotatedImageRadians_2__hOD__xImage_double this (deref l_bufferedImage) (jd ((jf (jd ((jf (ImageJ2SERotationUtil__uget_TWO_PIE this)) * (jf (jl2d (deref l_totalAngle)))))) / (jf (jd 360.0:f64)))))
+# jsig ImageJ2SERotationUtil__m_getRotatedImageRadians_2__pOD__xImage_double i64 i64 i64 -> i64
+fn ImageJ2SERotationUtil__m_getRotatedImageRadians_2__pOD__xImage_double (this p_bufferedImage p_radians)
     returning i64
     let this = (jI this)
     let p_bufferedImage = (jI p_bufferedImage)
@@ -97,8 +97,8 @@ fn ImageJ2SERotationUtil__m_getRotatedImageRadians_2__pOD (this p_bufferedImage 
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jm_drawRotatedImageRadians_4__hOOUD this (deref l_bufferedImage) (deref l_newBufferedImage) (jm_createGraphics_0 (deref l_newBufferedImage)) (deref l_radians))
-# jsig ImageJ2SERotationUtil__m_drawRotatedImageRadians_4__pOOOD i64 i64 i64 i64 i64 -> i64
-fn ImageJ2SERotationUtil__m_drawRotatedImageRadians_4__pOOOD (this p_bufferedImage p_newBufferedImage p_g p_radians)
+# jsig ImageJ2SERotationUtil__m_drawRotatedImageRadians_4__pOOOD__xImage_BufferedImage_Graphics2D_double i64 i64 i64 i64 i64 -> i64
+fn ImageJ2SERotationUtil__m_drawRotatedImageRadians_4__pOOOD__xImage_BufferedImage_Graphics2D_double (this p_bufferedImage p_newBufferedImage p_g p_radians)
     returning i64
     let this = (jI this)
     let p_bufferedImage = (jI p_bufferedImage)
@@ -119,8 +119,8 @@ fn ImageJ2SERotationUtil__m_drawRotatedImageRadians_4__pOOOD (this p_bufferedIma
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_newBufferedImage)
-# jsig ImageJ2SERotationUtil__m_rotateImage_3__pOOI i64 i64 i64 i64 -> i64
-fn ImageJ2SERotationUtil__m_rotateImage_3__pOOI (this p_bufferedImage p_newBufferedImage p_totalAngle)
+# jsig ImageJ2SERotationUtil__m_rotateImage_3__pOOI__xImage_BufferedImage_int i64 i64 i64 i64 -> i64
+fn ImageJ2SERotationUtil__m_rotateImage_3__pOOI__xImage_BufferedImage_int (this p_bufferedImage p_newBufferedImage p_totalAngle)
     returning i64
     let this = (jI this)
     let p_bufferedImage = (jI p_bufferedImage)
@@ -138,9 +138,9 @@ fn ImageJ2SERotationUtil__m_rotateImage_3__pOOI (this p_bufferedImage p_newBuffe
     (jm_clearRect_4__hIIII (deref l_g) 0:i64 0:i64 (jm_getWidth_0 (deref l_newBufferedImage)) (jm_getHeight_0 (deref l_newBufferedImage)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (jm_drawRotatedImageRadians_4__hOOOD this (deref l_bufferedImage) (deref l_newBufferedImage) (deref l_g) (jd ((jf (jd ((jf (ImageJ2SERotationUtil__uget_TWO_PIE this)) * (jf (jl2d (deref l_totalAngle)))))) / (jf (jd 360.0:f64)))))
-# jsig ImageJ2SERotationUtil__m_createRotatedImage_3__pOOI i64 i64 i64 i64 -> i64
-fn ImageJ2SERotationUtil__m_createRotatedImage_3__pOOI (this p_bufferedImage p_newBufferedImage p_totalAngle)
+    return (jm_drawRotatedImageRadians_4__hOOOD__xImage_BufferedImage_Graphics2D_double this (deref l_bufferedImage) (deref l_newBufferedImage) (deref l_g) (jd ((jf (jd ((jf (ImageJ2SERotationUtil__uget_TWO_PIE this)) * (jf (jl2d (deref l_totalAngle)))))) / (jf (jd 360.0:f64)))))
+# jsig ImageJ2SERotationUtil__m_createRotatedImage_3__pOOI__xImage_BufferedImage_int i64 i64 i64 i64 -> i64
+fn ImageJ2SERotationUtil__m_createRotatedImage_3__pOOI__xImage_BufferedImage_int (this p_bufferedImage p_newBufferedImage p_totalAngle)
     returning i64
     let this = (jI this)
     let p_bufferedImage = (jI p_bufferedImage)
@@ -152,9 +152,9 @@ fn ImageJ2SERotationUtil__m_createRotatedImage_3__pOOI (this p_bufferedImage p_n
     local l_g : i64 = (jm_createGraphics_0 (deref l_newBufferedImage))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (jm_drawRotatedImageRadians_4__hOOOD this (deref l_bufferedImage) (deref l_newBufferedImage) (deref l_g) (jd ((jf (jd ((jf (ImageJ2SERotationUtil__uget_TWO_PIE this)) * (jf (jl2d (deref l_totalAngle)))))) / (jf (jd 360.0:f64)))))
-# jsig ImageJ2SERotationUtil__m_getRotatedImages_3__pOII i64 i64 i64 i64 -> i64
-fn ImageJ2SERotationUtil__m_getRotatedImages_3__pOII (this p_bufferedImage p_numberOfFrames p_totalAngle)
+    return (jm_drawRotatedImageRadians_4__hOOOD__xImage_BufferedImage_Graphics2D_double this (deref l_bufferedImage) (deref l_newBufferedImage) (deref l_g) (jd ((jf (jd ((jf (ImageJ2SERotationUtil__uget_TWO_PIE this)) * (jf (jl2d (deref l_totalAngle)))))) / (jf (jd 360.0:f64)))))
+# jsig ImageJ2SERotationUtil__m_getRotatedImages_3__pOII__xImage_int_int i64 i64 i64 i64 -> i64
+fn ImageJ2SERotationUtil__m_getRotatedImages_3__pOII__xImage_int_int (this p_bufferedImage p_numberOfFrames p_totalAngle)
     returning i64
     let this = (jI this)
     let p_bufferedImage = (jI p_bufferedImage)
@@ -169,24 +169,24 @@ fn ImageJ2SERotationUtil__m_getRotatedImages_3__pOII (this p_bufferedImage p_num
     local l_arc : i64 = (jd ((jf (jd ((jf (ImageJ2SERotationUtil__uget_TWO_PIE this)) * (jf (jl2d (deref l_totalAngle)))))) / (jf (jd 360.0:f64))))
     local l_size : i64 = (jr_alen (deref l_bufferedImageArray))
     local l_index : i64 = 0:i64
-    local jfirst_N72905 : bool = true
+    local jfirst_N72932 : bool = true
     loop ()
-        if (not (deref jfirst_N72905))
+        if (not (deref jfirst_N72932))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N72905 = false
+        jfirst_N72932 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_radians : i64 = (jd ((jf (jd ((jf (deref l_arc)) / (jf (jl2d (deref l_size)))))) * (jf (jl2d (deref l_index)))))
-        (jr_aset (deref l_bufferedImageArray) (deref l_index) (jm_getRotatedImageRadians_2__hOD this (deref l_bufferedImage) (deref l_radians)))
+        (jr_aset (deref l_bufferedImageArray) (deref l_index) (jm_getRotatedImageRadians_2__hOD__xImage_double this (deref l_bufferedImage) (deref l_radians)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_bufferedImageArray)
-# jsig ImageJ2SERotationUtil__m_createSpriteImage_1__pA i64 i64 -> i64
-fn ImageJ2SERotationUtil__m_createSpriteImage_1__pA (this p_bufferedImageArray)
+# jsig ImageJ2SERotationUtil__m_createSpriteImage_1__pA__xBufferedImageA i64 i64 -> i64
+fn ImageJ2SERotationUtil__m_createSpriteImage_1__pA__xBufferedImageA (this p_bufferedImageArray)
     returning i64
     let this = (jI this)
     let p_bufferedImageArray = (jI p_bufferedImageArray)
@@ -214,12 +214,12 @@ fn ImageJ2SERotationUtil__m_createSpriteImage_1__pA (this p_bufferedImageArray)
     local l_rowIndex : i64 = 0:i64
     local l_nextBufferedImage : i64 = 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N73792 : bool = true
+    local jfirst_N73819 : bool = true
     loop ()
-        if (not (deref jfirst_N73792))
+        if (not (deref jfirst_N73819))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N73792 = false
+        jfirst_N73819 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         if (jt (jb ((jt (jb ((jidiv (deref l_index) 9:i64) != 0:i64))) and (jt (jb ((jirem (deref l_index) 9:i64) == 0:i64))))))

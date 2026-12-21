@@ -100,7 +100,7 @@ fn AdvertisementsEntity__m_get_1__pS (this p_storeName)
     (jm_put_2__hSS (deref l_keysAndValues) (jgetf_NAME (StoreFrontData__s_getInstance_0)) (deref l_storeName))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_hashMapVector : i64 = (AbSqlBean__m_getRows_1__hO this (deref l_keysAndValues))
+    local l_hashMapVector : i64 = (AbSqlBean__m_getRows_1__hO__xHashMap this (deref l_keysAndValues))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_vector : i64 = (BasicArrayListD__new_0)
@@ -142,7 +142,7 @@ fn AdvertisementsEntity__m_get_2__pSS (this p_storeName p_advertismentName)
     (jm_put_2__hSS (deref l_keysAndValues) (jgetf_NAME (AdvertisementData__s_getInstance_0)) (deref l_advertismentName))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_hashMap : i64 = (AbSqlBean__m_getRow_1__hO this (deref l_keysAndValues))
+    local l_hashMap : i64 = (AbSqlBean__m_getRow_1__hO__xHashMap this (deref l_keysAndValues))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -174,13 +174,13 @@ fn AdvertisementsEntity__m_createTable_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_returnStr)
-# jsig AdvertisementsEntity__m_update_1__pO i64 i64 -> i64
-fn AdvertisementsEntity__m_update_1__pO (this p_updatedValues)
+# jsig AdvertisementsEntity__m_update_1__pO__xHashMap i64 i64 -> i64
+fn AdvertisementsEntity__m_update_1__pO__xHashMap (this p_updatedValues)
     returning i64
     let this = (jI this)
     let p_updatedValues = (jI p_updatedValues)
     local l_updatedValues : i64 = p_updatedValues
-    (AbSqlBean__m_updateWhere_3__hSOO this (jgetf_ID (EntryData__s_getInstance_0)) (jm_get_1__hS (deref l_updatedValues) (jgetf_ID (EntryData__s_getInstance_0))) (deref l_updatedValues))
+    (AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap this (jgetf_ID (EntryData__s_getInstance_0)) (jm_get_1__hS (deref l_updatedValues) (jgetf_ID (EntryData__s_getInstance_0))) (deref l_updatedValues))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -189,13 +189,13 @@ fn AdvertisementsEntity__m_dropTable_0 (this)
     returning i64
     let this = (jI this)
     return (AbSqlBean__m_dropTable_0 this)
-# jsig AdvertisementsEntity__m_insert_1__pO i64 i64 -> i64
-fn AdvertisementsEntity__m_insert_1__pO (this p_values)
+# jsig AdvertisementsEntity__m_insert_1__pO__xBasicArrayList i64 i64 -> i64
+fn AdvertisementsEntity__m_insert_1__pO__xBasicArrayList (this p_values)
     returning i64
     let this = (jI this)
     let p_values = (jI p_values)
     local l_values : i64 = p_values
-    (AbSqlBean__m_insert_1__hO this (deref l_values))
+    (AbSqlBean__m_insert_1__hO__xBasicArrayList this (deref l_values))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

@@ -66,8 +66,8 @@ fn SelectRTSLayerVisitorFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig SelectRTSLayerVisitorFactory__m_create_1__pO i64 i64 -> i64
-fn SelectRTSLayerVisitorFactory__m_create_1__pO (this p_selectedRTSLayersPlayerGameInput)
+# jsig SelectRTSLayerVisitorFactory__m_create_1__pO__xSelectedRTSLayersPlayerGameInput i64 i64 -> i64
+fn SelectRTSLayerVisitorFactory__m_create_1__pO__xSelectedRTSLayersPlayerGameInput (this p_selectedRTSLayersPlayerGameInput)
     returning i64
     let this = (jI this)
     let p_selectedRTSLayersPlayerGameInput = (jI p_selectedRTSLayersPlayerGameInput)

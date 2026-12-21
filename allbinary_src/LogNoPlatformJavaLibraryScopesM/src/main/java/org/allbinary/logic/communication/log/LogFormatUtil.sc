@@ -66,8 +66,8 @@ fn LogFormatUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig LogFormatUtil__m_get_4__pSSSO i64 i64 i64 i64 i64 -> i64
-fn LogFormatUtil__m_get_4__pSSSO (this p_className p_functionName p_specialMessage p_exception)
+# jsig LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any i64 i64 i64 i64 i64 -> i64
+fn LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any (this p_className p_functionName p_specialMessage p_exception)
     returning i64
     let this = (jI this)
     let p_className = (jI p_className)
@@ -96,8 +96,8 @@ fn LogFormatUtil__m_getS_3__pSSS (this p_className p_functionName p_specialMessa
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig LogFormatUtil__m_getO_1__pO i64 i64 -> i64
-fn LogFormatUtil__m_getO_1__pO (this p_exception)
+# jsig LogFormatUtil__m_getO_1__pO__xAny i64 i64 -> i64
+fn LogFormatUtil__m_getO_1__pO__xAny (this p_exception)
     returning i64
     let this = (jI this)
     let p_exception = (jI p_exception)

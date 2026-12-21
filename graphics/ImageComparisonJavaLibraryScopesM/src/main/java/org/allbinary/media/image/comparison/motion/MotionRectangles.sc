@@ -46,10 +46,10 @@ fn MotionRectangles__init_2 (this p_name p_imageComparisonResult)
         return 0:i64
     (MotionRectangles__initFields this)
     (MotionRectangles__uset_name this (deref l_name))
-    (jm_setImageComparisonResult_1__hO this (deref l_imageComparisonResult))
+    (jm_setImageComparisonResult_1__hO__xImageComparisonResult this (deref l_imageComparisonResult))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setVector_1__hO this (BasicArrayListD__new_0))
+    (jm_setVector_1__hO__xBasicArrayListD this (BasicArrayListD__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -69,8 +69,8 @@ fn MotionRectangles__m_getVector_0 (this)
     returning i64
     let this = (jI this)
     return (MotionRectangles__uget_rectangleVector this)
-# jsig MotionRectangles__m_setVector_1__pO i64 i64 -> i64
-fn MotionRectangles__m_setVector_1__pO (this p_rectangleVector)
+# jsig MotionRectangles__m_setVector_1__pO__xBasicArrayList i64 i64 -> i64
+fn MotionRectangles__m_setVector_1__pO__xBasicArrayList (this p_rectangleVector)
     returning i64
     let this = (jI this)
     let p_rectangleVector = (jI p_rectangleVector)
@@ -87,8 +87,8 @@ fn MotionRectangles__m_getImageComparisonResult_0 (this)
     returning i64
     let this = (jI this)
     return (MotionRectangles__uget_imageComparisonResult this)
-# jsig MotionRectangles__m_setImageComparisonResult_1__pO i64 i64 -> i64
-fn MotionRectangles__m_setImageComparisonResult_1__pO (this p_imageComparisonResult)
+# jsig MotionRectangles__m_setImageComparisonResult_1__pO__xImageComparisonResult i64 i64 -> i64
+fn MotionRectangles__m_setImageComparisonResult_1__pO__xImageComparisonResult (this p_imageComparisonResult)
     returning i64
     let this = (jI this)
     let p_imageComparisonResult = (jI p_imageComparisonResult)

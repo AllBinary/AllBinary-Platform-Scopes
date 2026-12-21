@@ -74,13 +74,13 @@ fn BasicProfileActionScriptProcessor__new_1 (p_label)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BasicProfileActionScriptProcessor__m_actionPerformed_1__pO i64 i64 -> i64
-fn BasicProfileActionScriptProcessor__m_actionPerformed_1__pO (this p_actionEvent)
+# jsig BasicProfileActionScriptProcessor__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn BasicProfileActionScriptProcessor__m_actionPerformed_1__pO__xActionEvent (this p_actionEvent)
     returning i64
     let this = (jI this)
     let p_actionEvent = (jI p_actionEvent)
     local l_actionEvent : i64 = p_actionEvent
-    (ProfileActionScriptItem__m_actionPerformed_1__hO this (deref l_actionEvent))
+    (ProfileActionScriptItem__m_actionPerformed_1__hO__xActionEvent this (deref l_actionEvent))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((jm_compareTo_1__hU (jm_getActionCommand_0 (deref l_actionEvent)) (BasicProfileActionScriptProcessor__uget_DELETE this)) == 0:i64)))
@@ -88,7 +88,7 @@ fn BasicProfileActionScriptProcessor__m_actionPerformed_1__pO (this p_actionEven
             local l_profileActionScriptConditionInterface : i64 = (jm_getParent_0 this)
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            (jm_removeProcessor_1__hO (deref l_profileActionScriptConditionInterface) this)
+            (jm_removeProcessor_1__hO__xProfileActionScriptProcessorInterface (deref l_profileActionScriptConditionInterface) this)
             if ((deref jexc) != 0:i64)
                 return 0:i64
             (jm_updateJTree_0 (jm_getJTreeInterface_0 (JTreeInterfaceFactory__s_getInstance_0)))
@@ -97,8 +97,8 @@ fn BasicProfileActionScriptProcessor__m_actionPerformed_1__pO (this p_actionEven
             _;
         _;
     return 0:i64
-# jsig BasicProfileActionScriptProcessor__m_toXmlNode_1__pO i64 i64 -> i64
-fn BasicProfileActionScriptProcessor__m_toXmlNode_1__pO (this p_document)
+# jsig BasicProfileActionScriptProcessor__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn BasicProfileActionScriptProcessor__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)

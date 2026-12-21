@@ -82,12 +82,12 @@ fn TitleBodyValidation__init_1 (this p_document)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N70790 : bool = true
+    local jfirst_N71918 : bool = true
     loop ()
-        if (not (deref jfirst_N70790))
+        if (not (deref jfirst_N71918))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N70790 = false
+        jfirst_N71918 = false
         if (not (jt (jb ((deref l_index) < (jm_getLength_0 (deref l_nodeList))))))
             break;
         local l_aBodyNode : i64 = (jm_item_1__hI (deref l_nodeList) (deref l_index))
@@ -96,7 +96,7 @@ fn TitleBodyValidation__init_1 (this p_document)
         local l_aBodyValueNode : i64 = (DomSearchHelper__s_getNode_2__hSU (DomData__sget_VALUE) (jm_getChildNodes_0 (deref l_aBodyNode)))
         if ((deref jexc) != 0:i64)
             break;
-        (TitleBodyValidation__uset_body this (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_aBodyValueNode)))
+        (TitleBodyValidation__uset_body this (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_aBodyValueNode)))
         if ((deref jexc) != 0:i64)
             break;
         local l_titleNode : i64 = (DomSearchHelper__s_getNode_2__hSU (jgetf_NAME (TitleData__s_getInstance_0)) (jm_getChildNodes_0 (deref l_aBodyNode)))
@@ -141,7 +141,7 @@ fn TitleBodyValidation__init_b_1 (this p_hashMap)
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    (jm_getFormData_1__hO this (deref l_hashMap))
+    (jm_getFormData_1__hO__xHashMap this (deref l_hashMap))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -155,8 +155,8 @@ fn TitleBodyValidation__new_b_1 (p_hashMap)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TitleBodyValidation__m_getFormData_1__pO i64 i64 -> i64
-fn TitleBodyValidation__m_getFormData_1__pO (this p_hashMap)
+# jsig TitleBodyValidation__m_getFormData_1__pO__xHashMap i64 i64 -> i64
+fn TitleBodyValidation__m_getFormData_1__pO__xHashMap (this p_hashMap)
     returning i64
     let this = (jI this)
     let p_hashMap = (jI p_hashMap)
@@ -241,15 +241,15 @@ fn TitleBodyValidation__m_toValidationInfoDoc_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig TitleBodyValidation__m_toValidationInfoNode_1__pO i64 i64 -> i64
-fn TitleBodyValidation__m_toValidationInfoNode_1__pO (this p_document)
+# jsig TitleBodyValidation__m_toValidationInfoNode_1__pO__xDocument i64 i64 -> i64
+fn TitleBodyValidation__m_toValidationInfoNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
     local l_document : i64 = p_document
     return 0:i64
-# jsig TitleBodyValidation__m_toXmlNode_1__pO i64 i64 -> i64
-fn TitleBodyValidation__m_toXmlNode_1__pO (this p_document)
+# jsig TitleBodyValidation__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn TitleBodyValidation__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -259,10 +259,10 @@ fn TitleBodyValidation__m_toXmlNode_1__pO (this p_document)
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    local l_node : i64 = (ModDomHelper__s_createNameValueNodes_3__hOSS (deref l_document) (jgetf_NAME (BodyData__s_getInstance_0)) (TitleBodyValidation__uget_body this))
+    local l_node : i64 = (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String (deref l_document) (jgetf_NAME (BodyData__s_getInstance_0)) (TitleBodyValidation__uget_body this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO (TitleBodyValidation__uget_titleValidation this) (deref l_document)))
+    (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO__xDocument (TitleBodyValidation__uget_titleValidation this) (deref l_document)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_node)

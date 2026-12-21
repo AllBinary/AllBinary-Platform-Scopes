@@ -56,14 +56,14 @@ fn Advertisements__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig Advertisements__m_addPage_1__pO i64 i64 -> i64
-fn Advertisements__m_addPage_1__pO (this p_advertisementProcessorInterface)
+# jsig Advertisements__m_addPage_1__pO__xAdvertisementProcessorInterface i64 i64 -> i64
+fn Advertisements__m_addPage_1__pO__xAdvertisementProcessorInterface (this p_advertisementProcessorInterface)
     returning i64
     let this = (jI this)
     let p_advertisementProcessorInterface = (jI p_advertisementProcessorInterface)
     local l_advertisementProcessorInterface : i64 = p_advertisementProcessorInterface
-    if (jt (jnot (jm_contains_1__hO (Advertisements__uget_pageList this) (deref l_advertisementProcessorInterface))))
-        (jm_add_1__hO (Advertisements__uget_pageList this) (deref l_advertisementProcessorInterface))
+    if (jt (jnot (jm_contains_1__hO__xAdvertisementProcessorInterface (Advertisements__uget_pageList this) (deref l_advertisementProcessorInterface))))
+        (jm_add_1__hO__xAdvertisementProcessorInterface (Advertisements__uget_pageList this) (deref l_advertisementProcessorInterface))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -128,14 +128,14 @@ fn Advertisements__m_stopAllPage_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig Advertisements__m_addBanner_1__pO i64 i64 -> i64
-fn Advertisements__m_addBanner_1__pO (this p_advertisementProcessorInterface)
+# jsig Advertisements__m_addBanner_1__pO__xAdvertisementProcessorInterface i64 i64 -> i64
+fn Advertisements__m_addBanner_1__pO__xAdvertisementProcessorInterface (this p_advertisementProcessorInterface)
     returning i64
     let this = (jI this)
     let p_advertisementProcessorInterface = (jI p_advertisementProcessorInterface)
     local l_advertisementProcessorInterface : i64 = p_advertisementProcessorInterface
-    if (jt (jnot (jm_contains_1__hO (Advertisements__uget_bannerList this) (deref l_advertisementProcessorInterface))))
-        (jm_add_1__hO (Advertisements__uget_bannerList this) (deref l_advertisementProcessorInterface))
+    if (jt (jnot (jm_contains_1__hO__xAdvertisementProcessorInterface (Advertisements__uget_bannerList this) (deref l_advertisementProcessorInterface))))
+        (jm_add_1__hO__xAdvertisementProcessorInterface (Advertisements__uget_bannerList this) (deref l_advertisementProcessorInterface))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;

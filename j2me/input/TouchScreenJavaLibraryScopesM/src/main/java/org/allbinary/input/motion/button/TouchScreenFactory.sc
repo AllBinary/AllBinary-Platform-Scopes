@@ -132,8 +132,8 @@ fn TouchScreenFactory__m_isMultiTouchDistinct_0 (this)
     returning i64
     let this = (jI this)
     return (TouchScreenFactory__uget_multiTouchDistinct this)
-# jsig TouchScreenFactory__m_setTouchScreenType_1__pO i64 i64 -> i64
-fn TouchScreenFactory__m_setTouchScreenType_1__pO (this p_touchScreenType)
+# jsig TouchScreenFactory__m_setTouchScreenType_1__pO__xTouchScreenType i64 i64 -> i64
+fn TouchScreenFactory__m_setTouchScreenType_1__pO__xTouchScreenType (this p_touchScreenType)
     returning i64
     let this = (jI this)
     let p_touchScreenType = (jI p_touchScreenType)

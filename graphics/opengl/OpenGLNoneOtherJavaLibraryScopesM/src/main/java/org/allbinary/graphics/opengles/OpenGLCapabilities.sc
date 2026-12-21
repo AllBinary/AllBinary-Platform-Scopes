@@ -108,8 +108,8 @@ fn OpenGLCapabilities__m_isInitialized_0 (this)
     returning i64
     let this = (jI this)
     return 1:i64
-# jsig OpenGLCapabilities__m_initCapabilities_1__pO i64 i64 -> i64
-fn OpenGLCapabilities__m_initCapabilities_1__pO (this p_gl)
+# jsig OpenGLCapabilities__m_initCapabilities_1__pO__xAny i64 i64 -> i64
+fn OpenGLCapabilities__m_initCapabilities_1__pO__xAny (this p_gl)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)

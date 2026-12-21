@@ -48,7 +48,7 @@ fn NoZBasicConstantVelocityMovement__init_2 (this p_basicDecimal p_velocityPrope
     if ((deref jexc) != 0:i64)
         return 0:i64
     (NoZBasicConstantVelocityMovement__initFields this)
-    (jm_setSpeedBasicDecimal_1__hO this (deref l_basicDecimal))
+    (jm_setSpeedBasicDecimal_1__hO__xBasicDecimal this (deref l_basicDecimal))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (NoZBasicConstantVelocityMovement__uset_velocityProperties this (deref l_velocityProperties))
@@ -64,8 +64,8 @@ fn NoZBasicConstantVelocityMovement__new_2 (p_basicDecimal p_velocityProperties)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig NoZBasicConstantVelocityMovement__m_init_3__pOII i64 i64 i64 i64 -> i64
-fn NoZBasicConstantVelocityMovement__m_init_3__pOII (this p_speedBasicDecimal p_angle p_otherAngle)
+# jsig NoZBasicConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int i64 i64 i64 i64 -> i64
+fn NoZBasicConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int (this p_speedBasicDecimal p_angle p_otherAngle)
     returning i64
     let this = (jI this)
     let p_speedBasicDecimal = (jI p_speedBasicDecimal)
@@ -82,8 +82,8 @@ fn NoZBasicConstantVelocityMovement__m_init_3__pOII (this p_speedBasicDecimal p_
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII i64 i64 i64 i64 i64 -> i64
-fn NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII (this p_layer p_radius p_angle p_otherAngle)
+# jsig NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int i64 i64 i64 i64 i64 -> i64
+fn NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int (this p_layer p_radius p_angle p_otherAngle)
     returning i64
     let this = (jI this)
     let p_layer = (jI p_layer)
@@ -107,8 +107,8 @@ fn NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII (this p_layer 
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NoZBasicConstantVelocityMovement__m_process_1__pO i64 i64 -> i64
-fn NoZBasicConstantVelocityMovement__m_process_1__pO (this p_layer)
+# jsig NoZBasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer i64 i64 -> i64
+fn NoZBasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer (this p_layer)
     returning i64
     let this = (jI this)
     let p_layer = (jI p_layer)
@@ -135,16 +135,16 @@ fn NoZBasicConstantVelocityMovement__m_getVelocityProperties_0 (this)
     returning i64
     let this = (jI this)
     return (NoZBasicConstantVelocityMovement__uget_velocityProperties this)
-# jsig NoZBasicConstantVelocityMovement__m_setVelocityProperties_1__pO i64 i64 -> i64
-fn NoZBasicConstantVelocityMovement__m_setVelocityProperties_1__pO (this p_velocityProperties)
+# jsig NoZBasicConstantVelocityMovement__m_setVelocityProperties_1__pO__xBasicVelocityProperties i64 i64 -> i64
+fn NoZBasicConstantVelocityMovement__m_setVelocityProperties_1__pO__xBasicVelocityProperties (this p_velocityProperties)
     returning i64
     let this = (jI this)
     let p_velocityProperties = (jI p_velocityProperties)
     local l_velocityProperties : i64 = p_velocityProperties
     (NoZBasicConstantVelocityMovement__uset_velocityProperties this (deref l_velocityProperties))
     return 0:i64
-# jsig NoZBasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO i64 i64 -> i64
-fn NoZBasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO (this p_speedBasicDecimal)
+# jsig NoZBasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO__xBasicDecimal i64 i64 -> i64
+fn NoZBasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO__xBasicDecimal (this p_speedBasicDecimal)
     returning i64
     let this = (jI this)
     let p_speedBasicDecimal = (jI p_speedBasicDecimal)

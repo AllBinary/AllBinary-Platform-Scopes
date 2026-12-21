@@ -79,15 +79,15 @@ fn ImageCopyUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageCopyUtil__m_createImageForRotation_1__pO i64 i64 -> i64
-fn ImageCopyUtil__m_createImageForRotation_1__pO (this p_originalImage)
+# jsig ImageCopyUtil__m_createImageForRotation_1__pO__xImage i64 i64 -> i64
+fn ImageCopyUtil__m_createImageForRotation_1__pO__xImage (this p_originalImage)
     returning i64
     let this = (jI this)
     let p_originalImage = (jI p_originalImage)
     local l_originalImage : i64 = p_originalImage
-    return (jm_createImage_1__hO this (deref l_originalImage))
-# jsig ImageCopyUtil__m_createImage_1__pO i64 i64 -> i64
-fn ImageCopyUtil__m_createImage_1__pO (this p_originalImage)
+    return (jm_createImage_1__hO__xImage this (deref l_originalImage))
+# jsig ImageCopyUtil__m_createImage_1__pO__xImage i64 i64 -> i64
+fn ImageCopyUtil__m_createImage_1__pO__xImage (this p_originalImage)
     returning i64
     let this = (jI this)
     let p_originalImage = (jI p_originalImage)
@@ -96,7 +96,7 @@ fn ImageCopyUtil__m_createImage_1__pO (this p_originalImage)
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jm_isMutable_0 (deref l_image)))
-        (jm_drawImage_4__hOIII (jm_getGraphics_0 (deref l_image)) (deref l_originalImage) 0:i64 0:i64 (ImageCopyUtil__uget_anchor this))
+        (jm_drawImage_4__hOIII__xImage_int_int_int (jm_getGraphics_0 (deref l_image)) (deref l_originalImage) 0:i64 0:i64 (ImageCopyUtil__uget_anchor this))
         if ((deref jexc) != 0:i64)
             return 0:i64
         return (deref l_image)
@@ -106,8 +106,8 @@ fn ImageCopyUtil__m_createImage_1__pO (this p_originalImage)
             return 0:i64
         _;
     return 0:i64
-# jsig ImageCopyUtil__m_createImageScale_3__pODZ i64 i64 i64 i64 -> i64
-fn ImageCopyUtil__m_createImageScale_3__pODZ (this p_originalImage p_canvasScale p_resize)
+# jsig ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean i64 i64 i64 i64 -> i64
+fn ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean (this p_originalImage p_canvasScale p_resize)
     returning i64
     let this = (jI this)
     let p_originalImage = (jI p_originalImage)
@@ -130,10 +130,10 @@ fn ImageCopyUtil__m_createImageScale_3__pODZ (this p_originalImage p_canvasScale
             l_newHeight = (deref l_newWidth)
             _;
         _;
-    local l_originalBufferedImage : i64 = (jm_getBufferedImage_1__hO (ImageCopyUtil__uget_imageUtil this) (deref l_originalImage))
+    local l_originalBufferedImage : i64 = (jm_getBufferedImage_1__hO__xImage (ImageCopyUtil__uget_imageUtil this) (deref l_originalImage))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_bufferedImage : i64 = (jm_createBufferedImageWithLargerCanvas_3__hOII (ImageCopyUtil__uget_imageUtil this) (deref l_originalBufferedImage) (deref l_newWidth) (deref l_newHeight))
+    local l_bufferedImage : i64 = (jm_createBufferedImageWithLargerCanvas_3__hOII__xBufferedImage_int_int (ImageCopyUtil__uget_imageUtil this) (deref l_originalBufferedImage) (deref l_newWidth) (deref l_newHeight))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_image : i64 = (J2SEImmutableImage__new_1 (deref l_bufferedImage))

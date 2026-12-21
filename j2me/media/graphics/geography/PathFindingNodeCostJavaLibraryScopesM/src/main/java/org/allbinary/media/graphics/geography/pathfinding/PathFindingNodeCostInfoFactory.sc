@@ -54,8 +54,8 @@ fn PathFindingNodeCostInfoFactory__new_1 (p_max)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PathFindingNodeCostInfoFactory__m_create_5__pOOOLL i64 i64 i64 i64 i64 i64 -> i64
-fn PathFindingNodeCostInfoFactory__m_create_5__pOOOLL (this p_geographicMapInterface p_goingToGeographicMapCellPosition p_geographicMapCellPosition p_costFromStart p_costToEnd)
+# jsig PathFindingNodeCostInfoFactory__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long i64 i64 i64 i64 i64 i64 -> i64
+fn PathFindingNodeCostInfoFactory__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long (this p_geographicMapInterface p_goingToGeographicMapCellPosition p_geographicMapCellPosition p_costFromStart p_costToEnd)
     returning i64
     let this = (jI this)
     let p_geographicMapInterface = (jI p_geographicMapInterface)
@@ -68,12 +68,12 @@ fn PathFindingNodeCostInfoFactory__m_create_5__pOOOLL (this p_geographicMapInter
     local l_geographicMapCellPosition : i64 = p_geographicMapCellPosition
     local l_costFromStart : i64 = p_costFromStart
     local l_costToEnd : i64 = p_costToEnd
-    (jm_getInstance_4__hOOLL this (deref l_goingToGeographicMapCellPosition) (deref l_geographicMapCellPosition) (deref l_costFromStart) (deref l_costToEnd))
+    (jm_getInstance_4__hOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long this (deref l_goingToGeographicMapCellPosition) (deref l_geographicMapCellPosition) (deref l_costFromStart) (deref l_costToEnd))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL i64 i64 i64 i64 i64 -> i64
-fn PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL (this p_goingToGeographicMapCellPosition p_geographicMapCellPosition p_costFromStart p_costToEnd)
+# jsig PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long i64 i64 i64 i64 i64 -> i64
+fn PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long (this p_goingToGeographicMapCellPosition p_geographicMapCellPosition p_costFromStart p_costToEnd)
     returning i64
     let this = (jI this)
     let p_goingToGeographicMapCellPosition = (jI p_goingToGeographicMapCellPosition)
@@ -84,7 +84,7 @@ fn PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL (this p_goingToGeograp
     local l_geographicMapCellPosition : i64 = p_geographicMapCellPosition
     local l_costFromStart : i64 = p_costFromStart
     local l_costToEnd : i64 = p_costToEnd
-    local l_pathFindingNodeCostInfo : i64 = (jm_getInstance_2__hOO this (deref l_goingToGeographicMapCellPosition) (deref l_geographicMapCellPosition))
+    local l_pathFindingNodeCostInfo : i64 = (jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition this (deref l_goingToGeographicMapCellPosition) (deref l_geographicMapCellPosition))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_pathFindingNodeCostInfo) == 0:i64)))
@@ -110,8 +110,8 @@ fn PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL (this p_goingToGeograp
             return 0:i64
         _;
     return (deref l_pathFindingNodeCostInfo)
-# jsig PathFindingNodeCostInfoFactory__m_getInstance_2__pOO i64 i64 i64 -> i64
-fn PathFindingNodeCostInfoFactory__m_getInstance_2__pOO (this p_goingToFromGeographicMapCellPosition p_geographicMapCellPosition)
+# jsig PathFindingNodeCostInfoFactory__m_getInstance_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition i64 i64 i64 -> i64
+fn PathFindingNodeCostInfoFactory__m_getInstance_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition (this p_goingToFromGeographicMapCellPosition p_geographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_goingToFromGeographicMapCellPosition = (jI p_goingToFromGeographicMapCellPosition)
@@ -119,8 +119,8 @@ fn PathFindingNodeCostInfoFactory__m_getInstance_2__pOO (this p_goingToFromGeogr
     local l_goingToFromGeographicMapCellPosition : i64 = p_goingToFromGeographicMapCellPosition
     local l_geographicMapCellPosition : i64 = p_geographicMapCellPosition
     return (jr_aget (jr_aget (PathFindingNodeCostInfoFactory__uget_pathFindingNodeCostInfoAdjacencyList this) (jm_getId_0 (deref l_geographicMapCellPosition))) (jm_getId_0 (deref l_goingToFromGeographicMapCellPosition)))
-# jsig PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO i64 i64 i64 i64 -> i64
-fn PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO (this p_geographicMapInterface p_comingFromGeographicMapCellPosition p_geographicMapCellPosition)
+# jsig PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition i64 i64 i64 i64 -> i64
+fn PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition (this p_geographicMapInterface p_comingFromGeographicMapCellPosition p_geographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_geographicMapInterface = (jI p_geographicMapInterface)
@@ -129,5 +129,5 @@ fn PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO (this p_geographicMapI
     local l_geographicMapInterface : i64 = p_geographicMapInterface
     local l_comingFromGeographicMapCellPosition : i64 = p_comingFromGeographicMapCellPosition
     local l_geographicMapCellPosition : i64 = p_geographicMapCellPosition
-    return (jgetf_totalCostP (jm_getInstance_2__hOO this (deref l_comingFromGeographicMapCellPosition) (deref l_geographicMapCellPosition)))
+    return (jgetf_totalCostP (jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition this (deref l_comingFromGeographicMapCellPosition) (deref l_geographicMapCellPosition)))
 

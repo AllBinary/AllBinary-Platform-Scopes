@@ -80,15 +80,15 @@ fn NullRotationAnimationFactory__m_getInstance_1__pI (this p_instanceId)
     let p_instanceId = (jI p_instanceId)
     local l_instanceId : i64 = p_instanceId
     return (NullRotationAnimationFactory__uget_NULL_ANIMATION this)
-# jsig NullRotationAnimationFactory__m_getInstanceAnimation_1__pO i64 i64 -> i64
-fn NullRotationAnimationFactory__m_getInstanceAnimation_1__pO (this p_animationInterface)
+# jsig NullRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation i64 i64 -> i64
+fn NullRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation (this p_animationInterface)
     returning i64
     let this = (jI this)
     let p_animationInterface = (jI p_animationInterface)
     local l_animationInterface : i64 = p_animationInterface
     return (NullRotationAnimationFactory__uget_NULL_ANIMATION this)
-# jsig NullRotationAnimationFactory__m_setInitialScale_1__pO i64 i64 -> i64
-fn NullRotationAnimationFactory__m_setInitialScale_1__pO (this p_scaleProperties)
+# jsig NullRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties i64 i64 -> i64
+fn NullRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties (this p_scaleProperties)
     returning i64
     let this = (jI this)
     let p_scaleProperties = (jI p_scaleProperties)

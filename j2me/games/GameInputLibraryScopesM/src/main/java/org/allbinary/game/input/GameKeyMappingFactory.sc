@@ -157,8 +157,8 @@ fn GameKeyMappingFactory__m_getGameKey_1__pI (this p_key)
     let p_key = (jI p_key)
     local l_key : i64 = p_key
     return (jr_aget (GameKeyMappingFactory__uget_intKeyToGameKey this) (deref l_key))
-# jsig GameKeyMappingFactory__m_setGameKey_1__pO i64 i64 -> i64
-fn GameKeyMappingFactory__m_setGameKey_1__pO (this p_gameKey)
+# jsig GameKeyMappingFactory__m_setGameKey_1__pO__xGameKey i64 i64 -> i64
+fn GameKeyMappingFactory__m_setGameKey_1__pO__xGameKey (this p_gameKey)
     returning i64
     let this = (jI this)
     let p_gameKey = (jI p_gameKey)

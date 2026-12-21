@@ -50,8 +50,8 @@ fn SpecialAnalogDownGameInputProcessor__new_1 (p_collidableDestroyableDamageable
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig SpecialAnalogDownGameInputProcessor__m_processAnalog_3__pOOI i64 i64 i64 i64 -> i64
-fn SpecialAnalogDownGameInputProcessor__m_processAnalog_3__pOOI (this p_allbinaryLayerManager p_gameKeyEvent p_yAnalogValue)
+# jsig SpecialAnalogDownGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int i64 i64 i64 i64 -> i64
+fn SpecialAnalogDownGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int (this p_allbinaryLayerManager p_gameKeyEvent p_yAnalogValue)
     returning i64
     let this = (jI this)
     let p_allbinaryLayerManager = (jI p_allbinaryLayerManager)

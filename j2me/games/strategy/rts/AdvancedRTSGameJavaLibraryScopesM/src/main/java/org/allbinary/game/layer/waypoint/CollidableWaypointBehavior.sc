@@ -50,8 +50,8 @@ fn CollidableWaypointBehavior__new_1 (p_collidable)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CollidableWaypointBehavior__m_isCollision_2__pOO i64 i64 i64 -> i64
-fn CollidableWaypointBehavior__m_isCollision_2__pOO (this p_ownerLayer p_collisionLayer)
+# jsig CollidableWaypointBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer i64 i64 i64 -> i64
+fn CollidableWaypointBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (this p_ownerLayer p_collisionLayer)
     returning i64
     let this = (jI this)
     let p_ownerLayer = (jI p_ownerLayer)
@@ -59,8 +59,8 @@ fn CollidableWaypointBehavior__m_isCollision_2__pOO (this p_ownerLayer p_collisi
     local l_ownerLayer : i64 = p_ownerLayer
     local l_collisionLayer : i64 = p_collisionLayer
     return 0:i64
-# jsig CollidableWaypointBehavior__m_collide_2__pOO i64 i64 i64 -> i64
-fn CollidableWaypointBehavior__m_collide_2__pOO (this p_ownerLayer p_collisionLayer)
+# jsig CollidableWaypointBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer i64 i64 i64 -> i64
+fn CollidableWaypointBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (this p_ownerLayer p_collisionLayer)
     returning i64
     let this = (jI this)
     let p_ownerLayer = (jI p_ownerLayer)
@@ -68,8 +68,8 @@ fn CollidableWaypointBehavior__m_collide_2__pOO (this p_ownerLayer p_collisionLa
     local l_ownerLayer : i64 = p_ownerLayer
     local l_collisionLayer : i64 = p_collisionLayer
     return 0:i64
-# jsig CollidableWaypointBehavior__m_isCollisionInterface_2__pOO i64 i64 i64 -> i64
-fn CollidableWaypointBehavior__m_isCollisionInterface_2__pOO (this p_ownerLayer p_collidableInterface)
+# jsig CollidableWaypointBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface i64 i64 i64 -> i64
+fn CollidableWaypointBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface (this p_ownerLayer p_collidableInterface)
     returning i64
     let this = (jI this)
     let p_ownerLayer = (jI p_ownerLayer)
@@ -77,8 +77,8 @@ fn CollidableWaypointBehavior__m_isCollisionInterface_2__pOO (this p_ownerLayer 
     local l_ownerLayer : i64 = p_ownerLayer
     local l_collidableInterface : i64 = p_collidableInterface
     return 0:i64
-# jsig CollidableWaypointBehavior__m_collideInterface_2__pOO i64 i64 i64 -> i64
-fn CollidableWaypointBehavior__m_collideInterface_2__pOO (this p_ownerLayer p_collidableInterface)
+# jsig CollidableWaypointBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface i64 i64 i64 -> i64
+fn CollidableWaypointBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface (this p_ownerLayer p_collidableInterface)
     returning i64
     let this = (jI this)
     let p_ownerLayer = (jI p_ownerLayer)

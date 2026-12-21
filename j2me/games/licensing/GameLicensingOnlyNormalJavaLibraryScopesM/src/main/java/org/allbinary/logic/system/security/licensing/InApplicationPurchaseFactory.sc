@@ -58,8 +58,8 @@ fn InApplicationPurchaseFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig InApplicationPurchaseFactory__m_init_2__pOO i64 i64 i64 -> i64
-fn InApplicationPurchaseFactory__m_init_2__pOO (this p_anyType p_stateObject)
+# jsig InApplicationPurchaseFactory__m_init_2__pOO__xAny_Any i64 i64 i64 -> i64
+fn InApplicationPurchaseFactory__m_init_2__pOO__xAny_Any (this p_anyType p_stateObject)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
@@ -67,8 +67,8 @@ fn InApplicationPurchaseFactory__m_init_2__pOO (this p_anyType p_stateObject)
     local l_anyType : i64 = p_anyType
     local l_stateObject : i64 = p_stateObject
     return 0:i64
-# jsig InApplicationPurchaseFactory__m_onCreate_2__pOO i64 i64 i64 -> i64
-fn InApplicationPurchaseFactory__m_onCreate_2__pOO (this p_anyType p_stateObject)
+# jsig InApplicationPurchaseFactory__m_onCreate_2__pOO__xAny_Any i64 i64 i64 -> i64
+fn InApplicationPurchaseFactory__m_onCreate_2__pOO__xAny_Any (this p_anyType p_stateObject)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
@@ -81,8 +81,8 @@ fn InApplicationPurchaseFactory__m_onStart_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig InApplicationPurchaseFactory__m_onResult_3__pIIO i64 i64 i64 i64 -> i64
-fn InApplicationPurchaseFactory__m_onResult_3__pIIO (this p_requestCode p_resultCode p_data)
+# jsig InApplicationPurchaseFactory__m_onResult_3__pIIO__xint_int_Any i64 i64 i64 i64 -> i64
+fn InApplicationPurchaseFactory__m_onResult_3__pIIO__xint_int_Any (this p_requestCode p_resultCode p_data)
     returning i64
     let this = (jI this)
     let p_requestCode = (jI p_requestCode)
@@ -92,8 +92,8 @@ fn InApplicationPurchaseFactory__m_onResult_3__pIIO (this p_requestCode p_result
     local l_resultCode : i64 = p_resultCode
     local l_data : i64 = p_data
     return 0:i64
-# jsig InApplicationPurchaseFactory__m_onSaveState_1__pO i64 i64 -> i64
-fn InApplicationPurchaseFactory__m_onSaveState_1__pO (this p_anyType)
+# jsig InApplicationPurchaseFactory__m_onSaveState_1__pO__xAny i64 i64 -> i64
+fn InApplicationPurchaseFactory__m_onSaveState_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
@@ -109,22 +109,22 @@ fn InApplicationPurchaseFactory__m_onDestroy_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig InApplicationPurchaseFactory__m_purchase_1__pO i64 i64 -> i64
-fn InApplicationPurchaseFactory__m_purchase_1__pO (this p_lockableFeature)
+# jsig InApplicationPurchaseFactory__m_purchase_1__pO__xLockableFeature i64 i64 -> i64
+fn InApplicationPurchaseFactory__m_purchase_1__pO__xLockableFeature (this p_lockableFeature)
     returning i64
     let this = (jI this)
     let p_lockableFeature = (jI p_lockableFeature)
     local l_lockableFeature : i64 = p_lockableFeature
     return 0:i64
-# jsig InApplicationPurchaseFactory__m_isPurchased_1__pO i64 i64 -> i64
-fn InApplicationPurchaseFactory__m_isPurchased_1__pO (this p_lockableFeature)
+# jsig InApplicationPurchaseFactory__m_isPurchased_1__pO__xLockableFeature i64 i64 -> i64
+fn InApplicationPurchaseFactory__m_isPurchased_1__pO__xLockableFeature (this p_lockableFeature)
     returning i64
     let this = (jI this)
     let p_lockableFeature = (jI p_lockableFeature)
     local l_lockableFeature : i64 = p_lockableFeature
     return 1:i64
-# jsig InApplicationPurchaseFactory__m_add_1__pO i64 i64 -> i64
-fn InApplicationPurchaseFactory__m_add_1__pO (this p_lockableFeature)
+# jsig InApplicationPurchaseFactory__m_add_1__pO__xLockableFeature i64 i64 -> i64
+fn InApplicationPurchaseFactory__m_add_1__pO__xLockableFeature (this p_lockableFeature)
     returning i64
     let this = (jI this)
     let p_lockableFeature = (jI p_lockableFeature)

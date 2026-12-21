@@ -128,8 +128,8 @@ fn ViewHelper__m_getTransformDocumentInterface_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig ViewHelper__m_setTransformDocumentInterface_1__pO i64 i64 -> i64
-fn ViewHelper__m_setTransformDocumentInterface_1__pO (this p_viewDocumentInterface)
+# jsig ViewHelper__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface i64 i64 -> i64
+fn ViewHelper__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface (this p_viewDocumentInterface)
     returning i64
     let this = (jI this)
     let p_viewDocumentInterface = (jI p_viewDocumentInterface)

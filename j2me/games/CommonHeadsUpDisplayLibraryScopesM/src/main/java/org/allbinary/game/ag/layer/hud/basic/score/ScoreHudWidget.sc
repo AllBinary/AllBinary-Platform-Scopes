@@ -74,8 +74,8 @@ fn ScoreHudWidget__new_5 (p_maxscore p_location p_direction p_bufferZone p_basic
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ScoreHudWidget__m_updateMeasurement_1__pO i64 i64 -> i64
-fn ScoreHudWidget__m_updateMeasurement_1__pO (this p_graphics)
+# jsig ScoreHudWidget__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn ScoreHudWidget__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -86,7 +86,7 @@ fn ScoreHudWidget__m_updateMeasurement_1__pO (this p_graphics)
     (ScoreHudWidget__uset_updateMaxWidth this (ji ((jm_getSize_0 (deref l_font)) * 5:i64)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (NumberStringHud__m_updateMeasurement_1__hO this (deref l_graphics))
+    (NumberStringHud__m_updateMeasurement_1__hO__xGraphics this (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

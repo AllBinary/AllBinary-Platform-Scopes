@@ -70,8 +70,8 @@ fn TransformInfoPropertiesFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TransformInfoPropertiesFactory__m_getInstance_1__pO i64 i64 -> i64
-fn TransformInfoPropertiesFactory__m_getInstance_1__pO (this p_node)
+# jsig TransformInfoPropertiesFactory__m_getInstance_1__pO__xNode i64 i64 -> i64
+fn TransformInfoPropertiesFactory__m_getInstance_1__pO__xNode (this p_node)
     returning i64
     let this = (jI this)
     let p_node = (jI p_node)
@@ -96,37 +96,37 @@ fn TransformInfoPropertiesFactory__m_getInstance_1__pO (this p_node)
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    local l_labelNode : i64 = (DomSearchHelper__s_getNodeNoThrow_2__hSO (jgetf_LABEL (deref l_transformInfoData)) (deref l_transformInfoChildNodeList))
+    local l_labelNode : i64 = (DomSearchHelper__s_getNodeNoThrow_2__hSO__xString_NodeList (jgetf_LABEL (deref l_transformInfoData)) (deref l_transformInfoChildNodeList))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_label : i64 = (DomNodeHelper__s_getTextNodesValue_1__hO (deref l_labelNode))
+    local l_label : i64 = (DomNodeHelper__s_getTextNodesValue_1__hO__xNode (deref l_labelNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_label) == 0:i64)))
         l_label = (deref l_name)
         _;
-    local l_descriptionNode : i64 = (DomSearchHelper__s_getNode_2__hSO (jgetf_DESCRIPTION (deref l_transformInfoData)) (deref l_transformInfoChildNodeList))
+    local l_descriptionNode : i64 = (DomSearchHelper__s_getNode_2__hSO__xString_NodeList (jgetf_DESCRIPTION (deref l_transformInfoData)) (deref l_transformInfoChildNodeList))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_description : i64 = (DomNodeHelper__s_getTextNodesValue_1__hO (deref l_descriptionNode))
+    local l_description : i64 = (DomNodeHelper__s_getTextNodesValue_1__hO__xNode (deref l_descriptionNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_objectFileNode : i64 = (DomSearchHelper__s_getNode_2__hSO (jgetf_OBJECTFILENAME (deref l_transformInfoData)) (deref l_transformInfoChildNodeList))
+    local l_objectFileNode : i64 = (DomSearchHelper__s_getNode_2__hSO__xString_NodeList (jgetf_OBJECTFILENAME (deref l_transformInfoData)) (deref l_transformInfoChildNodeList))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_objectFileName : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_objectFileNode))
+    local l_objectFileName : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_objectFileNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_objectConfigFileNode : i64 = (DomSearchHelper__s_getNode_2__hSO (jgetf_OBJECTCONFIGFILENAME (deref l_transformInfoData)) (deref l_transformInfoChildNodeList))
+    local l_objectConfigFileNode : i64 = (DomSearchHelper__s_getNode_2__hSO__xString_NodeList (jgetf_OBJECTCONFIGFILENAME (deref l_transformInfoData)) (deref l_transformInfoChildNodeList))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_objectConfigFileName : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_objectConfigFileNode))
+    local l_objectConfigFileName : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_objectConfigFileNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_templateFileNode : i64 = (DomSearchHelper__s_getNode_2__hSO (jgetf_TEMPLATEFILENAME (deref l_transformInfoData)) (deref l_transformInfoChildNodeList))
+    local l_templateFileNode : i64 = (DomSearchHelper__s_getNode_2__hSO__xString_NodeList (jgetf_TEMPLATEFILENAME (deref l_transformInfoData)) (deref l_transformInfoChildNodeList))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_templateFileName : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_templateFileNode))
+    local l_templateFileName : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_templateFileNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_transformInfoProperties : i64 = (TransformInfoProperties__new_6 (deref l_name) (deref l_label) (deref l_description) (deref l_objectFileName) (deref l_objectConfigFileName) (deref l_templateFileName))

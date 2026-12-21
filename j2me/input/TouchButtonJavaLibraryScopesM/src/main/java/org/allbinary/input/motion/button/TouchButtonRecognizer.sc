@@ -76,27 +76,27 @@ fn TouchButtonRecognizer__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TouchButtonRecognizer__m_processRelease_2__pOI i64 i64 i64 -> i64
-fn TouchButtonRecognizer__m_processRelease_2__pOI (this p_touchButtonInput p_deviceId)
+# jsig TouchButtonRecognizer__m_processRelease_2__pOI__xTouchButtonInput_int i64 i64 i64 -> i64
+fn TouchButtonRecognizer__m_processRelease_2__pOI__xTouchButtonInput_int (this p_touchButtonInput p_deviceId)
     returning i64
     let this = (jI this)
     let p_touchButtonInput = (jI p_touchButtonInput)
     let p_deviceId = (jI p_deviceId)
     local l_touchButtonInput : i64 = p_touchButtonInput
     local l_deviceId : i64 = p_deviceId
-    (jm_release_2__hOI (TouchButtonRecognizer__uget_releaseHelper this) (deref l_touchButtonInput) (deref l_deviceId))
+    (jm_release_2__hOI__xTouchButtonInput_int (TouchButtonRecognizer__uget_releaseHelper this) (deref l_touchButtonInput) (deref l_deviceId))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_gameKeyEvent : i64 = (jm_getGameKeyEvent_0 (deref l_touchButtonInput))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_fireEvent_1__hO (TouchButtonRecognizer__uget_upGameKeyEventHandler this) (deref l_gameKeyEvent))
+    (jm_fireEvent_1__hO__xGameKeyEvent (TouchButtonRecognizer__uget_upGameKeyEventHandler this) (deref l_gameKeyEvent))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_fireEvent_1__hO (jm_getInstanceForDevice_1__hI (TouchButtonRecognizer__uget_upGameKeyEventHandler this) (deref l_deviceId)) (deref l_gameKeyEvent))
+    (jm_fireEvent_1__hO__xGameKeyEvent (jm_getInstanceForDevice_1__hI (TouchButtonRecognizer__uget_upGameKeyEventHandler this) (deref l_deviceId)) (deref l_gameKeyEvent))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_remove_1__hO (TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton this) (deref l_touchButtonInput))
+    (jm_remove_1__hO__xTouchButtonInput (TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton this) (deref l_touchButtonInput))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -111,11 +111,11 @@ fn TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII (this p_x p_y p_devi
     local l_y : i64 = p_y
     local l_deviceId : i64 = p_deviceId
     local l_touchButtonInput : i64 = (TouchButtonRecognizer__uget_lastPressedTouchButtonInput this)
-    if (jt (jm_contains_1__hO (TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton this) (deref l_touchButtonInput)))
+    if (jt (jm_contains_1__hO__xTouchButtonInput (TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton this) (deref l_touchButtonInput)))
         (TouchButtonRecognizer__uset_lastPressedTouchButtonInput this (jgetf_NONE (BasicTouchInputFactory__s_getInstance_0)))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_processRelease_2__hOI this (deref l_touchButtonInput) (deref l_deviceId))
+        (jm_processRelease_2__hOI__xTouchButtonInput_int this (deref l_touchButtonInput) (deref l_deviceId))
         if ((deref jexc) != 0:i64)
             return 0:i64
         return 1:i64
@@ -127,12 +127,12 @@ fn TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII (this p_x p_y p_devi
         local l_point : i64 = 0:i64
         local l_touchButton : i64 = 0:i64
         local l_index : i64 = (ji ((jm_size_0 (deref l_list)) - 1:i64))
-        local jfirst_N70813 : bool = true
+        local jfirst_N70825 : bool = true
         loop ()
-            if (not (deref jfirst_N70813))
+            if (not (deref jfirst_N70825))
                 l_index = (ji ((deref l_index) - 1:i64))
                 _;
-            jfirst_N70813 = false
+            jfirst_N70825 = false
             if (not (jt (jb ((deref l_index) >= 0:i64))))
                 break;
             l_touchButton = (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index))
@@ -148,7 +148,7 @@ fn TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII (this p_x p_y p_devi
                 l_touchButtonInput = (jm_getTouchButtonInput_0 (deref l_touchButton))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_processRelease_2__hOI this (deref l_touchButtonInput) (deref l_deviceId))
+                (jm_processRelease_2__hOI__xTouchButtonInput_int this (deref l_touchButtonInput) (deref l_deviceId))
                 if ((deref jexc) != 0:i64)
                     break;
                 return 1:i64
@@ -176,12 +176,12 @@ fn TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII (this p_x p_y p_device
     local l_touchButtonInput : i64 = 0:i64
     local l_gameKeyEvent : i64 = 0:i64
     local l_index : i64 = (ji ((jm_size_0 (deref l_list)) - 1:i64))
-    local jfirst_N71611 : bool = true
+    local jfirst_N71623 : bool = true
     loop ()
-        if (not (deref jfirst_N71611))
+        if (not (deref jfirst_N71623))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N71611 = false
+        jfirst_N71623 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         l_touchButton = (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index))
@@ -197,21 +197,21 @@ fn TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII (this p_x p_y p_device
             l_touchButtonInput = (jm_getTouchButtonInput_0 (deref l_touchButton))
             if ((deref jexc) != 0:i64)
                 break;
-            if (jt (jnot (jm_contains_1__hO (TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton this) (deref l_touchButtonInput))))
-                (jm_release_2__hOI (TouchButtonRecognizer__uget_releaseHelper this) (deref l_touchButtonInput) (deref l_deviceId))
+            if (jt (jnot (jm_contains_1__hO__xTouchButtonInput (TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton this) (deref l_touchButtonInput))))
+                (jm_release_2__hOI__xTouchButtonInput_int (TouchButtonRecognizer__uget_releaseHelper this) (deref l_touchButtonInput) (deref l_deviceId))
                 if ((deref jexc) != 0:i64)
                     break;
                 (TouchButtonRecognizer__uset_lastPressedTouchButtonInput this (deref l_touchButtonInput))
-                (jm_add_1__hO (TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton this) (deref l_touchButtonInput))
+                (jm_add_1__hO__xTouchButtonInput (TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton this) (deref l_touchButtonInput))
                 if ((deref jexc) != 0:i64)
                     break;
                 l_gameKeyEvent = (jm_getGameKeyEvent_0 (deref l_touchButtonInput))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_fireEvent_1__hO (TouchButtonRecognizer__uget_downGameKeyEventHandler this) (deref l_gameKeyEvent))
+                (jm_fireEvent_1__hO__xGameKeyEvent (TouchButtonRecognizer__uget_downGameKeyEventHandler this) (deref l_gameKeyEvent))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_fireEvent_1__hO (jm_getInstanceForDevice_1__hI (TouchButtonRecognizer__uget_downGameKeyEventHandler this) (deref l_deviceId)) (deref l_gameKeyEvent))
+                (jm_fireEvent_1__hO__xGameKeyEvent (jm_getInstanceForDevice_1__hI (TouchButtonRecognizer__uget_downGameKeyEventHandler this) (deref l_deviceId)) (deref l_gameKeyEvent))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;

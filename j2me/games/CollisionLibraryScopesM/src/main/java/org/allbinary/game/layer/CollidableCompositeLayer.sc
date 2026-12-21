@@ -105,8 +105,8 @@ fn CollidableCompositeLayer__m_getCollidableInferface_0 (this)
     returning i64
     let this = (jI this)
     return (CollidableCompositeLayer__uget_collidableInferface this)
-# jsig CollidableCompositeLayer__m_setCollidableInferface_1__pO i64 i64 -> i64
-fn CollidableCompositeLayer__m_setCollidableInferface_1__pO (this p_collidableInferface)
+# jsig CollidableCompositeLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior i64 i64 -> i64
+fn CollidableCompositeLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior (this p_collidableInferface)
     returning i64
     let this = (jI this)
     let p_collidableInferface = (jI p_collidableInferface)
@@ -118,8 +118,8 @@ fn CollidableCompositeLayer__m_implmentsCollidableInterface_0 (this)
     returning i64
     let this = (jI this)
     return 1:i64
-# jsig CollidableCompositeLayer__m_toStringAppend_1__pO i64 i64 -> i64
-fn CollidableCompositeLayer__m_toStringAppend_1__pO (this p_stringBuffer)
+# jsig CollidableCompositeLayer__m_toStringAppend_1__pO__xStringMaker i64 i64 -> i64
+fn CollidableCompositeLayer__m_toStringAppend_1__pO__xStringMaker (this p_stringBuffer)
     returning i64
     let this = (jI this)
     let p_stringBuffer = (jI p_stringBuffer)
@@ -127,7 +127,7 @@ fn CollidableCompositeLayer__m_toStringAppend_1__pO (this p_stringBuffer)
     local l_commonSeps : i64 = (CommonSeps__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (AllBinaryGameLayer__m_toStringAppend_1__hO this (deref l_stringBuffer))
+    (AllBinaryGameLayer__m_toStringAppend_1__hO__xStringMaker this (deref l_stringBuffer))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_append_1__hS (deref l_stringBuffer) (jgetf_NEW_LINE (deref l_commonSeps)))
@@ -144,7 +144,7 @@ fn CollidableCompositeLayer__m_toString_0 (this)
     local l_stringBuffer : i64 = (StringMaker__new_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_toStringAppend_1__hO this (deref l_stringBuffer))
+    (jm_toStringAppend_1__hO__xStringMaker this (deref l_stringBuffer))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jm_toString_0 (deref l_stringBuffer))

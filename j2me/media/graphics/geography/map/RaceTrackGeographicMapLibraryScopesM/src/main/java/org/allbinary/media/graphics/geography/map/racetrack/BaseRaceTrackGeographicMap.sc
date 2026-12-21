@@ -109,16 +109,16 @@ fn BaseRaceTrackGeographicMap__m_getRaceTrackInfo_0 (this)
     returning i64
     let this = (jI this)
     return (BaseRaceTrackGeographicMap__uget_raceTrackInfo this)
-# jsig BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO i64 i64 -> i64
-fn BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO (this p_aRaceTrackInfo)
+# jsig BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo i64 i64 -> i64
+fn BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo (this p_aRaceTrackInfo)
     returning i64
     let this = (jI this)
     let p_aRaceTrackInfo = (jI p_aRaceTrackInfo)
     local l_aRaceTrackInfo : i64 = p_aRaceTrackInfo
     (BaseRaceTrackGeographicMap__uset_raceTrackInfo this (deref l_aRaceTrackInfo))
     return 0:i64
-# jsig BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO i64 i64 -> i64
-fn BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO (this p_miniBasicGeographicMap)
+# jsig BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO__xBasicGeographicMap i64 i64 -> i64
+fn BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO__xBasicGeographicMap (this p_miniBasicGeographicMap)
     returning i64
     let this = (jI this)
     let p_miniBasicGeographicMap = (jI p_miniBasicGeographicMap)
@@ -135,8 +135,8 @@ fn BaseRaceTrackGeographicMap__m_getRaceTrackData_0 (this)
     returning i64
     let this = (jI this)
     return (BaseRaceTrackGeographicMap__uget_raceTrackData this)
-# jsig BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO i64 i64 -> i64
-fn BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO (this p_raceTrackData)
+# jsig BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData i64 i64 -> i64
+fn BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData (this p_raceTrackData)
     returning i64
     let this = (jI this)
     let p_raceTrackData = (jI p_raceTrackData)
@@ -173,13 +173,13 @@ fn BaseRaceTrackGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI (this p_cel
     let p_cellTypeId = (jI p_cellTypeId)
     local l_cellTypeId : i64 = p_cellTypeId
     return (BasicGeographicMap__m_getCellTypeFromMapCellTypeInt_1__hI this (deref l_cellTypeId))
-# jsig BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO i64 i64 -> i64
-fn BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO (this p_cellPosition)
+# jsig BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition (this p_cellPosition)
     returning i64
     let this = (jI this)
     let p_cellPosition = (jI p_cellPosition)
     local l_cellPosition : i64 = p_cellPosition
-    return (BasicGeographicMap__m_getCellTypeAt_1__hO this (deref l_cellPosition))
+    return (BasicGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition this (deref l_cellPosition))
 # jsig BaseRaceTrackGeographicMap__m_getForegroundBasicColor_0 i64 -> i64
 fn BaseRaceTrackGeographicMap__m_getForegroundBasicColor_0 (this)
     returning i64

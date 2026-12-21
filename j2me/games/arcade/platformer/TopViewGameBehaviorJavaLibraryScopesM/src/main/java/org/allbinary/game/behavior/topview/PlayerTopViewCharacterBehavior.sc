@@ -50,8 +50,8 @@ fn PlayerTopViewCharacterBehavior__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO i64 i64 i64 i64 i64 i64 i64 -> i64
-fn PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO (this p_layer p_direction p_x p_y p_geographicMapInterfaceArray p_geographicMapCellPosition)
+# jsig PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellPosition i64 i64 i64 i64 i64 i64 i64 -> i64
+fn PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellPosition (this p_layer p_direction p_x p_y p_geographicMapInterfaceArray p_geographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_layer = (jI p_layer)
@@ -66,12 +66,12 @@ fn PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO (this p_layer p_dir
     local l_y : i64 = p_y
     local l_geographicMapInterfaceArray : i64 = p_geographicMapInterfaceArray
     local l_geographicMapCellPosition : i64 = p_geographicMapCellPosition
-    (jm_fireEvent_1__hU (TrackingEventHandler__s_getInstance_0) (jm_getNextInstance_1__hO (TrackingEventCircularStaticPool__s_getInstance_0) (deref l_layer)))
+    (jm_fireEvent_1__hU (TrackingEventHandler__s_getInstance_0) (jm_getNextInstance_1__hO__xAllBinaryLayer (TrackingEventCircularStaticPool__s_getInstance_0) (deref l_layer)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII i64 i64 i64 i64 i64 -> i64
-fn PlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII (this p_layer p_geographicMapInterfaceArray p_x p_y)
+# jsig PlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int i64 i64 i64 i64 i64 -> i64
+fn PlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int (this p_layer p_geographicMapInterfaceArray p_x p_y)
     returning i64
     let this = (jI this)
     let p_layer = (jI p_layer)
@@ -85,12 +85,12 @@ fn PlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII (this p_layer p_geogra
     local l_basicGeographicMapUtil : i64 = (BasicGeographicMapUtil__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setPosition_3__hAII (deref l_basicGeographicMapUtil) (deref l_geographicMapInterfaceArray) (deref l_x) (deref l_y))
+    (jm_setPosition_3__hAII__xBasicGeographicMapA_int_int (deref l_basicGeographicMapUtil) (deref l_geographicMapInterfaceArray) (deref l_x) (deref l_y))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PlayerTopViewCharacterBehavior__m_moveIfOnScreen_3__pOII i64 i64 i64 i64 -> i64
-fn PlayerTopViewCharacterBehavior__m_moveIfOnScreen_3__pOII (this p_layer p_ax p_ay)
+# jsig PlayerTopViewCharacterBehavior__m_moveIfOnScreen_3__pOII__xAllBinaryLayer_int_int i64 i64 i64 i64 -> i64
+fn PlayerTopViewCharacterBehavior__m_moveIfOnScreen_3__pOII__xAllBinaryLayer_int_int (this p_layer p_ax p_ay)
     returning i64
     let this = (jI this)
     let p_layer = (jI p_layer)
@@ -100,8 +100,8 @@ fn PlayerTopViewCharacterBehavior__m_moveIfOnScreen_3__pOII (this p_layer p_ax p
     local l_ax : i64 = p_ax
     local l_ay : i64 = p_ay
     return 0:i64
-# jsig PlayerTopViewCharacterBehavior__m_isTiledLayerMoveable_3__pOII i64 i64 i64 i64 -> i64
-fn PlayerTopViewCharacterBehavior__m_isTiledLayerMoveable_3__pOII (this p_terrainTiledLayer p_x p_y)
+# jsig PlayerTopViewCharacterBehavior__m_isTiledLayerMoveable_3__pOII__xAllBinaryTiledLayer_int_int i64 i64 i64 i64 -> i64
+fn PlayerTopViewCharacterBehavior__m_isTiledLayerMoveable_3__pOII__xAllBinaryTiledLayer_int_int (this p_terrainTiledLayer p_x p_y)
     returning i64
     let this = (jI this)
     let p_terrainTiledLayer = (jI p_terrainTiledLayer)

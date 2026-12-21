@@ -69,8 +69,8 @@ fn CamelCaseUtil__s_getInstance_0 ()
     returning i64
     (CamelCaseUtil__clinit)
     return (CamelCaseUtil__sget_instance)
-# jsig CamelCaseUtil__m_getAsCamelCase_2__pSO i64 i64 i64 -> i64
-fn CamelCaseUtil__m_getAsCamelCase_2__pSO (this p_string p_stringBuilder)
+# jsig CamelCaseUtil__m_getAsCamelCase_2__pSO__xString_StringMaker i64 i64 i64 -> i64
+fn CamelCaseUtil__m_getAsCamelCase_2__pSO__xString_StringMaker (this p_string p_stringBuilder)
     returning i64
     let this = (jI this)
     let p_string = (jI p_string)
@@ -89,7 +89,7 @@ fn CamelCaseUtil__m_getAsCamelCase_2__pSO (this p_string p_stringBuilder)
     local l_tokenizer : i64 = (Tokenizer__new_1 (jgetf_UNDERSCORE (CamelCaseUtil__uget_commonSeps this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_getTokensFromString_2__hSO (deref l_tokenizer) (deref l_string) (deref l_list))
+    (jm_getTokensFromString_2__hSO__xString_BasicArrayList (deref l_tokenizer) (deref l_string) (deref l_list))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_size : i64 = (jm_size_0 (deref l_list))
@@ -97,12 +97,12 @@ fn CamelCaseUtil__m_getAsCamelCase_2__pSO (this p_string p_stringBuilder)
         return 0:i64
     local l_word : i64 = 0:i64
     local l_i : i64 = 0:i64
-    local jfirst_N68086 : bool = true
+    local jfirst_N69269 : bool = true
     loop ()
-        if (not (deref jfirst_N68086))
+        if (not (deref jfirst_N69269))
             l_i = (ji ((deref l_i) + 1:i64))
             _;
-        jfirst_N68086 = false
+        jfirst_N69269 = false
         if (not (jt (jb ((deref l_i) < (deref l_size)))))
             break;
         l_word = (jm_get_1__hI (deref l_list) (deref l_i))

@@ -37,13 +37,13 @@ fn NoMotionRectangleConstraints__init_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (NoMotionRectangleConstraints__initFields this)
-    (jm_setMinDimension_1__hO this (Dimension__new_2 0:i64 0:i64))
+    (jm_setMinDimension_1__hO__xDimension this (Dimension__new_2 0:i64 0:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setMinArea_1__hI this 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setMaxDimension_1__hO this (Dimension__new_2 (Integer__sget_MAX_VALUE) (Integer__sget_MAX_VALUE)))
+    (jm_setMaxDimension_1__hO__xDimension this (Dimension__new_2 (Integer__sget_MAX_VALUE) (Integer__sget_MAX_VALUE)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setMaxMotionRectangles_1__hI this (Integer__sget_MAX_VALUE))
@@ -59,8 +59,8 @@ fn NoMotionRectangleConstraints__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig NoMotionRectangleConstraints__m_isValid_3__pOOO i64 i64 i64 i64 -> i64
-fn NoMotionRectangleConstraints__m_isValid_3__pOOO (this p_frame p_bufferedImage p_rectangle)
+# jsig NoMotionRectangleConstraints__m_isValid_3__pOOO__xLong_BufferedImage_Rectangle i64 i64 i64 i64 -> i64
+fn NoMotionRectangleConstraints__m_isValid_3__pOOO__xLong_BufferedImage_Rectangle (this p_frame p_bufferedImage p_rectangle)
     returning i64
     let this = (jI this)
     let p_frame = (jI p_frame)

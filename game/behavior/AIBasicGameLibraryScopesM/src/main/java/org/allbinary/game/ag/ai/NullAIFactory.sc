@@ -60,8 +60,8 @@ fn NullAIFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig NullAIFactory__m_getInstance_3__pOOO i64 i64 i64 i64 -> i64
-fn NullAIFactory__m_getInstance_3__pOOO (this p_hashtable p_ownerLayerInterface p_gameInput)
+# jsig NullAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput i64 i64 i64 i64 -> i64
+fn NullAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput (this p_hashtable p_ownerLayerInterface p_gameInput)
     returning i64
     let this = (jI this)
     let p_hashtable = (jI p_hashtable)

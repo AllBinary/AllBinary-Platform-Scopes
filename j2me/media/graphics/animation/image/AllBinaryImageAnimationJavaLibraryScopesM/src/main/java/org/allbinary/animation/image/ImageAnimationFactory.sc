@@ -84,7 +84,7 @@ fn ImageAnimationFactory__m_getInstance_1__pI (this p_instanceId)
     local l_openGLUtil : i64 = (OpenGLUtil__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    l_scaledImage = (jm_addImage_1__hO (deref l_openGLUtil) (deref l_scaledImage))
+    l_scaledImage = (jm_addImage_1__hO__xImage (deref l_openGLUtil) (deref l_scaledImage))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((jt (jb ((jgetf_dx (ImageAnimationFactory__uget_animationFactoryInitializationVisitor this)) != 0:i64))) or (jt (jb ((jgetf_dy (ImageAnimationFactory__uget_animationFactoryInitializationVisitor this)) != 0:i64))))))

@@ -65,8 +65,8 @@ fn J2SEUtil__s_getInstance_0 ()
     returning i64
     (J2SEUtil__clinit)
     return (J2SEUtil__sget_instance)
-# jsig J2SEUtil__m_getHashMapAsArray_1__pO i64 i64 -> i64
-fn J2SEUtil__m_getHashMapAsArray_1__pO (this p_hashMap)
+# jsig J2SEUtil__m_getHashMapAsArray_1__pO__xHashMap i64 i64 -> i64
+fn J2SEUtil__m_getHashMapAsArray_1__pO__xHashMap (this p_hashMap)
     returning i64
     let this = (jI this)
     let p_hashMap = (jI p_hashMap)
@@ -75,8 +75,8 @@ fn J2SEUtil__m_getHashMapAsArray_1__pO (this p_hashMap)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_objectArray)
-# jsig J2SEUtil__m_getMapAsArray_1__pO i64 i64 -> i64
-fn J2SEUtil__m_getMapAsArray_1__pO (this p_map)
+# jsig J2SEUtil__m_getMapAsArray_1__pO__xMap i64 i64 -> i64
+fn J2SEUtil__m_getMapAsArray_1__pO__xMap (this p_map)
     returning i64
     let this = (jI this)
     let p_map = (jI p_map)
@@ -85,8 +85,8 @@ fn J2SEUtil__m_getMapAsArray_1__pO (this p_map)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_objectArray)
-# jsig J2SEUtil__m_getSetAsArray_1__pO i64 i64 -> i64
-fn J2SEUtil__m_getSetAsArray_1__pO (this p_set)
+# jsig J2SEUtil__m_getSetAsArray_1__pO__xSet i64 i64 -> i64
+fn J2SEUtil__m_getSetAsArray_1__pO__xSet (this p_set)
     returning i64
     let this = (jI this)
     let p_set = (jI p_set)

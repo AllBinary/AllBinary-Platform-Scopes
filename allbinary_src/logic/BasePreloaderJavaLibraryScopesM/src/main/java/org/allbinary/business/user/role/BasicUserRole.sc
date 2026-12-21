@@ -118,8 +118,8 @@ fn BasicUserRole__m_getSessionInactivityTimeout_0 (this)
     returning i64
     let this = (jI this)
     return (BasicUserRole__uget_sessionInactivityTimeout this)
-# jsig BasicUserRole__m_equals_1__pO i64 i64 -> i64
-fn BasicUserRole__m_equals_1__pO (this p_basicUserRole)
+# jsig BasicUserRole__m_equals_1__pO__xBasicUserRole i64 i64 -> i64
+fn BasicUserRole__m_equals_1__pO__xBasicUserRole (this p_basicUserRole)
     returning i64
     let this = (jI this)
     let p_basicUserRole = (jI p_basicUserRole)

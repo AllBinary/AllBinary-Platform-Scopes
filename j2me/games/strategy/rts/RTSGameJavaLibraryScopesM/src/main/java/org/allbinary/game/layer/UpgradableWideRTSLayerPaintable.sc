@@ -54,21 +54,21 @@ fn UpgradableWideRTSLayerPaintable__new_1 (p_upgradableRTSLayerHudPaintable)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig UpgradableWideRTSLayerPaintable__m_update_1__pO i64 i64 -> i64
-fn UpgradableWideRTSLayerPaintable__m_update_1__pO (this p_rtsLayer)
+# jsig UpgradableWideRTSLayerPaintable__m_update_1__pO__xRTSLayer i64 i64 -> i64
+fn UpgradableWideRTSLayerPaintable__m_update_1__pO__xRTSLayer (this p_rtsLayer)
     returning i64
     let this = (jI this)
     let p_rtsLayer = (jI p_rtsLayer)
     local l_rtsLayer : i64 = p_rtsLayer
-    (RTSLayerCompositePaintable__m_update_1__hO this (deref l_rtsLayer))
+    (RTSLayerCompositePaintable__m_update_1__hO__xRTSLayer this (deref l_rtsLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setCost_1__hS this (jm_toString_0 (jm_append_1__hU (jm_append_1__hS (jm_append_1__hU (StringMaker__new_0) (jm_getUpgradeCost_0 this)) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (jm_getDownGradeCost_0 this))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig UpgradableWideRTSLayerPaintable__m_paint_1__pO i64 i64 -> i64
-fn UpgradableWideRTSLayerPaintable__m_paint_1__pO (this p_graphics)
+# jsig UpgradableWideRTSLayerPaintable__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn UpgradableWideRTSLayerPaintable__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

@@ -39,7 +39,7 @@ fn ImageAnimationSingletonInterfaceFactory__init_3 (this p_animationInterface p_
     local l_animationInterface : i64 = p_animationInterface
     local l_width : i64 = p_width
     local l_height : i64 = p_height
-    (SingletonAnimationInterfaceFactory__init_1 this (ImageAnimation__new_2 (jm_getInstanceWH_3__hIIO (AnimationFrameToImageUtil__s_getInstance_0) (deref l_width) (deref l_height) (deref l_animationInterface)) (AnimationBehavior__s_getInstance_0)))
+    (SingletonAnimationInterfaceFactory__init_1 this (ImageAnimation__new_2 (jm_getInstanceWH_3__hIIO__xint_int_Animation (AnimationFrameToImageUtil__s_getInstance_0) (deref l_width) (deref l_height) (deref l_animationInterface)) (AnimationBehavior__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (ImageAnimationSingletonInterfaceFactory__initFields this)

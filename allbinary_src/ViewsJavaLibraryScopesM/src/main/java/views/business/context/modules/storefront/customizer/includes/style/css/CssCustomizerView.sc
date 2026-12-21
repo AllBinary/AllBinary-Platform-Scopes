@@ -58,7 +58,7 @@ fn CssCustomizerView__new_1 (p_transformInfoInterface)
 fn CssCustomizerView__m_addDomNodeInterfaces_0 (this)
     returning i64
     let this = (jI this)
-    (jm_addDomNodeInterface_1__hO this (CssCustomizerView__uget_styleValidationInterface this))
+    (jm_addDomNodeInterface_1__hO__xDomNodeInterface this (CssCustomizerView__uget_styleValidationInterface this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

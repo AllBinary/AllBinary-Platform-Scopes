@@ -63,8 +63,8 @@ fn ABStringComponent__m_getForegroundBasicColor_0 (this)
     returning i64
     let this = (jI this)
     return (jgetf_WHITE (BasicColorFactory__s_getInstance_0))
-# jsig ABStringComponent__m_setForegroundBasicColor_1__pO i64 i64 -> i64
-fn ABStringComponent__m_setForegroundBasicColor_1__pO (this p_foregroundBasicColor)
+# jsig ABStringComponent__m_setForegroundBasicColor_1__pO__xBasicColor i64 i64 -> i64
+fn ABStringComponent__m_setForegroundBasicColor_1__pO__xBasicColor (this p_foregroundBasicColor)
     returning i64
     let this = (jI this)
     let p_foregroundBasicColor = (jI p_foregroundBasicColor)

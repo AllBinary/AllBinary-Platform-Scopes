@@ -85,13 +85,13 @@ fn LogTableEntity__m_deleteWhere_2__pSS (this p_key p_value)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig LogTableEntity__m_insert_1__pO i64 i64 -> i64
-fn LogTableEntity__m_insert_1__pO (this p_values)
+# jsig LogTableEntity__m_insert_1__pO__xBasicArrayList i64 i64 -> i64
+fn LogTableEntity__m_insert_1__pO__xBasicArrayList (this p_values)
     returning i64
     let this = (jI this)
     let p_values = (jI p_values)
     local l_values : i64 = p_values
-    (AbSqlBean__m_insert_1__hO this (deref l_values))
+    (AbSqlBean__m_insert_1__hO__xBasicArrayList this (deref l_values))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

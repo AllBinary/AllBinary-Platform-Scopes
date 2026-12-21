@@ -57,8 +57,8 @@ fn AbeLicenseClient__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AbeLicenseClient__m_get_1__pO i64 i64 -> i64
-fn AbeLicenseClient__m_get_1__pO (this p_abeClientInformation)
+# jsig AbeLicenseClient__m_get_1__pO__xAbeClientInformationInterface i64 i64 -> i64
+fn AbeLicenseClient__m_get_1__pO__xAbeClientInformationInterface (this p_abeClientInformation)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -87,7 +87,7 @@ fn AbeLicenseClient__m_get_1__pO (this p_abeClientInformation)
         if (jt (jb ((jt (jm_isEmpty_1__hS (deref l_stringValidationUtil) (jm_getLicenseId_0 (deref l_abeClientInformation)))) and (jt (jnot (jm_isSameId_1__hS (deref l_abeClientInformation) (deref l_licenseId)))))))
             l_isNewLicenseId = 1:i64
             _;
-        if (jt (jb ((jt (jb ((jm_size_0 (deref l_servers)) >= (AbeLicenseClient__uget_MINSERVERS this)))) and (jt (jm_isLargerOrDifferentServerList_1__hO (deref l_abeClientInformation) (deref l_servers))))))
+        if (jt (jb ((jt (jb ((jm_size_0 (deref l_servers)) >= (AbeLicenseClient__uget_MINSERVERS this)))) and (jt (jm_isLargerOrDifferentServerList_1__hO__xBasicArrayList (deref l_abeClientInformation) (deref l_servers))))))
             l_isBetterServerList = 1:i64
             _;
         if (jt (jb ((jt (deref l_isBetterServerList)) or (jt (deref l_isNewLicenseId)))))
@@ -97,10 +97,10 @@ fn AbeLicenseClient__m_get_1__pO (this p_abeClientInformation)
             (jm_setLicenseId_1__hS (deref l_initInfo) (deref l_licenseId))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_setServerList_1__hO (deref l_initInfo) (deref l_servers))
+            (jm_setServerList_1__hO__xBasicArrayList (deref l_initInfo) (deref l_servers))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_write_1__hO (LicenseInitInfoUtil__s_getInstance_0) (deref l_initInfo))
+            (jm_write_1__hO__xLicenseInitInfo (LicenseInitInfoUtil__s_getInstance_0) (deref l_initInfo))
             if ((deref jexc) != 0:i64)
                 break;
             (jm_init_0 (deref l_abeClientInformation))

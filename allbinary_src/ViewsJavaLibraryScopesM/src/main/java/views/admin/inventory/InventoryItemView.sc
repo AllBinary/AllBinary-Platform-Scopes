@@ -119,7 +119,7 @@ fn InventoryItemView__m_getFormData_0 (this)
     local l_imageFileItemObject : i64 = (jm_get_1__hS (jm_getRequestHashMap_0 this) (jgetf_IMAGE (InventoryItemView__uget_basicItemData this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    if (jt (jm_isValid_1__hO (HttpFileUploadUtil__s_getInstance_0) (deref l_imageFileItemObject)))
+    if (jt (jm_isValid_1__hO__xAny (HttpFileUploadUtil__s_getInstance_0) (deref l_imageFileItemObject)))
         local l_fileItem : i64 = (deref l_imageFileItemObject)
         if (jt (jb ((jt (jb ((deref l_fileItem) != 0:i64))) and (jt (jb ((jm_getSize_0 (deref l_fileItem)) > 1:i64))))))
             (InventoryItemView__uset_imageFileName this (jm_generateFileName_1__hS (HttpRequestUtil__s_getInstance_0) (jm_getName_0 (deref l_fileItem))))
@@ -175,24 +175,24 @@ fn InventoryItemView__m_addDomNodeInterfaces_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N76517 : bool = true
+    local jfirst_N76619 : bool = true
     loop ()
-        if (not (deref jfirst_N76517))
+        if (not (deref jfirst_N76619))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N76517 = false
+        jfirst_N76619 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_downloadableItem = (jm_get_1__hI (InventoryItemView__uget_downloadableItemVector this) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (deref l_vector) (DownloadableItemView__new_1 (deref l_downloadableItem)))
+        (jm_add_1__hO__xDownloadableItemView (deref l_vector) (DownloadableItemView__new_1 (deref l_downloadableItem)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addDomNodeInterface_1__hO this (BasicItemView__new_2 (InventoryItemView__uget_itemInterface this) (deref l_vector)))
+    (jm_addDomNodeInterface_1__hO__xBasicItemView this (BasicItemView__new_2 (InventoryItemView__uget_itemInterface this) (deref l_vector)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -237,12 +237,12 @@ fn InventoryItemView__m_processImageFiles_0 (this)
         return 0:i64
     local l_size : i64 = (jr_alen (deref l_fieldNameArray))
     local l_index : i64 = 0:i64
-    local jfirst_N77216 : bool = true
+    local jfirst_N77318 : bool = true
     loop ()
-        if (not (deref jfirst_N77216))
+        if (not (deref jfirst_N77318))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N77216 = false
+        jfirst_N77318 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_fieldName : i64 = (jr_aget (deref l_fieldNameArray) (deref l_index))
@@ -266,8 +266,8 @@ fn InventoryItemView__m_processImageFiles_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InventoryItemView__m_setRequestHashMap_1__pO i64 i64 -> i64
-fn InventoryItemView__m_setRequestHashMap_1__pO (this p_requestHashMap)
+# jsig InventoryItemView__m_setRequestHashMap_1__pO__xHashMap i64 i64 -> i64
+fn InventoryItemView__m_setRequestHashMap_1__pO__xHashMap (this p_requestHashMap)
     returning i64
     let this = (jI this)
     let p_requestHashMap = (jI p_requestHashMap)

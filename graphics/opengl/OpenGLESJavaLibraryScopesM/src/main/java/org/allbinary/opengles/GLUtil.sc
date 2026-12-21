@@ -100,7 +100,7 @@ fn GLUtil__m_makeFloatBuffer3_3__pDDD (this p_p_a p_p_b p_p_c)
     (jm_put_1__hD (deref l_buffer) (deref l_p_c))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_position_2__hOI this (deref l_buffer) 0:i64)
+    (jm_position_2__hOI__xFloatBuffer_int this (deref l_buffer) 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_buffer)
@@ -137,12 +137,12 @@ fn GLUtil__m_makeFloatBuffer4_4__pDDDD (this p_p_a p_p_b p_p_c p_p_d)
     (jm_put_1__hD (deref l_buffer) (deref l_p_d))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_position_2__hOI this (deref l_buffer) 0:i64)
+    (jm_position_2__hOI__xFloatBuffer_int this (deref l_buffer) 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_buffer)
-# jsig GLUtil__m_makeFloatBuffer_1__pO i64 i64 -> i64
-fn GLUtil__m_makeFloatBuffer_1__pO (this p_byteBuffer)
+# jsig GLUtil__m_makeFloatBuffer_1__pO__xByteBuffer i64 i64 -> i64
+fn GLUtil__m_makeFloatBuffer_1__pO__xByteBuffer (this p_byteBuffer)
     returning i64
     let this = (jI this)
     let p_byteBuffer = (jI p_byteBuffer)
@@ -172,12 +172,12 @@ fn GLUtil__m_makeFloatBuffer_1__pO (this p_byteBuffer)
             break;
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_position_2__hOI this (deref l_buffer) 0:i64)
+    (jm_position_2__hOI__xFloatBuffer_int this (deref l_buffer) 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_buffer)
-# jsig GLUtil__m_position_2__pOI i64 i64 i64 -> i64
-fn GLUtil__m_position_2__pOI (this p_buffer p_newPosition)
+# jsig GLUtil__m_position_2__pOI__xBuffer_int i64 i64 i64 -> i64
+fn GLUtil__m_position_2__pOI__xBuffer_int (this p_buffer p_newPosition)
     returning i64
     let this = (jI this)
     let p_buffer = (jI p_buffer)
@@ -185,8 +185,8 @@ fn GLUtil__m_position_2__pOI (this p_buffer p_newPosition)
     local l_buffer : i64 = p_buffer
     local l_newPosition : i64 = p_newPosition
     return (jm_position_1__hI (deref l_buffer) (deref l_newPosition))
-# jsig GLUtil__m_rotateUVs_4__pADDD i64 i64 i64 i64 i64 -> i64
-fn GLUtil__m_rotateUVs_4__pADDD (this p_uvs p_angleDegrees p_pivotU p_pivotV)
+# jsig GLUtil__m_rotateUVs_4__pADDD__xfloatA_float_float_float i64 i64 i64 i64 i64 -> i64
+fn GLUtil__m_rotateUVs_4__pADDD__xfloatA_float_float_float (this p_uvs p_angleDegrees p_pivotU p_pivotV)
     returning i64
     let this = (jI this)
     let p_uvs = (jI p_uvs)

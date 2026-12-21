@@ -119,10 +119,10 @@ fn InitializeCloud__m_initialize_5__pSZZII (this p_cloud p_overwriteNewer p_over
             local l_realPath : i64 = (AbPath__new_2 (jm_toString_0 (deref l_stringBuffer)) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)))
             if ((deref jexc) != 0:i64)
                 break;
-            local l_file : i64 = (AbFile__s_createAbFileFromAbPath_1__hO (deref l_path))
+            local l_file : i64 = (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath (deref l_path))
             if ((deref jexc) != 0:i64)
                 break;
-            local l_fileBasicArrayList : i64 = (jm_search_2__hOZ (Directory__s_getInstance_0) (deref l_file) 1:i64)
+            local l_fileBasicArrayList : i64 = (jm_search_2__hOZ__xAbFile_boolean (Directory__s_getInstance_0) (deref l_file) 1:i64)
             if ((deref jexc) != 0:i64)
                 break;
             local l_size : i64 = (jm_size_0 (deref l_fileBasicArrayList))
@@ -180,7 +180,7 @@ fn InitializeCloud__m_initialize_5__pSZZII (this p_cloud p_overwriteNewer p_over
                 if (jt (jm_isDirectory_0 (deref l_nextFile)))
                     _;
                 else
-                    (jm_copyToCloud_6__hOOOSZZ (FileUtil__s_getInstance_0) (deref l_nextFile) (deref l_path) (deref l_realPath) (deref l_cloud) (deref l_overwriteNewer) (deref l_overwriteAll))
+                    (jm_copyToCloud_6__hOOOSZZ__xAbFile_AbPath_AbPath_String_boolean_boolean (FileUtil__s_getInstance_0) (deref l_nextFile) (deref l_path) (deref l_realPath) (deref l_cloud) (deref l_overwriteNewer) (deref l_overwriteAll))
                     if ((deref jexc) != 0:i64)
                         break;
                     _;

@@ -46,8 +46,8 @@ fn SelectionToolFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig SelectionToolFactory__m_getInstance_1__pO i64 i64 -> i64
-fn SelectionToolFactory__m_getInstance_1__pO (this p_canvasJPanel)
+# jsig SelectionToolFactory__m_getInstance_1__pO__xCanvasJPanel i64 i64 -> i64
+fn SelectionToolFactory__m_getInstance_1__pO__xCanvasJPanel (this p_canvasJPanel)
     returning i64
     let this = (jI this)
     let p_canvasJPanel = (jI p_canvasJPanel)

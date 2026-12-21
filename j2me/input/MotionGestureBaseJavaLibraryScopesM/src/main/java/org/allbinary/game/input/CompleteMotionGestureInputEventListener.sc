@@ -32,15 +32,15 @@ fn CompleteMotionGestureInputEventListener__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CompleteMotionGestureInputEventListener__m_onEvent_1__pO i64 i64 -> i64
-fn CompleteMotionGestureInputEventListener__m_onEvent_1__pO (this p_eventObject)
+# jsig CompleteMotionGestureInputEventListener__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn CompleteMotionGestureInputEventListener__m_onEvent_1__pO__xAllBinaryEventObject (this p_eventObject)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
     local l_eventObject : i64 = p_eventObject
     return 0:i64
-# jsig CompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO i64 i64 -> i64
-fn CompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO (this p_completeMotionGestureInputEvent)
+# jsig CompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent i64 i64 -> i64
+fn CompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent (this p_completeMotionGestureInputEvent)
     returning i64
     let this = (jI this)
     let p_completeMotionGestureInputEvent = (jI p_completeMotionGestureInputEvent)

@@ -53,8 +53,8 @@ fn UploadFileServlet__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig UploadFileServlet__m_processRequest_2__pOO i64 i64 i64 -> i64
-fn UploadFileServlet__m_processRequest_2__pOO (this p_request p_response)
+# jsig UploadFileServlet__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse i64 i64 i64 -> i64
+fn UploadFileServlet__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse (this p_request p_response)
     returning i64
     let this = (jI this)
     let p_request = (jI p_request)
@@ -64,7 +64,7 @@ fn UploadFileServlet__m_processRequest_2__pOO (this p_request p_response)
     local l_isError : i64 = 0:i64
     local l_inputStream : i64 = 0:i64
     loop ()
-        (jm_init_1__hO (BlisketServletUtil__s_getInstance_0) (deref l_request))
+        (jm_init_1__hO__xHttpServletRequest (BlisketServletUtil__s_getInstance_0) (deref l_request))
         if ((deref jexc) != 0:i64)
             break;
         (UploadFileServlet__uset_requestHashMap this (jm_toHashMap_0 (MultipartRequestParams__new_1 (deref l_request))))
@@ -82,11 +82,11 @@ fn UploadFileServlet__m_processRequest_2__pOO (this p_request p_response)
         local l_hashMap : i64 = (jm_createHashMap_0 (StdUtil__s_getInstance_0))
         if ((deref jexc) != 0:i64)
             break;
-        local l_authenticationHelper : i64 = (jm_getInstance_2__hOO (AuthenticationHelperFactory__new_0) (deref l_hashMap) (deref l_request))
+        local l_authenticationHelper : i64 = (jm_getInstance_2__hOO__xHashMap_HttpServletRequest (AuthenticationHelperFactory__new_0) (deref l_hashMap) (deref l_request))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_isAuthenticated_0 (deref l_authenticationHelper)))
-            if (jt (jm_isAuthorized_2__hOS (AuthenticationHelperUtil__s_getInstance_0) (deref l_authenticationHelper) (deref l_filePath)))
+            if (jt (jm_isAuthorized_2__hOS__xAuthenticationHelper_String (AuthenticationHelperUtil__s_getInstance_0) (deref l_authenticationHelper) (deref l_filePath)))
                 (jm_saveFile_1__hS this (deref l_filePath))
                 if ((deref jexc) != 0:i64)
                     break;
@@ -124,17 +124,17 @@ fn UploadFileServlet__m_processRequest_2__pOO (this p_request p_response)
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    local jsave_N73397 : i64 = (deref jexc)
+    local jsave_N73499 : i64 = (deref jexc)
     jexc = 0:i64
     if (jt (jnot (deref l_isError)))
         (jm_close_1__hU (StreamUtil__s_getInstance_0) (jm_getOutputStream_0 (deref l_response)))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    if (jt (jnot (jm_close_1__hO (StreamUtil__s_getInstance_0) (deref l_inputStream))))
+    if (jt (jnot (jm_close_1__hO__xInputStream (StreamUtil__s_getInstance_0) (deref l_inputStream))))
         _;
     if ((deref jexc) == 0:i64)
-        jexc = (deref jsave_N73397)
+        jexc = (deref jsave_N73499)
         _;
     if ((deref jexc) != 0:i64)
         return 0:i64
@@ -180,7 +180,7 @@ fn UploadFileServlet__m_saveFile_1__pS (this p_filePath)
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
-            (HttpFileUploadUtil__s_log_1__hO (deref l_fileItem))
+            (HttpFileUploadUtil__s_log_1__hO__xFileItem (deref l_fileItem))
             if ((deref jexc) != 0:i64)
                 break;
             local l_byteArray : i64 = (jm_get_0 (deref l_fileItem))
@@ -194,15 +194,15 @@ fn UploadFileServlet__m_saveFile_1__pS (this p_filePath)
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
-            l_fileOutputStream = (AbFileOutputStream__s_createFromAbFile_1__hO (deref l_file))
+            l_fileOutputStream = (AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile (deref l_file))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_write_1__hA (deref l_fileOutputStream) (deref l_byteArray))
+            (jm_write_1__hA__xbyteA (deref l_fileOutputStream) (deref l_byteArray))
             if ((deref jexc) != 0:i64)
                 break;
             _;
         break;
-    local jsave_N74590 : i64 = (deref jexc)
+    local jsave_N74692 : i64 = (deref jexc)
     jexc = 0:i64
     if (jt (jb ((deref l_fileOutputStream) != 0:i64)))
         (jm_close_0 (deref l_fileOutputStream))
@@ -210,32 +210,32 @@ fn UploadFileServlet__m_saveFile_1__pS (this p_filePath)
             return 0:i64
         _;
     if ((deref jexc) == 0:i64)
-        jexc = (deref jsave_N74590)
+        jexc = (deref jsave_N74692)
         _;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig UploadFileServlet__m_doGet_2__pOO i64 i64 i64 -> i64
-fn UploadFileServlet__m_doGet_2__pOO (this p_request p_response)
+# jsig UploadFileServlet__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse i64 i64 i64 -> i64
+fn UploadFileServlet__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse (this p_request p_response)
     returning i64
     let this = (jI this)
     let p_request = (jI p_request)
     let p_response = (jI p_response)
     local l_request : i64 = p_request
     local l_response : i64 = p_response
-    (jm_processRequest_2__hOO this (deref l_request) (deref l_response))
+    (jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse this (deref l_request) (deref l_response))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig UploadFileServlet__m_doPost_2__pOO i64 i64 i64 -> i64
-fn UploadFileServlet__m_doPost_2__pOO (this p_request p_response)
+# jsig UploadFileServlet__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse i64 i64 i64 -> i64
+fn UploadFileServlet__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse (this p_request p_response)
     returning i64
     let this = (jI this)
     let p_request = (jI p_request)
     let p_response = (jI p_response)
     local l_request : i64 = p_request
     local l_response : i64 = p_response
-    (jm_processRequest_2__hOO this (deref l_request) (deref l_response))
+    (jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse this (deref l_request) (deref l_response))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

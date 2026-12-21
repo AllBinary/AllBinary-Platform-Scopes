@@ -53,8 +53,8 @@ fn SingleSensorGameUpdateProcessor__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig SingleSensorGameUpdateProcessor__m_process_1__pO i64 i64 -> i64
-fn SingleSensorGameUpdateProcessor__m_process_1__pO (this p_anyType)
+# jsig SingleSensorGameUpdateProcessor__m_process_1__pO__xAny i64 i64 -> i64
+fn SingleSensorGameUpdateProcessor__m_process_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
@@ -63,8 +63,8 @@ fn SingleSensorGameUpdateProcessor__m_process_1__pO (this p_anyType)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO i64 i64 -> i64
-fn SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO (this p_anyType)
+# jsig SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny i64 i64 -> i64
+fn SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)

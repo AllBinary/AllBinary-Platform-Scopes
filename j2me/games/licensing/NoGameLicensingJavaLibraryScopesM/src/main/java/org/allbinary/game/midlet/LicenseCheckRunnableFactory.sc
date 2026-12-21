@@ -46,8 +46,8 @@ fn LicenseCheckRunnableFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig LicenseCheckRunnableFactory__m_getInstance_1__pO i64 i64 -> i64
-fn LicenseCheckRunnableFactory__m_getInstance_1__pO (this p_specialDemoGameMidlet)
+# jsig LicenseCheckRunnableFactory__m_getInstance_1__pO__xSpecialDemoGameMidlet i64 i64 -> i64
+fn LicenseCheckRunnableFactory__m_getInstance_1__pO__xSpecialDemoGameMidlet (this p_specialDemoGameMidlet)
     returning i64
     let this = (jI this)
     let p_specialDemoGameMidlet = (jI p_specialDemoGameMidlet)

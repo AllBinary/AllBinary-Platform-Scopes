@@ -69,8 +69,8 @@ fn AlwaysRepaintBehavior__s_getInstance_0 ()
     returning i64
     (AlwaysRepaintBehavior__clinit)
     return (AlwaysRepaintBehavior__sget_instanceC)
-# jsig AlwaysRepaintBehavior__m_repaint_1__pO i64 i64 -> i64
-fn AlwaysRepaintBehavior__m_repaint_1__pO (this p_canvas)
+# jsig AlwaysRepaintBehavior__m_repaint_1__pO__xCanvas i64 i64 -> i64
+fn AlwaysRepaintBehavior__m_repaint_1__pO__xCanvas (this p_canvas)
     returning i64
     let this = (jI this)
     let p_canvas = (jI p_canvas)
@@ -95,8 +95,8 @@ fn AlwaysRepaintBehavior__m_repaint_1__pO (this p_canvas)
             return 0:i64
         _;
     return 0:i64
-# jsig AlwaysRepaintBehavior__m_onChangeRepaint_1__pO i64 i64 -> i64
-fn AlwaysRepaintBehavior__m_onChangeRepaint_1__pO (this p_canvas)
+# jsig AlwaysRepaintBehavior__m_onChangeRepaint_1__pO__xCanvas i64 i64 -> i64
+fn AlwaysRepaintBehavior__m_onChangeRepaint_1__pO__xCanvas (this p_canvas)
     returning i64
     let this = (jI this)
     let p_canvas = (jI p_canvas)

@@ -51,7 +51,7 @@ fn DownloadItemsRequestHelper__init_2 (this p_hashMap p_pageContext)
     local l_inventoryItemViewParentTagHelper : i64 = (InventoryItemViewParentTagHelper__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_downloadableInventoryItemView : i64 = (jm_getDownloadableInventoryItemView_1__hO (deref l_inventoryItemViewParentTagHelper) (deref l_inventoryTag))
+    local l_downloadableInventoryItemView : i64 = (jm_getDownloadableInventoryItemView_1__hO__xHelperTag (deref l_inventoryItemViewParentTagHelper) (deref l_inventoryTag))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (DownloadItemsRequestHelper__uset_downloadableItem this (jm_getDownloadableItem_0 (deref l_downloadableInventoryItemView)))
@@ -77,7 +77,7 @@ fn DownloadItemsRequestHelper__m_insert_0 (this)
         local l_vector : i64 = (jm_toVector_0 (DownloadItemsRequestHelper__uget_downloadableItem this))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_insert_1__hO (jm_getDownloadItemsEntityInstance_0 (DownloadItemsEntityFactory__s_getInstance_0)) (deref l_vector))
+        (jm_insert_1__hO__xBasicArrayList (jm_getDownloadItemsEntityInstance_0 (DownloadItemsEntityFactory__s_getInstance_0)) (deref l_vector))
         if ((deref jexc) != 0:i64)
             break;
         local l_success : i64 = (jr_concat (jr_concat (jr_str "Successfully inserted ") (jm_getId_0 (DownloadItemsRequestHelper__uget_downloadableItem this))) (jr_str " into downloaditems table"))
@@ -141,7 +141,7 @@ fn DownloadItemsRequestHelper__m_update_0 (this)
         local l_values : i64 = (jm_toHashMap_0 (DownloadItemsRequestHelper__uget_downloadableItem this))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_update_1__hO (jm_getDownloadItemsEntityInstance_0 (DownloadItemsEntityFactory__s_getInstance_0)) (deref l_values))
+        (jm_update_1__hO__xHashMap (jm_getDownloadItemsEntityInstance_0 (DownloadItemsEntityFactory__s_getInstance_0)) (deref l_values))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLTAGS (LogConfigTypeFactory__s_getInstance_0))))

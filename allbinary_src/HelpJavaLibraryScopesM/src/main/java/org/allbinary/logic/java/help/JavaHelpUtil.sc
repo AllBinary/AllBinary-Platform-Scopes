@@ -95,7 +95,7 @@ fn JavaHelpUtil__m_getHelpSet_1__pS (this p_filePath)
         local l_helpSetURL : i64 = (jm_toURL_0 (deref l_helpSetURI))
         if ((deref jexc) != 0:i64)
             break;
-        return (jm_getHelpSet_1__hO this (deref l_helpSetURL))
+        return (jm_getHelpSet_1__hO__xURL this (deref l_helpSetURL))
     if (((deref jexc) != 0:i64) and (jr_catch (deref jcid_Exception)))
         local l_e : i64 = (deref jexc)
         jexc = 0:i64
@@ -106,16 +106,16 @@ fn JavaHelpUtil__m_getHelpSet_1__pS (this p_filePath)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig JavaHelpUtil__m_getHelpSet_1__pO i64 i64 -> i64
-fn JavaHelpUtil__m_getHelpSet_1__pO (this p_url)
+# jsig JavaHelpUtil__m_getHelpSet_1__pO__xURL i64 i64 -> i64
+fn JavaHelpUtil__m_getHelpSet_1__pO__xURL (this p_url)
     returning i64
     let this = (jI this)
     let p_url = (jI p_url)
     local l_url : i64 = p_url
     loop ()
         return (HelpSet__new_2 0:i64 (deref l_url))
-# jsig JavaHelpUtil__m_show_1__pO i64 i64 -> i64
-fn JavaHelpUtil__m_show_1__pO (this p_helpSet)
+# jsig JavaHelpUtil__m_show_1__pO__xHelpSet i64 i64 -> i64
+fn JavaHelpUtil__m_show_1__pO__xHelpSet (this p_helpSet)
     returning i64
     let this = (jI this)
     let p_helpSet = (jI p_helpSet)

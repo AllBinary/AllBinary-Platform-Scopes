@@ -126,8 +126,8 @@ fn GameConfigurationCentral__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig GameConfigurationCentral__m_load_1__pO i64 i64 -> i64
-fn GameConfigurationCentral__m_load_1__pO (this p_abeClientInformation)
+# jsig GameConfigurationCentral__m_load_1__pO__xAbeClientInformationInterface i64 i64 -> i64
+fn GameConfigurationCentral__m_load_1__pO__xAbeClientInformationInterface (this p_abeClientInformation)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -145,7 +145,7 @@ fn GameConfigurationCentral__m_load_1__pO (this p_abeClientInformation)
         (jm_clear_0 (deref l_keyValuePersistance))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_loadAll_1__hO (deref l_keyValuePersistance) (deref l_abeClientInformation))
+        (jm_loadAll_1__hO__xAbeClientInformationInterface (deref l_keyValuePersistance) (deref l_abeClientInformation))
         if ((deref jexc) != 0:i64)
             break;
         local l_list : i64 = (jm_getIds_0 (deref l_keyValuePersistance))
@@ -158,7 +158,7 @@ fn GameConfigurationCentral__m_load_1__pO (this p_abeClientInformation)
             local l_anyType : i64 = (jm_getName_0 (GameConfigurationCentral__uget_SCALE this))
             if ((deref jexc) != 0:i64)
                 break;
-            local l_value : i64 = (jm_get_1__hO (deref l_hashtable) (deref l_anyType))
+            local l_value : i64 = (jm_get_1__hO__xAny (deref l_hashtable) (deref l_anyType))
             if ((deref jexc) != 0:i64)
                 break;
             (jm_setValue_1__hU (GameConfigurationCentral__uget_SCALE this) (jm_getAt_1__hI (deref l_smallIntegerSingletonFactory) (jm_intValue_0 (Integer__s_valueOfString_1 (deref l_value)))))

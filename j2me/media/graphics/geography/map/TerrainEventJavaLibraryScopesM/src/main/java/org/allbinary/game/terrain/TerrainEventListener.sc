@@ -36,8 +36,8 @@ fn TerrainEventListener__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TerrainEventListener__m_onEvent_1__pO i64 i64 -> i64
-fn TerrainEventListener__m_onEvent_1__pO (this p_eventObject)
+# jsig TerrainEventListener__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn TerrainEventListener__m_onEvent_1__pO__xAllBinaryEventObject (this p_eventObject)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
@@ -46,8 +46,8 @@ fn TerrainEventListener__m_onEvent_1__pO (this p_eventObject)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig TerrainEventListener__m_onTerrainEvent_1__pO i64 i64 -> i64
-fn TerrainEventListener__m_onTerrainEvent_1__pO (this p_terrainEvent)
+# jsig TerrainEventListener__m_onTerrainEvent_1__pO__xTerrainEvent i64 i64 -> i64
+fn TerrainEventListener__m_onTerrainEvent_1__pO__xTerrainEvent (this p_terrainEvent)
     returning i64
     let this = (jI this)
     let p_terrainEvent = (jI p_terrainEvent)
@@ -55,7 +55,7 @@ fn TerrainEventListener__m_onTerrainEvent_1__pO (this p_terrainEvent)
     (jm_clear_0 (TerrainEventListener__uget_list this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_1__hO (TerrainEventListener__uget_list this) (deref l_terrainEvent))
+    (jm_add_1__hO__xTerrainEvent (TerrainEventListener__uget_list this) (deref l_terrainEvent))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

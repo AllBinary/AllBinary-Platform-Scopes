@@ -67,8 +67,8 @@ fn GeographicMapCellPathHistoryInfo__m_getPreviousGeographicMapCellPosition_0 (t
     returning i64
     let this = (jI this)
     return (GeographicMapCellPathHistoryInfo__uget_previousGeographicMapCellPosition this)
-# jsig GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO i64 i64 -> i64
-fn GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO (this p_previousGeographicMapCellPosition)
+# jsig GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO__xGeographicMapCellPosition (this p_previousGeographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_previousGeographicMapCellPosition = (jI p_previousGeographicMapCellPosition)
@@ -80,8 +80,8 @@ fn GeographicMapCellPathHistoryInfo__m_getPreviousOnPathGeographicMapCellPositio
     returning i64
     let this = (jI this)
     return (GeographicMapCellPathHistoryInfo__uget_previousOnPathGeographicMapCellPosition this)
-# jsig GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO i64 i64 -> i64
-fn GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO (this p_previousOnPathGeographicMapCellPosition)
+# jsig GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition (this p_previousOnPathGeographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_previousOnPathGeographicMapCellPosition = (jI p_previousOnPathGeographicMapCellPosition)
@@ -93,8 +93,8 @@ fn GeographicMapCellPathHistoryInfo__m_getNextUnvisitedOnPathGeographicMapCellPo
     returning i64
     let this = (jI this)
     return (GeographicMapCellPathHistoryInfo__uget_nextUnvisitedOnPathGeographicMapCellPosition this)
-# jsig GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO i64 i64 -> i64
-fn GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO (this p_nextUnvisitedOnPathGeographicMapCellPosition)
+# jsig GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition (this p_nextUnvisitedOnPathGeographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_nextUnvisitedOnPathGeographicMapCellPosition = (jI p_nextUnvisitedOnPathGeographicMapCellPosition)
@@ -106,8 +106,8 @@ fn GeographicMapCellPathHistoryInfo__m_getNextOnPathGeographicMapCellPosition_0 
     returning i64
     let this = (jI this)
     return (GeographicMapCellPathHistoryInfo__uget_nextOnPathGeographicMapCellPosition this)
-# jsig GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO i64 i64 -> i64
-fn GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO (this p_nextOnPathGeographicMapCellPosition)
+# jsig GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition (this p_nextOnPathGeographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_nextOnPathGeographicMapCellPosition = (jI p_nextOnPathGeographicMapCellPosition)
@@ -119,8 +119,8 @@ fn GeographicMapCellPathHistoryInfo__m_getNextChosenOnPathGeographicMapCellPosit
     returning i64
     let this = (jI this)
     return (GeographicMapCellPathHistoryInfo__uget_nextChosenOnPathGeographicMapCellPosition this)
-# jsig GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO i64 i64 -> i64
-fn GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO (this p_nextChosenOnPathGeographicMapCellPosition)
+# jsig GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition (this p_nextChosenOnPathGeographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_nextChosenOnPathGeographicMapCellPosition = (jI p_nextChosenOnPathGeographicMapCellPosition)

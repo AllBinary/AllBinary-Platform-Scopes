@@ -69,7 +69,7 @@ fn BasicStoreFrontsEntity__m_getStoreFrontInterface_1__pS (this p_name)
     (jm_put_2__hSS (deref l_keysAndValues) (jgetf_NAME (StoreFrontData__s_getInstance_0)) (deref l_name))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_storeHashMap : i64 = (InitSql__m_getRow_1__hO this (deref l_keysAndValues))
+    local l_storeHashMap : i64 = (InitSql__m_getRow_1__hO__xHashMap this (deref l_keysAndValues))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_storeHashMap) == 0:i64)))

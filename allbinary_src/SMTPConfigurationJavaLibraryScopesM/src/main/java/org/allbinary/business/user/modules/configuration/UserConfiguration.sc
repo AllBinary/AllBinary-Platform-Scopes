@@ -92,8 +92,8 @@ fn UserConfiguration__m_getUserEmailConfigurationInterface_0 (this)
     returning i64
     let this = (jI this)
     return (UserConfiguration__uget_userEmailConfigurationInterface this)
-# jsig UserConfiguration__m_setUserEmailConfigurationInterface_1__pO i64 i64 -> i64
-fn UserConfiguration__m_setUserEmailConfigurationInterface_1__pO (this p_userEmailConfigurationInterface)
+# jsig UserConfiguration__m_setUserEmailConfigurationInterface_1__pO__xUserEmailConfigurationInterface i64 i64 -> i64
+fn UserConfiguration__m_setUserEmailConfigurationInterface_1__pO__xUserEmailConfigurationInterface (this p_userEmailConfigurationInterface)
     returning i64
     let this = (jI this)
     let p_userEmailConfigurationInterface = (jI p_userEmailConfigurationInterface)
@@ -110,16 +110,16 @@ fn UserConfiguration__m_getTimeLastModified_0 (this)
     returning i64
     let this = (jI this)
     return (UserConfiguration__uget_timeLastModified this)
-# jsig UserConfiguration__m_setTimeCreated_1__pO i64 i64 -> i64
-fn UserConfiguration__m_setTimeCreated_1__pO (this p_timeCreated)
+# jsig UserConfiguration__m_setTimeCreated_1__pO__xTimeCreated i64 i64 -> i64
+fn UserConfiguration__m_setTimeCreated_1__pO__xTimeCreated (this p_timeCreated)
     returning i64
     let this = (jI this)
     let p_timeCreated = (jI p_timeCreated)
     local l_timeCreated : i64 = p_timeCreated
     (UserConfiguration__uset_timeCreated this (deref l_timeCreated))
     return 0:i64
-# jsig UserConfiguration__m_setTimeLastModified_1__pO i64 i64 -> i64
-fn UserConfiguration__m_setTimeLastModified_1__pO (this p_timeLastModified)
+# jsig UserConfiguration__m_setTimeLastModified_1__pO__xTimeLastModified i64 i64 -> i64
+fn UserConfiguration__m_setTimeLastModified_1__pO__xTimeLastModified (this p_timeLastModified)
     returning i64
     let this = (jI this)
     let p_timeLastModified = (jI p_timeLastModified)

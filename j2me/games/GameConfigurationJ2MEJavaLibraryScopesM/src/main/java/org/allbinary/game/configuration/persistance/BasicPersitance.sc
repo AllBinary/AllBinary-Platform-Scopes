@@ -70,18 +70,18 @@ fn BasicPersitance__new_1 (p_recordId)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BasicPersitance__m_deleteRecoreStore_1__pO i64 i64 -> i64
-fn BasicPersitance__m_deleteRecoreStore_1__pO (this p_abeClientInformation)
+# jsig BasicPersitance__m_deleteRecoreStore_1__pO__xAbeClientInformationInterface i64 i64 -> i64
+fn BasicPersitance__m_deleteRecoreStore_1__pO__xAbeClientInformationInterface (this p_abeClientInformation)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
     local l_abeClientInformation : i64 = p_abeClientInformation
-    (RecordStore__s_deleteRecordStore_1__hO (jm_getRecordId_1__hO this (deref l_abeClientInformation)))
+    (RecordStore__s_deleteRecordStore_1__hO (jm_getRecordId_1__hO__xAbeClientInformationInterface this (deref l_abeClientInformation)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicPersitance__m_deleteAll_1__pO i64 i64 -> i64
-fn BasicPersitance__m_deleteAll_1__pO (this p_abeClientInformation)
+# jsig BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface i64 i64 -> i64
+fn BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface (this p_abeClientInformation)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -101,7 +101,7 @@ fn BasicPersitance__m_deleteAll_1__pO (this p_abeClientInformation)
         local l_integer : i64 = (jr_aget (jgetf_objectArray (BasicPersitance__uget_idList this)) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_delete_2__hOI this (deref l_abeClientInformation) (jm_intValue_0 (deref l_integer)))
+        (jm_delete_2__hOI__xAbeClientInformationInterface_int this (deref l_abeClientInformation) (jm_intValue_0 (deref l_integer)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
@@ -111,8 +111,8 @@ fn BasicPersitance__m_deleteAll_1__pO (this p_abeClientInformation)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicPersitance__m_delete_2__pOI i64 i64 i64 -> i64
-fn BasicPersitance__m_delete_2__pOI (this p_abeClientInformation p_deleteId)
+# jsig BasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int i64 i64 i64 -> i64
+fn BasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int (this p_abeClientInformation p_deleteId)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -124,7 +124,7 @@ fn BasicPersitance__m_delete_2__pOI (this p_abeClientInformation p_deleteId)
         (jm_putF_3__hSOS (BasicPersitance__uget_logUtil this) (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jgetf_DELETING_WITH_ID (BasicPersitance__uget_persistanceStrings this))) (deref l_deleteId))) this (jgetf_delete (BasicPersitance__uget_commonStrings this)))
         if ((deref jexc) != 0:i64)
             break;
-        l_recordStore = (RecordStore__s_openRecordStore_2__hOZ (jm_getRecordId_1__hO this (deref l_abeClientInformation)) 1:i64)
+        l_recordStore = (RecordStore__s_openRecordStore_2__hOZ (jm_getRecordId_1__hO__xAbeClientInformationInterface this (deref l_abeClientInformation)) 1:i64)
         if ((deref jexc) != 0:i64)
             break;
         (jm_deleteRecord_1__hI (deref l_recordStore) (deref l_deleteId))
@@ -154,13 +154,13 @@ fn BasicPersitance__m_delete_2__pOI (this p_abeClientInformation p_deleteId)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicPersitance__m_getRecordId_1__pO i64 i64 -> i64
-fn BasicPersitance__m_getRecordId_1__pO (this p_abeClientInformation)
+# jsig BasicPersitance__m_getRecordId_1__pO__xAbeClientInformationInterface i64 i64 -> i64
+fn BasicPersitance__m_getRecordId_1__pO__xAbeClientInformationInterface (this p_abeClientInformation)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
     local l_abeClientInformation : i64 = p_abeClientInformation
-    return (jm_getRecordId_2__hOS (BasicPersitance__uget_platformRecordIdUtil this) (deref l_abeClientInformation) (BasicPersitance__uget_recordId this))
+    return (jm_getRecordId_2__hOS__xAbeClientInformationInterface_String (BasicPersitance__uget_platformRecordIdUtil this) (deref l_abeClientInformation) (BasicPersitance__uget_recordId this))
 # jsig BasicPersitance__m_getList_0 i64 -> i64
 fn BasicPersitance__m_getList_0 (this)
     returning i64

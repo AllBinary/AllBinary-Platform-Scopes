@@ -53,8 +53,8 @@ fn GameKeyFromMotionGestureEventListener__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig GameKeyFromMotionGestureEventListener__m_onEvent_1__pO i64 i64 -> i64
-fn GameKeyFromMotionGestureEventListener__m_onEvent_1__pO (this p_eventObject)
+# jsig GameKeyFromMotionGestureEventListener__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn GameKeyFromMotionGestureEventListener__m_onEvent_1__pO__xAllBinaryEventObject (this p_eventObject)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
@@ -63,8 +63,8 @@ fn GameKeyFromMotionGestureEventListener__m_onEvent_1__pO (this p_eventObject)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO i64 i64 -> i64
-fn GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO (this p_completeMotionGestureInputEvent)
+# jsig GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent i64 i64 -> i64
+fn GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent (this p_completeMotionGestureInputEvent)
     returning i64
     let this = (jI this)
     let p_completeMotionGestureInputEvent = (jI p_completeMotionGestureInputEvent)
@@ -82,7 +82,7 @@ fn GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1_
                 _;
             (GameKeyFromMotionGestureEventListener__uset_previousGameKeyEvent this (deref l_gameKeyEvent))
             if (jt (jb ((jt (jb ((deref l_gameKeyEvent) != 0:i64))) and (jt (jb ((deref l_gameKeyEvent) != (GameKeyEvent__sget_NONE)))))))
-                (jm_fireEvent_1__hO (DownGameKeyEventHandler__s_getInstance_0) (deref l_gameKeyEvent))
+                (jm_fireEvent_1__hO__xGameKeyEvent (DownGameKeyEventHandler__s_getInstance_0) (deref l_gameKeyEvent))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;

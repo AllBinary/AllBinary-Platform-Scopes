@@ -46,8 +46,8 @@ fn NullCommandListener__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig NullCommandListener__m_commandAction_2__pOO i64 i64 i64 -> i64
-fn NullCommandListener__m_commandAction_2__pOO (this p_c p_d)
+# jsig NullCommandListener__m_commandAction_2__pOO__xCommand_Displayable i64 i64 i64 -> i64
+fn NullCommandListener__m_commandAction_2__pOO__xCommand_Displayable (this p_c p_d)
     returning i64
     let this = (jI this)
     let p_c = (jI p_c)

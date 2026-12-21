@@ -75,24 +75,24 @@ fn BasicCrypt__new_1 (p_keyAsString)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BasicCrypt__m_encrypt_1__pA i64 i64 -> i64
-fn BasicCrypt__m_encrypt_1__pA (this p_array)
+# jsig BasicCrypt__m_encrypt_1__pA__xbyteA i64 i64 -> i64
+fn BasicCrypt__m_encrypt_1__pA__xbyteA (this p_array)
     returning i64
     let this = (jI this)
     let p_array = (jI p_array)
     local l_array : i64 = p_array
     loop ()
-        return (jm_mutilate_1__hA this (deref l_array))
-# jsig BasicCrypt__m_decrypt_1__pA i64 i64 -> i64
-fn BasicCrypt__m_decrypt_1__pA (this p_array)
+        return (jm_mutilate_1__hA__xbyteA this (deref l_array))
+# jsig BasicCrypt__m_decrypt_1__pA__xbyteA i64 i64 -> i64
+fn BasicCrypt__m_decrypt_1__pA__xbyteA (this p_array)
     returning i64
     let this = (jI this)
     let p_array = (jI p_array)
     local l_array : i64 = p_array
     loop ()
-        return (jm_mutilate_1__hA this (deref l_array))
-# jsig BasicCrypt__m_mutilate_1__pA i64 i64 -> i64
-fn BasicCrypt__m_mutilate_1__pA (this p_array)
+        return (jm_mutilate_1__hA__xbyteA this (deref l_array))
+# jsig BasicCrypt__m_mutilate_1__pA__xbyteA i64 i64 -> i64
+fn BasicCrypt__m_mutilate_1__pA__xbyteA (this p_array)
     returning i64
     let this = (jI this)
     let p_array = (jI p_array)
@@ -110,7 +110,7 @@ fn BasicCrypt__m_mutilate_1__pA (this p_array)
         l_value = (jr_aget (BasicCrypt__uget_key this) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        l_array = (jm_xor_2__hAI (BasicCrypt__uget_byteUtil this) (deref l_array) (deref l_value))
+        l_array = (jm_xor_2__hAI__xbyteA_byte (BasicCrypt__uget_byteUtil this) (deref l_array) (deref l_value))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

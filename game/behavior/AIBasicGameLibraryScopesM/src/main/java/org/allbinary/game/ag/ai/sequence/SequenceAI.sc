@@ -71,13 +71,13 @@ fn SequenceAI__new_3 (p_artificialIntelligenceInterfaceArray p_ownerLayerInterfa
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig SequenceAI__m_processAI_1__pO i64 i64 -> i64
-fn SequenceAI__m_processAI_1__pO (this p_allBinaryLayerManager)
+# jsig SequenceAI__m_processAI_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn SequenceAI__m_processAI_1__pO__xAllBinaryLayerManager (this p_allBinaryLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)
     local l_allBinaryLayerManager : i64 = p_allBinaryLayerManager
-    (jm_processAI_1__hO (jr_aget (jm_getArtificialIntelligenceInterface_0 this) (SequenceAI__uget_index this)) (deref l_allBinaryLayerManager))
+    (jm_processAI_1__hO__xAllBinaryLayerManager (jr_aget (jm_getArtificialIntelligenceInterface_0 this) (SequenceAI__uget_index this)) (deref l_allBinaryLayerManager))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

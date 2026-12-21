@@ -142,8 +142,8 @@ fn InputMappingHelpPaintable__new_3 (p_gameInputMappingArray p_backgroundBasicCo
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig InputMappingHelpPaintable__m_updateMeasurement_1__pO i64 i64 -> i64
-fn InputMappingHelpPaintable__m_updateMeasurement_1__pO (this p_graphics)
+# jsig InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -197,7 +197,7 @@ fn InputMappingHelpPaintable__m_updateMeasurement_1__pO (this p_graphics)
         l_list = (jr_aget (InputMappingHelpPaintable__uget_keyMappingArray this) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        l_keyMappings = (jm_get_1__hO this (deref l_list))
+        l_keyMappings = (jm_get_1__hO__xBasicArrayList this (deref l_list))
         if ((deref jexc) != 0:i64)
             break;
         (jm_delete_2__hII (deref l_stringMaker) 0:i64 (jm_length_0 (deref l_stringMaker)))
@@ -279,12 +279,12 @@ fn InputMappingHelpPaintable__m_updateMeasurement_1__pO (this p_graphics)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (InputMappingHelpPaintable__uset_updateMyFontProperties this (deref l_updateMyFontProperties))
-    (HelpPaintable__m_updateMeasurement_1__hO this (deref l_graphics))
+    (HelpPaintable__m_updateMeasurement_1__hO__xGraphics this (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InputMappingHelpPaintable__m_update_2__pOO i64 i64 i64 -> i64
-fn InputMappingHelpPaintable__m_update_2__pOO (this p_selectedGameKey p_selectedInput)
+# jsig InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input i64 i64 i64 -> i64
+fn InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input (this p_selectedGameKey p_selectedInput)
     returning i64
     let this = (jI this)
     let p_selectedGameKey = (jI p_selectedGameKey)
@@ -294,7 +294,7 @@ fn InputMappingHelpPaintable__m_update_2__pOO (this p_selectedGameKey p_selected
     local l_stringMaker : i64 = (StringMaker__new_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_putF_3__hSOS (InputMappingHelpPaintable__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (deref l_stringMaker) (jgetf_START_LABEL (CommonLabels__s_getInstance_0))) (jr_str "selected GameKey: ")) (jm_toString_1__hO (InputMappingHelpPaintable__uget_stringUtil this) (deref l_selectedGameKey))) (jr_str " Input: ")) (jm_toString_1__hO (InputMappingHelpPaintable__uget_stringUtil this) (deref l_selectedInput)))) this (jgetf_UPDATE (InputMappingHelpPaintable__uget_commonStrings this)))
+    (jm_putF_3__hSOS (InputMappingHelpPaintable__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (deref l_stringMaker) (jgetf_START_LABEL (CommonLabels__s_getInstance_0))) (jr_str "selected GameKey: ")) (jm_toString_1__hO__xGameKey (InputMappingHelpPaintable__uget_stringUtil this) (deref l_selectedGameKey))) (jr_str " Input: ")) (jm_toString_1__hO__xInput (InputMappingHelpPaintable__uget_stringUtil this) (deref l_selectedInput)))) this (jgetf_UPDATE (InputMappingHelpPaintable__uget_commonStrings this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_gameKeyMapping : i64 = (jm_getPersistentInputMappingInstance_0 (PlatformInputMappingFactory__s_getInstance_0))
@@ -331,7 +331,7 @@ fn InputMappingHelpPaintable__m_update_2__pOO (this p_selectedGameKey p_selected
         l_gameKey = (jm_getGameKey_0 (deref l_gameInputMapping))
         if ((deref jexc) != 0:i64)
             break;
-        l_list = (jm_getMappedInput_1__hO (jm_getInputMapping_0 (deref l_gameKeyMapping)) (deref l_gameKey))
+        l_list = (jm_getMappedInput_1__hO__xGameKey (jm_getInputMapping_0 (deref l_gameKeyMapping)) (deref l_gameKey))
         if ((deref jexc) != 0:i64)
             break;
         local l_size2 : i64 = (jm_size_0 (deref l_list))
@@ -359,20 +359,20 @@ fn InputMappingHelpPaintable__m_update_2__pOO (this p_selectedGameKey p_selected
             (jm_delete_2__hII (deref l_stringMaker) 0:i64 (jm_length_0 (deref l_stringMaker)))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_putF_3__hSOS (InputMappingHelpPaintable__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (deref l_stringMaker) (jr_str "Found: selected GameKey: ")) (jm_toString_1__hO (InputMappingHelpPaintable__uget_stringUtil this) (deref l_selectedGameKey)))) this (jgetf_UPDATE (InputMappingHelpPaintable__uget_commonStrings this)))
+            (jm_putF_3__hSOS (InputMappingHelpPaintable__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (deref l_stringMaker) (jr_str "Found: selected GameKey: ")) (jm_toString_1__hO__xGameKey (InputMappingHelpPaintable__uget_stringUtil this) (deref l_selectedGameKey)))) this (jgetf_UPDATE (InputMappingHelpPaintable__uget_commonStrings this)))
             if ((deref jexc) != 0:i64)
                 break;
             (jr_aset (deref l_actionBasicColor) (deref l_index) (InputMappingHelpPaintable__uget_selectedBasicColor this))
             if ((deref jexc) != 0:i64)
                 break;
-            local l_indexOfSelectedInput : i64 = (jm_indexOf_1__hO (deref l_list) (deref l_selectedInput))
+            local l_indexOfSelectedInput : i64 = (jm_indexOf_1__hO__xInput (deref l_list) (deref l_selectedInput))
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jb ((deref l_indexOfSelectedInput) >= 0:i64)))
                 (jm_delete_2__hII (deref l_stringMaker) 0:i64 (jm_length_0 (deref l_stringMaker)))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_putF_3__hSOS (InputMappingHelpPaintable__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (deref l_stringMaker) (jr_str "Found: selected Input: ")) (jm_toString_1__hO (InputMappingHelpPaintable__uget_stringUtil this) (deref l_selectedInput)))) this (jgetf_UPDATE (InputMappingHelpPaintable__uget_commonStrings this)))
+                (jm_putF_3__hSOS (InputMappingHelpPaintable__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (deref l_stringMaker) (jr_str "Found: selected Input: ")) (jm_toString_1__hO__xInput (InputMappingHelpPaintable__uget_stringUtil this) (deref l_selectedInput)))) this (jgetf_UPDATE (InputMappingHelpPaintable__uget_commonStrings this)))
                 if ((deref jexc) != 0:i64)
                     break;
                 (jr_aset (jr_aget (deref l_inputBasicColorArray) (deref l_index)) (deref l_indexOfSelectedInput) (InputMappingHelpPaintable__uget_selectedBasicColor this))
@@ -397,13 +397,13 @@ fn InputMappingHelpPaintable__m_update_2__pOO (this p_selectedGameKey p_selected
     (InputMappingHelpPaintable__uset_keyMappingArray this (deref l_keyMappingArray))
     (InputMappingHelpPaintable__uset_actionBasicColor this (deref l_actionBasicColor))
     (InputMappingHelpPaintable__uset_inputBasicColorArray this (deref l_inputBasicColorArray))
-    (HelpPaintable__m_setInputInfoP_1__hA this (deref l_keyInfo))
+    (HelpPaintable__m_setInputInfoP_1__hA__xStringA this (deref l_keyInfo))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (InputMappingHelpPaintable__uset_myFontProcessor this (InputMappingHelpPaintable__uget_updateMyFontProcessor this))
     return 0:i64
-# jsig InputMappingHelpPaintable__m_get_1__pO i64 i64 -> i64
-fn InputMappingHelpPaintable__m_get_1__pO (this p_keyList)
+# jsig InputMappingHelpPaintable__m_get_1__pO__xBasicArrayList i64 i64 -> i64
+fn InputMappingHelpPaintable__m_get_1__pO__xBasicArrayList (this p_keyList)
     returning i64
     let this = (jI this)
     let p_keyList = (jI p_keyList)
@@ -453,13 +453,13 @@ fn InputMappingHelpPaintable__m_get_1__pO (this p_keyList)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jm_toString_0 (deref l_stringBuffer))
-# jsig InputMappingHelpPaintable__m_paint_1__pO i64 i64 -> i64
-fn InputMappingHelpPaintable__m_paint_1__pO (this p_graphics)
+# jsig InputMappingHelpPaintable__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn InputMappingHelpPaintable__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_process_1__hO (InputMappingHelpPaintable__uget_myFontProcessor this) (deref l_graphics))
+    (jm_process_1__hO__xGraphics (InputMappingHelpPaintable__uget_myFontProcessor this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_halfWidth : i64 = (jm_getLastHalfWidth_0 (InputMappingHelpPaintable__uget_displayInfo this))

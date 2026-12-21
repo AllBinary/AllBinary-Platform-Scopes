@@ -50,13 +50,13 @@ fn RequestHandler__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig RequestHandler__m_init_1__pO i64 i64 -> i64
-fn RequestHandler__m_init_1__pO (this p_config)
+# jsig RequestHandler__m_init_1__pO__xServletConfig i64 i64 -> i64
+fn RequestHandler__m_init_1__pO__xServletConfig (this p_config)
     returning i64
     let this = (jI this)
     let p_config = (jI p_config)
     local l_config : i64 = p_config
-    (HttpServlet__m_init_1__hO this (deref l_config))
+    (HttpServlet__m_init_1__hO__xServletConfig this (deref l_config))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -65,8 +65,8 @@ fn RequestHandler__m_destroy_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig RequestHandler__m_processRequest_2__pOO i64 i64 i64 -> i64
-fn RequestHandler__m_processRequest_2__pOO (this p_request p_response)
+# jsig RequestHandler__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse i64 i64 i64 -> i64
+fn RequestHandler__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse (this p_request p_response)
     returning i64
     let this = (jI this)
     let p_request = (jI p_request)
@@ -124,27 +124,27 @@ fn RequestHandler__m_processRequest_2__pOO (this p_request p_response)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RequestHandler__m_doGet_2__pOO i64 i64 i64 -> i64
-fn RequestHandler__m_doGet_2__pOO (this p_request p_response)
+# jsig RequestHandler__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse i64 i64 i64 -> i64
+fn RequestHandler__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse (this p_request p_response)
     returning i64
     let this = (jI this)
     let p_request = (jI p_request)
     let p_response = (jI p_response)
     local l_request : i64 = p_request
     local l_response : i64 = p_response
-    (jm_processRequest_2__hOO this (deref l_request) (deref l_response))
+    (jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse this (deref l_request) (deref l_response))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RequestHandler__m_doPost_2__pOO i64 i64 i64 -> i64
-fn RequestHandler__m_doPost_2__pOO (this p_request p_response)
+# jsig RequestHandler__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse i64 i64 i64 -> i64
+fn RequestHandler__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse (this p_request p_response)
     returning i64
     let this = (jI this)
     let p_request = (jI p_request)
     let p_response = (jI p_response)
     local l_request : i64 = p_request
     local l_response : i64 = p_response
-    (jm_processRequest_2__hOO this (deref l_request) (deref l_response))
+    (jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse this (deref l_request) (deref l_response))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

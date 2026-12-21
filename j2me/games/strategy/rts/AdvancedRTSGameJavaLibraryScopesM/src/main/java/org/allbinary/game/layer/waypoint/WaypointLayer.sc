@@ -57,10 +57,10 @@ fn WaypointLayer__init_10 (this p_remoteInfo p_parentLayer p_groupInterface p_ro
     if ((deref jexc) != 0:i64)
         return 0:i64
     (WaypointLayer__initFields this)
-    (jm_setCollidableInferface_1__hO this (CollidableWaypointBehavior__new_1 1:i64))
+    (jm_setCollidableInferface_1__hO__xCollidableWaypointBehavior this (CollidableWaypointBehavior__new_1 1:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setWaypoint_1__hO (jm_getWaypointBehavior_0 this) (Waypoint__new_2 this (AttackSound__s_getInstance_0)))
+    (jm_setWaypoint_1__hO__xWaypoint (jm_getWaypointBehavior_0 this) (Waypoint__new_2 this (AttackSound__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setAnimationInterface_1__hU this (WaypointLayer__uget_indexedButShouldBeRotationAnimationInterface this))
@@ -86,31 +86,31 @@ fn WaypointLayer__new_10 (p_remoteInfo p_parentLayer p_groupInterface p_rootName
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig WaypointLayer__m_construct_1__pO i64 i64 -> i64
-fn WaypointLayer__m_construct_1__pO (this p_rtsPlayerLayerInterface)
+# jsig WaypointLayer__m_construct_1__pO__xRTSPlayerLayerInterface i64 i64 -> i64
+fn WaypointLayer__m_construct_1__pO__xRTSPlayerLayerInterface (this p_rtsPlayerLayerInterface)
     returning i64
     let this = (jI this)
     let p_rtsPlayerLayerInterface = (jI p_rtsPlayerLayerInterface)
     local l_rtsPlayerLayerInterface : i64 = p_rtsPlayerLayerInterface
     (WaypointLayer__uset_percentCompleteP this 100:i64)
-    (jm_initVisibility_1__hO this (deref l_rtsPlayerLayerInterface))
+    (jm_initVisibility_1__hO__xRTSPlayerLayerInterface this (deref l_rtsPlayerLayerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WaypointLayer__m_paint_1__pO i64 i64 -> i64
-fn WaypointLayer__m_paint_1__pO (this p_graphics)
+# jsig WaypointLayer__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn WaypointLayer__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
     if (jt (jm_isVisible_0 this))
-        (AdvancedRTSGameLayer__m_paint_1__hO this (deref l_graphics))
+        (AdvancedRTSGameLayer__m_paint_1__hO__xGraphics this (deref l_graphics))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     return 0:i64
-# jsig WaypointLayer__m_processTick_1__pO i64 i64 -> i64
-fn WaypointLayer__m_processTick_1__pO (this p_allBinaryLayerManager)
+# jsig WaypointLayer__m_processTick_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn WaypointLayer__m_processTick_1__pO__xAllBinaryLayerManager (this p_allBinaryLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)

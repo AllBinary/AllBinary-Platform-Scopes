@@ -152,7 +152,7 @@ fn AddFileValidationView__m_isValid_0 (this)
         local l_downloadableFileObject : i64 = (jm_get_1__hU (jm_getRequestHashMap_0 this) (DownloadItemData__sget_FILE))
         if ((deref jexc) != 0:i64)
             break;
-        if (jt (jm_isValid_1__hO (HttpFileUploadUtil__s_getInstance_0) (deref l_downloadableFileObject)))
+        if (jt (jm_isValid_1__hO__xAny (HttpFileUploadUtil__s_getInstance_0) (deref l_downloadableFileObject)))
             local l_fileItem : i64 = (deref l_downloadableFileObject)
             local l_fileName : i64 = (jm_getName_0 (deref l_fileItem))
             if ((deref jexc) != 0:i64)
@@ -160,13 +160,13 @@ fn AddFileValidationView__m_isValid_0 (this)
             local l_size : i64 = (jm_getSize_0 (deref l_fileItem))
             if ((deref jexc) != 0:i64)
                 break;
-            (HttpFileUploadUtil__s_log_1__hO (deref l_fileItem))
+            (HttpFileUploadUtil__s_log_1__hO__xFileItem (deref l_fileItem))
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jb ((jm_isValid_2__hSL this (deref l_fileName) (deref l_size)) == 0:i64)))
                 return 0:i64
             else
-                (jm_processFile_1__hO this (deref l_fileItem))
+                (jm_processFile_1__hO__xFileItem this (deref l_fileItem))
                 if ((deref jexc) != 0:i64)
                     break;
                 (jm_put_2__hSS (jm_getRequestHashMap_0 this) (DownloadItemData__sget_SIZE) (jr_strOfLong (deref l_size)))
@@ -182,7 +182,7 @@ fn AddFileValidationView__m_isValid_0 (this)
         local l_licenseFileObject : i64 = (jm_get_1__hS (jm_getRequestHashMap_0 this) (DownloadItemData__sget_LICENSE_FILE))
         if ((deref jexc) != 0:i64)
             break;
-        if (jt (jm_isValid_1__hO (HttpFileUploadUtil__s_getInstance_0) (deref l_licenseFileObject)))
+        if (jt (jm_isValid_1__hO__xAny (HttpFileUploadUtil__s_getInstance_0) (deref l_licenseFileObject)))
             local l_fileItem : i64 = (deref l_licenseFileObject)
             local l_fileName : i64 = (jm_getName_0 (deref l_fileItem))
             if ((deref jexc) != 0:i64)
@@ -190,13 +190,13 @@ fn AddFileValidationView__m_isValid_0 (this)
             local l_size : i64 = (jm_getSize_0 (deref l_fileItem))
             if ((deref jexc) != 0:i64)
                 break;
-            (HttpFileUploadUtil__s_log_1__hO (deref l_fileItem))
+            (HttpFileUploadUtil__s_log_1__hO__xFileItem (deref l_fileItem))
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jb ((jm_isValid_2__hSL this (deref l_fileName) (deref l_size)) == 0:i64)))
                 _;
             else
-                (jm_processFile_1__hO this (deref l_fileItem))
+                (jm_processFile_1__hO__xFileItem this (deref l_fileItem))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
@@ -209,7 +209,7 @@ fn AddFileValidationView__m_isValid_0 (this)
         local l_extraFilesObject : i64 = (jm_get_1__hS (jm_getRequestHashMap_0 this) (DownloadItemData__sget_EXTRA_FILES))
         if ((deref jexc) != 0:i64)
             break;
-        if (jt (jm_isValid_1__hO (HttpFileUploadUtil__s_getInstance_0) (deref l_extraFilesObject)))
+        if (jt (jm_isValid_1__hO__xAny (HttpFileUploadUtil__s_getInstance_0) (deref l_extraFilesObject)))
             local l_fileItem : i64 = (deref l_extraFilesObject)
             local l_fileName : i64 = (jm_getName_0 (deref l_fileItem))
             if ((deref jexc) != 0:i64)
@@ -217,16 +217,16 @@ fn AddFileValidationView__m_isValid_0 (this)
             local l_size : i64 = (jm_getSize_0 (deref l_fileItem))
             if ((deref jexc) != 0:i64)
                 break;
-            (HttpFileUploadUtil__s_log_1__hO (deref l_fileItem))
+            (HttpFileUploadUtil__s_log_1__hO__xFileItem (deref l_fileItem))
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jb ((jm_isValid_2__hSL this (deref l_fileName) (deref l_size)) == 0:i64)))
                 _;
             else
-                (jm_processFile_1__hO this (deref l_fileItem))
+                (jm_processFile_1__hO__xFileItem this (deref l_fileItem))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_unzip_1__hO this (deref l_fileItem))
+                (jm_unzip_1__hO__xFileItem this (deref l_fileItem))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
@@ -299,8 +299,8 @@ fn AddFileValidationView__m_toValidationInfoDoc_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig AddFileValidationView__m_toValidationInfoNode_1__pO i64 i64 -> i64
-fn AddFileValidationView__m_toValidationInfoNode_1__pO (this p_document)
+# jsig AddFileValidationView__m_toValidationInfoNode_1__pO__xDocument i64 i64 -> i64
+fn AddFileValidationView__m_toValidationInfoNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -369,7 +369,7 @@ fn AddFileValidationView__m_validationInfo_0 (this)
         local l_downloadableFileObject : i64 = (jm_get_1__hU (jm_getRequestHashMap_0 this) (DownloadItemData__sget_FILE))
         if ((deref jexc) != 0:i64)
             break;
-        if (jt (jm_isValid_1__hO (HttpFileUploadUtil__s_getInstance_0) (deref l_downloadableFileObject)))
+        if (jt (jm_isValid_1__hO__xAny (HttpFileUploadUtil__s_getInstance_0) (deref l_downloadableFileObject)))
             local l_fileItem : i64 = (deref l_downloadableFileObject)
             local l_fileName : i64 = (jm_getName_0 (deref l_fileItem))
             if ((deref jexc) != 0:i64)
@@ -377,7 +377,7 @@ fn AddFileValidationView__m_validationInfo_0 (this)
             local l_size : i64 = (jm_getSize_0 (deref l_fileItem))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_validationInfo_3__hOSL this (deref l_stringBuffer) (deref l_fileName) (deref l_size))
+            (jm_validationInfo_3__hOSL__xStringMaker_String_long this (deref l_stringBuffer) (deref l_fileName) (deref l_size))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -392,7 +392,7 @@ fn AddFileValidationView__m_validationInfo_0 (this)
         local l_licenseFileObject : i64 = (jm_get_1__hS (jm_getRequestHashMap_0 this) (DownloadItemData__sget_LICENSE_FILE))
         if ((deref jexc) != 0:i64)
             break;
-        if (jt (jm_isValid_1__hO (HttpFileUploadUtil__s_getInstance_0) (deref l_licenseFileObject)))
+        if (jt (jm_isValid_1__hO__xAny (HttpFileUploadUtil__s_getInstance_0) (deref l_licenseFileObject)))
             local l_fileItem : i64 = (deref l_licenseFileObject)
             local l_fileName : i64 = (jm_getName_0 (deref l_fileItem))
             if ((deref jexc) != 0:i64)
@@ -400,7 +400,7 @@ fn AddFileValidationView__m_validationInfo_0 (this)
             local l_size : i64 = (jm_getSize_0 (deref l_fileItem))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_validationInfo_3__hOSL this (deref l_stringBuffer) (deref l_fileName) (deref l_size))
+            (jm_validationInfo_3__hOSL__xStringMaker_String_long this (deref l_stringBuffer) (deref l_fileName) (deref l_size))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -409,7 +409,7 @@ fn AddFileValidationView__m_validationInfo_0 (this)
         local l_extraFilesObject : i64 = (jm_get_1__hS (jm_getRequestHashMap_0 this) (DownloadItemData__sget_EXTRA_FILES))
         if ((deref jexc) != 0:i64)
             break;
-        if (jt (jm_isValid_1__hO (HttpFileUploadUtil__s_getInstance_0) (deref l_extraFilesObject)))
+        if (jt (jm_isValid_1__hO__xAny (HttpFileUploadUtil__s_getInstance_0) (deref l_extraFilesObject)))
             local l_fileItem : i64 = (deref l_extraFilesObject)
             local l_fileName : i64 = (jm_getName_0 (deref l_fileItem))
             if ((deref jexc) != 0:i64)
@@ -417,7 +417,7 @@ fn AddFileValidationView__m_validationInfo_0 (this)
             local l_size : i64 = (jm_getSize_0 (deref l_fileItem))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_validationInfo_3__hOSL this (deref l_stringBuffer) (deref l_fileName) (deref l_size))
+            (jm_validationInfo_3__hOSL__xStringMaker_String_long this (deref l_stringBuffer) (deref l_fileName) (deref l_size))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -535,8 +535,8 @@ fn AddFileValidationView__m_isValid_2__pSL (this p_fileName p_size)
             _;
         return 0:i64
     return 1:i64
-# jsig AddFileValidationView__m_validationInfo_3__pOSL i64 i64 i64 i64 -> i64
-fn AddFileValidationView__m_validationInfo_3__pOSL (this p_stringBuffer p_fileName p_size)
+# jsig AddFileValidationView__m_validationInfo_3__pOSL__xStringMaker_String_long i64 i64 i64 i64 -> i64
+fn AddFileValidationView__m_validationInfo_3__pOSL__xStringMaker_String_long (this p_stringBuffer p_fileName p_size)
     returning i64
     let this = (jI this)
     let p_stringBuffer = (jI p_stringBuffer)

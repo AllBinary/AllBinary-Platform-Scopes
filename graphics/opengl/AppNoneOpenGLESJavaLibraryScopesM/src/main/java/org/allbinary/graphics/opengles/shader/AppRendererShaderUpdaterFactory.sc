@@ -80,8 +80,8 @@ fn AppRendererShaderUpdaterFactory__m_getTestShaders_0 (this)
     returning i64
     let this = (jI this)
     return (AppRendererShaderUpdaterFactory__uget_shaderOpenGLProcessorArray this)
-# jsig AppRendererShaderUpdaterFactory__m_setShaderComposite_1__pO i64 i64 -> i64
-fn AppRendererShaderUpdaterFactory__m_setShaderComposite_1__pO (this p_object3d)
+# jsig AppRendererShaderUpdaterFactory__m_setShaderComposite_1__pO__xAny i64 i64 -> i64
+fn AppRendererShaderUpdaterFactory__m_setShaderComposite_1__pO__xAny (this p_object3d)
     returning i64
     let this = (jI this)
     let p_object3d = (jI p_object3d)

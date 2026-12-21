@@ -123,8 +123,8 @@ fn GenericStoreTransformInfoObjectConfig__new_4 (p_abeClientInformation p_transf
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig GenericStoreTransformInfoObjectConfig__m_generate_1__pO i64 i64 -> i64
-fn GenericStoreTransformInfoObjectConfig__m_generate_1__pO (this p_objectConfigDocument)
+# jsig GenericStoreTransformInfoObjectConfig__m_generate_1__pO__xDocument i64 i64 -> i64
+fn GenericStoreTransformInfoObjectConfig__m_generate_1__pO__xDocument (this p_objectConfigDocument)
     returning i64
     let this = (jI this)
     let p_objectConfigDocument = (jI p_objectConfigDocument)
@@ -153,15 +153,15 @@ fn GenericStoreTransformInfoObjectConfig__m_generate_1__pO (this p_objectConfigD
     local l_transformInfoHttpStoreInterface : i64 = (jm_getTransformInfoInterface_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_objectConfigDocumentString : i64 = (XmlDocumentHelper__s_toString_1__hO (deref l_objectConfigDocument))
+    local l_objectConfigDocumentString : i64 = (XmlDocumentHelper__s_toString_1__hO__xDocument (deref l_objectConfigDocument))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_replaceHashMap : i64 = (jm_createReplaceHashMap_2__hOS this (deref l_transformInfoHttpStoreInterface) (deref l_objectConfigDocumentString))
+    local l_replaceHashMap : i64 = (jm_createReplaceHashMap_2__hOS__xTransformInfoHttp_String this (deref l_transformInfoHttpStoreInterface) (deref l_objectConfigDocumentString))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (jm_generate_2__hSO this (deref l_objectConfigDocumentString) (deref l_replaceHashMap))
-# jsig GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS i64 i64 i64 -> i64
-fn GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS (this p_transformInfoHttpStoreInterface p_objectConfigDocumentString)
+    return (jm_generate_2__hSO__xString_HashMap this (deref l_objectConfigDocumentString) (deref l_replaceHashMap))
+# jsig GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS__xTransformInfoHttp_String i64 i64 i64 -> i64
+fn GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS__xTransformInfoHttp_String (this p_transformInfoHttpStoreInterface p_objectConfigDocumentString)
     returning i64
     let this = (jI this)
     let p_transformInfoHttpStoreInterface = (jI p_transformInfoHttpStoreInterface)
@@ -171,7 +171,7 @@ fn GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS (this p_
     local l_storeName : i64 = (jm_getStoreName_0 (deref l_transformInfoHttpStoreInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_hashMap : i64 = (jm_createHashMap_2__hOS this (deref l_transformInfoHttpStoreInterface) (deref l_objectConfigDocumentString))
+    local l_hashMap : i64 = (jm_createHashMap_2__hOS__xTransformInfoHttp_String this (deref l_transformInfoHttpStoreInterface) (deref l_objectConfigDocumentString))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_transformInfoObjectConfigData : i64 = (TransformInfoObjectConfigData__s_getInstance_0)
@@ -187,8 +187,8 @@ fn GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS (this p_
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_hashMap)
-# jsig GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS i64 i64 i64 -> i64
-fn GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS (this p_transformInfoHttpStoreInterface p_objectConfigDocumentString)
+# jsig GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS__xTransformInfoHttp_String i64 i64 i64 -> i64
+fn GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS__xTransformInfoHttp_String (this p_transformInfoHttpStoreInterface p_objectConfigDocumentString)
     returning i64
     let this = (jI this)
     let p_transformInfoHttpStoreInterface = (jI p_transformInfoHttpStoreInterface)
@@ -204,7 +204,7 @@ fn GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS (this p_transfo
     local l_propertiesHashMap : i64 = (jm_getPropertiesHashMap_0 (deref l_transformInfoHttpStoreInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_templateNameOverride : i64 = (jm_getNonNull_1__hO (StringUtil__s_getInstance_0) (jm_get_1__hS (deref l_propertiesHashMap) (jgetf_PARTIAL (TransformInfoData__s_getInstance_0))))
+    local l_templateNameOverride : i64 = (jm_getNonNull_1__hO__xString (StringUtil__s_getInstance_0) (jm_get_1__hS (deref l_propertiesHashMap) (jgetf_PARTIAL (TransformInfoData__s_getInstance_0))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_VIEW (LogConfigTypeFactory__s_getInstance_0))))
@@ -242,8 +242,8 @@ fn GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS (this p_transfo
             return 0:i64
         _;
     return (deref l_hashMap)
-# jsig GenericStoreTransformInfoObjectConfig__m_generate_2__pSO i64 i64 i64 -> i64
-fn GenericStoreTransformInfoObjectConfig__m_generate_2__pSO (this p_objectConfigDocumentString p_hashMap)
+# jsig GenericStoreTransformInfoObjectConfig__m_generate_2__pSO__xString_HashMap i64 i64 i64 -> i64
+fn GenericStoreTransformInfoObjectConfig__m_generate_2__pSO__xString_HashMap (this p_objectConfigDocumentString p_hashMap)
     returning i64
     let this = (jI this)
     let p_objectConfigDocumentString = (jI p_objectConfigDocumentString)
@@ -257,7 +257,7 @@ fn GenericStoreTransformInfoObjectConfig__m_generate_2__pSO (this p_objectConfig
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_VIEW (LogConfigTypeFactory__s_getInstance_0))))
-        (jm_putF_3__hSOS (GenericStoreTransformInfoObjectConfig__uget_logUtil this) (jr_concat (jr_str "Final ObjectConfig: ") (XmlDocumentHelper__s_toString_1__hO (deref l_newObjectConfigDocument))) this (jr_str "generate()"))
+        (jm_putF_3__hSOS (GenericStoreTransformInfoObjectConfig__uget_logUtil this) (jr_concat (jr_str "Final ObjectConfig: ") (XmlDocumentHelper__s_toString_1__hO__xDocument (deref l_newObjectConfigDocument))) this (jr_str "generate()"))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;

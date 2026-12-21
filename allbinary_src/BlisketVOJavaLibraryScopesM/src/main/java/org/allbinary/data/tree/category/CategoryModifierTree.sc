@@ -65,8 +65,8 @@ fn CategoryModifierTree__new_1 (p_categoryFactoryInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CategoryModifierTree__m_insert_2__pOO i64 i64 i64 -> i64
-fn CategoryModifierTree__m_insert_2__pOO (this p_parentCategoryInterface p_newChildCategoryInterface)
+# jsig CategoryModifierTree__m_insert_2__pOO__xCategoryInterface_CategoryInterface i64 i64 i64 -> i64
+fn CategoryModifierTree__m_insert_2__pOO__xCategoryInterface_CategoryInterface (this p_parentCategoryInterface p_newChildCategoryInterface)
     returning i64
     let this = (jI this)
     let p_parentCategoryInterface = (jI p_parentCategoryInterface)
@@ -80,13 +80,13 @@ fn CategoryModifierTree__m_insert_2__pOO (this p_parentCategoryInterface p_newCh
                 break;
             _;
         if (jt (jm_booleanValue_0 (jm_isValid_0 (deref l_parentCategoryInterface))))
-            (jm_addChild_1__hO (deref l_parentCategoryInterface) (deref l_newChildCategoryInterface))
+            (jm_addChild_1__hO__xCategoryInterface (deref l_parentCategoryInterface) (deref l_newChildCategoryInterface))
             if ((deref jexc) != 0:i64)
                 break;
             local l_directoryToBeCreatedAbPath : i64 = (AbPath__new_2 (jr_concat (jm_toString_0 (jm_getRootFilePath_0 (deref l_newChildCategoryInterface))) (jm_toString_0 (jm_getPath_0 (deref l_newChildCategoryInterface)))) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_create_1__hO (CategoryModifierTree__uget_directory this) (deref l_directoryToBeCreatedAbPath))
+            (jm_create_1__hO__xAbPath (CategoryModifierTree__uget_directory this) (deref l_directoryToBeCreatedAbPath))
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_CATEGORY (LogConfigTypeFactory__s_getInstance_0))))
@@ -94,10 +94,10 @@ fn CategoryModifierTree__m_insert_2__pOO (this p_parentCategoryInterface p_newCh
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
-            (jm_save_1__hO this (deref l_parentCategoryInterface))
+            (jm_save_1__hO__xCategoryInterface this (deref l_parentCategoryInterface))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_save_1__hO this (deref l_newChildCategoryInterface))
+            (jm_save_1__hO__xCategoryInterface this (deref l_newChildCategoryInterface))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -119,8 +119,8 @@ fn CategoryModifierTree__m_insert_2__pOO (this p_parentCategoryInterface p_newCh
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CategoryModifierTree__m_delete_2__pOO i64 i64 i64 -> i64
-fn CategoryModifierTree__m_delete_2__pOO (this p_parentCategoryInterface p_existingChildCategoryInterface)
+# jsig CategoryModifierTree__m_delete_2__pOO__xCategoryInterface_CategoryInterface i64 i64 i64 -> i64
+fn CategoryModifierTree__m_delete_2__pOO__xCategoryInterface_CategoryInterface (this p_parentCategoryInterface p_existingChildCategoryInterface)
     returning i64
     let this = (jI this)
     let p_parentCategoryInterface = (jI p_parentCategoryInterface)
@@ -129,22 +129,22 @@ fn CategoryModifierTree__m_delete_2__pOO (this p_parentCategoryInterface p_exist
     local l_existingChildCategoryInterface : i64 = p_existingChildCategoryInterface
     loop ()
         if (jt (jm_booleanValue_0 (jm_isValid_0 (deref l_parentCategoryInterface))))
-            (jm_addChild_1__hO (deref l_parentCategoryInterface) (deref l_existingChildCategoryInterface))
+            (jm_addChild_1__hO__xCategoryInterface (deref l_parentCategoryInterface) (deref l_existingChildCategoryInterface))
             if ((deref jexc) != 0:i64)
                 break;
             local l_directoryToBeDeletedAbPath : i64 = (AbPath__new_2 (jr_concat (jm_toString_0 (jm_getRootFilePath_0 (deref l_existingChildCategoryInterface))) (jm_toString_0 (jm_getPath_0 (deref l_existingChildCategoryInterface)))) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_delete_1__hO this (deref l_existingChildCategoryInterface))
+            (jm_delete_1__hO__xCategoryInterface this (deref l_existingChildCategoryInterface))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_removeChild_1__hO (deref l_parentCategoryInterface) (deref l_existingChildCategoryInterface))
+            (jm_removeChild_1__hO__xCategoryInterface (deref l_parentCategoryInterface) (deref l_existingChildCategoryInterface))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_save_1__hO this (deref l_parentCategoryInterface))
+            (jm_save_1__hO__xCategoryInterface this (deref l_parentCategoryInterface))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_remove_1__hO (CategoryModifierTree__uget_directory this) (deref l_directoryToBeDeletedAbPath))
+            (jm_remove_1__hO__xAbPath (CategoryModifierTree__uget_directory this) (deref l_directoryToBeDeletedAbPath))
             if ((deref jexc) != 0:i64)
                 break;
             _;

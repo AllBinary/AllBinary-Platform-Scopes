@@ -54,8 +54,8 @@ fn InputAutomationModuleServiceFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig InputAutomationModuleServiceFactory__m_getService_2__pOO i64 i64 i64 -> i64
-fn InputAutomationModuleServiceFactory__m_getService_2__pOO (this p_bundle p_registration)
+# jsig InputAutomationModuleServiceFactory__m_getService_2__pOO__xBundle_ServiceRegistration i64 i64 i64 -> i64
+fn InputAutomationModuleServiceFactory__m_getService_2__pOO__xBundle_ServiceRegistration (this p_bundle p_registration)
     returning i64
     let this = (jI this)
     let p_bundle = (jI p_bundle)
@@ -66,8 +66,8 @@ fn InputAutomationModuleServiceFactory__m_getService_2__pOO (this p_bundle p_reg
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (InputAutomationModuleService__new_1 (jm_getInputAutomationModuleInterfaceArray_0 this))
-# jsig InputAutomationModuleServiceFactory__m_ungetService_3__pOOO i64 i64 i64 i64 -> i64
-fn InputAutomationModuleServiceFactory__m_ungetService_3__pOOO (this p_bundle p_registration p_service)
+# jsig InputAutomationModuleServiceFactory__m_ungetService_3__pOOO__xBundle_ServiceRegistration_Any i64 i64 i64 i64 -> i64
+fn InputAutomationModuleServiceFactory__m_ungetService_3__pOOO__xBundle_ServiceRegistration_Any (this p_bundle p_registration p_service)
     returning i64
     let this = (jI this)
     let p_bundle = (jI p_bundle)
@@ -82,8 +82,8 @@ fn InputAutomationModuleServiceFactory__m_getInputAutomationModuleInterfaceArray
     returning i64
     let this = (jI this)
     return (InputAutomationModuleServiceFactory__uget_inputAutomationModuleInterfaceArray this)
-# jsig InputAutomationModuleServiceFactory__m_setInputAutomationModuleInterfaceArray_1__pA i64 i64 -> i64
-fn InputAutomationModuleServiceFactory__m_setInputAutomationModuleInterfaceArray_1__pA (this p_inputAutomationModuleInterfaceArray)
+# jsig InputAutomationModuleServiceFactory__m_setInputAutomationModuleInterfaceArray_1__pA__xInputAutomationModuleFactoryInterfaceA i64 i64 -> i64
+fn InputAutomationModuleServiceFactory__m_setInputAutomationModuleInterfaceArray_1__pA__xInputAutomationModuleFactoryInterfaceA (this p_inputAutomationModuleInterfaceArray)
     returning i64
     let this = (jI this)
     let p_inputAutomationModuleInterfaceArray = (jI p_inputAutomationModuleInterfaceArray)

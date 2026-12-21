@@ -66,8 +66,8 @@ fn ImageScaleUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageScaleUtil__m_createImage2_7__pOODDDDZ i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn ImageScaleUtil__m_createImage2_7__pOODDDDZ (this p_imageCache p_originalImage p_scaleNominatorX p_scaleDenominatorX p_scaleNominatorY p_scaleDenominatorY p_cached)
+# jsig ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean (this p_imageCache p_originalImage p_scaleNominatorX p_scaleDenominatorX p_scaleNominatorY p_scaleDenominatorY p_cached)
     returning i64
     let this = (jI this)
     let p_imageCache = (jI p_imageCache)
@@ -84,9 +84,9 @@ fn ImageScaleUtil__m_createImage2_7__pOODDDDZ (this p_imageCache p_originalImage
     local l_scaleNominatorY : i64 = p_scaleNominatorY
     local l_scaleDenominatorY : i64 = p_scaleDenominatorY
     local l_cached : i64 = p_cached
-    return (jm_createImage3_8__hOODDDDZZ this (deref l_imageCache) (deref l_originalImage) (deref l_scaleNominatorX) (deref l_scaleDenominatorX) (deref l_scaleNominatorY) (deref l_scaleDenominatorY) (deref l_cached) 1:i64)
-# jsig ImageScaleUtil__m_createImage3_8__pOODDDDZZ i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn ImageScaleUtil__m_createImage3_8__pOODDDDZZ (this p_imageCache p_originalImage p_scaleNominatorX p_scaleDenominatorX p_scaleNominatorY p_scaleDenominatorY p_cached p_mutable)
+    return (jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean this (deref l_imageCache) (deref l_originalImage) (deref l_scaleNominatorX) (deref l_scaleDenominatorX) (deref l_scaleNominatorY) (deref l_scaleDenominatorY) (deref l_cached) 1:i64)
+# jsig ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean (this p_imageCache p_originalImage p_scaleNominatorX p_scaleDenominatorX p_scaleNominatorY p_scaleDenominatorY p_cached p_mutable)
     returning i64
     let this = (jI this)
     let p_imageCache = (jI p_imageCache)

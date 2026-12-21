@@ -83,8 +83,8 @@ fn DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_2 (p_filterS
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_1__pO i64 i64 -> i64
-fn DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_1__pO (this p_file)
+# jsig DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_1__pO__xAbFile i64 i64 -> i64
+fn DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_1__pO__xAbFile (this p_file)
     returning i64
     let this = (jI this)
     let p_file = (jI p_file)
@@ -92,11 +92,11 @@ fn DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_1__pO (t
     if (jt (jm_isDirectory_0 (deref l_file)))
         return 1:i64
     if (jt (jb ((jt (jb ((DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_includesString this) == 0:i64))) or (jt (jb ((jm_indexOf_1__hS (jm_getAbsolutePath_0 (deref l_file)) (DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_includesString this)) >= 0:i64))))))
-        return (IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO this (deref l_file))
+        return (IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO__xAbFile this (deref l_file))
     else
         return 0:i64
-# jsig DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS i64 i64 i64 -> i64
-fn DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS (this p_file p_fileNameString)
+# jsig DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS__xAbFile_String i64 i64 i64 -> i64
+fn DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS__xAbFile_String (this p_file p_fileNameString)
     returning i64
     let this = (jI this)
     let p_file = (jI p_file)
@@ -106,10 +106,10 @@ fn DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS (
     local l_filePath : i64 = (jm_getPath_0 (deref l_file))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    if (jt (IncludeFileExtensionsBooleanFileVisitor__m_visit_2__hOS this (deref l_file) (deref l_fileNameString)))
+    if (jt (IncludeFileExtensionsBooleanFileVisitor__m_visit_2__hOS__xAbFile_String this (deref l_file) (deref l_fileNameString)))
         if (jt (jnot (jb ((jt (jb ((jt (jm_contains_1__hS (deref l_filePath) (jgetf_APPLICATION (DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings this)))) or (jt (jm_contains_1__hS (deref l_filePath) (jgetf_APP (DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings this))))))) or (jt (jm_contains_1__hS (deref l_filePath) (jgetf_HTML_TEMP (DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings this))))))))
             if (jt (jnot (jb ((jt (jm_contains_1__hS (deref l_filePath) (jgetf_TARGET_PATH_WINDOWS (DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings this)))) or (jt (jm_contains_1__hS (deref l_filePath) (jgetf_TARGET_PATH_UNIX (DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings this))))))))
-                if (jt (jm_isTracked_1__hO (DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_gitProcessHelper this) (deref l_file)))
+                if (jt (jm_isTracked_1__hO__xAbFile (DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_gitProcessHelper this) (deref l_file)))
                     return 1:i64
                 else
                     _;

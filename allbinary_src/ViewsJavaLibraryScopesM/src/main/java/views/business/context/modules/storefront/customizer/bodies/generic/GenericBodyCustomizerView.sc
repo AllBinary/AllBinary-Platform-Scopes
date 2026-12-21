@@ -72,15 +72,15 @@ fn GenericBodyCustomizerView__new_1 (p_transformInfoInterface)
 fn GenericBodyCustomizerView__m_addDomNodeInterfaces_0 (this)
     returning i64
     let this = (jI this)
-    (jm_addDomNodeInterface_1__hO this (GenericBodyCustomizerView__uget_body this))
+    (jm_addDomNodeInterface_1__hO__xDomNodeInterface this (GenericBodyCustomizerView__uget_body this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addDomNodeInterface_1__hO this this)
+    (jm_addDomNodeInterface_1__hO__xDomNodeInterface this this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GenericBodyCustomizerView__m_toXmlNode_1__pO i64 i64 -> i64
-fn GenericBodyCustomizerView__m_toXmlNode_1__pO (this p_document)
+# jsig GenericBodyCustomizerView__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn GenericBodyCustomizerView__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -91,7 +91,7 @@ fn GenericBodyCustomizerView__m_toXmlNode_1__pO (this p_document)
     if (jt (jm_isEmpty_1__hS (StringValidationUtil__s_getInstance_0) (deref l_pageName)))
         l_pageName = (GenericBodyCustomizerView__sget_NAME)
         _;
-    return (ModDomHelper__s_createNameValueNodes_3__hOSS (deref l_document) (jgetf_NAME (PageData__s_getInstance_0)) (deref l_pageName))
+    return (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String (deref l_document) (jgetf_NAME (PageData__s_getInstance_0)) (deref l_pageName))
 # jsig GenericBodyCustomizerView__m_view_0 i64 -> i64
 fn GenericBodyCustomizerView__m_view_0 (this)
     returning i64

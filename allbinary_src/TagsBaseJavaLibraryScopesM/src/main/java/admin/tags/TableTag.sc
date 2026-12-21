@@ -73,8 +73,8 @@ fn TableTag__m_isEnabled_0 (this)
             return 1:i64
         _;
     return 0:i64
-# jsig TableTag__m_setTagHelperFactory_1__pO i64 i64 -> i64
-fn TableTag__m_setTagHelperFactory_1__pO (this p_tagHelperFactoryInterface)
+# jsig TableTag__m_setTagHelperFactory_1__pO__xTagHelperFactoryInterface i64 i64 -> i64
+fn TableTag__m_setTagHelperFactory_1__pO__xTagHelperFactoryInterface (this p_tagHelperFactoryInterface)
     returning i64
     let this = (jI this)
     let p_tagHelperFactoryInterface = (jI p_tagHelperFactoryInterface)
@@ -86,8 +86,8 @@ fn TableTag__m_getTagHelperFactoryInterface_0 (this)
     returning i64
     let this = (jI this)
     return (TableTag__uget_tagHelperFactoryInterface this)
-# jsig TableTag__m_setTagRequestHelperFactory_1__pO i64 i64 -> i64
-fn TableTag__m_setTagRequestHelperFactory_1__pO (this p_tagHelperFactoryInterface)
+# jsig TableTag__m_setTagRequestHelperFactory_1__pO__xTagHelperFactoryInterface i64 i64 -> i64
+fn TableTag__m_setTagRequestHelperFactory_1__pO__xTagHelperFactoryInterface (this p_tagHelperFactoryInterface)
     returning i64
     let this = (jI this)
     let p_tagHelperFactoryInterface = (jI p_tagHelperFactoryInterface)
@@ -99,8 +99,8 @@ fn TableTag__m_getTagRequestHelperFactoryInterface_0 (this)
     returning i64
     let this = (jI this)
     return (TableTag__uget_tagRequestHelperFactoryInterface this)
-# jsig TableTag__m_setCurrent_1__pO i64 i64 -> i64
-fn TableTag__m_setCurrent_1__pO (this p_current)
+# jsig TableTag__m_setCurrent_1__pO__xInteger i64 i64 -> i64
+fn TableTag__m_setCurrent_1__pO__xInteger (this p_current)
     returning i64
     let this = (jI this)
     let p_current = (jI p_current)
@@ -112,8 +112,8 @@ fn TableTag__m_getCurrent_0 (this)
     returning i64
     let this = (jI this)
     return (TableTag__uget_current this)
-# jsig TableTag__m_setTotal_1__pO i64 i64 -> i64
-fn TableTag__m_setTotal_1__pO (this p_total)
+# jsig TableTag__m_setTotal_1__pO__xInteger i64 i64 -> i64
+fn TableTag__m_setTotal_1__pO__xInteger (this p_total)
     returning i64
     let this = (jI this)
     let p_total = (jI p_total)

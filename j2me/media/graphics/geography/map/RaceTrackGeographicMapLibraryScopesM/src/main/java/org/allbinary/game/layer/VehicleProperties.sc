@@ -61,8 +61,8 @@ fn VehicleProperties__m_getVehicleFrictionProperties_0 (this)
     returning i64
     let this = (jI this)
     return (VehicleProperties__uget_vehicleFrictionProperties this)
-# jsig VehicleProperties__m_setVehicleFrictionProperties_1__pO i64 i64 -> i64
-fn VehicleProperties__m_setVehicleFrictionProperties_1__pO (this p_vehicleFrictionProperties)
+# jsig VehicleProperties__m_setVehicleFrictionProperties_1__pO__xVehicleFrictionProperties i64 i64 -> i64
+fn VehicleProperties__m_setVehicleFrictionProperties_1__pO__xVehicleFrictionProperties (this p_vehicleFrictionProperties)
     returning i64
     let this = (jI this)
     let p_vehicleFrictionProperties = (jI p_vehicleFrictionProperties)

@@ -72,8 +72,8 @@ fn ShaderUpdater__s_getInstance_0 ()
     returning i64
     (ShaderUpdater__clinit)
     return (ShaderUpdater__sget_instance)
-# jsig ShaderUpdater__m_onSurfaceCreated_2__pOO i64 i64 i64 -> i64
-fn ShaderUpdater__m_onSurfaceCreated_2__pOO (this p_gl p_eglConfig)
+# jsig ShaderUpdater__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig i64 i64 i64 -> i64
+fn ShaderUpdater__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig (this p_gl p_eglConfig)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)

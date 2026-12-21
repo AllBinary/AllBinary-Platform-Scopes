@@ -66,8 +66,8 @@ fn DropLayerProcessor__s_getInstance_0 ()
     returning i64
     (DropLayerProcessor__clinit)
     return (DropLayerProcessor__sget_LAYER_PROCESSOR)
-# jsig DropLayerProcessor__m_process_1__pO i64 i64 -> i64
-fn DropLayerProcessor__m_process_1__pO (this p_allBinaryLayerManager)
+# jsig DropLayerProcessor__m_process_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn DropLayerProcessor__m_process_1__pO__xAllBinaryLayerManager (this p_allBinaryLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)
@@ -81,12 +81,12 @@ fn DropLayerProcessor__m_process_1__pO (this p_allBinaryLayerManager)
     local l_layerInterface : i64 = 0:i64
     local l_dropLayerInterface : i64 = 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N70131 : bool = true
+    local jfirst_N70152 : bool = true
     loop ()
-        if (not (deref jfirst_N70131))
+        if (not (deref jfirst_N70152))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N70131 = false
+        jfirst_N70152 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_layerInterface = (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index))

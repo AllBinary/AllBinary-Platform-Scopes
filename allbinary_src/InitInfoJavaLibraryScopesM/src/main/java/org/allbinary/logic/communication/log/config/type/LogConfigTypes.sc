@@ -101,7 +101,7 @@ fn LogConfigTypes__s_init_0 ()
         (PreLogUtil__s_put_3__hSSS (jr_concat (jr_str "Number Of Log Config Type Names: ") (jr_strOfLong (jm_size_0 (deref l_logConfigTypeVector)))) (jr_str "LogConfigTypes") (jr_str "init()"))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_addAllList_1__hO (LogConfigTypes__sget_LOGGING) (deref l_logConfigTypeVector))
+        (jm_addAllList_1__hO__xBasicArrayList (LogConfigTypes__sget_LOGGING) (deref l_logConfigTypeVector))
         if ((deref jexc) != 0:i64)
             break;
         (jm_add_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_NETBEANS_MODULE (LogConfigTypeFactory__s_getInstance_0)))
@@ -127,14 +127,14 @@ fn LogConfigTypes__s_getInstance_1__pO (p_node)
     local l_nameValueNode : i64 = (DomSearchHelper__s_getNode_2__hSU (jgetf_NAME (LogConfigTypeData__s_getInstance_0)) (jm_getChildNodes_0 (deref l_node)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_name : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_nameValueNode))
+    local l_name : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_nameValueNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_descriptionValueNode : i64 = (DomSearchHelper__s_getNodeNoThrow_2__hSU (jgetf_DESCRIPTION (LogConfigTypeData__s_getInstance_0)) (jm_getChildNodes_0 (deref l_node)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_descriptionValueNode) != 0:i64)))
-        local l_description : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_descriptionValueNode))
+        local l_description : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_descriptionValueNode))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -144,12 +144,12 @@ fn LogConfigTypes__s_getInstance_1__pO (p_node)
         return 0:i64
     local l_logConfigType : i64 = 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N69269 : bool = true
+    local jfirst_N70397 : bool = true
     loop ()
-        if (not (deref jfirst_N69269))
+        if (not (deref jfirst_N70397))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N69269 = false
+        jfirst_N70397 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_logConfigType = (jm_get_1__hI (deref l_availableLogConfigTypes) (deref l_index))

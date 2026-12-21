@@ -61,12 +61,12 @@ fn SetLicenseInitInfo__init_1 (this p_options)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 1:i64
-    local jfirst_N68790 : bool = true
+    local jfirst_N70439 : bool = true
     loop ()
-        if (not (deref jfirst_N68790))
+        if (not (deref jfirst_N70439))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N68790 = false
+        jfirst_N70439 = false
         if (not (jt (jb ((deref l_index) < (jr_alen (deref l_options))))))
             break;
         (jm_add_1__hS (SetLicenseInitInfo__uget_vector this) (jr_aget (deref l_options) (deref l_index)))
@@ -97,8 +97,8 @@ fn SetLicenseInitInfo__m_getLicenseInitInfo_0 (this)
         return (jm_read_0 (deref l_licenseInitInfoUtil))
     else
         return (LicenseInitInfo__new_0)
-# jsig SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO i64 i64 -> i64
-fn SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO (this p_licenceServerVector)
+# jsig SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO__xBasicArrayList i64 i64 -> i64
+fn SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO__xBasicArrayList (this p_licenceServerVector)
     returning i64
     let this = (jI this)
     let p_licenceServerVector = (jI p_licenceServerVector)
@@ -137,7 +137,7 @@ fn SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO (this p_licenceServerVec
                 break;
         if ((deref jexc) != 0:i64)
             break;
-        (jm_write_1__hO (LicenseInitInfoUtil__s_getInstance_0) (deref l_licenseInitInfo))
+        (jm_write_1__hO__xLicenseInitInfo (LicenseInitInfoUtil__s_getInstance_0) (deref l_licenseInitInfo))
         if ((deref jexc) != 0:i64)
             break;
         (jm_read_0 (LicenseInitInfoUtil__s_getInstance_0))
@@ -166,7 +166,7 @@ fn SetLicenseInitInfo__s_main_1__pA (p_args)
     local l_initInfo : i64 = (SetLicenseInitInfo__new_1 (deref l_args))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_createNewLicenseInitInfo_1__hO (deref l_initInfo) (BasicArrayListD__new_0))
+    (jm_createNewLicenseInitInfo_1__hO__xBasicArrayListD (deref l_initInfo) (BasicArrayListD__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

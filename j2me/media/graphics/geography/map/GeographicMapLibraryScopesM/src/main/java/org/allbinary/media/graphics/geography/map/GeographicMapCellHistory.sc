@@ -95,8 +95,8 @@ fn GeographicMapCellHistory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig GeographicMapCellHistory__m_updateMeasurement_1__pO i64 i64 -> i64
-fn GeographicMapCellHistory__m_updateMeasurement_1__pO (this p_graphics)
+# jsig GeographicMapCellHistory__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn GeographicMapCellHistory__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -126,8 +126,8 @@ fn GeographicMapCellHistory__m_getSize_0 (this)
     returning i64
     let this = (jI this)
     return (jm_size_0 (GeographicMapCellHistory__uget_list this))
-# jsig GeographicMapCellHistory__m_trackAll_1__pO i64 i64 -> i64
-fn GeographicMapCellHistory__m_trackAll_1__pO (this p_list)
+# jsig GeographicMapCellHistory__m_trackAll_1__pO__xBasicArrayList i64 i64 -> i64
+fn GeographicMapCellHistory__m_trackAll_1__pO__xBasicArrayList (this p_list)
     returning i64
     let this = (jI this)
     let p_list = (jI p_list)
@@ -154,21 +154,21 @@ fn GeographicMapCellHistory__m_trackAll_1__pO (this p_list)
         l_geographicMapCellPosition = (jm_get_1__hI (deref l_list) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_track_1__hO this (deref l_geographicMapCellPosition))
+        (jm_track_1__hO__xGeographicMapCellPosition this (deref l_geographicMapCellPosition))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GeographicMapCellHistory__m_track_1__pO i64 i64 -> i64
-fn GeographicMapCellHistory__m_track_1__pO (this p_geographicMapCellPosition)
+# jsig GeographicMapCellHistory__m_track_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn GeographicMapCellHistory__m_track_1__pO__xGeographicMapCellPosition (this p_geographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_geographicMapCellPosition = (jI p_geographicMapCellPosition)
     local l_geographicMapCellPosition : i64 = p_geographicMapCellPosition
-    if (jt (jnot (jm_contains_1__hO (GeographicMapCellHistory__uget_list this) (deref l_geographicMapCellPosition))))
-        (jm_add_1__hO (GeographicMapCellHistory__uget_list this) (deref l_geographicMapCellPosition))
+    if (jt (jnot (jm_contains_1__hO__xGeographicMapCellPosition (GeographicMapCellHistory__uget_list this) (deref l_geographicMapCellPosition))))
+        (jm_add_1__hO__xGeographicMapCellPosition (GeographicMapCellHistory__uget_list this) (deref l_geographicMapCellPosition))
         if ((deref jexc) != 0:i64)
             return 0:i64
         (jm_add_1__hU (GeographicMapCellHistory__uget_visitedList this) (jgetf_FALSE (GeographicMapCellHistory__uget_booleanFactory this)))
@@ -186,14 +186,14 @@ fn GeographicMapCellHistory__m_getVisited_0 (this)
     returning i64
     let this = (jI this)
     return (GeographicMapCellHistory__uget_visitedList this)
-# jsig GeographicMapCellHistory__m_getAfterIfNotLast_1__pO i64 i64 -> i64
-fn GeographicMapCellHistory__m_getAfterIfNotLast_1__pO (this p_geographicMapCellPosition)
+# jsig GeographicMapCellHistory__m_getAfterIfNotLast_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn GeographicMapCellHistory__m_getAfterIfNotLast_1__pO__xGeographicMapCellPosition (this p_geographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_geographicMapCellPosition = (jI p_geographicMapCellPosition)
     local l_geographicMapCellPosition : i64 = p_geographicMapCellPosition
     local l_localList : i64 = (GeographicMapCellHistory__uget_list this)
-    local l_index : i64 = (jm_indexOf_1__hO (deref l_localList) (deref l_geographicMapCellPosition))
+    local l_index : i64 = (jm_indexOf_1__hO__xGeographicMapCellPosition (deref l_localList) (deref l_geographicMapCellPosition))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((jm_size_0 (deref l_localList)) > (ji ((deref l_index) + 1:i64)))))
@@ -254,8 +254,8 @@ fn GeographicMapCellHistory__m_getFirstUnvisitedIndex_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GeographicMapCellHistory__m_getInPathButNotTracked_1__pO i64 i64 -> i64
-fn GeographicMapCellHistory__m_getInPathButNotTracked_1__pO (this p_pathList)
+# jsig GeographicMapCellHistory__m_getInPathButNotTracked_1__pO__xBasicArrayList i64 i64 -> i64
+fn GeographicMapCellHistory__m_getInPathButNotTracked_1__pO__xBasicArrayList (this p_pathList)
     returning i64
     let this = (jI this)
     let p_pathList = (jI p_pathList)
@@ -280,8 +280,8 @@ fn GeographicMapCellHistory__m_getInPathButNotTracked_1__pO (this p_pathList)
         l_geographicMapCellPosition = (jm_get_1__hI (deref l_pathList) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        if (jt (jnot (jm_contains_1__hO (deref l_localList) (deref l_geographicMapCellPosition))))
-            (jm_add_1__hO (deref l_inPathButNotTrackedList) (deref l_geographicMapCellPosition))
+        if (jt (jnot (jm_contains_1__hO__xGeographicMapCellPosition (deref l_localList) (deref l_geographicMapCellPosition))))
+            (jm_add_1__hO__xGeographicMapCellPosition (deref l_inPathButNotTrackedList) (deref l_geographicMapCellPosition))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -289,13 +289,13 @@ fn GeographicMapCellHistory__m_getInPathButNotTracked_1__pO (this p_pathList)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_inPathButNotTrackedList)
-# jsig GeographicMapCellHistory__m_isVisited_1__pO i64 i64 -> i64
-fn GeographicMapCellHistory__m_isVisited_1__pO (this p_geographicMapCellPosition)
+# jsig GeographicMapCellHistory__m_isVisited_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn GeographicMapCellHistory__m_isVisited_1__pO__xGeographicMapCellPosition (this p_geographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_geographicMapCellPosition = (jI p_geographicMapCellPosition)
     local l_geographicMapCellPosition : i64 = p_geographicMapCellPosition
-    local l_index : i64 = (jm_indexOf_1__hO (GeographicMapCellHistory__uget_list this) (deref l_geographicMapCellPosition))
+    local l_index : i64 = (jm_indexOf_1__hO__xGeographicMapCellPosition (GeographicMapCellHistory__uget_list this) (deref l_geographicMapCellPosition))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_index) != -1:i64)))
@@ -308,13 +308,13 @@ fn GeographicMapCellHistory__m_isVisited_1__pO (this p_geographicMapCellPosition
     else
         _;
     return 0:i64
-# jsig GeographicMapCellHistory__m_visit_1__pO i64 i64 -> i64
-fn GeographicMapCellHistory__m_visit_1__pO (this p_geographicMapCellPosition)
+# jsig GeographicMapCellHistory__m_visit_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn GeographicMapCellHistory__m_visit_1__pO__xGeographicMapCellPosition (this p_geographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_geographicMapCellPosition = (jI p_geographicMapCellPosition)
     local l_geographicMapCellPosition : i64 = p_geographicMapCellPosition
-    local l_index : i64 = (jm_indexOf_1__hO (GeographicMapCellHistory__uget_list this) (deref l_geographicMapCellPosition))
+    local l_index : i64 = (jm_indexOf_1__hO__xGeographicMapCellPosition (GeographicMapCellHistory__uget_list this) (deref l_geographicMapCellPosition))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_value : i64 = 0:i64
@@ -324,7 +324,7 @@ fn GeographicMapCellHistory__m_visit_1__pO (this p_geographicMapCellPosition)
             return 0:i64
         local l_TRUE : i64 = (jgetf_TRUE (GeographicMapCellHistory__uget_booleanFactory this))
         if (jt (jb ((deref l_value) != (deref l_TRUE))))
-            (jm_set_2__hIO (GeographicMapCellHistory__uget_visitedList this) (deref l_index) (deref l_TRUE))
+            (jm_set_2__hIO__xint_Boolean (GeographicMapCellHistory__uget_visitedList this) (deref l_index) (deref l_TRUE))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             (GeographicMapCellHistory__uset_totalVisited this (ji ((GeographicMapCellHistory__uget_totalVisited this) + 1:i64)))
@@ -349,8 +349,8 @@ fn GeographicMapCellHistory__m_isAllVisited2_0 (this)
         return 1:i64
     else
         return 0:i64
-# jsig GeographicMapCellHistory__m_isPortionVisited_1__pO i64 i64 -> i64
-fn GeographicMapCellHistory__m_isPortionVisited_1__pO (this p_basicDecimal)
+# jsig GeographicMapCellHistory__m_isPortionVisited_1__pO__xBasicDecimal i64 i64 -> i64
+fn GeographicMapCellHistory__m_isPortionVisited_1__pO__xBasicDecimal (this p_basicDecimal)
     returning i64
     let this = (jI this)
     let p_basicDecimal = (jI p_basicDecimal)
@@ -386,7 +386,7 @@ fn GeographicMapCellHistory__m_reset_0 (this)
         jfirst_N77356 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
-        (jm_set_2__hIO (deref l_localVisitedList) (deref l_index) (deref l_localFalseBoolean))
+        (jm_set_2__hIO__xint_Boolean (deref l_localVisitedList) (deref l_index) (deref l_localFalseBoolean))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
@@ -394,8 +394,8 @@ fn GeographicMapCellHistory__m_reset_0 (this)
         return 0:i64
     (GeographicMapCellHistory__uset_totalVisited this 0:i64)
     return 0:i64
-# jsig GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO i64 i64 i64 i64 -> i64
-fn GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO (this p_graphics p_tiledLayer p_point)
+# jsig GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO__xGraphics_AllBinaryTiledLayer_GPoint i64 i64 i64 i64 -> i64
+fn GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO__xGraphics_AllBinaryTiledLayer_GPoint (this p_graphics p_tiledLayer p_point)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -416,12 +416,12 @@ fn GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO (this p_gr
             return 0:i64
         _;
     local l_height : i64 = (ji (2:i64 * (GeographicMapCellHistory__uget_fontHeight this)))
-    (jm_paintXY_3__hOII (GeographicMapCellHistory__uget_animation this) (deref l_graphics) (ji ((deref l_x) + (GeographicMapCellHistory__uget_halfWidth this))) (ji ((deref l_y) + (deref l_height))))
+    (jm_paintXY_3__hOII__xGraphics_int_int (GeographicMapCellHistory__uget_animation this) (deref l_graphics) (ji ((deref l_x) + (GeographicMapCellHistory__uget_halfWidth this))) (ji ((deref l_y) + (deref l_height))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GeographicMapCellHistory__m_paintNotVisited_2__pOO i64 i64 i64 -> i64
-fn GeographicMapCellHistory__m_paintNotVisited_2__pOO (this p_graphics p_geographicMapInterface)
+# jsig GeographicMapCellHistory__m_paintNotVisited_2__pOO__xGraphics_BasicGeographicMap i64 i64 i64 -> i64
+fn GeographicMapCellHistory__m_paintNotVisited_2__pOO__xGraphics_BasicGeographicMap (this p_graphics p_geographicMapInterface)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -429,7 +429,7 @@ fn GeographicMapCellHistory__m_paintNotVisited_2__pOO (this p_graphics p_geograp
     local l_graphics : i64 = p_graphics
     local l_geographicMapInterface : i64 = p_geographicMapInterface
     loop ()
-        (jm_process_1__hO (GeographicMapCellHistory__uget_myFontProcessor this) (deref l_graphics))
+        (jm_process_1__hO__xGraphics (GeographicMapCellHistory__uget_myFontProcessor this) (deref l_graphics))
         if ((deref jexc) != 0:i64)
             break;
         (jm_setColor_1__hI (deref l_graphics) (GeographicMapCellHistory__uget_RED this))

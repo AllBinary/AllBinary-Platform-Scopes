@@ -64,7 +64,7 @@ fn InputAutomationModuleFactoryFactory__init_2 (this p_inputAutomationModuleConf
             l_inputAutomationModuleConfiguration = (jm_next_0 (deref l_iterator))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_add_1__hO this (deref l_inputAutomationModuleConfiguration))
+            (jm_add_1__hO__xInputAutomationModuleConfiguration this (deref l_inputAutomationModuleConfiguration))
             if ((deref jexc) != 0:i64)
                 break;
             repeat;
@@ -90,8 +90,8 @@ fn InputAutomationModuleFactoryFactory__new_2 (p_inputAutomationModuleConfigurat
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig InputAutomationModuleFactoryFactory__m_add_1__pO i64 i64 -> i64
-fn InputAutomationModuleFactoryFactory__m_add_1__pO (this p_inputAutomationModuleConfiguration)
+# jsig InputAutomationModuleFactoryFactory__m_add_1__pO__xInputAutomationModuleConfiguration i64 i64 -> i64
+fn InputAutomationModuleFactoryFactory__m_add_1__pO__xInputAutomationModuleConfiguration (this p_inputAutomationModuleConfiguration)
     returning i64
     let this = (jI this)
     let p_inputAutomationModuleConfiguration = (jI p_inputAutomationModuleConfiguration)
@@ -99,7 +99,7 @@ fn InputAutomationModuleFactoryFactory__m_add_1__pO (this p_inputAutomationModul
     local l_inputAutomationModuleInterface : i64 = (jm_getInputAutomationModuleInterface_0 (deref l_inputAutomationModuleConfiguration))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_put_2__hSO (InputAutomationModuleFactoryFactory__uget_hashMap this) (jm_getName_0 (deref l_inputAutomationModuleConfiguration)) (deref l_inputAutomationModuleInterface))
+    (jm_put_2__hSO__xString_InputAutomationModuleFactoryInterface (InputAutomationModuleFactoryFactory__uget_hashMap this) (jm_getName_0 (deref l_inputAutomationModuleConfiguration)) (deref l_inputAutomationModuleInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_add_1__hS (InputAutomationModuleFactoryFactory__uget_defaultListModelHelper this) (jm_getName_0 (deref l_inputAutomationModuleConfiguration)))
@@ -108,11 +108,11 @@ fn InputAutomationModuleFactoryFactory__m_add_1__pO (this p_inputAutomationModul
     local l_helpSet : i64 = (jm_getHelpSet_0 (deref l_inputAutomationModuleInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    if (jt (jnot (JavaHelpSetNotifier__s_isNotified_1__hO (deref l_helpSet))))
+    if (jt (jnot (JavaHelpSetNotifier__s_isNotified_1__hO__xHelpSet (deref l_helpSet))))
         local l_helpSetEvent : i64 = (HelpSetEvent__new_3 this (deref l_helpSet) (HelpSetEvent__sget_HELPSET_ADDED))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_helpSetAdded_1__hO (InputAutomationModuleFactoryFactory__uget_helpSetListenerInterface this) (deref l_helpSetEvent))
+        (jm_helpSetAdded_1__hO__xHelpSetEvent (InputAutomationModuleFactoryFactory__uget_helpSetListenerInterface this) (deref l_helpSetEvent))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;

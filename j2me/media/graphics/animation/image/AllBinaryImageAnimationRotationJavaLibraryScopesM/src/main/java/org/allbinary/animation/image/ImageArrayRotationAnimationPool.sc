@@ -69,13 +69,13 @@ fn ImageArrayRotationAnimationPool__s_getInstance_0 ()
     returning i64
     (ImageArrayRotationAnimationPool__clinit)
     return (ImageArrayRotationAnimationPool__sget_IMAGE_ROTATION_ANIMATION_POOL)
-# jsig ImageArrayRotationAnimationPool__m_remove_1__pO i64 i64 -> i64
-fn ImageArrayRotationAnimationPool__m_remove_1__pO (this p_key)
+# jsig ImageArrayRotationAnimationPool__m_remove_1__pO__xAny i64 i64 -> i64
+fn ImageArrayRotationAnimationPool__m_remove_1__pO__xAny (this p_key)
     returning i64
     let this = (jI this)
     let p_key = (jI p_key)
     local l_key : i64 = p_key
-    local l_cacheableInterface : i64 = (BasicArrayListResetablePool__m_remove_1__hO this (deref l_key))
+    local l_cacheableInterface : i64 = (BasicArrayListResetablePool__m_remove_1__hO__xAny this (deref l_key))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_allBinaryImageRotationAnimationInfo : i64 = (deref l_key)

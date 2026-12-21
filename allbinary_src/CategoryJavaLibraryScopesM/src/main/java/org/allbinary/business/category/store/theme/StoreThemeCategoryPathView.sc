@@ -50,13 +50,13 @@ fn StoreThemeCategoryPathView__new_1 (p_categoryInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig StoreThemeCategoryPathView__m_toXmlNode_1__pO i64 i64 -> i64
-fn StoreThemeCategoryPathView__m_toXmlNode_1__pO (this p_document)
+# jsig StoreThemeCategoryPathView__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn StoreThemeCategoryPathView__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
     local l_document : i64 = p_document
-    local l_node : i64 = (CategoryView__m_toXmlNode_1__hO this (deref l_document))
+    local l_node : i64 = (CategoryView__m_toXmlNode_1__hO__xDocument this (deref l_document))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_storeThemeCategoryInterface : i64 = (jm_getCategoryInterface_0 this)
@@ -67,12 +67,12 @@ fn StoreThemeCategoryPathView__m_toXmlNode_1__pO (this p_document)
         return 0:i64
     local l_size : i64 = (jr_alen (deref l_themeArray))
     local l_i : i64 = 0:i64
-    local jfirst_N68781 : bool = true
+    local jfirst_N69909 : bool = true
     loop ()
-        if (not (deref jfirst_N68781))
+        if (not (deref jfirst_N69909))
             l_i = (ji ((deref l_i) + 1:i64))
             _;
-        jfirst_N68781 = false
+        jfirst_N69909 = false
         if (not (jt (jb ((deref l_i) < (deref l_size)))))
             break;
         local l_themeValidation : i64 = (jr_aget (deref l_themeArray) (deref l_i))
@@ -81,7 +81,7 @@ fn StoreThemeCategoryPathView__m_toXmlNode_1__pO (this p_document)
         local l_domNodeInterface : i64 = (ThemePropertiesView__new_1 (deref l_themeValidation))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO (deref l_domNodeInterface) (deref l_document)))
+        (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO__xDocument (deref l_domNodeInterface) (deref l_document)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

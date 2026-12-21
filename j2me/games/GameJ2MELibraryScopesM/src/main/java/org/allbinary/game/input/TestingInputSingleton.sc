@@ -81,8 +81,8 @@ fn TestingInputSingleton__m_initInputProcessors_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO i64 i64 -> i64
-fn TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO (this p_aTestInputInterface)
+# jsig TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO__xTestInputInterface i64 i64 -> i64
+fn TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO__xTestInputInterface (this p_aTestInputInterface)
     returning i64
     let this = (jI this)
     let p_aTestInputInterface = (jI p_aTestInputInterface)
@@ -111,8 +111,8 @@ fn TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO (this p_aTestI
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig TestingInputSingleton__m_processInputList_2__pOO i64 i64 i64 -> i64
-fn TestingInputSingleton__m_processInputList_2__pOO (this p_allbinaryLayerManager p_list)
+# jsig TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_BasicArrayList i64 i64 i64 -> i64
+fn TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_BasicArrayList (this p_allbinaryLayerManager p_list)
     returning i64
     let this = (jI this)
     let p_allbinaryLayerManager = (jI p_allbinaryLayerManager)
@@ -125,12 +125,12 @@ fn TestingInputSingleton__m_processInputList_2__pOO (this p_allbinaryLayerManage
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N79115 : bool = true
+    local jfirst_N79241 : bool = true
     loop ()
-        if (not (deref jfirst_N79115))
+        if (not (deref jfirst_N79241))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N79115 = false
+        jfirst_N79241 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_gameKeyEvent = (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index))
@@ -146,8 +146,8 @@ fn TestingInputSingleton__m_processInputList_2__pOO (this p_allbinaryLayerManage
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig TestingInputSingleton__m_processInput_1__pO i64 i64 -> i64
-fn TestingInputSingleton__m_processInput_1__pO (this p_allbinaryLayerManager)
+# jsig TestingInputSingleton__m_processInput_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn TestingInputSingleton__m_processInput_1__pO__xAllBinaryLayerManager (this p_allbinaryLayerManager)
     returning i64
     let this = (jI this)
     let p_allbinaryLayerManager = (jI p_allbinaryLayerManager)
@@ -159,13 +159,13 @@ fn TestingInputSingleton__m_processInput_1__pO (this p_allbinaryLayerManager)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig TestingInputSingleton__m_paint_1__pO i64 i64 -> i64
-fn TestingInputSingleton__m_paint_1__pO (this p_graphics)
+# jsig TestingInputSingleton__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn TestingInputSingleton__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_paint_1__hO (TestingInputSingleton__uget_testInputPaintable this) (deref l_graphics))
+    (jm_paint_1__hO__xGraphics (TestingInputSingleton__uget_testInputPaintable this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -201,8 +201,8 @@ fn TestingInputSingleton_1__new_2 (p_jouter p_c_testInputInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TestingInputSingleton_1__m_processEvent_2__pOO i64 i64 i64 -> i64
-fn TestingInputSingleton_1__m_processEvent_2__pOO (this p_allbinaryLayerManager p_gameKeyEvent)
+# jsig TestingInputSingleton_1__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent i64 i64 i64 -> i64
+fn TestingInputSingleton_1__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this p_allbinaryLayerManager p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_allbinaryLayerManager = (jI p_allbinaryLayerManager)
@@ -240,8 +240,8 @@ fn TestingInputSingleton_2__new_2 (p_jouter p_c_testInputInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TestingInputSingleton_2__m_processEvent_2__pOO i64 i64 i64 -> i64
-fn TestingInputSingleton_2__m_processEvent_2__pOO (this p_allbinaryLayerManager p_gameKeyEvent)
+# jsig TestingInputSingleton_2__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent i64 i64 i64 -> i64
+fn TestingInputSingleton_2__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this p_allbinaryLayerManager p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_allbinaryLayerManager = (jI p_allbinaryLayerManager)
@@ -279,8 +279,8 @@ fn TestingInputSingleton_3__new_2 (p_jouter p_c_testInputInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TestingInputSingleton_3__m_processEvent_2__pOO i64 i64 i64 -> i64
-fn TestingInputSingleton_3__m_processEvent_2__pOO (this p_allbinaryLayerManager p_gameKeyEvent)
+# jsig TestingInputSingleton_3__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent i64 i64 i64 -> i64
+fn TestingInputSingleton_3__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this p_allbinaryLayerManager p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_allbinaryLayerManager = (jI p_allbinaryLayerManager)
@@ -318,8 +318,8 @@ fn TestingInputSingleton_4__new_2 (p_jouter p_c_testInputInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TestingInputSingleton_4__m_processEvent_2__pOO i64 i64 i64 -> i64
-fn TestingInputSingleton_4__m_processEvent_2__pOO (this p_allbinaryLayerManager p_gameKeyEvent)
+# jsig TestingInputSingleton_4__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent i64 i64 i64 -> i64
+fn TestingInputSingleton_4__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this p_allbinaryLayerManager p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_allbinaryLayerManager = (jI p_allbinaryLayerManager)
@@ -357,8 +357,8 @@ fn TestingInputSingleton_5__new_2 (p_jouter p_c_testInputInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TestingInputSingleton_5__m_processEvent_2__pOO i64 i64 i64 -> i64
-fn TestingInputSingleton_5__m_processEvent_2__pOO (this p_allbinaryLayerManager p_gameKeyEvent)
+# jsig TestingInputSingleton_5__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent i64 i64 i64 -> i64
+fn TestingInputSingleton_5__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this p_allbinaryLayerManager p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_allbinaryLayerManager = (jI p_allbinaryLayerManager)
@@ -396,8 +396,8 @@ fn TestingInputSingleton_6__new_2 (p_jouter p_c_testInputInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TestingInputSingleton_6__m_processEvent_2__pOO i64 i64 i64 -> i64
-fn TestingInputSingleton_6__m_processEvent_2__pOO (this p_allbinaryLayerManager p_gameKeyEvent)
+# jsig TestingInputSingleton_6__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent i64 i64 i64 -> i64
+fn TestingInputSingleton_6__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this p_allbinaryLayerManager p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_allbinaryLayerManager = (jI p_allbinaryLayerManager)

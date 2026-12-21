@@ -86,8 +86,8 @@ fn LicenseInitInfoUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig LicenseInitInfoUtil__m_write_1__pO i64 i64 -> i64
-fn LicenseInitInfoUtil__m_write_1__pO (this p_initData)
+# jsig LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo i64 i64 -> i64
+fn LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo (this p_initData)
     returning i64
     let this = (jI this)
     let p_initData = (jI p_initData)

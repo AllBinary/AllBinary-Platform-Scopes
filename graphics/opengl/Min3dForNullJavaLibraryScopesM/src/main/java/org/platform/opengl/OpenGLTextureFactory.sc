@@ -56,8 +56,8 @@ fn OpenGLTextureFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig OpenGLTextureFactory__m_load_6__pOIIOIZ i64 i64 i64 i64 i64 i64 i64 -> i64
-fn OpenGLTextureFactory__m_load_6__pOIIOIZ (this p_gl p_target p_level p_image p_border p_flip)
+# jsig OpenGLTextureFactory__m_load_6__pOIIOIZ__xGL10_int_int_Image_int_boolean i64 i64 i64 i64 i64 i64 i64 -> i64
+fn OpenGLTextureFactory__m_load_6__pOIIOIZ__xGL10_int_int_Image_int_boolean (this p_gl p_target p_level p_image p_border p_flip)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)

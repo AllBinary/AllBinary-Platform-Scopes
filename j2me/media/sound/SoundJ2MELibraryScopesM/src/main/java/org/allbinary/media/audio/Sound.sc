@@ -65,8 +65,8 @@ fn Sound__m_getPlayerP_0 (this)
     returning i64
     let this = (jI this)
     return (Sound__uget_player this)
-# jsig Sound__m_setPlayerP_1__pO i64 i64 -> i64
-fn Sound__m_setPlayerP_1__pO (this p_player)
+# jsig Sound__m_setPlayerP_1__pO__xPlayer i64 i64 -> i64
+fn Sound__m_setPlayerP_1__pO__xPlayer (this p_player)
     returning i64
     let this = (jI this)
     let p_player = (jI p_player)

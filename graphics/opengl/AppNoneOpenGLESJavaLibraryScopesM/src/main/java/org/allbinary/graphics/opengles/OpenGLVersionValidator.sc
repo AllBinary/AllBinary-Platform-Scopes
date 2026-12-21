@@ -81,8 +81,8 @@ fn OpenGLVersionValidator__m_isAvailable_1__pS (this p_glVersionRequired)
     let p_glVersionRequired = (jI p_glVersionRequired)
     local l_glVersionRequired : i64 = p_glVersionRequired
     return 0:i64
-# jsig OpenGLVersionValidator__m_setShaderComposite_2__pOO i64 i64 i64 -> i64
-fn OpenGLVersionValidator__m_setShaderComposite_2__pOO (this p_shaderComposite p_anyType)
+# jsig OpenGLVersionValidator__m_setShaderComposite_2__pOO__xShaderComposite_Any i64 i64 i64 -> i64
+fn OpenGLVersionValidator__m_setShaderComposite_2__pOO__xShaderComposite_Any (this p_shaderComposite p_anyType)
     returning i64
     let this = (jI this)
     let p_shaderComposite = (jI p_shaderComposite)

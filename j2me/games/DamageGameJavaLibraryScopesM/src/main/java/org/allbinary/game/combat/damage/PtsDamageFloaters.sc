@@ -80,12 +80,12 @@ fn PtsDamageFloaters__init_1 (this p_layerInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (ji ((jr_alen (PtsDamageFloaters__uget_lastDamageString this)) - 1:i64))
-    local jfirst_N70656 : bool = true
+    local jfirst_N70677 : bool = true
     loop ()
-        if (not (deref jfirst_N70656))
+        if (not (deref jfirst_N70677))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N70656 = false
+        jfirst_N70677 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         (jr_aset (PtsDamageFloaters__uget_lastDamageString this) (deref l_index) (deref l_CHAR_ARRAY))
@@ -127,8 +127,8 @@ fn PtsDamageFloaters__m_add_1__pI (this p_damage)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PtsDamageFloaters__m_paint_1__pO i64 i64 -> i64
-fn PtsDamageFloaters__m_paint_1__pO (this p_graphics)
+# jsig PtsDamageFloaters__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn PtsDamageFloaters__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -143,12 +143,12 @@ fn PtsDamageFloaters__m_paint_1__pO (this p_graphics)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (ji ((jr_alen (PtsDamageFloaters__uget_lastDamage this)) - 1:i64))
-    local jfirst_N71316 : bool = true
+    local jfirst_N71337 : bool = true
     loop ()
-        if (not (deref jfirst_N71316))
+        if (not (deref jfirst_N71337))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N71316 = false
+        jfirst_N71337 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         if (jt (jb ((jr_aget (PtsDamageFloaters__uget_lastDamage this) (deref l_index)) != 0:i64)))

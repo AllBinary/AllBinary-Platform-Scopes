@@ -82,15 +82,15 @@ fn RaceTrackRandomDropCellPositionGenerator__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO i64 i64 i64 -> i64
-fn RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO (this p_allBinaryGameLayerManager p_geographicMapInterface)
+# jsig RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap i64 i64 i64 -> i64
+fn RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap (this p_allBinaryGameLayerManager p_geographicMapInterface)
     returning i64
     let this = (jI this)
     let p_allBinaryGameLayerManager = (jI p_allBinaryGameLayerManager)
     let p_geographicMapInterface = (jI p_geographicMapInterface)
     local l_allBinaryGameLayerManager : i64 = p_allBinaryGameLayerManager
     local l_geographicMapInterface : i64 = p_geographicMapInterface
-    (RaceTrackDropCellPositionGenerator__m_update_2__hOO this (deref l_allBinaryGameLayerManager) (deref l_geographicMapInterface))
+    (RaceTrackDropCellPositionGenerator__m_update_2__hOO__xAllBinaryGameLayerManager_BasicGeographicMap this (deref l_allBinaryGameLayerManager) (deref l_geographicMapInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_tiledLayer : i64 = (jm_getAllBinaryTiledLayer_0 (deref l_geographicMapInterface))
@@ -103,8 +103,8 @@ fn RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO (this p_allBinaryGa
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI i64 i64 i64 -> i64
-fn RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI (this p_allBinaryLayerManager p_index)
+# jsig RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int i64 i64 i64 -> i64
+fn RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int (this p_allBinaryLayerManager p_index)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)
@@ -138,10 +138,10 @@ fn RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI (this p_allBinaryLaye
     local l_tiledLayer : i64 = (jm_getAllBinaryTiledLayer_0 (RaceTrackRandomDropCellPositionGenerator__uget_raceTrackGeographicMap this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_pickupLayer : i64 = (jm_getInstanceXYZ_4__hOIII (PickupLayerCircularStaticPool__s_getInstance_0) (deref l_pickedUpLayerInterfaceFactory) (deref l_x) (deref l_y) (ji ((jm_getZP_0 (deref l_tiledLayer)) + 3:i64)))
+    local l_pickupLayer : i64 = (jm_getInstanceXYZ_4__hOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int (PickupLayerCircularStaticPool__s_getInstance_0) (deref l_pickedUpLayerInterfaceFactory) (deref l_x) (deref l_y) (ji ((jm_getZP_0 (deref l_tiledLayer)) + 3:i64)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setTiledLayer_1__hO (deref l_pickupLayer) (deref l_tiledLayer))
+    (jm_setTiledLayer_1__hO__xAllBinaryTiledLayer (deref l_pickupLayer) (deref l_tiledLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_append_1 (deref l_allBinaryLayerManager) (jr_strOf (deref l_pickupLayer)))

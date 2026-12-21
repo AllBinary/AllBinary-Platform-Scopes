@@ -141,15 +141,15 @@ fn AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI (this p_inst
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N74391 : bool = true
+    local jfirst_N74418 : bool = true
     loop ()
-        if (not (deref jfirst_N74391))
+        if (not (deref jfirst_N74418))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N74391 = false
+        jfirst_N74418 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
-        (jr_aset (deref l_scaledImageArray) (deref l_index) (jm_createImage_5__hOIIII (AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil this) (deref l_image) (jm_getWidth_0 (deref l_image)) (jm_getHeight_0 (deref l_image)) (jgetf_scaleWidth (AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties this)) (jgetf_scaleHeight (AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties this))))
+        (jr_aset (deref l_scaledImageArray) (deref l_index) (jm_createImage_5__hOIIII__xImage_int_int_int_int (AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil this) (deref l_image) (jm_getWidth_0 (deref l_image)) (jm_getHeight_0 (deref l_image)) (jgetf_scaleWidth (AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties this)) (jgetf_scaleHeight (AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties this))))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
@@ -162,8 +162,8 @@ fn AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI (this p_inst
         return (AdjustedImageArrayRotationAnimation__new_6 (deref l_scaledImageArray) (AngleInfo__s_getInstance_1__hI (jr_i16 (jm_getAngleIncrement_0 this))) (jgetf_TOTAL_ANGLE (AngleFactory__s_getInstance_0)) (jgetf_dx (AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor this)) (jgetf_dy (AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor this)) (jm_getOrCreateInstance_0 (AllBinaryArrayImageRotationAnimationFactory__uget_animationBehaviorFactory this)))
     else
         return (ImageArrayRotationAnimation__new_4 (deref l_scaledImageArray) (AngleInfo__s_getInstance_1__hI (jr_i16 (jm_getAngleIncrement_0 this))) (jgetf_TOTAL_ANGLE (AngleFactory__s_getInstance_0)) (jm_getOrCreateInstance_0 (AllBinaryArrayImageRotationAnimationFactory__uget_animationBehaviorFactory this)))
-# jsig AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA i64 i64 -> i64
-fn AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA (this p_imageArray)
+# jsig AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA__xImageA i64 i64 -> i64
+fn AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA__xImageA (this p_imageArray)
     returning i64
     let this = (jI this)
     let p_imageArray = (jI p_imageArray)

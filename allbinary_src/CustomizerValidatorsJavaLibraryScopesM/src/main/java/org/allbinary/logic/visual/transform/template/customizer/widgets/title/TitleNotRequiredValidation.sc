@@ -120,7 +120,7 @@ fn TitleNotRequiredValidation__m_isValid_0 (this)
             (jm_append_1__hS (deref l_stringBuffer) (jr_str "End: "))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_appendboolean_1__hO (deref l_stringBuffer) (deref l_valid))
+            (jm_appendboolean_1__hO__xBoolean (deref l_stringBuffer) (deref l_valid))
             if ((deref jexc) != 0:i64)
                 break;
             (jm_putF_3__hSOS (TitleNotRequiredValidation__uget_logUtil this) (jm_toString_0 (deref l_stringBuffer)) this (jgetf_IS_VALID (TitleNotRequiredValidation__uget_commonStrings this)))
@@ -169,8 +169,8 @@ fn TitleNotRequiredValidation__m_toValidationInfoDoc_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig TitleNotRequiredValidation__m_toValidationInfoNode_1__pO i64 i64 -> i64
-fn TitleNotRequiredValidation__m_toValidationInfoNode_1__pO (this p_document)
+# jsig TitleNotRequiredValidation__m_toValidationInfoNode_1__pO__xDocument i64 i64 -> i64
+fn TitleNotRequiredValidation__m_toValidationInfoNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)

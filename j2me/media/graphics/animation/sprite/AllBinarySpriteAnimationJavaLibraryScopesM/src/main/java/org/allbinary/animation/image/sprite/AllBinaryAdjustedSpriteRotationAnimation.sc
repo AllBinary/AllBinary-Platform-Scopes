@@ -65,8 +65,8 @@ fn AllBinaryAdjustedSpriteRotationAnimation__new_5 (p_sprite p_image p_dx p_dy p
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII (this p_g p_x p_y)
+# jsig AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int (this p_g p_x p_y)
     returning i64
     let this = (jI this)
     let p_g = (jI p_g)
@@ -78,7 +78,7 @@ fn AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII (this p_g p_x p_y
     (jm_setPosition_2__hII (AllBinaryAdjustedSpriteRotationAnimation__uget_sprite this) (ji ((deref l_x) + (AllBinaryAdjustedSpriteRotationAnimation__uget_dx this))) (ji ((deref l_y) + (AllBinaryAdjustedSpriteRotationAnimation__uget_dy this))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paint_1__hO this (deref l_g))
+    (jm_paint_1__hO__xGraphics this (deref l_g))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

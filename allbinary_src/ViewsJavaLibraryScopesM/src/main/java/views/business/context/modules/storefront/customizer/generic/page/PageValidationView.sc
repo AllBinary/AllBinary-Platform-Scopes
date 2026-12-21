@@ -88,12 +88,12 @@ fn PageValidationView__m_isValid_0 (this)
         if ((deref jexc) != 0:i64)
             break;
         local l_index : i64 = 0:i64
-        local jfirst_N75764 : bool = true
+        local jfirst_N77062 : bool = true
         loop ()
-            if (not (deref jfirst_N75764))
+            if (not (deref jfirst_N77062))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N75764 = false
+            jfirst_N77062 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             local l_transformInfoInterface : i64 = (jm_get_1__hI (deref l_allViewsToBeModifiedVector) (deref l_index))
@@ -168,10 +168,10 @@ fn PageValidationView__m_isValid_0 (this)
                 local l_document : i64 = (DomDocumentHelper__s_create_0)
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_appendChild_1__hU (deref l_document) (jm_toXmlNode_1__hO (deref l_pageValidation) (deref l_document)))
+                (jm_appendChild_1__hU (deref l_document) (jm_toXmlNode_1__hO__xDocument (deref l_pageValidation) (deref l_document)))
                 if ((deref jexc) != 0:i64)
                     break;
-                local l_documentString : i64 = (XmlDocumentHelper__s_toString_1__hO (deref l_document))
+                local l_documentString : i64 = (XmlDocumentHelper__s_toString_1__hO__xDocument (deref l_document))
                 if ((deref jexc) != 0:i64)
                     break;
                 if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_VIEW (LogConfigTypeFactory__s_getInstance_0))))
@@ -197,7 +197,7 @@ fn PageValidationView__m_isValid_0 (this)
                     if ((deref jexc) != 0:i64)
                         break;
                     _;
-                (jm_write_2__hOS (CustomizerUtil__s_getInstance_0) (deref l_specifiedTransformInfoInterface) (deref l_documentString))
+                (jm_write_2__hOS__xTransformInfoInterface_String (CustomizerUtil__s_getInstance_0) (deref l_specifiedTransformInfoInterface) (deref l_documentString))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
@@ -241,12 +241,12 @@ fn PageValidationView__m_validationInfo_0 (this)
         if ((deref jexc) != 0:i64)
             break;
         local l_index : i64 = 0:i64
-        local jfirst_N78122 : bool = true
+        local jfirst_N79420 : bool = true
         loop ()
-            if (not (deref jfirst_N78122))
+            if (not (deref jfirst_N79420))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N78122 = false
+            jfirst_N79420 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             local l_transformInfoInterface : i64 = (jm_get_1__hI (deref l_allViewsToBeModifiedVector) (deref l_index))
@@ -309,8 +309,8 @@ fn PageValidationView__m_toValidationInfoDoc_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig PageValidationView__m_toValidationInfoNode_1__pO i64 i64 -> i64
-fn PageValidationView__m_toValidationInfoNode_1__pO (this p_document)
+# jsig PageValidationView__m_toValidationInfoNode_1__pO__xDocument i64 i64 -> i64
+fn PageValidationView__m_toValidationInfoNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)

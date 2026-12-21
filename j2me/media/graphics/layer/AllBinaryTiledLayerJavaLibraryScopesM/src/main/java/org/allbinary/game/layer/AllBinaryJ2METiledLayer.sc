@@ -51,7 +51,7 @@ fn AllBinaryJ2METiledLayer__init_4 (this p_dataId p_tiledLayer p_mapTwoDArray p_
     (AllBinaryJ2METiledLayer__initFields this)
     (AllBinaryJ2METiledLayer__uset_tiledLayerP this (deref l_tiledLayer))
     (AllBinaryJ2METiledLayer__uset_debugColor this (deref l_debugColor))
-    (jm_setCells_1__hA this (deref l_mapTwoDArray))
+    (jm_setCells_1__hA__xintAA this (deref l_mapTwoDArray))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -68,18 +68,18 @@ fn AllBinaryJ2METiledLayer__new_4 (p_dataId p_tiledLayer p_mapTwoDArray p_debugC
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AllBinaryJ2METiledLayer__m_paint_1__pO i64 i64 -> i64
-fn AllBinaryJ2METiledLayer__m_paint_1__pO (this p_graphics)
+# jsig AllBinaryJ2METiledLayer__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn AllBinaryJ2METiledLayer__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_paint_1__hO (AllBinaryJ2METiledLayer__uget_tiledLayerP this) (deref l_graphics))
+    (jm_paint_1__hO__xGraphics (AllBinaryJ2METiledLayer__uget_tiledLayerP this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AllBinaryJ2METiledLayer__m_paintDebug_1__pO i64 i64 -> i64
-fn AllBinaryJ2METiledLayer__m_paintDebug_1__pO (this p_graphics)
+# jsig AllBinaryJ2METiledLayer__m_paintDebug_1__pO__xGraphics i64 i64 -> i64
+fn AllBinaryJ2METiledLayer__m_paintDebug_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -165,7 +165,7 @@ fn AllBinaryJ2METiledLayer__m_paintDebug_1__pO (this p_graphics)
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setFont_1__hO (deref l_graphics) (deref l_font))
+    (jm_setFont_1__hO__xFont (deref l_graphics) (deref l_font))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

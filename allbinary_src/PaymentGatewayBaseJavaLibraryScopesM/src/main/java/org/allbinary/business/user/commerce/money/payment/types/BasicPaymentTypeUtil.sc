@@ -70,13 +70,13 @@ fn BasicPaymentTypeUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BasicPaymentTypeUtil__m_add_1__pO i64 i64 -> i64
-fn BasicPaymentTypeUtil__m_add_1__pO (this p_paymentType)
+# jsig BasicPaymentTypeUtil__m_add_1__pO__xBasicPaymentType i64 i64 -> i64
+fn BasicPaymentTypeUtil__m_add_1__pO__xBasicPaymentType (this p_paymentType)
     returning i64
     let this = (jI this)
     let p_paymentType = (jI p_paymentType)
     local l_paymentType : i64 = p_paymentType
-    (jm_add_1__hO (BasicPaymentTypeUtil__uget_paymentTypeVector this) (deref l_paymentType))
+    (jm_add_1__hO__xBasicPaymentType (BasicPaymentTypeUtil__uget_paymentTypeVector this) (deref l_paymentType))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -110,15 +110,15 @@ fn BasicPaymentTypeUtil__m_get_1__pS (this p_paymentTypeString)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicPaymentTypeUtil__m_isContain_1__pO i64 i64 -> i64
-fn BasicPaymentTypeUtil__m_isContain_1__pO (this p_paymentType)
+# jsig BasicPaymentTypeUtil__m_isContain_1__pO__xBasicPaymentType i64 i64 -> i64
+fn BasicPaymentTypeUtil__m_isContain_1__pO__xBasicPaymentType (this p_paymentType)
     returning i64
     let this = (jI this)
     let p_paymentType = (jI p_paymentType)
     local l_paymentType : i64 = p_paymentType
-    return (jm_contains_1__hO (BasicPaymentTypeUtil__uget_paymentTypeVector this) (deref l_paymentType))
-# jsig BasicPaymentTypeUtil__m_difference_1__pO i64 i64 -> i64
-fn BasicPaymentTypeUtil__m_difference_1__pO (this p_a_PaymentTypeVector)
+    return (jm_contains_1__hO__xBasicPaymentType (BasicPaymentTypeUtil__uget_paymentTypeVector this) (deref l_paymentType))
+# jsig BasicPaymentTypeUtil__m_difference_1__pO__xBasicArrayList i64 i64 -> i64
+fn BasicPaymentTypeUtil__m_difference_1__pO__xBasicArrayList (this p_a_PaymentTypeVector)
     returning i64
     let this = (jI this)
     let p_a_PaymentTypeVector = (jI p_a_PaymentTypeVector)
@@ -141,8 +141,8 @@ fn BasicPaymentTypeUtil__m_difference_1__pO (this p_a_PaymentTypeVector)
         local l_paymentType : i64 = (jm_get_1__hI (BasicPaymentTypeUtil__uget_paymentTypeVector this) (deref l_i))
         if ((deref jexc) != 0:i64)
             break;
-        if (jt (jnot (jm_contains_1__hO (deref l_a_PaymentTypeVector) (deref l_paymentType))))
-            (jm_add_1__hO (deref l_diff) (deref l_paymentType))
+        if (jt (jnot (jm_contains_1__hO__xBasicPaymentType (deref l_a_PaymentTypeVector) (deref l_paymentType))))
+            (jm_add_1__hO__xBasicPaymentType (deref l_diff) (deref l_paymentType))
             if ((deref jexc) != 0:i64)
                 break;
             _;

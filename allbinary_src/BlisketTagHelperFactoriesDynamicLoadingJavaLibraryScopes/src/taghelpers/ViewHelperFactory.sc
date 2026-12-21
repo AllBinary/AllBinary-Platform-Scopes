@@ -75,13 +75,13 @@ fn ViewHelperFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ViewHelperFactory__m_getInstance_2__pOO i64 i64 i64 -> i64
-fn ViewHelperFactory__m_getInstance_2__pOO (this p_propertiesHashMap p_pageContext)
+# jsig ViewHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext i64 i64 i64 -> i64
+fn ViewHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext (this p_propertiesHashMap p_pageContext)
     returning i64
     let this = (jI this)
     let p_propertiesHashMap = (jI p_propertiesHashMap)
     let p_pageContext = (jI p_pageContext)
     local l_propertiesHashMap : i64 = p_propertiesHashMap
     local l_pageContext : i64 = p_pageContext
-    return (HelperFactory__s_getInstance_4__hSSOO (ViewHelperFactory__uget_FACTORYNAME this) (ViewHelperFactory__uget_CLASSNAME this) (deref l_propertiesHashMap) (deref l_pageContext))
+    return (HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext (ViewHelperFactory__uget_FACTORYNAME this) (ViewHelperFactory__uget_CLASSNAME this) (deref l_propertiesHashMap) (deref l_pageContext))
 

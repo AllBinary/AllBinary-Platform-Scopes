@@ -75,8 +75,8 @@ fn ResourceRelativeRelationshipFactory__m_getResourceRelativeRelationshipList_1_
     if (jt (jb ((deref l_listCanBeNull) == 0:i64)))
         return (jm_getImmutableInstance_0 (ResourceRelativeRelationshipFactory__uget_basicArrayListUtil this))
     return (deref l_listCanBeNull)
-# jsig ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO i64 i64 i64 -> i64
-fn ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO (this p_resource p_hardPoint)
+# jsig ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO__xString_RelativeRelationship i64 i64 i64 -> i64
+fn ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO__xString_RelativeRelationship (this p_resource p_hardPoint)
     returning i64
     let this = (jI this)
     let p_resource = (jI p_resource)
@@ -91,10 +91,10 @@ fn ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    (jm_add_1__hO (deref l_list) (deref l_hardPoint))
+    (jm_add_1__hO__xRelativeRelationship (deref l_list) (deref l_hardPoint))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_put_2__hSO (ResourceRelativeRelationshipFactory__uget_hashtable this) (deref l_resource) (deref l_list))
+    (jm_put_2__hSO__xString_BasicArrayList (ResourceRelativeRelationshipFactory__uget_hashtable this) (deref l_resource) (deref l_list))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

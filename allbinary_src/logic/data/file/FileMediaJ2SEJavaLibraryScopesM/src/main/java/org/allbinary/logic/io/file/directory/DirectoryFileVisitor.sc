@@ -47,15 +47,15 @@ fn DirectoryFileVisitor__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig DirectoryFileVisitor__m_accept_1__pO i64 i64 -> i64
-fn DirectoryFileVisitor__m_accept_1__pO (this p_arg0)
+# jsig DirectoryFileVisitor__m_accept_1__pO__xFile i64 i64 -> i64
+fn DirectoryFileVisitor__m_accept_1__pO__xFile (this p_arg0)
     returning i64
     let this = (jI this)
     let p_arg0 = (jI p_arg0)
     local l_arg0 : i64 = p_arg0
-    return (jm_booleanValue_0 (jm_visit_1__hO this (deref l_arg0)))
-# jsig DirectoryFileVisitor__m_visit_1__pO i64 i64 -> i64
-fn DirectoryFileVisitor__m_visit_1__pO (this p_anyType)
+    return (jm_booleanValue_0 (jm_visit_1__hO__xAny this (deref l_arg0)))
+# jsig DirectoryFileVisitor__m_visit_1__pO__xAny i64 i64 -> i64
+fn DirectoryFileVisitor__m_visit_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)

@@ -69,8 +69,8 @@ fn LevelLayersFinder__s_getInstance_0 ()
     returning i64
     (LevelLayersFinder__clinit)
     return (LevelLayersFinder__sget_instance)
-# jsig LevelLayersFinder__m_get_1__pO i64 i64 -> i64
-fn LevelLayersFinder__m_get_1__pO (this p_hashtable)
+# jsig LevelLayersFinder__m_get_1__pO__xABHashtable i64 i64 -> i64
+fn LevelLayersFinder__m_get_1__pO__xABHashtable (this p_hashtable)
     returning i64
     let this = (jI this)
     let p_hashtable = (jI p_hashtable)
@@ -88,18 +88,18 @@ fn LevelLayersFinder__m_get_1__pO (this p_hashtable)
     local l_integerCanBeNull : i64 = 0:i64
     local l_cachedIntegerCanBeNull : i64 = 0:i64
     loop ()
-        if (jt (jm_hasMoreElements_1__hO (LevelLayersFinder__uget_enumerationUtil this) (deref l_enumeration)))
-            l_layerHashtableCanBeNull = (jm_get_1__hO (deref l_hashtable) (jm_nextElement_1__hO (LevelLayersFinder__uget_enumerationUtil this) (deref l_enumeration)))
+        if (jt (jm_hasMoreElements_1__hO__xEnumeration (LevelLayersFinder__uget_enumerationUtil this) (deref l_enumeration)))
+            l_layerHashtableCanBeNull = (jm_get_1__hO__xAny (deref l_hashtable) (jm_nextElement_1__hO__xEnumeration (LevelLayersFinder__uget_enumerationUtil this) (deref l_enumeration)))
             if ((deref jexc) != 0:i64)
                 break;
-            l_integerCanBeNull = (jm_get_1__hO (deref l_layerHashtableCanBeNull) (Layer__sget_ID))
+            l_integerCanBeNull = (jm_get_1__hO__xAny (deref l_layerHashtableCanBeNull) (Layer__sget_ID))
             if ((deref jexc) != 0:i64)
                 break;
             l_cachedIntegerCanBeNull = (jm_getAt_1__hI (deref l_smallIntegerSingletonFactory) (jm_intValue_0 (deref l_integerCanBeNull)))
             if ((deref jexc) != 0:i64)
                 break;
-            if (jt (jnot (jm_contains_1__hO (deref l_list) (deref l_cachedIntegerCanBeNull))))
-                (jm_add_1__hO (deref l_list) (deref l_cachedIntegerCanBeNull))
+            if (jt (jnot (jm_contains_1__hO__xInteger (deref l_list) (deref l_cachedIntegerCanBeNull))))
+                (jm_add_1__hO__xInteger (deref l_list) (deref l_cachedIntegerCanBeNull))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;

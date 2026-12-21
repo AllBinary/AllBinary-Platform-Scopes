@@ -65,22 +65,22 @@ fn TimeIntervalActionScriptCondition__init_1 (this p_node)
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_index : i64 = 0:i64
-        local jfirst_N70347 : bool = true
+        local jfirst_N71645 : bool = true
         loop ()
-            if (not (deref jfirst_N70347))
+            if (not (deref jfirst_N71645))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N70347 = false
+            jfirst_N71645 = false
             if (not (jt (jb ((deref l_index) < (jm_getLength_0 (deref l_nodeList))))))
                 break;
             local l_childNode : i64 = (jm_item_1__hI (deref l_nodeList) (deref l_index))
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jb ((jm_compareTo_1__hS (jm_getNodeName_0 (deref l_childNode)) (TimeIntervalActionScriptConditionData__sget_TIME)) == 0:i64)))
-                local l_interval : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_childNode))
+                local l_interval : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_childNode))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_setTimeDelayHelper_1__hO this (TimeDelayHelper__new_1 (Integer__s_valueOfString_1 (deref l_interval))))
+                (jm_setTimeDelayHelper_1__hO__xTimeDelayHelper this (TimeDelayHelper__new_1 (Integer__s_valueOfString_1 (deref l_interval))))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
@@ -120,7 +120,7 @@ fn TimeIntervalActionScriptCondition__init_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (TimeIntervalActionScriptCondition__initFields this)
-    (jm_setTimeDelayHelper_1__hO this (TimeDelayHelper__new_1 0:i64))
+    (jm_setTimeDelayHelper_1__hO__xTimeDelayHelper this (TimeDelayHelper__new_1 0:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_init_0 this)
@@ -166,13 +166,13 @@ fn TimeIntervalActionScriptCondition__m_toHashMap_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_hashMap)
-# jsig TimeIntervalActionScriptCondition__m_toXmlNode_1__pO i64 i64 -> i64
-fn TimeIntervalActionScriptCondition__m_toXmlNode_1__pO (this p_document)
+# jsig TimeIntervalActionScriptCondition__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn TimeIntervalActionScriptCondition__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
     local l_document : i64 = p_document
-    local l_node : i64 = (BasicProfileActionScriptCondition__m_toXmlNode_1__hO this (deref l_document))
+    local l_node : i64 = (BasicProfileActionScriptCondition__m_toXmlNode_1__hO__xDocument this (deref l_document))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNodeWithValueNodes_3__hOSO (deref l_document) (TimeIntervalActionScriptConditionData__sget_NAME) (jm_toHashMap_0 this)))
@@ -192,16 +192,16 @@ fn TimeIntervalActionScriptCondition__m_getTimeDelayHelper_0 (this)
     returning i64
     let this = (jI this)
     return (TimeIntervalActionScriptCondition__uget_timeHelper this)
-# jsig TimeIntervalActionScriptCondition__m_setTimeDelayHelper_1__pO i64 i64 -> i64
-fn TimeIntervalActionScriptCondition__m_setTimeDelayHelper_1__pO (this p_timeHelper)
+# jsig TimeIntervalActionScriptCondition__m_setTimeDelayHelper_1__pO__xTimeDelayHelper i64 i64 -> i64
+fn TimeIntervalActionScriptCondition__m_setTimeDelayHelper_1__pO__xTimeDelayHelper (this p_timeHelper)
     returning i64
     let this = (jI this)
     let p_timeHelper = (jI p_timeHelper)
     local l_timeHelper : i64 = p_timeHelper
     (TimeIntervalActionScriptCondition__uset_timeHelper this (deref l_timeHelper))
     return 0:i64
-# jsig TimeIntervalActionScriptCondition__m_shouldProcess_1__pO i64 i64 -> i64
-fn TimeIntervalActionScriptCondition__m_shouldProcess_1__pO (this p_frame)
+# jsig TimeIntervalActionScriptCondition__m_shouldProcess_1__pO__xLong i64 i64 -> i64
+fn TimeIntervalActionScriptCondition__m_shouldProcess_1__pO__xLong (this p_frame)
     returning i64
     let this = (jI this)
     let p_frame = (jI p_frame)
@@ -213,6 +213,6 @@ fn TimeIntervalActionScriptCondition__m_shouldProcess_1__pO (this p_frame)
         (jm_setStartTimeTNT_0 (deref l_timeHelper))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        return (BasicProfileActionScriptCondition__m_shouldProcess_1__hO this (deref l_frame))
+        return (BasicProfileActionScriptCondition__m_shouldProcess_1__hO__xLong this (deref l_frame))
     return 0:i64
 

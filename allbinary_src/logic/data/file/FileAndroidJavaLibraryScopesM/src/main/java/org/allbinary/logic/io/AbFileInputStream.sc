@@ -98,15 +98,15 @@ fn AbFileInputStream__m_read_0 (this)
     returning i64
     let this = (jI this)
     return (jm_read_0 (AbFileInputStream__uget_fileInputStream this))
-# jsig AbFileInputStream__m_read_1__pA i64 i64 -> i64
-fn AbFileInputStream__m_read_1__pA (this p_b)
+# jsig AbFileInputStream__m_read_1__pA__xbyteA i64 i64 -> i64
+fn AbFileInputStream__m_read_1__pA__xbyteA (this p_b)
     returning i64
     let this = (jI this)
     let p_b = (jI p_b)
     local l_b : i64 = p_b
-    return (jm_read_1__hA (AbFileInputStream__uget_fileInputStream this) (deref l_b))
-# jsig AbFileInputStream__m_read_3__pAII i64 i64 i64 i64 -> i64
-fn AbFileInputStream__m_read_3__pAII (this p_buffer p_offset p_count)
+    return (jm_read_1__hA__xbyteA (AbFileInputStream__uget_fileInputStream this) (deref l_b))
+# jsig AbFileInputStream__m_read_3__pAII__xbyteA_int_int i64 i64 i64 i64 -> i64
+fn AbFileInputStream__m_read_3__pAII__xbyteA_int_int (this p_buffer p_offset p_count)
     returning i64
     let this = (jI this)
     let p_buffer = (jI p_buffer)
@@ -115,7 +115,7 @@ fn AbFileInputStream__m_read_3__pAII (this p_buffer p_offset p_count)
     local l_buffer : i64 = p_buffer
     local l_offset : i64 = p_offset
     local l_count : i64 = p_count
-    return (jm_read_3__hAII (AbFileInputStream__uget_fileInputStream this) (deref l_buffer) (deref l_offset) (deref l_count))
+    return (jm_read_3__hAII__xbyteA_int_int (AbFileInputStream__uget_fileInputStream this) (deref l_buffer) (deref l_offset) (deref l_count))
 # jsig AbFileInputStream__m_skip_1__pL i64 i64 -> i64
 fn AbFileInputStream__m_skip_1__pL (this p_n)
     returning i64

@@ -49,7 +49,7 @@ fn LineAnimation__init_1 (this p_basicColor)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (LineAnimation__initFields this)
-    (jm_setBasicColorP_1__hO this (deref l_basicColor))
+    (jm_setBasicColorP_1__hO__xBasicColor this (deref l_basicColor))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -113,8 +113,8 @@ fn LineAnimation__m_setPosition_3__pIII (this p_x p_y p_z)
     (LineAnimation__uset_line this (LineAnimation__uget_newLine this))
     (LineAnimation__uset_newLine this (LineAnimation__uget_tempLine this))
     return 0:i64
-# jsig LineAnimation__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn LineAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig LineAnimation__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn LineAnimation__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -141,13 +141,13 @@ fn LineAnimation__m_getBasicColorP_0 (this)
     returning i64
     let this = (jI this)
     return (Animation__m_getBasicColorP_0 this)
-# jsig LineAnimation__m_setBasicColorP_1__pO i64 i64 -> i64
-fn LineAnimation__m_setBasicColorP_1__pO (this p_basicColor)
+# jsig LineAnimation__m_setBasicColorP_1__pO__xBasicColor i64 i64 -> i64
+fn LineAnimation__m_setBasicColorP_1__pO__xBasicColor (this p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)
     local l_basicColor : i64 = p_basicColor
-    (Animation__m_setBasicColorP_1__hO this (deref l_basicColor))
+    (Animation__m_setBasicColorP_1__hO__xBasicColor this (deref l_basicColor))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

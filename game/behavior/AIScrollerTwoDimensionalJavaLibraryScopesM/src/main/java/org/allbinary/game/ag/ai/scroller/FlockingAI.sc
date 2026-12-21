@@ -63,8 +63,8 @@ fn FlockingAI__new_3 (p_hashtable p_ownerLayerInterface p_gameInput)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig FlockingAI__m_processAI_1__pO i64 i64 -> i64
-fn FlockingAI__m_processAI_1__pO (this p_allBinaryLayerManager)
+# jsig FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager (this p_allBinaryLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)
@@ -83,19 +83,19 @@ fn FlockingAI__m_processAI_1__pO (this p_allBinaryLayerManager)
     local l_allBinaryLayer : i64 = 0:i64
     local l_ownerLayerInterface : i64 = 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N80771 : bool = true
+    local jfirst_N80913 : bool = true
     loop ()
-        if (not (deref jfirst_N80771))
+        if (not (deref jfirst_N80913))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N80771 = false
+        jfirst_N80913 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_allBinaryLayer = (jm_get_1__hI (deref l_list) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((jm_getType_0 (deref l_allBinaryLayer)) != (WeaponLayer__s_getStaticType_0))))
-            local l_distance : i64 = (jm_getXYDistance_1__hO this (deref l_allBinaryLayer))
+            local l_distance : i64 = (jm_getXYDistance_1__hO__xAllBinaryLayer this (deref l_allBinaryLayer))
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jb ((deref l_distance) > (deref l_maxDistance))))
@@ -142,8 +142,8 @@ fn FlockingAI__m_processAI_1__pO (this p_allBinaryLayerManager)
             _;
         _;
     return 0:i64
-# jsig FlockingAI__m_getXYDistance_1__pO i64 i64 -> i64
-fn FlockingAI__m_getXYDistance_1__pO (this p_allBinaryLayer)
+# jsig FlockingAI__m_getXYDistance_1__pO__xAllBinaryLayer i64 i64 -> i64
+fn FlockingAI__m_getXYDistance_1__pO__xAllBinaryLayer (this p_allBinaryLayer)
     returning i64
     let this = (jI this)
     let p_allBinaryLayer = (jI p_allBinaryLayer)

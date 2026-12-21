@@ -100,7 +100,7 @@ fn AdminConfiguration__init_b_1 (this p_storeHashMap)
     (jm_putF_3__hSOS (AdminConfiguration__uget_logUtil this) (jgetf_START (AdminConfiguration__uget_commonStrings this)) this (jgetf_CONSTRUCTOR (AdminConfiguration__uget_commonStrings this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_getFormData_1__hO this (deref l_storeHashMap))
+    (jm_getFormData_1__hO__xHashMap this (deref l_storeHashMap))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -114,8 +114,8 @@ fn AdminConfiguration__new_b_1 (p_storeHashMap)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AdminConfiguration__m_getFormData_1__pO i64 i64 -> i64
-fn AdminConfiguration__m_getFormData_1__pO (this p_storeHashMap)
+# jsig AdminConfiguration__m_getFormData_1__pO__xHashMap i64 i64 -> i64
+fn AdminConfiguration__m_getFormData_1__pO__xHashMap (this p_storeHashMap)
     returning i64
     let this = (jI this)
     let p_storeHashMap = (jI p_storeHashMap)
@@ -123,7 +123,7 @@ fn AdminConfiguration__m_getFormData_1__pO (this p_storeHashMap)
     (jm_putF_3__hSOS (AdminConfiguration__uget_logUtil this) (jgetf_START (AdminConfiguration__uget_commonStrings this)) this (jr_str "getFormData"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setContextConfigurationInterface_1__hO this (ContextConfiguration__new_1 (deref l_storeHashMap)))
+    (jm_setContextConfigurationInterface_1__hO__xContextConfigurationInterface this (ContextConfiguration__new_1 (deref l_storeHashMap)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -146,8 +146,8 @@ fn AdminConfiguration__m_getContextConfigurationInterface_0 (this)
     returning i64
     let this = (jI this)
     return (AdminConfiguration__uget_contextConfigurationInterface this)
-# jsig AdminConfiguration__m_setContextConfigurationInterface_1__pO i64 i64 -> i64
-fn AdminConfiguration__m_setContextConfigurationInterface_1__pO (this p_contextConfigurationInterface)
+# jsig AdminConfiguration__m_setContextConfigurationInterface_1__pO__xContextConfigurationInterface i64 i64 -> i64
+fn AdminConfiguration__m_setContextConfigurationInterface_1__pO__xContextConfigurationInterface (this p_contextConfigurationInterface)
     returning i64
     let this = (jI this)
     let p_contextConfigurationInterface = (jI p_contextConfigurationInterface)

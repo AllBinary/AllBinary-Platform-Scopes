@@ -114,8 +114,8 @@ fn BooleanUtil__m_isStringBoolean_1__pS (this p_booleanString)
     if (jt (jb ((jt (jb ((jm_compareTo_1__hS (deref l_booleanStringLowerCase) (jgetf_TRUE_STRING (deref l_booleanFactory))) == 0:i64))) or (jt (jb ((jm_compareTo_1__hS (deref l_booleanStringLowerCase) (jgetf_FALSE_STRING (deref l_booleanFactory))) == 0:i64))))))
         return 1:i64
     return 0:i64
-# jsig BooleanUtil__m_toStringFromBooleanArray_1__pA i64 i64 -> i64
-fn BooleanUtil__m_toStringFromBooleanArray_1__pA (this p_booleanArray)
+# jsig BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA i64 i64 -> i64
+fn BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA (this p_booleanArray)
     returning i64
     let this = (jI this)
     let p_booleanArray = (jI p_booleanArray)

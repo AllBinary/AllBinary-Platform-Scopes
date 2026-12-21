@@ -84,8 +84,8 @@ fn MapSelectionGameInputProcessor__m_process_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig MapSelectionGameInputProcessor__m_onInput_1__pO i64 i64 -> i64
-fn MapSelectionGameInputProcessor__m_onInput_1__pO (this p_list)
+# jsig MapSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList i64 i64 -> i64
+fn MapSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList (this p_list)
     returning i64
     let this = (jI this)
     let p_list = (jI p_list)
@@ -105,7 +105,7 @@ fn MapSelectionGameInputProcessor__m_onInput_1__pO (this p_list)
         local l_anyType : i64 = (jm_get_1__hI (deref l_list) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        local l_key : i64 = (GameKeyEventUtil__s_getKey_1__hO (deref l_anyType))
+        local l_key : i64 = (GameKeyEventUtil__s_getKey_1__hO__xAny (deref l_anyType))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((jt (jb ((jt (jb ((jt (jb ((deref l_key) == (Canvas__sget_LEFT)))) or (jt (jb ((deref l_key) == (Canvas__sget_RIGHT))))))) or (jt (jb ((deref l_key) == (Canvas__sget_UP))))))) or (jt (jb ((deref l_key) == (Canvas__sget_DOWN)))))))
@@ -128,7 +128,7 @@ fn MapSelectionGameInputProcessor__m_onInput_1__pO (this p_list)
                         (jm_setRunning_1__hZ (MapSelectionGameInputProcessor__uget_abRunnable this) 1:i64)
                         if ((deref jexc) != 0:i64)
                             break;
-                        (jm_processThread_1__hO (ThreadObjectUtil__s_getInstance_0) (MapSelectionGameInputProcessor__uget_abRunnable this))
+                        (jm_processThread_1__hO__xABRunnable (ThreadObjectUtil__s_getInstance_0) (MapSelectionGameInputProcessor__uget_abRunnable this))
                         if ((deref jexc) != 0:i64)
                             break;
                         _;
@@ -147,8 +147,8 @@ fn MapSelectionGameInputProcessor__m_onInput_1__pO (this p_list)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig MapSelectionGameInputProcessor__m_processInput_1__pO i64 i64 -> i64
-fn MapSelectionGameInputProcessor__m_processInput_1__pO (this p_layerManager)
+# jsig MapSelectionGameInputProcessor__m_processInput_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn MapSelectionGameInputProcessor__m_processInput_1__pO__xAllBinaryLayerManager (this p_layerManager)
     returning i64
     let this = (jI this)
     let p_layerManager = (jI p_layerManager)
@@ -169,7 +169,7 @@ fn MapSelectionGameInputProcessor__m_getPlayerGameInput_0 (this)
     returning i64
     let this = (jI this)
     return (MapSelectionGameInputProcessor__uget_playerGameInput this)
-# jclass MapSelectionRunnable extends Processor
+# jclass MapSelectionRunnable extends ABRunnable
 # jfield MapSelectionRunnable jouter inputProcessor
 # jouter MapSelectionRunnable MapSelectionGameInputProcessor
 global MapSelectionRunnable__sinit = 0:i64
@@ -179,37 +179,40 @@ fn MapSelectionRunnable__clinit ()
     if ((deref MapSelectionRunnable__sinit) != 0:i64)
         return 0:i64
     MapSelectionRunnable__sinit = 1:i64
-    (Processor__clinit)
+    (ABRunnable__clinit)
     return 0:i64
 # jsig MapSelectionRunnable__initFields i64 -> i64
 fn MapSelectionRunnable__initFields (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig MapSelectionGameInputProcessor__init_1 i64 i64 -> i64
-fn MapSelectionGameInputProcessor__init_1 (this p_inputProcessor)
+# jsig MapSelectionRunnable__init_2 i64 i64 i64 -> i64
+fn MapSelectionRunnable__init_2 (this p_jouter p_inputProcessor)
     returning i64
     let this = (jI this)
+    let p_jouter = (jI p_jouter)
     let p_inputProcessor = (jI p_inputProcessor)
+    (MapSelectionRunnable__uset_jouter this p_jouter)
     local l_inputProcessor : i64 = p_inputProcessor
-    (Processor__init_0 this)
+    (ABRunnable__init_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (MapSelectionGameInputProcessor__initFields this)
-    (MapSelectionGameInputProcessor__uset_inputProcessor this (deref l_inputProcessor))
+    (MapSelectionRunnable__initFields this)
+    (MapSelectionRunnable__uset_inputProcessor this (deref l_inputProcessor))
     return 0:i64
-# jsig MapSelectionGameInputProcessor__new_1 i64 -> i64
-fn MapSelectionGameInputProcessor__new_1 (p_inputProcessor)
+# jsig MapSelectionRunnable__new_2 i64 i64 -> i64
+fn MapSelectionRunnable__new_2 (p_jouter p_inputProcessor)
     returning i64
+    let p_jouter = (jI p_jouter)
     let p_inputProcessor = (jI p_inputProcessor)
-    (MapSelectionGameInputProcessor__clinit)
-    local this : i64 = (jnew (deref jcid_MapSelectionGameInputProcessor) (deref jsize_MapSelectionGameInputProcessor))
-    (MapSelectionGameInputProcessor__init_1 (deref this) p_inputProcessor)
+    (MapSelectionRunnable__clinit)
+    local this : i64 = (jnew (deref jcid_MapSelectionRunnable) (deref jsize_MapSelectionRunnable))
+    (MapSelectionRunnable__init_2 (deref this) p_jouter p_inputProcessor)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig MapSelectionGameInputProcessor__m_run_0 i64 -> i64
-fn MapSelectionGameInputProcessor__m_run_0 (this)
+# jsig MapSelectionRunnable__m_run_0 i64 -> i64
+fn MapSelectionRunnable__m_run_0 (this)
     returning i64
     let this = (jI this)
     loop ()
@@ -219,19 +222,19 @@ fn MapSelectionGameInputProcessor__m_run_0 (this)
         (jm_add_1__hU (SecondaryPlayerQueueFactory__s_getInstance_0) (SelectSound__s_getInstance_0))
         if ((deref jexc) != 0:i64)
             break;
-        local l_track : i64 = (ji ((jm_getSelectedIndex_0 (jm_getPreGameSelectionForm_0 (jgetf_preGameSelectorPaintable (MapSelectionGameInputProcessor__uget_inputProcessor this)))) + 1:i64))
+        local l_track : i64 = (ji ((jm_getSelectedIndex_0 (jm_getPreGameSelectionForm_0 (jgetf_preGameSelectorPaintable (MapSelectionRunnable__uget_inputProcessor this)))) + 1:i64))
         if ((deref jexc) != 0:i64)
             break;
-        local l_wave : i64 = (jm_getFirstWaveWithTrack_1__hI (jgetf_raceTrackGeographicMapInterfaceFactoryInterface (MapSelectionGameInputProcessor__uget_inputProcessor this)) (deref l_track))
+        local l_wave : i64 = (jm_getFirstWaveWithTrack_1__hI (jgetf_raceTrackGeographicMapInterfaceFactoryInterface (MapSelectionRunnable__uget_inputProcessor this)) (deref l_track))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_setCurrentLevel_1__hI (jm_getGameInfo_0 (jm_getLayerManager_0 (jgetf_gameCanvas (MapSelectionGameInputProcessor__uget_inputProcessor this)))) (deref l_wave))
+        (jm_setCurrentLevel_1__hI (jm_getGameInfo_0 (jm_getLayerManager_0 (jgetf_gameCanvas (MapSelectionRunnable__uget_inputProcessor this)))) (deref l_wave))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_buildGameInit_1__hZ (jgetf_gameCanvas (MapSelectionGameInputProcessor__uget_inputProcessor this)) 0:i64)
+        (jm_buildGameInit_1__hZ (jgetf_gameCanvas (MapSelectionRunnable__uget_inputProcessor this)) 0:i64)
         if ((deref jexc) != 0:i64)
             break;
-        (jm_removeListener_1__hU (GameKeyEventHandler__s_getInstance_0) (jm_getPlayerGameInput_0 (MapSelectionGameInputProcessor__uget_inputProcessor this)))
+        (jm_removeListener_1__hU (GameKeyEventHandler__s_getInstance_0) (jm_getPlayerGameInput_0 (MapSelectionRunnable__uget_inputProcessor this)))
         if ((deref jexc) != 0:i64)
             break;
         (jm_setRunning_1__hZ this 0:i64)

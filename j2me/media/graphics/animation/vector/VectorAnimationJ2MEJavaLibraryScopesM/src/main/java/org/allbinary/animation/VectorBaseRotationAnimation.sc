@@ -49,10 +49,10 @@ fn VectorBaseRotationAnimation__init_4 (this p_angleInfo p_currentPoints p_basic
     if ((deref jexc) != 0:i64)
         return 0:i64
     (VectorBaseRotationAnimation__initFields this)
-    (jm_setPoints_1__hA this (deref l_currentPoints))
+    (jm_setPoints_1__hA__xintAAA this (deref l_currentPoints))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setBasicColorP_1__hO this (deref l_basicColor))
+    (jm_setBasicColorP_1__hO__xBasicColor this (deref l_basicColor))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -110,8 +110,8 @@ fn VectorBaseRotationAnimation__m_getSize_0 (this)
     returning i64
     let this = (jI this)
     return (jr_alen (VectorBaseRotationAnimation__uget_currentPoints this))
-# jsig VectorBaseRotationAnimation__m_setSequence_1__pA i64 i64 -> i64
-fn VectorBaseRotationAnimation__m_setSequence_1__pA (this p_sequence)
+# jsig VectorBaseRotationAnimation__m_setSequence_1__pA__xintA i64 i64 -> i64
+fn VectorBaseRotationAnimation__m_setSequence_1__pA__xintA (this p_sequence)
     returning i64
     let this = (jI this)
     let p_sequence = (jI p_sequence)
@@ -122,8 +122,8 @@ fn VectorBaseRotationAnimation__m_getSequence_0 (this)
     returning i64
     let this = (jI this)
     return (PrimitiveIntUtil__s_getArrayInstance_0)
-# jsig VectorBaseRotationAnimation__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn VectorBaseRotationAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig VectorBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn VectorBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -190,8 +190,8 @@ fn VectorBaseRotationAnimation__m_getPoints_1__pI (this p_frame)
     let p_frame = (jI p_frame)
     local l_frame : i64 = p_frame
     return (jr_aget (VectorBaseRotationAnimation__uget_currentPoints this) (deref l_frame))
-# jsig VectorBaseRotationAnimation__m_setPoints_1__pA i64 i64 -> i64
-fn VectorBaseRotationAnimation__m_setPoints_1__pA (this p_currentPoints)
+# jsig VectorBaseRotationAnimation__m_setPoints_1__pA__xintAAA i64 i64 -> i64
+fn VectorBaseRotationAnimation__m_setPoints_1__pA__xintAAA (this p_currentPoints)
     returning i64
     let this = (jI this)
     let p_currentPoints = (jI p_currentPoints)
@@ -206,13 +206,13 @@ fn VectorBaseRotationAnimation__m_getBasicColorP_0 (this)
     returning i64
     let this = (jI this)
     return (RotationAnimation__m_getBasicColorP_0 this)
-# jsig VectorBaseRotationAnimation__m_setBasicColorP_1__pO i64 i64 -> i64
-fn VectorBaseRotationAnimation__m_setBasicColorP_1__pO (this p_basicColor)
+# jsig VectorBaseRotationAnimation__m_setBasicColorP_1__pO__xBasicColor i64 i64 -> i64
+fn VectorBaseRotationAnimation__m_setBasicColorP_1__pO__xBasicColor (this p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)
     local l_basicColor : i64 = p_basicColor
-    (RotationAnimation__m_setBasicColorP_1__hO this (deref l_basicColor))
+    (RotationAnimation__m_setBasicColorP_1__hO__xBasicColor this (deref l_basicColor))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

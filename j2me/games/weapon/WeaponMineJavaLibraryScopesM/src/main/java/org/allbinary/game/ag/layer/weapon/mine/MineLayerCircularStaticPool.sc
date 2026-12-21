@@ -69,7 +69,7 @@ fn MineLayerCircularStaticPool__s_init_1__pO (p_viewPositionFactoryInterface)
     (MineCountedPickedUpLayerInterfaceFactory__s_init_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_initAllBinaryLayerCircularPool_2__hOI (MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL) (MineLayerFactory__new_1 (deref l_viewPositionFactoryInterface)) 20:i64)
+    (jm_initAllBinaryLayerCircularPool_2__hOI__xMineLayerFactory_int (MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL) (MineLayerFactory__new_1 (deref l_viewPositionFactoryInterface)) 20:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

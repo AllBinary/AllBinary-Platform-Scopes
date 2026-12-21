@@ -45,13 +45,13 @@ fn ColorCacheFactory__clinit ()
         return 0:i64
     local l_STATIC_BLOCK : i64 = (jr_str "Static Block")
     loop ()
-        (jm_putF_3__hSUS (deref l_logUtil) (jgetf_START (deref l_commonStrings)) (jr_str "ColorCacheFactory") (deref l_STATIC_BLOCK))
+        (jm_putF_3__hSUS__xString_Class_String (deref l_logUtil) (jgetf_START (deref l_commonStrings)) (jr_str "ColorCacheFactory") (deref l_STATIC_BLOCK))
         if ((deref jexc) != 0:i64)
             break;
         (ColorCacheFactory__sset_cacheInterface (AutomaticCacheInterfaceFactory__s_getInstance_3__hOUU (ColorCacheableFactory__new_0) (jgetf_CACHE (CacheTypeFactory__s_getInstance_0)) (jgetf_THIRTY_MINUTES_TEN_THOUSAND_MAX (CachePolicyFactory__s_getInstance_0))))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_putF_3__hSUS (deref l_logUtil) (jgetf_END (deref l_commonStrings)) (jr_str "ColorCacheFactory") (deref l_STATIC_BLOCK))
+        (jm_putF_3__hSUS__xString_Class_String (deref l_logUtil) (jgetf_END (deref l_commonStrings)) (jr_str "ColorCacheFactory") (deref l_STATIC_BLOCK))
         if ((deref jexc) != 0:i64)
             break;
         break;

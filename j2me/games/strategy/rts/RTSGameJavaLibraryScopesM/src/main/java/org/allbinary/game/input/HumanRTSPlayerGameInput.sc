@@ -127,8 +127,8 @@ fn HumanRTSPlayerGameInput__new_8 (p_gameCanvas p_inputList p_playerInputId p_to
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig HumanRTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO i64 i64 -> i64
-fn HumanRTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO (this p_allBinaryGameLayerManager)
+# jsig HumanRTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager i64 i64 -> i64
+fn HumanRTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this p_allBinaryGameLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryGameLayerManager = (jI p_allBinaryGameLayerManager)
@@ -141,8 +141,8 @@ fn HumanRTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO (this p_allBina
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO i64 i64 -> i64
-fn HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO (this p_layerManager)
+# jsig HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO__xAllBinaryLayerManager (this p_layerManager)
     returning i64
     let this = (jI this)
     let p_layerManager = (jI p_layerManager)
@@ -160,7 +160,7 @@ fn HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO (this p_layerMana
         local l_point : i64 = (jm_getCurrentPoint_0 (deref l_motionGestureEvent))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        if (jt (jm_isInForm_1__hO (jm_getCurrentScrollSelectionForm_0 (jm_getRtsPlayerLayerInterface_0 this)) (deref l_point)))
+        if (jt (jm_isInForm_1__hO__xGPoint (jm_getCurrentScrollSelectionForm_0 (jm_getRtsPlayerLayerInterface_0 this)) (deref l_point)))
             (HumanRTSPlayerGameInput__uset_isDragging this (jm_processSticky_4__hOUOO (deref l_rtsFormInput) (jm_getSelectedRtsLayer_0 this) (jm_getRtsPlayerLayerInterface_0 this) (deref l_layerManager) (deref l_point)))
             if ((deref jexc) != 0:i64)
                 return 0:i64
@@ -171,7 +171,7 @@ fn HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO (this p_layerMana
             local l_point : i64 = (jm_getCurrentPoint_0 (deref l_motionGestureEvent))
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            if (jt (jm_isInForm_1__hO (jm_getCurrentScrollSelectionForm_0 (jm_getRtsPlayerLayerInterface_0 this)) (deref l_point)))
+            if (jt (jm_isInForm_1__hO__xGPoint (jm_getCurrentScrollSelectionForm_0 (jm_getRtsPlayerLayerInterface_0 this)) (deref l_point)))
                 (jm_processAtPoint_4__hOUOO (deref l_rtsFormInput) (jm_getSelectedRtsLayer_0 this) (jm_getRtsPlayerLayerInterface_0 this) (deref l_layerManager) (deref l_point))
                 if ((deref jexc) != 0:i64)
                     return 0:i64
@@ -179,7 +179,7 @@ fn HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO (this p_layerMana
             else
                 if (jt (jm_isStickyItemSelected_0 (deref l_rtsFormInput)))
                     local l_previousRtsFormInput : i64 = (deref l_rtsFormInput)
-                    (jm_select_1__hO this (deref l_motionGestureEvent))
+                    (jm_select_1__hO__xMotionGestureEvent this (deref l_motionGestureEvent))
                     if ((deref jexc) != 0:i64)
                         return 0:i64
                     (jm_selectAllPreselected_0 (jm_getSelectedBuildingPlayerGameInput_0 this))
@@ -193,7 +193,7 @@ fn HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO (this p_layerMana
                         return 0:i64
                     _;
                 else
-                    (jm_select_1__hO this (deref l_motionGestureEvent))
+                    (jm_select_1__hO__xMotionGestureEvent this (deref l_motionGestureEvent))
                     if ((deref jexc) != 0:i64)
                         return 0:i64
                     _;
@@ -273,12 +273,12 @@ fn HumanRTSPlayerGameInput__m_makeSelection_0 (this)
         return 0:i64
     local l_rtsLayer : i64 = 0:i64
     local l_index : i64 = (ji ((jm_size_0 (deref l_rtsLayerList)) - 1:i64))
-    local jfirst_N100889 : bool = true
+    local jfirst_N101023 : bool = true
     loop ()
-        if (not (deref jfirst_N100889))
+        if (not (deref jfirst_N101023))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N100889 = false
+        jfirst_N101023 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         l_rtsLayer = (jm_get_1__hI (deref l_rtsLayerList) (deref l_index))
@@ -321,7 +321,7 @@ fn HumanRTSPlayerGameInput__m_makeSelection_0 (this)
             (jm_select_0 (deref l_rtsLayer))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_addSelectedRTSLayer_1__hO (jm_getSelectedBuildingPlayerGameInput_0 this) (deref l_rtsLayer))
+            (jm_addSelectedRTSLayer_1__hO__xRTSLayer (jm_getSelectedBuildingPlayerGameInput_0 this) (deref l_rtsLayer))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -337,7 +337,7 @@ fn HumanRTSPlayerGameInput__m_makeSelection_0 (this)
             (jm_updateForm_2__hUU this (jm_getScrollSelectionForm_0 (deref l_lastRTSLayer)) (jm_getRTSFormInput_0 (deref l_lastRTSLayer)))
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            (jm_setSelectedRtsLayer_1__hO this (deref l_lastRTSLayer))
+            (jm_setSelectedRtsLayer_1__hO__xRTSLayer this (deref l_lastRTSLayer))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -346,19 +346,19 @@ fn HumanRTSPlayerGameInput__m_makeSelection_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO i64 i64 -> i64
-fn HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO (this p_layerManager)
+# jsig HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO__xAllBinaryLayerManager (this p_layerManager)
     returning i64
     let this = (jI this)
     let p_layerManager = (jI p_layerManager)
     local l_layerManager : i64 = p_layerManager
     local l_index : i64 = (ji ((jm_size_0 (jm_getMotionGestureInputList_0 this)) - 1:i64))
-    local jfirst_N102105 : bool = true
+    local jfirst_N102239 : bool = true
     loop ()
-        if (not (deref jfirst_N102105))
+        if (not (deref jfirst_N102239))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N102105 = false
+        jfirst_N102239 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         local l_motionGestureEvent : i64 = (jm_get_1__hI (jm_getMotionGestureInputList_0 this) (deref l_index))
@@ -395,18 +395,18 @@ fn HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO (this p_layer
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig HumanRTSPlayerGameInput__m_processMotionInput_1__pO i64 i64 -> i64
-fn HumanRTSPlayerGameInput__m_processMotionInput_1__pO (this p_layerManager)
+# jsig HumanRTSPlayerGameInput__m_processMotionInput_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn HumanRTSPlayerGameInput__m_processMotionInput_1__pO__xAllBinaryLayerManager (this p_layerManager)
     returning i64
     let this = (jI this)
     let p_layerManager = (jI p_layerManager)
     local l_layerManager : i64 = p_layerManager
     if (jt (jb ((jm_size_0 (jm_getMotionGestureInputList_0 this)) > 0:i64)))
-        local l_endDrag : i64 = (jm_processDraggingMotionInput_1__hO this (deref l_layerManager))
+        local l_endDrag : i64 = (jm_processDraggingMotionInput_1__hO__xAllBinaryLayerManager this (deref l_layerManager))
         if ((deref jexc) != 0:i64)
             return 0:i64
         if (jt (jnot (HumanRTSPlayerGameInput__uget_isDragging this)))
-            (jm_processSelectionBoxMotionInput_1__hO this (deref l_layerManager))
+            (jm_processSelectionBoxMotionInput_1__hO__xAllBinaryLayerManager this (deref l_layerManager))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -418,8 +418,8 @@ fn HumanRTSPlayerGameInput__m_processMotionInput_1__pO (this p_layerManager)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig HumanRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO i64 i64 -> i64
-fn HumanRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO (this p_selectedRtsFormInput)
+# jsig HumanRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO__xRTSFormInput i64 i64 -> i64
+fn HumanRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO__xRTSFormInput (this p_selectedRtsFormInput)
     returning i64
     let this = (jI this)
     let p_selectedRtsFormInput = (jI p_selectedRtsFormInput)
@@ -427,18 +427,18 @@ fn HumanRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO (this p_selectedRtsF
     local l_logUtil : i64 = (LogUtil__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_putF_3__hSOS (HumanRTSPlayerGameInput__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_START (CommonLabels__s_getInstance_0))) (jm_toString_1__hO (StringUtil__s_getInstance_0) (deref l_selectedRtsFormInput)))) this (jr_str "setSelectedRtsFormInput"))
+    (jm_putF_3__hSOS (HumanRTSPlayerGameInput__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_START (CommonLabels__s_getInstance_0))) (jm_toString_1__hO__xRTSFormInput (StringUtil__s_getInstance_0) (deref l_selectedRtsFormInput)))) this (jr_str "setSelectedRtsFormInput"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (RTSPlayerGameInput__m_setSelectedRtsFormInput_1__hO this (deref l_selectedRtsFormInput))
+    (RTSPlayerGameInput__m_setSelectedRtsFormInput_1__hO__xRTSFormInput this (deref l_selectedRtsFormInput))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setSelectedRtsLayer_1__hU this (CollidableDestroyableDamageableLayer__s_getNullInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO i64 i64 -> i64
-fn HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO (this p_rtsLayer)
+# jsig HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO__xRTSLayer i64 i64 -> i64
+fn HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO__xRTSLayer (this p_rtsLayer)
     returning i64
     let this = (jI this)
     let p_rtsLayer = (jI p_rtsLayer)
@@ -453,7 +453,7 @@ fn HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO (this p_rtsLayer)
         (jm_setSelectedRTSLayer_1__hU (jm_getSelectedBuildingPlayerGameInput_0 this) (CollidableDestroyableDamageableLayer__s_getNullInstance_0))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_setSelectedRtsLayer_1__hO this (deref l_rtsLayer))
+        (jm_setSelectedRtsLayer_1__hO__xRTSLayer this (deref l_rtsLayer))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -469,23 +469,23 @@ fn HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO (this p_rtsLayer)
             return 0:i64
         _;
     return 0:i64
-# jsig HumanRTSPlayerGameInput__m_updateForm_2__pOO i64 i64 i64 -> i64
-fn HumanRTSPlayerGameInput__m_updateForm_2__pOO (this p_scrollSelectionForm p_rtfFormInput)
+# jsig HumanRTSPlayerGameInput__m_updateForm_2__pOO__xScrollSelectionForm_RTSFormInput i64 i64 i64 -> i64
+fn HumanRTSPlayerGameInput__m_updateForm_2__pOO__xScrollSelectionForm_RTSFormInput (this p_scrollSelectionForm p_rtfFormInput)
     returning i64
     let this = (jI this)
     let p_scrollSelectionForm = (jI p_scrollSelectionForm)
     let p_rtfFormInput = (jI p_rtfFormInput)
     local l_scrollSelectionForm : i64 = p_scrollSelectionForm
     local l_rtfFormInput : i64 = p_rtfFormInput
-    (jm_setCurrentScrollSelectionForm_1__hO (jm_getRtsPlayerLayerInterface_0 this) (deref l_scrollSelectionForm))
+    (jm_setCurrentScrollSelectionForm_1__hO__xScrollSelectionForm (jm_getRtsPlayerLayerInterface_0 this) (deref l_scrollSelectionForm))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setSelectedRtsFormInput_1__hO this (deref l_rtfFormInput))
+    (jm_setSelectedRtsFormInput_1__hO__xRTSFormInput this (deref l_rtfFormInput))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO i64 i64 i64 -> i64
-fn HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO (this p_rtSLayer p_geographicMapCellPosition)
+# jsig HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO__xCollidableDestroyableDamageableLayer_GeographicMapCellPosition i64 i64 i64 -> i64
+fn HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO__xCollidableDestroyableDamageableLayer_GeographicMapCellPosition (this p_rtSLayer p_geographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_rtSLayer = (jI p_rtSLayer)
@@ -511,17 +511,17 @@ fn HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO (this p_rtSLayer p_geog
         (jm_select_0 (deref l_rtsLayer))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_updateFormForLayer_1__hO this (deref l_rtsLayer))
+        (jm_updateFormForLayer_1__hO__xRTSLayer this (deref l_rtsLayer))
         if ((deref jexc) != 0:i64)
             return 0:i64
         if (jt (jb ((jm_getGameState_0 (deref l_gameCanvas)) == (jgetf_PLAYING_GAME_STATE (HumanRTSPlayerGameInput__uget_gameStateFactory this)))))
             if (jt (jm_isSelfUpgradeable_0 (deref l_rtsLayer)))
-                (jm_updateCurrentTouchInputFactory_1__hO (deref l_gameCanvas) (RTSTouchButtonsBuilder__new_0))
+                (jm_updateCurrentTouchInputFactory_1__hO__xRTSTouchButtonsBuilder (deref l_gameCanvas) (RTSTouchButtonsBuilder__new_0))
                 if ((deref jexc) != 0:i64)
                     return 0:i64
                 _;
             else
-                (jm_updateCurrentTouchInputFactory_1__hO (deref l_gameCanvas) (NoBuildingSelectedTouchButtonsBuilder__new_0))
+                (jm_updateCurrentTouchInputFactory_1__hO__xNoBuildingSelectedTouchButtonsBuilder (deref l_gameCanvas) (NoBuildingSelectedTouchButtonsBuilder__new_0))
                 if ((deref jexc) != 0:i64)
                     return 0:i64
                 _;
@@ -535,7 +535,7 @@ fn HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO (this p_rtSLayer p_geog
                 if ((deref jexc) != 0:i64)
                     return 0:i64
                 _;
-            (jm_updateCurrentTouchInputFactory_1__hO (deref l_gameCanvas) (deref l_endLevelTouchButtonsBuilder))
+            (jm_updateCurrentTouchInputFactory_1__hO__xEndLevelTouchButtonsBuilder (deref l_gameCanvas) (deref l_endLevelTouchButtonsBuilder))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -554,7 +554,7 @@ fn HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO (this p_rtSLayer p_geog
         if ((deref jexc) != 0:i64)
             return 0:i64
         if (jt (jb ((jm_getGameState_0 (deref l_gameCanvas)) == (jgetf_PLAYING_GAME_STATE (HumanRTSPlayerGameInput__uget_gameStateFactory this)))))
-            (jm_updateCurrentTouchInputFactory_1__hO (deref l_gameCanvas) (NoBuildingSelectedTouchButtonsBuilder__new_0))
+            (jm_updateCurrentTouchInputFactory_1__hO__xNoBuildingSelectedTouchButtonsBuilder (deref l_gameCanvas) (NoBuildingSelectedTouchButtonsBuilder__new_0))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -567,15 +567,15 @@ fn HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO (this p_rtSLayer p_geog
                 if ((deref jexc) != 0:i64)
                     return 0:i64
                 _;
-            (jm_updateCurrentTouchInputFactory_1__hO (deref l_gameCanvas) (deref l_endLevelNoBuildingSelectedTouchButtonsBuilder))
+            (jm_updateCurrentTouchInputFactory_1__hO__xEndLevelNoBuildingSelectedTouchButtonsBuilder (deref l_gameCanvas) (deref l_endLevelNoBuildingSelectedTouchButtonsBuilder))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
         _;
-    (jm_setSelectedGeographicCellPosition_1__hO (jm_getSelectedRtsFormInput_0 this) (deref l_geographicMapCellPosition))
+    (jm_setSelectedGeographicCellPosition_1__hO__xGeographicMapCellPosition (jm_getSelectedRtsFormInput_0 this) (deref l_geographicMapCellPosition))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setSelectedRTSLayer_1__hO (jm_getSelectedBuildingPlayerGameInput_0 this) (deref l_rtSLayer))
+    (jm_setSelectedRTSLayer_1__hO__xCollidableDestroyableDamageableLayer (jm_getSelectedBuildingPlayerGameInput_0 this) (deref l_rtSLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_updatePaintable_0 this)
@@ -599,7 +599,7 @@ fn HumanRTSPlayerGameInput__m_updatePaintable_0 (this)
         (jm_setBasicColorP_1__hU (HumanRTSPlayerGameInput__uget_multiSelectPaintable this) (jm_getForegroundBasicColor_0 (deref l_geographicMapInterface)))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_update_1__hO (HumanRTSPlayerGameInput__uget_multiSelectPaintable this) (deref l_list))
+        (jm_update_1__hO__xBasicArrayList (HumanRTSPlayerGameInput__uget_multiSelectPaintable this) (deref l_list))
         if ((deref jexc) != 0:i64)
             return 0:i64
         (jm_updateRTSLayerInfoSelection_1__hO (jm_getRTSLayerInfoPaintable_0 this) (HumanRTSPlayerGameInput__uget_multiSelectPaintable this))
@@ -622,13 +622,13 @@ fn HumanRTSPlayerGameInput__m_updatePaintable_0 (this)
             _;
         _;
     return 0:i64
-# jsig HumanRTSPlayerGameInput__m_paint_1__pO i64 i64 -> i64
-fn HumanRTSPlayerGameInput__m_paint_1__pO (this p_graphics)
+# jsig HumanRTSPlayerGameInput__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn HumanRTSPlayerGameInput__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (RTSPlayerGameInput__m_paint_1__hO this (deref l_graphics))
+    (RTSPlayerGameInput__m_paint_1__hO__xGraphics this (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((jt (jb ((HumanRTSPlayerGameInput__uget_startPoint this) != (jgetf_ZERO_ZERO (PointFactory__s_getInstance_0))))) and (jt (jb ((HumanRTSPlayerGameInput__uget_endPoint this) != (jgetf_ZERO_ZERO (PointFactory__s_getInstance_0))))))))
@@ -664,18 +664,18 @@ fn HumanRTSPlayerGameInput__m_paint_1__pO (this p_graphics)
             return 0:i64
         _;
     return 0:i64
-# jsig HumanRTSPlayerGameInput__m_onMotionGestureEvent_1__pO i64 i64 -> i64
-fn HumanRTSPlayerGameInput__m_onMotionGestureEvent_1__pO (this p_motionGestureEvent)
+# jsig HumanRTSPlayerGameInput__m_onMotionGestureEvent_1__pO__xMotionGestureEvent i64 i64 -> i64
+fn HumanRTSPlayerGameInput__m_onMotionGestureEvent_1__pO__xMotionGestureEvent (this p_motionGestureEvent)
     returning i64
     let this = (jI this)
     let p_motionGestureEvent = (jI p_motionGestureEvent)
     local l_motionGestureEvent : i64 = p_motionGestureEvent
-    (jm_add_1__hO (jm_getMotionGestureInputList_0 this) (deref l_motionGestureEvent))
+    (jm_add_1__hO__xMotionGestureEvent (jm_getMotionGestureInputList_0 this) (deref l_motionGestureEvent))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig HumanRTSPlayerGameInput__m_onScrolledMotionGestureEvent_1__pO i64 i64 -> i64
-fn HumanRTSPlayerGameInput__m_onScrolledMotionGestureEvent_1__pO (this p_motionGestureEvent)
+# jsig HumanRTSPlayerGameInput__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent i64 i64 -> i64
+fn HumanRTSPlayerGameInput__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent (this p_motionGestureEvent)
     returning i64
     let this = (jI this)
     let p_motionGestureEvent = (jI p_motionGestureEvent)
@@ -686,8 +686,8 @@ fn HumanRTSPlayerGameInput__m_getSelectedRtsLayer_0 (this)
     returning i64
     let this = (jI this)
     return (HumanRTSPlayerGameInput__uget_selectedRtsLayer this)
-# jsig HumanRTSPlayerGameInput__m_setSelectedRtsLayer_1__pO i64 i64 -> i64
-fn HumanRTSPlayerGameInput__m_setSelectedRtsLayer_1__pO (this p_selectedRtsLayer)
+# jsig HumanRTSPlayerGameInput__m_setSelectedRtsLayer_1__pO__xCollidableDestroyableDamageableLayer i64 i64 -> i64
+fn HumanRTSPlayerGameInput__m_setSelectedRtsLayer_1__pO__xCollidableDestroyableDamageableLayer (this p_selectedRtsLayer)
     returning i64
     let this = (jI this)
     let p_selectedRtsLayer = (jI p_selectedRtsLayer)

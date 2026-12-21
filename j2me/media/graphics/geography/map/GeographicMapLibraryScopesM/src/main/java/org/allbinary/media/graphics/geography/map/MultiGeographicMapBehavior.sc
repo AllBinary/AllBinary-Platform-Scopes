@@ -46,8 +46,8 @@ fn MultiGeographicMapBehavior__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO i64 i64 i64 i64 -> i64
-fn MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO (this p_geographicMapInterfaceArray p_geographicMapCellTypeArray p_geographicMapCellPosition)
+# jsig MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition i64 i64 i64 i64 -> i64
+fn MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition (this p_geographicMapInterfaceArray p_geographicMapCellTypeArray p_geographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_geographicMapInterfaceArray = (jI p_geographicMapInterfaceArray)
@@ -64,7 +64,7 @@ fn MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO (this p_geographicMapInte
         jfirst_N68073 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
-        l_cellType = (jm_getCellTypeAt_1__hO (jr_aget (deref l_geographicMapInterfaceArray) (deref l_index)) (deref l_geographicMapCellPosition))
+        l_cellType = (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition (jr_aget (deref l_geographicMapInterfaceArray) (deref l_index)) (deref l_geographicMapCellPosition))
         if ((deref jexc) != 0:i64)
             break;
         (jr_aset (deref l_geographicMapCellTypeArray) (deref l_index) (deref l_cellType))

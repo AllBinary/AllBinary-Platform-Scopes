@@ -96,16 +96,16 @@ fn ResourceUtil__m_getContext_0 (this)
     returning i64
     let this = (jI this)
     return (ResourceUtil__uget_context this)
-# jsig ResourceUtil__m_setContextFromActivity_1__pO i64 i64 -> i64
-fn ResourceUtil__m_setContextFromActivity_1__pO (this p_activity)
+# jsig ResourceUtil__m_setContextFromActivity_1__pO__xActivity i64 i64 -> i64
+fn ResourceUtil__m_setContextFromActivity_1__pO__xActivity (this p_activity)
     returning i64
     let this = (jI this)
     let p_activity = (jI p_activity)
     local l_activity : i64 = p_activity
     (ResourceUtil__uset_context this (deref l_activity))
     return 0:i64
-# jsig ResourceUtil__m_setContext_1__pO i64 i64 -> i64
-fn ResourceUtil__m_setContext_1__pO (this p_aContext)
+# jsig ResourceUtil__m_setContext_1__pO__xContext i64 i64 -> i64
+fn ResourceUtil__m_setContext_1__pO__xContext (this p_aContext)
     returning i64
     let this = (jI this)
     let p_aContext = (jI p_aContext)
@@ -127,8 +127,8 @@ fn ResourceUtil__m_getResourceId_1__pS (this p_resource)
             return 0:i64
         _;
     return (deref l_value)
-# jsig ResourceUtil__m_addResource_2__pSO i64 i64 i64 -> i64
-fn ResourceUtil__m_addResource_2__pSO (this p_resource p_value)
+# jsig ResourceUtil__m_addResource_2__pSO__xString_Integer i64 i64 i64 -> i64
+fn ResourceUtil__m_addResource_2__pSO__xString_Integer (this p_resource p_value)
     returning i64
     let this = (jI this)
     let p_resource = (jI p_resource)
@@ -139,18 +139,18 @@ fn ResourceUtil__m_addResource_2__pSO (this p_resource p_value)
         (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (deref l_resource)) (jgetf_COLON (CommonSeps__s_getInstance_0))) (jm_toString_0 (deref l_value)))) this (jr_str "addResource"))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        if (jt (jm_containsDuplicate_2__hSO this (deref l_resource) (deref l_value)))
+        if (jt (jm_containsDuplicate_2__hSO__xString_Integer this (deref l_resource) (deref l_value)))
             (ForcedLogUtil__s_log_2__hSO (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "Found Duplicate Resource: ")) (deref l_resource))) this)
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
         _;
-    (jm_put_2__hSO (ResourceUtil__uget_hashMap this) (deref l_resource) (deref l_value))
+    (jm_put_2__hSO__xString_Integer (ResourceUtil__uget_hashMap this) (deref l_resource) (deref l_value))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ResourceUtil__m_containsDuplicate_2__pSO i64 i64 i64 -> i64
-fn ResourceUtil__m_containsDuplicate_2__pSO (this p_resource p_value)
+# jsig ResourceUtil__m_containsDuplicate_2__pSO__xString_Integer i64 i64 i64 -> i64
+fn ResourceUtil__m_containsDuplicate_2__pSO__xString_Integer (this p_resource p_value)
     returning i64
     let this = (jI this)
     let p_resource = (jI p_resource)
@@ -161,12 +161,12 @@ fn ResourceUtil__m_containsDuplicate_2__pSO (this p_resource p_value)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (jr_alen (deref l_objectArray))
-    local jfirst_N72382 : bool = true
+    local jfirst_N73928 : bool = true
     loop ()
-        jfirst_N72382 = false
+        jfirst_N73928 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
-        local l_integer : i64 = (jm_get_1__hO (ResourceUtil__uget_hashMap this) (jr_aget (deref l_objectArray) (deref l_index)))
+        local l_integer : i64 = (jm_get_1__hO__xAny (ResourceUtil__uget_hashMap this) (jr_aget (deref l_objectArray) (deref l_index)))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_resource) != (jr_aget (deref l_objectArray) (deref l_index)))))
@@ -179,8 +179,8 @@ fn ResourceUtil__m_containsDuplicate_2__pSO (this p_resource p_value)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ResourceUtil__m_setResources_1__pO i64 i64 -> i64
-fn ResourceUtil__m_setResources_1__pO (this p_resources)
+# jsig ResourceUtil__m_setResources_1__pO__xResources i64 i64 -> i64
+fn ResourceUtil__m_setResources_1__pO__xResources (this p_resources)
     returning i64
     let this = (jI this)
     let p_resources = (jI p_resources)

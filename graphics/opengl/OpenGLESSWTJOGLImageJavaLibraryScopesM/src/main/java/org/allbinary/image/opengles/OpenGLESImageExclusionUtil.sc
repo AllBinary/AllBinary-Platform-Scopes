@@ -73,8 +73,8 @@ fn OpenGLESImageExclusionUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO i64 i64 -> i64
-fn OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO (this p_image)
+# jsig OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage i64 i64 -> i64
+fn OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage (this p_image)
     returning i64
     let this = (jI this)
     let p_image = (jI p_image)
@@ -93,12 +93,12 @@ fn OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO (this p_image)
             return 0:i64
         local l_name : i64 = 0:i64
         local l_index : i64 = 0:i64
-        local jfirst_N70735 : bool = true
+        local jfirst_N70762 : bool = true
         loop ()
-            if (not (deref jfirst_N70735))
+            if (not (deref jfirst_N70762))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N70735 = false
+            jfirst_N70762 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             l_name = (jm_get_1__hI (OpenGLESImageExclusionUtil__uget_list this) (deref l_index))

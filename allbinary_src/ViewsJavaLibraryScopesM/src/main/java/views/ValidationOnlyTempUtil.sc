@@ -70,8 +70,8 @@ fn ValidationOnlyTempUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ValidationOnlyTempUtil__m_view_1__pO i64 i64 -> i64
-fn ValidationOnlyTempUtil__m_view_1__pO (this p_validationComponentInterface)
+# jsig ValidationOnlyTempUtil__m_view_1__pO__xValidationComponentInterface i64 i64 -> i64
+fn ValidationOnlyTempUtil__m_view_1__pO__xValidationComponentInterface (this p_validationComponentInterface)
     returning i64
     let this = (jI this)
     let p_validationComponentInterface = (jI p_validationComponentInterface)

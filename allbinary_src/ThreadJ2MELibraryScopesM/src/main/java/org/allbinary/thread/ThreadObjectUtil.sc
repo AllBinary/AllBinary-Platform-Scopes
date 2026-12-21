@@ -55,8 +55,8 @@ fn ThreadObjectUtil__s_getInstance_0 ()
     returning i64
     (ThreadObjectUtil__clinit)
     return (ThreadObjectUtil__sget_instance)
-# jsig ThreadObjectUtil__m_notifyObject_1__pO i64 i64 -> i64
-fn ThreadObjectUtil__m_notifyObject_1__pO (this p_anyType)
+# jsig ThreadObjectUtil__m_notifyObject_1__pO__xAny i64 i64 -> i64
+fn ThreadObjectUtil__m_notifyObject_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
@@ -65,8 +65,8 @@ fn ThreadObjectUtil__m_notifyObject_1__pO (this p_anyType)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ThreadObjectUtil__m_waitObject_1__pO i64 i64 -> i64
-fn ThreadObjectUtil__m_waitObject_1__pO (this p_anyType)
+# jsig ThreadObjectUtil__m_waitObject_1__pO__xAny i64 i64 -> i64
+fn ThreadObjectUtil__m_waitObject_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
@@ -75,20 +75,20 @@ fn ThreadObjectUtil__m_waitObject_1__pO (this p_anyType)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ThreadObjectUtil__m_waitObjectFor_2__pOL i64 i64 i64 -> i64
-fn ThreadObjectUtil__m_waitObjectFor_2__pOL (this p_anyType p_delay)
+# jsig ThreadObjectUtil__m_waitObjectFor_2__pOL__xAny_long i64 i64 i64 -> i64
+fn ThreadObjectUtil__m_waitObjectFor_2__pOL__xAny_long (this p_anyType p_delay)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
     let p_delay = (jI p_delay)
     local l_anyType : i64 = p_anyType
     local l_delay : i64 = p_delay
-    (jm_waitFor_2__hOL (TsUtil__s_getInstance_0) (deref l_anyType) (deref l_delay))
+    (jm_waitFor_2__hOL__xAny_long (TsUtil__s_getInstance_0) (deref l_anyType) (deref l_delay))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ThreadObjectUtil__m_processThread_1__pO i64 i64 -> i64
-fn ThreadObjectUtil__m_processThread_1__pO (this p_runnable)
+# jsig ThreadObjectUtil__m_processThread_1__pO__xRunnable i64 i64 -> i64
+fn ThreadObjectUtil__m_processThread_1__pO__xRunnable (this p_runnable)
     returning i64
     let this = (jI this)
     let p_runnable = (jI p_runnable)

@@ -51,7 +51,7 @@ fn InventoryRequestHelper__init_2 (this p_propertiesHashMap p_pageContext)
     local l_inventoryTag : i64 = (jm_get_1__hS (deref l_propertiesHashMap) (AbTagData__sget_PARENT))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_itemView : i64 = (jm_getInventoryItemView_1__hO (InventoryItemViewParentTagHelper__s_getInstance_0) (deref l_inventoryTag))
+    local l_itemView : i64 = (jm_getInventoryItemView_1__hO__xHelperTag (InventoryItemViewParentTagHelper__s_getInstance_0) (deref l_inventoryTag))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (InventoryRequestHelper__uset_itemInterface this (jm_getItemInterface_0 (deref l_itemView)))
@@ -80,7 +80,7 @@ fn InventoryRequestHelper__m_insert_0 (this)
         local l_values : i64 = (jm_toVector_0 (deref l_dataMappingInterface))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_insert_1__hO (jm_getInventoryEntityInstance_0 (InventoryEntityFactory__s_getInstance_0)) (deref l_values))
+        (jm_insert_1__hO__xBasicArrayList (jm_getInventoryEntityInstance_0 (InventoryEntityFactory__s_getInstance_0)) (deref l_values))
         if ((deref jexc) != 0:i64)
             break;
         local l_success : i64 = (jr_str "Successfully Added Product")

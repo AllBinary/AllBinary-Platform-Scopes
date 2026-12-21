@@ -100,7 +100,7 @@ fn JavaHelpSetNotifier__s_isNotified_1__pO (p_helpSet)
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_1__hO (JavaHelpSetNotifier__sget_vector) (deref l_url))
+    (jm_add_1__hO__xURL (JavaHelpSetNotifier__sget_vector) (deref l_url))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_isNotified)

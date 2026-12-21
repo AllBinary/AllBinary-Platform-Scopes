@@ -51,7 +51,7 @@ fn VectorRotationAnimationInterfaceFactory__init_3 (this p_currentPoints p_basic
         return 0:i64
     (VectorRotationAnimationInterfaceFactory__initFields this)
     (VectorRotationAnimationInterfaceFactory__uset_currentPoints this (deref l_currentPoints))
-    (jm_setBasicColorP_1__hO this (deref l_basicColor))
+    (jm_setBasicColorP_1__hO__xBasicColor this (deref l_basicColor))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (VectorRotationAnimationInterfaceFactory__uset_animationBehaviorFactory this (deref l_animationBehaviorFactory))
@@ -75,8 +75,8 @@ fn VectorRotationAnimationInterfaceFactory__m_getInstance_1__pI (this p_instance
     let p_instanceId = (jI p_instanceId)
     local l_instanceId : i64 = p_instanceId
     return (VectorRotationAnimation__new_3 (VectorRotationAnimationInterfaceFactory__uget_currentPoints this) (jm_getBasicColorP_0 this) (jm_getOrCreateInstance_0 (VectorRotationAnimationInterfaceFactory__uget_animationBehaviorFactory this)))
-# jsig VectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO i64 i64 -> i64
-fn VectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO (this p_basicColor)
+# jsig VectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor i64 i64 -> i64
+fn VectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor (this p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)
@@ -88,8 +88,8 @@ fn VectorRotationAnimationInterfaceFactory__m_getBasicColorP_0 (this)
     returning i64
     let this = (jI this)
     return (VectorRotationAnimationInterfaceFactory__uget_basicColor this)
-# jsig VectorRotationAnimationInterfaceFactory__m_setInitialScale_1__pO i64 i64 -> i64
-fn VectorRotationAnimationInterfaceFactory__m_setInitialScale_1__pO (this p_scaleProperties)
+# jsig VectorRotationAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties i64 i64 -> i64
+fn VectorRotationAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties (this p_scaleProperties)
     returning i64
     let this = (jI this)
     let p_scaleProperties = (jI p_scaleProperties)

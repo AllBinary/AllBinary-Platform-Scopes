@@ -72,7 +72,7 @@ fn PropertyInitUtil__s_getInstance_1__pI (p_value)
     local l_logUtil : i64 = (LogUtil__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_putF_3__hSOS (deref l_logUtil) (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jr_str "PropertyInitUtil: ")) (deref l_value))) (deref l_logUtil) (jgetf_CONSTRUCTOR (deref l_commonStrings)))
+    (jm_putF_3__hSOS__xString_LogUtil_String (deref l_logUtil) (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jr_str "PropertyInitUtil: ")) (deref l_value))) (deref l_logUtil) (jgetf_CONSTRUCTOR (deref l_commonStrings)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (PropertyInitUtil__sget_instance)

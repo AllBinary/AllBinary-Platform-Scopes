@@ -80,8 +80,8 @@ fn ArtificialIntelligence__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ArtificialIntelligence__m_processAI_1__pO i64 i64 -> i64
-fn ArtificialIntelligence__m_processAI_1__pO (this p_layerManager)
+# jsig ArtificialIntelligence__m_processAI_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn ArtificialIntelligence__m_processAI_1__pO__xAllBinaryLayerManager (this p_layerManager)
     returning i64
     let this = (jI this)
     let p_layerManager = (jI p_layerManager)

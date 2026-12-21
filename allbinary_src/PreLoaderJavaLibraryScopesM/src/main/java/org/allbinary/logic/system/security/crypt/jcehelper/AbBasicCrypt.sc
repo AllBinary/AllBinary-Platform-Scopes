@@ -83,7 +83,7 @@ fn AbBasicCrypt__m_init_0 (this)
         local l_sunJce : i64 = (SunJCE__new_0)
         if ((deref jexc) != 0:i64)
             break;
-        (Security__s_addProvider_1__hO (deref l_sunJce))
+        (Security__s_addProvider_1__hO__xProvider (deref l_sunJce))
         if ((deref jexc) != 0:i64)
             break;
         local l_keySpec : i64 = (jm_getInstance_2__hSA (KeySpecFactory__s_getInstance_0) (AbBasicCrypt__uget_algorithm this) (AbBasicCrypt__uget_key this))
@@ -92,7 +92,7 @@ fn AbBasicCrypt__m_init_0 (this)
         local l_keyFactory : i64 = (SecretKeyFactory__s_getInstance_1__hS (AbBasicCrypt__uget_algorithm this))
         if ((deref jexc) != 0:i64)
             break;
-        (AbBasicCrypt__uset_secretKey this (jm_generateSecret_1__hO (deref l_keyFactory) (deref l_keySpec)))
+        (AbBasicCrypt__uset_secretKey this (jm_generateSecret_1__hO__xKeySpec (deref l_keyFactory) (deref l_keySpec)))
         if ((deref jexc) != 0:i64)
             break;
         (AbBasicCrypt__uset_cipher this (Cipher__s_getInstance_1__hS (AbBasicCrypt__uget_algorithm this)))
@@ -112,8 +112,8 @@ fn AbBasicCrypt__m_init_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AbBasicCrypt__m_encrypt_1__pA i64 i64 -> i64
-fn AbBasicCrypt__m_encrypt_1__pA (this p_array)
+# jsig AbBasicCrypt__m_encrypt_1__pA__xbyteA i64 i64 -> i64
+fn AbBasicCrypt__m_encrypt_1__pA__xbyteA (this p_array)
     returning i64
     let this = (jI this)
     let p_array = (jI p_array)
@@ -125,7 +125,7 @@ fn AbBasicCrypt__m_encrypt_1__pA (this p_array)
         local l_ivArray : i64 = (jm_getEncoded_0 (AbBasicCrypt__uget_secretKey this))
         if ((deref jexc) != 0:i64)
             break;
-        local l_encrypted : i64 = (jm_doFinal_1__hA (AbBasicCrypt__uget_cipher this) (deref l_array))
+        local l_encrypted : i64 = (jm_doFinal_1__hA__xbyteA (AbBasicCrypt__uget_cipher this) (deref l_array))
         if ((deref jexc) != 0:i64)
             break;
         local l_result : i64 = (jr_newArray (ji ((jr_alen (deref l_ivArray)) + (jr_alen (deref l_encrypted)))))
@@ -175,8 +175,8 @@ fn AbBasicCrypt__m_encrypt_1__pA (this p_array)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AbBasicCrypt__m_decrypt_1__pA i64 i64 -> i64
-fn AbBasicCrypt__m_decrypt_1__pA (this p_array)
+# jsig AbBasicCrypt__m_decrypt_1__pA__xbyteA i64 i64 -> i64
+fn AbBasicCrypt__m_decrypt_1__pA__xbyteA (this p_array)
     returning i64
     let this = (jI this)
     let p_array = (jI p_array)
@@ -224,7 +224,7 @@ fn AbBasicCrypt__m_decrypt_1__pA (this p_array)
             repeat;
         if ((deref jexc) != 0:i64)
             break;
-        local l_decrypted : i64 = (jm_doFinal_1__hA (AbBasicCrypt__uget_cipher this) (deref l_result))
+        local l_decrypted : i64 = (jm_doFinal_1__hA__xbyteA (AbBasicCrypt__uget_cipher this) (deref l_result))
         if ((deref jexc) != 0:i64)
             break;
         return (deref l_result)

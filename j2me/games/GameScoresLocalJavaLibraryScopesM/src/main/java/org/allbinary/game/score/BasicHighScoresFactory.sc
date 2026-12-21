@@ -59,8 +59,8 @@ fn BasicHighScoresFactory__new_2 (p_abeClientInformation p_softwareInformation)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BasicHighScoresFactory__m_fetchHighScores_2__pOO i64 i64 i64 -> i64
-fn BasicHighScoresFactory__m_fetchHighScores_2__pOO (this p_gameInfo p_highScoresResultsListener)
+# jsig BasicHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener i64 i64 i64 -> i64
+fn BasicHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener (this p_gameInfo p_highScoresResultsListener)
     returning i64
     let this = (jI this)
     let p_gameInfo = (jI p_gameInfo)
@@ -70,12 +70,12 @@ fn BasicHighScoresFactory__m_fetchHighScores_2__pOO (this p_gameInfo p_highScore
     (jm_putF_3__hSOS (BasicHighScoresFactory__uget_logUtil this) (jr_str "Getting Local HighScores") this (BasicHighScoresFactory__uget_FETCH this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_fetchHighScoresPreload_3__hOOZ this (deref l_gameInfo) (deref l_highScoresResultsListener) 1:i64)
+    (jm_fetchHighScoresPreload_3__hOOZ__xGameInfo_HighScoresResultsListener_boolean this (deref l_gameInfo) (deref l_highScoresResultsListener) 1:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ i64 i64 i64 i64 -> i64
-fn BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ (this p_gameInfo p_highScoresResultsListener p_preload)
+# jsig BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean i64 i64 i64 i64 -> i64
+fn BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean (this p_gameInfo p_highScoresResultsListener p_preload)
     returning i64
     let this = (jI this)
     let p_gameInfo = (jI p_gameInfo)

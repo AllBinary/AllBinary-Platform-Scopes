@@ -82,7 +82,7 @@ fn StoreEmailInfo__m_init_0 (this)
     local l_emailServerConfigurationInterface : i64 = (jm_getEmailServerConfigurationInterface_0 (deref l_contextConfigurationInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setEmailServerConfigurationInterface_1__hO this (deref l_emailServerConfigurationInterface))
+    (jm_setEmailServerConfigurationInterface_1__hO__xEmailServerConfigurationInterface this (deref l_emailServerConfigurationInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

@@ -116,8 +116,8 @@ fn WeblisketFinder__m_findAll_1__pS (this p_path)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WeblisketFinder__m_getInstallationPath_1__pO i64 i64 -> i64
-fn WeblisketFinder__m_getInstallationPath_1__pO (this p_file)
+# jsig WeblisketFinder__m_getInstallationPath_1__pO__xAbFile i64 i64 -> i64
+fn WeblisketFinder__m_getInstallationPath_1__pO__xAbFile (this p_file)
     returning i64
     let this = (jI this)
     let p_file = (jI p_file)

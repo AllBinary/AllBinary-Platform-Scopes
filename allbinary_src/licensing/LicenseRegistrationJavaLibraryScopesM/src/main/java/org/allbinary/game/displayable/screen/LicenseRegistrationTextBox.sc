@@ -94,8 +94,8 @@ fn LicenseRegistrationTextBox__new_3 (p_cmdListener p_backgrounBasicColor p_fore
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig LicenseRegistrationTextBox__m_initCommands_1__pO i64 i64 -> i64
-fn LicenseRegistrationTextBox__m_initCommands_1__pO (this p_cmdListener)
+# jsig LicenseRegistrationTextBox__m_initCommands_1__pO__xCommandListener i64 i64 -> i64
+fn LicenseRegistrationTextBox__m_initCommands_1__pO__xCommandListener (this p_cmdListener)
     returning i64
     let this = (jI this)
     let p_cmdListener = (jI p_cmdListener)
@@ -109,10 +109,10 @@ fn LicenseRegistrationTextBox__m_initCommands_1__pO (this p_cmdListener)
     (jm_addCommand_1__hU this (jgetf_TOGGLE_KEYBOARD (GameCommandsFactory__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addCommand_1__hO this (LicenseRegistrationTextBox__uget_SUBMIT_COMMAND this))
+    (jm_addCommand_1__hO__xCommand this (LicenseRegistrationTextBox__uget_SUBMIT_COMMAND this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setCommandListener_1__hO this (deref l_cmdListener))
+    (jm_setCommandListener_1__hO__xCommandListener this (deref l_cmdListener))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -176,16 +176,16 @@ fn LicenseRegistrationTextBox__m_close_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig LicenseRegistrationTextBox__m_paint_1__pO i64 i64 -> i64
-fn LicenseRegistrationTextBox__m_paint_1__pO (this p_graphics)
+# jsig LicenseRegistrationTextBox__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn LicenseRegistrationTextBox__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (CustomTextBox__m_paint_1__hO this (deref l_graphics))
+    (CustomTextBox__m_paint_1__hO__xGraphics this (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paint_1__hO (LicenseRegistrationTextBox__uget_paintable this) (deref l_graphics))
+    (jm_paint_1__hO__xGraphics (LicenseRegistrationTextBox__uget_paintable this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

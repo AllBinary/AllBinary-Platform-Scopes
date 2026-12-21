@@ -51,8 +51,8 @@ fn HelperFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig HelperFactory__s_getInstance_5__pOSSOO i64 i64 i64 i64 i64 -> i64
-fn HelperFactory__s_getInstance_5__pOSSOO (p_abeClientInformation p_factoryName p_className p_hashMap p_httpServletRequest)
+# jsig HelperFactory__s_getInstance_5__pOSSOO__xAbeClientInformationInterface_String_String_HashMap_HttpServletRequest i64 i64 i64 i64 i64 -> i64
+fn HelperFactory__s_getInstance_5__pOSSOO__xAbeClientInformationInterface_String_String_HashMap_HttpServletRequest (p_abeClientInformation p_factoryName p_className p_hashMap p_httpServletRequest)
     returning i64
     let p_abeClientInformation = (jI p_abeClientInformation)
     let p_factoryName = (jI p_factoryName)
@@ -81,7 +81,7 @@ fn HelperFactory__s_getInstance_5__pOSSOO (p_abeClientInformation p_factoryName 
         (jr_aset (deref l_classes) 0:i64 (jr_classNameOf (deref l_hashMap)))
         if ((deref jexc) != 0:i64)
             break;
-        (jr_aset (deref l_classes) 1:i64 (jm_getClass_2__hOS (deref l_abeFactory) (deref l_abeClientInformation) (jr_str "javax.servlet.http.HttpServletRequest")))
+        (jr_aset (deref l_classes) 1:i64 (jm_getClass_2__hOS__xAbeClientInformationInterface_String (deref l_abeFactory) (deref l_abeClientInformation) (jr_str "javax.servlet.http.HttpServletRequest")))
         if ((deref jexc) != 0:i64)
             break;
         (jr_aset (deref l_params) 0:i64 (deref l_hashMap))
@@ -90,7 +90,7 @@ fn HelperFactory__s_getInstance_5__pOSSOO (p_abeClientInformation p_factoryName 
         (jr_aset (deref l_params) 1:i64 (deref l_httpServletRequest))
         if ((deref jexc) != 0:i64)
             break;
-        local l_anyType : i64 = (jm_getInstance_4__hOSAA (deref l_abeFactory) (deref l_abeClientInformation) (deref l_className) (deref l_classes) (deref l_params))
+        local l_anyType : i64 = (jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA (deref l_abeFactory) (deref l_abeClientInformation) (deref l_className) (deref l_classes) (deref l_params))
         if ((deref jexc) != 0:i64)
             break;
         return (deref l_anyType)
@@ -124,8 +124,8 @@ fn HelperFactory__s_getInstance_5__pOSSOO (p_abeClientInformation p_factoryName 
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig HelperFactory__s_getInstance_5__pOSSOO i64 i64 i64 i64 i64 -> i64
-fn HelperFactory__s_getInstance_5__pOSSOO (p_abeClientInformation p_factoryName p_className p_hashMap p_pageContext)
+# jsig HelperFactory__s_getInstance_5__pOSSOO__xAbeClientInformationInterface_String_String_HashMap_PageContext i64 i64 i64 i64 i64 -> i64
+fn HelperFactory__s_getInstance_5__pOSSOO__xAbeClientInformationInterface_String_String_HashMap_PageContext (p_abeClientInformation p_factoryName p_className p_hashMap p_pageContext)
     returning i64
     let p_abeClientInformation = (jI p_abeClientInformation)
     let p_factoryName = (jI p_factoryName)
@@ -154,7 +154,7 @@ fn HelperFactory__s_getInstance_5__pOSSOO (p_abeClientInformation p_factoryName 
         (jr_aset (deref l_classes) 0:i64 (jr_classNameOf (deref l_hashMap)))
         if ((deref jexc) != 0:i64)
             break;
-        (jr_aset (deref l_classes) 1:i64 (jm_getClass_2__hOS (deref l_abeFactory) (deref l_abeClientInformation) (jr_str "javax.servlet.jsp.PageContext")))
+        (jr_aset (deref l_classes) 1:i64 (jm_getClass_2__hOS__xAbeClientInformationInterface_String (deref l_abeFactory) (deref l_abeClientInformation) (jr_str "javax.servlet.jsp.PageContext")))
         if ((deref jexc) != 0:i64)
             break;
         (jr_aset (deref l_params) 0:i64 (deref l_hashMap))
@@ -163,7 +163,7 @@ fn HelperFactory__s_getInstance_5__pOSSOO (p_abeClientInformation p_factoryName 
         (jr_aset (deref l_params) 1:i64 (deref l_pageContext))
         if ((deref jexc) != 0:i64)
             break;
-        local l_anyType : i64 = (jm_getInstance_4__hOSAA (deref l_abeFactory) (deref l_abeClientInformation) (deref l_className) (deref l_classes) (deref l_params))
+        local l_anyType : i64 = (jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA (deref l_abeFactory) (deref l_abeClientInformation) (deref l_className) (deref l_classes) (deref l_params))
         if ((deref jexc) != 0:i64)
             break;
         return (deref l_anyType)
@@ -234,7 +234,7 @@ fn HelperFactory__s_getInstance_6__pOSSOOO (p_abeClientInformation p_factoryName
         (jr_aset (deref l_classes) 1:i64 (jr_classNameOf (deref l_specialhashMap)))
         if ((deref jexc) != 0:i64)
             break;
-        (jr_aset (deref l_classes) 2:i64 (jm_getClass_2__hOS (deref l_abeFactory) (deref l_abeClientInformation) (jr_str "javax.servlet.jsp.PageContext")))
+        (jr_aset (deref l_classes) 2:i64 (jm_getClass_2__hOS__xAbeClientInformationInterface_String (deref l_abeFactory) (deref l_abeClientInformation) (jr_str "javax.servlet.jsp.PageContext")))
         if ((deref jexc) != 0:i64)
             break;
         (jr_aset (deref l_params) 0:i64 (deref l_hashMap))
@@ -246,7 +246,7 @@ fn HelperFactory__s_getInstance_6__pOSSOOO (p_abeClientInformation p_factoryName
         (jr_aset (deref l_params) 2:i64 (deref l_pageContext))
         if ((deref jexc) != 0:i64)
             break;
-        local l_anyType : i64 = (jm_getInstance_4__hOSAA (deref l_abeFactory) (deref l_abeClientInformation) (deref l_className) (deref l_classes) (deref l_params))
+        local l_anyType : i64 = (jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA (deref l_abeFactory) (deref l_abeClientInformation) (deref l_className) (deref l_classes) (deref l_params))
         if ((deref jexc) != 0:i64)
             break;
         return (deref l_anyType)
@@ -296,7 +296,7 @@ fn HelperFactory__s_getInstance_3__pOSS (p_abeClientInformation p_factoryName p_
     if ((deref jexc) != 0:i64)
         return 0:i64
     loop ()
-        local l_anyType : i64 = (jm_getInstance_2__hOS (AbeFactory__s_getInstance_0) (deref l_abeClientInformation) (deref l_className))
+        local l_anyType : i64 = (jm_getInstance_2__hOS__xAbeClientInformationInterface_String (AbeFactory__s_getInstance_0) (deref l_abeClientInformation) (deref l_className))
         if ((deref jexc) != 0:i64)
             break;
         return (deref l_anyType)

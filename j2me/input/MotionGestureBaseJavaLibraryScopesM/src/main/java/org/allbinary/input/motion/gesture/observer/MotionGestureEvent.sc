@@ -85,7 +85,7 @@ fn MotionGestureEvent__init_3 (this p_source p_id p_motionGesture)
         return 0:i64
     (MotionGestureEvent__initFields this)
     (MotionGestureEvent__uset_id this (deref l_id))
-    (jm_setMotionGesture_1__hO this (deref l_motionGesture))
+    (jm_setMotionGesture_1__hO__xMotionGestureInput this (deref l_motionGesture))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -106,8 +106,8 @@ fn MotionGestureEvent__m_getMotionGesture_0 (this)
     returning i64
     let this = (jI this)
     return (MotionGestureEvent__uget_motionGesture this)
-# jsig MotionGestureEvent__m_setMotionGesture_1__pO i64 i64 -> i64
-fn MotionGestureEvent__m_setMotionGesture_1__pO (this p_motionGesture)
+# jsig MotionGestureEvent__m_setMotionGesture_1__pO__xMotionGestureInput i64 i64 -> i64
+fn MotionGestureEvent__m_setMotionGesture_1__pO__xMotionGestureInput (this p_motionGesture)
     returning i64
     let this = (jI this)
     let p_motionGesture = (jI p_motionGesture)
@@ -119,8 +119,8 @@ fn MotionGestureEvent__m_getPreviousPoint_0 (this)
     returning i64
     let this = (jI this)
     return (MotionGestureEvent__uget_previousPoint this)
-# jsig MotionGestureEvent__m_setPreviousPoint_1__pO i64 i64 -> i64
-fn MotionGestureEvent__m_setPreviousPoint_1__pO (this p_previousPoint)
+# jsig MotionGestureEvent__m_setPreviousPoint_1__pO__xGPoint i64 i64 -> i64
+fn MotionGestureEvent__m_setPreviousPoint_1__pO__xGPoint (this p_previousPoint)
     returning i64
     let this = (jI this)
     let p_previousPoint = (jI p_previousPoint)
@@ -132,8 +132,8 @@ fn MotionGestureEvent__m_getCurrentPoint_0 (this)
     returning i64
     let this = (jI this)
     return (MotionGestureEvent__uget_currentPoint this)
-# jsig MotionGestureEvent__m_setCurrentPoint_1__pO i64 i64 -> i64
-fn MotionGestureEvent__m_setCurrentPoint_1__pO (this p_currentPoint)
+# jsig MotionGestureEvent__m_setCurrentPoint_1__pO__xGPoint i64 i64 -> i64
+fn MotionGestureEvent__m_setCurrentPoint_1__pO__xGPoint (this p_currentPoint)
     returning i64
     let this = (jI this)
     let p_currentPoint = (jI p_currentPoint)

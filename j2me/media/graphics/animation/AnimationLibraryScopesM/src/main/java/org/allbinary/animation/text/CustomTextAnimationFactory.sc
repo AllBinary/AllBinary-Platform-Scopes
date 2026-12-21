@@ -120,8 +120,8 @@ fn CustomTextAnimationFactory__m_getInstance_1__pI (this p_instanceId)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_customTextAnimation)
-# jsig CustomTextAnimationFactory__m_setInitialScale_1__pO i64 i64 -> i64
-fn CustomTextAnimationFactory__m_setInitialScale_1__pO (this p_scaleProperties)
+# jsig CustomTextAnimationFactory__m_setInitialScale_1__pO__xScaleProperties i64 i64 -> i64
+fn CustomTextAnimationFactory__m_setInitialScale_1__pO__xScaleProperties (this p_scaleProperties)
     returning i64
     let this = (jI this)
     let p_scaleProperties = (jI p_scaleProperties)

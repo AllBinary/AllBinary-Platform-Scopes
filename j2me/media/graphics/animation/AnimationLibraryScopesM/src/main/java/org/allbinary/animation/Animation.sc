@@ -70,8 +70,8 @@ fn Animation__m_nextFrame_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig Animation__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn Animation__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig Animation__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn Animation__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -84,8 +84,8 @@ fn Animation__m_paintXY_3__pOII (this p_graphics p_x p_y)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig Animation__m_paintThreedXYZ_4__pOIII i64 i64 i64 i64 i64 -> i64
-fn Animation__m_paintThreedXYZ_4__pOIII (this p_graphics p_x p_y p_z)
+# jsig Animation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int i64 i64 i64 i64 i64 -> i64
+fn Animation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int (this p_graphics p_x p_y p_z)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -107,8 +107,8 @@ fn Animation__m_getBasicColorP_0 (this)
     returning i64
     let this = (jI this)
     return (Animation__uget_basicColor this)
-# jsig Animation__m_setBasicColorP_1__pO i64 i64 -> i64
-fn Animation__m_setBasicColorP_1__pO (this p_basicColor)
+# jsig Animation__m_setBasicColorP_1__pO__xBasicColor i64 i64 -> i64
+fn Animation__m_setBasicColorP_1__pO__xBasicColor (this p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)
@@ -118,8 +118,8 @@ fn Animation__m_setBasicColorP_1__pO (this p_basicColor)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig Animation__m_setBackgroundBasicColorP_1__pO i64 i64 -> i64
-fn Animation__m_setBackgroundBasicColorP_1__pO (this p_basicColor)
+# jsig Animation__m_setBackgroundBasicColorP_1__pO__xBasicColor i64 i64 -> i64
+fn Animation__m_setBackgroundBasicColorP_1__pO__xBasicColor (this p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)
@@ -130,8 +130,8 @@ fn Animation__m_getChangeBasicColor_0 (this)
     returning i64
     let this = (jI this)
     return (Animation__uget_changeBasicColorP this)
-# jsig Animation__m_changeBasicColor_1__pO i64 i64 -> i64
-fn Animation__m_changeBasicColor_1__pO (this p_basicColor)
+# jsig Animation__m_changeBasicColor_1__pO__xBasicColor i64 i64 -> i64
+fn Animation__m_changeBasicColor_1__pO__xBasicColor (this p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)
@@ -169,8 +169,8 @@ fn Animation__m_setMaxScale_2__pDD (this p_maxScaleX p_maxScaleY)
     local l_maxScaleX : i64 = p_maxScaleX
     local l_maxScaleY : i64 = p_maxScaleY
     return 0:i64
-# jsig Animation__m_set_1__pO i64 i64 -> i64
-fn Animation__m_set_1__pO (this p_gl)
+# jsig Animation__m_set_1__pO__xGL i64 i64 -> i64
+fn Animation__m_set_1__pO__xGL (this p_gl)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)

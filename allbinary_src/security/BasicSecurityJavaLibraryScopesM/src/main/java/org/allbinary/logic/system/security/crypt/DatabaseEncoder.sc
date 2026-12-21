@@ -59,12 +59,12 @@ fn DatabaseEncoder__s_encode_1__pA (p_value)
         if ((deref jexc) != 0:i64)
             break;
         local l_index : i64 = 0:i64
-        local jfirst_N67942 : bool = true
+        local jfirst_N69125 : bool = true
         loop ()
-            if (not (deref jfirst_N67942))
+            if (not (deref jfirst_N69125))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N67942 = false
+            jfirst_N69125 = false
             if (not (jt (jb ((deref l_index) < (jr_alen (deref l_array))))))
                 break;
             (jm_append_1__hS (deref l_stringBuffer) (jm_toString_0 (Byte__new_1 (jr_aget (deref l_array) (deref l_index)))))
@@ -102,7 +102,7 @@ fn DatabaseEncoder__s_decode_1__pS (p_value)
         local l_tokenizer : i64 = (Tokenizer__new_1 (jgetf_SPACE (CommonSeps__s_getInstance_0)))
         if ((deref jexc) != 0:i64)
             break;
-        local l_vector : i64 = (jm_getTokensFromString_2__hSO (deref l_tokenizer) (deref l_value) (BasicArrayListD__new_0))
+        local l_vector : i64 = (jm_getTokensFromString_2__hSO__xString_BasicArrayListD (deref l_tokenizer) (deref l_value) (BasicArrayListD__new_0))
         if ((deref jexc) != 0:i64)
             break;
         local l_size : i64 = (jm_size_0 (deref l_vector))
@@ -113,12 +113,12 @@ fn DatabaseEncoder__s_decode_1__pS (p_value)
             break;
         local l_byteOfData : i64 = 0:i64
         local l_index : i64 = 0:i64
-        local jfirst_N68725 : bool = true
+        local jfirst_N69908 : bool = true
         loop ()
-            if (not (deref jfirst_N68725))
+            if (not (deref jfirst_N69908))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N68725 = false
+            jfirst_N69908 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             l_byteOfData = (jr_aget (jgetf_objectArray (deref l_vector)) (deref l_index))

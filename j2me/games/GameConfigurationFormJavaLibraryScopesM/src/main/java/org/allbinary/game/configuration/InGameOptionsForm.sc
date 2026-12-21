@@ -99,7 +99,7 @@ fn InGameOptionsForm__init_4 (this p_commandListener p_title p_backgrounBasicCol
     (jm_addChoiceGroup_3__hOUI (deref l_gameFeatureFormUtil) this (jm_get_0 (InGameFeatureChoiceGroups__s_getMultipleInstance_0)) (Choice__sget_MULTIPLE))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_initCommands_1__hO this (deref l_commandListener))
+    (jm_initCommands_1__hO__xCommandListener this (deref l_commandListener))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -116,8 +116,8 @@ fn InGameOptionsForm__new_4 (p_commandListener p_title p_backgrounBasicColor p_f
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig InGameOptionsForm__m_initCommands_1__pO i64 i64 -> i64
-fn InGameOptionsForm__m_initCommands_1__pO (this p_cmdListener)
+# jsig InGameOptionsForm__m_initCommands_1__pO__xCommandListener i64 i64 -> i64
+fn InGameOptionsForm__m_initCommands_1__pO__xCommandListener (this p_cmdListener)
     returning i64
     let this = (jI this)
     let p_cmdListener = (jI p_cmdListener)
@@ -131,7 +131,7 @@ fn InGameOptionsForm__m_initCommands_1__pO (this p_cmdListener)
     (jm_addCommand_1__hO this (InGameOptionsForm__sget_DEFAULT))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setCommandListener_1__hO this (deref l_cmdListener))
+    (jm_setCommandListener_1__hO__xCommandListener this (deref l_cmdListener))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

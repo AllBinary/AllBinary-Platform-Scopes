@@ -133,8 +133,8 @@ fn HtmlTable__new_4 (p_before p_cellpadding p_cellspacing p_after)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig HtmlTable__m_addRow_1__pO i64 i64 -> i64
-fn HtmlTable__m_addRow_1__pO (this p_htmlRow)
+# jsig HtmlTable__m_addRow_1__pO__xHtmlRow i64 i64 -> i64
+fn HtmlTable__m_addRow_1__pO__xHtmlRow (this p_htmlRow)
     returning i64
     let this = (jI this)
     let p_htmlRow = (jI p_htmlRow)
@@ -144,7 +144,7 @@ fn HtmlTable__m_addRow_1__pO (this p_htmlRow)
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    (jm_add_1__hO (HtmlTable__uget_htmlRowsVector this) (deref l_htmlRow))
+    (jm_add_1__hO__xHtmlRow (HtmlTable__uget_htmlRowsVector this) (deref l_htmlRow))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

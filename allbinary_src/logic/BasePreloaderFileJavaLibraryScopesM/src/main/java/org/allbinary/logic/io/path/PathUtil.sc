@@ -73,29 +73,29 @@ fn PathUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PathUtil__m_getExtensionWithAbFilePath_1__pO i64 i64 -> i64
-fn PathUtil__m_getExtensionWithAbFilePath_1__pO (this p_abFilePath)
+# jsig PathUtil__m_getExtensionWithAbFilePath_1__pO__xAbFilePath i64 i64 -> i64
+fn PathUtil__m_getExtensionWithAbFilePath_1__pO__xAbFilePath (this p_abFilePath)
     returning i64
     let this = (jI this)
     let p_abFilePath = (jI p_abFilePath)
     local l_abFilePath : i64 = p_abFilePath
     return (jm_getExtension_1__hS (PathUtil__uget_abPathData this) (jm_toString_0 (deref l_abFilePath)))
-# jsig PathUtil__m_getExtensionWithAbPath_1__pO i64 i64 -> i64
-fn PathUtil__m_getExtensionWithAbPath_1__pO (this p_abPath)
+# jsig PathUtil__m_getExtensionWithAbPath_1__pO__xAbPath i64 i64 -> i64
+fn PathUtil__m_getExtensionWithAbPath_1__pO__xAbPath (this p_abPath)
     returning i64
     let this = (jI this)
     let p_abPath = (jI p_abPath)
     local l_abPath : i64 = p_abPath
     return (jm_getExtension_1__hS (PathUtil__uget_abPathData this) (jm_toString_0 (deref l_abPath)))
-# jsig PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO i64 i64 -> i64
-fn PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO (this p_abFilePath)
+# jsig PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO__xAbFilePath i64 i64 -> i64
+fn PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO__xAbFilePath (this p_abFilePath)
     returning i64
     let this = (jI this)
     let p_abFilePath = (jI p_abFilePath)
     local l_abFilePath : i64 = p_abFilePath
     return (jm_getWithoutExtension_1__hS this (jm_toString_0 (deref l_abFilePath)))
-# jsig PathUtil__m_getWithoutExtensionWithAbPath_1__pO i64 i64 -> i64
-fn PathUtil__m_getWithoutExtensionWithAbPath_1__pO (this p_abPath)
+# jsig PathUtil__m_getWithoutExtensionWithAbPath_1__pO__xAbPath i64 i64 -> i64
+fn PathUtil__m_getWithoutExtensionWithAbPath_1__pO__xAbPath (this p_abPath)
     returning i64
     let this = (jI this)
     let p_abPath = (jI p_abPath)

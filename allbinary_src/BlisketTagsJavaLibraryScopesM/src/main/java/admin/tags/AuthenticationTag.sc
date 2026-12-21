@@ -88,8 +88,8 @@ fn AuthenticationTag__m_setNewPassword_1__pS (this p_value)
     local l_value : i64 = p_value
     (AuthenticationTag__uset_newPassword this (deref l_value))
     return 0:i64
-# jsig AuthenticationTag__m_setRoles_1__pO i64 i64 -> i64
-fn AuthenticationTag__m_setRoles_1__pO (this p_values)
+# jsig AuthenticationTag__m_setRoles_1__pO__xBasicArrayList i64 i64 -> i64
+fn AuthenticationTag__m_setRoles_1__pO__xBasicArrayList (this p_values)
     returning i64
     let this = (jI this)
     let p_values = (jI p_values)
@@ -266,11 +266,11 @@ fn AuthenticationTag__m_isRoleValid_0 (this)
         local l_methodParams : i64 = (do (let ja1 = (jr_newArray 3:i64)) (jr_aput ja1 0:i64 (jr_classNameOf (AuthenticationTag__uget_userName this))) (jr_aput ja1 1:i64 (jr_classNameOf (AuthenticationTag__uget_password this))) (jr_aput ja1 2:i64 (jr_classNameOf (AuthenticationTag__uget_roles this))) ja1)
         if ((deref jexc) != 0:i64)
             break;
-        local l_method : i64 = (jm_getMethod_2__hSA (deref l_addressHelperClass) (jr_str "isRoleValid") (deref l_methodParams))
+        local l_method : i64 = (jm_getMethod_2__hSA__xString_ClassA (deref l_addressHelperClass) (jr_str "isRoleValid") (deref l_methodParams))
         if ((deref jexc) != 0:i64)
             break;
         local l_methodArgs : i64 = (do (let ja2 = (jr_newArray 3:i64)) (jr_aput ja2 0:i64 (AuthenticationTag__uget_userName this)) (jr_aput ja2 1:i64 (AuthenticationTag__uget_password this)) (jr_aput ja2 2:i64 (AuthenticationTag__uget_roles this)) ja2)
-        local l_resultBoolean : i64 = (jm_invoke_2__hOA (deref l_method) (deref l_anyType) (deref l_methodArgs))
+        local l_resultBoolean : i64 = (jm_invoke_2__hOA__xAny_AnyA (deref l_method) (deref l_anyType) (deref l_methodArgs))
         if ((deref jexc) != 0:i64)
             break;
         return (jm_booleanValue_0 (deref l_resultBoolean))
@@ -389,11 +389,11 @@ fn AuthenticationTag__m_isAuthenticationSessionValid_0 (this)
         local l_methodParams : i64 = (do (let ja1 = (jr_newArray 1:i64)) (jr_aput ja1 0:i64 (jr_classNameOf (AuthenticationTag__uget_roles this))) ja1)
         if ((deref jexc) != 0:i64)
             break;
-        local l_method : i64 = (jm_getMethod_2__hSA (deref l_addressHelperClass) (jr_str "isAuthenticationSessionValid") (deref l_methodParams))
+        local l_method : i64 = (jm_getMethod_2__hSA__xString_ClassA (deref l_addressHelperClass) (jr_str "isAuthenticationSessionValid") (deref l_methodParams))
         if ((deref jexc) != 0:i64)
             break;
         local l_methodArgs : i64 = (do (let ja2 = (jr_newArray 1:i64)) (jr_aput ja2 0:i64 (AuthenticationTag__uget_roles this)) ja2)
-        local l_resultBoolean : i64 = (jm_invoke_2__hOA (deref l_method) (deref l_anyType) (deref l_methodArgs))
+        local l_resultBoolean : i64 = (jm_invoke_2__hOA__xAny_AnyA (deref l_method) (deref l_anyType) (deref l_methodArgs))
         if ((deref jexc) != 0:i64)
             break;
         return (jm_booleanValue_0 (deref l_resultBoolean))
@@ -432,11 +432,11 @@ fn AuthenticationTag__m_processIfNewLogin_0 (this)
         local l_methodParams : i64 = (do (let ja1 = (jr_newArray 2:i64)) (jr_aput ja1 0:i64 (jr_classNameOf (AuthenticationTag__uget_userName this))) (jr_aput ja1 1:i64 (jr_classNameOf (AuthenticationTag__uget_password this))) ja1)
         if ((deref jexc) != 0:i64)
             break;
-        local l_method : i64 = (jm_getMethod_2__hSA (deref l_helperClass) (jr_str "processIfNewLogin") (deref l_methodParams))
+        local l_method : i64 = (jm_getMethod_2__hSA__xString_ClassA (deref l_helperClass) (jr_str "processIfNewLogin") (deref l_methodParams))
         if ((deref jexc) != 0:i64)
             break;
         local l_methodArgs : i64 = (do (let ja2 = (jr_newArray 2:i64)) (jr_aput ja2 0:i64 (AuthenticationTag__uget_userName this)) (jr_aput ja2 1:i64 (AuthenticationTag__uget_password this)) ja2)
-        local l_resultBoolean : i64 = (jm_invoke_2__hOA (deref l_method) (deref l_anyType) (deref l_methodArgs))
+        local l_resultBoolean : i64 = (jm_invoke_2__hOA__xAny_AnyA (deref l_method) (deref l_anyType) (deref l_methodArgs))
         if ((deref jexc) != 0:i64)
             break;
         return (jm_booleanValue_0 (deref l_resultBoolean))

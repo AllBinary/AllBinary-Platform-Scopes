@@ -50,8 +50,8 @@ fn NumberOnOwnGroupSequenceAIFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO i64 i64 i64 i64 i64 -> i64
-fn NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO (this p_hashtable p_artificialIntelligenceInterface p_ownerLayerInterface p_gameInput)
+# jsig NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput i64 i64 i64 i64 i64 -> i64
+fn NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput (this p_hashtable p_artificialIntelligenceInterface p_ownerLayerInterface p_gameInput)
     returning i64
     let this = (jI this)
     let p_hashtable = (jI p_hashtable)
@@ -69,20 +69,20 @@ fn NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO (this p_hashtable p
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N71220 : bool = true
+    local jfirst_N71284 : bool = true
     loop ()
-        if (not (deref jfirst_N71220))
+        if (not (deref jfirst_N71284))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N71220 = false
+        jfirst_N71284 = false
         if (not (jt (jb ((deref l_index) < (jr_alen (deref l_integerArray))))))
             break;
-        local l_integerCanBeNull : i64 = (jm_get_1__hO (deref l_hashtable) (jr_aget (deref l_integerArray) (deref l_index)))
+        local l_integerCanBeNull : i64 = (jm_get_1__hO__xAny (deref l_hashtable) (jr_aget (deref l_integerArray) (deref l_index)))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_integerCanBeNull) == 0:i64)))
             break;
-        (jm_add_1__hO (deref l_list) (deref l_integerCanBeNull))
+        (jm_add_1__hO__xAny (deref l_list) (deref l_integerCanBeNull))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
@@ -126,12 +126,12 @@ fn NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO (this p_hashtable p
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N71984 : bool = true
+    local jfirst_N72048 : bool = true
     loop ()
-        if (not (deref jfirst_N71984))
+        if (not (deref jfirst_N72048))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N71984 = false
+        jfirst_N72048 = false
         if (not (jt (jb ((deref l_index) < (jr_alen (deref l_numberOnSameTeam))))))
             break;
         (jr_aset (deref l_numberOnSameTeam) (deref l_index) (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index)))

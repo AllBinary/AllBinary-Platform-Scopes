@@ -54,8 +54,8 @@ fn CollidableVehicleBehavior__new_1 (p_collidable)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CollidableVehicleBehavior__m_collide_2__pOO i64 i64 i64 -> i64
-fn CollidableVehicleBehavior__m_collide_2__pOO (this p_ownerLayer p_collidableInterfaceCompositeInterface)
+# jsig CollidableVehicleBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer i64 i64 i64 -> i64
+fn CollidableVehicleBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (this p_ownerLayer p_collidableInterfaceCompositeInterface)
     returning i64
     let this = (jI this)
     let p_ownerLayer = (jI p_ownerLayer)
@@ -65,30 +65,30 @@ fn CollidableVehicleBehavior__m_collide_2__pOO (this p_ownerLayer p_collidableIn
     local l_collisionTypeFactory : i64 = (CollisionTypeFactory__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_collisionType : i64 = (jm_getCollisionTypeWith_1__hO (jm_getCollidableInferface_0 (deref l_collidableInterfaceCompositeInterface)) (deref l_ownerLayer))
+    local l_collisionType : i64 = (jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer (jm_getCollidableInferface_0 (deref l_collidableInterfaceCompositeInterface)) (deref l_ownerLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_collisionType) == (jgetf_PICKUP (deref l_collisionTypeFactory)))))
         local l_collidableDestroyableDamageableLayer : i64 = (deref l_ownerLayer)
-        (jm_doPickupLayer_1__hO (jm_getPickupBehavior_0 (deref l_collidableDestroyableDamageableLayer)) (deref l_collidableInterfaceCompositeInterface))
+        (jm_doPickupLayer_1__hO__xPickedUpLayerInterface (jm_getPickupBehavior_0 (deref l_collidableDestroyableDamageableLayer)) (deref l_collidableInterfaceCompositeInterface))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     else
         if (jt (jb ((deref l_collisionType) == (jgetf_COLLISION (deref l_collisionTypeFactory)))))
-            (CollidableDestroyableDamageableBehavior__m_collide_2__hOO this (deref l_ownerLayer) (deref l_collidableInterfaceCompositeInterface))
+            (CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer this (deref l_ownerLayer) (deref l_collidableInterfaceCompositeInterface))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
         else
-            (jm_collideVehicle_2__hOO this (deref l_ownerLayer) (deref l_collidableInterfaceCompositeInterface))
+            (jm_collideVehicle_2__hOO__xCollidableCompositeLayer_VehiclePropertiesCompositeInterface this (deref l_ownerLayer) (deref l_collidableInterfaceCompositeInterface))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
         _;
     return 0:i64
-# jsig CollidableVehicleBehavior__m_collideInterface_2__pOO i64 i64 i64 -> i64
-fn CollidableVehicleBehavior__m_collideInterface_2__pOO (this p_ownerLayer p_collidableInterfaceCompositeInterface)
+# jsig CollidableVehicleBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface i64 i64 i64 -> i64
+fn CollidableVehicleBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface (this p_ownerLayer p_collidableInterfaceCompositeInterface)
     returning i64
     let this = (jI this)
     let p_ownerLayer = (jI p_ownerLayer)
@@ -99,8 +99,8 @@ fn CollidableVehicleBehavior__m_collideInterface_2__pOO (this p_ownerLayer p_col
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CollidableVehicleBehavior__m_collideVehicle_2__pOO i64 i64 i64 -> i64
-fn CollidableVehicleBehavior__m_collideVehicle_2__pOO (this p_ownerLayer p_vehiclePropertiesCompositeInterface)
+# jsig CollidableVehicleBehavior__m_collideVehicle_2__pOO__xCollidableCompositeLayer_VehiclePropertiesCompositeInterface i64 i64 i64 -> i64
+fn CollidableVehicleBehavior__m_collideVehicle_2__pOO__xCollidableCompositeLayer_VehiclePropertiesCompositeInterface (this p_ownerLayer p_vehiclePropertiesCompositeInterface)
     returning i64
     let this = (jI this)
     let p_ownerLayer = (jI p_ownerLayer)
@@ -142,16 +142,16 @@ fn CollidableVehicleBehavior__m_collideVehicle_2__pOO (this p_ownerLayer p_vehic
         _;
     else
         _;
-    (jm_collideFriction_1__hO this (deref l_ownerVehicleLayerInterface))
+    (jm_collideFriction_1__hO__xVehiclePropertiesCompositeInterface this (deref l_ownerVehicleLayerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_collideFriction_1__hO this (deref l_vehiclePropertiesCompositeInterface))
+    (jm_collideFriction_1__hO__xVehiclePropertiesCompositeInterface this (deref l_vehiclePropertiesCompositeInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (CollidableVehicleBehavior__uset_totalImpactVelocity this (jladd (deref l_impactVelocityX) (deref l_impactVelocityY)))
     return 0:i64
-# jsig CollidableVehicleBehavior__m_collideFriction_1__pO i64 i64 -> i64
-fn CollidableVehicleBehavior__m_collideFriction_1__pO (this p_vehiclePropertiesCompositeInterface)
+# jsig CollidableVehicleBehavior__m_collideFriction_1__pO__xVehiclePropertiesCompositeInterface i64 i64 -> i64
+fn CollidableVehicleBehavior__m_collideFriction_1__pO__xVehiclePropertiesCompositeInterface (this p_vehiclePropertiesCompositeInterface)
     returning i64
     let this = (jI this)
     let p_vehiclePropertiesCompositeInterface = (jI p_vehiclePropertiesCompositeInterface)

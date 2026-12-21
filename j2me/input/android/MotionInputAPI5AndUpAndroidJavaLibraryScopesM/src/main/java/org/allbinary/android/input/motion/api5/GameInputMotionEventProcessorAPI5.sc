@@ -114,8 +114,8 @@ fn GameInputMotionEventProcessorAPI5__m_isValid_1__pI (this p_pointerId)
         return 0:i64
     else
         return 1:i64
-# jsig GameInputMotionEventProcessorAPI5__m_process_1__pO i64 i64 -> i64
-fn GameInputMotionEventProcessorAPI5__m_process_1__pO (this p_motionEvent)
+# jsig GameInputMotionEventProcessorAPI5__m_process_1__pO__xMotionEvent i64 i64 -> i64
+fn GameInputMotionEventProcessorAPI5__m_process_1__pO__xMotionEvent (this p_motionEvent)
     returning i64
     let this = (jI this)
     let p_motionEvent = (jI p_motionEvent)

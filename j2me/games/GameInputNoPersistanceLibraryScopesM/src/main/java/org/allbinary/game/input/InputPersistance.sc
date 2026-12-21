@@ -54,13 +54,13 @@ fn InputPersistance__new_1 (p_name)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig InputPersistance__m_loadAll_1__pO i64 i64 -> i64
-fn InputPersistance__m_loadAll_1__pO (this p_abeClientInformation)
+# jsig InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface i64 i64 -> i64
+fn InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface (this p_abeClientInformation)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
     local l_abeClientInformation : i64 = p_abeClientInformation
-    local l_recordStore : i64 = (RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO this (deref l_abeClientInformation)) 1:i64)
+    local l_recordStore : i64 = (RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO__xAbeClientInformationInterface this (deref l_abeClientInformation)) 1:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_recordEnum : i64 = (jm_enumerateRecords_3__hUUZ (deref l_recordStore) (NullRecordFilter__sget_NULL_RECORD_FILTER) (NullRecordComparator__sget_NULL_RECORD_COMPARATOR) 1:i64)
@@ -88,7 +88,7 @@ fn InputPersistance__m_loadAll_1__pO (this p_abeClientInformation)
             l_hashtable = (jm_createHashtable_0 (StdUtil__s_getInstance_0))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_add_1__hO (InputPersistance__uget_valueList this) (deref l_hashtable))
+            (jm_add_1__hO__xABHashtable (InputPersistance__uget_valueList this) (deref l_hashtable))
             if ((deref jexc) != 0:i64)
                 break;
             (jm_add_1__hU (InputPersistance__uget_idList this) (jm_getAt_1__hI (deref l_smallIntegerSingletonFactory) (deref l_id)))
@@ -103,34 +103,34 @@ fn InputPersistance__m_loadAll_1__pO (this p_abeClientInformation)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InputPersistance__m_save_2__pOO i64 i64 i64 -> i64
-fn InputPersistance__m_save_2__pOO (this p_abeClientInformation p_hashtable)
+# jsig InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable i64 i64 i64 -> i64
+fn InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable (this p_abeClientInformation p_hashtable)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
     let p_hashtable = (jI p_hashtable)
     local l_abeClientInformation : i64 = p_abeClientInformation
     local l_hashtable : i64 = p_hashtable
-    (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_NOT_SAVING (InputPersistance__uget_persistanceStrings this))) (jm_toString_1__hO (StringUtil__s_getInstance_0) (deref l_hashtable)))) this (jgetf_SAVE (InputPersistance__uget_commonStrings this)))
+    (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_NOT_SAVING (InputPersistance__uget_persistanceStrings this))) (jm_toString_1__hO__xABHashtable (StringUtil__s_getInstance_0) (deref l_hashtable)))) this (jgetf_SAVE (InputPersistance__uget_commonStrings this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_recordStore : i64 = (RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO this (deref l_abeClientInformation)) 1:i64)
+    local l_recordStore : i64 = (RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO__xAbeClientInformationInterface this (deref l_abeClientInformation)) 1:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_gameActionInput : i64 = 0:i64
     local l_list : i64 = 0:i64
     local l_input : i64 = 0:i64
-    local l_inputObjectArray : i64 = (jm_getKeysAsArray_1__hO (InputPersistance__uget_hashtableUtil this) (deref l_hashtable))
+    local l_inputObjectArray : i64 = (jm_getKeysAsArray_1__hO__xABHashtable (InputPersistance__uget_hashtableUtil this) (deref l_hashtable))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_size : i64 = (jr_alen (deref l_inputObjectArray))
     local l_index : i64 = 0:i64
-    local jfirst_N71295 : bool = true
+    local jfirst_N71338 : bool = true
     loop ()
-        if (not (deref jfirst_N71295))
+        if (not (deref jfirst_N71338))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N71295 = false
+        jfirst_N71338 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_gameActionInput = (jr_aget (deref l_inputObjectArray) (deref l_index))
@@ -140,12 +140,12 @@ fn InputPersistance__m_save_2__pOO (this p_abeClientInformation p_hashtable)
         if ((deref jexc) != 0:i64)
             break;
         local l_index2 : i64 = 0:i64
-        local jfirst_N71420 : bool = true
+        local jfirst_N71463 : bool = true
         loop ()
-            if (not (deref jfirst_N71420))
+            if (not (deref jfirst_N71463))
                 l_index2 = (ji ((deref l_index2) + 1:i64))
                 _;
-            jfirst_N71420 = false
+            jfirst_N71463 = false
             if (not (jt (jb ((deref l_index2) < (jm_size_0 (deref l_list))))))
                 break;
             l_input = (jm_get_1__hI (deref l_list) (deref l_index2))

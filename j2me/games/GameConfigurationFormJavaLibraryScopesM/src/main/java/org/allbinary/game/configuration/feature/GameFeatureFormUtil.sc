@@ -72,8 +72,8 @@ fn GameFeatureFormUtil__s_getInstance_0 ()
     returning i64
     (GameFeatureFormUtil__clinit)
     return (GameFeatureFormUtil__sget_instance)
-# jsig GameFeatureFormUtil__m_getChoiceGroup_3__pOSI i64 i64 i64 i64 -> i64
-fn GameFeatureFormUtil__m_getChoiceGroup_3__pOSI (this p_hashtable p_name p_option)
+# jsig GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int i64 i64 i64 i64 -> i64
+fn GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int (this p_hashtable p_name p_option)
     returning i64
     let this = (jI this)
     let p_hashtable = (jI p_hashtable)
@@ -88,7 +88,7 @@ fn GameFeatureFormUtil__m_getChoiceGroup_3__pOSI (this p_hashtable p_name p_opti
     local l_choiceGroup : i64 = (ChoiceGroup__new_4 (deref l_name) (deref l_option) (jm_getArrayInstance_0 (StringUtil__s_getInstance_0)) (NullImage__sget_NULL_IMAGE_ARRAY))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_list : i64 = (jm_get_1__hO (deref l_hashtable) (deref l_name))
+    local l_list : i64 = (jm_get_1__hO__xAny (deref l_hashtable) (deref l_name))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_features : i64 = (Features__s_getInstance_0)
@@ -100,12 +100,12 @@ fn GameFeatureFormUtil__m_getChoiceGroup_3__pOSI (this p_hashtable p_name p_opti
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N80676 : bool = true
+    local jfirst_N81198 : bool = true
     loop ()
-        if (not (deref jfirst_N80676))
+        if (not (deref jfirst_N81198))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N80676 = false
+        jfirst_N81198 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_gameFeature : i64 = (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index))
@@ -120,7 +120,7 @@ fn GameFeatureFormUtil__m_getChoiceGroup_3__pOSI (this p_hashtable p_name p_opti
         (jm_append_2__hSU (deref l_choiceGroup) (jm_toString_0 (deref l_gameFeature)) (NullImage__sget_NULL_IMAGE))
         if ((deref jexc) != 0:i64)
             break;
-        if (jt (jm_isFeature_1__hO (deref l_features) (deref l_gameFeature)))
+        if (jt (jm_isFeature_1__hO__xFeature (deref l_features) (deref l_gameFeature)))
             (jm_setSelectedIndex_2__hIZ (deref l_choiceGroup) (deref l_index) 1:i64)
             if ((deref jexc) != 0:i64)
                 break;
@@ -129,8 +129,8 @@ fn GameFeatureFormUtil__m_getChoiceGroup_3__pOSI (this p_hashtable p_name p_opti
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_choiceGroup)
-# jsig GameFeatureFormUtil__m_addChoiceGroup_3__pOOI i64 i64 i64 i64 -> i64
-fn GameFeatureFormUtil__m_addChoiceGroup_3__pOOI (this p_form p_hashtable p_option)
+# jsig GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int i64 i64 i64 i64 -> i64
+fn GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int (this p_form p_hashtable p_option)
     returning i64
     let this = (jI this)
     let p_form = (jI p_form)
@@ -147,17 +147,17 @@ fn GameFeatureFormUtil__m_addChoiceGroup_3__pOOI (this p_form p_hashtable p_opti
     local l_size : i64 = (jm_size_0 (deref l_hashtable))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_objectArray : i64 = (jm_getKeysAsArray_1__hO (HashtableUtil__s_getInstance_0) (deref l_hashtable))
+    local l_objectArray : i64 = (jm_getKeysAsArray_1__hO__xABHashtable (HashtableUtil__s_getInstance_0) (deref l_hashtable))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_name : i64 = 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N81493 : bool = true
+    local jfirst_N82015 : bool = true
     loop ()
-        if (not (deref jfirst_N81493))
+        if (not (deref jfirst_N82015))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N81493 = false
+        jfirst_N82015 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_name = (jr_aget (deref l_objectArray) (deref l_index))
@@ -169,15 +169,15 @@ fn GameFeatureFormUtil__m_addChoiceGroup_3__pOOI (this p_form p_hashtable p_opti
         (jm_putF_3__hSOS (GameFeatureFormUtil__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (deref l_stringMaker) (deref l_ADDING_CHOICE_GROUP)) (deref l_name))) this (deref l_ADD_CHOICE_GROUP))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendItem_2__hOO (GameFeatureFormUtil__uget_meUtil this) (deref l_form) (jm_getChoiceGroup_3__hOSI this (deref l_hashtable) (deref l_name) (deref l_option)))
+        (jm_appendItem_2__hOO (GameFeatureFormUtil__uget_meUtil this) (deref l_form) (jm_getChoiceGroup_3__hOSI__xABHashtable_String_int this (deref l_hashtable) (deref l_name) (deref l_option)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GameFeatureFormUtil__m_setDefault_1__pO i64 i64 -> i64
-fn GameFeatureFormUtil__m_setDefault_1__pO (this p_form)
+# jsig GameFeatureFormUtil__m_setDefault_1__pO__xCommandForm i64 i64 -> i64
+fn GameFeatureFormUtil__m_setDefault_1__pO__xCommandForm (this p_form)
     returning i64
     let this = (jI this)
     let p_form = (jI p_form)
@@ -186,25 +186,25 @@ fn GameFeatureFormUtil__m_setDefault_1__pO (this p_form)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N81983 : bool = true
+    local jfirst_N82505 : bool = true
     loop ()
-        if (not (deref jfirst_N81983))
+        if (not (deref jfirst_N82505))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N81983 = false
+        jfirst_N82505 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_item : i64 = (jm_get_1__hI (deref l_form) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb (jisa (jclass (deref l_item)) (deref jcid_GameConfigurationGauge))))
-            (jm_setDefault_1__hO (GameConfigurationUtil__s_getInstance_0) (deref l_item))
+            (jm_setDefault_1__hO__xGameConfigurationGauge (GameConfigurationUtil__s_getInstance_0) (deref l_item))
             if ((deref jexc) != 0:i64)
                 break;
             _;
         else
             if (jt (jb (jisa (jclass (deref l_item)) (deref jcid_ChoiceGroup))))
-                (jm_setDefault_1__hO (GameFeatureUtil__s_getInstance_0) (deref l_item))
+                (jm_setDefault_1__hO__xChoiceGroup (GameFeatureUtil__s_getInstance_0) (deref l_item))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;

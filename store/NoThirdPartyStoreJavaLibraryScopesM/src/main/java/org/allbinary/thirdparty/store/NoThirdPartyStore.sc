@@ -47,8 +47,8 @@ fn NoThirdPartyStore__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig NoThirdPartyStore__m_authorize_1__pO i64 i64 -> i64
-fn NoThirdPartyStore__m_authorize_1__pO (this p_clientInformationInterface)
+# jsig NoThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface i64 i64 -> i64
+fn NoThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface (this p_clientInformationInterface)
     returning i64
     let this = (jI this)
     let p_clientInformationInterface = (jI p_clientInformationInterface)

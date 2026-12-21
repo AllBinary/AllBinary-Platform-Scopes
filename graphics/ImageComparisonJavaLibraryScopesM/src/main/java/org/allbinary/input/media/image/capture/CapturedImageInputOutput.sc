@@ -50,8 +50,8 @@ fn CapturedImageInputOutput__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CapturedImageInputOutput__m_save_1__pO i64 i64 -> i64
-fn CapturedImageInputOutput__m_save_1__pO (this p_frame)
+# jsig CapturedImageInputOutput__m_save_1__pO__xLong i64 i64 -> i64
+fn CapturedImageInputOutput__m_save_1__pO__xLong (this p_frame)
     returning i64
     let this = (jI this)
     let p_frame = (jI p_frame)
@@ -59,7 +59,7 @@ fn CapturedImageInputOutput__m_save_1__pO (this p_frame)
     local l_commonStrings : i64 = (CommonStrings__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_capturedBufferedImageCacheable : i64 = (jm_get_1__hO (CapturedBufferedImagesCacheSingleton__s_getInstance_0) (deref l_frame))
+    local l_capturedBufferedImageCacheable : i64 = (jm_get_1__hO__xLong (CapturedBufferedImagesCacheSingleton__s_getInstance_0) (deref l_frame))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_putF_3__hSOS (CapturedImageInputOutput__uget_logUtil this) (jr_concat (jr_str "Saving: ") (jm_toString_0 (deref l_capturedBufferedImageCacheable))) this (jgetf_SAVE (deref l_commonStrings)))
@@ -69,8 +69,8 @@ fn CapturedImageInputOutput__m_save_1__pO (this p_frame)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CapturedImageInputOutput__m_save_2__pOO i64 i64 i64 -> i64
-fn CapturedImageInputOutput__m_save_2__pOO (this p_bufferedImage p_frame)
+# jsig CapturedImageInputOutput__m_save_2__pOO__xBufferedImage_Long i64 i64 i64 -> i64
+fn CapturedImageInputOutput__m_save_2__pOO__xBufferedImage_Long (this p_bufferedImage p_frame)
     returning i64
     let this = (jI this)
     let p_bufferedImage = (jI p_bufferedImage)
@@ -98,13 +98,13 @@ fn CapturedImageInputOutput__m_save_2__pOO (this p_bufferedImage p_frame)
     local l_filePath : i64 = (jm_toString_0 (deref l_filePathStringBuffer))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_putF_3__hSOS (CapturedImageInputOutput__uget_logUtil this) (jr_concat (jr_concat (jr_str "Image File Path: ") (deref l_filePath)) (jm_toString_1__hO (deref l_imageUtil) (deref l_bufferedImage))) this (jgetf_SAVE (deref l_commonStrings)))
+    (jm_putF_3__hSOS (CapturedImageInputOutput__uget_logUtil this) (jr_concat (jr_concat (jr_str "Image File Path: ") (deref l_filePath)) (jm_toString_1__hO__xBufferedImage (deref l_imageUtil) (deref l_bufferedImage))) this (jgetf_SAVE (deref l_commonStrings)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_imagePersistanceUtil : i64 = (ImagePersistanceUtil__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_saveWithImageIO_2__hSO (deref l_imagePersistanceUtil) (deref l_filePath) (deref l_bufferedImage))
+    (jm_saveWithImageIO_2__hSO__xString_BufferedImage (deref l_imagePersistanceUtil) (deref l_filePath) (deref l_bufferedImage))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

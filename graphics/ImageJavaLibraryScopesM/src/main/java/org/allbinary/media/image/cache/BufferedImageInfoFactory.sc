@@ -93,7 +93,7 @@ fn BufferedImageInfoFactory__s_getInstance_3__pIII (p_width p_height p_type)
         l_bufferedImageInfo = (BufferedImageInfo__new_3 (deref l_width) (deref l_height) (deref l_type))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_put_2__hSO (BufferedImageInfoFactory__sget_hashMap) (deref l_key) (deref l_bufferedImageInfo))
+        (jm_put_2__hSO__xString_BufferedImageInfo (BufferedImageInfoFactory__sget_hashMap) (deref l_key) (deref l_bufferedImageInfo))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;

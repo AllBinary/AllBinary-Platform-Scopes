@@ -101,8 +101,8 @@ fn HighScoreTextBox__new_9 (p_highScoresFactoryInterface p_highScoresHelper p_ab
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig HighScoreTextBox__m_initCommands_1__pO i64 i64 -> i64
-fn HighScoreTextBox__m_initCommands_1__pO (this p_cmdListener)
+# jsig HighScoreTextBox__m_initCommands_1__pO__xCommandListener i64 i64 -> i64
+fn HighScoreTextBox__m_initCommands_1__pO__xCommandListener (this p_cmdListener)
     returning i64
     let this = (jI this)
     let p_cmdListener = (jI p_cmdListener)
@@ -116,7 +116,7 @@ fn HighScoreTextBox__m_initCommands_1__pO (this p_cmdListener)
     (jm_addCommand_1__hU this (HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setCommandListener_1__hO this (deref l_cmdListener))
+    (jm_setCommandListener_1__hO__xCommandListener this (deref l_cmdListener))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -182,16 +182,16 @@ fn HighScoreTextBox__m_update_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig HighScoreTextBox__m_paint_1__pO i64 i64 -> i64
-fn HighScoreTextBox__m_paint_1__pO (this p_graphics)
+# jsig HighScoreTextBox__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn HighScoreTextBox__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (CustomTextBox__m_paint_1__hO this (deref l_graphics))
+    (CustomTextBox__m_paint_1__hO__xGraphics this (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paint_1__hO (HighScoreTextBox__uget_paintable this) (deref l_graphics))
+    (jm_paint_1__hO__xGraphics (HighScoreTextBox__uget_paintable this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

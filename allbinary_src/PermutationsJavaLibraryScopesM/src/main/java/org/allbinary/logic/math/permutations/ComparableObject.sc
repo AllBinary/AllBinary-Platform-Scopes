@@ -46,16 +46,16 @@ fn ComparableObject__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ComparableObject__m_compareTo_1__pO i64 i64 -> i64
-fn ComparableObject__m_compareTo_1__pO (this p_anyType)
+# jsig ComparableObject__m_compareTo_1__pO__xAny i64 i64 -> i64
+fn ComparableObject__m_compareTo_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
     local l_anyType : i64 = p_anyType
-    if (jt (jb ((jm_hashCode_1__hO (TsUtil__s_getInstance_0) this) < (jm_hashCode_1__hO (TsUtil__s_getInstance_0) (deref l_anyType)))))
+    if (jt (jb ((jm_hashCode_1__hO (TsUtil__s_getInstance_0) this) < (jm_hashCode_1__hO__xAny (TsUtil__s_getInstance_0) (deref l_anyType)))))
         return -1:i64
     else
-        if (jt (jb ((jm_hashCode_1__hO (TsUtil__s_getInstance_0) this) > (jm_hashCode_1__hO (TsUtil__s_getInstance_0) (deref l_anyType)))))
+        if (jt (jb ((jm_hashCode_1__hO (TsUtil__s_getInstance_0) this) > (jm_hashCode_1__hO__xAny (TsUtil__s_getInstance_0) (deref l_anyType)))))
             return 1:i64
         _;
     return 0:i64

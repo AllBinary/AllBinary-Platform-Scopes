@@ -55,8 +55,8 @@ fn BasicArrayListResetablePool__m_clear_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig BasicArrayListResetablePool__m_remove_1__pO i64 i64 -> i64
-fn BasicArrayListResetablePool__m_remove_1__pO (this p_key)
+# jsig BasicArrayListResetablePool__m_remove_1__pO__xAny i64 i64 -> i64
+fn BasicArrayListResetablePool__m_remove_1__pO__xAny (this p_key)
     returning i64
     let this = (jI this)
     let p_key = (jI p_key)
@@ -67,5 +67,5 @@ fn BasicArrayListResetablePool__m_remove_1__pO (this p_key)
     if (jt (jb ((deref l_size) > 0:i64)))
         return (jm_removeAt_1__hI (BasicArrayListResetablePool__uget_buffers this) (ji ((deref l_size) - 1:i64)))
     else
-        return (jm_getInstance_1__hO (BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface this) (deref l_key))
+        return (jm_getInstance_1__hO__xAny (BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface this) (deref l_key))
 

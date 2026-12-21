@@ -75,8 +75,8 @@ fn ActivityFractureUtilAPI5__s_getInstance_0 ()
     returning i64
     (ActivityFractureUtilAPI5__clinit)
     return (ActivityFractureUtilAPI5__sget_instance5)
-# jsig ActivityFractureUtilAPI5__m_process_1__pO i64 i64 -> i64
-fn ActivityFractureUtilAPI5__m_process_1__pO (this p_activity)
+# jsig ActivityFractureUtilAPI5__m_process_1__pO__xActivity i64 i64 -> i64
+fn ActivityFractureUtilAPI5__m_process_1__pO__xActivity (this p_activity)
     returning i64
     let this = (jI this)
     let p_activity = (jI p_activity)
@@ -87,16 +87,16 @@ fn ActivityFractureUtilAPI5__m_process_1__pO (this p_activity)
     local l_touchScreenTypeFactory : i64 = (TouchScreenTypeFactory__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setTouch_1__hZ (deref l_touchScreenFactory) (jm_isTouch_1__hO this (deref l_activity)))
+    (jm_setTouch_1__hZ (deref l_touchScreenFactory) (jm_isTouch_1__hO__xActivity this (deref l_activity)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setMultiTouch_1__hZ (deref l_touchScreenFactory) (jm_isMultiTouch_1__hO this (deref l_activity)))
+    (jm_setMultiTouch_1__hZ (deref l_touchScreenFactory) (jm_isMultiTouch_1__hO__xActivity this (deref l_activity)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setMultiTouchDistinct_1__hZ (deref l_touchScreenFactory) (jm_isMultiTouchDistinct_1__hO this (deref l_activity)))
+    (jm_setMultiTouchDistinct_1__hZ (deref l_touchScreenFactory) (jm_isMultiTouchDistinct_1__hO__xActivity this (deref l_activity)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_update_1__hO (deref l_touchScreenTypeFactory) (deref l_activity))
+    (jm_update_1__hO__xActivity (deref l_touchScreenTypeFactory) (deref l_activity))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_commonStrings : i64 = (CommonStrings__s_getInstance_0)
@@ -106,29 +106,29 @@ fn ActivityFractureUtilAPI5__m_process_1__pO (this p_activity)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ActivityFractureUtilAPI5__m_isTouch_1__pO i64 i64 -> i64
-fn ActivityFractureUtilAPI5__m_isTouch_1__pO (this p_activity)
+# jsig ActivityFractureUtilAPI5__m_isTouch_1__pO__xActivity i64 i64 -> i64
+fn ActivityFractureUtilAPI5__m_isTouch_1__pO__xActivity (this p_activity)
     returning i64
     let this = (jI this)
     let p_activity = (jI p_activity)
     local l_activity : i64 = p_activity
-    return (jm_isFeature_2__hOS this (deref l_activity) (ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN this))
-# jsig ActivityFractureUtilAPI5__m_isMultiTouch_1__pO i64 i64 -> i64
-fn ActivityFractureUtilAPI5__m_isMultiTouch_1__pO (this p_activity)
+    return (jm_isFeature_2__hOS__xActivity_String this (deref l_activity) (ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN this))
+# jsig ActivityFractureUtilAPI5__m_isMultiTouch_1__pO__xActivity i64 i64 -> i64
+fn ActivityFractureUtilAPI5__m_isMultiTouch_1__pO__xActivity (this p_activity)
     returning i64
     let this = (jI this)
     let p_activity = (jI p_activity)
     local l_activity : i64 = p_activity
-    return (jm_isFeature_2__hOS this (deref l_activity) (ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN_MULTITOUCH this))
-# jsig ActivityFractureUtilAPI5__m_isMultiTouchDistinct_1__pO i64 i64 -> i64
-fn ActivityFractureUtilAPI5__m_isMultiTouchDistinct_1__pO (this p_activity)
+    return (jm_isFeature_2__hOS__xActivity_String this (deref l_activity) (ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN_MULTITOUCH this))
+# jsig ActivityFractureUtilAPI5__m_isMultiTouchDistinct_1__pO__xActivity i64 i64 -> i64
+fn ActivityFractureUtilAPI5__m_isMultiTouchDistinct_1__pO__xActivity (this p_activity)
     returning i64
     let this = (jI this)
     let p_activity = (jI p_activity)
     local l_activity : i64 = p_activity
-    return (jm_isFeature_2__hOS this (deref l_activity) (ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN_MULTITOUCH_DISTINCT this))
-# jsig ActivityFractureUtilAPI5__m_isFeature_2__pOS i64 i64 i64 -> i64
-fn ActivityFractureUtilAPI5__m_isFeature_2__pOS (this p_activity p_property)
+    return (jm_isFeature_2__hOS__xActivity_String this (deref l_activity) (ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN_MULTITOUCH_DISTINCT this))
+# jsig ActivityFractureUtilAPI5__m_isFeature_2__pOS__xActivity_String i64 i64 i64 -> i64
+fn ActivityFractureUtilAPI5__m_isFeature_2__pOS__xActivity_String (this p_activity p_property)
     returning i64
     let this = (jI this)
     let p_activity = (jI p_activity)

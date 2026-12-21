@@ -94,13 +94,13 @@ fn AdvancedRTSGameLayer__init_18 (this p_remoteInfo p_parentLayer p_advancedRTSP
     (jm_setVisible_1__hZ this 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setWaypointBehavior_1__hO this (WaypointBehaviorBase__new_0))
+    (jm_setWaypointBehavior_1__hO__xWaypointBehaviorBase this (WaypointBehaviorBase__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (AdvancedRTSGameLayer__uset_shakeListener this (jgetf_shakeListener (deref l_advancedRTSProperties)))
     (AdvancedRTSGameLayer__uset_vibration this (jgetf_vibration (deref l_advancedRTSProperties)))
     (AdvancedRTSGameLayer__uset_duration this (jgetf_duration (deref l_advancedRTSProperties)))
-    (jm_setParentLayer_1__hO this (deref l_parentLayer))
+    (jm_setParentLayer_1__hO__xPathFindingLayerInterface this (deref l_parentLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -131,21 +131,21 @@ fn AdvancedRTSGameLayer__new_18 (p_remoteInfo p_parentLayer p_advancedRTSPropert
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO i64 i64 -> i64
-fn AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO (this p_geographicMapInterface)
+# jsig AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap i64 i64 -> i64
+fn AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap (this p_geographicMapInterface)
     returning i64
     let this = (jI this)
     let p_geographicMapInterface = (jI p_geographicMapInterface)
     local l_geographicMapInterface : i64 = p_geographicMapInterface
-    (RTSLayer__m_updateWaypointBehavior_1__hO this (deref l_geographicMapInterface))
+    (RTSLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap this (deref l_geographicMapInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setAllBinaryGameLayerManager_1__hU (jm_getWaypoint_0 (jm_getWaypointBehavior_0 this)) (AdvancedRTSGameLayer__uget_allBinaryGameLayerManagerP this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AdvancedRTSGameLayer__m_initVisibility_1__pO i64 i64 -> i64
-fn AdvancedRTSGameLayer__m_initVisibility_1__pO (this p_rtsPlayerLayerInterface)
+# jsig AdvancedRTSGameLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface i64 i64 -> i64
+fn AdvancedRTSGameLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface (this p_rtsPlayerLayerInterface)
     returning i64
     let this = (jI this)
     let p_rtsPlayerLayerInterface = (jI p_rtsPlayerLayerInterface)
@@ -162,16 +162,16 @@ fn AdvancedRTSGameLayer__m_initVisibility_1__pO (this p_rtsPlayerLayerInterface)
             return 0:i64
         _;
     return 0:i64
-# jsig AdvancedRTSGameLayer__m_construct_1__pO i64 i64 -> i64
-fn AdvancedRTSGameLayer__m_construct_1__pO (this p_rtsPlayerLayerInterface)
+# jsig AdvancedRTSGameLayer__m_construct_1__pO__xRTSPlayerLayerInterface i64 i64 -> i64
+fn AdvancedRTSGameLayer__m_construct_1__pO__xRTSPlayerLayerInterface (this p_rtsPlayerLayerInterface)
     returning i64
     let this = (jI this)
     let p_rtsPlayerLayerInterface = (jI p_rtsPlayerLayerInterface)
     local l_rtsPlayerLayerInterface : i64 = p_rtsPlayerLayerInterface
-    (RTSLayer__m_construct_1__hO this (deref l_rtsPlayerLayerInterface))
+    (RTSLayer__m_construct_1__hO__xRTSPlayerLayerInterface this (deref l_rtsPlayerLayerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_initVisibility_1__hO this (deref l_rtsPlayerLayerInterface))
+    (jm_initVisibility_1__hO__xRTSPlayerLayerInterface this (deref l_rtsPlayerLayerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_addListenerInterface_1__hU (BuildingEventHandler__s_getInstance_0) (jm_getWaypoint_0 (jm_getWaypointBehavior_0 this)))
@@ -207,8 +207,8 @@ fn AdvancedRTSGameLayer__m_getParentLayer_0 (this)
     returning i64
     let this = (jI this)
     return (AdvancedRTSGameLayer__uget_parentLayer this)
-# jsig AdvancedRTSGameLayer__m_setParentLayer_1__pO i64 i64 -> i64
-fn AdvancedRTSGameLayer__m_setParentLayer_1__pO (this p_parentLayer)
+# jsig AdvancedRTSGameLayer__m_setParentLayer_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn AdvancedRTSGameLayer__m_setParentLayer_1__pO__xPathFindingLayerInterface (this p_parentLayer)
     returning i64
     let this = (jI this)
     let p_parentLayer = (jI p_parentLayer)
@@ -220,8 +220,8 @@ fn AdvancedRTSGameLayer__m_getWaypointBehavior_0 (this)
     returning i64
     let this = (jI this)
     return (AdvancedRTSGameLayer__uget_waypointBehaviorBase this)
-# jsig AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO i64 i64 -> i64
-fn AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO (this p_unitWaypointHelper)
+# jsig AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO__xWaypointBehaviorBase i64 i64 -> i64
+fn AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO__xWaypointBehaviorBase (this p_unitWaypointHelper)
     returning i64
     let this = (jI this)
     let p_unitWaypointHelper = (jI p_unitWaypointHelper)
@@ -260,8 +260,8 @@ fn AdvancedRTSGameLayer__m_isWaypointListEmptyOrOnlyTargets_0 (this)
     if (jt (jb ((jm_getType_0 this) != 1:i64)))
         return 1:i64
     return 0:i64
-# jsig AdvancedRTSGameLayer__m_buildingChase_2__pOO i64 i64 i64 -> i64
-fn AdvancedRTSGameLayer__m_buildingChase_2__pOO (this p_allbinaryLayer p_cellPosition)
+# jsig AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition i64 i64 i64 -> i64
+fn AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition (this p_allbinaryLayer p_cellPosition)
     returning i64
     let this = (jI this)
     let p_allbinaryLayer = (jI p_allbinaryLayer)
@@ -271,7 +271,7 @@ fn AdvancedRTSGameLayer__m_buildingChase_2__pOO (this p_allbinaryLayer p_cellPos
     local l_geographicMapCellPosition : i64 = (jm_getCurrentGeographicMapCellPosition_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_buildingDirection : i64 = (jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO (GeographicMapDirectionUtil__s_getInstance_0) (deref l_geographicMapCellPosition) (deref l_cellPosition))
+    local l_buildingDirection : i64 = (jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition (GeographicMapDirectionUtil__s_getInstance_0) (deref l_geographicMapCellPosition) (deref l_cellPosition))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_angleInfo : i64 = (jm_getAngleInfoP_0 (jm_getRotationAnimationInterface_0 this))
@@ -400,7 +400,7 @@ fn AdvancedRTSGameLayer__m_getSurroundingGeographicMapCellPositionList_0 (this)
     local l_geographicMapInterface : i64 = (jr_aget (jm_getGeographicMapInterface_0 (deref l_geographicMapCompositeInterface)) 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_update_1__hO (AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase this) (deref l_geographicMapInterface))
+    (jm_update_1__hO__xBasicGeographicMap (AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase this) (deref l_geographicMapInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jm_getSurroundingGeographicMapCellPositionList_0 (AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase this))
@@ -438,8 +438,8 @@ fn AdvancedRTSGameLayer__m_setSelected_1__pZ (this p_selected)
             _;
         _;
     return 0:i64
-# jsig AdvancedRTSGameLayer__m_onDestroyed_1__pO i64 i64 -> i64
-fn AdvancedRTSGameLayer__m_onDestroyed_1__pO (this p_destroyedEvent)
+# jsig AdvancedRTSGameLayer__m_onDestroyed_1__pO__xDestroyedEvent i64 i64 -> i64
+fn AdvancedRTSGameLayer__m_onDestroyed_1__pO__xDestroyedEvent (this p_destroyedEvent)
     returning i64
     let this = (jI this)
     let p_destroyedEvent = (jI p_destroyedEvent)

@@ -58,8 +58,8 @@ fn PreGameLockablePaintable__new_2 (p_paintableForm p_lockedIndex)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PreGameLockablePaintable__m_paint_4__pOIII i64 i64 i64 i64 i64 -> i64
-fn PreGameLockablePaintable__m_paint_4__pOIII (this p_graphics p_currentIndex p_x p_y)
+# jsig PreGameLockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int i64 i64 i64 i64 i64 -> i64
+fn PreGameLockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int (this p_graphics p_currentIndex p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -71,7 +71,7 @@ fn PreGameLockablePaintable__m_paint_4__pOIII (this p_graphics p_currentIndex p_
     local l_x : i64 = p_x
     local l_y : i64 = p_y
     if (jt (jb ((jt (jm_isLocked_0 (LockedUtil__s_getInstance_0))) and (jt (jb ((jm_getSelectedIndex_0 (jm_getPaintableForm_0 this)) >= (jm_getLockedIndex_0 this)))))))
-        (jm_paintXY_3__hOII (jm_getAnimation_0 this) (deref l_graphics) (ji ((jm_getDx_0 (jm_getPaintableForm_0 this)) - (PreGameLockablePaintable__uget_halfWidth this))) (ji ((jm_getDy_0 (jm_getPaintableForm_0 this)) + 34:i64)))
+        (jm_paintXY_3__hOII__xGraphics_int_int (jm_getAnimation_0 this) (deref l_graphics) (ji ((jm_getDx_0 (jm_getPaintableForm_0 this)) - (PreGameLockablePaintable__uget_halfWidth this))) (ji ((jm_getDy_0 (jm_getPaintableForm_0 this)) + 34:i64)))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;

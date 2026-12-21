@@ -146,8 +146,8 @@ fn CaptionIndexedAnimation__m_getSize_0 (this)
     returning i64
     let this = (jI this)
     return (jm_getSize_0 (CaptionIndexedAnimation__uget_movieIndexedAnimationInterface this))
-# jsig CaptionIndexedAnimation__m_setSequence_1__pA i64 i64 -> i64
-fn CaptionIndexedAnimation__m_setSequence_1__pA (this p_sequence)
+# jsig CaptionIndexedAnimation__m_setSequence_1__pA__xintA i64 i64 -> i64
+fn CaptionIndexedAnimation__m_setSequence_1__pA__xintA (this p_sequence)
     returning i64
     let this = (jI this)
     let p_sequence = (jI p_sequence)
@@ -158,8 +158,8 @@ fn CaptionIndexedAnimation__m_getSequence_0 (this)
     returning i64
     let this = (jI this)
     return (PrimitiveIntUtil__s_getArrayInstance_0)
-# jsig CaptionIndexedAnimation__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn CaptionIndexedAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig CaptionIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn CaptionIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -168,15 +168,15 @@ fn CaptionIndexedAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
     local l_graphics : i64 = p_graphics
     local l_x : i64 = p_x
     local l_y : i64 = p_y
-    (jm_paintXY_3__hOII (CaptionIndexedAnimation__uget_animationInterface this) (deref l_graphics) (ji ((deref l_x) + (CaptionIndexedAnimation__uget_captionDx this))) (ji ((deref l_y) + (CaptionIndexedAnimation__uget_captionDy this))))
+    (jm_paintXY_3__hOII__xGraphics_int_int (CaptionIndexedAnimation__uget_animationInterface this) (deref l_graphics) (ji ((deref l_x) + (CaptionIndexedAnimation__uget_captionDx this))) (ji ((deref l_y) + (CaptionIndexedAnimation__uget_captionDy this))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paintXY_3__hOII (CaptionIndexedAnimation__uget_movieIndexedAnimationInterface this) (deref l_graphics) (ji ((ji ((deref l_x) + (CaptionIndexedAnimation__uget_captionDx this))) + (CaptionIndexedAnimation__uget_dx this))) (ji ((ji ((deref l_y) + (CaptionIndexedAnimation__uget_captionDy this))) + (CaptionIndexedAnimation__uget_dy this))))
+    (jm_paintXY_3__hOII__xGraphics_int_int (CaptionIndexedAnimation__uget_movieIndexedAnimationInterface this) (deref l_graphics) (ji ((ji ((deref l_x) + (CaptionIndexedAnimation__uget_captionDx this))) + (CaptionIndexedAnimation__uget_dx this))) (ji ((ji ((deref l_y) + (CaptionIndexedAnimation__uget_captionDy this))) + (CaptionIndexedAnimation__uget_dy this))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CaptionIndexedAnimation__m_paintThreedXYZ_4__pOIII i64 i64 i64 i64 i64 -> i64
-fn CaptionIndexedAnimation__m_paintThreedXYZ_4__pOIII (this p_graphics p_x p_y p_z)
+# jsig CaptionIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int i64 i64 i64 i64 i64 -> i64
+fn CaptionIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int (this p_graphics p_x p_y p_z)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -187,10 +187,10 @@ fn CaptionIndexedAnimation__m_paintThreedXYZ_4__pOIII (this p_graphics p_x p_y p
     local l_x : i64 = p_x
     local l_y : i64 = p_y
     local l_z : i64 = p_z
-    (jm_paintThreedXYZ_4__hOIII (CaptionIndexedAnimation__uget_animationInterface this) (deref l_graphics) (ji ((deref l_x) + (CaptionIndexedAnimation__uget_captionDx this))) (ji ((deref l_y) + (CaptionIndexedAnimation__uget_captionDy this))) (deref l_z))
+    (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (CaptionIndexedAnimation__uget_animationInterface this) (deref l_graphics) (ji ((deref l_x) + (CaptionIndexedAnimation__uget_captionDx this))) (ji ((deref l_y) + (CaptionIndexedAnimation__uget_captionDy this))) (deref l_z))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paintThreedXYZ_4__hOIII (CaptionIndexedAnimation__uget_movieIndexedAnimationInterface this) (deref l_graphics) (ji ((ji ((deref l_x) + (CaptionIndexedAnimation__uget_captionDx this))) + (CaptionIndexedAnimation__uget_dx this))) (ji ((ji ((deref l_y) + (CaptionIndexedAnimation__uget_captionDy this))) + (CaptionIndexedAnimation__uget_dy this))) (deref l_z))
+    (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (CaptionIndexedAnimation__uget_movieIndexedAnimationInterface this) (deref l_graphics) (ji ((ji ((deref l_x) + (CaptionIndexedAnimation__uget_captionDx this))) + (CaptionIndexedAnimation__uget_dx this))) (ji ((ji ((deref l_y) + (CaptionIndexedAnimation__uget_captionDy this))) + (CaptionIndexedAnimation__uget_dy this))) (deref l_z))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

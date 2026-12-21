@@ -46,8 +46,8 @@ fn BasicRandomAIFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BasicRandomAIFactory__m_getInstance_3__pOOO i64 i64 i64 i64 -> i64
-fn BasicRandomAIFactory__m_getInstance_3__pOOO (this p_hashtable p_ownerLayerInterface p_gameInput)
+# jsig BasicRandomAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput i64 i64 i64 i64 -> i64
+fn BasicRandomAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput (this p_hashtable p_ownerLayerInterface p_gameInput)
     returning i64
     let this = (jI this)
     let p_hashtable = (jI p_hashtable)
@@ -56,7 +56,7 @@ fn BasicRandomAIFactory__m_getInstance_3__pOOO (this p_hashtable p_ownerLayerInt
     local l_hashtable : i64 = p_hashtable
     local l_ownerLayerInterface : i64 = p_ownerLayerInterface
     local l_gameInput : i64 = p_gameInput
-    local l_visitor : i64 = (jm_get_1__hO (deref l_hashtable) (BasicAI__sget_AI_VISITOR))
+    local l_visitor : i64 = (jm_get_1__hO__xAny (deref l_hashtable) (BasicAI__sget_AI_VISITOR))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_visitor) == 0:i64)))
@@ -64,7 +64,7 @@ fn BasicRandomAIFactory__m_getInstance_3__pOOO (this p_hashtable p_ownerLayerInt
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    local l_inputProbability : i64 = (jm_get_1__hO (deref l_hashtable) (InputProbability__sget_INPUT_PROBABILITY))
+    local l_inputProbability : i64 = (jm_get_1__hO__xAny (deref l_hashtable) (InputProbability__sget_INPUT_PROBABILITY))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (BasicRandomAI__new_4 (deref l_ownerLayerInterface) (deref l_gameInput) (deref l_inputProbability) (deref l_visitor))

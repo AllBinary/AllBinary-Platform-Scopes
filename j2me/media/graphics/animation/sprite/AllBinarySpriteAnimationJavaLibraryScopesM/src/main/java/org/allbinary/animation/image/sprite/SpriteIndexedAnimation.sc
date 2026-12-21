@@ -73,19 +73,19 @@ fn SpriteIndexedAnimation__m_getAnimationSize_0 (this)
     returning i64
     let this = (jI this)
     return (jm_getSize_0 this)
-# jsig SpriteIndexedAnimation__m_setBasicColorP_1__pO i64 i64 -> i64
-fn SpriteIndexedAnimation__m_setBasicColorP_1__pO (this p_basicColor)
+# jsig SpriteIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor i64 i64 -> i64
+fn SpriteIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor (this p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)
     local l_basicColor : i64 = p_basicColor
     local l_index : i64 = 0:i64
-    local jfirst_N73762 : bool = true
+    local jfirst_N73789 : bool = true
     loop ()
-        if (not (deref jfirst_N73762))
+        if (not (deref jfirst_N73789))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N73762 = false
+        jfirst_N73789 = false
         if (not (jt (jb ((deref l_index) < (jr_alen (SpriteIndexedAnimation__uget_basicColorArray this))))))
             break;
         if (jt (jb ((deref l_basicColor) == (jr_aget (SpriteIndexedAnimation__uget_basicColorArray this) (deref l_index)))))
@@ -105,8 +105,8 @@ fn SpriteIndexedAnimation__m_getBasicColorP_0 (this)
         return (jr_aget (SpriteIndexedAnimation__uget_basicColorArray this) (jm_getFrame_0 this))
     else
         return (jgetf_WHITE (BasicColorFactory__s_getInstance_0))
-# jsig SpriteIndexedAnimation__m_paintFrame_4__pOIII i64 i64 i64 i64 i64 -> i64
-fn SpriteIndexedAnimation__m_paintFrame_4__pOIII (this p_graphics p_frame p_x p_y)
+# jsig SpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int i64 i64 i64 i64 i64 -> i64
+fn SpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int (this p_graphics p_frame p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -123,12 +123,12 @@ fn SpriteIndexedAnimation__m_paintFrame_4__pOIII (this p_graphics p_frame p_x p_
     (jm_setPosition_2__hII (SpriteIndexedAnimation__uget_sprite this) (deref l_x) (deref l_y))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paint_1__hO (SpriteIndexedAnimation__uget_sprite this) (deref l_graphics))
+    (jm_paint_1__hO__xGraphics (SpriteIndexedAnimation__uget_sprite this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig SpriteIndexedAnimation__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn SpriteIndexedAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig SpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn SpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -140,17 +140,17 @@ fn SpriteIndexedAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
     (jm_setPosition_2__hII (SpriteIndexedAnimation__uget_sprite this) (deref l_x) (deref l_y))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paint_1__hO (SpriteIndexedAnimation__uget_sprite this) (deref l_graphics))
+    (jm_paint_1__hO__xGraphics (SpriteIndexedAnimation__uget_sprite this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig SpriteIndexedAnimation__m_paint_1__pO i64 i64 -> i64
-fn SpriteIndexedAnimation__m_paint_1__pO (this p_graphics)
+# jsig SpriteIndexedAnimation__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn SpriteIndexedAnimation__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_paint_1__hO (SpriteIndexedAnimation__uget_sprite this) (deref l_graphics))
+    (jm_paint_1__hO__xGraphics (SpriteIndexedAnimation__uget_sprite this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -203,8 +203,8 @@ fn SpriteIndexedAnimation__m_getLastFrame_0 (this)
     returning i64
     let this = (jI this)
     return (jm_getSize_0 this)
-# jsig SpriteIndexedAnimation__m_setSequence_1__pA i64 i64 -> i64
-fn SpriteIndexedAnimation__m_setSequence_1__pA (this p_sequence)
+# jsig SpriteIndexedAnimation__m_setSequence_1__pA__xintA i64 i64 -> i64
+fn SpriteIndexedAnimation__m_setSequence_1__pA__xintA (this p_sequence)
     returning i64
     let this = (jI this)
     let p_sequence = (jI p_sequence)

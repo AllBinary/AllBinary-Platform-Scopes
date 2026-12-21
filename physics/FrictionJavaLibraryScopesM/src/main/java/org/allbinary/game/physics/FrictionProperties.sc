@@ -47,15 +47,15 @@ fn FrictionProperties__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig FrictionProperties__m_friction_2__pOI i64 i64 i64 -> i64
-fn FrictionProperties__m_friction_2__pOI (this p_velocityProperties p_nominator)
+# jsig FrictionProperties__m_friction_2__pOI__xVelocityProperties_int i64 i64 i64 -> i64
+fn FrictionProperties__m_friction_2__pOI__xVelocityProperties_int (this p_velocityProperties p_nominator)
     returning i64
     let this = (jI this)
     let p_velocityProperties = (jI p_velocityProperties)
     let p_nominator = (jI p_nominator)
     local l_velocityProperties : i64 = p_velocityProperties
     local l_nominator : i64 = p_nominator
-    (jm_reduce_3__hOII (DragVelocityBehavior__sget_instance) (deref l_velocityProperties) (deref l_nominator) (FrictionData__s_getFrictionDenominator_0))
+    (jm_reduce_3__hOII__xVelocityProperties_int_int (DragVelocityBehavior__sget_instance) (deref l_velocityProperties) (deref l_nominator) (FrictionData__s_getFrictionDenominator_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

@@ -65,8 +65,8 @@ fn BasicItemView__new_2 (p_itemInterface p_vector)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BasicItemView__m_toXmlNode_1__pO i64 i64 -> i64
-fn BasicItemView__m_toXmlNode_1__pO (this p_document)
+# jsig BasicItemView__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn BasicItemView__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -99,12 +99,12 @@ fn BasicItemView__m_toXmlNode_1__pO (this p_document)
         return 0:i64
     local l_size2 : i64 = (jr_alen (deref l_nameArray))
     local l_index : i64 = 0:i64
-    local jfirst_N70931 : bool = true
+    local jfirst_N72059 : bool = true
     loop ()
-        if (not (deref jfirst_N70931))
+        if (not (deref jfirst_N72059))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N70931 = false
+        jfirst_N72059 = false
         if (not (jt (jb ((deref l_index) < (deref l_size2)))))
             break;
         local l_name : i64 = (jr_aget (deref l_nameArray) (deref l_index))
@@ -116,37 +116,37 @@ fn BasicItemView__m_toXmlNode_1__pO (this p_document)
         l_value = (jm_getNonNull_1__hS (deref l_stringUtil) (deref l_value))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSS (deref l_document) (deref l_name) (deref l_value)))
+        (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String (deref l_document) (deref l_name) (deref l_value)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_totalNode : i64 = (ModDomHelper__s_createNameValueNodes_3__hOSS (deref l_document) (jgetf_TOTAL (BasicItemView__uget_basicItemData this)) (jm_toString_0 (jm_getTotal_0 (BasicItemView__uget_itemInterface this))))
+    local l_totalNode : i64 = (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String (deref l_document) (jgetf_TOTAL (BasicItemView__uget_basicItemData this)) (jm_toString_0 (jm_getTotal_0 (BasicItemView__uget_itemInterface this))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_node) (deref l_totalNode))
+    (jm_appendChild_1__hO__xNode (deref l_node) (deref l_totalNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_size : i64 = (jm_size_0 (BasicItemView__uget_vector this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N71420 : bool = true
+    local jfirst_N72548 : bool = true
     loop ()
-        if (not (deref jfirst_N71420))
+        if (not (deref jfirst_N72548))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N71420 = false
+        jfirst_N72548 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_domNodeInterface : i64 = (jm_get_1__hI (BasicItemView__uget_vector this) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        local l_customNode : i64 = (jm_toXmlNode_1__hO (deref l_domNodeInterface) (deref l_document))
+        local l_customNode : i64 = (jm_toXmlNode_1__hO__xDocument (deref l_domNodeInterface) (deref l_document))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hO (deref l_node) (deref l_customNode))
+        (jm_appendChild_1__hO__xNode (deref l_node) (deref l_customNode))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

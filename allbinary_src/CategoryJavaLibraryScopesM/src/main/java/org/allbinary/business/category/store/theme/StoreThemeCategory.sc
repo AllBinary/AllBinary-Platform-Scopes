@@ -115,7 +115,7 @@ fn StoreThemeCategory__init_b_4 (this p_transformInfoInterface p_node p_category
     (StoreThemeCategory__uset_themeVector this (BasicArrayListD__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addThemes_1__hO this (deref l_node))
+    (jm_addThemes_1__hO__xNode this (deref l_node))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -154,7 +154,7 @@ fn StoreThemeCategory__init_5 (this p_transformInfoInterface p_node p_rootCatego
     (StoreThemeCategory__uset_themeVector this (BasicArrayListD__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addThemes_1__hO this (deref l_node))
+    (jm_addThemes_1__hO__xNode this (deref l_node))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -177,8 +177,8 @@ fn StoreThemeCategory__m_getTransformInfoInterface_0 (this)
     returning i64
     let this = (jI this)
     return (StoreThemeCategory__uget_transformInfoInterface this)
-# jsig StoreThemeCategory__m_addThemes_1__pO i64 i64 -> i64
-fn StoreThemeCategory__m_addThemes_1__pO (this p_node)
+# jsig StoreThemeCategory__m_addThemes_1__pO__xNode i64 i64 -> i64
+fn StoreThemeCategory__m_addThemes_1__pO__xNode (this p_node)
     returning i64
     let this = (jI this)
     let p_node = (jI p_node)
@@ -190,19 +190,19 @@ fn StoreThemeCategory__m_addThemes_1__pO (this p_node)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N71278 : bool = true
+    local jfirst_N72576 : bool = true
     loop ()
-        if (not (deref jfirst_N71278))
+        if (not (deref jfirst_N72576))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N71278 = false
+        jfirst_N72576 = false
         if (not (jt (jb ((deref l_index) < (jm_getLength_0 (deref l_nodeList))))))
             break;
         local l_themeNode : i64 = (jm_item_1__hI (deref l_nodeList) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((jm_compareTo_1__hS (jm_getNodeName_0 (deref l_themeNode)) (jgetf_NAME (ThemeData__s_getInstance_0))) == 0:i64)))
-            (jm_add_1__hO (StoreThemeCategory__uget_themeVector this) (ThemeValidation__new_2 this (deref l_themeNode)))
+            (jm_add_1__hO__xThemeValidation (StoreThemeCategory__uget_themeVector this) (ThemeValidation__new_2 this (deref l_themeNode)))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -210,13 +210,13 @@ fn StoreThemeCategory__m_addThemes_1__pO (this p_node)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig StoreThemeCategory__m_addTheme_1__pO i64 i64 -> i64
-fn StoreThemeCategory__m_addTheme_1__pO (this p_themeValidation)
+# jsig StoreThemeCategory__m_addTheme_1__pO__xThemeValidation i64 i64 -> i64
+fn StoreThemeCategory__m_addTheme_1__pO__xThemeValidation (this p_themeValidation)
     returning i64
     let this = (jI this)
     let p_themeValidation = (jI p_themeValidation)
     local l_themeValidation : i64 = p_themeValidation
-    (jm_add_1__hO (StoreThemeCategory__uget_themeVector this) (deref l_themeValidation))
+    (jm_add_1__hO__xThemeValidation (StoreThemeCategory__uget_themeVector this) (deref l_themeValidation))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

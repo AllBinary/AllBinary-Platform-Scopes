@@ -75,8 +75,8 @@ fn BasicLayerPlacement__m_getLayerType_0 (this)
     returning i64
     let this = (jI this)
     return (BasicLayerPlacement__uget_layerType this)
-# jsig BasicLayerPlacement__m_setLayerType_1__pO i64 i64 -> i64
-fn BasicLayerPlacement__m_setLayerType_1__pO (this p_layerType)
+# jsig BasicLayerPlacement__m_setLayerType_1__pO__xLayerPlacementType i64 i64 -> i64
+fn BasicLayerPlacement__m_setLayerType_1__pO__xLayerPlacementType (this p_layerType)
     returning i64
     let this = (jI this)
     let p_layerType = (jI p_layerType)

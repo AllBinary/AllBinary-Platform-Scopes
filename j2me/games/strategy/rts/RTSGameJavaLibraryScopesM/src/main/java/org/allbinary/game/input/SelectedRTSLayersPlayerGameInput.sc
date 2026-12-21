@@ -101,8 +101,8 @@ fn SelectedRTSLayersPlayerGameInput__new_5 (p_towerInfoPaintable p_rtsPlayerLaye
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO i64 i64 -> i64
-fn SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO (this p_allBinaryGameLayerManager)
+# jsig SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager i64 i64 -> i64
+fn SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this p_allBinaryGameLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryGameLayerManager = (jI p_allBinaryGameLayerManager)
@@ -121,13 +121,13 @@ fn SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO (this 
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO i64 i64 -> i64
-fn SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO (this p_rtsLayer)
+# jsig SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO__xRTSLayer i64 i64 -> i64
+fn SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO__xRTSLayer (this p_rtsLayer)
     returning i64
     let this = (jI this)
     let p_rtsLayer = (jI p_rtsLayer)
     local l_rtsLayer : i64 = p_rtsLayer
-    if (jt (jm_contains_1__hO (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList this) (deref l_rtsLayer)))
+    if (jt (jm_contains_1__hO__xRTSLayer (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList this) (deref l_rtsLayer)))
         return 1:i64
     else
         return 0:i64
@@ -137,12 +137,12 @@ fn SelectedRTSLayersPlayerGameInput__m_upgrade_0 (this)
     let this = (jI this)
     local l_anyChanged : i64 = 0:i64
     local l_index : i64 = (ji ((jm_size_0 (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList this)) - 1:i64))
-    local jfirst_N90781 : bool = true
+    local jfirst_N90880 : bool = true
     loop ()
-        if (not (deref jfirst_N90781))
+        if (not (deref jfirst_N90880))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N90781 = false
+        jfirst_N90880 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         local l_rtsLayer : i64 = (jm_get_1__hI (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList this) (deref l_index))
@@ -201,9 +201,9 @@ fn SelectedRTSLayersPlayerGameInput__m_downgrade_0 (this)
     let this = (jI this)
     local l_anyChanged : i64 = 0:i64
     local l_index : i64 = (jm_size_0 (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList this))
-    local jfirst_N91596 : bool = true
+    local jfirst_N91695 : bool = true
     loop ()
-        jfirst_N91596 = false
+        jfirst_N91695 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
         local l_rtsLayer : i64 = (jm_get_1__hI (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList this) (deref l_index))
@@ -270,8 +270,8 @@ fn SelectedRTSLayersPlayerGameInput__m_processInputKey_1__pI (this p_key)
             return 0:i64
         _;
     return 0:i64
-# jsig SelectedRTSLayersPlayerGameInput__m_processInput_1__pO i64 i64 -> i64
-fn SelectedRTSLayersPlayerGameInput__m_processInput_1__pO (this p_layerManager)
+# jsig SelectedRTSLayersPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn SelectedRTSLayersPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager (this p_layerManager)
     returning i64
     let this = (jI this)
     let p_layerManager = (jI p_layerManager)
@@ -282,12 +282,12 @@ fn SelectedRTSLayersPlayerGameInput__m_processInput_1__pO (this p_layerManager)
             break;
         local l_key : i64 = 0:i64
         local l_index : i64 = 0:i64
-        local jfirst_N92598 : bool = true
+        local jfirst_N92697 : bool = true
         loop ()
-            if (not (deref jfirst_N92598))
+            if (not (deref jfirst_N92697))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N92598 = false
+            jfirst_N92697 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             local l_gameKeyEvent : i64 = (jm_get_1__hI (SelectedRTSLayersPlayerGameInput__uget_list this) (deref l_index))
@@ -328,8 +328,8 @@ fn SelectedRTSLayersPlayerGameInput__m_getSelectedBasicArrayList_0 (this)
     returning i64
     let this = (jI this)
     return (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList this)
-# jsig SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO i64 i64 -> i64
-fn SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO (this p_selectedLayer)
+# jsig SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO__xRTSLayer i64 i64 -> i64
+fn SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO__xRTSLayer (this p_selectedLayer)
     returning i64
     let this = (jI this)
     let p_selectedLayer = (jI p_selectedLayer)
@@ -346,16 +346,16 @@ fn SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO (this p_selecte
             return 0:i64
         _;
     else
-        if (jt (jnot (jm_contains_1__hO (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList this) (deref l_selectedLayer))))
-            (jm_add_1__hO (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList this) (deref l_selectedLayer))
+        if (jt (jnot (jm_contains_1__hO__xRTSLayer (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList this) (deref l_selectedLayer))))
+            (jm_add_1__hO__xRTSLayer (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList this) (deref l_selectedLayer))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
         _;
     (SelectedRTSLayersPlayerGameInput__uset_paintSelectedRTSLayersList this (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList this))
     return 0:i64
-# jsig SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO i64 i64 -> i64
-fn SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO (this p_selectedLayer)
+# jsig SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO__xCollidableDestroyableDamageableLayer i64 i64 -> i64
+fn SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO__xCollidableDestroyableDamageableLayer (this p_selectedLayer)
     returning i64
     let this = (jI this)
     let p_selectedLayer = (jI p_selectedLayer)
@@ -377,7 +377,7 @@ fn SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO (this p_selecte
     (SelectedRTSLayersPlayerGameInput__uset_paintSelectedRTSLayersList this (jm_getImmutableInstance_0 (BasicArrayListUtil__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_visit_1__hO (SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface this) (deref l_selectedLayer))
+    (jm_visit_1__hO__xCollidableDestroyableDamageableLayer (SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface this) (deref l_selectedLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_deselectAll_0 this)
@@ -397,7 +397,7 @@ fn SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO (this p_selecte
             return 0:i64
         _;
     if (jt (jb ((deref l_selectedLayer) != (CollidableDestroyableDamageableLayer__s_getNullInstance_0))))
-        (jm_add_1__hO (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList this) (deref l_selectedLayer))
+        (jm_add_1__hO__xCollidableDestroyableDamageableLayer (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList this) (deref l_selectedLayer))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -428,12 +428,12 @@ fn SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (ji ((jm_size_0 (SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList this)) - 1:i64))
-    local jfirst_N94374 : bool = true
+    local jfirst_N94473 : bool = true
     loop ()
-        if (not (deref jfirst_N94374))
+        if (not (deref jfirst_N94473))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N94374 = false
+        jfirst_N94473 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         local l_rtsLayer : i64 = (jm_get_1__hI (SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList this) (deref l_index))
@@ -463,12 +463,12 @@ fn SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (ji ((jm_size_0 (SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList this)) - 1:i64))
-    local jfirst_N94746 : bool = true
+    local jfirst_N94845 : bool = true
     loop ()
-        if (not (deref jfirst_N94746))
+        if (not (deref jfirst_N94845))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N94746 = false
+        jfirst_N94845 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         local l_rtsLayer : i64 = (jm_get_1__hI (SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList this) (deref l_index))
@@ -489,12 +489,12 @@ fn SelectedRTSLayersPlayerGameInput__m_deselectAll_0 (this)
     returning i64
     let this = (jI this)
     local l_index : i64 = (ji ((jm_size_0 (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList this)) - 1:i64))
-    local jfirst_N94977 : bool = true
+    local jfirst_N95076 : bool = true
     loop ()
-        if (not (deref jfirst_N94977))
+        if (not (deref jfirst_N95076))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N94977 = false
+        jfirst_N95076 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         local l_rtsLayer : i64 = (jm_get_1__hI (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList this) (deref l_index))

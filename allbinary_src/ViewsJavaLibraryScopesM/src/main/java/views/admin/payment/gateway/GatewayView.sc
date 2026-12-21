@@ -54,13 +54,13 @@ fn GatewayView__new_1 (p_transformInfoInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig GatewayView__m_getFormData_1__pO i64 i64 -> i64
-fn GatewayView__m_getFormData_1__pO (this p_request)
+# jsig GatewayView__m_getFormData_1__pO__xHttpServletRequest i64 i64 -> i64
+fn GatewayView__m_getFormData_1__pO__xHttpServletRequest (this p_request)
     returning i64
     let this = (jI this)
     let p_request = (jI p_request)
     local l_request : i64 = p_request
-    (PaymentGatewayViewAbstract__m_getFormData_1__hO this (deref l_request))
+    (PaymentGatewayViewAbstract__m_getFormData_1__hO__xHttpServletRequest this (deref l_request))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jm_isEmpty_1__hS (StringValidationUtil__s_getInstance_0) (jm_getName_0 (jm_getPaymentGatewayPrimaryKey_0 this))))

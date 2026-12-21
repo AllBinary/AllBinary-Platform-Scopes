@@ -113,7 +113,7 @@ fn GameCommandCanvas__init_4 (this p_cmdListener p_name p_backgroundBasicColor p
     (GameCommandCanvas__uset_backgroundColor this (jm_intValue_0 (GameCommandCanvas__uget_backgroundBasicColor this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_initCommands_1__hO this (deref l_cmdListener))
+    (jm_initCommands_1__hO__xCommandListener this (deref l_cmdListener))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_cmdListener) != (NullCommandListener__sget_NULL_COMMAND_LISTENER))))
@@ -149,8 +149,8 @@ fn GameCommandCanvas__new_4 (p_cmdListener p_name p_backgroundBasicColor p_foreg
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig GameCommandCanvas__m_updateMeasurement_1__pO i64 i64 -> i64
-fn GameCommandCanvas__m_updateMeasurement_1__pO (this p_graphics)
+# jsig GameCommandCanvas__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn GameCommandCanvas__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -159,7 +159,7 @@ fn GameCommandCanvas__m_updateMeasurement_1__pO (this p_graphics)
         local l_font : i64 = (jm_getFont_0 (deref l_graphics))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_putF_3__hSOS (GameCommandCanvas__uget_logUtil this) (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_START (GameCommandCanvas__uget_commonStrings this))) (jgetf_FD_WIDTH (GameCommandCanvas__uget_canvasStrings this))) (MyFontProcessor__s_defaultCharWidth_1__hO (deref l_font))) (jgetf_FD_HEIGHT (GameCommandCanvas__uget_canvasStrings this))) (jm_getHeight_0 (deref l_font)))) this (jgetf_UPDATE_MEASUREMENT (GameCommandCanvas__uget_canvasStrings this)))
+        (jm_putF_3__hSOS (GameCommandCanvas__uget_logUtil this) (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_START (GameCommandCanvas__uget_commonStrings this))) (jgetf_FD_WIDTH (GameCommandCanvas__uget_canvasStrings this))) (MyFontProcessor__s_defaultCharWidth_1__hO__xFont (deref l_font))) (jgetf_FD_HEIGHT (GameCommandCanvas__uget_canvasStrings this))) (jm_getHeight_0 (deref l_font)))) this (jgetf_UPDATE_MEASUREMENT (GameCommandCanvas__uget_canvasStrings this)))
         if ((deref jexc) != 0:i64)
             break;
         (GameCommandCanvas__uset_fontHeight this (jm_getHeight_0 (deref l_font)))
@@ -188,8 +188,8 @@ fn GameCommandCanvas__m_updateMeasurement_1__pO (this p_graphics)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GameCommandCanvas__m_onEvent_1__pO i64 i64 -> i64
-fn GameCommandCanvas__m_onEvent_1__pO (this p_eventObject)
+# jsig GameCommandCanvas__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn GameCommandCanvas__m_onEvent_1__pO__xAllBinaryEventObject (this p_eventObject)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
@@ -198,8 +198,8 @@ fn GameCommandCanvas__m_onEvent_1__pO (this p_eventObject)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GameCommandCanvas__m_onDisplayChangeEvent_1__pO i64 i64 -> i64
-fn GameCommandCanvas__m_onDisplayChangeEvent_1__pO (this p_displayChangeEvent)
+# jsig GameCommandCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent i64 i64 -> i64
+fn GameCommandCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent (this p_displayChangeEvent)
     returning i64
     let this = (jI this)
     let p_displayChangeEvent = (jI p_displayChangeEvent)
@@ -209,8 +209,8 @@ fn GameCommandCanvas__m_onDisplayChangeEvent_1__pO (this p_displayChangeEvent)
         return 0:i64
     (GameCommandCanvas__uset_myFontProcessor this (GameCommandCanvas__uget_updateMyFontProcessor this))
     return 0:i64
-# jsig GameCommandCanvas__m_initCommands_1__pO i64 i64 -> i64
-fn GameCommandCanvas__m_initCommands_1__pO (this p_cmdListener)
+# jsig GameCommandCanvas__m_initCommands_1__pO__xCommandListener i64 i64 -> i64
+fn GameCommandCanvas__m_initCommands_1__pO__xCommandListener (this p_cmdListener)
     returning i64
     let this = (jI this)
     let p_cmdListener = (jI p_cmdListener)
@@ -221,7 +221,7 @@ fn GameCommandCanvas__m_initCommands_1__pO (this p_cmdListener)
     (jm_addCommand_1__hU this (jgetf_CLOSE_AND_SHOW_GAME_CANVAS (GameCommandsFactory__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setCommandListener_1__hO this (deref l_cmdListener))
+    (jm_setCommandListener_1__hO__xCommandListener this (deref l_cmdListener))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -234,7 +234,7 @@ fn GameCommandCanvas__m_initMenu_0 (this)
         return 0:i64
     (GameCommandCanvas__uset_menuForm this (deref l_form))
     if (jt (jb ((deref l_form) != (ScrollSelectionFormNoneFactory__s_getInstance_0))))
-        (jm_setMenuInputProcessor_1__hO this (ImmediateCommandFormInputProcessor__new_4 (BasicArrayListD__new_0) -1:i64 this (deref l_form)))
+        (jm_setMenuInputProcessor_1__hO__xImmediateCommandFormInputProcessor this (ImmediateCommandFormInputProcessor__new_4 (BasicArrayListD__new_0) -1:i64 this (deref l_form)))
         if ((deref jexc) != 0:i64)
             return 0:i64
         (GameCommandCanvas__uset_menuPaintable this (FormPaintable__new_1 (deref l_form)))
@@ -409,10 +409,10 @@ fn GameCommandCanvas__m_addGameKeyEvent_3__pIIZ (this p_keyCode p_deviceId p_rep
             local l_gameKeyEvent : i64 = (jm_getInstanceForInput_2__hOO (GameCommandCanvas__uget_gameKeyEventFactory this) this (deref l_gameKey))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_fireEvent_1__hO (GameCommandCanvas__uget_downGameKeyEventHandler this) (deref l_gameKeyEvent))
+            (jm_fireEvent_1__hO__xGameKeyEvent (GameCommandCanvas__uget_downGameKeyEventHandler this) (deref l_gameKeyEvent))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_fireEvent_1__hO (jm_getInstanceForDevice_1__hI (GameCommandCanvas__uget_downGameKeyEventHandler this) (deref l_deviceId)) (deref l_gameKeyEvent))
+            (jm_fireEvent_1__hO__xGameKeyEvent (jm_getInstanceForDevice_1__hI (GameCommandCanvas__uget_downGameKeyEventHandler this) (deref l_deviceId)) (deref l_gameKeyEvent))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -450,10 +450,10 @@ fn GameCommandCanvas__m_removeGameKeyEvent_3__pIIZ (this p_keyCode p_deviceId p_
             local l_gameKeyEvent : i64 = (jm_getInstanceForInput_2__hOO (GameCommandCanvas__uget_gameKeyEventFactory this) this (deref l_gameKey))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_fireEvent_1__hO (GameCommandCanvas__uget_upGameKeyEventHandler this) (deref l_gameKeyEvent))
+            (jm_fireEvent_1__hO__xGameKeyEvent (GameCommandCanvas__uget_upGameKeyEventHandler this) (deref l_gameKeyEvent))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_fireEvent_1__hO (jm_getInstanceForDevice_1__hI (GameCommandCanvas__uget_upGameKeyEventHandler this) (deref l_deviceId)) (deref l_gameKeyEvent))
+            (jm_fireEvent_1__hO__xGameKeyEvent (jm_getInstanceForDevice_1__hI (GameCommandCanvas__uget_upGameKeyEventHandler this) (deref l_deviceId)) (deref l_gameKeyEvent))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -473,24 +473,24 @@ fn GameCommandCanvas__m_removeGameKeyEvent_3__pIIZ (this p_keyCode p_deviceId p_
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GameCommandCanvas__m_paint_1__pO i64 i64 -> i64
-fn GameCommandCanvas__m_paint_1__pO (this p_graphics)
+# jsig GameCommandCanvas__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn GameCommandCanvas__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_process_1__hO (GameCommandCanvas__uget_myFontProcessor this) (deref l_graphics))
+    (jm_process_1__hO__xGraphics (GameCommandCanvas__uget_myFontProcessor this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paint_1__hO (GameCommandCanvas__uget_menuPaintable this) (deref l_graphics))
+    (jm_paint_1__hO__xGraphics (GameCommandCanvas__uget_menuPaintable this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_repaint_1__hO (GameCommandCanvas__uget_repaintBehavior this) this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GameCommandCanvas__m_setMenuInputProcessor_1__pO i64 i64 -> i64
-fn GameCommandCanvas__m_setMenuInputProcessor_1__pO (this p_menuInputProcessor)
+# jsig GameCommandCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor i64 i64 -> i64
+fn GameCommandCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor (this p_menuInputProcessor)
     returning i64
     let this = (jI this)
     let p_menuInputProcessor = (jI p_menuInputProcessor)

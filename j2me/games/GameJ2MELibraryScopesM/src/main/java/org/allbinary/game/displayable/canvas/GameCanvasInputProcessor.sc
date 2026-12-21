@@ -95,10 +95,10 @@ fn GameCanvasInputProcessor__m_keyPressedByDevice_2__pII (this p_keyCode p_devic
             local l_gameKeyEvent : i64 = (jm_getInstanceForInput_2__hOO (GameCanvasInputProcessor__uget_gameKeyEventFactory this) (GameCanvasInputProcessor__uget_allBinaryGameCanvas this) (deref l_gameKey))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_fireEvent_1__hO (GameCanvasInputProcessor__uget_downGameKeyEventHandler this) (deref l_gameKeyEvent))
+            (jm_fireEvent_1__hO__xGameKeyEvent (GameCanvasInputProcessor__uget_downGameKeyEventHandler this) (deref l_gameKeyEvent))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_fireEvent_1__hO (jm_getInstanceForDevice_1__hI (GameCanvasInputProcessor__uget_downGameKeyEventHandler this) (deref l_deviceId)) (deref l_gameKeyEvent))
+            (jm_fireEvent_1__hO__xGameKeyEvent (jm_getInstanceForDevice_1__hI (GameCanvasInputProcessor__uget_downGameKeyEventHandler this) (deref l_deviceId)) (deref l_gameKeyEvent))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -110,10 +110,10 @@ fn GameCanvasInputProcessor__m_keyPressedByDevice_2__pII (this p_keyCode p_devic
         local l_keyCodeAsInteger : i64 = (jm_getAtNoThrow_1__hI (GameCanvasInputProcessor__uget_smallIntegerSingletonFactory this) (deref l_keyCode))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_fireEventI_1__hO (GameCanvasInputProcessor__uget_downKeyEventHandler this) (deref l_keyCodeAsInteger))
+        (jm_fireEventI_1__hO__xInteger (GameCanvasInputProcessor__uget_downKeyEventHandler this) (deref l_keyCodeAsInteger))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_fireEventI_1__hO (jm_getInstanceForDevice_1__hI (GameCanvasInputProcessor__uget_downKeyEventHandler this) (deref l_deviceId)) (deref l_keyCodeAsInteger))
+        (jm_fireEventI_1__hO__xInteger (jm_getInstanceForDevice_1__hI (GameCanvasInputProcessor__uget_downKeyEventHandler this) (deref l_deviceId)) (deref l_keyCodeAsInteger))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -127,8 +127,8 @@ fn GameCanvasInputProcessor__m_keyPressedByDevice_2__pII (this p_keyCode p_devic
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII i64 i64 i64 i64 -> i64
-fn GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII (this p_canvas p_keyCode p_deviceId)
+# jsig GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int i64 i64 i64 i64 -> i64
+fn GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int (this p_canvas p_keyCode p_deviceId)
     returning i64
     let this = (jI this)
     let p_canvas = (jI p_canvas)
@@ -137,12 +137,12 @@ fn GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII (this p_canvas p_keyC
     local l_canvas : i64 = p_canvas
     local l_keyCode : i64 = p_keyCode
     local l_deviceId : i64 = p_deviceId
-    (jm_removeGameKeyEvent_4__hOIIZ this (deref l_canvas) (deref l_keyCode) (deref l_deviceId) 0:i64)
+    (jm_removeGameKeyEvent_4__hOIIZ__xCanvas_int_int_boolean this (deref l_canvas) (deref l_keyCode) (deref l_deviceId) 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ i64 i64 i64 i64 i64 -> i64
-fn GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ (this p_canvas p_keyCode p_deviceId p_repeated)
+# jsig GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ__xCanvas_int_int_boolean i64 i64 i64 i64 i64 -> i64
+fn GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ__xCanvas_int_int_boolean (this p_canvas p_keyCode p_deviceId p_repeated)
     returning i64
     let this = (jI this)
     let p_canvas = (jI p_canvas)
@@ -154,18 +154,18 @@ fn GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ (this p_canvas p_keyC
     local l_deviceId : i64 = p_deviceId
     local l_repeated : i64 = p_repeated
     loop ()
-        local l_gameKey : i64 = (jm_getInstanceForCanvas_2__hOI (GameCanvasInputProcessor__uget_inputToGameKeyMapping this) (deref l_canvas) (deref l_keyCode))
+        local l_gameKey : i64 = (jm_getInstanceForCanvas_2__hOI__xCanvas_int (GameCanvasInputProcessor__uget_inputToGameKeyMapping this) (deref l_canvas) (deref l_keyCode))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_gameKey) != (GameCanvasInputProcessor__uget_NONE this))))
             local l_gameKeyEventSourceInterface : i64 = (deref l_canvas)
-            local l_gameKeyEvent : i64 = (jm_getInstanceForInput_2__hOO (GameCanvasInputProcessor__uget_gameKeyEventFactory this) (deref l_gameKeyEventSourceInterface) (deref l_gameKey))
+            local l_gameKeyEvent : i64 = (jm_getInstanceForInput_2__hOO__xGameKeyEventSourceInterface_GameKey (GameCanvasInputProcessor__uget_gameKeyEventFactory this) (deref l_gameKeyEventSourceInterface) (deref l_gameKey))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_fireEvent_1__hO (GameCanvasInputProcessor__uget_upGameKeyEventHandler this) (deref l_gameKeyEvent))
+            (jm_fireEvent_1__hO__xGameKeyEvent (GameCanvasInputProcessor__uget_upGameKeyEventHandler this) (deref l_gameKeyEvent))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_fireEvent_1__hO (jm_getInstanceForDevice_1__hI (GameCanvasInputProcessor__uget_upGameKeyEventHandler this) (deref l_deviceId)) (deref l_gameKeyEvent))
+            (jm_fireEvent_1__hO__xGameKeyEvent (jm_getInstanceForDevice_1__hI (GameCanvasInputProcessor__uget_upGameKeyEventHandler this) (deref l_deviceId)) (deref l_gameKeyEvent))
             if ((deref jexc) != 0:i64)
                 break;
             _;

@@ -70,7 +70,7 @@ fn GenericProfileActionScriptJPanel__m_updateJTree_0 (this)
     local l_defaultTreeModel : i64 = (DefaultTreeModel__new_1 (jm_getGenericProfileActionScript_0 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setModel_1__hO (jm_getActionScriptJTree_0 this) (deref l_defaultTreeModel))
+    (jm_setModel_1__hO__xDefaultTreeModel (jm_getActionScriptJTree_0 this) (deref l_defaultTreeModel))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_repaint_0 this)
@@ -85,8 +85,8 @@ fn GenericProfileActionScriptJPanel__m_getGenericProfileActionScript_0 (this)
     returning i64
     let this = (jI this)
     return (GenericProfileActionScriptJPanel__uget_genericProfileActionScript this)
-# jsig GenericProfileActionScriptJPanel__m_setGenericProfileActionScript_1__pO i64 i64 -> i64
-fn GenericProfileActionScriptJPanel__m_setGenericProfileActionScript_1__pO (this p_genericProfileActionScript)
+# jsig GenericProfileActionScriptJPanel__m_setGenericProfileActionScript_1__pO__xGenericProfileActionScript i64 i64 -> i64
+fn GenericProfileActionScriptJPanel__m_setGenericProfileActionScript_1__pO__xGenericProfileActionScript (this p_genericProfileActionScript)
     returning i64
     let this = (jI this)
     let p_genericProfileActionScript = (jI p_genericProfileActionScript)
@@ -98,8 +98,8 @@ fn GenericProfileActionScriptJPanel__m_getActionScriptJTree_0 (this)
     returning i64
     let this = (jI this)
     return (GenericProfileActionScriptJPanel__uget_actionScriptJTree this)
-# jsig GenericProfileActionScriptJPanel__m_setActionScriptJTree_1__pO i64 i64 -> i64
-fn GenericProfileActionScriptJPanel__m_setActionScriptJTree_1__pO (this p_actionScriptJTree)
+# jsig GenericProfileActionScriptJPanel__m_setActionScriptJTree_1__pO__xJTree i64 i64 -> i64
+fn GenericProfileActionScriptJPanel__m_setActionScriptJTree_1__pO__xJTree (this p_actionScriptJTree)
     returning i64
     let this = (jI this)
     let p_actionScriptJTree = (jI p_actionScriptJTree)
@@ -116,13 +116,13 @@ fn GenericProfileActionScriptJPanel__m_initComponents_0 (this)
     (GenericProfileActionScriptJPanel__uset_actionScriptJTree this (JTree__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (GenericProfileActionScriptJPanel__u_setLayout_1__hO this (GridLayout__new_2 1:i64 0:i64))
+    (GenericProfileActionScriptJPanel__u_setLayout_1__hO__xGridLayout this (GridLayout__new_2 1:i64 0:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setPreferredSize_1__hO (GenericProfileActionScriptJPanel__uget_actionScriptJTree this) (Dimension__new_2 500:i64 500:i64))
+    (jm_setPreferredSize_1__hO__xDimension (GenericProfileActionScriptJPanel__uget_actionScriptJTree this) (Dimension__new_2 500:i64 500:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addMouseListener_1__hO (GenericProfileActionScriptJPanel__uget_actionScriptJTree this) (GenericProfileActionScriptJPanel_1__new_1 this))
+    (jm_addMouseListener_1__hO__xMouseAdapter (GenericProfileActionScriptJPanel__uget_actionScriptJTree this) (GenericProfileActionScriptJPanel_1__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setViewportView_1__hO (GenericProfileActionScriptJPanel__uget_jScrollPane1 this) (GenericProfileActionScriptJPanel__uget_actionScriptJTree this))
@@ -132,8 +132,8 @@ fn GenericProfileActionScriptJPanel__m_initComponents_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseReleased_1__pO i64 i64 -> i64
-fn GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseReleased_1__pO (this p_evt)
+# jsig GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseReleased_1__pO__xMouseEvent i64 i64 -> i64
+fn GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseReleased_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -161,8 +161,8 @@ fn GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseReleased_1__pO (thi
             _;
         _;
     return 0:i64
-# jsig GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseClicked_1__pO i64 i64 -> i64
-fn GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseClicked_1__pO (this p_evt)
+# jsig GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseClicked_1__pO__xMouseEvent i64 i64 -> i64
+fn GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseClicked_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -193,23 +193,23 @@ fn GenericProfileActionScriptJPanel_1__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig GenericProfileActionScriptJPanel_1__m_mouseClicked_1__pO i64 i64 -> i64
-fn GenericProfileActionScriptJPanel_1__m_mouseClicked_1__pO (this p_evt)
+# jsig GenericProfileActionScriptJPanel_1__m_mouseClicked_1__pO__xMouseEvent i64 i64 -> i64
+fn GenericProfileActionScriptJPanel_1__m_mouseClicked_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseClicked_1__hU this (deref l_evt))
+    (GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseClicked_1__hU__xMouseEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GenericProfileActionScriptJPanel_1__m_mouseReleased_1__pO i64 i64 -> i64
-fn GenericProfileActionScriptJPanel_1__m_mouseReleased_1__pO (this p_evt)
+# jsig GenericProfileActionScriptJPanel_1__m_mouseReleased_1__pO__xMouseEvent i64 i64 -> i64
+fn GenericProfileActionScriptJPanel_1__m_mouseReleased_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseReleased_1__hU this (deref l_evt))
+    (GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseReleased_1__hU__xMouseEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

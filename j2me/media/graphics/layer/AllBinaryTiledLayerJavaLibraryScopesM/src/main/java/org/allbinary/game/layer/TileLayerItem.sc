@@ -67,8 +67,8 @@ fn TileLayerItem__new_6 (p_label p_tiledLayer p_layout p_altText p_backgroundBas
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TileLayerItem__m_setOwner_1__pO i64 i64 -> i64
-fn TileLayerItem__m_setOwner_1__pO (this p_owner)
+# jsig TileLayerItem__m_setOwner_1__pO__xScreen i64 i64 -> i64
+fn TileLayerItem__m_setOwner_1__pO__xScreen (this p_owner)
     returning i64
     let this = (jI this)
     let p_owner = (jI p_owner)
@@ -108,8 +108,8 @@ fn TileLayerItem__m_getPrefContentWidth_1__pI (this p_height)
     let p_height = (jI p_height)
     local l_height : i64 = p_height
     return (jm_getWidth_0 (TileLayerItem__uget_tiledLayer this))
-# jsig TileLayerItem__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn TileLayerItem__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig TileLayerItem__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn TileLayerItem__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -121,12 +121,12 @@ fn TileLayerItem__m_paintXY_3__pOII (this p_graphics p_x p_y)
     (jm_setPosition_3__hIII (TileLayerItem__uget_tiledLayer this) (deref l_x) (deref l_y) (jm_getZP_0 (TileLayerItem__uget_tiledLayer this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paint_1__hO (TileLayerItem__uget_tiledLayer this) (deref l_graphics))
+    (jm_paint_1__hO__xGraphics (TileLayerItem__uget_tiledLayer this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig TileLayerItem__m_paintUnselected_3__pOII i64 i64 i64 i64 -> i64
-fn TileLayerItem__m_paintUnselected_3__pOII (this p_graphics p_x p_y)
+# jsig TileLayerItem__m_paintUnselected_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn TileLayerItem__m_paintUnselected_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

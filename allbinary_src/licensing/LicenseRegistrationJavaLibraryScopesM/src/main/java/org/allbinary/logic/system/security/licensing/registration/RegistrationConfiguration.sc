@@ -148,13 +148,13 @@ fn RegistrationConfiguration__m_write_0 (this)
         if ((deref jexc) != 0:i64)
             break;
         break;
-    local jsave_N71475 : i64 = (deref jexc)
+    local jsave_N71595 : i64 = (deref jexc)
     jexc = 0:i64
-    (jm_close_1__hO (StreamUtil__s_getInstance_0) (deref l_dataOutputStream))
+    (jm_close_1__hO__xAbDataOutputStream (StreamUtil__s_getInstance_0) (deref l_dataOutputStream))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if ((deref jexc) == 0:i64)
-        jexc = (deref jsave_N71475)
+        jexc = (deref jsave_N71595)
         _;
     if ((deref jexc) != 0:i64)
         return 0:i64

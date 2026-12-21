@@ -74,8 +74,8 @@ fn BasicProfileActionScriptOutput__new_1 (p_label)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BasicProfileActionScriptOutput__m_toXmlNode_1__pO i64 i64 -> i64
-fn BasicProfileActionScriptOutput__m_toXmlNode_1__pO (this p_document)
+# jsig BasicProfileActionScriptOutput__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn BasicProfileActionScriptOutput__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)

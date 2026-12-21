@@ -47,7 +47,7 @@ fn ContextConfiguration__init_0 (this)
     (jm_putF_3__hSOS (ContextConfiguration__uget_logUtil this) (jgetf_START (ContextConfiguration__uget_commonStrings this)) this (jr_str "ContextConfiguration"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setEmailServerConfigurationInterface_1__hO this (EmailServerConfiguration__new_0))
+    (jm_setEmailServerConfigurationInterface_1__hO__xEmailServerConfigurationInterface this (EmailServerConfiguration__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -73,7 +73,7 @@ fn ContextConfiguration__init_1 (this p_hashMap)
     (jm_putF_3__hSOS (ContextConfiguration__uget_logUtil this) (jgetf_START (ContextConfiguration__uget_commonStrings this)) this (jr_str "ContextConfiguration(HashMap)"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setEmailServerConfigurationInterface_1__hO this (EmailServerConfiguration__new_1 (deref l_hashMap)))
+    (jm_setEmailServerConfigurationInterface_1__hO__xEmailServerConfigurationInterface this (EmailServerConfiguration__new_1 (deref l_hashMap)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -92,8 +92,8 @@ fn ContextConfiguration__m_getEmailServerConfigurationInterface_0 (this)
     returning i64
     let this = (jI this)
     return (ContextConfiguration__uget_emailServerConfigurationInterface this)
-# jsig ContextConfiguration__m_setEmailServerConfigurationInterface_1__pO i64 i64 -> i64
-fn ContextConfiguration__m_setEmailServerConfigurationInterface_1__pO (this p_emailServerConfigurationInterface)
+# jsig ContextConfiguration__m_setEmailServerConfigurationInterface_1__pO__xEmailServerConfigurationInterface i64 i64 -> i64
+fn ContextConfiguration__m_setEmailServerConfigurationInterface_1__pO__xEmailServerConfigurationInterface (this p_emailServerConfigurationInterface)
     returning i64
     let this = (jI this)
     let p_emailServerConfigurationInterface = (jI p_emailServerConfigurationInterface)

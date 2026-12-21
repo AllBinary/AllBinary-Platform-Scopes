@@ -70,40 +70,40 @@ fn SubDirectory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig SubDirectory__m_search_2__pOO i64 i64 i64 -> i64
-fn SubDirectory__m_search_2__pOO (this p_fileFilter p_file)
+# jsig SubDirectory__m_search_2__pOO__xFileFilter_AbFile i64 i64 i64 -> i64
+fn SubDirectory__m_search_2__pOO__xFileFilter_AbFile (this p_fileFilter p_file)
     returning i64
     let this = (jI this)
     let p_fileFilter = (jI p_fileFilter)
     let p_file = (jI p_file)
     local l_fileFilter : i64 = p_fileFilter
     local l_file : i64 = p_file
-    return (jm_search_3__hOOZ (SubDirectory__uget_directory this) (deref l_fileFilter) (deref l_file) 1:i64)
-# jsig SubDirectory__m_search_1__pO i64 i64 -> i64
-fn SubDirectory__m_search_1__pO (this p_file)
+    return (jm_search_3__hOOZ__xFileFilter_AbFile_boolean (SubDirectory__uget_directory this) (deref l_fileFilter) (deref l_file) 1:i64)
+# jsig SubDirectory__m_search_1__pO__xAbFile i64 i64 -> i64
+fn SubDirectory__m_search_1__pO__xAbFile (this p_file)
     returning i64
     let this = (jI this)
     let p_file = (jI p_file)
     local l_file : i64 = p_file
-    return (jm_search_2__hOZ (SubDirectory__uget_directory this) (deref l_file) 1:i64)
-# jsig SubDirectory__m_search_2__pSO i64 i64 i64 -> i64
-fn SubDirectory__m_search_2__pSO (this p_searchValue p_file)
+    return (jm_search_2__hOZ__xAbFile_boolean (SubDirectory__uget_directory this) (deref l_file) 1:i64)
+# jsig SubDirectory__m_search_2__pSO__xString_AbFile i64 i64 i64 -> i64
+fn SubDirectory__m_search_2__pSO__xString_AbFile (this p_searchValue p_file)
     returning i64
     let this = (jI this)
     let p_searchValue = (jI p_searchValue)
     let p_file = (jI p_file)
     local l_searchValue : i64 = p_searchValue
     local l_file : i64 = p_file
-    return (jm_search_3__hSOZ (SubDirectory__uget_directory this) (deref l_searchValue) (deref l_file) 1:i64)
-# jsig SubDirectory__m_search_2__pIO i64 i64 i64 -> i64
-fn SubDirectory__m_search_2__pIO (this p_level p_file)
+    return (jm_search_3__hSOZ__xString_AbFile_boolean (SubDirectory__uget_directory this) (deref l_searchValue) (deref l_file) 1:i64)
+# jsig SubDirectory__m_search_2__pIO__xint_AbFile i64 i64 i64 -> i64
+fn SubDirectory__m_search_2__pIO__xint_AbFile (this p_level p_file)
     returning i64
     let this = (jI this)
     let p_level = (jI p_level)
     let p_file = (jI p_file)
     local l_level : i64 = p_level
     local l_file : i64 = p_file
-    return (jm_search_3__hIOZ (SubDirectory__uget_directory this) (deref l_level) (deref l_file) 1:i64)
+    return (jm_search_3__hIOZ__xint_AbFile_boolean (SubDirectory__uget_directory this) (deref l_level) (deref l_file) 1:i64)
 # jsig SubDirectory__s_toString_1__pO i64 -> i64
 fn SubDirectory__s_toString_1__pO (p_files)
     returning i64

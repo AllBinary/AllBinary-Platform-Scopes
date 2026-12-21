@@ -58,8 +58,8 @@ fn JTreeInterfaceFactory__s_getInstance_0 ()
     returning i64
     (JTreeInterfaceFactory__clinit)
     return (JTreeInterfaceFactory__sget_instance)
-# jsig JTreeInterfaceFactory__m_set_1__pO i64 i64 -> i64
-fn JTreeInterfaceFactory__m_set_1__pO (this p_jTreeInterface)
+# jsig JTreeInterfaceFactory__m_set_1__pO__xJTreeInterface i64 i64 -> i64
+fn JTreeInterfaceFactory__m_set_1__pO__xJTreeInterface (this p_jTreeInterface)
     returning i64
     let this = (jI this)
     let p_jTreeInterface = (jI p_jTreeInterface)

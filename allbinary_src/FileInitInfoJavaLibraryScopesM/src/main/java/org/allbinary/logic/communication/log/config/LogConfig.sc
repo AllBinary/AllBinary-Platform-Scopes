@@ -78,7 +78,7 @@ fn LogConfig__init_1 (this p_node)
     local l_enabledValueNode : i64 = (DomSearchHelper__s_getNode_2__hSU (jgetf_ENABLE (EntryData__s_getInstance_0)) (jm_getChildNodes_0 (deref l_node)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_isEnabledString : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_enabledValueNode))
+    local l_isEnabledString : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_enabledValueNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (LogConfig__uset_isEnabled this (jm_getFromString_1__hS (BooleanUtil__s_getInstance_0) (deref l_isEnabledString)))
@@ -90,19 +90,19 @@ fn LogConfig__init_1 (this p_node)
     local l_nameValueNode : i64 = (DomSearchHelper__s_getNode_2__hSU (jgetf_NAME (deref l_logConfigData)) (jm_getChildNodes_0 (deref l_node)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (LogConfig__uset_name this (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_nameValueNode)))
+    (LogConfig__uset_name this (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_nameValueNode)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_descriptionValueNode : i64 = (DomSearchHelper__s_getNode_2__hSU (jgetf_DESCRIPTION (deref l_logConfigData)) (jm_getChildNodes_0 (deref l_node)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (LogConfig__uset_description this (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_descriptionValueNode)))
+    (LogConfig__uset_description this (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_descriptionValueNode)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_fileValueNode : i64 = (DomSearchHelper__s_getNode_2__hSU (jgetf_FILE (deref l_logConfigData)) (jm_getChildNodes_0 (deref l_node)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (LogConfig__uset_fileName this (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_fileValueNode)))
+    (LogConfig__uset_fileName this (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_fileValueNode)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -199,7 +199,7 @@ fn LogConfig__m_getDoc_0 (this)
     local l_file : i64 = (AbFile__s_createAbFile_1__hS (jm_toString_0 (deref l_stringBuffer)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_document : i64 = (DomDocumentHelper__s_create_1__hO (AbFileLocalInputStream__new_1 (deref l_file)))
+    local l_document : i64 = (DomDocumentHelper__s_create_1__hO__xAbFileLocalInputStream (AbFileLocalInputStream__new_1 (deref l_file)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_document)
@@ -226,21 +226,21 @@ fn LogConfig__m_getTypeVector_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_i : i64 = 0:i64
-    local jfirst_N73083 : bool = true
+    local jfirst_N74381 : bool = true
     loop ()
-        if (not (deref jfirst_N73083))
+        if (not (deref jfirst_N74381))
             l_i = (ji ((deref l_i) + 1:i64))
             _;
-        jfirst_N73083 = false
+        jfirst_N74381 = false
         if (not (jt (jb ((deref l_i) < (deref l_size)))))
             break;
         local l_node : i64 = (jm_get_1__hI (deref l_logConfigTypeNodeVector) (deref l_i))
         if ((deref jexc) != 0:i64)
             break;
-        local l_logType : i64 = (LogConfigTypes__s_getInstance_1__hO (deref l_node))
+        local l_logType : i64 = (LogConfigTypes__s_getInstance_1__hO__xNode (deref l_node))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (deref l_logKeyVector) (deref l_logType))
+        (jm_add_1__hO__xLogConfigType (deref l_logKeyVector) (deref l_logType))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

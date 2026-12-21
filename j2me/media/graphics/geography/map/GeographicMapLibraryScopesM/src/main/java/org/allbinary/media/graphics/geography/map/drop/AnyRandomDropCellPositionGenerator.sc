@@ -53,8 +53,8 @@ fn AnyRandomDropCellPositionGenerator__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AnyRandomDropCellPositionGenerator__m_update_2__pOO i64 i64 i64 -> i64
-fn AnyRandomDropCellPositionGenerator__m_update_2__pOO (this p_allBinaryGameLayerManager p_geographicMapInterface)
+# jsig AnyRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap i64 i64 i64 -> i64
+fn AnyRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap (this p_allBinaryGameLayerManager p_geographicMapInterface)
     returning i64
     let this = (jI this)
     let p_allBinaryGameLayerManager = (jI p_allBinaryGameLayerManager)
@@ -92,8 +92,8 @@ fn AnyRandomDropCellPositionGenerator__m_update_2__pOO (this p_allBinaryGameLaye
         l_geographicMapCellPosition = (jm_getAt_2__hII (deref l_basicGeographicMapCellPositionFactory) (deref l_randomColumn) (deref l_randomRow))
         if ((deref jexc) != 0:i64)
             break;
-        if (jt (jm_isDropAllowedAt_1__hO this (deref l_geographicMapCellPosition)))
-            (jm_add_1__hO (AnyRandomDropCellPositionGenerator__uget_list this) (deref l_geographicMapCellPosition))
+        if (jt (jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition this (deref l_geographicMapCellPosition)))
+            (jm_add_1__hO__xGeographicMapCellPosition (AnyRandomDropCellPositionGenerator__uget_list this) (deref l_geographicMapCellPosition))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -101,8 +101,8 @@ fn AnyRandomDropCellPositionGenerator__m_update_2__pOO (this p_allBinaryGameLaye
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AnyRandomDropCellPositionGenerator__m_processTick_1__pO i64 i64 -> i64
-fn AnyRandomDropCellPositionGenerator__m_processTick_1__pO (this p_allBinaryLayerManager)
+# jsig AnyRandomDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn AnyRandomDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager (this p_allBinaryLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)

@@ -46,8 +46,8 @@ fn BasicGeographicMapFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BasicGeographicMapFactory__m_getInstance_5__pOOOOO i64 i64 i64 i64 i64 i64 -> i64
-fn BasicGeographicMapFactory__m_getInstance_5__pOOOOO (this p_raceTrackInfo p_raceTrackData p_tiledLayerFactoryInterface p_geographicMapCellPositionFactoryInterface p_geographicMapCellTypeFactory)
+# jsig BasicGeographicMapFactory__m_getInstance_5__pOOOOO__xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory i64 i64 i64 i64 i64 i64 -> i64
+fn BasicGeographicMapFactory__m_getInstance_5__pOOOOO__xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory (this p_raceTrackInfo p_raceTrackData p_tiledLayerFactoryInterface p_geographicMapCellPositionFactoryInterface p_geographicMapCellTypeFactory)
     returning i64
     let this = (jI this)
     let p_raceTrackInfo = (jI p_raceTrackInfo)
@@ -60,5 +60,5 @@ fn BasicGeographicMapFactory__m_getInstance_5__pOOOOO (this p_raceTrackInfo p_ra
     local l_tiledLayerFactoryInterface : i64 = p_tiledLayerFactoryInterface
     local l_geographicMapCellPositionFactoryInterface : i64 = p_geographicMapCellPositionFactoryInterface
     local l_geographicMapCellTypeFactory : i64 = p_geographicMapCellTypeFactory
-    return (BasicGeographicMap__new_9 (jm_getAt_1__hI (SmallIntegerSingletonFactory__s_getInstance_0) (ji ((ji ((jm_intValue_0 (jm_getId_0 (deref l_raceTrackInfo))) + 100:i64)) + 1:i64))) (jm_getName_0 (deref l_raceTrackInfo)) (jm_getCellTypeIdToGeographicMapCellTypeArray_0 (deref l_raceTrackData)) (jm_getMiniInstance_1__hO (deref l_tiledLayerFactoryInterface) (deref l_raceTrackData)) (jgetf_CLEAR_COLOR (BasicColorFactory__s_getInstance_0)) (jgetf_CLEAR_COLOR (BasicColorFactory__s_getInstance_0)) (deref l_geographicMapCellPositionFactoryInterface) (GeographicMapCellPositionBaseFactory__new_0) (deref l_geographicMapCellTypeFactory))
+    return (BasicGeographicMap__new_9 (jm_getAt_1__hI (SmallIntegerSingletonFactory__s_getInstance_0) (ji ((ji ((jm_intValue_0 (jm_getId_0 (deref l_raceTrackInfo))) + 100:i64)) + 1:i64))) (jm_getName_0 (deref l_raceTrackInfo)) (jm_getCellTypeIdToGeographicMapCellTypeArray_0 (deref l_raceTrackData)) (jm_getMiniInstance_1__hO__xRaceTrackData (deref l_tiledLayerFactoryInterface) (deref l_raceTrackData)) (jgetf_CLEAR_COLOR (BasicColorFactory__s_getInstance_0)) (jgetf_CLEAR_COLOR (BasicColorFactory__s_getInstance_0)) (deref l_geographicMapCellPositionFactoryInterface) (GeographicMapCellPositionBaseFactory__new_0) (deref l_geographicMapCellTypeFactory))
 

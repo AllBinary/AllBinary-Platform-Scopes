@@ -103,7 +103,7 @@ fn MusicManager__m_startNewSong_0 (this)
         local l_randomSongSound : i64 = (jm_getRandom_1__hO (MusicManager__uget_basicArrayListUtil this) (MusicManager__uget_songList this))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_nextSong_3__hOII this (deref l_randomSongSound) 0:i64 0:i64)
+        (jm_nextSong_3__hOII__xSound_int_int this (deref l_randomSongSound) 0:i64 0:i64)
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -111,8 +111,8 @@ fn MusicManager__m_startNewSong_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig MusicManager__m_nextSong_3__pOII i64 i64 i64 i64 -> i64
-fn MusicManager__m_nextSong_3__pOII (this p_nextSongSound p_leftVolume p_rightVolume)
+# jsig MusicManager__m_nextSong_3__pOII__xSound_int_int i64 i64 i64 i64 -> i64
+fn MusicManager__m_nextSong_3__pOII__xSound_int_int (this p_nextSongSound p_leftVolume p_rightVolume)
     returning i64
     let this = (jI this)
     let p_nextSongSound = (jI p_nextSongSound)
@@ -171,7 +171,7 @@ fn MusicManager__m_process_0 (this)
                 (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (deref l_NO_DURATION_FOR)) (jm_getResource_0 (MusicManager__uget_currentSongSound this)))) this (jgetf_PROCESS (MusicManager__uget_commonStrings this)))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_addPlayerListener_1__hO (jm_getPlayerP_0 (MusicManager__uget_currentSongSound this)) (MusicManager__uget_playerListener this))
+                (jm_addPlayerListener_1__hO__xPlayerListener (jm_getPlayerP_0 (MusicManager__uget_currentSongSound this)) (MusicManager__uget_playerListener this))
                 if ((deref jexc) != 0:i64)
                     break;
                 (MusicManager__uset_noDuration this 1:i64)
@@ -187,7 +187,7 @@ fn MusicManager__m_process_0 (this)
                     (jm_stop_0 (jm_getPlayerP_0 (deref l_endingCurrentSongSound)))
                     if ((deref jexc) != 0:i64)
                         break;
-                    (jm_waitForStateChange_2__hOO this (deref l_endingCurrentSongSound) (deref l_startingCurrentSongSound))
+                    (jm_waitForStateChange_2__hOO__xSound_Sound this (deref l_endingCurrentSongSound) (deref l_startingCurrentSongSound))
                     if ((deref jexc) != 0:i64)
                         break;
                     _;
@@ -199,7 +199,7 @@ fn MusicManager__m_process_0 (this)
                         (jm_stop_0 (jm_getPlayerP_0 (deref l_endingCurrentSongSound)))
                         if ((deref jexc) != 0:i64)
                             break;
-                        (jm_waitForStateChange_2__hOO this (deref l_endingCurrentSongSound) (deref l_startingCurrentSongSound))
+                        (jm_waitForStateChange_2__hOO__xSound_Sound this (deref l_endingCurrentSongSound) (deref l_startingCurrentSongSound))
                         if ((deref jexc) != 0:i64)
                             break;
                         _;
@@ -249,8 +249,8 @@ fn MusicManager__m_process_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig MusicManager__m_waitForStateChange_2__pOO i64 i64 i64 -> i64
-fn MusicManager__m_waitForStateChange_2__pOO (this p_endingCurrentSongSound p_startingCurrentSongSound)
+# jsig MusicManager__m_waitForStateChange_2__pOO__xSound_Sound i64 i64 i64 -> i64
+fn MusicManager__m_waitForStateChange_2__pOO__xSound_Sound (this p_endingCurrentSongSound p_startingCurrentSongSound)
     returning i64
     let this = (jI this)
     let p_endingCurrentSongSound = (jI p_endingCurrentSongSound)
@@ -295,7 +295,7 @@ fn MusicManager__m_stop_0 (this)
         (jm_setStartTime_1__hI (MusicManager__uget_timeDelayHelper this) 0:i64)
         if ((deref jexc) != 0:i64)
             break;
-        (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_END (MusicManager__uget_commonStrings this))) (jm_toString_1__hO (StringUtil__s_getInstance_0) (deref l_currentSongSound)))) this (jgetf_END (MusicManager__uget_commonStrings this)))
+        (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_END (MusicManager__uget_commonStrings this))) (jm_toString_1__hO__xSound (StringUtil__s_getInstance_0) (deref l_currentSongSound)))) this (jgetf_END (MusicManager__uget_commonStrings this)))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -305,8 +305,8 @@ fn MusicManager__m_stop_0 (this)
         local l_resource : i64 = (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        if (jt (jb ((deref l_currentSongSound) != (NoSound__s_getInstance_0))))
-            l_resource = (jm_getResource_0 (deref l_currentSongSound))
+        if (jt (jb ((MusicManager__uget_currentSongSound this) != (NoSound__s_getInstance_0))))
+            l_resource = (jm_getResource_0 (MusicManager__uget_currentSongSound this))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -334,30 +334,33 @@ fn MusicManagerPlayerListener__initFields (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig MusicManager__init_1 i64 i64 -> i64
-fn MusicManager__init_1 (this p_musicManager)
+# jsig MusicManagerPlayerListener__init_2 i64 i64 i64 -> i64
+fn MusicManagerPlayerListener__init_2 (this p_jouter p_musicManager)
     returning i64
     let this = (jI this)
+    let p_jouter = (jI p_jouter)
     let p_musicManager = (jI p_musicManager)
+    (MusicManagerPlayerListener__uset_jouter this p_jouter)
     local l_musicManager : i64 = p_musicManager
     (Object__init_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (MusicManager__initFields this)
-    (MusicManager__uset_musicManager this (deref l_musicManager))
+    (MusicManagerPlayerListener__initFields this)
+    (MusicManagerPlayerListener__uset_musicManager this (deref l_musicManager))
     return 0:i64
-# jsig MusicManager__new_1 i64 -> i64
-fn MusicManager__new_1 (p_musicManager)
+# jsig MusicManagerPlayerListener__new_2 i64 i64 -> i64
+fn MusicManagerPlayerListener__new_2 (p_jouter p_musicManager)
     returning i64
+    let p_jouter = (jI p_jouter)
     let p_musicManager = (jI p_musicManager)
-    (MusicManager__clinit)
-    local this : i64 = (jnew (deref jcid_MusicManager) (deref jsize_MusicManager))
-    (MusicManager__init_1 (deref this) p_musicManager)
+    (MusicManagerPlayerListener__clinit)
+    local this : i64 = (jnew (deref jcid_MusicManagerPlayerListener) (deref jsize_MusicManagerPlayerListener))
+    (MusicManagerPlayerListener__init_2 (deref this) p_jouter p_musicManager)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig MusicManager__m_playerUpdate_3__pOSO i64 i64 i64 i64 -> i64
-fn MusicManager__m_playerUpdate_3__pOSO (this p_player p_event p_eventData)
+# jsig MusicManagerPlayerListener__m_playerUpdate_3__pOSO__xPlayer_String_Any i64 i64 i64 i64 -> i64
+fn MusicManagerPlayerListener__m_playerUpdate_3__pOSO__xPlayer_String_Any (this p_player p_event p_eventData)
     returning i64
     let this = (jI this)
     let p_player = (jI p_player)
@@ -366,11 +369,11 @@ fn MusicManager__m_playerUpdate_3__pOSO (this p_player p_event p_eventData)
     local l_player : i64 = p_player
     local l_event : i64 = p_event
     local l_eventData : i64 = p_eventData
-    (PreLogUtil__s_put_3__hSOS (deref l_event) this (jgetf_PROCESS (jgetf_commonStrings (MusicManager__uget_musicManager this))))
+    (PreLogUtil__s_put_3__hSOS (deref l_event) this (jgetf_PROCESS (jgetf_commonStrings (MusicManagerPlayerListener__uget_musicManager this))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((jt (jb ((jt (jb ((deref l_event) == (PlayerListener__sget_END_OF_MEDIA)))) or (jt (jb ((deref l_event) == (PlayerListener__sget_STOPPED))))))) or (jt (jb ((deref l_event) == (PlayerListener__sget_CLOSED)))))))
-        (jm_reset_0 (MusicManager__uget_musicManager this))
+        (jm_reset_0 (MusicManagerPlayerListener__uget_musicManager this))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;

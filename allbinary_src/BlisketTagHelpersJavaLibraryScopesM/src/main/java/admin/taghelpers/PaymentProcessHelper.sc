@@ -42,7 +42,7 @@ fn PaymentProcessHelper__init_2 (this p_propertiesHashMap p_pageContext)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (PaymentProcessHelper__initFields this)
-    local l_transformInfoInterface : i64 = (TransformInfoHttpFactory__s_getInstance_2__hOO (deref l_propertiesHashMap) (deref l_pageContext))
+    local l_transformInfoInterface : i64 = (TransformInfoHttpFactory__s_getInstance_2__hOO__xHashMap_PageContext (deref l_propertiesHashMap) (deref l_pageContext))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (PaymentProcessHelper__uset_paymentProcessorComponent this (PaymentProcessorComponent__new_1 (deref l_transformInfoInterface)))

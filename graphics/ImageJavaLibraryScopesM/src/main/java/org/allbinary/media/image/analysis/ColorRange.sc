@@ -132,8 +132,8 @@ fn ColorRange__m_setMaxBlue_1__pI (this p_maxBlue)
     local l_maxBlue : i64 = p_maxBlue
     (ColorRange__uset_maxBlue this (deref l_maxBlue))
     return 0:i64
-# jsig ColorRange__m_isInRange_1__pO i64 i64 -> i64
-fn ColorRange__m_isInRange_1__pO (this p_color)
+# jsig ColorRange__m_isInRange_1__pO__xColor i64 i64 -> i64
+fn ColorRange__m_isInRange_1__pO__xColor (this p_color)
     returning i64
     let this = (jI this)
     let p_color = (jI p_color)

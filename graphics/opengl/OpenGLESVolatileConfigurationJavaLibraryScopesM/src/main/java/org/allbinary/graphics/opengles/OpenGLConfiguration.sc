@@ -157,8 +157,8 @@ fn OpenGLConfiguration__m_init_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OpenGLConfiguration__m_update_2__pOZ i64 i64 i64 -> i64
-fn OpenGLConfiguration__m_update_2__pOZ (this p_gameFeature p_colorLocked)
+# jsig OpenGLConfiguration__m_update_2__pOZ__xFeature_boolean i64 i64 i64 -> i64
+fn OpenGLConfiguration__m_update_2__pOZ__xFeature_boolean (this p_gameFeature p_colorLocked)
     returning i64
     let this = (jI this)
     let p_gameFeature = (jI p_gameFeature)
@@ -173,7 +173,7 @@ fn OpenGLConfiguration__m_update_2__pOZ (this p_gameFeature p_colorLocked)
         return 0:i64
     local l_modified : i64 = 0:i64
     if (jt (jb ((deref l_gameFeature) == (jgetf_OPENGL (deref l_openGLFeatureFactory)))))
-        if (jt (jm_isFeature_1__hO (deref l_features) (deref l_gameFeature)))
+        if (jt (jm_isFeature_1__hO__xFeature (deref l_features) (deref l_gameFeature)))
             if (jt (jnot (jm_isOpenGL_0 this)))
                 (jm_setOpenGL_1__hZ this 1:i64)
                 if ((deref jexc) != 0:i64)
@@ -191,9 +191,9 @@ fn OpenGLConfiguration__m_update_2__pOZ (this p_gameFeature p_colorLocked)
             _;
         _;
     if (jt (jb ((jt (jb ((deref l_gameFeature) == (jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS (deref l_openGLFeatureFactory))))) or (jt (jb ((deref l_gameFeature) == (jgetf_OPENGL_AS_GAME_THREAD (deref l_openGLFeatureFactory))))))))
-        if (jt (jm_isFeature_1__hO (deref l_features) (deref l_gameFeature)))
+        if (jt (jm_isFeature_1__hO__xFeature (deref l_features) (deref l_gameFeature)))
             if (jt (jb ((deref l_gameFeature) != (jm_getType_0 this))))
-                (jm_setType_1__hO this (deref l_gameFeature))
+                (jm_setType_1__hO__xOpenGLFeature this (deref l_gameFeature))
                 if ((deref jexc) != 0:i64)
                     return 0:i64
                 l_modified = 1:i64
@@ -201,9 +201,9 @@ fn OpenGLConfiguration__m_update_2__pOZ (this p_gameFeature p_colorLocked)
             _;
         _;
     if (jt (jb ((jt (jb ((jt (jb ((deref l_gameFeature) == (jgetf_IMAGE_COLOR_DEPTH_4444 (deref l_openGLFeatureFactory))))) or (jt (jb ((deref l_gameFeature) == (jgetf_IMAGE_COLOR_DEPTH_565 (deref l_openGLFeatureFactory)))))))) or (jt (jb ((deref l_gameFeature) == (jgetf_IMAGE_COLOR_DEPTH_8888 (deref l_openGLFeatureFactory))))))))
-        if (jt (jm_isFeature_1__hO (deref l_features) (deref l_gameFeature)))
+        if (jt (jm_isFeature_1__hO__xFeature (deref l_features) (deref l_gameFeature)))
             if (jt (jb ((jm_getImageColor_0 this) != (deref l_gameFeature))))
-                (jm_setImageColor_1__hO this (deref l_gameFeature))
+                (jm_setImageColor_1__hO__xOpenGLFeature this (deref l_gameFeature))
                 if ((deref jexc) != 0:i64)
                     return 0:i64
                 if (jt (deref l_colorLocked))
@@ -232,9 +232,9 @@ fn OpenGLConfiguration__m_update_2__pOZ (this p_gameFeature p_colorLocked)
             _;
         _;
     if (jt (jb ((jt (jb ((jt (jb ((deref l_gameFeature) == (jgetf_OPENGL_COLOR_DEPTH_4444 (deref l_openGLFeatureFactory))))) or (jt (jb ((deref l_gameFeature) == (jgetf_OPENGL_COLOR_DEPTH_565 (deref l_openGLFeatureFactory)))))))) or (jt (jb ((deref l_gameFeature) == (jgetf_OPENGL_COLOR_DEPTH_8888 (deref l_openGLFeatureFactory))))))))
-        if (jt (jm_isFeature_1__hO (deref l_features) (deref l_gameFeature)))
+        if (jt (jm_isFeature_1__hO__xFeature (deref l_features) (deref l_gameFeature)))
             if (jt (jb ((jm_getColor_0 this) != (deref l_gameFeature))))
-                (jm_setColor_1__hO this (deref l_gameFeature))
+                (jm_setColor_1__hO__xOpenGLFeature this (deref l_gameFeature))
                 if ((deref jexc) != 0:i64)
                     return 0:i64
                 l_modified = 1:i64
@@ -242,8 +242,8 @@ fn OpenGLConfiguration__m_update_2__pOZ (this p_gameFeature p_colorLocked)
             _;
         _;
     if (jt (jb ((jt (jb ((deref l_gameFeature) == (jgetf_OPENGL_AUTO_SELECT (deref l_openGLFeatureFactory))))) or (jt (jb ((deref l_gameFeature) == (jgetf_OPENGL_MINIMUM (deref l_openGLFeatureFactory))))))))
-        if (jt (jm_isFeature_1__hO (deref l_features) (deref l_gameFeature)))
-            (jm_setVersionSelector_1__hO this (deref l_gameFeature))
+        if (jt (jm_isFeature_1__hO__xFeature (deref l_features) (deref l_gameFeature)))
+            (jm_setVersionSelector_1__hO__xOpenGLFeature this (deref l_gameFeature))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -263,8 +263,8 @@ fn OpenGLConfiguration__m_isOpenGL_0 (this)
     returning i64
     let this = (jI this)
     return (OpenGLConfiguration__uget_opengl this)
-# jsig OpenGLConfiguration__m_setImageColor_1__pO i64 i64 -> i64
-fn OpenGLConfiguration__m_setImageColor_1__pO (this p_imageColor)
+# jsig OpenGLConfiguration__m_setImageColor_1__pO__xOpenGLFeature i64 i64 -> i64
+fn OpenGLConfiguration__m_setImageColor_1__pO__xOpenGLFeature (this p_imageColor)
     returning i64
     let this = (jI this)
     let p_imageColor = (jI p_imageColor)
@@ -276,8 +276,8 @@ fn OpenGLConfiguration__m_getImageColor_0 (this)
     returning i64
     let this = (jI this)
     return (OpenGLConfiguration__uget_imageColor this)
-# jsig OpenGLConfiguration__m_setColor_1__pO i64 i64 -> i64
-fn OpenGLConfiguration__m_setColor_1__pO (this p_color)
+# jsig OpenGLConfiguration__m_setColor_1__pO__xOpenGLFeature i64 i64 -> i64
+fn OpenGLConfiguration__m_setColor_1__pO__xOpenGLFeature (this p_color)
     returning i64
     let this = (jI this)
     let p_color = (jI p_color)
@@ -289,8 +289,8 @@ fn OpenGLConfiguration__m_getColor_0 (this)
     returning i64
     let this = (jI this)
     return (OpenGLConfiguration__uget_color this)
-# jsig OpenGLConfiguration__m_setVersionSelector_1__pO i64 i64 -> i64
-fn OpenGLConfiguration__m_setVersionSelector_1__pO (this p_versionSelector)
+# jsig OpenGLConfiguration__m_setVersionSelector_1__pO__xOpenGLFeature i64 i64 -> i64
+fn OpenGLConfiguration__m_setVersionSelector_1__pO__xOpenGLFeature (this p_versionSelector)
     returning i64
     let this = (jI this)
     let p_versionSelector = (jI p_versionSelector)
@@ -302,8 +302,8 @@ fn OpenGLConfiguration__m_getVersionSelector_0 (this)
     returning i64
     let this = (jI this)
     return (OpenGLConfiguration__uget_versionSelector this)
-# jsig OpenGLConfiguration__m_setType_1__pO i64 i64 -> i64
-fn OpenGLConfiguration__m_setType_1__pO (this p_type)
+# jsig OpenGLConfiguration__m_setType_1__pO__xOpenGLFeature i64 i64 -> i64
+fn OpenGLConfiguration__m_setType_1__pO__xOpenGLFeature (this p_type)
     returning i64
     let this = (jI this)
     let p_type = (jI p_type)

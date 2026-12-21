@@ -395,8 +395,8 @@ fn AndroidKeyFactory__m_init_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AndroidKeyFactory__m_isSubmission_1__pO i64 i64 -> i64
-fn AndroidKeyFactory__m_isSubmission_1__pO (this p_input)
+# jsig AndroidKeyFactory__m_isSubmission_1__pO__xInput i64 i64 -> i64
+fn AndroidKeyFactory__m_isSubmission_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
@@ -408,15 +408,15 @@ fn AndroidKeyFactory__m_isSubmission_1__pO (this p_input)
             return 1:i64
         _;
     return 0:i64
-# jsig AndroidKeyFactory__m_isDelete_1__pO i64 i64 -> i64
-fn AndroidKeyFactory__m_isDelete_1__pO (this p_input)
+# jsig AndroidKeyFactory__m_isDelete_1__pO__xInput i64 i64 -> i64
+fn AndroidKeyFactory__m_isDelete_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
     local l_input : i64 = p_input
     return 0:i64
-# jsig AndroidKeyFactory__m_isBackSpace_1__pO i64 i64 -> i64
-fn AndroidKeyFactory__m_isBackSpace_1__pO (this p_input)
+# jsig AndroidKeyFactory__m_isBackSpace_1__pO__xInput i64 i64 -> i64
+fn AndroidKeyFactory__m_isBackSpace_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
@@ -424,8 +424,8 @@ fn AndroidKeyFactory__m_isBackSpace_1__pO (this p_input)
     if (jt (jb ((deref l_input) == (AndroidKeyFactory__uget_DEL this))))
         return 1:i64
     return 0:i64
-# jsig AndroidKeyFactory__m_isLeft_1__pO i64 i64 -> i64
-fn AndroidKeyFactory__m_isLeft_1__pO (this p_input)
+# jsig AndroidKeyFactory__m_isLeft_1__pO__xInput i64 i64 -> i64
+fn AndroidKeyFactory__m_isLeft_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
@@ -433,8 +433,8 @@ fn AndroidKeyFactory__m_isLeft_1__pO (this p_input)
     if (jt (jb ((deref l_input) == (AndroidKeyFactory__uget_DPAD_LEFT this))))
         return 1:i64
     return 0:i64
-# jsig AndroidKeyFactory__m_isRight_1__pO i64 i64 -> i64
-fn AndroidKeyFactory__m_isRight_1__pO (this p_input)
+# jsig AndroidKeyFactory__m_isRight_1__pO__xInput i64 i64 -> i64
+fn AndroidKeyFactory__m_isRight_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
@@ -442,8 +442,8 @@ fn AndroidKeyFactory__m_isRight_1__pO (this p_input)
     if (jt (jb ((deref l_input) == (AndroidKeyFactory__uget_DPAD_RIGHT this))))
         return 1:i64
     return 0:i64
-# jsig AndroidKeyFactory__m_isUp_1__pO i64 i64 -> i64
-fn AndroidKeyFactory__m_isUp_1__pO (this p_input)
+# jsig AndroidKeyFactory__m_isUp_1__pO__xInput i64 i64 -> i64
+fn AndroidKeyFactory__m_isUp_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
@@ -451,8 +451,8 @@ fn AndroidKeyFactory__m_isUp_1__pO (this p_input)
     if (jt (jb ((deref l_input) == (AndroidKeyFactory__uget_DPAD_UP this))))
         return 1:i64
     return 0:i64
-# jsig AndroidKeyFactory__m_isDown_1__pO i64 i64 -> i64
-fn AndroidKeyFactory__m_isDown_1__pO (this p_input)
+# jsig AndroidKeyFactory__m_isDown_1__pO__xInput i64 i64 -> i64
+fn AndroidKeyFactory__m_isDown_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
@@ -460,8 +460,8 @@ fn AndroidKeyFactory__m_isDown_1__pO (this p_input)
     if (jt (jb ((deref l_input) == (AndroidKeyFactory__uget_DPAD_DOWN this))))
         return 1:i64
     return 0:i64
-# jsig AndroidKeyFactory__m_isEnter_1__pO i64 i64 -> i64
-fn AndroidKeyFactory__m_isEnter_1__pO (this p_input)
+# jsig AndroidKeyFactory__m_isEnter_1__pO__xInput i64 i64 -> i64
+fn AndroidKeyFactory__m_isEnter_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)

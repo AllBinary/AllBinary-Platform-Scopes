@@ -93,7 +93,7 @@ fn PooledImageArrayRotationAnimationFactory__init_7 (this p_image p_width p_heig
     local l_totalAngle : i64 = (jgetf_TOTAL_ANGLE (AngleFactory__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_imageArray : i64 = (jm_generate_3__hOII (ImageToRotationImageArrayUtil__s_getInstance_0) (deref l_image) (deref l_angleIncrement) (deref l_totalAngle))
+    local l_imageArray : i64 = (jm_generate_3__hOII__xImage_int_int (ImageToRotationImageArrayUtil__s_getInstance_0) (deref l_image) (deref l_angleIncrement) (deref l_totalAngle))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (PooledImageArrayRotationAnimationFactory__uset_allBinaryImageRotationAnimationInfo this (ImageArrayRotationAnimationInfo__new_5 (deref l_imageArray) (deref l_angleIncrement) (deref l_totalAngle) (deref l_dx) (deref l_dy)))
@@ -123,8 +123,8 @@ fn PooledImageArrayRotationAnimationFactory__m_getInstance_1__pI (this p_instanc
     let p_instanceId = (jI p_instanceId)
     local l_instanceId : i64 = p_instanceId
     return (AdjustedImageArrayRotationAnimation__s_createAdjustedImageArrayRotationAnimationInfo_2__hOU (PooledImageArrayRotationAnimationFactory__uget_allBinaryImageRotationAnimationInfo this) (jm_getOrCreateInstance_0 (PooledImageArrayRotationAnimationFactory__uget_animationBehaviorFactory this)))
-# jsig PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO i64 i64 -> i64
-fn PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO (this p_scaleProperties)
+# jsig PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties i64 i64 -> i64
+fn PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties (this p_scaleProperties)
     returning i64
     let this = (jI this)
     let p_scaleProperties = (jI p_scaleProperties)

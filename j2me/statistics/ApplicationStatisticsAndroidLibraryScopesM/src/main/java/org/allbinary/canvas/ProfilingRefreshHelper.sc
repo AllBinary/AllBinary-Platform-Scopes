@@ -70,13 +70,13 @@ fn ProfilingRefreshHelper__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ProfilingRefreshHelper__m_initView_1__pO i64 i64 -> i64
-fn ProfilingRefreshHelper__m_initView_1__pO (this p_view)
+# jsig ProfilingRefreshHelper__m_initView_1__pO__xView i64 i64 -> i64
+fn ProfilingRefreshHelper__m_initView_1__pO__xView (this p_view)
     returning i64
     let this = (jI this)
     let p_view = (jI p_view)
     local l_view : i64 = p_view
-    (AndroidGameStatistics__m_initView_1__hO this (deref l_view))
+    (AndroidGameStatistics__m_initView_1__hO__xView this (deref l_view))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (ProfilingRefreshHelper__uset_frameProcessingTimeElapsed this (jm_getStartTime_0 (jm_getTimeDelayHelper_0 this)))

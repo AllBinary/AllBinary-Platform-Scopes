@@ -81,8 +81,8 @@ fn UserEmailEventHandlerSingletons__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig UserEmailEventHandlerSingletons__m_getInstance_3__pOOO i64 i64 i64 i64 -> i64
-fn UserEmailEventHandlerSingletons__m_getInstance_3__pOOO (this p_abeClientInformation p_userEmailEventNameData p_userInterface)
+# jsig UserEmailEventHandlerSingletons__m_getInstance_3__pOOO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface i64 i64 i64 i64 -> i64
+fn UserEmailEventHandlerSingletons__m_getInstance_3__pOOO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface (this p_abeClientInformation p_userEmailEventNameData p_userInterface)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -96,7 +96,7 @@ fn UserEmailEventHandlerSingletons__m_getInstance_3__pOOO (this p_abeClientInfor
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    local l_userEmailEventHandler : i64 = (jm_get_1__hO (UserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap this) (deref l_userEmailEventNameData))
+    local l_userEmailEventHandler : i64 = (jm_get_1__hO__xUserEmailEventNameData (UserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap this) (deref l_userEmailEventNameData))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_userEmailEventHandler) == 0:i64)))
@@ -108,16 +108,16 @@ fn UserEmailEventHandlerSingletons__m_getInstance_3__pOOO (this p_abeClientInfor
         local l_newUserEmailEventHandler : i64 = (UserEmailEventHandler__new_0)
         if ((deref jexc) != 0:i64)
             return 0:i64
-        local l_vector : i64 = (EmailEventHandlerUtil__s_getUserEmailEventListenerVector_3__hOOO (deref l_abeClientInformation) (deref l_userEmailEventNameData) (deref l_userInterface))
+        local l_vector : i64 = (EmailEventHandlerUtil__s_getUserEmailEventListenerVector_3__hOOO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface (deref l_abeClientInformation) (deref l_userEmailEventNameData) (deref l_userInterface))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_addListener_1__hO (deref l_newUserEmailEventHandler) (deref l_vector))
+        (jm_addListener_1__hO__xBasicArrayList (deref l_newUserEmailEventHandler) (deref l_vector))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_addListener_1__hO (deref l_newUserEmailEventHandler) (LogUserEmailEventListenerModule__new_0))
+        (jm_addListener_1__hO__xLogUserEmailEventListenerModule (deref l_newUserEmailEventHandler) (LogUserEmailEventListenerModule__new_0))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_put_2__hOO (UserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap this) (deref l_userEmailEventNameData) (deref l_newUserEmailEventHandler))
+        (jm_put_2__hOO__xUserEmailEventNameData_UserEmailEventHandler (UserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap this) (deref l_userEmailEventNameData) (deref l_newUserEmailEventHandler))
         if ((deref jexc) != 0:i64)
             return 0:i64
         return (deref l_newUserEmailEventHandler)

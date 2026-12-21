@@ -93,8 +93,8 @@ fn MusicManager__new_2 (p_musicServiceClass p_songList)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig MusicManager__m_nextSong_3__pOII i64 i64 i64 i64 -> i64
-fn MusicManager__m_nextSong_3__pOII (this p_nextSongSound p_leftVolume p_rightVolume)
+# jsig MusicManager__m_nextSong_3__pOII__xSound_int_int i64 i64 i64 i64 -> i64
+fn MusicManager__m_nextSong_3__pOII__xSound_int_int (this p_nextSongSound p_leftVolume p_rightVolume)
     returning i64
     let this = (jI this)
     let p_nextSongSound = (jI p_nextSongSound)
@@ -147,9 +147,9 @@ fn MusicManager__m_show_0 (this)
     returning i64
     let this = (jI this)
     local l_index : i64 = (jm_size_0 (MusicManager__uget_songList this))
-    local jfirst_N71307 : bool = true
+    local jfirst_N72810 : bool = true
     loop ()
-        jfirst_N71307 = false
+        jfirst_N72810 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
         local l_sound : i64 = (jm_get_1__hI (MusicManager__uget_songList this) (deref l_index))
@@ -247,7 +247,7 @@ fn MusicManager__s_pause_2__pOO (p_activity p_musicServiceClass)
     (jm_putExtra_2__hSI (deref l_musicPauseIntent) (jgetf_ON_START_COMMAND (deref l_commonStateStrings)) 1:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_startService_1__hO (deref l_activity) (deref l_musicPauseIntent))
+    (jm_startService_1__hO__xIntent (deref l_activity) (deref l_musicPauseIntent))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -269,7 +269,7 @@ fn MusicManager__s_resume_2__pOO (p_activity p_musicServiceClass)
         (jm_putExtra_2__hSI (deref l_musicResumeIntent) (jgetf_ON_START_COMMAND (deref l_commonStateStrings)) 2:i64)
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_startService_1__hO (deref l_activity) (deref l_musicResumeIntent))
+        (jm_startService_1__hO__xIntent (deref l_activity) (deref l_musicResumeIntent))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;

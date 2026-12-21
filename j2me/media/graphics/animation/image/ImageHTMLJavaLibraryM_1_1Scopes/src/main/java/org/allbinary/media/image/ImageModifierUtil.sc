@@ -61,8 +61,8 @@ fn ImageModifierUtil__s_getInstanceOrCreate_0 ()
     returning i64
     (ImageModifierUtil__clinit)
     return (ImageModifierUtil__new_0)
-# jsig ImageModifierUtil__m_setColor_4__pOOIO i64 i64 i64 i64 i64 -> i64
-fn ImageModifierUtil__m_setColor_4__pOOIO (this p_unusedOriginalImage p_image p_imageIndex p_basicColor)
+# jsig ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor i64 i64 i64 i64 i64 -> i64
+fn ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor (this p_unusedOriginalImage p_image p_imageIndex p_basicColor)
     returning i64
     let this = (jI this)
     let p_unusedOriginalImage = (jI p_unusedOriginalImage)
@@ -74,8 +74,8 @@ fn ImageModifierUtil__m_setColor_4__pOOIO (this p_unusedOriginalImage p_image p_
     local l_imageIndex : i64 = p_imageIndex
     local l_basicColor : i64 = p_basicColor
     return 0:i64
-# jsig ImageModifierUtil__m_changeColor_4__pOOIO i64 i64 i64 i64 i64 -> i64
-fn ImageModifierUtil__m_changeColor_4__pOOIO (this p_unusedOriginalImage p_image p_imageIndex p_basicColor)
+# jsig ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor i64 i64 i64 i64 i64 -> i64
+fn ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor (this p_unusedOriginalImage p_image p_imageIndex p_basicColor)
     returning i64
     let this = (jI this)
     let p_unusedOriginalImage = (jI p_unusedOriginalImage)
@@ -87,8 +87,8 @@ fn ImageModifierUtil__m_changeColor_4__pOOIO (this p_unusedOriginalImage p_image
     local l_imageIndex : i64 = p_imageIndex
     local l_basicColor : i64 = p_basicColor
     return 0:i64
-# jsig ImageModifierUtil__m_setAlpha_4__pOOII i64 i64 i64 i64 i64 -> i64
-fn ImageModifierUtil__m_setAlpha_4__pOOII (this p_originalImage p_image p_imageIndex p_alpha)
+# jsig ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int i64 i64 i64 i64 i64 -> i64
+fn ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int (this p_originalImage p_image p_imageIndex p_alpha)
     returning i64
     let this = (jI this)
     let p_originalImage = (jI p_originalImage)
@@ -101,12 +101,12 @@ fn ImageModifierUtil__m_setAlpha_4__pOOII (this p_originalImage p_image p_imageI
     local l_alpha : i64 = p_alpha
     local l_alphaF : i64 = (jd2f (jl2d (deref l_alpha)))
     local l_alphaFloat : i64 = (jd2f (jd ((jf (deref l_alphaF)) / (jf (jd 255.0:f64)))))
-    (jm_setAlphaF_4__hOOID this (deref l_originalImage) (deref l_image) (deref l_imageIndex) (deref l_alphaFloat))
+    (jm_setAlphaF_4__hOOID__xImage_Image_int_float this (deref l_originalImage) (deref l_image) (deref l_imageIndex) (deref l_alphaFloat))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImageModifierUtil__m_setAlphaF_4__pOOID i64 i64 i64 i64 i64 -> i64
-fn ImageModifierUtil__m_setAlphaF_4__pOOID (this p_originalImage p_image p_imageIndex p_alpha)
+# jsig ImageModifierUtil__m_setAlphaF_4__pOOID__xImage_Image_int_float i64 i64 i64 i64 i64 -> i64
+fn ImageModifierUtil__m_setAlphaF_4__pOOID__xImage_Image_int_float (this p_originalImage p_image p_imageIndex p_alpha)
     returning i64
     let this = (jI this)
     let p_originalImage = (jI p_originalImage)
@@ -121,13 +121,13 @@ fn ImageModifierUtil__m_setAlphaF_4__pOOID (this p_originalImage p_image p_image
         (jr_aset (ImageModifierUtil__uget_alphaArray this) (deref l_imageIndex) 0:i64)
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_setAlpha2_4__hOOID this (deref l_originalImage) (deref l_image) (deref l_imageIndex) (deref l_alpha))
+        (jm_setAlpha2_4__hOOID__xImage_Image_int_float this (deref l_originalImage) (deref l_image) (deref l_imageIndex) (deref l_alpha))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     return 0:i64
-# jsig ImageModifierUtil__m_setAlpha2_4__pOOID i64 i64 i64 i64 i64 -> i64
-fn ImageModifierUtil__m_setAlpha2_4__pOOID (this p_originalImage p_image p_imageIndex p_alpha)
+# jsig ImageModifierUtil__m_setAlpha2_4__pOOID__xImage_Image_int_float i64 i64 i64 i64 i64 -> i64
+fn ImageModifierUtil__m_setAlpha2_4__pOOID__xImage_Image_int_float (this p_originalImage p_image p_imageIndex p_alpha)
     returning i64
     let this = (jI this)
     let p_originalImage = (jI p_originalImage)
@@ -154,12 +154,12 @@ fn ImageModifierUtil__m_setAlpha2_4__pOOID (this p_originalImage p_image p_image
     (jm_setAlpha_1__hD (deref l_canvas) (deref l_alpha))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_drawImage_3__hOII (deref l_canvas) (deref l_originalPlaynImage) 0:i64 0:i64)
+    (jm_drawImage_3__hOII__xImage_int_int (deref l_canvas) (deref l_originalPlaynImage) 0:i64 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImageModifierUtil__m_setAlpha3_2__pOD i64 i64 i64 -> i64
-fn ImageModifierUtil__m_setAlpha3_2__pOD (this p_image p_alpha)
+# jsig ImageModifierUtil__m_setAlpha3_2__pOD__xImage_float i64 i64 i64 -> i64
+fn ImageModifierUtil__m_setAlpha3_2__pOD__xImage_float (this p_image p_alpha)
     returning i64
     let this = (jI this)
     let p_image = (jI p_image)
@@ -179,8 +179,8 @@ fn ImageModifierUtil__m_setAlpha3_2__pOD (this p_image p_alpha)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImageModifierUtil__m_getImageArray_1__pA i64 i64 -> i64
-fn ImageModifierUtil__m_getImageArray_1__pA (this p_originalImageArray)
+# jsig ImageModifierUtil__m_getImageArray_1__pA__xImageA i64 i64 -> i64
+fn ImageModifierUtil__m_getImageArray_1__pA__xImageA (this p_originalImageArray)
     returning i64
     let this = (jI this)
     let p_originalImageArray = (jI p_originalImageArray)
@@ -193,12 +193,12 @@ fn ImageModifierUtil__m_getImageArray_1__pA (this p_originalImageArray)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N79743 : bool = true
+    local jfirst_N79848 : bool = true
     loop ()
-        if (not (deref jfirst_N79743))
+        if (not (deref jfirst_N79848))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N79743 = false
+        jfirst_N79848 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         (jr_aset (deref l_imageArray) (deref l_index) (jr_aget (deref l_originalImageArray) (deref l_index)))
@@ -211,8 +211,8 @@ fn ImageModifierUtil__m_getImageArray_1__pA (this p_originalImageArray)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_imageArray)
-# jsig ImageModifierUtil__m_handleImage_3__pAIO i64 i64 i64 i64 -> i64
-fn ImageModifierUtil__m_handleImage_3__pAIO (this p_imageArray p_index p_image)
+# jsig ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image i64 i64 i64 i64 -> i64
+fn ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image (this p_imageArray p_index p_image)
     returning i64
     let this = (jI this)
     let p_imageArray = (jI p_imageArray)
@@ -226,7 +226,7 @@ fn ImageModifierUtil__m_handleImage_3__pAIO (this p_imageArray p_index p_image)
         return 0:i64
     if (jt (jb ((deref l_image3) != 0:i64)))
         if (jt (jb ((jt (jb ((jt (jm_isReady_0 (deref l_image3))) or (jt (jb ((jladd (jm_width_0 (deref l_image3)) (jm_height_0 (deref l_image3))) <= 0:i64)))))) or (jt (jb ((jm_getName_0 (deref l_image)) == (jgetf_FROM_DATA (ImageModifierUtil__uget_resourceCallbackStrings this))))))))
-            (jm_copy_4__hAIOO this (deref l_imageArray) (deref l_index) (deref l_image) (deref l_image3))
+            (jm_copy_4__hAIOO__xImageA_int_Image_Image this (deref l_imageArray) (deref l_index) (deref l_image) (deref l_image3))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -234,7 +234,7 @@ fn ImageModifierUtil__m_handleImage_3__pAIO (this p_imageArray p_index p_image)
             local l_callback : i64 = (ImageModifierUtil_1__new_5 this (deref l_image) (deref l_imageArray) (deref l_index) (deref l_image3))
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            (jm_addCallback_1__hO (deref l_image3) (deref l_callback))
+            (jm_addCallback_1__hO__xCallback (deref l_image3) (deref l_callback))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -245,8 +245,8 @@ fn ImageModifierUtil__m_handleImage_3__pAIO (this p_imageArray p_index p_image)
             return 0:i64
         _;
     return 0:i64
-# jsig ImageModifierUtil__m_copy_4__pAIOO i64 i64 i64 i64 i64 -> i64
-fn ImageModifierUtil__m_copy_4__pAIOO (this p_imageArray p_index p_image p_image3)
+# jsig ImageModifierUtil__m_copy_4__pAIOO__xImageA_int_Image_playn_core_Image i64 i64 i64 i64 i64 -> i64
+fn ImageModifierUtil__m_copy_4__pAIOO__xImageA_int_Image_playn_core_Image (this p_imageArray p_index p_image p_image3)
     returning i64
     let this = (jI this)
     let p_imageArray = (jI p_imageArray)
@@ -264,7 +264,7 @@ fn ImageModifierUtil__m_copy_4__pAIOO (this p_imageArray p_index p_image p_image
         local l_graphics : i64 = (jm_getGraphics_0 (deref l_image2))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_drawImage_4__hOIII (deref l_graphics) (deref l_image) 0:i64 0:i64 (Anchor__sget_TOP_LEFT))
+        (jm_drawImage_4__hOIII__xImage_int_int_int (deref l_graphics) (deref l_image) 0:i64 0:i64 (Anchor__sget_TOP_LEFT))
         if ((deref jexc) != 0:i64)
             break;
         (jr_aset (deref l_imageArray) (deref l_index) (deref l_image2))
@@ -287,12 +287,12 @@ fn ImageModifierUtil__m_reset_0 (this)
     let this = (jI this)
     local l_size : i64 = (jr_alen (ImageModifierUtil__uget_alphaArray this))
     local l_index : i64 = 0:i64
-    local jfirst_N81621 : bool = true
+    local jfirst_N81726 : bool = true
     loop ()
-        if (not (deref jfirst_N81621))
+        if (not (deref jfirst_N81726))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N81621 = false
+        jfirst_N81726 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         (jr_aset (ImageModifierUtil__uget_alphaArray this) (deref l_index) 1:i64)
@@ -335,8 +335,8 @@ fn ImageModifierUtil_1__new_5 (p_jouter p_c_image p_c_imageArray p_c_index p_c_i
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageModifierUtil_1__m_onSuccess_1__pO i64 i64 -> i64
-fn ImageModifierUtil_1__m_onSuccess_1__pO (this p_resource)
+# jsig ImageModifierUtil_1__m_onSuccess_1__pO__xAny i64 i64 -> i64
+fn ImageModifierUtil_1__m_onSuccess_1__pO__xAny (this p_resource)
     returning i64
     let this = (jI this)
     let p_resource = (jI p_resource)
@@ -347,12 +347,12 @@ fn ImageModifierUtil_1__m_onSuccess_1__pO (this p_resource)
     (jm_putF_3__hSOS (deref l_logUtil) (jr_concat (jgetf_DONE (ImageModifierUtil_1__uget_resourceCallbackStrings this)) (jm_getName_0 (ImageModifierUtil_1__uget_c_image this))) this (jgetf_HANDLE_IMAGE (ImageModifierUtil_1__uget_resourceCallbackStrings this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (ImageModifierUtil_1__u_copy_4__hAIOO this (ImageModifierUtil_1__uget_c_imageArray this) (ImageModifierUtil_1__uget_c_index this) (ImageModifierUtil_1__uget_c_image this) (ImageModifierUtil_1__uget_c_image3 this))
+    (ImageModifierUtil_1__u_copy_4__hAIOO__xImageA_int_Image_Image this (ImageModifierUtil_1__uget_c_imageArray this) (ImageModifierUtil_1__uget_c_index this) (ImageModifierUtil_1__uget_c_image this) (ImageModifierUtil_1__uget_c_image3 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImageModifierUtil_1__m_onFailure_1__pO i64 i64 -> i64
-fn ImageModifierUtil_1__m_onFailure_1__pO (this p_e)
+# jsig ImageModifierUtil_1__m_onFailure_1__pO__xThrowable i64 i64 -> i64
+fn ImageModifierUtil_1__m_onFailure_1__pO__xThrowable (this p_e)
     returning i64
     let this = (jI this)
     let p_e = (jI p_e)

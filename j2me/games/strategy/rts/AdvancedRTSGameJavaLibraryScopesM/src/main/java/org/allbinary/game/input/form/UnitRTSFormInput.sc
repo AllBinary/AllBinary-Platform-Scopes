@@ -79,13 +79,13 @@ fn UnitRTSFormInput__new_1 (p_groupInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO i64 i64 -> i64
-fn UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO (this p_allBinaryGameLayerManager)
+# jsig UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager i64 i64 -> i64
+fn UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this p_allBinaryGameLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryGameLayerManager = (jI p_allBinaryGameLayerManager)
     local l_allBinaryGameLayerManager : i64 = p_allBinaryGameLayerManager
-    (RTSFormInput__m_setAllBinaryGameLayerManager_1__hO this (deref l_allBinaryGameLayerManager))
+    (RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager this (deref l_allBinaryGameLayerManager))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_geographicMapCompositeInterface : i64 = (deref l_allBinaryGameLayerManager)
@@ -99,8 +99,8 @@ fn UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO (this p_allBinaryGameL
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig UnitRTSFormInput__m_processGameSpecific_5__pOOOOI i64 i64 i64 i64 i64 i64 -> i64
-fn UnitRTSFormInput__m_processGameSpecific_5__pOOOOI (this p_associatedRtsLayer p_rtsPlayerLayerInterface p_layerManager p_item p_itemIndex)
+# jsig UnitRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int i64 i64 i64 i64 i64 i64 -> i64
+fn UnitRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int (this p_associatedRtsLayer p_rtsPlayerLayerInterface p_layerManager p_item p_itemIndex)
     returning i64
     let this = (jI this)
     let p_associatedRtsLayer = (jI p_associatedRtsLayer)
@@ -113,7 +113,7 @@ fn UnitRTSFormInput__m_processGameSpecific_5__pOOOOI (this p_associatedRtsLayer 
     local l_layerManager : i64 = p_layerManager
     local l_item : i64 = p_item
     local l_itemIndex : i64 = p_itemIndex
-    (RTSFormInput__m_process_1__hO this (deref l_layerManager))
+    (RTSFormInput__m_process_1__hO__xAllBinaryLayerManager this (deref l_layerManager))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_associatedRtsLayer2 : i64 = (deref l_associatedRtsLayer)
@@ -128,7 +128,7 @@ fn UnitRTSFormInput__m_processGameSpecific_5__pOOOOI (this p_associatedRtsLayer 
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((jr_aget (UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray this) (deref l_itemIndex)) == (CollidableDestroyableDamageableLayer__s_getNullInstance_0))))
-        (jr_aset (UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray this) (deref l_itemIndex) (jm_getInstance_3__hOOO this (deref l_layerManager) (deref l_item) (deref l_geographicMapCellPosition)))
+        (jr_aset (UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray this) (deref l_itemIndex) (jm_getInstance_3__hOOO__xAllBinaryLayerManager_ABCustomItem_GeographicMapCellPosition this (deref l_layerManager) (deref l_item) (deref l_geographicMapCellPosition)))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -146,7 +146,7 @@ fn UnitRTSFormInput__m_processGameSpecific_5__pOOOOI (this p_associatedRtsLayer 
         local l_geographicMapInterface : i64 = (jr_aget (jm_getGeographicMapInterface_0 (deref l_geographicMapCompositeInterface)) 0:i64)
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_update_1__hO (jgetf_geographicMapCellPositionAreaBase (deref l_positionedLayer)) (deref l_geographicMapInterface))
+        (jm_update_1__hO__xBasicGeographicMap (jgetf_geographicMapCellPositionAreaBase (deref l_positionedLayer)) (deref l_geographicMapInterface))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -159,12 +159,12 @@ fn UnitRTSFormInput__m_processGameSpecific_5__pOOOOI (this p_associatedRtsLayer 
     (jm_setPosition_3__hIII (deref l_rtsLayer) (ji ((jm_getX_0 (deref l_cellPoint)) - (jm_getHalfWidth_0 (deref l_rtsLayer)))) (ji ((jm_getY_0 (deref l_cellPoint)) - (jm_getHalfHeight_0 (deref l_rtsLayer)))) (jm_getZP_0 (deref l_rtsLayer)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_attemptBuild_5__hOOOOI this (deref l_associatedRtsLayer2) (deref l_rtsPlayerLayerInterface) (deref l_layerManager) (deref l_rtsLayer) (deref l_itemIndex))
+    (jm_attemptBuild_5__hOOOOI__xRTSLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int this (deref l_associatedRtsLayer2) (deref l_rtsPlayerLayerInterface) (deref l_layerManager) (deref l_rtsLayer) (deref l_itemIndex))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig UnitRTSFormInput__m_attemptBuild_5__pOOOOI i64 i64 i64 i64 i64 i64 -> i64
-fn UnitRTSFormInput__m_attemptBuild_5__pOOOOI (this p_associatedRtsLayer p_rtsPlayerLayerInterface p_layerManager p_layerInterface p_itemIndex)
+# jsig UnitRTSFormInput__m_attemptBuild_5__pOOOOI__xRTSLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int i64 i64 i64 i64 i64 i64 -> i64
+fn UnitRTSFormInput__m_attemptBuild_5__pOOOOI__xRTSLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int (this p_associatedRtsLayer p_rtsPlayerLayerInterface p_layerManager p_layerInterface p_itemIndex)
     returning i64
     let this = (jI this)
     let p_associatedRtsLayer = (jI p_associatedRtsLayer)
@@ -208,7 +208,7 @@ fn UnitRTSFormInput__m_attemptBuild_5__pOOOOI (this p_associatedRtsLayer p_rtsPl
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_cost) <= (jm_getTotalMoney_0 (deref l_capital)))))
-        (jm_construct_1__hO (deref l_layerInterface) (deref l_rtsPlayerLayerInterface))
+        (jm_construct_1__hO__xRTSPlayerLayerInterface (deref l_layerInterface) (deref l_rtsPlayerLayerInterface))
         if ((deref jexc) != 0:i64)
             return 0:i64
         (jr_aset (UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray this) (deref l_itemIndex) (CollidableDestroyableDamageableLayer__s_getNullInstance_0))
@@ -220,17 +220,17 @@ fn UnitRTSFormInput__m_attemptBuild_5__pOOOOI (this p_associatedRtsLayer p_rtsPl
         (jm_removeMoney_1__hI (deref l_capital) (deref l_cost))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_set_2__hOO (AssignWaypointsUtil__s_getInstance_0) (deref l_layerInterface) (deref l_associatedRtsLayer))
+        (jm_set_2__hOO__xUnitLayer_AdvancedRTSGameLayer (AssignWaypointsUtil__s_getInstance_0) (deref l_layerInterface) (deref l_associatedRtsLayer))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_appendAt_2__hOI (deref l_layerManager) (deref l_layerInterface) (PlayersSingletonFactory__sget_total))
+        (jm_appendAt_2__hOI__xRTSLayer_int (deref l_layerManager) (deref l_layerInterface) (PlayersSingletonFactory__sget_total))
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_advancedRTSPlayerLayerInterface : i64 = (deref l_rtsPlayerLayerInterface)
         local l_advancedPlayerOwnedRTSLayers : i64 = (jm_getAdvancedPlayerOwnedRTSLayers_0 (deref l_advancedRTSPlayerLayerInterface))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_addUnit_1__hO (deref l_advancedPlayerOwnedRTSLayers) (deref l_layerInterface))
+        (jm_addUnit_1__hO__xRTSLayer (deref l_advancedPlayerOwnedRTSLayers) (deref l_layerInterface))
         if ((deref jexc) != 0:i64)
             return 0:i64
         if (jt (jnot (jm_implmentsArtificialIntelligenceCompositeInterface_0 (deref l_rtsPlayerLayerInterface))))

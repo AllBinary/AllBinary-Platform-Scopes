@@ -59,8 +59,8 @@ fn LogoImageFileUtil__new_2 (p_imageAbPath p_imageFile)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig LogoImageFileUtil__m_saveFiles_1__pO i64 i64 -> i64
-fn LogoImageFileUtil__m_saveFiles_1__pO (this p_fileItem)
+# jsig LogoImageFileUtil__m_saveFiles_1__pO__xFileItem i64 i64 -> i64
+fn LogoImageFileUtil__m_saveFiles_1__pO__xFileItem (this p_fileItem)
     returning i64
     let this = (jI this)
     let p_fileItem = (jI p_fileItem)
@@ -81,7 +81,7 @@ fn LogoImageFileUtil__m_saveFiles_1__pO (this p_fileItem)
     (jm_createNewFile_0 (deref l_originalImageFile))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_write_2__hOO (FileUtil__s_getInstance_0) (ByteArrayInputStream__new_1 (jm_get_0 (deref l_fileItem))) (deref l_originalImageFile))
+    (jm_write_2__hOO__xByteArrayInputStream_AbFile (FileUtil__s_getInstance_0) (ByteArrayInputStream__new_1 (jm_get_0 (deref l_fileItem))) (deref l_originalImageFile))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

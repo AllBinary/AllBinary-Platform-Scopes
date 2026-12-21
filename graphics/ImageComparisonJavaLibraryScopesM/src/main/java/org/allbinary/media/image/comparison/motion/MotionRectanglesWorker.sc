@@ -61,26 +61,26 @@ fn MotionRectanglesWorker__new_1 (p_motionRectangleConstraintsInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig MotionRectanglesWorker__m_onImageComparisonResultsEvent_1__pO i64 i64 -> i64
-fn MotionRectanglesWorker__m_onImageComparisonResultsEvent_1__pO (this p_imageComparisonResultsEvent)
+# jsig MotionRectanglesWorker__m_onImageComparisonResultsEvent_1__pO__xImageComparisonResultsEvent i64 i64 -> i64
+fn MotionRectanglesWorker__m_onImageComparisonResultsEvent_1__pO__xImageComparisonResultsEvent (this p_imageComparisonResultsEvent)
     returning i64
     let this = (jI this)
     let p_imageComparisonResultsEvent = (jI p_imageComparisonResultsEvent)
     local l_imageComparisonResultsEvent : i64 = p_imageComparisonResultsEvent
-    (jm_add_1__hO (MotionRectanglesWorker__uget_imageComparisonInfoVector this) (deref l_imageComparisonResultsEvent))
+    (jm_add_1__hO__xImageComparisonResultsEvent (MotionRectanglesWorker__uget_imageComparisonInfoVector this) (deref l_imageComparisonResultsEvent))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_run_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig MotionRectanglesWorker__m_onEvent_1__pO i64 i64 -> i64
-fn MotionRectanglesWorker__m_onEvent_1__pO (this p_allBinaryEventObject)
+# jsig MotionRectanglesWorker__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn MotionRectanglesWorker__m_onEvent_1__pO__xAllBinaryEventObject (this p_allBinaryEventObject)
     returning i64
     let this = (jI this)
     let p_allBinaryEventObject = (jI p_allBinaryEventObject)
     local l_allBinaryEventObject : i64 = p_allBinaryEventObject
-    (jm_onImageComparisonResultsEvent_1__hO this (deref l_allBinaryEventObject))
+    (jm_onImageComparisonResultsEvent_1__hO__xImageComparisonResultsEvent this (deref l_allBinaryEventObject))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -126,28 +126,28 @@ fn MotionRectanglesWorker__m_run_0 (this)
         local l_allMotionRectangles : i64 = (AllMotionRectangles__new_1 (deref l_imageComparisonInfo))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (AllMotionRectanglesResultsCacheSingleton__s_getInstance_0) (MotionRectanglesResultsFrameCacheable__new_2 (deref l_allMotionRectangles) (jm_getFrameTwo_0 (deref l_imageComparisonInfo))))
+        (jm_add_1__hO__xMotionRectanglesResultsFrameCacheable (AllMotionRectanglesResultsCacheSingleton__s_getInstance_0) (MotionRectanglesResultsFrameCacheable__new_2 (deref l_allMotionRectangles) (jm_getFrameTwo_0 (deref l_imageComparisonInfo))))
         if ((deref jexc) != 0:i64)
             break;
         local l_consolidatedMotionRectangles : i64 = (ConsolidateMotionRectangles__new_1 (deref l_allMotionRectangles))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (ConsolidatedMotionRectanglesResultsCacheSingleton__s_getInstance_0) (MotionRectanglesResultsFrameCacheable__new_2 (deref l_consolidatedMotionRectangles) (jm_getFrameTwo_0 (deref l_imageComparisonInfo))))
+        (jm_add_1__hO__xMotionRectanglesResultsFrameCacheable (ConsolidatedMotionRectanglesResultsCacheSingleton__s_getInstance_0) (MotionRectanglesResultsFrameCacheable__new_2 (deref l_consolidatedMotionRectangles) (jm_getFrameTwo_0 (deref l_imageComparisonInfo))))
         if ((deref jexc) != 0:i64)
             break;
         local l_constrainedMotionRectangles : i64 = (ConstrainedMotionRectangles__new_2 (MotionRectanglesWorker__uget_motionRectangleConstraintsInterface this) (deref l_consolidatedMotionRectangles))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_applyMotionRectangleConstraints_1__hO (deref l_constrainedMotionRectangles) (deref l_consolidatedMotionRectangles))
+        (jm_applyMotionRectangleConstraints_1__hO__xConsolidateMotionRectangles (deref l_constrainedMotionRectangles) (deref l_consolidatedMotionRectangles))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (ConstrainedMotionRectanglesResultsCacheSingleton__s_getInstance_0) (MotionRectanglesResultsFrameCacheable__new_2 (deref l_constrainedMotionRectangles) (jm_getFrameTwo_0 (deref l_imageComparisonInfo))))
+        (jm_add_1__hO__xMotionRectanglesResultsFrameCacheable (ConstrainedMotionRectanglesResultsCacheSingleton__s_getInstance_0) (MotionRectanglesResultsFrameCacheable__new_2 (deref l_constrainedMotionRectangles) (jm_getFrameTwo_0 (deref l_imageComparisonInfo))))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_fireEvent_1__hO this (MotionRectanglesResultsEvent__new_3 this (jm_getFrameTwo_0 (deref l_imageComparisonInfo)) (deref l_constrainedMotionRectangles)))
+        (jm_fireEvent_1__hO__xMotionRectanglesResultsEvent this (MotionRectanglesResultsEvent__new_3 this (jm_getFrameTwo_0 (deref l_imageComparisonInfo)) (deref l_constrainedMotionRectangles)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_remove_1__hO (MotionRectanglesWorker__uget_imageComparisonInfoVector this) (deref l_imageComparisonResultsEvent))
+        (jm_remove_1__hO__xImageComparisonResultsEvent (MotionRectanglesWorker__uget_imageComparisonInfoVector this) (deref l_imageComparisonResultsEvent))
         if ((deref jexc) != 0:i64)
             break;
         (MotionRectanglesWorker__uset_index this (jladd (MotionRectanglesWorker__uget_index this) 1:i64))

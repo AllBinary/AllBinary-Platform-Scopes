@@ -69,8 +69,8 @@ fn ScreenListenerHandler__s_getInstance_0 ()
     returning i64
     (ScreenListenerHandler__clinit)
     return (ScreenListenerHandler__sget_instance)
-# jsig ScreenListenerHandler__m_setListener_1__pO i64 i64 -> i64
-fn ScreenListenerHandler__m_setListener_1__pO (this p_screenListenerInterface)
+# jsig ScreenListenerHandler__m_setListener_1__pO__xScreenListenerInterface i64 i64 -> i64
+fn ScreenListenerHandler__m_setListener_1__pO__xScreenListenerInterface (this p_screenListenerInterface)
     returning i64
     let this = (jI this)
     let p_screenListenerInterface = (jI p_screenListenerInterface)

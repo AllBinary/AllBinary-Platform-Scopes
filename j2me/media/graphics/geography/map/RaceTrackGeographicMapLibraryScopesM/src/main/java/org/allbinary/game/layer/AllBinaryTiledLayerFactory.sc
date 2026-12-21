@@ -46,8 +46,8 @@ fn AllBinaryTiledLayerFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AllBinaryTiledLayerFactory__m_getInstance_2__pOO i64 i64 i64 -> i64
-fn AllBinaryTiledLayerFactory__m_getInstance_2__pOO (this p_raceTrackInfo p_raceTrackData)
+# jsig AllBinaryTiledLayerFactory__m_getInstance_2__pOO__xRaceTrackInfo_RaceTrackData i64 i64 i64 -> i64
+fn AllBinaryTiledLayerFactory__m_getInstance_2__pOO__xRaceTrackInfo_RaceTrackData (this p_raceTrackInfo p_raceTrackData)
     returning i64
     let this = (jI this)
     let p_raceTrackInfo = (jI p_raceTrackInfo)
@@ -55,7 +55,7 @@ fn AllBinaryTiledLayerFactory__m_getInstance_2__pOO (this p_raceTrackInfo p_race
     local l_raceTrackInfo : i64 = p_raceTrackInfo
     local l_raceTrackData : i64 = p_raceTrackData
     local l_allbinaryTiledLayer : i64 = 0:i64
-    local l_tiledLayer : i64 = (jm_getInstance_1__hO (TiledLayerFactory__new_0) (deref l_raceTrackData))
+    local l_tiledLayer : i64 = (jm_getInstance_1__hO__xRaceTrackData (TiledLayerFactory__new_0) (deref l_raceTrackData))
     if ((deref jexc) != 0:i64)
         return 0:i64
     l_allbinaryTiledLayer = (AllBinaryJ2METiledLayer__new_4 (jm_getId_0 (deref l_raceTrackData)) (deref l_tiledLayer) (jm_getMapArray_0 (deref l_raceTrackData)) (jm_intValue_0 (jgetf_RED (BasicColorFactory__s_getInstance_0))))
@@ -65,8 +65,8 @@ fn AllBinaryTiledLayerFactory__m_getInstance_2__pOO (this p_raceTrackInfo p_race
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_allbinaryTiledLayer)
-# jsig AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO i64 i64 -> i64
-fn AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO (this p_raceTrackData)
+# jsig AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData i64 i64 -> i64
+fn AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData (this p_raceTrackData)
     returning i64
     let this = (jI this)
     let p_raceTrackData = (jI p_raceTrackData)
@@ -74,7 +74,7 @@ fn AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO (this p_raceTrackData)
     local l_smallIntegerSingletonFactory : i64 = (SmallIntegerSingletonFactory__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_tiledLayer : i64 = (jm_getMiniInstance_1__hO (TiledLayerFactory__new_0) (deref l_raceTrackData))
+    local l_tiledLayer : i64 = (jm_getMiniInstance_1__hO__xRaceTrackData (TiledLayerFactory__new_0) (deref l_raceTrackData))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_allbinaryTiledLayer : i64 = (AllBinaryJ2METiledLayer__new_4 (jm_getAt_1__hI (deref l_smallIntegerSingletonFactory) (ji ((ji ((jm_intValue_0 (jm_getId_0 (deref l_raceTrackData))) + 100:i64)) + 1:i64))) (deref l_tiledLayer) (jm_getMapArray_0 (deref l_raceTrackData)) (jm_intValue_0 (jgetf_RED (BasicColorFactory__s_getInstance_0))))

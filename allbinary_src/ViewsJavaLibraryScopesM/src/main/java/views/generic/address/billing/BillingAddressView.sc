@@ -62,8 +62,8 @@ fn BillingAddressView__m_getRequest_0 (this)
     returning i64
     let this = (jI this)
     return (BillingAddressView__uget_request this)
-# jsig BillingAddressView__m_toXmlNode_1__pO i64 i64 -> i64
-fn BillingAddressView__m_toXmlNode_1__pO (this p_document)
+# jsig BillingAddressView__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn BillingAddressView__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -72,7 +72,7 @@ fn BillingAddressView__m_toXmlNode_1__pO (this p_document)
         local l_formNode : i64 = (jm_createElement_1__hS (deref l_document) (StreetAddressData__sget_FORM))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hU (deref l_formNode) (jm_toXmlNode_1__hO (BillingAddressView__uget_streetAddress this) (deref l_document)))
+        (jm_appendChild_1__hU (deref l_formNode) (jm_toXmlNode_1__hO__xDocument (BillingAddressView__uget_streetAddress this) (deref l_document)))
         if ((deref jexc) != 0:i64)
             break;
         return (deref l_formNode)
@@ -95,10 +95,10 @@ fn BillingAddressView__m_toXmlNode_1__pO (this p_document)
 fn BillingAddressView__m_addDomNodeInterfaces_0 (this)
     returning i64
     let this = (jI this)
-    (jm_addDomNodeInterface_1__hO this this)
+    (jm_addDomNodeInterface_1__hO__xDomNodeInterface this this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addDomNodeInterface_1__hO this (StatesView__new_0))
+    (jm_addDomNodeInterface_1__hO__xDomNodeInterface this (StatesView__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

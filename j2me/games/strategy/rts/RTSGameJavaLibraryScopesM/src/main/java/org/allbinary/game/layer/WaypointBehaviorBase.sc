@@ -70,8 +70,8 @@ fn WaypointBehaviorBase__m_isRunning_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig WaypointBehaviorBase__m_processTick_1__pO i64 i64 -> i64
-fn WaypointBehaviorBase__m_processTick_1__pO (this p_allBinaryLayerManager)
+# jsig WaypointBehaviorBase__m_processTick_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn WaypointBehaviorBase__m_processTick_1__pO__xAllBinaryLayerManager (this p_allBinaryLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)
@@ -87,8 +87,8 @@ fn WaypointBehaviorBase__m_getWaypoint_0 (this)
     returning i64
     let this = (jI this)
     return (WaypointBehaviorBase__uget_waypoint this)
-# jsig WaypointBehaviorBase__m_setWaypoint_1__pO i64 i64 -> i64
-fn WaypointBehaviorBase__m_setWaypoint_1__pO (this p_waypoint)
+# jsig WaypointBehaviorBase__m_setWaypoint_1__pO__xWaypointBase i64 i64 -> i64
+fn WaypointBehaviorBase__m_setWaypoint_1__pO__xWaypointBase (this p_waypoint)
     returning i64
     let this = (jI this)
     let p_waypoint = (jI p_waypoint)
@@ -116,8 +116,8 @@ fn WaypointBehaviorBase__m_isWaypointListEmptyOrOnlyTargets_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WaypointBehaviorBase__m_isInSensorRange_2__pOI i64 i64 i64 -> i64
-fn WaypointBehaviorBase__m_isInSensorRange_2__pOI (this p_layerInterface p_targetDistance)
+# jsig WaypointBehaviorBase__m_isInSensorRange_2__pOI__xCollidableDestroyableDamageableLayer_int i64 i64 i64 -> i64
+fn WaypointBehaviorBase__m_isInSensorRange_2__pOI__xCollidableDestroyableDamageableLayer_int (this p_layerInterface p_targetDistance)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)
@@ -189,8 +189,8 @@ fn WaypointBehaviorBase__m_needToMove_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WaypointBehaviorBase__m_setWaypointPathsList_1__pO i64 i64 -> i64
-fn WaypointBehaviorBase__m_setWaypointPathsList_1__pO (this p_waypointPathsList)
+# jsig WaypointBehaviorBase__m_setWaypointPathsList_1__pO__xBasicArrayList i64 i64 -> i64
+fn WaypointBehaviorBase__m_setWaypointPathsList_1__pO__xBasicArrayList (this p_waypointPathsList)
     returning i64
     let this = (jI this)
     let p_waypointPathsList = (jI p_waypointPathsList)
@@ -207,8 +207,8 @@ fn WaypointBehaviorBase__m_getWaypointPathsList_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WaypointBehaviorBase__m_setTarget_1__pO i64 i64 -> i64
-fn WaypointBehaviorBase__m_setTarget_1__pO (this p_layerInterface)
+# jsig WaypointBehaviorBase__m_setTarget_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn WaypointBehaviorBase__m_setTarget_1__pO__xPathFindingLayerInterface (this p_layerInterface)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)
@@ -217,8 +217,8 @@ fn WaypointBehaviorBase__m_setTarget_1__pO (this p_layerInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WaypointBehaviorBase__m_setTargetWithDistance_2__pOI i64 i64 i64 -> i64
-fn WaypointBehaviorBase__m_setTargetWithDistance_2__pOI (this p_layerInterface p_anotherTargetDistance)
+# jsig WaypointBehaviorBase__m_setTargetWithDistance_2__pOI__xPathFindingLayerInterface_int i64 i64 i64 -> i64
+fn WaypointBehaviorBase__m_setTargetWithDistance_2__pOI__xPathFindingLayerInterface_int (this p_layerInterface p_anotherTargetDistance)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)

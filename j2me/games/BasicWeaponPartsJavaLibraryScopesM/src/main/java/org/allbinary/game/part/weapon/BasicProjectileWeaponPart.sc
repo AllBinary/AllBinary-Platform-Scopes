@@ -76,8 +76,8 @@ fn BasicProjectileWeaponPart__new_6 (p_animationInterface p_sourceLayerInterface
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BasicProjectileWeaponPart__m_processScore_5__pOIIOO i64 i64 i64 i64 i64 i64 -> i64
-fn BasicProjectileWeaponPart__m_processScore_5__pOIIOO (this p_allbinaryLayerManager p_angle p_otherAngle p_weaponProperties p_scoreableInterface)
+# jsig BasicProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface i64 i64 i64 i64 i64 i64 -> i64
+fn BasicProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface (this p_allbinaryLayerManager p_angle p_otherAngle p_weaponProperties p_scoreableInterface)
     returning i64
     let this = (jI this)
     let p_allbinaryLayerManager = (jI p_allbinaryLayerManager)

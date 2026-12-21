@@ -71,27 +71,27 @@ fn ABVector__m_isEmpty_0 (this)
     returning i64
     let this = (jI this)
     return (Vector__m_isEmpty_0 this)
-# jsig ABVector__m_contains_1__pO i64 i64 -> i64
-fn ABVector__m_contains_1__pO (this p_obj)
+# jsig ABVector__m_contains_1__pO__xAny i64 i64 -> i64
+fn ABVector__m_contains_1__pO__xAny (this p_obj)
     returning i64
     let this = (jI this)
     let p_obj = (jI p_obj)
     local l_obj : i64 = p_obj
-    return (Vector__m_contains_1__hO this (deref l_obj))
-# jsig ABVector__m_indexOf_1__pO i64 i64 -> i64
-fn ABVector__m_indexOf_1__pO (this p_obj)
+    return (Vector__m_contains_1__hO__xAny this (deref l_obj))
+# jsig ABVector__m_indexOf_1__pO__xAny i64 i64 -> i64
+fn ABVector__m_indexOf_1__pO__xAny (this p_obj)
     returning i64
     let this = (jI this)
     let p_obj = (jI p_obj)
     local l_obj : i64 = p_obj
-    return (Vector__m_indexOf_1__hO this (deref l_obj))
-# jsig ABVector__m_lastIndexOf_1__pO i64 i64 -> i64
-fn ABVector__m_lastIndexOf_1__pO (this p_obj)
+    return (Vector__m_indexOf_1__hO__xAny this (deref l_obj))
+# jsig ABVector__m_lastIndexOf_1__pO__xAny i64 i64 -> i64
+fn ABVector__m_lastIndexOf_1__pO__xAny (this p_obj)
     returning i64
     let this = (jI this)
     let p_obj = (jI p_obj)
     local l_obj : i64 = p_obj
-    return (Vector__m_lastIndexOf_1__hO this (deref l_obj))
+    return (Vector__m_lastIndexOf_1__hO__xAny this (deref l_obj))
 # jsig ABVector__m_elementAt_1__pI i64 i64 -> i64
 fn ABVector__m_elementAt_1__pI (this p_index)
     returning i64
@@ -109,15 +109,15 @@ fn ABVector__m_lastElement_0 (this)
     returning i64
     let this = (jI this)
     return (Vector__m_lastElement_0 this)
-# jsig ABVector__m_setElementAt_2__pOI i64 i64 i64 -> i64
-fn ABVector__m_setElementAt_2__pOI (this p_obj p_index)
+# jsig ABVector__m_setElementAt_2__pOI__xE_int i64 i64 i64 -> i64
+fn ABVector__m_setElementAt_2__pOI__xE_int (this p_obj p_index)
     returning i64
     let this = (jI this)
     let p_obj = (jI p_obj)
     let p_index = (jI p_index)
     local l_obj : i64 = p_obj
     local l_index : i64 = p_index
-    (Vector__m_setElementAt_2__hOI this (deref l_obj) (deref l_index))
+    (Vector__m_setElementAt_2__hOI__xE_int this (deref l_obj) (deref l_index))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -131,35 +131,35 @@ fn ABVector__m_removeElementAt_1__pI (this p_index)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ABVector__m_addElement_1__pO i64 i64 -> i64
-fn ABVector__m_addElement_1__pO (this p_obj)
+# jsig ABVector__m_addElement_1__pO__xE i64 i64 -> i64
+fn ABVector__m_addElement_1__pO__xE (this p_obj)
     returning i64
     let this = (jI this)
     let p_obj = (jI p_obj)
     local l_obj : i64 = p_obj
-    (Vector__m_addElement_1__hO this (deref l_obj))
+    (Vector__m_addElement_1__hO__xE this (deref l_obj))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ABVector__m_insertElementAt_2__pOI i64 i64 i64 -> i64
-fn ABVector__m_insertElementAt_2__pOI (this p_obj p_index)
+# jsig ABVector__m_insertElementAt_2__pOI__xE_int i64 i64 i64 -> i64
+fn ABVector__m_insertElementAt_2__pOI__xE_int (this p_obj p_index)
     returning i64
     let this = (jI this)
     let p_obj = (jI p_obj)
     let p_index = (jI p_index)
     local l_obj : i64 = p_obj
     local l_index : i64 = p_index
-    (Vector__m_insertElementAt_2__hOI this (deref l_obj) (deref l_index))
+    (Vector__m_insertElementAt_2__hOI__xE_int this (deref l_obj) (deref l_index))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ABVector__m_removeElement_1__pO i64 i64 -> i64
-fn ABVector__m_removeElement_1__pO (this p_obj)
+# jsig ABVector__m_removeElement_1__pO__xAny i64 i64 -> i64
+fn ABVector__m_removeElement_1__pO__xAny (this p_obj)
     returning i64
     let this = (jI this)
     let p_obj = (jI p_obj)
     local l_obj : i64 = p_obj
-    return (Vector__m_removeElement_1__hO this (deref l_obj))
+    return (Vector__m_removeElement_1__hO__xAny this (deref l_obj))
 # jsig ABVector__m_removeAllElements_0 i64 -> i64
 fn ABVector__m_removeAllElements_0 (this)
     returning i64
@@ -178,38 +178,38 @@ fn ABVector__m_toArray_0 (this)
     returning i64
     let this = (jI this)
     return (Vector__m_toArray_0 this)
-# jsig ABVector__m_set_2__pIO i64 i64 i64 -> i64
-fn ABVector__m_set_2__pIO (this p_index p_element)
+# jsig ABVector__m_set_2__pIO__xint_E i64 i64 i64 -> i64
+fn ABVector__m_set_2__pIO__xint_E (this p_index p_element)
     returning i64
     let this = (jI this)
     let p_index = (jI p_index)
     let p_element = (jI p_element)
     local l_index : i64 = p_index
     local l_element : i64 = p_element
-    return (Vector__m_set_2__hIO this (deref l_index) (deref l_element))
-# jsig ABVector__m_add_1__pO i64 i64 -> i64
-fn ABVector__m_add_1__pO (this p_element)
+    return (Vector__m_set_2__hIO__xint_E this (deref l_index) (deref l_element))
+# jsig ABVector__m_add_1__pO__xE i64 i64 -> i64
+fn ABVector__m_add_1__pO__xE (this p_element)
     returning i64
     let this = (jI this)
     let p_element = (jI p_element)
     local l_element : i64 = p_element
-    return (Vector__m_add_1__hO this (deref l_element))
-# jsig ABVector__m_remove_1__pO i64 i64 -> i64
-fn ABVector__m_remove_1__pO (this p_obj)
+    return (Vector__m_add_1__hO__xE this (deref l_element))
+# jsig ABVector__m_remove_1__pO__xAny i64 i64 -> i64
+fn ABVector__m_remove_1__pO__xAny (this p_obj)
     returning i64
     let this = (jI this)
     let p_obj = (jI p_obj)
     local l_obj : i64 = p_obj
-    return (Vector__m_remove_1__hO this (deref l_obj))
-# jsig ABVector__m_add_2__pIO i64 i64 i64 -> i64
-fn ABVector__m_add_2__pIO (this p_index p_element)
+    return (Vector__m_remove_1__hO__xAny this (deref l_obj))
+# jsig ABVector__m_add_2__pIO__xint_E i64 i64 i64 -> i64
+fn ABVector__m_add_2__pIO__xint_E (this p_index p_element)
     returning i64
     let this = (jI this)
     let p_index = (jI p_index)
     let p_element = (jI p_element)
     local l_index : i64 = p_index
     local l_element : i64 = p_element
-    (Vector__m_add_2__hIO this (deref l_index) (deref l_element))
+    (Vector__m_add_2__hIO__xint_E this (deref l_index) (deref l_element))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -228,13 +228,13 @@ fn ABVector__m_clear_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ABVector__m_equals_1__pO i64 i64 -> i64
-fn ABVector__m_equals_1__pO (this p_obj)
+# jsig ABVector__m_equals_1__pO__xAny i64 i64 -> i64
+fn ABVector__m_equals_1__pO__xAny (this p_obj)
     returning i64
     let this = (jI this)
     let p_obj = (jI p_obj)
     local l_obj : i64 = p_obj
-    return (Vector__m_equals_1__hO this (deref l_obj))
+    return (Vector__m_equals_1__hO__xAny this (deref l_obj))
 # jsig ABVector__m_hashCode_0 i64 -> i64
 fn ABVector__m_hashCode_0 (this)
     returning i64

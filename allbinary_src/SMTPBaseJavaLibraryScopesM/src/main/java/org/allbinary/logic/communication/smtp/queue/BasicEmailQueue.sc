@@ -88,26 +88,26 @@ fn BasicEmailQueue__s_getInstance_0 ()
             return 0:i64
         _;
     return (BasicEmailQueue__sget_basicEmailQueue)
-# jsig BasicEmailQueue__m_offer_1__pO i64 i64 -> i64
-fn BasicEmailQueue__m_offer_1__pO (this p_emailInterface)
+# jsig BasicEmailQueue__m_offer_1__pO__xEmailInterface i64 i64 -> i64
+fn BasicEmailQueue__m_offer_1__pO__xEmailInterface (this p_emailInterface)
     returning i64
     let this = (jI this)
     let p_emailInterface = (jI p_emailInterface)
     local l_emailInterface : i64 = p_emailInterface
-    (jm_offer_1__hO this (deref l_emailInterface))
+    (jm_offer_1__hO__xAny this (deref l_emailInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_post_1__hO this (deref l_emailInterface))
+    (jm_post_1__hO__xEmailInterface this (deref l_emailInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 1:i64
-# jsig BasicEmailQueue__m_remove_1__pO i64 i64 -> i64
-fn BasicEmailQueue__m_remove_1__pO (this p_emailInterface)
+# jsig BasicEmailQueue__m_remove_1__pO__xEmailInterface i64 i64 -> i64
+fn BasicEmailQueue__m_remove_1__pO__xEmailInterface (this p_emailInterface)
     returning i64
     let this = (jI this)
     let p_emailInterface = (jI p_emailInterface)
     local l_emailInterface : i64 = p_emailInterface
-    (jm_remove_1__hO this (deref l_emailInterface))
+    (jm_remove_1__hO__xAny this (deref l_emailInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -116,14 +116,14 @@ fn BasicEmailQueue__m_remove_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig BasicEmailQueue__m_post_1__pO i64 i64 -> i64
-fn BasicEmailQueue__m_post_1__pO (this p_emailInterface)
+# jsig BasicEmailQueue__m_post_1__pO__xEmailInterface i64 i64 -> i64
+fn BasicEmailQueue__m_post_1__pO__xEmailInterface (this p_emailInterface)
     returning i64
     let this = (jI this)
     let p_emailInterface = (jI p_emailInterface)
     local l_emailInterface : i64 = p_emailInterface
-    if (jt (jm_send_1__hO this (deref l_emailInterface)))
-        (jm_remove_1__hO this (deref l_emailInterface))
+    if (jt (jm_send_1__hO__xEmailInterface this (deref l_emailInterface)))
+        (jm_remove_1__hO__xEmailInterface this (deref l_emailInterface))
         if ((deref jexc) != 0:i64)
             return 0:i64
         (jm_processAllUnsent_0 this)
@@ -139,19 +139,19 @@ fn BasicEmailQueue__m_processAllUnsent_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N69105 : bool = true
+    local jfirst_N69207 : bool = true
     loop ()
-        if (not (deref jfirst_N69105))
+        if (not (deref jfirst_N69207))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N69105 = false
+        jfirst_N69207 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_emailInterface : i64 = (jm_get_1__hI (BasicEmailQueue__uget_queueVector this) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        if (jt (jm_send_1__hO this (deref l_emailInterface)))
-            (jm_remove_1__hO this (deref l_emailInterface))
+        if (jt (jm_send_1__hO__xEmailInterface this (deref l_emailInterface)))
+            (jm_remove_1__hO__xEmailInterface this (deref l_emailInterface))
             if ((deref jexc) != 0:i64)
                 break;
             (jm_processAllUnsent_0 this)
@@ -162,8 +162,8 @@ fn BasicEmailQueue__m_processAllUnsent_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicEmailQueue__m_send_1__pO i64 i64 -> i64
-fn BasicEmailQueue__m_send_1__pO (this p_emailInterface)
+# jsig BasicEmailQueue__m_send_1__pO__xEmailInterface i64 i64 -> i64
+fn BasicEmailQueue__m_send_1__pO__xEmailInterface (this p_emailInterface)
     returning i64
     let this = (jI this)
     let p_emailInterface = (jI p_emailInterface)

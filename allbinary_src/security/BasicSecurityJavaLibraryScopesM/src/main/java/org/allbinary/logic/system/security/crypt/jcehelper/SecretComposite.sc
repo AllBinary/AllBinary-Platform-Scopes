@@ -63,21 +63,21 @@ fn SecretComposite__new_3 (p_secretKey p_cipher p_key)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig SecretComposite__m_encrypt_1__pA i64 i64 -> i64
-fn SecretComposite__m_encrypt_1__pA (this p_array)
+# jsig SecretComposite__m_encrypt_1__pA__xbyteA i64 i64 -> i64
+fn SecretComposite__m_encrypt_1__pA__xbyteA (this p_array)
     returning i64
     let this = (jI this)
     let p_array = (jI p_array)
     local l_array : i64 = p_array
-    l_array = (jm_mutilate_1__hA this (deref l_array))
+    l_array = (jm_mutilate_1__hA__xbyteA this (deref l_array))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_init_2__hUO (SecretComposite__uget_cipher this) (Cipher__sget_ENCRYPT_MODE) (SecretComposite__uget_secretKey this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (jm_doFinal_1__hA (SecretComposite__uget_cipher this) (deref l_array))
-# jsig SecretComposite__m_decrypt_1__pA i64 i64 -> i64
-fn SecretComposite__m_decrypt_1__pA (this p_array)
+    return (jm_doFinal_1__hA__xbyteA (SecretComposite__uget_cipher this) (deref l_array))
+# jsig SecretComposite__m_decrypt_1__pA__xbyteA i64 i64 -> i64
+fn SecretComposite__m_decrypt_1__pA__xbyteA (this p_array)
     returning i64
     let this = (jI this)
     let p_array = (jI p_array)
@@ -85,9 +85,9 @@ fn SecretComposite__m_decrypt_1__pA (this p_array)
     (jm_init_2__hUO (SecretComposite__uget_cipher this) (Cipher__sget_DECRYPT_MODE) (SecretComposite__uget_secretKey this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (jm_mutilate_1__hU this (jm_doFinal_1__hA (SecretComposite__uget_cipher this) (deref l_array)))
-# jsig SecretComposite__m_mutilate_1__pA i64 i64 -> i64
-fn SecretComposite__m_mutilate_1__pA (this p_array)
+    return (jm_mutilate_1__hU this (jm_doFinal_1__hA__xbyteA (SecretComposite__uget_cipher this) (deref l_array)))
+# jsig SecretComposite__m_mutilate_1__pA__xbyteA i64 i64 -> i64
+fn SecretComposite__m_mutilate_1__pA__xbyteA (this p_array)
     returning i64
     let this = (jI this)
     let p_array = (jI p_array)
@@ -105,7 +105,7 @@ fn SecretComposite__m_mutilate_1__pA (this p_array)
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((jt (jb ((deref l_value) < 8:i64))) and (jt (jb ((deref l_value) > 0:i64))))))
-            l_array = (jm_xorByte_2__hAI (SecretComposite__uget_byteUtil this) (deref l_array) (deref l_value))
+            l_array = (jm_xorByte_2__hAI__xbyteA_int (SecretComposite__uget_byteUtil this) (deref l_array) (deref l_value))
             if ((deref jexc) != 0:i64)
                 break;
             _;

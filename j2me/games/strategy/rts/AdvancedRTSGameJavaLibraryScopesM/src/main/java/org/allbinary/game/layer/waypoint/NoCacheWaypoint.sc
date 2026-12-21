@@ -55,13 +55,13 @@ fn NoCacheWaypoint__new_2 (p_ownerLayer p_sound)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig NoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO i64 i64 -> i64
-fn NoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO (this p_allBinaryGameLayerManager)
+# jsig NoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager i64 i64 -> i64
+fn NoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this p_allBinaryGameLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryGameLayerManager = (jI p_allBinaryGameLayerManager)
     local l_allBinaryGameLayerManager : i64 = p_allBinaryGameLayerManager
-    (WaypointBase__m_setAllBinaryGameLayerManager_1__hO this (deref l_allBinaryGameLayerManager))
+    (WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager this (deref l_allBinaryGameLayerManager))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -70,22 +70,22 @@ fn NoCacheWaypoint__m_releaseCachedPaths_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig NoCacheWaypoint__m_getPathsListFromCacheOnly_1__pO i64 i64 -> i64
-fn NoCacheWaypoint__m_getPathsListFromCacheOnly_1__pO (this p_geographicMapCellPosition)
+# jsig NoCacheWaypoint__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn NoCacheWaypoint__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition (this p_geographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_geographicMapCellPosition = (jI p_geographicMapCellPosition)
     local l_geographicMapCellPosition : i64 = p_geographicMapCellPosition
     return (jm_getImmutableInstance_0 (BasicArrayListUtil__s_getInstance_0))
-# jsig NoCacheWaypoint__m_getPathsListRunnable_1__pO i64 i64 -> i64
-fn NoCacheWaypoint__m_getPathsListRunnable_1__pO (this p_geographicMapCellPosition)
+# jsig NoCacheWaypoint__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn NoCacheWaypoint__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition (this p_geographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_geographicMapCellPosition = (jI p_geographicMapCellPosition)
     local l_geographicMapCellPosition : i64 = p_geographicMapCellPosition
-    return (jm_createPaths_1__hO this (deref l_geographicMapCellPosition))
-# jsig NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO i64 i64 -> i64
-fn NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO (this p_startGeographicMapCellPosition)
+    return (jm_createPaths_1__hO__xGeographicMapCellPosition this (deref l_geographicMapCellPosition))
+# jsig NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition (this p_startGeographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_startGeographicMapCellPosition = (jI p_startGeographicMapCellPosition)
@@ -93,17 +93,17 @@ fn NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO (this p_startGeograp
     local l_endList : i64 = (jm_getEndGeographicMapCellPositionList_0 (NoCacheWaypoint__uget_ownerLayer this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_endGeographicMapCellPosition : i64 = (jm_getRandom_1__hO (BasicArrayListUtil__s_getInstance_0) (deref l_endList))
+    local l_endGeographicMapCellPosition : i64 = (jm_getRandom_1__hO__xBasicArrayList (BasicArrayListUtil__s_getInstance_0) (deref l_endList))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_startGeographicMapCellPosition) == (deref l_endGeographicMapCellPosition))))
         local l_index : i64 = (ji ((jm_size_0 (deref l_endList)) - 1:i64))
-        local jfirst_N79718 : bool = true
+        local jfirst_N79739 : bool = true
         loop ()
-            if (not (deref jfirst_N79718))
+            if (not (deref jfirst_N79739))
                 l_index = (ji ((deref l_index) - 1:i64))
                 _;
-            jfirst_N79718 = false
+            jfirst_N79739 = false
             if (not (jt (jb ((deref l_index) >= 0:i64))))
                 break;
             l_endGeographicMapCellPosition = (jm_get_1__hI (deref l_endList) (deref l_index))
@@ -116,13 +116,13 @@ fn NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO (this p_startGeograp
             return 0:i64
         _;
     return (deref l_endGeographicMapCellPosition)
-# jsig NoCacheWaypoint__m_createPaths_1__pO i64 i64 -> i64
-fn NoCacheWaypoint__m_createPaths_1__pO (this p_startGeographicMapCellPosition)
+# jsig NoCacheWaypoint__m_createPaths_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn NoCacheWaypoint__m_createPaths_1__pO__xGeographicMapCellPosition (this p_startGeographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_startGeographicMapCellPosition = (jI p_startGeographicMapCellPosition)
     local l_startGeographicMapCellPosition : i64 = p_startGeographicMapCellPosition
-    local l_endGeographicMapCellPosition : i64 = (jm_getEndGeographicMapCellPosition_1__hO this (deref l_startGeographicMapCellPosition))
+    local l_endGeographicMapCellPosition : i64 = (jm_getEndGeographicMapCellPosition_1__hO__xGeographicMapCellPosition this (deref l_startGeographicMapCellPosition))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_endGeographicMapCellPosition) == 0:i64)))
@@ -159,10 +159,10 @@ fn NoCacheWaypoint__m_createPaths_1__pO (this p_startGeographicMapCellPosition)
     (jr_aset (jr_aget (deref l_customMapArray) (jm_getRow_0 (deref l_endGeographicMapCellPosition))) (jm_getColumn_0 (deref l_endGeographicMapCellPosition)) (jm_getEndType_0 (deref l_raceTrackGeographicMapCellTypeFactory)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_pathFindingInfo : i64 = (jm_getInstancePathFindingInfo_2__hOA (PathFindingInfoFactory__s_getInstance_0) (deref l_raceTrackGeographicMap) (deref l_customMapArray))
+    local l_pathFindingInfo : i64 = (jm_getInstancePathFindingInfo_2__hOA__xRaceTrackGeographicMap_intAA (PathFindingInfoFactory__s_getInstance_0) (deref l_raceTrackGeographicMap) (deref l_customMapArray))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_list : i64 = (jm_getInstanceNoCache_3__hOOI (PathGenerator__s_getInstance_0) (deref l_geographicMapInterface) (deref l_pathFindingInfo) 2:i64)
+    local l_list : i64 = (jm_getInstanceNoCache_3__hOOI__xBasicGeographicMap_PathFindingInfo_int (PathGenerator__s_getInstance_0) (deref l_geographicMapInterface) (deref l_pathFindingInfo) 2:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((jm_size_0 (deref l_list)) < 1:i64)))
@@ -171,8 +171,8 @@ fn NoCacheWaypoint__m_createPaths_1__pO (this p_startGeographicMapCellPosition)
             return 0:i64
         _;
     return (deref l_list)
-# jsig NoCacheWaypoint__m_onEvent_1__pO i64 i64 -> i64
-fn NoCacheWaypoint__m_onEvent_1__pO (this p_eventObject)
+# jsig NoCacheWaypoint__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn NoCacheWaypoint__m_onEvent_1__pO__xAllBinaryEventObject (this p_eventObject)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
@@ -181,8 +181,8 @@ fn NoCacheWaypoint__m_onEvent_1__pO (this p_eventObject)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NoCacheWaypoint__m_onBuildingEvent_1__pO i64 i64 -> i64
-fn NoCacheWaypoint__m_onBuildingEvent_1__pO (this p_event)
+# jsig NoCacheWaypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent i64 i64 -> i64
+fn NoCacheWaypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent (this p_event)
     returning i64
     let this = (jI this)
     let p_event = (jI p_event)
@@ -196,8 +196,8 @@ fn NoCacheWaypoint__m_reset_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NoCacheWaypoint__m_visit_1__pO i64 i64 -> i64
-fn NoCacheWaypoint__m_visit_1__pO (this p_unitLayer)
+# jsig NoCacheWaypoint__m_visit_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn NoCacheWaypoint__m_visit_1__pO__xPathFindingLayerInterface (this p_unitLayer)
     returning i64
     let this = (jI this)
     let p_unitLayer = (jI p_unitLayer)
@@ -217,7 +217,7 @@ fn NoCacheWaypoint__m_visit_1__pO (this p_unitLayer)
                 if ((deref jexc) != 0:i64)
                     break;
                 if (jt (jm_isDestroyed_0 (deref l_rtsLayer)))
-                    (jm_remove_1__hO (jm_getConnectedWaypointList_0 this) (deref l_rtsLayer))
+                    (jm_remove_1__hO__xCollidableDestroyableDamageableLayer (jm_getConnectedWaypointList_0 this) (deref l_rtsLayer))
                     if ((deref jexc) != 0:i64)
                         break;
                     _;
@@ -225,7 +225,7 @@ fn NoCacheWaypoint__m_visit_1__pO (this p_unitLayer)
                     (jm_handleCost_1__hO (deref l_unitLayer) (NoCacheWaypoint__uget_ownerLayer this))
                     if ((deref jexc) != 0:i64)
                         break;
-                    (jm_insertWaypoint_2__hIO (deref l_unitWaypointBehavior) 0:i64 (deref l_rtsLayer))
+                    (jm_insertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer (deref l_unitWaypointBehavior) 0:i64 (deref l_rtsLayer))
                     if ((deref jexc) != 0:i64)
                         break;
                     break;

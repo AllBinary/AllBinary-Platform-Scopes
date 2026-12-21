@@ -65,15 +65,15 @@ fn WaypointRunnableLogHelper__s_getInstance_0 ()
     returning i64
     (WaypointRunnableLogHelper__clinit)
     return (WaypointRunnableLogHelper__sget_instance)
-# jsig WaypointRunnableLogHelper__m_start_1__pO i64 i64 -> i64
-fn WaypointRunnableLogHelper__m_start_1__pO (this p_pathFindingLayerInterface)
+# jsig WaypointRunnableLogHelper__m_start_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn WaypointRunnableLogHelper__m_start_1__pO__xPathFindingLayerInterface (this p_pathFindingLayerInterface)
     returning i64
     let this = (jI this)
     let p_pathFindingLayerInterface = (jI p_pathFindingLayerInterface)
     local l_pathFindingLayerInterface : i64 = p_pathFindingLayerInterface
     return 0:i64
-# jsig WaypointRunnableLogHelper__m_end_1__pO i64 i64 -> i64
-fn WaypointRunnableLogHelper__m_end_1__pO (this p_pathFindingLayerInterface)
+# jsig WaypointRunnableLogHelper__m_end_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn WaypointRunnableLogHelper__m_end_1__pO__xPathFindingLayerInterface (this p_pathFindingLayerInterface)
     returning i64
     let this = (jI this)
     let p_pathFindingLayerInterface = (jI p_pathFindingLayerInterface)

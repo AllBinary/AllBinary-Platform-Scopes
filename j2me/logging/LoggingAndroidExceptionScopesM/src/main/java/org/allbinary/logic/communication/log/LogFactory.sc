@@ -82,5 +82,5 @@ fn LogFactory__s_getInstanceSE_4__pSSSO (p_specialMessage p_className p_function
     local l_className : i64 = p_className
     local l_functionName : i64 = p_functionName
     local l_exception : i64 = p_exception
-    return (LogFactory__s_getInstance_4__hSSSO (deref l_specialMessage) (deref l_className) (deref l_functionName) (deref l_exception))
+    return (LogFactory__s_getInstance_4__hSSSO__xString_String_String_Any (deref l_specialMessage) (deref l_className) (deref l_functionName) (deref l_exception))
 

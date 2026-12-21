@@ -50,8 +50,8 @@ fn AllBinaryRendererBase3__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AllBinaryRendererBase3__m_update_1__pO i64 i64 -> i64
-fn AllBinaryRendererBase3__m_update_1__pO (this p_gl)
+# jsig AllBinaryRendererBase3__m_update_1__pO__xGL10 i64 i64 -> i64
+fn AllBinaryRendererBase3__m_update_1__pO__xGL10 (this p_gl)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -62,7 +62,7 @@ fn AllBinaryRendererBase3__m_update_1__pO (this p_gl)
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jb ((deref l_openGLESImage) != 0:i64)))
-                (jm_set_1__hO (deref l_openGLESImage) (deref l_gl))
+                (jm_set_1__hO__xGL10 (deref l_openGLESImage) (deref l_gl))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
@@ -72,13 +72,13 @@ fn AllBinaryRendererBase3__m_update_1__pO (this p_gl)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AllBinaryRendererBase3__m_add_1__pO i64 i64 -> i64
-fn AllBinaryRendererBase3__m_add_1__pO (this p_image)
+# jsig AllBinaryRendererBase3__m_add_1__pO__xImage i64 i64 -> i64
+fn AllBinaryRendererBase3__m_add_1__pO__xImage (this p_image)
     returning i64
     let this = (jI this)
     let p_image = (jI p_image)
     local l_image : i64 = p_image
-    (jm_add_1__hO (AllBinaryRendererBase3__uget_list this) (deref l_image))
+    (jm_add_1__hO__xImage (AllBinaryRendererBase3__uget_list this) (deref l_image))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

@@ -46,8 +46,8 @@ fn NumberLayersSequenceAIFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO i64 i64 i64 i64 i64 -> i64
-fn NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO (this p_numberOfEnemiesLeft p_artificialIntelligenceInterface p_ownerLayerInterface p_gameInput)
+# jsig NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO__xint_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput i64 i64 i64 i64 i64 -> i64
+fn NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO__xint_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput (this p_numberOfEnemiesLeft p_artificialIntelligenceInterface p_ownerLayerInterface p_gameInput)
     returning i64
     let this = (jI this)
     let p_numberOfEnemiesLeft = (jI p_numberOfEnemiesLeft)

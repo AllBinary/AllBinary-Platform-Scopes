@@ -69,8 +69,8 @@ fn BasicGeographicMapUtil__s_getInstance_0 ()
     returning i64
     (BasicGeographicMapUtil__clinit)
     return (BasicGeographicMapUtil__sget_instance)
-# jsig BasicGeographicMapUtil__m_getBorderingRow_2__pIO i64 i64 i64 -> i64
-fn BasicGeographicMapUtil__m_getBorderingRow_2__pIO (this p_direction p_oldGeographicMapCellPosition)
+# jsig BasicGeographicMapUtil__m_getBorderingRow_2__pIO__xint_GeographicMapCellPosition i64 i64 i64 -> i64
+fn BasicGeographicMapUtil__m_getBorderingRow_2__pIO__xint_GeographicMapCellPosition (this p_direction p_oldGeographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_direction = (jI p_direction)
@@ -104,8 +104,8 @@ fn BasicGeographicMapUtil__m_getBorderingRow_2__pIO (this p_direction p_oldGeogr
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicGeographicMapUtil__m_getBorderingColumn_2__pIO i64 i64 i64 -> i64
-fn BasicGeographicMapUtil__m_getBorderingColumn_2__pIO (this p_direction p_oldGeographicMapCellPosition)
+# jsig BasicGeographicMapUtil__m_getBorderingColumn_2__pIO__xint_GeographicMapCellPosition i64 i64 i64 -> i64
+fn BasicGeographicMapUtil__m_getBorderingColumn_2__pIO__xint_GeographicMapCellPosition (this p_direction p_oldGeographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_direction = (jI p_direction)
@@ -139,8 +139,8 @@ fn BasicGeographicMapUtil__m_getBorderingColumn_2__pIO (this p_direction p_oldGe
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicGeographicMapUtil__m_isSameCellPosition_2__pOO i64 i64 i64 -> i64
-fn BasicGeographicMapUtil__m_isSameCellPosition_2__pOO (this p_fromGeographicMapCellPosition p_toGeographicMapCellPosition)
+# jsig BasicGeographicMapUtil__m_isSameCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition i64 i64 i64 -> i64
+fn BasicGeographicMapUtil__m_isSameCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition (this p_fromGeographicMapCellPosition p_toGeographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_fromGeographicMapCellPosition = (jI p_fromGeographicMapCellPosition)
@@ -163,8 +163,8 @@ fn BasicGeographicMapUtil__m_isSameCellPosition_2__pOO (this p_fromGeographicMap
         return 1:i64
     else
         return 0:i64
-# jsig BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA i64 i64 -> i64
-fn BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA (this p_geographicMapInterfaceArray)
+# jsig BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA__xBasicGeographicMapA i64 i64 -> i64
+fn BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA__xBasicGeographicMapA (this p_geographicMapInterfaceArray)
     returning i64
     let this = (jI this)
     let p_geographicMapInterfaceArray = (jI p_geographicMapInterfaceArray)
@@ -172,9 +172,9 @@ fn BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA (this p_geogra
     local l_tiledLayerArray : i64 = (jr_newArray (jr_alen (deref l_geographicMapInterfaceArray)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (jm_getAllBinaryTiledLayerArray_3__hAAI this (deref l_geographicMapInterfaceArray) (deref l_tiledLayerArray) 0:i64)
-# jsig BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI i64 i64 i64 i64 -> i64
-fn BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI (this p_geographicMapInterfaceArray p_tiledLayerArray p_startIndex)
+    return (jm_getAllBinaryTiledLayerArray_3__hAAI__xBasicGeographicMapA_LayerA_int this (deref l_geographicMapInterfaceArray) (deref l_tiledLayerArray) 0:i64)
+# jsig BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI__xBasicGeographicMapA_LayerA_int i64 i64 i64 i64 -> i64
+fn BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI__xBasicGeographicMapA_LayerA_int (this p_geographicMapInterfaceArray p_tiledLayerArray p_startIndex)
     returning i64
     let this = (jI this)
     let p_geographicMapInterfaceArray = (jI p_geographicMapInterfaceArray)
@@ -202,8 +202,8 @@ fn BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI (this p_geograp
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_tiledLayerArray)
-# jsig BasicGeographicMapUtil__m_move_3__pAII i64 i64 i64 i64 -> i64
-fn BasicGeographicMapUtil__m_move_3__pAII (this p_geographicMapInterfaceArray p_dx p_dy)
+# jsig BasicGeographicMapUtil__m_move_3__pAII__xBasicGeographicMapA_int_int i64 i64 i64 i64 -> i64
+fn BasicGeographicMapUtil__m_move_3__pAII__xBasicGeographicMapA_int_int (this p_geographicMapInterfaceArray p_dx p_dy)
     returning i64
     let this = (jI this)
     let p_geographicMapInterfaceArray = (jI p_geographicMapInterfaceArray)
@@ -230,8 +230,8 @@ fn BasicGeographicMapUtil__m_move_3__pAII (this p_geographicMapInterfaceArray p_
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicGeographicMapUtil__m_setPosition_3__pAII i64 i64 i64 i64 -> i64
-fn BasicGeographicMapUtil__m_setPosition_3__pAII (this p_geographicMapInterfaceArray p_x p_y)
+# jsig BasicGeographicMapUtil__m_setPosition_3__pAII__xBasicGeographicMapA_int_int i64 i64 i64 i64 -> i64
+fn BasicGeographicMapUtil__m_setPosition_3__pAII__xBasicGeographicMapA_int_int (this p_geographicMapInterfaceArray p_x p_y)
     returning i64
     let this = (jI this)
     let p_geographicMapInterfaceArray = (jI p_geographicMapInterfaceArray)

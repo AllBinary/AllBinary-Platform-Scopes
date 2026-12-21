@@ -130,7 +130,7 @@ fn CompoundContextTransformInfoObjectConfig__m_get_0 (this)
     local l_httpTransformInfoInterface : i64 = (jm_getTransformInfoInterface_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_templateNameOverride : i64 = (jm_getNonNull_1__hO (StringUtil__s_getInstance_0) (jm_get_1__hS (jm_getPropertiesHashMap_0 (deref l_httpTransformInfoInterface)) (jgetf_PARTIAL (TransformInfoData__s_getInstance_0))))
+    local l_templateNameOverride : i64 = (jm_getNonNull_1__hO__xString (StringUtil__s_getInstance_0) (jm_get_1__hS (jm_getPropertiesHashMap_0 (deref l_httpTransformInfoInterface)) (jgetf_PARTIAL (TransformInfoData__s_getInstance_0))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_stringBuffer : i64 = (StringMaker__new_0)
@@ -168,12 +168,12 @@ fn CompoundContextTransformInfoObjectConfig__m_get_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N73973 : bool = true
+    local jfirst_N75101 : bool = true
     loop ()
-        if (not (deref jfirst_N73973))
+        if (not (deref jfirst_N75101))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N73973 = false
+        jfirst_N75101 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_objectConfigTransformInfoDomNode : i64 = (jm_get_1__hI (deref l_viewVector) (deref l_index))

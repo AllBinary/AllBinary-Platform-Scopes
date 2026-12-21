@@ -60,8 +60,8 @@ fn XmlRpcRemoteLicenseRegistrationClient__new_1 (p_clientInfo)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig XmlRpcRemoteLicenseRegistrationClient__m_get_2__pOO i64 i64 i64 -> i64
-fn XmlRpcRemoteLicenseRegistrationClient__m_get_2__pOO (this p_anyType p_cryptInterface)
+# jsig XmlRpcRemoteLicenseRegistrationClient__m_get_2__pOO__xAny_CryptInterface i64 i64 i64 -> i64
+fn XmlRpcRemoteLicenseRegistrationClient__m_get_2__pOO__xAny_CryptInterface (this p_anyType p_cryptInterface)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
@@ -105,7 +105,7 @@ fn XmlRpcRemoteLicenseRegistrationClient__m_get_2__pOO (this p_anyType p_cryptIn
         local l_xmlRpcClient : i64 = (XmlRpcClient__new_1 (deref l_serverUrl))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_setClient_1__hO this (deref l_xmlRpcClient))
+        (jm_setClient_1__hO__xXmlRpcClient this (deref l_xmlRpcClient))
         if ((deref jexc) != 0:i64)
             break;
         (jm_setBasicAuthentication_2__hSS (deref l_xmlRpcClient) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)))
@@ -115,7 +115,7 @@ fn XmlRpcRemoteLicenseRegistrationClient__m_get_2__pOO (this p_anyType p_cryptIn
         (jm_putF_3__hSOS (XmlRpcRemoteLicenseRegistrationClient__uget_logUtil this) (jr_concat (jr_strOf (XmlRpcRemoteLicenseRegistrationClient__uget_CLIENT_INFO this)) (jm_toString_0 (deref l_hashtable))) this (jgetf_GET (XmlRpcRemoteLicenseRegistrationClient__uget_commonStrings this)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (deref l_param) (deref l_hashtable))
+        (jm_add_1__hO__xABHashtable (deref l_param) (deref l_hashtable))
         if ((deref jexc) != 0:i64)
             break;
         local l_result : i64 = (jm_executeWithCrypt_3__hUOO (deref l_xmlRpcClient) (jm_getRemoteMethod_0 this) (deref l_param) (deref l_cryptInterface))
@@ -133,7 +133,7 @@ fn XmlRpcRemoteLicenseRegistrationClient__m_get_2__pOO (this p_anyType p_cryptIn
         if ((deref jexc) != 0:i64)
             return 0:i64
         if (jt (jnot (jm_startsWith_1__hU (jm_getMessage_0 (deref l_e)) (XmlRpcRemoteLicenseRegistrationClient__uget_HOST_NOT_RESOLVED this))))
-            return (jm_tryAnother_1__hO this (deref l_anyType))
+            return (jm_tryAnother_1__hO__xAny this (deref l_anyType))
         else
             (jthrow (Exception__new_1 (XmlRpcRemoteLicenseRegistrationClient__uget_HOST_NOT_RESOLVED_MSG this)))
             if ((deref jexc) != 0:i64)
@@ -147,7 +147,7 @@ fn XmlRpcRemoteLicenseRegistrationClient__m_get_2__pOO (this p_anyType p_cryptIn
             (jm_put_4__hUOSU (XmlRpcRemoteLicenseRegistrationClient__uget_logUtil this) (XmlRpcRemoteLicenseRegistrationClient__uget_SERVER_REPORTED_ERROR this) this (jgetf_GET (XmlRpcRemoteLicenseRegistrationClient__uget_commonStrings this)) (deref l_e))
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            return (jm_tryAnother_1__hO this (deref l_anyType))
+            return (jm_tryAnother_1__hO__xAny this (deref l_anyType))
         else
             if (((deref jexc) != 0:i64) and (jr_catch (deref jcid_Exception)))
                 local l_e : i64 = (deref jexc)
@@ -155,7 +155,7 @@ fn XmlRpcRemoteLicenseRegistrationClient__m_get_2__pOO (this p_anyType p_cryptIn
                 (jm_put_4__hUOSU (XmlRpcRemoteLicenseRegistrationClient__uget_logUtil this) (XmlRpcRemoteLicenseRegistrationClient__uget_UNKNOWN_ERROR this) this (jgetf_GET (XmlRpcRemoteLicenseRegistrationClient__uget_commonStrings this)) (deref l_e))
                 if ((deref jexc) != 0:i64)
                     return 0:i64
-                return (jm_tryAnother_1__hO this (deref l_anyType))
+                return (jm_tryAnother_1__hO__xAny this (deref l_anyType))
             _;
         _;
     if ((deref jexc) != 0:i64)

@@ -86,12 +86,12 @@ fn WeaponLayerArrayLayerCircularStaticPool__m_init_0 (this)
     returning i64
     let this = (jI this)
     local l_index : i64 = 0:i64
-    local jfirst_N72117 : bool = true
+    local jfirst_N72138 : bool = true
     loop ()
-        if (not (deref jfirst_N72117))
+        if (not (deref jfirst_N72138))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N72117 = false
+        jfirst_N72138 = false
         if (not (jt (jb ((deref l_index) < (WeaponLayerArrayLayerCircularStaticPool__uget_MAX this)))))
             break;
         (jr_aset (WeaponLayerArrayLayerCircularStaticPool__uget_WEAPONLAYER_ARRAY this) (deref l_index) (jr_newArray 1:i64))

@@ -47,8 +47,8 @@ fn IntArrayUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig IntArrayUtil__s_toString_1__pA i64 -> i64
-fn IntArrayUtil__s_toString_1__pA (p_array)
+# jsig IntArrayUtil__s_toString_1__pA__xintA i64 -> i64
+fn IntArrayUtil__s_toString_1__pA__xintA (p_array)
     returning i64
     let p_array = (jI p_array)
     (IntArrayUtil__clinit)
@@ -77,8 +77,8 @@ fn IntArrayUtil__s_toString_1__pA (p_array)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jm_toString_0 (deref l_stringBuffer))
-# jsig IntArrayUtil__s_toString_1__pA i64 -> i64
-fn IntArrayUtil__s_toString_1__pA (p_array)
+# jsig IntArrayUtil__s_toString_1__pA__xintAA i64 -> i64
+fn IntArrayUtil__s_toString_1__pA__xintAA (p_array)
     returning i64
     let p_array = (jI p_array)
     (IntArrayUtil__clinit)
@@ -130,8 +130,8 @@ fn IntArrayUtil__s_toString_1__pA (p_array)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jm_toString_0 (deref l_stringBuffer))
-# jsig IntArrayUtil__s_toString_1__pA i64 -> i64
-fn IntArrayUtil__s_toString_1__pA (p_array)
+# jsig IntArrayUtil__s_toString_1__pA__xintAAA i64 -> i64
+fn IntArrayUtil__s_toString_1__pA__xintAAA (p_array)
     returning i64
     let p_array = (jI p_array)
     (IntArrayUtil__clinit)

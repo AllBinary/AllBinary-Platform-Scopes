@@ -65,40 +65,30 @@ fn InGameMenuBehavior__s_getInstance_0 ()
     returning i64
     (InGameMenuBehavior__clinit)
     return (InGameMenuBehavior__sget_instanceC)
-# jsig InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO i64 i64 i64 -> i64
-fn InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO (this p_allBinaryGameCanvas p_displayChangeEvent)
+# jsig InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO__xAllBinaryGameCanvas_DisplayChangeEvent i64 i64 i64 -> i64
+fn InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO__xAllBinaryGameCanvas_DisplayChangeEvent (this p_allBinaryGameCanvas p_displayChangeEvent)
     returning i64
     let this = (jI this)
     let p_allBinaryGameCanvas = (jI p_allBinaryGameCanvas)
     let p_displayChangeEvent = (jI p_displayChangeEvent)
     local l_allBinaryGameCanvas : i64 = p_allBinaryGameCanvas
     local l_displayChangeEvent : i64 = p_displayChangeEvent
-    (jm_updateMenuFromEvent_1__hO (deref l_allBinaryGameCanvas) (deref l_displayChangeEvent))
+    (jm_updateMenuFromEvent_1__hO__xDisplayChangeEvent (deref l_allBinaryGameCanvas) (deref l_displayChangeEvent))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InGameMenuBehavior__m_initSpecialPaint_1__pO i64 i64 -> i64
-fn InGameMenuBehavior__m_initSpecialPaint_1__pO (this p_allBinaryGameCanvas)
+# jsig InGameMenuBehavior__m_initSpecialPaint_1__pO__xAllBinaryGameCanvas i64 i64 -> i64
+fn InGameMenuBehavior__m_initSpecialPaint_1__pO__xAllBinaryGameCanvas (this p_allBinaryGameCanvas)
     returning i64
     let this = (jI this)
     let p_allBinaryGameCanvas = (jI p_allBinaryGameCanvas)
     local l_allBinaryGameCanvas : i64 = p_allBinaryGameCanvas
-    (jm_setNonBotPaintableP_1__hO (deref l_allBinaryGameCanvas) (GameCanvasNonBotPaintable__new_1 (deref l_allBinaryGameCanvas)))
+    (jm_setNonBotPaintableP_1__hO__xGameCanvasNonBotPaintable (deref l_allBinaryGameCanvas) (GameCanvasNonBotPaintable__new_1 (deref l_allBinaryGameCanvas)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InGameMenuBehavior__m_initMenu_1__pO i64 i64 -> i64
-fn InGameMenuBehavior__m_initMenu_1__pO (this p_allBinaryGameCanvas)
-    returning i64
-    let this = (jI this)
-    let p_allBinaryGameCanvas = (jI p_allBinaryGameCanvas)
-    local l_allBinaryGameCanvas : i64 = p_allBinaryGameCanvas
-    (jm_initMenu2_0 (deref l_allBinaryGameCanvas))
-    if ((deref jexc) != 0:i64)
-        return 0:i64
-    return 0:i64
-# jsig InGameMenuBehavior__m_updateMenu_1__pO i64 i64 -> i64
-fn InGameMenuBehavior__m_updateMenu_1__pO (this p_allBinaryGameCanvas)
+# jsig InGameMenuBehavior__m_initMenu_1__pO__xAllBinaryGameCanvas i64 i64 -> i64
+fn InGameMenuBehavior__m_initMenu_1__pO__xAllBinaryGameCanvas (this p_allBinaryGameCanvas)
     returning i64
     let this = (jI this)
     let p_allBinaryGameCanvas = (jI p_allBinaryGameCanvas)
@@ -107,8 +97,18 @@ fn InGameMenuBehavior__m_updateMenu_1__pO (this p_allBinaryGameCanvas)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InGameMenuBehavior__m_popupMenu_1__pO i64 i64 -> i64
-fn InGameMenuBehavior__m_popupMenu_1__pO (this p_allBinaryGameCanvas)
+# jsig InGameMenuBehavior__m_updateMenu_1__pO__xAllBinaryGameCanvas i64 i64 -> i64
+fn InGameMenuBehavior__m_updateMenu_1__pO__xAllBinaryGameCanvas (this p_allBinaryGameCanvas)
+    returning i64
+    let this = (jI this)
+    let p_allBinaryGameCanvas = (jI p_allBinaryGameCanvas)
+    local l_allBinaryGameCanvas : i64 = p_allBinaryGameCanvas
+    (jm_initMenu2_0 (deref l_allBinaryGameCanvas))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return 0:i64
+# jsig InGameMenuBehavior__m_popupMenu_1__pO__xAllBinaryGameCanvas i64 i64 -> i64
+fn InGameMenuBehavior__m_popupMenu_1__pO__xAllBinaryGameCanvas (this p_allBinaryGameCanvas)
     returning i64
     let this = (jI this)
     let p_allBinaryGameCanvas = (jI p_allBinaryGameCanvas)
@@ -117,8 +117,8 @@ fn InGameMenuBehavior__m_popupMenu_1__pO (this p_allBinaryGameCanvas)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InGameMenuBehavior__m_closeMenu_1__pO i64 i64 -> i64
-fn InGameMenuBehavior__m_closeMenu_1__pO (this p_allBinaryGameCanvas)
+# jsig InGameMenuBehavior__m_closeMenu_1__pO__xAllBinaryGameCanvas i64 i64 -> i64
+fn InGameMenuBehavior__m_closeMenu_1__pO__xAllBinaryGameCanvas (this p_allBinaryGameCanvas)
     returning i64
     let this = (jI this)
     let p_allBinaryGameCanvas = (jI p_allBinaryGameCanvas)

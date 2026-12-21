@@ -95,8 +95,8 @@ fn ViewPosition__m_getZ2_0 (this)
     returning i64
     let this = (jI this)
     return (ji (jladd (jm_getZ_0 this) (jm_getDepth_0 (ViewPosition__uget_allbinaryLayer this))))
-# jsig ViewPosition__m_setAllbinaryLayer_1__pO i64 i64 -> i64
-fn ViewPosition__m_setAllbinaryLayer_1__pO (this p_allbinaryLayer)
+# jsig ViewPosition__m_setAllbinaryLayer_1__pO__xAny i64 i64 -> i64
+fn ViewPosition__m_setAllbinaryLayer_1__pO__xAny (this p_allbinaryLayer)
     returning i64
     let this = (jI this)
     let p_allbinaryLayer = (jI p_allbinaryLayer)

@@ -51,7 +51,7 @@ fn ImageArrayAnimation__init_2 (this p_imageArray p_animationBehavior)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (ImageArrayAnimation__initFields this)
-    (jm_setImageArray_1__hA this (deref l_imageArray))
+    (jm_setImageArray_1__hA__xImageA this (deref l_imageArray))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -107,8 +107,8 @@ fn ImageArrayAnimation__m_getSize_0 (this)
     returning i64
     let this = (jI this)
     return (ImageArrayAnimation__uget_totalFrames this)
-# jsig ImageArrayAnimation__m_setSequence_1__pA i64 i64 -> i64
-fn ImageArrayAnimation__m_setSequence_1__pA (this p_sequence)
+# jsig ImageArrayAnimation__m_setSequence_1__pA__xintA i64 i64 -> i64
+fn ImageArrayAnimation__m_setSequence_1__pA__xintA (this p_sequence)
     returning i64
     let this = (jI this)
     let p_sequence = (jI p_sequence)
@@ -131,8 +131,8 @@ fn ImageArrayAnimation__m_getImageArray_0 (this)
     returning i64
     let this = (jI this)
     return (ImageArrayAnimation__uget_imageArray this)
-# jsig ImageArrayAnimation__m_setImageArray_1__pA i64 i64 -> i64
-fn ImageArrayAnimation__m_setImageArray_1__pA (this p_imageArray)
+# jsig ImageArrayAnimation__m_setImageArray_1__pA__xImageA i64 i64 -> i64
+fn ImageArrayAnimation__m_setImageArray_1__pA__xImageA (this p_imageArray)
     returning i64
     let this = (jI this)
     let p_imageArray = (jI p_imageArray)
@@ -143,8 +143,8 @@ fn ImageArrayAnimation__m_setImageArray_1__pA (this p_imageArray)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImageArrayAnimation__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn ImageArrayAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig ImageArrayAnimation__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn ImageArrayAnimation__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

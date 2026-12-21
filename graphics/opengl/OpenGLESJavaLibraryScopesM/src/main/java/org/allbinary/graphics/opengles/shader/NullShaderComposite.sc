@@ -126,8 +126,8 @@ fn NullShaderComposite_1__new_9 (p_jouter a1 a2 a3 a4 a5 a6 a7 a8)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig NullShaderComposite_1__m_init_1__pO i64 i64 -> i64
-fn NullShaderComposite_1__m_init_1__pO (this p_gl)
+# jsig NullShaderComposite_1__m_init_1__pO__xGL10 i64 i64 -> i64
+fn NullShaderComposite_1__m_init_1__pO__xGL10 (this p_gl)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)

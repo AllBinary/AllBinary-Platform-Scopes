@@ -303,7 +303,7 @@ fn BasicStoreFront__m_getSubStores_0 (this)
         local l_tokenizer : i64 = (Tokenizer__new_1 (jgetf_SEMICOLON (CommonSeps__s_getInstance_0)))
         if ((deref jexc) != 0:i64)
             break;
-        local l_subStoreVector : i64 = (jm_getTokensFromString_2__hSO (deref l_tokenizer) (BasicStoreFront__uget_subStores this) (BasicArrayListD__new_0))
+        local l_subStoreVector : i64 = (jm_getTokensFromString_2__hSO__xString_BasicArrayListD (deref l_tokenizer) (BasicStoreFront__uget_subStores this) (BasicArrayListD__new_0))
         if ((deref jexc) != 0:i64)
             break;
         return (deref l_subStoreVector)

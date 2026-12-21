@@ -72,8 +72,8 @@ fn UnitItemArrayFactory__new_1 (p_resources)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig UnitItemArrayFactory__m_createFlagItem_2__pOO i64 i64 i64 -> i64
-fn UnitItemArrayFactory__m_createFlagItem_2__pOO (this p_flagResources p_layerInterfaceFactoryInterface)
+# jsig UnitItemArrayFactory__m_createFlagItem_2__pOO__xFlagGameResources_LayerInterfaceFactoryInterface i64 i64 i64 -> i64
+fn UnitItemArrayFactory__m_createFlagItem_2__pOO__xFlagGameResources_LayerInterfaceFactoryInterface (this p_flagResources p_layerInterfaceFactoryInterface)
     returning i64
     let this = (jI this)
     let p_flagResources = (jI p_flagResources)
@@ -89,9 +89,9 @@ fn UnitItemArrayFactory__m_createFlagItem_2__pOO (this p_flagResources p_layerIn
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    return (jm_createNamedFlagItem_3__hOSO this (deref l_flagResources) (deref l_name) (deref l_layerInterfaceFactoryInterface))
-# jsig UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO i64 i64 i64 i64 -> i64
-fn UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO (this p_flagResources p_name p_layerInterfaceFactoryInterface)
+    return (jm_createNamedFlagItem_3__hOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface this (deref l_flagResources) (deref l_name) (deref l_layerInterfaceFactoryInterface))
+# jsig UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface i64 i64 i64 i64 -> i64
+fn UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface (this p_flagResources p_name p_layerInterfaceFactoryInterface)
     returning i64
     let this = (jI this)
     let p_flagResources = (jI p_flagResources)
@@ -120,19 +120,19 @@ fn UnitItemArrayFactory__m_getResources_0 (this)
     returning i64
     let this = (jI this)
     return (UnitItemArrayFactory__uget_resources this)
-# jsig UnitItemArrayFactory__m_indexOf_1__pO i64 i64 -> i64
-fn UnitItemArrayFactory__m_indexOf_1__pO (this p_basicGameResources)
+# jsig UnitItemArrayFactory__m_indexOf_1__pO__xBasicGameResources i64 i64 -> i64
+fn UnitItemArrayFactory__m_indexOf_1__pO__xBasicGameResources (this p_basicGameResources)
     returning i64
     let this = (jI this)
     let p_basicGameResources = (jI p_basicGameResources)
     local l_basicGameResources : i64 = p_basicGameResources
     local l_index : i64 = (ji ((jr_alen (UnitItemArrayFactory__uget_resources this)) - 1:i64))
-    local jfirst_N78789 : bool = true
+    local jfirst_N79039 : bool = true
     loop ()
-        if (not (deref jfirst_N78789))
+        if (not (deref jfirst_N79039))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N78789 = false
+        jfirst_N79039 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         if (jt (jb ((jr_aget (UnitItemArrayFactory__uget_resources this) (deref l_index)) == (deref l_basicGameResources))))

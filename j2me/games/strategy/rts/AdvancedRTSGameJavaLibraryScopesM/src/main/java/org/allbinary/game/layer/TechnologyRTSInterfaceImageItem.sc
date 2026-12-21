@@ -91,8 +91,8 @@ fn TechnologyRTSInterfaceImageItem__new_6 (p_label p_img p_layout p_altText p_ba
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TechnologyRTSInterfaceImageItem__m_updateMeasurement_1__pO i64 i64 -> i64
-fn TechnologyRTSInterfaceImageItem__m_updateMeasurement_1__pO (this p_graphics)
+# jsig TechnologyRTSInterfaceImageItem__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn TechnologyRTSInterfaceImageItem__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -141,8 +141,8 @@ fn TechnologyRTSInterfaceImageItem__m_update_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig TechnologyRTSInterfaceImageItem__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn TechnologyRTSInterfaceImageItem__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig TechnologyRTSInterfaceImageItem__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn TechnologyRTSInterfaceImageItem__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -151,10 +151,10 @@ fn TechnologyRTSInterfaceImageItem__m_paintXY_3__pOII (this p_graphics p_x p_y)
     local l_graphics : i64 = p_graphics
     local l_x : i64 = p_x
     local l_y : i64 = p_y
-    (jm_process_1__hO (TechnologyRTSInterfaceImageItem__uget_myFontProcessor this) (deref l_graphics))
+    (jm_process_1__hO__xGraphics (TechnologyRTSInterfaceImageItem__uget_myFontProcessor this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (ABCustomImageItem__m_paintXY_3__hOII this (deref l_graphics) (deref l_x) (deref l_y))
+    (ABCustomImageItem__m_paintXY_3__hOII__xGraphics_int_int this (deref l_graphics) (deref l_x) (deref l_y))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_xa : i64 = (ji ((deref l_x) + 2:i64))

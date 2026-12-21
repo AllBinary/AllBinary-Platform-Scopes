@@ -65,8 +65,8 @@ fn NullPlayerGameInputComposite__m_getName_0 (this)
     returning i64
     let this = (jI this)
     return (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))
-# jsig NullPlayerGameInputComposite__m_processInput_1__pO i64 i64 -> i64
-fn NullPlayerGameInputComposite__m_processInput_1__pO (this p_layerManager)
+# jsig NullPlayerGameInputComposite__m_processInput_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn NullPlayerGameInputComposite__m_processInput_1__pO__xAllBinaryLayerManager (this p_layerManager)
     returning i64
     let this = (jI this)
     let p_layerManager = (jI p_layerManager)

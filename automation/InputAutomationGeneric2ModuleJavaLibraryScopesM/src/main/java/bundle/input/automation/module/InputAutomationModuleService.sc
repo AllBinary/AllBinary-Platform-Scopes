@@ -40,7 +40,7 @@ fn InputAutomationModuleService__init_1 (this p_inputAutomationModuleInterfaceAr
     if ((deref jexc) != 0:i64)
         return 0:i64
     (InputAutomationModuleService__initFields this)
-    (jm_setInputAutomationModuleInterfaceArray_1__hA this (deref l_inputAutomationModuleInterfaceArray))
+    (jm_setInputAutomationModuleInterfaceArray_1__hA__xInputAutomationModuleFactoryInterfaceA this (deref l_inputAutomationModuleInterfaceArray))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -59,8 +59,8 @@ fn InputAutomationModuleService__m_getInputAutomationModuleInterfaceArray_0 (thi
     returning i64
     let this = (jI this)
     return (InputAutomationModuleService__uget_inputAutomationModuleInterfaceArray this)
-# jsig InputAutomationModuleService__m_setInputAutomationModuleInterfaceArray_1__pA i64 i64 -> i64
-fn InputAutomationModuleService__m_setInputAutomationModuleInterfaceArray_1__pA (this p_inputAutomationModuleInterfaceArray)
+# jsig InputAutomationModuleService__m_setInputAutomationModuleInterfaceArray_1__pA__xInputAutomationModuleFactoryInterfaceA i64 i64 -> i64
+fn InputAutomationModuleService__m_setInputAutomationModuleInterfaceArray_1__pA__xInputAutomationModuleFactoryInterfaceA (this p_inputAutomationModuleInterfaceArray)
     returning i64
     let this = (jI this)
     let p_inputAutomationModuleInterfaceArray = (jI p_inputAutomationModuleInterfaceArray)

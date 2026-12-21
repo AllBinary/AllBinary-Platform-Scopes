@@ -72,7 +72,7 @@ fn AnalogLocationInputFactory__m_addPlayer_1__pI (this p_playerInputId)
         l_analogLocationInput = (AnalogLocationInput__new_1 (deref l_playerInputId))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_add_1__hO (AnalogLocationInputFactory__uget_list this) (deref l_analogLocationInput))
+        (jm_add_1__hO__xAnalogLocationInput (AnalogLocationInputFactory__uget_list this) (deref l_analogLocationInput))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;

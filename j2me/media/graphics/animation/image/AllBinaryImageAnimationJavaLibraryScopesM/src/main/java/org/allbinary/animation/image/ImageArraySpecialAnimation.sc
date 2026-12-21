@@ -111,8 +111,8 @@ fn ImageArraySpecialAnimation__m_isComplete_0 (this)
         return 0:i64
     else
         return 1:i64
-# jsig ImageArraySpecialAnimation__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn ImageArraySpecialAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig ImageArraySpecialAnimation__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn ImageArraySpecialAnimation__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -125,7 +125,7 @@ fn ImageArraySpecialAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
     if ((deref jexc) != 0:i64)
         return 0:i64
     l_y = 5:i64
-    (ImageArrayAnimation__m_paintXY_3__hOII this (deref l_graphics) (deref l_x) (deref l_y))
+    (ImageArrayAnimation__m_paintXY_3__hOII__xGraphics_int_int this (deref l_graphics) (deref l_x) (deref l_y))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

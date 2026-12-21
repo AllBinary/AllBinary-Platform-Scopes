@@ -74,8 +74,8 @@ fn DemoGameMidlet__m_createDemoGameCanvasRunnableInterface_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE)
-# jsig DemoGameMidlet__m_createGameCanvasRunnable_1__pO i64 i64 -> i64
-fn DemoGameMidlet__m_createGameCanvasRunnable_1__pO (this p_allBinaryGameLayerManager)
+# jsig DemoGameMidlet__m_createGameCanvasRunnable_1__pO__xAllBinaryGameLayerManager i64 i64 -> i64
+fn DemoGameMidlet__m_createGameCanvasRunnable_1__pO__xAllBinaryGameLayerManager (this p_allBinaryGameLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryGameLayerManager = (jI p_allBinaryGameLayerManager)
@@ -112,7 +112,7 @@ fn DemoGameMidlet__m_setDemo_0 (this)
     (jm_start_0 (deref l_progressCanvas))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_runTask_1__hO (PrimaryThreadPool__s_getInstance_0) (DemoRunnable__new_1 this))
+    (jm_runTask_1__hO__xDemoRunnable (PrimaryThreadPool__s_getInstance_0) (DemoRunnable__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -136,7 +136,7 @@ fn DemoGameMidlet__m_createGame_0 (this)
     (jm_setStartStateHashtable_1__hU this (jgetf_NULL_TABLE (StdUtil__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_runTask_1__hO (PrimaryThreadPool__s_getInstance_0) (CreateGameRunnable__new_2 this (deref l_hashtable)))
+    (jm_runTask_1__hO__xCreateGameRunnable (PrimaryThreadPool__s_getInstance_0) (CreateGameRunnable__new_2 this (deref l_hashtable)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_putF_3__hSOS (DemoGameMidlet__uget_logUtil this) (jgetf_END (DemoGameMidlet__uget_commonStrings this)) this (deref l_CREATE_GAME))

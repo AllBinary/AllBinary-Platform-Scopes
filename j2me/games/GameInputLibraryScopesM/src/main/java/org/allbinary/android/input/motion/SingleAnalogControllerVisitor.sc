@@ -52,8 +52,8 @@ fn SingleAnalogControllerVisitor__new_1 (p_playerInputId)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig SingleAnalogControllerVisitor__m_process_2__pOO i64 i64 i64 -> i64
-fn SingleAnalogControllerVisitor__m_process_2__pOO (this p_allbinaryLayerManager p_analogLocationInputProcessor)
+# jsig SingleAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor i64 i64 i64 -> i64
+fn SingleAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor (this p_allbinaryLayerManager p_analogLocationInputProcessor)
     returning i64
     let this = (jI this)
     let p_allbinaryLayerManager = (jI p_allbinaryLayerManager)
@@ -63,7 +63,7 @@ fn SingleAnalogControllerVisitor__m_process_2__pOO (this p_allbinaryLayerManager
     local l_analogLocationInput : i64 = (jm_getInstanceForPlayer_1__hI (AnalogLocationInputFactory__s_getInstance_0) (SingleAnalogControllerVisitor__uget_playerInputId this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_process_2__hOO (deref l_analogLocationInputProcessor) (deref l_allbinaryLayerManager) (deref l_analogLocationInput))
+    (jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput (deref l_analogLocationInputProcessor) (deref l_allbinaryLayerManager) (deref l_analogLocationInput))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

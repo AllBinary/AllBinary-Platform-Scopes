@@ -65,8 +65,8 @@ fn ParentInventoryTagHelper__s_getInstance_0 ()
     returning i64
     (ParentInventoryTagHelper__clinit)
     return (ParentInventoryTagHelper__sget_instance)
-# jsig ParentInventoryTagHelper__m_isValid_2__pOO i64 i64 i64 -> i64
-fn ParentInventoryTagHelper__m_isValid_2__pOO (this p_tagClass p_parentTag)
+# jsig ParentInventoryTagHelper__m_isValid_2__pOO__xAny_Tag i64 i64 i64 -> i64
+fn ParentInventoryTagHelper__m_isValid_2__pOO__xAny_Tag (this p_tagClass p_parentTag)
     returning i64
     let this = (jI this)
     let p_tagClass = (jI p_tagClass)

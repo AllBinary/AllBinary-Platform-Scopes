@@ -94,7 +94,7 @@ fn GenericProfileActionsJPanel__m_initComponents_0 (this)
     (GenericProfileActionsJPanel__uset_blankGenericProfileActionJPanel this (JPanel__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setMinimumSize_1__hO (GenericProfileActionsJPanel__uget_newProfileActionJDialog this) (Dimension__new_2 250:i64 150:i64))
+    (jm_setMinimumSize_1__hO__xDimension (GenericProfileActionsJPanel__uget_newProfileActionJDialog this) (Dimension__new_2 250:i64 150:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setResizable_1__hZ (GenericProfileActionsJPanel__uget_newProfileActionJDialog this) 0:i64)
@@ -106,25 +106,25 @@ fn GenericProfileActionsJPanel__m_initComponents_0 (this)
     (jm_setText_1__hS (GenericProfileActionsJPanel__uget_okNewProfileActionJButton this) (jr_str "Ok"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (GenericProfileActionsJPanel__uget_okNewProfileActionJButton this) (GenericProfileActionsJPanel_1__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (GenericProfileActionsJPanel__uget_okNewProfileActionJButton this) (GenericProfileActionsJPanel_1__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_newProfileActionJDialogLayout : i64 = (GroupLayout__new_1 (jm_getContentPane_0 (GenericProfileActionsJPanel__uget_newProfileActionJDialog this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO (jm_getContentPane_0 (GenericProfileActionsJPanel__uget_newProfileActionJDialog this)) (deref l_newProfileActionJDialogLayout))
+    (jm_setLayout_1__hO__xGroupLayout (jm_getContentPane_0 (GenericProfileActionsJPanel__uget_newProfileActionJDialog this)) (deref l_newProfileActionJDialogLayout))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setHorizontalGroup_1__hU (deref l_newProfileActionJDialogLayout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_newProfileActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addContainerGap_2__hII (jm_addGroup_1__hU (jm_createSequentialGroup_0 (deref l_newProfileActionJDialogLayout)) (jm_addGroup_1__hU (jm_addGroup_1__hU (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_newProfileActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addComponent_1__hO (jm_addGap_3__hIII (jm_createSequentialGroup_0 (deref l_newProfileActionJDialogLayout)) 93:i64 93:i64 93:i64) (GenericProfileActionsJPanel__uget_okNewProfileActionJButton this))) (jm_addComponent_1__hO (jm_addGap_3__hIII (jm_createSequentialGroup_0 (deref l_newProfileActionJDialogLayout)) 75:i64 75:i64 75:i64) (GenericProfileActionsJPanel__uget_newProfileActionJLabel this))) (jm_addComponent_4__hOUIU (jm_addGap_3__hIII (jm_createSequentialGroup_0 (deref l_newProfileActionJDialogLayout)) 29:i64 29:i64 29:i64) (GenericProfileActionsJPanel__uget_newProfileActionJTextField this) (GroupLayout__sget_PREFERRED_SIZE) 178:i64 (GroupLayout__sget_PREFERRED_SIZE)))) 34:i64 (Short__sget_MAX_VALUE))))
+    (jm_setHorizontalGroup_1__hU (deref l_newProfileActionJDialogLayout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_newProfileActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addContainerGap_2__hII (jm_addGroup_1__hU (jm_createSequentialGroup_0 (deref l_newProfileActionJDialogLayout)) (jm_addGroup_1__hU (jm_addGroup_1__hU (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_newProfileActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addComponent_1__hO__xJButton (jm_addGap_3__hIII (jm_createSequentialGroup_0 (deref l_newProfileActionJDialogLayout)) 93:i64 93:i64 93:i64) (GenericProfileActionsJPanel__uget_okNewProfileActionJButton this))) (jm_addComponent_1__hO__xJLabel (jm_addGap_3__hIII (jm_createSequentialGroup_0 (deref l_newProfileActionJDialogLayout)) 75:i64 75:i64 75:i64) (GenericProfileActionsJPanel__uget_newProfileActionJLabel this))) (jm_addComponent_4__hOUIU (jm_addGap_3__hIII (jm_createSequentialGroup_0 (deref l_newProfileActionJDialogLayout)) 29:i64 29:i64 29:i64) (GenericProfileActionsJPanel__uget_newProfileActionJTextField this) (GroupLayout__sget_PREFERRED_SIZE) 178:i64 (GroupLayout__sget_PREFERRED_SIZE)))) 34:i64 (Short__sget_MAX_VALUE))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setVerticalGroup_1__hU (deref l_newProfileActionJDialogLayout) (jm_addGroup_2__hUU (jm_createParallelGroup_1__hU (deref l_newProfileActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jgetf_TRAILING (GroupLayout__sget_Alignment)) (jm_addContainerGap_0 (jm_addComponent_1__hO (jm_addPreferredGap_3__hUII (jm_addComponent_4__hOUUU (jm_addGap_3__hIII (jm_addComponent_1__hO (jm_addContainerGap_0 (jm_createSequentialGroup_0 (deref l_newProfileActionJDialogLayout))) (GenericProfileActionsJPanel__uget_newProfileActionJLabel this)) 21:i64 21:i64 21:i64) (GenericProfileActionsJPanel__uget_newProfileActionJTextField this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement)) 20:i64 (Short__sget_MAX_VALUE)) (GenericProfileActionsJPanel__uget_okNewProfileActionJButton this)))))
+    (jm_setVerticalGroup_1__hU (deref l_newProfileActionJDialogLayout) (jm_addGroup_2__hUU (jm_createParallelGroup_1__hU (deref l_newProfileActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jgetf_TRAILING (GroupLayout__sget_Alignment)) (jm_addContainerGap_0 (jm_addComponent_1__hO__xJButton (jm_addPreferredGap_3__hUII (jm_addComponent_4__hOUUU (jm_addGap_3__hIII (jm_addComponent_1__hO__xJLabel (jm_addContainerGap_0 (jm_createSequentialGroup_0 (deref l_newProfileActionJDialogLayout))) (GenericProfileActionsJPanel__uget_newProfileActionJLabel this)) 21:i64 21:i64 21:i64) (GenericProfileActionsJPanel__uget_newProfileActionJTextField this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement)) 20:i64 (Short__sget_MAX_VALUE)) (GenericProfileActionsJPanel__uget_okNewProfileActionJButton this)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setPreferredSize_1__hO (GenericProfileActionsJPanel__uget_genericProfileActionsJPanel this) (Dimension__new_2 10000:i64 10000:i64))
+    (jm_setPreferredSize_1__hO__xDimension (GenericProfileActionsJPanel__uget_genericProfileActionsJPanel this) (Dimension__new_2 10000:i64 10000:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addListSelectionListener_1__hO (GenericProfileActionsJPanel__uget_genericProfileActionsJList this) (GenericProfileActionsJPanel_2__new_1 this))
+    (jm_addListSelectionListener_1__hO__xListSelectionListener (GenericProfileActionsJPanel__uget_genericProfileActionsJList this) (GenericProfileActionsJPanel_2__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setViewportView_1__hO (GenericProfileActionsJPanel__uget_genericProfileActionsJScrollPane this) (GenericProfileActionsJPanel__uget_genericProfileActionsJList this))
@@ -133,28 +133,28 @@ fn GenericProfileActionsJPanel__m_initComponents_0 (this)
     (jm_setText_1__hS (GenericProfileActionsJPanel__uget_newActionJButton this) (jr_str "New"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (GenericProfileActionsJPanel__uget_newActionJButton this) (GenericProfileActionsJPanel_3__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (GenericProfileActionsJPanel__uget_newActionJButton this) (GenericProfileActionsJPanel_3__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (GenericProfileActionsJPanel__uget_deleteActionJButton this) (jr_str "Delete"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (GenericProfileActionsJPanel__uget_deleteActionJButton this) (GenericProfileActionsJPanel_4__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (GenericProfileActionsJPanel__uget_deleteActionJButton this) (GenericProfileActionsJPanel_4__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (GenericProfileActionsJPanel__uget_saveJButton this) (jr_str "Save"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (GenericProfileActionsJPanel__uget_saveJButton this) (GenericProfileActionsJPanel_5__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (GenericProfileActionsJPanel__uget_saveJButton this) (GenericProfileActionsJPanel_5__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setMinimumSize_1__hO (GenericProfileActionsJPanel__uget_blankGenericProfileActionJPanel this) (Dimension__new_2 500:i64 300:i64))
+    (jm_setMinimumSize_1__hO__xDimension (GenericProfileActionsJPanel__uget_blankGenericProfileActionJPanel this) (Dimension__new_2 500:i64 300:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_blankGenericProfileActionJPanelLayout : i64 = (GroupLayout__new_1 (GenericProfileActionsJPanel__uget_blankGenericProfileActionJPanel this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO (GenericProfileActionsJPanel__uget_blankGenericProfileActionJPanel this) (deref l_blankGenericProfileActionJPanelLayout))
+    (jm_setLayout_1__hO__xGroupLayout (GenericProfileActionsJPanel__uget_blankGenericProfileActionJPanel this) (deref l_blankGenericProfileActionJPanelLayout))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setHorizontalGroup_1__hU (deref l_blankGenericProfileActionJPanelLayout) (jm_addGap_3__hIII (jm_createParallelGroup_1__hU (deref l_blankGenericProfileActionJPanelLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) 0:i64 500:i64 (Short__sget_MAX_VALUE)))
@@ -166,19 +166,19 @@ fn GenericProfileActionsJPanel__m_initComponents_0 (this)
     local l_genericProfileActionsJPanelLayout : i64 = (GroupLayout__new_1 (GenericProfileActionsJPanel__uget_genericProfileActionsJPanel this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO (GenericProfileActionsJPanel__uget_genericProfileActionsJPanel this) (deref l_genericProfileActionsJPanelLayout))
+    (jm_setLayout_1__hO__xGroupLayout (GenericProfileActionsJPanel__uget_genericProfileActionsJPanel this) (deref l_genericProfileActionsJPanelLayout))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setHorizontalGroup_1__hU (deref l_genericProfileActionsJPanelLayout) (jm_addGroup_1__hU (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_genericProfileActionsJPanelLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addComponent_4__hOUUI (jm_addPreferredGap_1__hU (jm_addComponent_4__hOUIU (jm_createSequentialGroup_0 (deref l_genericProfileActionsJPanelLayout)) (GenericProfileActionsJPanel__uget_genericProfileActionsJScrollPane this) (GroupLayout__sget_PREFERRED_SIZE) 95:i64 (GroupLayout__sget_PREFERRED_SIZE)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (GenericProfileActionsJPanel__uget_blankGenericProfileActionJPanel this) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (Short__sget_MAX_VALUE))) (jm_addContainerGap_0 (jm_addComponent_1__hO (jm_addPreferredGap_1__hU (jm_addComponent_1__hO (jm_addPreferredGap_1__hU (jm_addComponent_1__hO (jm_createSequentialGroup_0 (deref l_genericProfileActionsJPanelLayout)) (GenericProfileActionsJPanel__uget_newActionJButton this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (GenericProfileActionsJPanel__uget_deleteActionJButton this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (GenericProfileActionsJPanel__uget_saveJButton this)))))
+    (jm_setHorizontalGroup_1__hU (deref l_genericProfileActionsJPanelLayout) (jm_addGroup_1__hU (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_genericProfileActionsJPanelLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addComponent_4__hOUUI (jm_addPreferredGap_1__hU (jm_addComponent_4__hOUIU (jm_createSequentialGroup_0 (deref l_genericProfileActionsJPanelLayout)) (GenericProfileActionsJPanel__uget_genericProfileActionsJScrollPane this) (GroupLayout__sget_PREFERRED_SIZE) 95:i64 (GroupLayout__sget_PREFERRED_SIZE)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (GenericProfileActionsJPanel__uget_blankGenericProfileActionJPanel this) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (Short__sget_MAX_VALUE))) (jm_addContainerGap_0 (jm_addComponent_1__hO__xJButton (jm_addPreferredGap_1__hU (jm_addComponent_1__hO__xJButton (jm_addPreferredGap_1__hU (jm_addComponent_1__hO__xJButton (jm_createSequentialGroup_0 (deref l_genericProfileActionsJPanelLayout)) (GenericProfileActionsJPanel__uget_newActionJButton this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (GenericProfileActionsJPanel__uget_deleteActionJButton this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (GenericProfileActionsJPanel__uget_saveJButton this)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setVerticalGroup_1__hU (deref l_genericProfileActionsJPanelLayout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_genericProfileActionsJPanelLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addContainerGap_2__hUI (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_createSequentialGroup_0 (deref l_genericProfileActionsJPanelLayout)) (jm_addComponent_1__hO (jm_addComponent_1__hO (jm_addComponent_1__hO (jm_createParallelGroup_1__hU (deref l_genericProfileActionsJPanelLayout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (GenericProfileActionsJPanel__uget_newActionJButton this)) (GenericProfileActionsJPanel__uget_deleteActionJButton this)) (GenericProfileActionsJPanel__uget_saveJButton this))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addComponent_4__hOUII (jm_addComponent_4__hOIII (jm_createParallelGroup_2__hUZ (deref l_genericProfileActionsJPanelLayout) (jgetf_LEADING (GroupLayout__sget_Alignment)) 0:i64) (GenericProfileActionsJPanel__uget_blankGenericProfileActionJPanel this) 0:i64 296:i64 (Short__sget_MAX_VALUE)) (GenericProfileActionsJPanel__uget_genericProfileActionsJScrollPane this) (GroupLayout__sget_DEFAULT_SIZE) 296:i64 (Short__sget_MAX_VALUE))) (GroupLayout__sget_DEFAULT_SIZE) (Short__sget_MAX_VALUE))))
+    (jm_setVerticalGroup_1__hU (deref l_genericProfileActionsJPanelLayout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_genericProfileActionsJPanelLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addContainerGap_2__hUI (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_createSequentialGroup_0 (deref l_genericProfileActionsJPanelLayout)) (jm_addComponent_1__hO__xJButton (jm_addComponent_1__hO__xJButton (jm_addComponent_1__hO__xJButton (jm_createParallelGroup_1__hU (deref l_genericProfileActionsJPanelLayout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (GenericProfileActionsJPanel__uget_newActionJButton this)) (GenericProfileActionsJPanel__uget_deleteActionJButton this)) (GenericProfileActionsJPanel__uget_saveJButton this))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addComponent_4__hOUII (jm_addComponent_4__hOIII__xJPanel_int_int_short (jm_createParallelGroup_2__hUZ (deref l_genericProfileActionsJPanelLayout) (jgetf_LEADING (GroupLayout__sget_Alignment)) 0:i64) (GenericProfileActionsJPanel__uget_blankGenericProfileActionJPanel this) 0:i64 296:i64 (Short__sget_MAX_VALUE)) (GenericProfileActionsJPanel__uget_genericProfileActionsJScrollPane this) (GroupLayout__sget_DEFAULT_SIZE) 296:i64 (Short__sget_MAX_VALUE))) (GroupLayout__sget_DEFAULT_SIZE) (Short__sget_MAX_VALUE))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_layout : i64 = (GroupLayout__new_1 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO this (deref l_layout))
+    (jm_setLayout_1__hO__xGroupLayout this (deref l_layout))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setHorizontalGroup_1__hU (deref l_layout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addContainerGap_2__hUI (jm_addComponent_4__hOUIU (jm_createSequentialGroup_0 (deref l_layout)) (GenericProfileActionsJPanel__uget_genericProfileActionsJPanel this) (GroupLayout__sget_PREFERRED_SIZE) 596:i64 (GroupLayout__sget_PREFERRED_SIZE)) (GroupLayout__sget_DEFAULT_SIZE) (Short__sget_MAX_VALUE))))
@@ -201,8 +201,8 @@ fn GenericProfileActionsJPanel__m_setModel_0 (this)
             return 0:i64
         _;
     return 0:i64
-# jsig GenericProfileActionsJPanel__m_saveJButtonActionPerformed_1__pO i64 i64 -> i64
-fn GenericProfileActionsJPanel__m_saveJButtonActionPerformed_1__pO (this p_evt)
+# jsig GenericProfileActionsJPanel__m_saveJButtonActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn GenericProfileActionsJPanel__m_saveJButtonActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -235,10 +235,10 @@ fn GenericProfileActionsJPanel__m_updateProfileActionUI_1__pS (this p_profileAct
         local l_genericProfileAction : i64 = (jm_getAction_1__hS (jm_getGenericProfileActions_0 this) (deref l_profileActionNameString))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_setGenericProfileActionJPanel_1__hO this (GenericProfileActionJPanel__new_0))
+        (jm_setGenericProfileActionJPanel_1__hO__xGenericProfileActionJPanel this (GenericProfileActionJPanel__new_0))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_setGenericProfileAction_1__hO (jm_getGenericProfileActionJPanel_0 this) (deref l_genericProfileAction))
+        (jm_setGenericProfileAction_1__hO__xGenericProfileAction (jm_getGenericProfileActionJPanel_0 this) (deref l_genericProfileAction))
         if ((deref jexc) != 0:i64)
             return 0:i64
         (jm_updateProfileActionUI_0 (jm_getGenericProfileActionJPanel_0 this))
@@ -258,8 +258,8 @@ fn GenericProfileActionsJPanel__m_updateProfileActionUI_1__pS (this p_profileAct
             return 0:i64
         _;
     return 0:i64
-# jsig GenericProfileActionsJPanel__m_genericProfileActionsJListValueChanged_1__pO i64 i64 -> i64
-fn GenericProfileActionsJPanel__m_genericProfileActionsJListValueChanged_1__pO (this p_evt)
+# jsig GenericProfileActionsJPanel__m_genericProfileActionsJListValueChanged_1__pO__xListSelectionEvent i64 i64 -> i64
+fn GenericProfileActionsJPanel__m_genericProfileActionsJListValueChanged_1__pO__xListSelectionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -282,8 +282,8 @@ fn GenericProfileActionsJPanel__m_genericProfileActionsJListValueChanged_1__pO (
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GenericProfileActionsJPanel__m_okNewProfileActionJButtonActionPerformed_1__pO i64 i64 -> i64
-fn GenericProfileActionsJPanel__m_okNewProfileActionJButtonActionPerformed_1__pO (this p_evt)
+# jsig GenericProfileActionsJPanel__m_okNewProfileActionJButtonActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn GenericProfileActionsJPanel__m_okNewProfileActionJButtonActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -318,8 +318,8 @@ fn GenericProfileActionsJPanel__m_okNewProfileActionJButtonActionPerformed_1__pO
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GenericProfileActionsJPanel__m_deleteActionJButtonActionPerformed_1__pO i64 i64 -> i64
-fn GenericProfileActionsJPanel__m_deleteActionJButtonActionPerformed_1__pO (this p_evt)
+# jsig GenericProfileActionsJPanel__m_deleteActionJButtonActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn GenericProfileActionsJPanel__m_deleteActionJButtonActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -329,12 +329,12 @@ fn GenericProfileActionsJPanel__m_deleteActionJButtonActionPerformed_1__pO (this
         if ((deref jexc) != 0:i64)
             break;
         local l_index : i64 = 0:i64
-        local jfirst_N75673 : bool = true
+        local jfirst_N75775 : bool = true
         loop ()
-            if (not (deref jfirst_N75673))
+            if (not (deref jfirst_N75775))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N75673 = false
+            jfirst_N75775 = false
             if (not (jt (jb ((deref l_index) < (jr_alen (deref l_anyType))))))
                 break;
             local l_nextSelectedValueString : i64 = (jr_aget (deref l_anyType) (deref l_index))
@@ -371,7 +371,7 @@ fn GenericProfileActionsJPanel__m_selectFirstElement_0 (this)
         (jm_setSelectedValue_2__hUZ (GenericProfileActionsJPanel__uget_genericProfileActionsJList this) (jm_getElementAt_1__hI (jm_getModel_0 (GenericProfileActionsJPanel__uget_genericProfileActionsJList this)) 0:i64) 1:i64)
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_updateProfileActionUI_1__hO this (jm_getElementAt_1__hI (jm_getModel_0 (GenericProfileActionsJPanel__uget_genericProfileActionsJList this)) 0:i64))
+        (jm_updateProfileActionUI_1__hO__xString this (jm_getElementAt_1__hI (jm_getModel_0 (GenericProfileActionsJPanel__uget_genericProfileActionsJList this)) 0:i64))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -389,8 +389,8 @@ fn GenericProfileActionsJPanel__m_getGenericProfileActionJPanel_0 (this)
     returning i64
     let this = (jI this)
     return (GenericProfileActionsJPanel__uget_genericProfileActionJPanel this)
-# jsig GenericProfileActionsJPanel__m_setGenericProfileActionJPanel_1__pO i64 i64 -> i64
-fn GenericProfileActionsJPanel__m_setGenericProfileActionJPanel_1__pO (this p_genericProfileActionJPanel)
+# jsig GenericProfileActionsJPanel__m_setGenericProfileActionJPanel_1__pO__xGenericProfileActionJPanel i64 i64 -> i64
+fn GenericProfileActionsJPanel__m_setGenericProfileActionJPanel_1__pO__xGenericProfileActionJPanel (this p_genericProfileActionJPanel)
     returning i64
     let this = (jI this)
     let p_genericProfileActionJPanel = (jI p_genericProfileActionJPanel)
@@ -402,16 +402,16 @@ fn GenericProfileActionsJPanel__m_getGenericProfileActions_0 (this)
     returning i64
     let this = (jI this)
     return (GenericProfileActionsJPanel__uget_genericProfileActions this)
-# jsig GenericProfileActionsJPanel__m_setGenericProfileActions_1__pO i64 i64 -> i64
-fn GenericProfileActionsJPanel__m_setGenericProfileActions_1__pO (this p_genericProfileActions)
+# jsig GenericProfileActionsJPanel__m_setGenericProfileActions_1__pO__xGenericProfileActions i64 i64 -> i64
+fn GenericProfileActionsJPanel__m_setGenericProfileActions_1__pO__xGenericProfileActions (this p_genericProfileActions)
     returning i64
     let this = (jI this)
     let p_genericProfileActions = (jI p_genericProfileActions)
     local l_genericProfileActions : i64 = p_genericProfileActions
     (GenericProfileActionsJPanel__uset_genericProfileActions this (deref l_genericProfileActions))
     return 0:i64
-# jsig GenericProfileActionsJPanel__m_newActionJButtonActionPerformed_1__pO i64 i64 -> i64
-fn GenericProfileActionsJPanel__m_newActionJButtonActionPerformed_1__pO (this p_evt)
+# jsig GenericProfileActionsJPanel__m_newActionJButtonActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn GenericProfileActionsJPanel__m_newActionJButtonActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -445,13 +445,13 @@ fn GenericProfileActionsJPanel_1__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig GenericProfileActionsJPanel_1__m_actionPerformed_1__pO i64 i64 -> i64
-fn GenericProfileActionsJPanel_1__m_actionPerformed_1__pO (this p_evt)
+# jsig GenericProfileActionsJPanel_1__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn GenericProfileActionsJPanel_1__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (GenericProfileActionsJPanel_1__u_okNewProfileActionJButtonActionPerformed_1__hU this (deref l_evt))
+    (GenericProfileActionsJPanel_1__u_okNewProfileActionJButtonActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -480,13 +480,13 @@ fn GenericProfileActionsJPanel_2__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig GenericProfileActionsJPanel_2__m_valueChanged_1__pO i64 i64 -> i64
-fn GenericProfileActionsJPanel_2__m_valueChanged_1__pO (this p_evt)
+# jsig GenericProfileActionsJPanel_2__m_valueChanged_1__pO__xListSelectionEvent i64 i64 -> i64
+fn GenericProfileActionsJPanel_2__m_valueChanged_1__pO__xListSelectionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (GenericProfileActionsJPanel_2__u_genericProfileActionsJListValueChanged_1__hU this (deref l_evt))
+    (GenericProfileActionsJPanel_2__u_genericProfileActionsJListValueChanged_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -515,13 +515,13 @@ fn GenericProfileActionsJPanel_3__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig GenericProfileActionsJPanel_3__m_actionPerformed_1__pO i64 i64 -> i64
-fn GenericProfileActionsJPanel_3__m_actionPerformed_1__pO (this p_evt)
+# jsig GenericProfileActionsJPanel_3__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn GenericProfileActionsJPanel_3__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (GenericProfileActionsJPanel_3__u_newActionJButtonActionPerformed_1__hU this (deref l_evt))
+    (GenericProfileActionsJPanel_3__u_newActionJButtonActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -550,13 +550,13 @@ fn GenericProfileActionsJPanel_4__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig GenericProfileActionsJPanel_4__m_actionPerformed_1__pO i64 i64 -> i64
-fn GenericProfileActionsJPanel_4__m_actionPerformed_1__pO (this p_evt)
+# jsig GenericProfileActionsJPanel_4__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn GenericProfileActionsJPanel_4__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (GenericProfileActionsJPanel_4__u_deleteActionJButtonActionPerformed_1__hU this (deref l_evt))
+    (GenericProfileActionsJPanel_4__u_deleteActionJButtonActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -585,13 +585,13 @@ fn GenericProfileActionsJPanel_5__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig GenericProfileActionsJPanel_5__m_actionPerformed_1__pO i64 i64 -> i64
-fn GenericProfileActionsJPanel_5__m_actionPerformed_1__pO (this p_evt)
+# jsig GenericProfileActionsJPanel_5__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn GenericProfileActionsJPanel_5__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (GenericProfileActionsJPanel_5__u_saveJButtonActionPerformed_1__hU this (deref l_evt))
+    (GenericProfileActionsJPanel_5__u_saveJButtonActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

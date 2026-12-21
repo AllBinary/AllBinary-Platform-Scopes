@@ -41,7 +41,7 @@ fn PointsLayerCircularStaticPool__init_2 (this p_allbinaryLayerFactoryInterface 
     if ((deref jexc) != 0:i64)
         return 0:i64
     (PointsLayerCircularStaticPool__initFields this)
-    (AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI this (deref l_allbinaryLayerFactoryInterface) (deref l_total))
+    (AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int this (deref l_allbinaryLayerFactoryInterface) (deref l_total))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -56,8 +56,8 @@ fn PointsLayerCircularStaticPool__new_2 (p_allbinaryLayerFactoryInterface p_tota
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PointsLayerCircularStaticPool__m_visit_1__pO i64 i64 -> i64
-fn PointsLayerCircularStaticPool__m_visit_1__pO (this p_sourceLayerInterface)
+# jsig PointsLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer i64 i64 -> i64
+fn PointsLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer (this p_sourceLayerInterface)
     returning i64
     let this = (jI this)
     let p_sourceLayerInterface = (jI p_sourceLayerInterface)
@@ -66,7 +66,7 @@ fn PointsLayerCircularStaticPool__m_visit_1__pO (this p_sourceLayerInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_scoreableInterface : i64 = (deref l_sourceLayerInterface)
-    (jm_visit_1__hO (deref l_pointsLayer) (deref l_scoreableInterface))
+    (jm_visit_1__hO__xScoreableInterface (deref l_pointsLayer) (deref l_scoreableInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

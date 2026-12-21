@@ -65,8 +65,8 @@ fn ColorFillPaintableFactory__s_getInstance_0 ()
     returning i64
     (ColorFillPaintableFactory__clinit)
     return (ColorFillPaintableFactory__sget_instance)
-# jsig ColorFillPaintableFactory__m_getInstance_2__pOZ i64 i64 i64 -> i64
-fn ColorFillPaintableFactory__m_getInstance_2__pOZ (this p_basicColor p_forThreedCanvas)
+# jsig ColorFillPaintableFactory__m_getInstance_2__pOZ__xBasicColor_boolean i64 i64 i64 -> i64
+fn ColorFillPaintableFactory__m_getInstance_2__pOZ__xBasicColor_boolean (this p_basicColor p_forThreedCanvas)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)

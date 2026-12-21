@@ -50,8 +50,8 @@ fn TouchButtonsListBuilder__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TouchButtonsListBuilder__m_addList_1__pO i64 i64 -> i64
-fn TouchButtonsListBuilder__m_addList_1__pO (this p_list)
+# jsig TouchButtonsListBuilder__m_addList_1__pO__xBasicArrayList i64 i64 -> i64
+fn TouchButtonsListBuilder__m_addList_1__pO__xBasicArrayList (this p_list)
     returning i64
     let this = (jI this)
     let p_list = (jI p_list)
@@ -79,13 +79,13 @@ fn TouchButtonsListBuilder__m_addList_1__pO (this p_list)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig TouchButtonsListBuilder__m_add_1__pO i64 i64 -> i64
-fn TouchButtonsListBuilder__m_add_1__pO (this p_baseTouchInput)
+# jsig TouchButtonsListBuilder__m_add_1__pO__xBaseTouchInput i64 i64 -> i64
+fn TouchButtonsListBuilder__m_add_1__pO__xBaseTouchInput (this p_baseTouchInput)
     returning i64
     let this = (jI this)
     let p_baseTouchInput = (jI p_baseTouchInput)
     local l_baseTouchInput : i64 = p_baseTouchInput
-    (jm_add_1__hO (TouchButtonsListBuilder__uget_baseTouchInputList this) (deref l_baseTouchInput))
+    (jm_add_1__hO__xBaseTouchInput (TouchButtonsListBuilder__uget_baseTouchInputList this) (deref l_baseTouchInput))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

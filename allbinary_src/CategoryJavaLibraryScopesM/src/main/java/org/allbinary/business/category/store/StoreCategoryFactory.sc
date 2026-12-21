@@ -81,14 +81,14 @@ fn StoreCategoryFactory__m_getRootInstance_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig StoreCategoryFactory__m_getRootInstance_1__pO i64 i64 -> i64
-fn StoreCategoryFactory__m_getRootInstance_1__pO (this p_categoryPath)
+# jsig StoreCategoryFactory__m_getRootInstance_1__pO__xAbPath i64 i64 -> i64
+fn StoreCategoryFactory__m_getRootInstance_1__pO__xAbPath (this p_categoryPath)
     returning i64
     let this = (jI this)
     let p_categoryPath = (jI p_categoryPath)
     local l_categoryPath : i64 = p_categoryPath
     loop ()
-        local l_level : i64 = (CategoryUtil__s_getPathLevel_1__hO (deref l_categoryPath))
+        local l_level : i64 = (CategoryUtil__s_getPathLevel_1__hO__xAbPath (deref l_categoryPath))
         if ((deref jexc) != 0:i64)
             break;
         local l_categoryPropertiesFactoryInterface : i64 = (RootStoreCategoryPropertiesFactory__new_2 (StoreCategoryFactory__uget_transformInfoInterface this) (deref l_categoryPath))
@@ -107,8 +107,8 @@ fn StoreCategoryFactory__m_getRootInstance_1__pO (this p_categoryPath)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig StoreCategoryFactory__m_getRootInstanceFromNode_1__pO i64 i64 -> i64
-fn StoreCategoryFactory__m_getRootInstanceFromNode_1__pO (this p_node)
+# jsig StoreCategoryFactory__m_getRootInstanceFromNode_1__pO__xNode i64 i64 -> i64
+fn StoreCategoryFactory__m_getRootInstanceFromNode_1__pO__xNode (this p_node)
     returning i64
     let this = (jI this)
     let p_node = (jI p_node)
@@ -117,10 +117,10 @@ fn StoreCategoryFactory__m_getRootInstanceFromNode_1__pO (this p_node)
         local l_categoryPropertiesFactoryInterface : i64 = (RootStoreCategoryPropertiesFactory__new_2 (StoreCategoryFactory__uget_transformInfoInterface this) (deref l_node))
         if ((deref jexc) != 0:i64)
             break;
-        local l_categoryPath : i64 = (AbPath__new_2 (CategoryUtil__s_getNameFromNode_1__hO (deref l_node)) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)))
+        local l_categoryPath : i64 = (AbPath__new_2 (CategoryUtil__s_getNameFromNode_1__hO__xNode (deref l_node)) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)))
         if ((deref jexc) != 0:i64)
             break;
-        local l_level : i64 = (CategoryUtil__s_getPathLevel_1__hO (deref l_categoryPath))
+        local l_level : i64 = (CategoryUtil__s_getPathLevel_1__hO__xAbPath (deref l_categoryPath))
         if ((deref jexc) != 0:i64)
             break;
         return (Category__new_2 (deref l_categoryPropertiesFactoryInterface) (deref l_level))

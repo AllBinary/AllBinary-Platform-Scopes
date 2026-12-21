@@ -81,9 +81,9 @@ fn SimultaneousCompoundIndexAnimationInterfaceFactory__m_getInstance_1__pI (this
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (jm_getOrCreate_1__hA this (deref l_animationInterfaceArray))
-# jsig SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA i64 i64 -> i64
-fn SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA (this p_animationInterfaceArray)
+    return (jm_getOrCreate_1__hA__xIndexedAnimationA this (deref l_animationInterfaceArray))
+# jsig SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA__xIndexedAnimationA i64 i64 -> i64
+fn SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA__xIndexedAnimationA (this p_animationInterfaceArray)
     returning i64
     let this = (jI this)
     let p_animationInterfaceArray = (jI p_animationInterfaceArray)
@@ -94,8 +94,8 @@ fn SimultaneousCompoundIndexAnimationInterfaceFactory__m_getBasicAnimationInterf
     returning i64
     let this = (jI this)
     return (SimultaneousCompoundIndexAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArray this)
-# jsig SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO i64 i64 -> i64
-fn SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO (this p_scaleProperties)
+# jsig SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties i64 i64 -> i64
+fn SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties (this p_scaleProperties)
     returning i64
     let this = (jI this)
     let p_scaleProperties = (jI p_scaleProperties)

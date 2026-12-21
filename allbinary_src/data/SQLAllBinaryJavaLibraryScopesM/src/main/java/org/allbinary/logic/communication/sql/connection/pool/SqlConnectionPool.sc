@@ -179,10 +179,10 @@ fn SqlConnectionPool__m_get_1__pS (this p_url)
                     if ((deref jexc) != 0:i64)
                         break;
                     if (jt (jnot (jm_isClosed_0 (deref l_sqlConnection))))
-                        (jm_remove_1__hO (deref l_connectionVector) (deref l_sqlConnection))
+                        (jm_remove_1__hO__xConnection (deref l_connectionVector) (deref l_sqlConnection))
                         if ((deref jexc) != 0:i64)
                             break;
-                        (jm_put_2__hSO (SqlConnectionPool__uget_connectionHashMap this) (deref l_url) (deref l_connectionVector))
+                        (jm_put_2__hSO__xString_BasicArrayList (SqlConnectionPool__uget_connectionHashMap this) (deref l_url) (deref l_connectionVector))
                         if ((deref jexc) != 0:i64)
                             break;
                         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLLOGGINGPOOL (LogConfigTypeFactory__s_getInstance_0))))
@@ -233,8 +233,8 @@ fn SqlConnectionPool__m_get_1__pS (this p_url)
             return 0:i64
         _;
     return (DriverManager__s_getConnection_1__hS (deref l_url))
-# jsig SqlConnectionPool__m_add_2__pSO i64 i64 i64 -> i64
-fn SqlConnectionPool__m_add_2__pSO (this p_url p_sqlConnection)
+# jsig SqlConnectionPool__m_add_2__pSO__xString_Connection i64 i64 i64 -> i64
+fn SqlConnectionPool__m_add_2__pSO__xString_Connection (this p_url p_sqlConnection)
     returning i64
     let this = (jI this)
     let p_url = (jI p_url)
@@ -250,7 +250,7 @@ fn SqlConnectionPool__m_add_2__pSO (this p_url p_sqlConnection)
             l_connectionVector = (BasicArrayListD__new_0)
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            (jm_add_1__hO (deref l_connectionVector) (deref l_sqlConnection))
+            (jm_add_1__hO__xConnection (deref l_connectionVector) (deref l_sqlConnection))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -263,10 +263,10 @@ fn SqlConnectionPool__m_add_2__pSO (this p_url p_sqlConnection)
                 if ((deref jexc) != 0:i64)
                     return 0:i64
                 _;
-            (jm_add_1__hO (deref l_connectionVector) (deref l_sqlConnection))
+            (jm_add_1__hO__xConnection (deref l_connectionVector) (deref l_sqlConnection))
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            (jm_put_2__hSO (SqlConnectionPool__uget_connectionHashMap this) (deref l_url) (deref l_connectionVector))
+            (jm_put_2__hSO__xString_BasicArrayList (SqlConnectionPool__uget_connectionHashMap this) (deref l_url) (deref l_connectionVector))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;

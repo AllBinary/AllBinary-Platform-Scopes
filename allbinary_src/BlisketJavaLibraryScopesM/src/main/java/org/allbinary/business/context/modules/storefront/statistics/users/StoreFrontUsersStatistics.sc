@@ -56,12 +56,12 @@ fn StoreFrontUsersStatistics__init_1 (this p_storeFrontInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N70029 : bool = true
+    local jfirst_N70131 : bool = true
     loop ()
-        if (not (deref jfirst_N70029))
+        if (not (deref jfirst_N70131))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N70029 = false
+        jfirst_N70131 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_userInterface : i64 = (jm_get_1__hI (deref l_userVector) (deref l_index))
@@ -70,10 +70,10 @@ fn StoreFrontUsersStatistics__init_1 (this p_storeFrontInterface)
         local l_nextUserRole : i64 = (jm_getRole_0 (deref l_userInterface))
         if ((deref jexc) != 0:i64)
             break;
-        local l_currentNumberOfUsersForRole : i64 = (jm_getNewTotal_1__hO this (deref l_nextUserRole))
+        local l_currentNumberOfUsersForRole : i64 = (jm_getNewTotal_1__hO__xUserRole this (deref l_nextUserRole))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_put_2__hOO (StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap this) (deref l_nextUserRole) (deref l_currentNumberOfUsersForRole))
+        (jm_put_2__hOO__xUserRole_Long (StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap this) (deref l_nextUserRole) (deref l_currentNumberOfUsersForRole))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
@@ -90,13 +90,13 @@ fn StoreFrontUsersStatistics__new_1 (p_storeFrontInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig StoreFrontUsersStatistics__m_getNewTotal_1__pO i64 i64 -> i64
-fn StoreFrontUsersStatistics__m_getNewTotal_1__pO (this p_userRole)
+# jsig StoreFrontUsersStatistics__m_getNewTotal_1__pO__xUserRole i64 i64 -> i64
+fn StoreFrontUsersStatistics__m_getNewTotal_1__pO__xUserRole (this p_userRole)
     returning i64
     let this = (jI this)
     let p_userRole = (jI p_userRole)
     local l_userRole : i64 = p_userRole
-    local l_numberOfUsersForRoleLong : i64 = (jm_get_1__hO (StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap this) (deref l_userRole))
+    local l_numberOfUsersForRoleLong : i64 = (jm_get_1__hO__xUserRole (StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap this) (deref l_userRole))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_numberOfUsersForRoleLong) == 0:i64)))
@@ -139,18 +139,18 @@ fn StoreFrontUsersStatistics__m_toHashMap_0 (this)
         return 0:i64
     local l_size : i64 = (jr_alen (deref l_userRoleArray))
     local l_index : i64 = 0:i64
-    local jfirst_N71049 : bool = true
+    local jfirst_N71151 : bool = true
     loop ()
-        if (not (deref jfirst_N71049))
+        if (not (deref jfirst_N71151))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N71049 = false
+        jfirst_N71151 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_nextUserRole = (jr_aget (deref l_userRoleArray) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        local l_totalForRole : i64 = (jm_get_1__hO (StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap this) (deref l_nextUserRole))
+        local l_totalForRole : i64 = (jm_get_1__hO__xUserRole (StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap this) (deref l_nextUserRole))
         if ((deref jexc) != 0:i64)
             break;
         (jm_put_2__hSS (deref l_hashMap) (jm_toString_0 (deref l_nextUserRole)) (jm_toString_0 (deref l_totalForRole)))

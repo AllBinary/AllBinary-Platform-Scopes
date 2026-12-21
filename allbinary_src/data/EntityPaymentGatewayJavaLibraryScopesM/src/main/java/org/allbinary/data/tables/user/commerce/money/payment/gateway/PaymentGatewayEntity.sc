@@ -62,8 +62,8 @@ fn PaymentGatewayEntity__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PaymentGatewayEntity__m_add_1__pO i64 i64 -> i64
-fn PaymentGatewayEntity__m_add_1__pO (this p_paymentGatewayInterface)
+# jsig PaymentGatewayEntity__m_add_1__pO__xPaymentGatewayInterface i64 i64 -> i64
+fn PaymentGatewayEntity__m_add_1__pO__xPaymentGatewayInterface (this p_paymentGatewayInterface)
     returning i64
     let this = (jI this)
     let p_paymentGatewayInterface = (jI p_paymentGatewayInterface)
@@ -95,7 +95,7 @@ fn PaymentGatewayEntity__m_add_1__pO (this p_paymentGatewayInterface)
         (jm_add_1__hS (deref l_vector) (deref l_time))
         if ((deref jexc) != 0:i64)
             break;
-        (AbSqlBean__m_insert_1__hO this (deref l_vector))
+        (AbSqlBean__m_insert_1__hO__xBasicArrayList this (deref l_vector))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLLOGGING (LogConfigTypeFactory__s_getInstance_0))))
@@ -116,8 +116,8 @@ fn PaymentGatewayEntity__m_add_1__pO (this p_paymentGatewayInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PaymentGatewayEntity__m_update_1__pO i64 i64 -> i64
-fn PaymentGatewayEntity__m_update_1__pO (this p_paymentGatewayInterface)
+# jsig PaymentGatewayEntity__m_update_1__pO__xPaymentGatewayInterface i64 i64 -> i64
+fn PaymentGatewayEntity__m_update_1__pO__xPaymentGatewayInterface (this p_paymentGatewayInterface)
     returning i64
     let this = (jI this)
     let p_paymentGatewayInterface = (jI p_paymentGatewayInterface)
@@ -149,7 +149,7 @@ fn PaymentGatewayEntity__m_update_1__pO (this p_paymentGatewayInterface)
         local l_updateHashMap : i64 = (jm_toHashMap_0 (PaymentGatewayEncryptedMapping__new_1 (deref l_paymentGatewayInterface)))
         if ((deref jexc) != 0:i64)
             break;
-        (AbSqlBean__m_updateWhere_2__hOO this (deref l_whereKeyValuePairs) (deref l_updateHashMap))
+        (AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap this (deref l_whereKeyValuePairs) (deref l_updateHashMap))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLLOGGING (LogConfigTypeFactory__s_getInstance_0))))
@@ -170,8 +170,8 @@ fn PaymentGatewayEntity__m_update_1__pO (this p_paymentGatewayInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO i64 i64 i64 -> i64
-fn PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO (this p_storeName p_paymentType)
+# jsig PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO__xString_BasicPaymentType i64 i64 i64 -> i64
+fn PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO__xString_BasicPaymentType (this p_storeName p_paymentType)
     returning i64
     let this = (jI this)
     let p_storeName = (jI p_storeName)
@@ -191,7 +191,7 @@ fn PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO (this p_storeName p
         (jm_put_2__hSS (deref l_whereKeyAndValue) (jm_toString_0 (PaymentGatewayData__sget_NAME)) (jm_getName_0 (deref l_paymentType)))
         if ((deref jexc) != 0:i64)
             break;
-        l_paymentGatewayHashMap = (AbSqlBean__m_getRow_1__hO this (deref l_whereKeyAndValue))
+        l_paymentGatewayHashMap = (AbSqlBean__m_getRow_1__hO__xHashMap this (deref l_whereKeyAndValue))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_paymentGatewayHashMap) != 0:i64)))
@@ -264,7 +264,7 @@ fn PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO (this p_storeName p
             (jm_put_2__hSU (deref l_paymentGatewayHashMap) (jm_toString_0 (PaymentGatewayData__sget_SPECIAL9)) (jm_decrypt_1__hS (deref l_superCrypt) (deref l_special9)))
             if ((deref jexc) != 0:i64)
                 break;
-            local l_paymentGatewayInterface : i64 = (jm_getInstance_1__hO (PaymentGatewayInterfaceFactory__new_0) (deref l_paymentGatewayHashMap))
+            local l_paymentGatewayInterface : i64 = (jm_getInstance_1__hO__xHashMap (PaymentGatewayInterfaceFactory__new_0) (deref l_paymentGatewayHashMap))
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLLOGGING (LogConfigTypeFactory__s_getInstance_0))))
@@ -274,7 +274,7 @@ fn PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO (this p_storeName p
                 _;
             return (deref l_paymentGatewayInterface)
         else
-            return (jm_getInstance_1__hO (PaymentGatewayInterfaceFactory__new_0) (deref l_paymentType))
+            return (jm_getInstance_1__hO__xBasicPaymentType (PaymentGatewayInterfaceFactory__new_0) (deref l_paymentType))
     if (((deref jexc) != 0:i64) and (jr_catch (deref jcid_Exception)))
         local l_e : i64 = (deref jexc)
         jexc = 0:i64
@@ -322,7 +322,7 @@ fn PaymentGatewayEntity__m_findPaymentTypeVectorByStore_1__pS (this p_storeName)
                 local l_paymentType : i64 = (jm_get_1__hS (BasicPaymentTypeUtil__s_getInstance_0) (deref l_paymentTypeString))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_add_1__hO (deref l_paymentGatewayVector) (deref l_paymentType))
+                (jm_add_1__hO__xBasicPaymentType (deref l_paymentGatewayVector) (deref l_paymentType))
                 if ((deref jexc) != 0:i64)
                     break;
                 repeat;
@@ -348,8 +348,8 @@ fn PaymentGatewayEntity__m_findPaymentTypeVectorByStore_1__pS (this p_storeName)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PaymentGatewayEntity__m_remove_2__pSO i64 i64 i64 -> i64
-fn PaymentGatewayEntity__m_remove_2__pSO (this p_storeName p_paymentType)
+# jsig PaymentGatewayEntity__m_remove_2__pSO__xString_BasicPaymentType i64 i64 i64 -> i64
+fn PaymentGatewayEntity__m_remove_2__pSO__xString_BasicPaymentType (this p_storeName p_paymentType)
     returning i64
     let this = (jI this)
     let p_storeName = (jI p_storeName)
@@ -366,7 +366,7 @@ fn PaymentGatewayEntity__m_remove_2__pSO (this p_storeName p_paymentType)
         (jm_put_2__hSS (deref l_whereHashMap) (jm_toString_0 (PaymentGatewayData__sget_NAME)) (jm_getName_0 (deref l_paymentType)))
         if ((deref jexc) != 0:i64)
             break;
-        (AbSqlBean__m_deleteWhere_1__hO this (deref l_whereHashMap))
+        (AbSqlBean__m_deleteWhere_1__hO__xHashMap this (deref l_whereHashMap))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLLOGGING (LogConfigTypeFactory__s_getInstance_0))))
@@ -415,7 +415,7 @@ fn PaymentGatewayEntity__m_createTableStatement_0 (this)
     (jm_append_1__hS (deref l_stringBuffer) (jgetf_MAX_CHAR_COLUMN_NOT_NULL (PaymentGatewayEntity__uget_sqlTypeStrings this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_append_1__hU (deref l_stringBuffer) (jgetf_NAME (StoreFrontData__s_getInstance_0)))
+    (jm_append_1__hS (deref l_stringBuffer) (jgetf_NAME (StoreFrontData__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_append_1__hS (deref l_stringBuffer) (jgetf_MAX_CHAR_COLUMN_NOT_NULL (PaymentGatewayEntity__uget_sqlTypeStrings this)))

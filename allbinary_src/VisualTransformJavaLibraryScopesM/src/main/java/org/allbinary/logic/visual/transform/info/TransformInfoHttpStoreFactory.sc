@@ -66,8 +66,8 @@ fn TransformInfoHttpStoreFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TransformInfoHttpStoreFactory__m_getInstance_3__pOOO i64 i64 i64 i64 -> i64
-fn TransformInfoHttpStoreFactory__m_getInstance_3__pOOO (this p_databaseHashMap p_propertiesHashMap p_pageContext)
+# jsig TransformInfoHttpStoreFactory__m_getInstance_3__pOOO__xHashMap_HashMap_PageContext i64 i64 i64 i64 -> i64
+fn TransformInfoHttpStoreFactory__m_getInstance_3__pOOO__xHashMap_HashMap_PageContext (this p_databaseHashMap p_propertiesHashMap p_pageContext)
     returning i64
     let this = (jI this)
     let p_databaseHashMap = (jI p_databaseHashMap)

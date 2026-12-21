@@ -89,10 +89,10 @@ fn PaymentHelper__m_insert_0 (this)
         local l_paymentInterface : i64 = (PaymentFactory__s_getInstance_1__hO (PaymentHelper__uget_request this))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_2__hSO (deref l_paymentEntity) (jm_getUserName_0 (PaymentHelper__uget_weblisketSession this)) (deref l_paymentInterface))
+        (jm_add_2__hSO__xString_PaymentInterface (deref l_paymentEntity) (jm_getUserName_0 (PaymentHelper__uget_weblisketSession this)) (deref l_paymentInterface))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_setDefault_2__hSO (deref l_paymentEntity) (jm_getUserName_0 (PaymentHelper__uget_weblisketSession this)) (Integer__new_1 (jm_getLastId_1__hS (deref l_paymentEntity) (jm_getUserName_0 (PaymentHelper__uget_weblisketSession this)))))
+        (jm_setDefault_2__hSO__xString_Integer (deref l_paymentEntity) (jm_getUserName_0 (PaymentHelper__uget_weblisketSession this)) (Integer__new_1 (jm_getLastId_1__hS (deref l_paymentEntity) (jm_getUserName_0 (PaymentHelper__uget_weblisketSession this)))))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLTAGS (LogConfigTypeFactory__s_getInstance_0))))
@@ -123,7 +123,7 @@ fn PaymentHelper__m_select_0 (this)
         local l_paymentEntity : i64 = (jm_getPaymentEntityInstance_0 (PaymentEntityFactory__s_getInstance_0))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_setDefault_2__hSO (deref l_paymentEntity) (jm_getUserName_0 (PaymentHelper__uget_weblisketSession this)) (Integer__new_1 (PaymentHelper__uget_value this)))
+        (jm_setDefault_2__hSO__xString_Integer (deref l_paymentEntity) (jm_getUserName_0 (PaymentHelper__uget_weblisketSession this)) (Integer__new_1 (PaymentHelper__uget_value this)))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLTAGS (LogConfigTypeFactory__s_getInstance_0))))
@@ -154,14 +154,14 @@ fn PaymentHelper__m_delete_0 (this)
         local l_paymentEntity : i64 = (jm_getPaymentEntityInstance_0 (PaymentEntityFactory__s_getInstance_0))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_remove_2__hSO (deref l_paymentEntity) (jm_getUserName_0 (PaymentHelper__uget_weblisketSession this)) (Integer__new_1 (PaymentHelper__uget_value this)))
+        (jm_remove_2__hSO__xString_Integer (deref l_paymentEntity) (jm_getUserName_0 (PaymentHelper__uget_weblisketSession this)) (Integer__new_1 (PaymentHelper__uget_value this)))
         if ((deref jexc) != 0:i64)
             break;
         local l_paymentInterface : i64 = (jm_getDefault_1__hS (deref l_paymentEntity) (jm_getUserName_0 (PaymentHelper__uget_weblisketSession this)))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_paymentInterface) == 0:i64)))
-            (jm_setDefault_2__hSO (deref l_paymentEntity) (jm_getUserName_0 (PaymentHelper__uget_weblisketSession this)) (Integer__new_1 (jm_getLastId_1__hS (deref l_paymentEntity) (jm_getUserName_0 (PaymentHelper__uget_weblisketSession this)))))
+            (jm_setDefault_2__hSO__xString_Integer (deref l_paymentEntity) (jm_getUserName_0 (PaymentHelper__uget_weblisketSession this)) (Integer__new_1 (jm_getLastId_1__hS (deref l_paymentEntity) (jm_getUserName_0 (PaymentHelper__uget_weblisketSession this)))))
             if ((deref jexc) != 0:i64)
                 break;
             _;

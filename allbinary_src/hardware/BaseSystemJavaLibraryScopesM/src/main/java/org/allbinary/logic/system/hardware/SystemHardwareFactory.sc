@@ -76,15 +76,15 @@ fn SystemHardwareFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig SystemHardwareFactory__m_getInstance_1__pO i64 i64 -> i64
-fn SystemHardwareFactory__m_getInstance_1__pO (this p_operatingSystemInterface)
+# jsig SystemHardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem i64 i64 -> i64
+fn SystemHardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem (this p_operatingSystemInterface)
     returning i64
     let this = (jI this)
     let p_operatingSystemInterface = (jI p_operatingSystemInterface)
     local l_operatingSystemInterface : i64 = p_operatingSystemInterface
     loop ()
         if (jt (jb ((SystemHardwareFactory__uget_hardwareInterface this) == (NoHardware__s_getInstance_0))))
-            (SystemHardwareFactory__uset_hardwareInterface this (jm_getInstance_1__hO (HardwareFactory__s_getInstance_0) (deref l_operatingSystemInterface)))
+            (SystemHardwareFactory__uset_hardwareInterface this (jm_getInstance_1__hO__xGenericOperatingSystem (HardwareFactory__s_getInstance_0) (deref l_operatingSystemInterface)))
             if ((deref jexc) != 0:i64)
                 break;
             _;

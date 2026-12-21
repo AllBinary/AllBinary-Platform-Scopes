@@ -82,8 +82,8 @@ fn LicenseUtil__m_setRunning_1__pZ (this p_running)
     let p_running = (jI p_running)
     local l_running : i64 = p_running
     return 0:i64
-# jsig LicenseUtil__m_shouldWait_1__pO i64 i64 -> i64
-fn LicenseUtil__m_shouldWait_1__pO (this p_commandListener)
+# jsig LicenseUtil__m_shouldWait_1__pO__xCommandListener i64 i64 -> i64
+fn LicenseUtil__m_shouldWait_1__pO__xCommandListener (this p_commandListener)
     returning i64
     let this = (jI this)
     let p_commandListener = (jI p_commandListener)

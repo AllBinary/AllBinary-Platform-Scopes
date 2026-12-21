@@ -70,8 +70,8 @@ fn PaymentTransactionInterfaceFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PaymentTransactionInterfaceFactory__m_getInstance_1__pO i64 i64 -> i64
-fn PaymentTransactionInterfaceFactory__m_getInstance_1__pO (this p_orderReview)
+# jsig PaymentTransactionInterfaceFactory__m_getInstance_1__pO__xOrderHistory i64 i64 -> i64
+fn PaymentTransactionInterfaceFactory__m_getInstance_1__pO__xOrderHistory (this p_orderReview)
     returning i64
     let this = (jI this)
     let p_orderReview = (jI p_orderReview)
@@ -87,7 +87,7 @@ fn PaymentTransactionInterfaceFactory__m_getInstance_1__pO (this p_orderReview)
             local l_paymentTransactionInterfaceFactoryInterface : i64 = (jm_getPaymentTransactionInterfaceFactoryInterface_0 (deref l_paymentType))
             if ((deref jexc) != 0:i64)
                 break;
-            local l_paymentTransactionInterface : i64 = (jm_getInstance_1__hO (deref l_paymentTransactionInterfaceFactoryInterface) (deref l_orderReview))
+            local l_paymentTransactionInterface : i64 = (jm_getInstance_1__hO__xOrderHistory (deref l_paymentTransactionInterfaceFactoryInterface) (deref l_orderReview))
             if ((deref jexc) != 0:i64)
                 break;
             return (deref l_paymentTransactionInterface)

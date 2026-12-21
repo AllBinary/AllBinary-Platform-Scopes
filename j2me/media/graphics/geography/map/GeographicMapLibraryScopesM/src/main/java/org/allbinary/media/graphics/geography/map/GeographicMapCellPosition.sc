@@ -91,8 +91,8 @@ fn GeographicMapCellPosition__m_getMidPoint_0 (this)
     returning i64
     let this = (jI this)
     return (GeographicMapCellPosition__uget_midPoint this)
-# jsig GeographicMapCellPosition__m_setMidPoint_1__pO i64 i64 -> i64
-fn GeographicMapCellPosition__m_setMidPoint_1__pO (this p_midPoint)
+# jsig GeographicMapCellPosition__m_setMidPoint_1__pO__xGPoint i64 i64 -> i64
+fn GeographicMapCellPosition__m_setMidPoint_1__pO__xGPoint (this p_midPoint)
     returning i64
     let this = (jI this)
     let p_midPoint = (jI p_midPoint)

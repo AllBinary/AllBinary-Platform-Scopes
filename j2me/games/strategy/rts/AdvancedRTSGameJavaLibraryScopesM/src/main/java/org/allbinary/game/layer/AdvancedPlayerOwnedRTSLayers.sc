@@ -71,135 +71,135 @@ fn AdvancedPlayerOwnedRTSLayers__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO i64 i64 -> i64
-fn AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO (this p_rtsLayer)
+# jsig AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO__xRTSLayer i64 i64 -> i64
+fn AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO__xRTSLayer (this p_rtsLayer)
     returning i64
     let this = (jI this)
     let p_rtsLayer = (jI p_rtsLayer)
     local l_rtsLayer : i64 = p_rtsLayer
-    (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_unitsList this) (deref l_rtsLayer))
+    (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_unitsList this) (deref l_rtsLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList this) (deref l_rtsLayer))
+    (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList this) (deref l_rtsLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO i64 i64 -> i64
-fn AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO (this p_rtsLayer)
+# jsig AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO__xRTSLayer i64 i64 -> i64
+fn AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO__xRTSLayer (this p_rtsLayer)
     returning i64
     let this = (jI this)
     let p_rtsLayer = (jI p_rtsLayer)
     local l_rtsLayer : i64 = p_rtsLayer
-    (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_waypointsList this) (deref l_rtsLayer))
+    (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_waypointsList this) (deref l_rtsLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList this) (deref l_rtsLayer))
+    (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList this) (deref l_rtsLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO i64 i64 -> i64
-fn AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO (this p_rtsLayer)
+# jsig AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO__xRTSLayer i64 i64 -> i64
+fn AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO__xRTSLayer (this p_rtsLayer)
     returning i64
     let this = (jI this)
     let p_rtsLayer = (jI p_rtsLayer)
     local l_rtsLayer : i64 = p_rtsLayer
-    (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_baseList this) (deref l_rtsLayer))
+    (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_baseList this) (deref l_rtsLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_buildingList this) (deref l_rtsLayer))
+    (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_buildingList this) (deref l_rtsLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList this) (deref l_rtsLayer))
+    (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList this) (deref l_rtsLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO i64 i64 -> i64
-fn AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO (this p_rtsLayer)
+# jsig AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO__xRTSLayer i64 i64 -> i64
+fn AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO__xRTSLayer (this p_rtsLayer)
     returning i64
     let this = (jI this)
     let p_rtsLayer = (jI p_rtsLayer)
     local l_rtsLayer : i64 = p_rtsLayer
-    (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_garrisonList this) (deref l_rtsLayer))
+    (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_garrisonList this) (deref l_rtsLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_buildingList this) (deref l_rtsLayer))
+    (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_buildingList this) (deref l_rtsLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList this) (deref l_rtsLayer))
+    (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList this) (deref l_rtsLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO i64 i64 -> i64
-fn AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO (this p_rtsLayer)
+# jsig AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO__xRTSLayer i64 i64 -> i64
+fn AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO__xRTSLayer (this p_rtsLayer)
     returning i64
     let this = (jI this)
     let p_rtsLayer = (jI p_rtsLayer)
     local l_rtsLayer : i64 = p_rtsLayer
-    (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_houseList this) (deref l_rtsLayer))
+    (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_houseList this) (deref l_rtsLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_buildingList this) (deref l_rtsLayer))
+    (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_buildingList this) (deref l_rtsLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList this) (deref l_rtsLayer))
+    (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList this) (deref l_rtsLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO i64 i64 -> i64
-fn AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO (this p_rtsLayer)
+# jsig AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO__xRTSLayer i64 i64 -> i64
+fn AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO__xRTSLayer (this p_rtsLayer)
     returning i64
     let this = (jI this)
     let p_rtsLayer = (jI p_rtsLayer)
     local l_rtsLayer : i64 = p_rtsLayer
-    (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_labList this) (deref l_rtsLayer))
+    (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_labList this) (deref l_rtsLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_buildingList this) (deref l_rtsLayer))
+    (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_buildingList this) (deref l_rtsLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList this) (deref l_rtsLayer))
+    (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList this) (deref l_rtsLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO i64 i64 -> i64
-fn AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO (this p_rtsLayer)
+# jsig AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO__xRTSLayer i64 i64 -> i64
+fn AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO__xRTSLayer (this p_rtsLayer)
     returning i64
     let this = (jI this)
     let p_rtsLayer = (jI p_rtsLayer)
     local l_rtsLayer : i64 = p_rtsLayer
-    (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_factoryList this) (deref l_rtsLayer))
+    (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_factoryList this) (deref l_rtsLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_buildingList this) (deref l_rtsLayer))
+    (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_buildingList this) (deref l_rtsLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList this) (deref l_rtsLayer))
+    (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList this) (deref l_rtsLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO i64 i64 -> i64
-fn AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO (this p_gameLayer)
+# jsig AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO__xAllBinaryGameLayer i64 i64 -> i64
+fn AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO__xAllBinaryGameLayer (this p_gameLayer)
     returning i64
     let this = (jI this)
     let p_gameLayer = (jI p_gameLayer)
     local l_gameLayer : i64 = p_gameLayer
-    (jm_remove_1__hO (AdvancedPlayerOwnedRTSLayers__uget_unitsList this) (deref l_gameLayer))
+    (jm_remove_1__hO__xAllBinaryGameLayer (AdvancedPlayerOwnedRTSLayers__uget_unitsList this) (deref l_gameLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_remove_1__hO (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList this) (deref l_gameLayer))
+    (jm_remove_1__hO__xAllBinaryGameLayer (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList this) (deref l_gameLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO i64 i64 -> i64
-fn AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO (this p_gameLayer)
+# jsig AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO__xAllBinaryGameLayer i64 i64 -> i64
+fn AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO__xAllBinaryGameLayer (this p_gameLayer)
     returning i64
     let this = (jI this)
     let p_gameLayer = (jI p_gameLayer)
     local l_gameLayer : i64 = p_gameLayer
-    (jm_remove_1__hO (AdvancedPlayerOwnedRTSLayers__uget_waypointsList this) (deref l_gameLayer))
+    (jm_remove_1__hO__xAllBinaryGameLayer (AdvancedPlayerOwnedRTSLayers__uget_waypointsList this) (deref l_gameLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_remove_1__hO (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList this) (deref l_gameLayer))
+    (jm_remove_1__hO__xAllBinaryGameLayer (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList this) (deref l_gameLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -243,41 +243,41 @@ fn AdvancedPlayerOwnedRTSLayers__m_getTotalBuildings_0 (this)
     returning i64
     let this = (jI this)
     return (ji ((ji ((ji ((ji ((jm_size_0 (AdvancedPlayerOwnedRTSLayers__uget_baseList this)) + (jm_size_0 (AdvancedPlayerOwnedRTSLayers__uget_garrisonList this)))) + (jm_size_0 (AdvancedPlayerOwnedRTSLayers__uget_houseList this)))) + (jm_size_0 (AdvancedPlayerOwnedRTSLayers__uget_labList this)))) + (jm_size_0 (AdvancedPlayerOwnedRTSLayers__uget_factoryList this))))
-# jsig AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO i64 i64 -> i64
-fn AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO (this p_layerInterface)
+# jsig AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO__xAllBinaryGameLayer i64 i64 -> i64
+fn AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO__xAllBinaryGameLayer (this p_layerInterface)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)
     local l_layerInterface : i64 = p_layerInterface
-    (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_buildingList this) (deref l_layerInterface))
+    (jm_add_1__hO__xAllBinaryGameLayer (AdvancedPlayerOwnedRTSLayers__uget_buildingList this) (deref l_layerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    if (jt (jm_remove_1__hO (jm_getBaseList_0 this) (deref l_layerInterface)))
-        (jm_remove_1__hO (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList this) (deref l_layerInterface))
+    if (jt (jm_remove_1__hO__xAllBinaryGameLayer (jm_getBaseList_0 this) (deref l_layerInterface)))
+        (jm_remove_1__hO__xAllBinaryGameLayer (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList this) (deref l_layerInterface))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     else
-        if (jt (jm_remove_1__hO (jm_getFactoryList_0 this) (deref l_layerInterface)))
-            (jm_remove_1__hO (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList this) (deref l_layerInterface))
+        if (jt (jm_remove_1__hO__xAllBinaryGameLayer (jm_getFactoryList_0 this) (deref l_layerInterface)))
+            (jm_remove_1__hO__xAllBinaryGameLayer (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList this) (deref l_layerInterface))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
         else
-            if (jt (jm_remove_1__hO (jm_getGarrisonList_0 this) (deref l_layerInterface)))
-                (jm_remove_1__hO (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList this) (deref l_layerInterface))
+            if (jt (jm_remove_1__hO__xAllBinaryGameLayer (jm_getGarrisonList_0 this) (deref l_layerInterface)))
+                (jm_remove_1__hO__xAllBinaryGameLayer (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList this) (deref l_layerInterface))
                 if ((deref jexc) != 0:i64)
                     return 0:i64
                 _;
             else
-                if (jt (jm_remove_1__hO (jm_getLabList_0 this) (deref l_layerInterface)))
-                    (jm_remove_1__hO (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList this) (deref l_layerInterface))
+                if (jt (jm_remove_1__hO__xAllBinaryGameLayer (jm_getLabList_0 this) (deref l_layerInterface)))
+                    (jm_remove_1__hO__xAllBinaryGameLayer (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList this) (deref l_layerInterface))
                     if ((deref jexc) != 0:i64)
                         return 0:i64
                     _;
                 else
-                    if (jt (jm_remove_1__hO (jm_getHouseList_0 this) (deref l_layerInterface)))
-                        (jm_remove_1__hO (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList this) (deref l_layerInterface))
+                    if (jt (jm_remove_1__hO__xAllBinaryGameLayer (jm_getHouseList_0 this) (deref l_layerInterface)))
+                        (jm_remove_1__hO__xAllBinaryGameLayer (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList this) (deref l_layerInterface))
                         if ((deref jexc) != 0:i64)
                             return 0:i64
                         _;

@@ -179,7 +179,7 @@ fn BillingAddressHelper__m_backup_0 (this)
     let this = (jI this)
     loop ()
         local l_success : i64 = (jr_str "Backup Successful")
-        local l_result : i64 = (jm_backupTable_1__hO (AbSqlTableUtil__s_getInstance_0) (BillingAddressesEntity__new_1 (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))))
+        local l_result : i64 = (jm_backupTable_1__hO__xBillingAddressesEntity (AbSqlTableUtil__s_getInstance_0) (BillingAddressesEntity__new_1 (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLTAGS (LogConfigTypeFactory__s_getInstance_0))))
@@ -269,7 +269,7 @@ fn BillingAddressHelper__m_setToShippingAddress_0 (this)
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_streetAddress) != 0:i64)))
-            (jm_add_1__hO (jm_getInstance_1__hS (deref l_shippingAddressesEntityFactory) (jm_getUserName_0 (BillingAddressHelper__uget_weblisketSession this))) (deref l_streetAddress))
+            (jm_add_1__hO__xStreetAddress (jm_getInstance_1__hS (deref l_shippingAddressesEntityFactory) (jm_getUserName_0 (BillingAddressHelper__uget_weblisketSession this))) (deref l_streetAddress))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -295,7 +295,7 @@ fn BillingAddressHelper__m_delete_0 (this)
     let this = (jI this)
     loop ()
         local l_success : i64 = (jr_str "Successfully Removed Billing Address")
-        (jm_remove_1__hO (jm_getInstance_1__hS (BillingAddressesEntityFactory__s_getInstance_0) (jm_getUserName_0 (BillingAddressHelper__uget_weblisketSession this))) (Integer__new_1 (jm_getId_0 (BillingAddressHelper__uget_streetAddress this))))
+        (jm_remove_1__hO__xInteger (jm_getInstance_1__hS (BillingAddressesEntityFactory__s_getInstance_0) (jm_getUserName_0 (BillingAddressHelper__uget_weblisketSession this))) (Integer__new_1 (jm_getId_0 (BillingAddressHelper__uget_streetAddress this))))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLTAGS (LogConfigTypeFactory__s_getInstance_0))))

@@ -77,8 +77,8 @@ fn BasicHighScoresFactory__new_2 (p_abeClientInformation p_softwareInformation)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BasicHighScoresFactory__m_fetchHighScores_2__pOO i64 i64 i64 -> i64
-fn BasicHighScoresFactory__m_fetchHighScores_2__pOO (this p_gameInfo p_highScoresResultsListener)
+# jsig BasicHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener i64 i64 i64 -> i64
+fn BasicHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener (this p_gameInfo p_highScoresResultsListener)
     returning i64
     let this = (jI this)
     let p_gameInfo = (jI p_gameInfo)
@@ -88,12 +88,12 @@ fn BasicHighScoresFactory__m_fetchHighScores_2__pOO (this p_gameInfo p_highScore
     (jm_putF_3__hSOS (BasicHighScoresFactory__uget_logUtil this) (jr_str "Getting Remote/Local HighScores") this (BasicHighScoresFactory__uget_FETCH this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_fetchHighScoresPreload_3__hOOZ this (deref l_gameInfo) (deref l_highScoresResultsListener) 1:i64)
+    (jm_fetchHighScoresPreload_3__hOOZ__xGameInfo_HighScoresResultsListener_boolean this (deref l_gameInfo) (deref l_highScoresResultsListener) 1:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ i64 i64 i64 i64 -> i64
-fn BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ (this p_gameInfo p_highScoresResultsListener p_preload)
+# jsig BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean i64 i64 i64 i64 -> i64
+fn BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean (this p_gameInfo p_highScoresResultsListener p_preload)
     returning i64
     let this = (jI this)
     let p_gameInfo = (jI p_gameInfo)
@@ -102,7 +102,7 @@ fn BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ (this p_gameInfo p_h
     local l_gameInfo : i64 = p_gameInfo
     local l_highScoresResultsListener : i64 = p_highScoresResultsListener
     local l_preload : i64 = p_preload
-    (jm_runTask_1__hO (SecondaryThreadPool__s_getInstance_0) (BasicHighScoresFactory_1__new_4 this (deref l_gameInfo) (deref l_preload) (deref l_highScoresResultsListener)))
+    (jm_runTask_1__hO__xARunnable (SecondaryThreadPool__s_getInstance_0) (BasicHighScoresFactory_1__new_4 this (deref l_gameInfo) (deref l_preload) (deref l_highScoresResultsListener)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -162,7 +162,7 @@ fn BasicHighScoresFactory_1__m_run_0 (this)
         (jm_putF_3__hSOS (deref l_logUtil) (jgetf_START (BasicHighScoresFactory_1__uget_commonStrings this)) this (BasicHighScoresFactory_1__uget_FETCH this))
         if ((deref jexc) != 0:i64)
             break;
-        (jr_aset (BasicHighScoresFactory_1__uget_highScoresArray this) 0:i64 (RecordStoreHighScores__s_getInstance_6__hOOSSSO (BasicHighScoresFactory_1__uget_abeClientInformation this) (BasicHighScoresFactory_1__uget_c_gameInfo this) (BasicHighScoresFactory_1__uget_TOP this) (BasicHighScoresFactory_1__uget_PERSONAL_HIGH_SCORES this) (BasicHighScoresFactory_1__uget_SCORES this) (ScoreComparator__new_1 1:i64)))
+        (jr_aset (BasicHighScoresFactory_1__uget_highScoresArray this) 0:i64 (RecordStoreHighScores__s_getInstance_6__hOOSSSO__xAbeClientInformationInterface_GameInfo_String_String_String_ScoreComparator (BasicHighScoresFactory_1__uget_abeClientInformation this) (BasicHighScoresFactory_1__uget_c_gameInfo this) (BasicHighScoresFactory_1__uget_TOP this) (BasicHighScoresFactory_1__uget_PERSONAL_HIGH_SCORES this) (BasicHighScoresFactory_1__uget_SCORES this) (ScoreComparator__new_1 1:i64)))
         if ((deref jexc) != 0:i64)
             break;
         local l_gameType : i64 = (jm_getGameType_0 (BasicHighScoresFactory_1__uget_c_gameInfo this))
@@ -193,7 +193,7 @@ fn BasicHighScoresFactory_1__m_run_0 (this)
         (jsetf_highScoresArray (LastFetchHighScoresFactory__s_getInstance_0) (BasicHighScoresFactory_1__uget_highScoresArray this))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_setHighScoresArray_1__hA (BasicHighScoresFactory_1__uget_c_highScoresResultsListener this) (BasicHighScoresFactory_1__uget_highScoresArray this))
+        (jm_setHighScoresArray_1__hA__xHighScoresA (BasicHighScoresFactory_1__uget_c_highScoresResultsListener this) (BasicHighScoresFactory_1__uget_highScoresArray this))
         if ((deref jexc) != 0:i64)
             break;
         break;

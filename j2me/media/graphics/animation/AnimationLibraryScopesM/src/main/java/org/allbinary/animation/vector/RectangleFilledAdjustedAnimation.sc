@@ -50,7 +50,7 @@ fn RectangleFilledAdjustedAnimation__init_5 (this p_width p_height p_offsetX p_o
     (RectangleFilledAdjustedAnimation__initFields this)
     (RectangleFilledAdjustedAnimation__uset_offsetX this (deref l_offsetX))
     (RectangleFilledAdjustedAnimation__uset_offsetY this (deref l_offsetY))
-    (jm_setBasicColorP_1__hO this (deref l_basicColor))
+    (jm_setBasicColorP_1__hO__xBasicColor this (deref l_basicColor))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -73,8 +73,8 @@ fn RectangleFilledAdjustedAnimation__m_nextFrame_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig RectangleFilledAdjustedAnimation__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn RectangleFilledAdjustedAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig RectangleFilledAdjustedAnimation__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn RectangleFilledAdjustedAnimation__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -86,7 +86,7 @@ fn RectangleFilledAdjustedAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
     (jm_setBasicColorP3_3__hOOI (RectangleFilledAdjustedAnimation__uget_basicSetColorUtil this) (deref l_graphics) (jm_getBasicColorP_0 this) (jm_getColor_0 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (RectangleFilledAnimation__m_paintXY_3__hOII this (deref l_graphics) (ji ((deref l_x) + (RectangleFilledAdjustedAnimation__uget_offsetX this))) (ji ((deref l_y) + (RectangleFilledAdjustedAnimation__uget_offsetY this))))
+    (RectangleFilledAnimation__m_paintXY_3__hOII__xGraphics_int_int this (deref l_graphics) (ji ((deref l_x) + (RectangleFilledAdjustedAnimation__uget_offsetX this))) (ji ((deref l_y) + (RectangleFilledAdjustedAnimation__uget_offsetY this))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -111,13 +111,13 @@ fn RectangleFilledAdjustedAnimation__m_getBasicColorP_0 (this)
     returning i64
     let this = (jI this)
     return (RectangleFilledAnimation__m_getBasicColorP_0 this)
-# jsig RectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO i64 i64 -> i64
-fn RectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO (this p_basicColor)
+# jsig RectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO__xBasicColor i64 i64 -> i64
+fn RectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO__xBasicColor (this p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)
     local l_basicColor : i64 = p_basicColor
-    (RectangleFilledAnimation__m_setBasicColorP_1__hO this (deref l_basicColor))
+    (RectangleFilledAnimation__m_setBasicColorP_1__hO__xBasicColor this (deref l_basicColor))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

@@ -68,8 +68,8 @@ fn PathFinder__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PathFinder__m_init_1__pO i64 i64 -> i64
-fn PathFinder__m_init_1__pO (this p_geographicMapInterface)
+# jsig PathFinder__m_init_1__pO__xBasicGeographicMap i64 i64 -> i64
+fn PathFinder__m_init_1__pO__xBasicGeographicMap (this p_geographicMapInterface)
     returning i64
     let this = (jI this)
     let p_geographicMapInterface = (jI p_geographicMapInterface)
@@ -124,8 +124,8 @@ fn PathFinder__m_init_1__pO (this p_geographicMapInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PathFinder__m_searchTotalPath_3__pOOI i64 i64 i64 i64 -> i64
-fn PathFinder__m_searchTotalPath_3__pOOI (this p_startPathFindingNodeList p_endPathFindingNodeList p_totalPaths)
+# jsig PathFinder__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int i64 i64 i64 i64 -> i64
+fn PathFinder__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int (this p_startPathFindingNodeList p_endPathFindingNodeList p_totalPaths)
     returning i64
     let this = (jI this)
     let p_startPathFindingNodeList = (jI p_startPathFindingNodeList)
@@ -135,9 +135,9 @@ fn PathFinder__m_searchTotalPath_3__pOOI (this p_startPathFindingNodeList p_endP
     local l_endPathFindingNodeList : i64 = p_endPathFindingNodeList
     local l_totalPaths : i64 = p_totalPaths
     loop ()
-        return (jm_search_2__hOO this (jm_get_1__hI (deref l_startPathFindingNodeList) 0:i64) (jm_get_1__hI (deref l_endPathFindingNodeList) 0:i64))
-# jsig PathFinder__m_searchTotalPathN_4__pOOIO i64 i64 i64 i64 i64 -> i64
-fn PathFinder__m_searchTotalPathN_4__pOOIO (this p_startPathFindingNodeList p_endPathFindingNodeList p_totalPaths p_multipassState)
+        return (jm_search_2__hOO__xPathFindingNode_PathFindingNode this (jm_get_1__hI (deref l_startPathFindingNodeList) 0:i64) (jm_get_1__hI (deref l_endPathFindingNodeList) 0:i64))
+# jsig PathFinder__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState i64 i64 i64 i64 i64 -> i64
+fn PathFinder__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState (this p_startPathFindingNodeList p_endPathFindingNodeList p_totalPaths p_multipassState)
     returning i64
     let this = (jI this)
     let p_startPathFindingNodeList = (jI p_startPathFindingNodeList)
@@ -153,18 +153,18 @@ fn PathFinder__m_searchTotalPathN_4__pOOIO (this p_startPathFindingNodeList p_en
         _;
     else
         if (jt (jb ((jgetf_step (deref l_multipassState)) == 1:i64)))
-            (jm_searchStart_3__hOOO this (jm_get_1__hI (deref l_startPathFindingNodeList) 0:i64) (jm_get_1__hI (deref l_endPathFindingNodeList) 0:i64) (deref l_multipassState))
+            (jm_searchStart_3__hOOO__xPathFindingNode_PathFindingNode_MultipassState this (jm_get_1__hI (deref l_startPathFindingNodeList) 0:i64) (jm_get_1__hI (deref l_endPathFindingNodeList) 0:i64) (deref l_multipassState))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
         else
             if (jt (jb ((jgetf_step (deref l_multipassState)) == 2:i64)))
-                return (jm_searchN_3__hOOO this (jm_get_1__hI (deref l_startPathFindingNodeList) 0:i64) (jm_get_1__hI (deref l_endPathFindingNodeList) 0:i64) (deref l_multipassState))
+                return (jm_searchN_3__hOOO__xPathFindingNode_PathFindingNode_MultipassState this (jm_get_1__hI (deref l_startPathFindingNodeList) 0:i64) (jm_get_1__hI (deref l_endPathFindingNodeList) 0:i64) (deref l_multipassState))
             _;
         _;
     return (jm_getImmutableInstance_0 (PathFinder__uget_basicArrayListUtil this))
-# jsig PathFinder__m_search_2__pOO i64 i64 i64 -> i64
-fn PathFinder__m_search_2__pOO (this p_startPathFindingNode p_endPathFindingNode)
+# jsig PathFinder__m_search_2__pOO__xPathFindingNode_PathFindingNode i64 i64 i64 -> i64
+fn PathFinder__m_search_2__pOO__xPathFindingNode_PathFindingNode (this p_startPathFindingNode p_endPathFindingNode)
     returning i64
     let this = (jI this)
     let p_startPathFindingNode = (jI p_startPathFindingNode)
@@ -177,12 +177,12 @@ fn PathFinder__m_search_2__pOO (this p_startPathFindingNode p_endPathFindingNode
     local l_pathList : i64 = (BasicArrayListD__new_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_1__hO (deref l_pathList) (deref l_list))
+    (jm_add_1__hO__xBasicArrayList (deref l_pathList) (deref l_list))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_pathList)
-# jsig PathFinder__m_searchStart_3__pOOO i64 i64 i64 i64 -> i64
-fn PathFinder__m_searchStart_3__pOOO (this p_startPathFindingNode p_endPathFindingNode p_multipassState)
+# jsig PathFinder__m_searchStart_3__pOOO__xPathFindingNode_PathFindingNode_MultipassState i64 i64 i64 i64 -> i64
+fn PathFinder__m_searchStart_3__pOOO__xPathFindingNode_PathFindingNode_MultipassState (this p_startPathFindingNode p_endPathFindingNode p_multipassState)
     returning i64
     let this = (jI this)
     let p_startPathFindingNode = (jI p_startPathFindingNode)
@@ -195,8 +195,8 @@ fn PathFinder__m_searchStart_3__pOOO (this p_startPathFindingNode p_endPathFindi
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PathFinder__m_searchN_3__pOOO i64 i64 i64 i64 -> i64
-fn PathFinder__m_searchN_3__pOOO (this p_startPathFindingNode p_endPathFindingNode p_multipassState)
+# jsig PathFinder__m_searchN_3__pOOO__xPathFindingNode_PathFindingNode_MultipassState i64 i64 i64 i64 -> i64
+fn PathFinder__m_searchN_3__pOOO__xPathFindingNode_PathFindingNode_MultipassState (this p_startPathFindingNode p_endPathFindingNode p_multipassState)
     returning i64
     let this = (jI this)
     let p_startPathFindingNode = (jI p_startPathFindingNode)
@@ -213,14 +213,14 @@ fn PathFinder__m_searchN_3__pOOO (this p_startPathFindingNode p_endPathFindingNo
     local l_pathList : i64 = (BasicArrayListD__new_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_1__hO (deref l_pathList) (deref l_list))
+    (jm_add_1__hO__xBasicArrayList (deref l_pathList) (deref l_list))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jsetf_iteration (deref l_multipassState) 0:i64)
     (jsetf_step (deref l_multipassState) 0:i64)
     return (deref l_pathList)
-# jsig PathFinder__m_findPath_2__pOO i64 i64 i64 -> i64
-fn PathFinder__m_findPath_2__pOO (this p_start p_target)
+# jsig PathFinder__m_findPath_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition i64 i64 i64 -> i64
+fn PathFinder__m_findPath_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition (this p_start p_target)
     returning i64
     let this = (jI this)
     let p_start = (jI p_start)
@@ -280,7 +280,7 @@ fn PathFinder__m_findPath_2__pOO (this p_start p_target)
     local l_startNode : i64 = (jr_aget (jr_aget (PathFinder__uget_costArray this) (jm_getColumn_0 (deref l_start))) (jm_getRow_0 (deref l_start)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_1__hO (PathFinder__uget_openPriorityQueue this) (deref l_startNode))
+    (jm_add_1__hO__xPathFindingNodeCost (PathFinder__uget_openPriorityQueue this) (deref l_startNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_geographicMapInterface : i64 = (PathFinder__uget_geographicMapInterface this)
@@ -302,11 +302,11 @@ fn PathFinder__m_findPath_2__pOO (this p_start p_target)
         l_current = (jm_poll_0 (PathFinder__uget_openPriorityQueue this))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (PathFinder__uget_closedSet this) (deref l_current))
+        (jm_add_1__hO__xPathFindingNodeCost (PathFinder__uget_closedSet this) (deref l_current))
         if ((deref jexc) != 0:i64)
             break;
-        if (jt (jm_equals_1__hO (deref l_current) (deref l_targetNode)))
-            return (jm_extractPath_2__hOO this (deref l_start) (deref l_current))
+        if (jt (jm_equals_1__hO__xPathFindingNodeCost (deref l_current) (deref l_targetNode)))
+            return (jm_extractPath_2__hOO__xGeographicMapCellPosition_PathFindingNodeCost this (deref l_start) (deref l_current))
         local l_neighbor : i64 = 0:i64
         local l_neighborInfo : i64 = 0:i64
         local l_calculatedCost : i64 = 0:i64
@@ -332,16 +332,16 @@ fn PathFinder__m_findPath_2__pOO (this p_start p_target)
                     l_neighbor = (jr_aget (jr_aget (PathFinder__uget_costArray this) (deref l_column)) (deref l_row))
                     if ((deref jexc) != 0:i64)
                         break;
-                    if (jt (jm_contains_1__hO (PathFinder__uget_closedSet this) (deref l_neighbor)))
+                    if (jt (jm_contains_1__hO__xPathFindingNodeCost (PathFinder__uget_closedSet this) (deref l_neighbor)))
                         repeat;
                     l_neighborInfo = (jgetf_pathFindingNodeCostInfoP (deref l_neighbor))
                     l_calculatedCost = (jladd (jladd (jgetf_costToEndP (deref l_neighborInfo)) (jgetf_costFromStartP (deref l_neighborInfo))) (jgetf_totalCostP (jgetf_pathFindingNodeCostInfoP (deref l_current))))
-                    if (jt (jb ((jt (jb ((deref l_calculatedCost) < (jgetf_totalCostP (deref l_neighborInfo))))) or (jt (jnot (jm_contains_1__hO (PathFinder__uget_openPriorityQueue this) (deref l_neighbor)))))))
+                    if (jt (jb ((jt (jb ((deref l_calculatedCost) < (jgetf_totalCostP (deref l_neighborInfo))))) or (jt (jnot (jm_contains_1__hO__xPathFindingNodeCost (PathFinder__uget_openPriorityQueue this) (deref l_neighbor)))))))
                         (jsetf_totalCostP (deref l_neighborInfo) (deref l_calculatedCost))
                         (jsetf_parent (deref l_neighbor) (deref l_current))
-                        if (jt (jnot (jm_contains_1__hO (PathFinder__uget_openPriorityQueue this) (deref l_neighbor))))
+                        if (jt (jnot (jm_contains_1__hO__xPathFindingNodeCost (PathFinder__uget_openPriorityQueue this) (deref l_neighbor))))
                             if (jt (jm_isOfFourDirections_2__hUU (deref l_geographicMapInterface) (jgetf_geographicMapCellPosition (deref l_current)) (jgetf_geographicMapCellPosition (deref l_neighbor))))
-                                (jm_add_1__hO (PathFinder__uget_openPriorityQueue this) (deref l_neighbor))
+                                (jm_add_1__hO__xPathFindingNodeCost (PathFinder__uget_openPriorityQueue this) (deref l_neighbor))
                                 if ((deref jexc) != 0:i64)
                                     break;
                                 _;
@@ -361,8 +361,8 @@ fn PathFinder__m_findPath_2__pOO (this p_start p_target)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PathFinder__m_findPathStart_3__pOOO i64 i64 i64 i64 -> i64
-fn PathFinder__m_findPathStart_3__pOOO (this p_start p_target p_multipassState)
+# jsig PathFinder__m_findPathStart_3__pOOO__xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState i64 i64 i64 i64 -> i64
+fn PathFinder__m_findPathStart_3__pOOO__xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState (this p_start p_target p_multipassState)
     returning i64
     let this = (jI this)
     let p_start = (jI p_start)
@@ -424,13 +424,13 @@ fn PathFinder__m_findPathStart_3__pOOO (this p_start p_target p_multipassState)
     local l_startNode : i64 = (jr_aget (jr_aget (PathFinder__uget_costArray this) (jm_getColumn_0 (deref l_start))) (jm_getRow_0 (deref l_start)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_1__hO (PathFinder__uget_openPriorityQueue this) (deref l_startNode))
+    (jm_add_1__hO__xPathFindingNodeCost (PathFinder__uget_openPriorityQueue this) (deref l_startNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jsetf_step (deref l_multipassState) (ji ((jgetf_step (deref l_multipassState)) + 1:i64)))
     return 0:i64
-# jsig PathFinder__m_findPathEnd_3__pOOO i64 i64 i64 i64 -> i64
-fn PathFinder__m_findPathEnd_3__pOOO (this p_start p_target p_multipassState)
+# jsig PathFinder__m_findPathEnd_3__pOOO__xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState i64 i64 i64 i64 -> i64
+fn PathFinder__m_findPathEnd_3__pOOO__xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState (this p_start p_target p_multipassState)
     returning i64
     let this = (jI this)
     let p_start = (jI p_start)
@@ -459,11 +459,11 @@ fn PathFinder__m_findPathEnd_3__pOOO (this p_start p_target p_multipassState)
         l_current = (jm_poll_0 (PathFinder__uget_openPriorityQueue this))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (PathFinder__uget_closedSet this) (deref l_current))
+        (jm_add_1__hO__xPathFindingNodeCost (PathFinder__uget_closedSet this) (deref l_current))
         if ((deref jexc) != 0:i64)
             break;
-        if (jt (jm_equals_1__hO (deref l_current) (deref l_targetNode)))
-            return (jm_extractPath_2__hOO this (deref l_start) (deref l_current))
+        if (jt (jm_equals_1__hO__xPathFindingNodeCost (deref l_current) (deref l_targetNode)))
+            return (jm_extractPath_2__hOO__xGeographicMapCellPosition_PathFindingNodeCost this (deref l_start) (deref l_current))
         local l_neighbor : i64 = 0:i64
         local l_neighborInfo : i64 = 0:i64
         local l_calculatedCost : i64 = 0:i64
@@ -489,16 +489,16 @@ fn PathFinder__m_findPathEnd_3__pOOO (this p_start p_target p_multipassState)
                     l_neighbor = (jr_aget (jr_aget (PathFinder__uget_costArray this) (deref l_column)) (deref l_row))
                     if ((deref jexc) != 0:i64)
                         break;
-                    if (jt (jm_contains_1__hO (PathFinder__uget_closedSet this) (deref l_neighbor)))
+                    if (jt (jm_contains_1__hO__xPathFindingNodeCost (PathFinder__uget_closedSet this) (deref l_neighbor)))
                         repeat;
                     l_neighborInfo = (jgetf_pathFindingNodeCostInfoP (deref l_neighbor))
                     l_calculatedCost = (jladd (jladd (jgetf_costToEndP (deref l_neighborInfo)) (jgetf_costFromStartP (deref l_neighborInfo))) (jgetf_totalCostP (jgetf_pathFindingNodeCostInfoP (deref l_current))))
-                    if (jt (jb ((jt (jb ((deref l_calculatedCost) < (jgetf_totalCostP (deref l_neighborInfo))))) or (jt (jnot (jm_contains_1__hO (PathFinder__uget_openPriorityQueue this) (deref l_neighbor)))))))
+                    if (jt (jb ((jt (jb ((deref l_calculatedCost) < (jgetf_totalCostP (deref l_neighborInfo))))) or (jt (jnot (jm_contains_1__hO__xPathFindingNodeCost (PathFinder__uget_openPriorityQueue this) (deref l_neighbor)))))))
                         (jsetf_totalCostP (deref l_neighborInfo) (deref l_calculatedCost))
                         (jsetf_parent (deref l_neighbor) (deref l_current))
-                        if (jt (jnot (jm_contains_1__hO (PathFinder__uget_openPriorityQueue this) (deref l_neighbor))))
+                        if (jt (jnot (jm_contains_1__hO__xPathFindingNodeCost (PathFinder__uget_openPriorityQueue this) (deref l_neighbor))))
                             if (jt (jm_isOfFourDirections_2__hUU (deref l_geographicMapInterface) (jgetf_geographicMapCellPosition (deref l_current)) (jgetf_geographicMapCellPosition (deref l_neighbor))))
-                                (jm_add_1__hO (PathFinder__uget_openPriorityQueue this) (deref l_neighbor))
+                                (jm_add_1__hO__xPathFindingNodeCost (PathFinder__uget_openPriorityQueue this) (deref l_neighbor))
                                 if ((deref jexc) != 0:i64)
                                     break;
                                 _;
@@ -521,8 +521,8 @@ fn PathFinder__m_findPathEnd_3__pOOO (this p_start p_target p_multipassState)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PathFinder__m_extractPath_2__pOO i64 i64 i64 -> i64
-fn PathFinder__m_extractPath_2__pOO (this p_start p_current)
+# jsig PathFinder__m_extractPath_2__pOO__xGeographicMapCellPosition_PathFindingNodeCost i64 i64 i64 -> i64
+fn PathFinder__m_extractPath_2__pOO__xGeographicMapCellPosition_PathFindingNodeCost (this p_start p_current)
     returning i64
     let this = (jI this)
     let p_start = (jI p_start)
@@ -543,10 +543,10 @@ fn PathFinder__m_extractPath_2__pOO (this p_start p_current)
             break;
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_1__hO (deref l_path) (deref l_start))
+    (jm_add_1__hO__xGeographicMapCellPosition (deref l_path) (deref l_start))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_reverse_1__hO (PathFinder__uget_basicArrayListUtil this) (deref l_path))
+    (jm_reverse_1__hO__xBasicArrayList (PathFinder__uget_basicArrayListUtil this) (deref l_path))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_path)

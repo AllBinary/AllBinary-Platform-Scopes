@@ -270,8 +270,8 @@ fn ScrollMapPlayerGameInput__m_processInputKey_1__pI (this p_key)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ScrollMapPlayerGameInput__m_processInput_1__pO i64 i64 -> i64
-fn ScrollMapPlayerGameInput__m_processInput_1__pO (this p_layerManager)
+# jsig ScrollMapPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn ScrollMapPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager (this p_layerManager)
     returning i64
     let this = (jI this)
     let p_layerManager = (jI p_layerManager)
@@ -282,12 +282,12 @@ fn ScrollMapPlayerGameInput__m_processInput_1__pO (this p_layerManager)
             break;
         local l_key : i64 = 0:i64
         local l_index : i64 = 0:i64
-        local jfirst_N81940 : bool = true
+        local jfirst_N82018 : bool = true
         loop ()
-            if (not (deref jfirst_N81940))
+            if (not (deref jfirst_N82018))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N81940 = false
+            jfirst_N82018 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             local l_gameKeyEvent : i64 = (jm_get_1__hI (ScrollMapPlayerGameInput__uget_inputList this) (deref l_index))

@@ -66,8 +66,8 @@ fn ImageToRotationImageArrayUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageToRotationImageArrayUtil__m_generate_3__pOII i64 i64 i64 i64 -> i64
-fn ImageToRotationImageArrayUtil__m_generate_3__pOII (this p_image p_angleIncrement p_totalAngle)
+# jsig ImageToRotationImageArrayUtil__m_generate_3__pOII__xImage_int_int i64 i64 i64 i64 -> i64
+fn ImageToRotationImageArrayUtil__m_generate_3__pOII__xImage_int_int (this p_image p_angleIncrement p_totalAngle)
     returning i64
     let this = (jI this)
     let p_image = (jI p_image)
@@ -87,15 +87,15 @@ fn ImageToRotationImageArrayUtil__m_generate_3__pOII (this p_image p_angleIncrem
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 1:i64
-    local jfirst_N70815 : bool = true
+    local jfirst_N70842 : bool = true
     loop ()
-        if (not (deref jfirst_N70815))
+        if (not (deref jfirst_N70842))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N70815 = false
+        jfirst_N70842 = false
         if (not (jt (jb ((deref l_index) < (deref l_totalFrames)))))
             break;
-        (jr_aset (deref l_imageArray) (deref l_index) (jm_createRotatedImage_2__hOI (deref l_imageRotationUtil) (deref l_image) (ji ((deref l_index) * (deref l_angleIncrement)))))
+        (jr_aset (deref l_imageArray) (deref l_index) (jm_createRotatedImage_2__hOI__xImage_int (deref l_imageRotationUtil) (deref l_image) (ji ((deref l_index) * (deref l_angleIncrement)))))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

@@ -72,19 +72,19 @@ fn CaptureWorkerUtil__s_processProfileActionConditions_2__pOO (p_vector p_frame)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N68287 : bool = true
+    local jfirst_N68389 : bool = true
     loop ()
-        if (not (deref jfirst_N68287))
+        if (not (deref jfirst_N68389))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N68287 = false
+        jfirst_N68389 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_profileActionConditionInterface : i64 = (jm_get_1__hI (deref l_vector) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        if (jt (jm_shouldProcess_1__hO (deref l_profileActionConditionInterface) (deref l_frame)))
-            (jm_process_1__hO (deref l_profileActionConditionInterface) (deref l_frame))
+        if (jt (jm_shouldProcess_1__hO__xLong (deref l_profileActionConditionInterface) (deref l_frame)))
+            (jm_process_1__hO__xLong (deref l_profileActionConditionInterface) (deref l_frame))
             if ((deref jexc) != 0:i64)
                 break;
             _;

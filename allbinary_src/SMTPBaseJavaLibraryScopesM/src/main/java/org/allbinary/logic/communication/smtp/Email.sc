@@ -278,8 +278,8 @@ fn Email__m_init_7__pSSSSSSS (this p_from p_to p_subject p_server p_textBody p_h
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig Email__m_init_8__pSOAAAASA i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn Email__m_init_8__pSOAAAASA (this p_server p_authenticator p_addresses_from p_addresses_to p_addresses_cc p_addresses_bcc p_subject p_mimeBodyParts)
+# jsig Email__m_init_8__pSOAAAASA__xString_Authenticator_InternetAddressA_InternetAddressA_InternetAddressA_InternetAddressA_String_MimeBodyPartA i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn Email__m_init_8__pSOAAAASA__xString_Authenticator_InternetAddressA_InternetAddressA_InternetAddressA_InternetAddressA_String_MimeBodyPartA (this p_server p_authenticator p_addresses_from p_addresses_to p_addresses_cc p_addresses_bcc p_subject p_mimeBodyParts)
     returning i64
     let this = (jI this)
     let p_server = (jI p_server)
@@ -351,23 +351,23 @@ fn Email__m_init_8__pSOAAAASA (this p_server p_authenticator p_addresses_from p_
         local l_printStream : i64 = (PrintStream__new_1 (Email__uget_bs this))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_setDebugOut_1__hO (deref l_session) (deref l_printStream))
+        (jm_setDebugOut_1__hO__xPrintStream (deref l_session) (deref l_printStream))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     (Email__uset_msg this (MimeMessage__new_1 (deref l_session)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addFrom_1__hA (Email__uget_msg this) (deref l_addresses_from))
+    (jm_addFrom_1__hA__xInternetAddressA (Email__uget_msg this) (deref l_addresses_from))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setRecipients_2__hSA (Email__uget_msg this) (jgetf_TO (Message__sget_RecipientType)) (deref l_addresses_to))
+    (jm_setRecipients_2__hSA__xString_InternetAddressA (Email__uget_msg this) (jgetf_TO (Message__sget_RecipientType)) (deref l_addresses_to))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setRecipients_2__hSA (Email__uget_msg this) (jgetf_CC (Message__sget_RecipientType)) (deref l_addresses_cc))
+    (jm_setRecipients_2__hSA__xString_InternetAddressA (Email__uget_msg this) (jgetf_CC (Message__sget_RecipientType)) (deref l_addresses_cc))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setRecipients_2__hSA (Email__uget_msg this) (jgetf_BCC (Message__sget_RecipientType)) (deref l_addresses_bcc))
+    (jm_setRecipients_2__hSA__xString_InternetAddressA (Email__uget_msg this) (jgetf_BCC (Message__sget_RecipientType)) (deref l_addresses_bcc))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setSubject_1__hS (Email__uget_msg this) (deref l_subject))
@@ -377,12 +377,12 @@ fn Email__m_init_8__pSOAAAASA (this p_server p_authenticator p_addresses_from p_
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_i : i64 = 0:i64
-    local jfirst_N76035 : bool = true
+    local jfirst_N76150 : bool = true
     loop ()
-        if (not (deref jfirst_N76035))
+        if (not (deref jfirst_N76150))
             l_i = (ji ((deref l_i) + 1:i64))
             _;
-        jfirst_N76035 = false
+        jfirst_N76150 = false
         if (not (jt (jb ((deref l_i) < (jr_alen (deref l_mimeBodyParts))))))
             break;
         (jm_addBodyPart_1__hO (deref l_mimeMultipart) (jr_aget (deref l_mimeBodyParts) (deref l_i)))
@@ -391,7 +391,7 @@ fn Email__m_init_8__pSOAAAASA (this p_server p_authenticator p_addresses_from p_
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setContent_1__hO (Email__uget_msg this) (deref l_mimeMultipart))
+    (jm_setContent_1__hO__xMimeMultipart (Email__uget_msg this) (deref l_mimeMultipart))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -421,7 +421,7 @@ fn Email__m_toHashMap_0 (this)
         local l_hashMap : i64 = (jm_createHashMap_0 (StdUtil__s_getInstance_0))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_put_2__hSO (deref l_hashMap) (EmailData__sget_SERVER) (jm_get_1__hS (Email__uget_properties this) (Email__sget_SMTP_HOST)))
+        (jm_put_2__hSO__xString_String (deref l_hashMap) (EmailData__sget_SERVER) (jm_get_1__hS (Email__uget_properties this) (Email__sget_SMTP_HOST)))
         if ((deref jexc) != 0:i64)
             break;
         local l_addresses : i64 = (jm_getFrom_0 (Email__uget_msg this))
@@ -429,12 +429,12 @@ fn Email__m_toHashMap_0 (this)
             break;
         if (jt (jb ((deref l_addresses) != 0:i64)))
             local l_index : i64 = 0:i64
-            local jfirst_N76853 : bool = true
+            local jfirst_N76968 : bool = true
             loop ()
-                if (not (deref jfirst_N76853))
+                if (not (deref jfirst_N76968))
                     l_index = (ji ((deref l_index) + 1:i64))
                     _;
-                jfirst_N76853 = false
+                jfirst_N76968 = false
                 if (not (jt (jb ((deref l_index) < (jr_alen (deref l_addresses))))))
                     break;
                 (jm_put_2__hSS (deref l_hashMap) (EmailData__sget_FROM) (jm_toString_0 (jr_aget (deref l_addresses) (deref l_index))))
@@ -449,12 +449,12 @@ fn Email__m_toHashMap_0 (this)
             break;
         if (jt (jb ((deref l_addresses) != 0:i64)))
             local l_index : i64 = 0:i64
-            local jfirst_N77092 : bool = true
+            local jfirst_N77207 : bool = true
             loop ()
-                if (not (deref jfirst_N77092))
+                if (not (deref jfirst_N77207))
                     l_index = (ji ((deref l_index) + 1:i64))
                     _;
-                jfirst_N77092 = false
+                jfirst_N77207 = false
                 if (not (jt (jb ((deref l_index) < (jr_alen (deref l_addresses))))))
                     break;
                 (jm_put_2__hSS (deref l_hashMap) (EmailData__sget_TO) (jm_toString_0 (jr_aget (deref l_addresses) (deref l_index))))
@@ -469,12 +469,12 @@ fn Email__m_toHashMap_0 (this)
             break;
         if (jt (jb ((deref l_addresses) != 0:i64)))
             local l_index : i64 = 0:i64
-            local jfirst_N77331 : bool = true
+            local jfirst_N77446 : bool = true
             loop ()
-                if (not (deref jfirst_N77331))
+                if (not (deref jfirst_N77446))
                     l_index = (ji ((deref l_index) + 1:i64))
                     _;
-                jfirst_N77331 = false
+                jfirst_N77446 = false
                 if (not (jt (jb ((deref l_index) < (jr_alen (deref l_addresses))))))
                     break;
                 (jm_put_2__hSS (deref l_hashMap) (EmailData__sget_CC) (jm_toString_0 (jr_aget (deref l_addresses) (deref l_index))))
@@ -489,12 +489,12 @@ fn Email__m_toHashMap_0 (this)
             break;
         if (jt (jb ((deref l_addresses) != 0:i64)))
             local l_index : i64 = 0:i64
-            local jfirst_N77570 : bool = true
+            local jfirst_N77685 : bool = true
             loop ()
-                if (not (deref jfirst_N77570))
+                if (not (deref jfirst_N77685))
                     l_index = (ji ((deref l_index) + 1:i64))
                     _;
-                jfirst_N77570 = false
+                jfirst_N77685 = false
                 if (not (jt (jb ((deref l_index) < (jr_alen (deref l_addresses))))))
                     break;
                 (jm_put_2__hSS (deref l_hashMap) (EmailData__sget_BCC) (jm_toString_0 (jr_aget (deref l_addresses) (deref l_index))))
@@ -512,12 +512,12 @@ fn Email__m_toHashMap_0 (this)
             break;
         if (jt (jb ((deref l_mimeMultipart) != 0:i64)))
             local l_index : i64 = 0:i64
-            local jfirst_N77859 : bool = true
+            local jfirst_N77974 : bool = true
             loop ()
-                if (not (deref jfirst_N77859))
+                if (not (deref jfirst_N77974))
                     l_index = (ji ((deref l_index) + 1:i64))
                     _;
-                jfirst_N77859 = false
+                jfirst_N77974 = false
                 if (not (jt (jb ((deref l_index) < (jm_getCount_0 (deref l_mimeMultipart))))))
                     break;
                 local l_content : i64 = (jm_getContent_0 (jm_getBodyPart_1__hI (deref l_mimeMultipart) (deref l_index)))
@@ -546,8 +546,8 @@ fn Email__m_toHashMap_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig Email__m_toXmlNode_1__pO i64 i64 -> i64
-fn Email__m_toXmlNode_1__pO (this p_document)
+# jsig Email__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn Email__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)

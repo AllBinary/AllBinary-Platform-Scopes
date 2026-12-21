@@ -79,25 +79,25 @@ fn ImageThreadPool__new_3 (p_poolName p_numThreads p_priority)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageThreadPool__m_runTask_1__pO i64 i64 -> i64
-fn ImageThreadPool__m_runTask_1__pO (this p_task)
+# jsig ImageThreadPool__m_runTask_1__pO__xRunnable i64 i64 -> i64
+fn ImageThreadPool__m_runTask_1__pO__xRunnable (this p_task)
     returning i64
     let this = (jI this)
     let p_task = (jI p_task)
     local l_task : i64 = p_task
-    (ThreadPool__m_runTask_1__hO this (deref l_task))
+    (ThreadPool__m_runTask_1__hO__xRunnable this (deref l_task))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImageThreadPool__m_startTask_1__pO i64 i64 -> i64
-fn ImageThreadPool__m_startTask_1__pO (this p_task)
+# jsig ImageThreadPool__m_startTask_1__pO__xRunnable i64 i64 -> i64
+fn ImageThreadPool__m_startTask_1__pO__xRunnable (this p_task)
     returning i64
     let this = (jI this)
     let p_task = (jI p_task)
     local l_task : i64 = p_task
     return 0:i64
-# jsig ImageThreadPool__m_completedTask_1__pO i64 i64 -> i64
-fn ImageThreadPool__m_completedTask_1__pO (this p_task)
+# jsig ImageThreadPool__m_completedTask_1__pO__xRunnable i64 i64 -> i64
+fn ImageThreadPool__m_completedTask_1__pO__xRunnable (this p_task)
     returning i64
     let this = (jI this)
     let p_task = (jI p_task)

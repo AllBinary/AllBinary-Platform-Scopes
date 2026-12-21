@@ -65,8 +65,8 @@ fn AndroidImageUtil__s_getInstance_0 ()
     returning i64
     (AndroidImageUtil__clinit)
     return (AndroidImageUtil__sget_instance)
-# jsig AndroidImageUtil__m_paintBitmap_3__pOOO i64 i64 i64 i64 -> i64
-fn AndroidImageUtil__m_paintBitmap_3__pOOO (this p_bitmap p_originalBitmap p_paint)
+# jsig AndroidImageUtil__m_paintBitmap_3__pOOO__xBitmap_Bitmap_Paint i64 i64 i64 i64 -> i64
+fn AndroidImageUtil__m_paintBitmap_3__pOOO__xBitmap_Bitmap_Paint (this p_bitmap p_originalBitmap p_paint)
     returning i64
     let this = (jI this)
     let p_bitmap = (jI p_bitmap)
@@ -81,15 +81,15 @@ fn AndroidImageUtil__m_paintBitmap_3__pOOO (this p_bitmap p_originalBitmap p_pai
     local l_canvas : i64 = (Canvas__new_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setBitmap_1__hO (deref l_canvas) (deref l_bitmap))
+    (jm_setBitmap_1__hO__xBitmap (deref l_canvas) (deref l_bitmap))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_drawBitmap_4__hODDO (deref l_canvas) (deref l_originalBitmap) (jd 0.0:f64) (jd 0.0:f64) (deref l_paint))
+    (jm_drawBitmap_4__hODDO__xBitmap_float_float_Paint (deref l_canvas) (deref l_originalBitmap) (jd 0.0:f64) (jd 0.0:f64) (deref l_paint))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AndroidImageUtil__m_paint_3__pOOO i64 i64 i64 i64 -> i64
-fn AndroidImageUtil__m_paint_3__pOOO (this p_image p_originalImage p_paint)
+# jsig AndroidImageUtil__m_paint_3__pOOO__xImage_Image_Paint i64 i64 i64 i64 -> i64
+fn AndroidImageUtil__m_paint_3__pOOO__xImage_Image_Paint (this p_image p_originalImage p_paint)
     returning i64
     let this = (jI this)
     let p_image = (jI p_image)
@@ -110,8 +110,8 @@ fn AndroidImageUtil__m_paint_3__pOOO (this p_image p_originalImage p_paint)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AndroidImageUtil__m_rotate_4__pOOOO i64 i64 i64 i64 i64 -> i64
-fn AndroidImageUtil__m_rotate_4__pOOOO (this p_image p_originalImage p_matrix p_paint)
+# jsig AndroidImageUtil__m_rotate_4__pOOOO__xImage_Image_Matrix_Paint i64 i64 i64 i64 i64 -> i64
+fn AndroidImageUtil__m_rotate_4__pOOOO__xImage_Image_Matrix_Paint (this p_image p_originalImage p_matrix p_paint)
     returning i64
     let this = (jI this)
     let p_image = (jI p_image)
@@ -129,7 +129,7 @@ fn AndroidImageUtil__m_rotate_4__pOOOO (this p_image p_originalImage p_matrix p_
     local l_canvas : i64 = (jm_getCanvas_0 (deref l_androidImage))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_concat_1__hO (deref l_canvas) (deref l_matrix))
+    (jm_concat_1__hO__xMatrix (deref l_canvas) (deref l_matrix))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_originalAndroidImage : i64 = (deref l_originalImage)

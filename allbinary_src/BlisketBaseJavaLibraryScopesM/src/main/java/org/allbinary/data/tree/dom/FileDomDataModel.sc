@@ -52,8 +52,8 @@ fn FileDomDataModel__new_1 (p_file)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig FileDomDataModel__m_toXmlNode_1__pO i64 i64 -> i64
-fn FileDomDataModel__m_toXmlNode_1__pO (this p_document)
+# jsig FileDomDataModel__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn FileDomDataModel__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -64,5 +64,5 @@ fn FileDomDataModel__m_toXmlNode_1__pO (this p_document)
     local l_hashMap : i64 = (jm_toHashMap_0 (deref l_tableMappingInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (ModDomHelper__s_createNodeWithValueNodes_3__hOSO (deref l_document) (jr_str "file") (deref l_hashMap))
+    return (ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap (deref l_document) (jr_str "file") (deref l_hashMap))
 

@@ -45,10 +45,10 @@ fn HtmlTextInput__init_4 (this p_before p_name p_value p_after)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (HtmlTextInput__initFields this)
-    (HtmlTextInput__u_setSize_1__hO this (Integer__new_1 19:i64))
+    (HtmlTextInput__u_setSize_1__hO__xInteger this (Integer__new_1 19:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (HtmlTextInput__u_setMaxLength_1__hO this (Integer__new_1 60:i64))
+    (HtmlTextInput__u_setMaxLength_1__hO__xInteger this (Integer__new_1 60:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

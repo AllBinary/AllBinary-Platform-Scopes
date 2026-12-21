@@ -46,8 +46,8 @@ fn TileMapPlacementVisitor__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TileMapPlacementVisitor__m_visit_2__pOA i64 i64 i64 -> i64
-fn TileMapPlacementVisitor__m_visit_2__pOA (this p_lastMap p_mapData)
+# jsig TileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA i64 i64 i64 -> i64
+fn TileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA (this p_lastMap p_mapData)
     returning i64
     let this = (jI this)
     let p_lastMap = (jI p_lastMap)

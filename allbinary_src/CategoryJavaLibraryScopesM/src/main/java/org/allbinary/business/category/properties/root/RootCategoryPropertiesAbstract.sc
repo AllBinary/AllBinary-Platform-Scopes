@@ -74,8 +74,8 @@ fn RootCategoryPropertiesAbstract__m_setValue_1__pS (this p_value)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RootCategoryPropertiesAbstract__m_setRootFilePath_1__pO i64 i64 -> i64
-fn RootCategoryPropertiesAbstract__m_setRootFilePath_1__pO (this p_value)
+# jsig RootCategoryPropertiesAbstract__m_setRootFilePath_1__pO__xAbPath i64 i64 -> i64
+fn RootCategoryPropertiesAbstract__m_setRootFilePath_1__pO__xAbPath (this p_value)
     returning i64
     let this = (jI this)
     let p_value = (jI p_value)
@@ -118,8 +118,8 @@ fn RootCategoryPropertiesAbstract__m_isRoot_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RootCategoryPropertiesAbstract__m_getWebAppPath_1__pO i64 i64 -> i64
-fn RootCategoryPropertiesAbstract__m_getWebAppPath_1__pO (this p_categoryHierarchyInterface)
+# jsig RootCategoryPropertiesAbstract__m_getWebAppPath_1__pO__xCategoryHierarchyInterface i64 i64 -> i64
+fn RootCategoryPropertiesAbstract__m_getWebAppPath_1__pO__xCategoryHierarchyInterface (this p_categoryHierarchyInterface)
     returning i64
     let this = (jI this)
     let p_categoryHierarchyInterface = (jI p_categoryHierarchyInterface)
@@ -128,8 +128,8 @@ fn RootCategoryPropertiesAbstract__m_getWebAppPath_1__pO (this p_categoryHierarc
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RootCategoryPropertiesAbstract__m_getPath_1__pO i64 i64 -> i64
-fn RootCategoryPropertiesAbstract__m_getPath_1__pO (this p_categoryHierarchyInterface)
+# jsig RootCategoryPropertiesAbstract__m_getPath_1__pO__xCategoryHierarchyInterface i64 i64 -> i64
+fn RootCategoryPropertiesAbstract__m_getPath_1__pO__xCategoryHierarchyInterface (this p_categoryHierarchyInterface)
     returning i64
     let this = (jI this)
     let p_categoryHierarchyInterface = (jI p_categoryHierarchyInterface)
@@ -172,8 +172,8 @@ fn RootCategoryPropertiesAbstract__m_toValidationInfoDoc_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig RootCategoryPropertiesAbstract__m_toValidationInfoNode_1__pO i64 i64 -> i64
-fn RootCategoryPropertiesAbstract__m_toValidationInfoNode_1__pO (this p_document)
+# jsig RootCategoryPropertiesAbstract__m_toValidationInfoNode_1__pO__xDocument i64 i64 -> i64
+fn RootCategoryPropertiesAbstract__m_toValidationInfoNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)

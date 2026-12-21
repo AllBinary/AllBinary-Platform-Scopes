@@ -55,8 +55,8 @@ fn OpenGLBitmapFactory__s_getInstance_0 ()
     returning i64
     (OpenGLBitmapFactory__clinit)
     return (OpenGLBitmapFactory__sget_instance)
-# jsig OpenGLBitmapFactory__m_createBitmap_3__pIIO i64 i64 i64 i64 -> i64
-fn OpenGLBitmapFactory__m_createBitmap_3__pIIO (this p_width p_height p_config)
+# jsig OpenGLBitmapFactory__m_createBitmap_3__pIIO__xint_int_OpenGLBitmapConfig i64 i64 i64 i64 -> i64
+fn OpenGLBitmapFactory__m_createBitmap_3__pIIO__xint_int_OpenGLBitmapConfig (this p_width p_height p_config)
     returning i64
     let this = (jI this)
     let p_width = (jI p_width)
@@ -66,15 +66,15 @@ fn OpenGLBitmapFactory__m_createBitmap_3__pIIO (this p_width p_height p_config)
     local l_height : i64 = p_height
     local l_config : i64 = p_config
     return (OpenGLBitmap__new_1 (Image__s_createImageWH_2 (deref l_width) (deref l_height)))
-# jsig OpenGLBitmapFactory__m_decodeStream_1__pO i64 i64 -> i64
-fn OpenGLBitmapFactory__m_decodeStream_1__pO (this p_inputStream)
+# jsig OpenGLBitmapFactory__m_decodeStream_1__pO__xInputStream i64 i64 -> i64
+fn OpenGLBitmapFactory__m_decodeStream_1__pO__xInputStream (this p_inputStream)
     returning i64
     let this = (jI this)
     let p_inputStream = (jI p_inputStream)
     local l_inputStream : i64 = p_inputStream
-    return (OpenGLBitmap__new_1 (jm_createImageFromInputStream_1__hO (ImageFactory__s_getInstance_0) (deref l_inputStream)))
-# jsig OpenGLBitmapFactory__m_createBitmap_1__pO i64 i64 -> i64
-fn OpenGLBitmapFactory__m_createBitmap_1__pO (this p_image)
+    return (OpenGLBitmap__new_1 (jm_createImageFromInputStream_1__hO__xInputStream (ImageFactory__s_getInstance_0) (deref l_inputStream)))
+# jsig OpenGLBitmapFactory__m_createBitmap_1__pO__xImage i64 i64 -> i64
+fn OpenGLBitmapFactory__m_createBitmap_1__pO__xImage (this p_image)
     returning i64
     let this = (jI this)
     let p_image = (jI p_image)

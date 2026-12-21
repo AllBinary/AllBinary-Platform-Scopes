@@ -81,16 +81,16 @@ fn GameConfiguration__init_4 (this p_name p_defaultValue p_minValue p_maxValue)
     (jm_setName_1__hS this (deref l_name))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setDefaultValue_1__hO this (deref l_defaultValue))
+    (jm_setDefaultValue_1__hO__xInteger this (deref l_defaultValue))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (GameConfiguration__uset_value this (jm_getDefaultValue_0 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setMinValue_1__hO this (deref l_minValue))
+    (jm_setMinValue_1__hO__xInteger this (deref l_minValue))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setMaxValue_1__hO this (deref l_maxValue))
+    (jm_setMaxValue_1__hO__xInteger this (deref l_maxValue))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_put_2__hSO (jm_getHashtable_0 (GameConfigurationSingleton__s_getInstance_0)) (jm_getName_0 this) this)
@@ -110,8 +110,8 @@ fn GameConfiguration__new_4 (p_name p_defaultValue p_minValue p_maxValue)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig GameConfiguration__m_setValue_1__pO i64 i64 -> i64
-fn GameConfiguration__m_setValue_1__pO (this p_value)
+# jsig GameConfiguration__m_setValue_1__pO__xInteger i64 i64 -> i64
+fn GameConfiguration__m_setValue_1__pO__xInteger (this p_value)
     returning i64
     let this = (jI this)
     let p_value = (jI p_value)
@@ -119,7 +119,7 @@ fn GameConfiguration__m_setValue_1__pO (this p_value)
     if (jt (jb ((GameConfiguration__uget_value this) != (deref l_value))))
         local l_oldValue : i64 = (GameConfiguration__uget_value this)
         (GameConfiguration__uset_value this (deref l_value))
-        (jm_fireEvent_1__hO (GameFeatureEventHandler__s_getInstance_0) (GameFeatureEvent__new_2 this (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (GameConfiguration__uget_name this)) (jr_str " value: from: ")) (jm_intValue_0 (deref l_oldValue))) (jr_str " to ")) (jm_intValue_0 (GameConfiguration__uget_value this))))))
+        (jm_fireEvent_1__hO__xGameFeatureEvent (GameFeatureEventHandler__s_getInstance_0) (GameFeatureEvent__new_2 this (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (GameConfiguration__uget_name this)) (jr_str " value: from: ")) (jm_intValue_0 (deref l_oldValue))) (jr_str " to ")) (jm_intValue_0 (GameConfiguration__uget_value this))))))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -129,8 +129,8 @@ fn GameConfiguration__m_getValue_0 (this)
     returning i64
     let this = (jI this)
     return (GameConfiguration__uget_value this)
-# jsig GameConfiguration__m_setMaxValue_1__pO i64 i64 -> i64
-fn GameConfiguration__m_setMaxValue_1__pO (this p_maxValue)
+# jsig GameConfiguration__m_setMaxValue_1__pO__xInteger i64 i64 -> i64
+fn GameConfiguration__m_setMaxValue_1__pO__xInteger (this p_maxValue)
     returning i64
     let this = (jI this)
     let p_maxValue = (jI p_maxValue)
@@ -142,8 +142,8 @@ fn GameConfiguration__m_getMaxValue_0 (this)
     returning i64
     let this = (jI this)
     return (GameConfiguration__uget_maxValue this)
-# jsig GameConfiguration__m_setMinValue_1__pO i64 i64 -> i64
-fn GameConfiguration__m_setMinValue_1__pO (this p_minValue)
+# jsig GameConfiguration__m_setMinValue_1__pO__xInteger i64 i64 -> i64
+fn GameConfiguration__m_setMinValue_1__pO__xInteger (this p_minValue)
     returning i64
     let this = (jI this)
     let p_minValue = (jI p_minValue)
@@ -168,8 +168,8 @@ fn GameConfiguration__m_getName_0 (this)
     returning i64
     let this = (jI this)
     return (GameConfiguration__uget_name this)
-# jsig GameConfiguration__m_setDefaultValue_1__pO i64 i64 -> i64
-fn GameConfiguration__m_setDefaultValue_1__pO (this p_defaultValue)
+# jsig GameConfiguration__m_setDefaultValue_1__pO__xInteger i64 i64 -> i64
+fn GameConfiguration__m_setDefaultValue_1__pO__xInteger (this p_defaultValue)
     returning i64
     let this = (jI this)
     let p_defaultValue = (jI p_defaultValue)
@@ -233,8 +233,8 @@ fn GameConfiguration__m_toString_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jm_toString_0 (deref l_stringBuffer))
-# jsig GameConfiguration__m_setModifiable_1__pO i64 i64 -> i64
-fn GameConfiguration__m_setModifiable_1__pO (this p_modifiable)
+# jsig GameConfiguration__m_setModifiable_1__pO__xBoolean i64 i64 -> i64
+fn GameConfiguration__m_setModifiable_1__pO__xBoolean (this p_modifiable)
     returning i64
     let this = (jI this)
     let p_modifiable = (jI p_modifiable)

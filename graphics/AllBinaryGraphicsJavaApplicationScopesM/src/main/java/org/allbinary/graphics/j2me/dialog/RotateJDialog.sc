@@ -103,39 +103,39 @@ fn RotateJDialog__m_initComponents_0 (this)
     (jm_setText_1__hS (RotateJDialog__uget_jButton1 this) (jr_str "OK"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (RotateJDialog__uget_jButton1 this) (RotateJDialog_1__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (RotateJDialog__uget_jButton1 this) (RotateJDialog_1__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_jPanel1Layout : i64 = (GroupLayout__new_1 (RotateJDialog__uget_jPanel1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO (RotateJDialog__uget_jPanel1 this) (deref l_jPanel1Layout))
+    (jm_setLayout_1__hO__xGroupLayout (RotateJDialog__uget_jPanel1 this) (deref l_jPanel1Layout))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setHorizontalGroup_1__hU (deref l_jPanel1Layout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_jPanel1Layout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addContainerGap_2__hII (jm_addComponent_1__hO (jm_addGap_3__hIII (jm_createSequentialGroup_0 (deref l_jPanel1Layout)) 62:i64 62:i64 62:i64) (RotateJDialog__uget_jButton1 this)) 62:i64 (Short__sget_MAX_VALUE))))
+    (jm_setHorizontalGroup_1__hU (deref l_jPanel1Layout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_jPanel1Layout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addContainerGap_2__hII (jm_addComponent_1__hO__xJButton (jm_addGap_3__hIII (jm_createSequentialGroup_0 (deref l_jPanel1Layout)) 62:i64 62:i64 62:i64) (RotateJDialog__uget_jButton1 this)) 62:i64 (Short__sget_MAX_VALUE))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setVerticalGroup_1__hU (deref l_jPanel1Layout) (jm_addComponent_1__hO (jm_createParallelGroup_1__hU (deref l_jPanel1Layout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (RotateJDialog__uget_jButton1 this)))
+    (jm_setVerticalGroup_1__hU (deref l_jPanel1Layout) (jm_addComponent_1__hO__xJButton (jm_createParallelGroup_1__hU (deref l_jPanel1Layout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (RotateJDialog__uget_jButton1 this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_layout : i64 = (GroupLayout__new_1 (RotateJDialog__u_getContentPane_0 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO (RotateJDialog__u_getContentPane_0 this) (deref l_layout))
+    (jm_setLayout_1__hO__xGroupLayout (RotateJDialog__u_getContentPane_0 this) (deref l_layout))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setHorizontalGroup_1__hU (deref l_layout) (jm_addComponent_5__hOUUUI (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addContainerGap_0 (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_addContainerGap_0 (jm_createSequentialGroup_0 (deref l_layout))) (jm_addComponent_1__hO (jm_addComponent_1__hO (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_TRAILING (GroupLayout__sget_Alignment))) (RotateJDialog__uget_jLabel1 this)) (RotateJDialog__uget_jLabel2 this))) (jgetf_UNRELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addComponent_5__hOUUIU (jm_addComponent_5__hOUUII (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (RotateJDialog__uget_totalRotationJTextField this) (jgetf_TRAILING (GroupLayout__sget_Alignment)) (GroupLayout__sget_DEFAULT_SIZE) 31:i64 (Short__sget_MAX_VALUE)) (RotateJDialog__uget_angleIncrementJTextField this) (jgetf_TRAILING (GroupLayout__sget_Alignment)) (GroupLayout__sget_PREFERRED_SIZE) 31:i64 (GroupLayout__sget_PREFERRED_SIZE))))) (RotateJDialog__uget_jPanel1 this) (jgetf_TRAILING (GroupLayout__sget_Alignment)) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (Short__sget_MAX_VALUE)))
+    (jm_setHorizontalGroup_1__hU (deref l_layout) (jm_addComponent_5__hOUUUI (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addContainerGap_0 (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_addContainerGap_0 (jm_createSequentialGroup_0 (deref l_layout))) (jm_addComponent_1__hO__xJLabel (jm_addComponent_1__hO__xJLabel (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_TRAILING (GroupLayout__sget_Alignment))) (RotateJDialog__uget_jLabel1 this)) (RotateJDialog__uget_jLabel2 this))) (jgetf_UNRELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addComponent_5__hOUUIU (jm_addComponent_5__hOUUII (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (RotateJDialog__uget_totalRotationJTextField this) (jgetf_TRAILING (GroupLayout__sget_Alignment)) (GroupLayout__sget_DEFAULT_SIZE) 31:i64 (Short__sget_MAX_VALUE)) (RotateJDialog__uget_angleIncrementJTextField this) (jgetf_TRAILING (GroupLayout__sget_Alignment)) (GroupLayout__sget_PREFERRED_SIZE) 31:i64 (GroupLayout__sget_PREFERRED_SIZE))))) (RotateJDialog__uget_jPanel1 this) (jgetf_TRAILING (GroupLayout__sget_Alignment)) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (Short__sget_MAX_VALUE)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setVerticalGroup_1__hU (deref l_layout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addContainerGap_0 (jm_addComponent_4__hOUUU (jm_addPreferredGap_3__hUII (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_addContainerGap_0 (jm_createSequentialGroup_0 (deref l_layout))) (jm_addComponent_1__hO (jm_addComponent_4__hOUUU (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (RotateJDialog__uget_angleIncrementJTextField this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE)) (RotateJDialog__uget_jLabel1 this))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addComponent_1__hO (jm_addComponent_4__hOUUU (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (RotateJDialog__uget_totalRotationJTextField this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE)) (RotateJDialog__uget_jLabel2 this))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement)) 16:i64 (Short__sget_MAX_VALUE)) (RotateJDialog__uget_jPanel1 this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE)))))
+    (jm_setVerticalGroup_1__hU (deref l_layout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addContainerGap_0 (jm_addComponent_4__hOUUU (jm_addPreferredGap_3__hUII (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_addContainerGap_0 (jm_createSequentialGroup_0 (deref l_layout))) (jm_addComponent_1__hO__xJLabel (jm_addComponent_4__hOUUU (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (RotateJDialog__uget_angleIncrementJTextField this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE)) (RotateJDialog__uget_jLabel1 this))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addComponent_1__hO__xJLabel (jm_addComponent_4__hOUUU (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (RotateJDialog__uget_totalRotationJTextField this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE)) (RotateJDialog__uget_jLabel2 this))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement)) 16:i64 (Short__sget_MAX_VALUE)) (RotateJDialog__uget_jPanel1 this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (RotateJDialog__u_pack_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RotateJDialog__m_jButton1ActionPerformed_1__pO i64 i64 -> i64
-fn RotateJDialog__m_jButton1ActionPerformed_1__pO (this p_evt)
+# jsig RotateJDialog__m_jButton1ActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn RotateJDialog__m_jButton1ActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -173,7 +173,7 @@ fn RotateJDialog__s_main_1__pA (p_args)
     let p_args = (jI p_args)
     (RotateJDialog__clinit)
     local l_args : i64 = p_args
-    (EventQueue__s_invokeLater_1__hO (RotateJDialog_2__new_1 0:i64))
+    (EventQueue__s_invokeLater_1__hO__xARunnable (RotateJDialog_2__new_1 0:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -202,13 +202,13 @@ fn RotateJDialog_1__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig RotateJDialog_1__m_actionPerformed_1__pO i64 i64 -> i64
-fn RotateJDialog_1__m_actionPerformed_1__pO (this p_evt)
+# jsig RotateJDialog_1__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn RotateJDialog_1__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (RotateJDialog_1__u_jButton1ActionPerformed_1__hU this (deref l_evt))
+    (RotateJDialog_1__u_jButton1ActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -244,7 +244,7 @@ fn RotateJDialog_2__m_run_0 (this)
     local l_dialog : i64 = (RotateJDialog__new_2 (JFrame__new_0) 1:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addWindowListener_1__hO (deref l_dialog) (RotateJDialog_3__new_1 this))
+    (jm_addWindowListener_1__hO__xWindowAdapter (deref l_dialog) (RotateJDialog_3__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setVisible_1__hZ (deref l_dialog) 1:i64)
@@ -276,8 +276,8 @@ fn RotateJDialog_3__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig RotateJDialog_3__m_windowClosing_1__pO i64 i64 -> i64
-fn RotateJDialog_3__m_windowClosing_1__pO (this p_e)
+# jsig RotateJDialog_3__m_windowClosing_1__pO__xAwtWindowEvent i64 i64 -> i64
+fn RotateJDialog_3__m_windowClosing_1__pO__xAwtWindowEvent (this p_e)
     returning i64
     let this = (jI this)
     let p_e = (jI p_e)

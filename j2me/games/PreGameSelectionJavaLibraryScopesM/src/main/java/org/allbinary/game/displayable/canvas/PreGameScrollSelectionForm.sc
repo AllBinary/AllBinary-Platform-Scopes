@@ -62,8 +62,8 @@ fn PreGameScrollSelectionForm__new_5 (p_title p_items p_formPaintableFactory p_b
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PreGameScrollSelectionForm__m_init_1__pO i64 i64 -> i64
-fn PreGameScrollSelectionForm__m_init_1__pO (this p_rectangle)
+# jsig PreGameScrollSelectionForm__m_init_1__pO__xRectangle i64 i64 -> i64
+fn PreGameScrollSelectionForm__m_init_1__pO__xRectangle (this p_rectangle)
     returning i64
     let this = (jI this)
     let p_rectangle = (jI p_rectangle)

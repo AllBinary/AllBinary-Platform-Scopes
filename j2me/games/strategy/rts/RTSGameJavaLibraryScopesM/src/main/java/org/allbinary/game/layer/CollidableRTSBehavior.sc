@@ -50,8 +50,8 @@ fn CollidableRTSBehavior__new_1 (p_collidable)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CollidableRTSBehavior__m_isCollision_2__pOO i64 i64 i64 -> i64
-fn CollidableRTSBehavior__m_isCollision_2__pOO (this p_ownerLayer p_collidableInterfaceCompositeInterface)
+# jsig CollidableRTSBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer i64 i64 i64 -> i64
+fn CollidableRTSBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (this p_ownerLayer p_collidableInterfaceCompositeInterface)
     returning i64
     let this = (jI this)
     let p_ownerLayer = (jI p_ownerLayer)
@@ -61,22 +61,22 @@ fn CollidableRTSBehavior__m_isCollision_2__pOO (this p_ownerLayer p_collidableIn
     local l_collisionTypeFactory : i64 = (CollisionTypeFactory__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_collisionType : i64 = (jm_getCollisionTypeWith_1__hO (jm_getCollidableInferface_0 (deref l_collidableInterfaceCompositeInterface)) (deref l_ownerLayer))
+    local l_collisionType : i64 = (jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer (jm_getCollidableInferface_0 (deref l_collidableInterfaceCompositeInterface)) (deref l_ownerLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_collisionType) == (jgetf_PICKUP (deref l_collisionTypeFactory)))))
         _;
     else
         if (jt (jb ((deref l_collisionType) == (jgetf_COLLISION (deref l_collisionTypeFactory)))))
-            return (CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO this (deref l_ownerLayer) (deref l_collidableInterfaceCompositeInterface))
+            return (CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer this (deref l_ownerLayer) (deref l_collidableInterfaceCompositeInterface))
         else
             if (jt (jb ((jt (jb ((jt (jb ((jt (jb ((jm_getX2_0 (deref l_collidableInterfaceCompositeInterface)) <= (jm_getXP_0 (deref l_ownerLayer))))) or (jt (jb ((jm_getY2_0 (deref l_collidableInterfaceCompositeInterface)) <= (jm_getYP_0 (deref l_ownerLayer)))))))) or (jt (jb ((jm_getYP_0 (deref l_collidableInterfaceCompositeInterface)) >= (jm_getY2_0 (deref l_ownerLayer)))))))) or (jt (jb ((jm_getXP_0 (deref l_collidableInterfaceCompositeInterface)) >= (jm_getX2_0 (deref l_ownerLayer))))))))
                 return 0:i64
             else
                 return 1:i64
     return 0:i64
-# jsig CollidableRTSBehavior__m_collide_2__pOO i64 i64 i64 -> i64
-fn CollidableRTSBehavior__m_collide_2__pOO (this p_ownerLayer p_collidableInterfaceCompositeInterface)
+# jsig CollidableRTSBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer i64 i64 i64 -> i64
+fn CollidableRTSBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (this p_ownerLayer p_collidableInterfaceCompositeInterface)
     returning i64
     let this = (jI this)
     let p_ownerLayer = (jI p_ownerLayer)
@@ -86,26 +86,26 @@ fn CollidableRTSBehavior__m_collide_2__pOO (this p_ownerLayer p_collidableInterf
     local l_collisionTypeFactory : i64 = (CollisionTypeFactory__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_collisionType : i64 = (jm_getCollisionTypeWith_1__hO (jm_getCollidableInferface_0 (deref l_collidableInterfaceCompositeInterface)) (deref l_ownerLayer))
+    local l_collisionType : i64 = (jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer (jm_getCollidableInferface_0 (deref l_collidableInterfaceCompositeInterface)) (deref l_ownerLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_collisionType) == (jgetf_PICKUP (deref l_collisionTypeFactory)))))
         _;
     else
         if (jt (jb ((deref l_collisionType) == (jgetf_COLLISION (deref l_collisionTypeFactory)))))
-            (CollidableDestroyableDamageableBehavior__m_collide_2__hOO this (deref l_ownerLayer) (deref l_collidableInterfaceCompositeInterface))
+            (CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer this (deref l_ownerLayer) (deref l_collidableInterfaceCompositeInterface))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
         else
-            (jm_collideNone_2__hOO this (deref l_ownerLayer) (deref l_collidableInterfaceCompositeInterface))
+            (jm_collideNone_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer this (deref l_ownerLayer) (deref l_collidableInterfaceCompositeInterface))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
         _;
     return 0:i64
-# jsig CollidableRTSBehavior__m_collideNone_2__pOO i64 i64 i64 -> i64
-fn CollidableRTSBehavior__m_collideNone_2__pOO (this p_ownerLayer p_collidableInterface)
+# jsig CollidableRTSBehavior__m_collideNone_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer i64 i64 i64 -> i64
+fn CollidableRTSBehavior__m_collideNone_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (this p_ownerLayer p_collidableInterface)
     returning i64
     let this = (jI this)
     let p_ownerLayer = (jI p_ownerLayer)

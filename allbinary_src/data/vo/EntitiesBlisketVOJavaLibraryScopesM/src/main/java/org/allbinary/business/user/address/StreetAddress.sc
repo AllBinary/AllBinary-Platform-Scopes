@@ -67,37 +67,37 @@ fn StreetAddress__init_1 (this p_node)
     local l_nameNode : i64 = (DomSearchHelper__s_getNode_2__hSU (StreetAddressData__sget_NAME) (jm_getChildNodes_0 (deref l_node)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (StreetAddress__uset_name this (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_nameNode)))
+    (StreetAddress__uset_name this (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_nameNode)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_streetNode : i64 = (DomSearchHelper__s_getNode_2__hSU (StreetAddressData__sget_STREET) (jm_getChildNodes_0 (deref l_node)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (StreetAddress__uset_street this (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_streetNode)))
+    (StreetAddress__uset_street this (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_streetNode)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_cityNode : i64 = (DomSearchHelper__s_getNode_2__hSU (StreetAddressData__sget_CITY) (jm_getChildNodes_0 (deref l_node)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (StreetAddress__uset_city this (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_cityNode)))
+    (StreetAddress__uset_city this (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_cityNode)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_stateNode : i64 = (DomSearchHelper__s_getNode_2__hSU (StreetAddressData__sget_STATE) (jm_getChildNodes_0 (deref l_node)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (StreetAddress__uset_state this (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_stateNode)))
+    (StreetAddress__uset_state this (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_stateNode)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_codeNode : i64 = (DomSearchHelper__s_getNode_2__hSU (StreetAddressData__sget_CODE) (jm_getChildNodes_0 (deref l_node)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (StreetAddress__uset_code this (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_codeNode)))
+    (StreetAddress__uset_code this (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_codeNode)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_countryNode : i64 = (DomSearchHelper__s_getNode_2__hSU (StreetAddressData__sget_COUNTRY) (jm_getChildNodes_0 (deref l_node)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (StreetAddress__uset_country this (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_countryNode)))
+    (StreetAddress__uset_country this (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_countryNode)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_log_0 this)
@@ -499,8 +499,8 @@ fn StreetAddress__m_toValidationInfoDoc_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig StreetAddress__m_toValidationInfoNode_1__pO i64 i64 -> i64
-fn StreetAddress__m_toValidationInfoNode_1__pO (this p_document)
+# jsig StreetAddress__m_toValidationInfoNode_1__pO__xDocument i64 i64 -> i64
+fn StreetAddress__m_toValidationInfoNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -509,7 +509,7 @@ fn StreetAddress__m_toValidationInfoNode_1__pO (this p_document)
         local l_node : i64 = (jm_createElement_1__hS (deref l_document) (StreetAddressData__sget_FORM))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hO (deref l_node) (jm_toXmlNode_1__hO this (deref l_document)))
+        (jm_appendChild_1__hO (deref l_node) (jm_toXmlNode_1__hO__xDocument this (deref l_document)))
         if ((deref jexc) != 0:i64)
             break;
         return (deref l_node)
@@ -557,8 +557,8 @@ fn StreetAddress__m_toHashMap_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_hashMap)
-# jsig StreetAddress__m_toXmlNode_1__pO i64 i64 -> i64
-fn StreetAddress__m_toXmlNode_1__pO (this p_document)
+# jsig StreetAddress__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn StreetAddress__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -580,21 +580,21 @@ fn StreetAddress__m_toXmlNode_1__pO (this p_document)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_i : i64 = 0:i64
-    local jfirst_N77957 : bool = true
+    local jfirst_N79255 : bool = true
     loop ()
-        if (not (deref jfirst_N77957))
+        if (not (deref jfirst_N79255))
             l_i = (ji ((deref l_i) + 1:i64))
             _;
-        jfirst_N77957 = false
+        jfirst_N79255 = false
         if (not (jt (jb ((deref l_i) < (deref l_size)))))
             break;
         local l_name : i64 = (jr_aget (deref l_keyArray) (deref l_i))
         if ((deref jexc) != 0:i64)
             break;
-        local l_value : i64 = (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_hashMap) (deref l_name)))
+        local l_value : i64 = (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_hashMap) (deref l_name)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSS (deref l_document) (deref l_name) (deref l_value)))
+        (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String (deref l_document) (deref l_name) (deref l_value)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

@@ -57,13 +57,13 @@ fn GameCanvasPaintHelper__m_process_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig GameCanvasPaintHelper__m_paint_1__pO i64 i64 -> i64
-fn GameCanvasPaintHelper__m_paint_1__pO (this p_graphics)
+# jsig GameCanvasPaintHelper__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn GameCanvasPaintHelper__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_draw_1__hO (GameCanvasPaintHelper__uget_gameCanvas this) (deref l_graphics))
+    (jm_draw_1__hO__xGraphics (GameCanvasPaintHelper__uget_gameCanvas this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

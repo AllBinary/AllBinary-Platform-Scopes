@@ -96,7 +96,7 @@ fn TransformInfoHttpStore__init_3 (this p_databaseHashMap p_propertiesHashMap p_
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    (jm_setStoreName_1__hO this (jm_get_1__hS (deref l_databaseHashMap) (jgetf_NAME (StoreFrontData__s_getInstance_0))))
+    (jm_setStoreName_1__hO__xString this (jm_get_1__hS (deref l_databaseHashMap) (jgetf_NAME (StoreFrontData__s_getInstance_0))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

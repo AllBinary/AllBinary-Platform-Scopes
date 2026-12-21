@@ -56,10 +56,10 @@ fn InputAutomationServiceConsumer__init_3 (this p_registryName p_bundleContext p
     (jm_setRegistryName_1__hS this (deref l_registryName))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setBundleContext_1__hO this (deref l_bundleContext))
+    (jm_setBundleContext_1__hO__xBundleContext this (deref l_bundleContext))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setOsgiServiceVisitorInterface_1__hO this (deref l_osgiServiceVisitorInterface))
+    (jm_setOsgiServiceVisitorInterface_1__hO__xOSGIServiceVisitorInterface this (deref l_osgiServiceVisitorInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -104,7 +104,7 @@ fn InputAutomationServiceConsumer__m_process_0 (this)
         l_osgiServiceInterface = (jm_get_1__hI (deref l_vector) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        if (jt (jnot (jm_visit_1__hO (InputAutomationServiceConsumer__u_getOsgiServiceVisitorInterface_0 this) (deref l_osgiServiceInterface))))
+        if (jt (jnot (jm_visit_1__hO__xOSGIServiceInterface (InputAutomationServiceConsumer__u_getOsgiServiceVisitorInterface_0 this) (deref l_osgiServiceInterface))))
             (jthrow (Exception__new_1 (jr_concat (jr_str "Unable to process service: ") (jr_strOf (deref l_osgiServiceInterface)))))
             if ((deref jexc) != 0:i64)
                 break;
@@ -123,8 +123,8 @@ fn InputAutomationServiceConsumer__m_getBundleContext_0 (this)
     returning i64
     let this = (jI this)
     return (InputAutomationServiceConsumer__uget_bundleContext this)
-# jsig InputAutomationServiceConsumer__m_setBundleContext_1__pO i64 i64 -> i64
-fn InputAutomationServiceConsumer__m_setBundleContext_1__pO (this p_aBundleContext)
+# jsig InputAutomationServiceConsumer__m_setBundleContext_1__pO__xBundleContext i64 i64 -> i64
+fn InputAutomationServiceConsumer__m_setBundleContext_1__pO__xBundleContext (this p_aBundleContext)
     returning i64
     let this = (jI this)
     let p_aBundleContext = (jI p_aBundleContext)
@@ -149,8 +149,8 @@ fn InputAutomationServiceConsumer__m_getOsgiServiceVisitorInterface_0 (this)
     returning i64
     let this = (jI this)
     return (InputAutomationServiceConsumer__uget_osgiServiceVisitorInterface this)
-# jsig InputAutomationServiceConsumer__m_setOsgiServiceVisitorInterface_1__pO i64 i64 -> i64
-fn InputAutomationServiceConsumer__m_setOsgiServiceVisitorInterface_1__pO (this p_osgiServiceVisitorInterface)
+# jsig InputAutomationServiceConsumer__m_setOsgiServiceVisitorInterface_1__pO__xOSGIServiceVisitorInterface i64 i64 -> i64
+fn InputAutomationServiceConsumer__m_setOsgiServiceVisitorInterface_1__pO__xOSGIServiceVisitorInterface (this p_osgiServiceVisitorInterface)
     returning i64
     let this = (jI this)
     let p_osgiServiceVisitorInterface = (jI p_osgiServiceVisitorInterface)

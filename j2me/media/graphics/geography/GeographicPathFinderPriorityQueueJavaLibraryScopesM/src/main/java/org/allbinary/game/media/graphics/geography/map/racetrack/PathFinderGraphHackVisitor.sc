@@ -59,8 +59,8 @@ fn PathFinderGraphHackVisitor__new_4 (p_geographicMapInterface p_edgeMinimum p_m
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PathFinderGraphHackVisitor__m_visit_3__pOOO i64 i64 i64 i64 -> i64
-fn PathFinderGraphHackVisitor__m_visit_3__pOOO (this p_graph p_startPathFindingNodeList p_endPathFindingNodeList)
+# jsig PathFinderGraphHackVisitor__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList i64 i64 i64 i64 -> i64
+fn PathFinderGraphHackVisitor__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList (this p_graph p_startPathFindingNodeList p_endPathFindingNodeList)
     returning i64
     let this = (jI this)
     let p_graph = (jI p_graph)
@@ -69,18 +69,18 @@ fn PathFinderGraphHackVisitor__m_visit_3__pOOO (this p_graph p_startPathFindingN
     local l_graph : i64 = p_graph
     local l_startPathFindingNodeList : i64 = p_startPathFindingNodeList
     local l_endPathFindingNodeList : i64 = p_endPathFindingNodeList
-    (jm_fixStart_2__hOO this (deref l_graph) (deref l_startPathFindingNodeList))
+    (jm_fixStart_2__hOO__xAny_BasicArrayList this (deref l_graph) (deref l_startPathFindingNodeList))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_fixEnd_2__hOO this (deref l_graph) (deref l_endPathFindingNodeList))
+    (jm_fixEnd_2__hOO__xAny_BasicArrayList this (deref l_graph) (deref l_endPathFindingNodeList))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_fixOverPassEdges_1__hO this (deref l_graph))
+    (jm_fixOverPassEdges_1__hO__xAny this (deref l_graph))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PathFinderGraphHackVisitor__m_fixStart_2__pOO i64 i64 i64 -> i64
-fn PathFinderGraphHackVisitor__m_fixStart_2__pOO (this p_graph p_startPathFindingNodeList)
+# jsig PathFinderGraphHackVisitor__m_fixStart_2__pOO__xAny_BasicArrayList i64 i64 i64 -> i64
+fn PathFinderGraphHackVisitor__m_fixStart_2__pOO__xAny_BasicArrayList (this p_graph p_startPathFindingNodeList)
     returning i64
     let this = (jI this)
     let p_graph = (jI p_graph)
@@ -88,8 +88,8 @@ fn PathFinderGraphHackVisitor__m_fixStart_2__pOO (this p_graph p_startPathFindin
     local l_graph : i64 = p_graph
     local l_startPathFindingNodeList : i64 = p_startPathFindingNodeList
     return 0:i64
-# jsig PathFinderGraphHackVisitor__m_fixEnd_2__pOO i64 i64 i64 -> i64
-fn PathFinderGraphHackVisitor__m_fixEnd_2__pOO (this p_graph p_endPathFindingNodeList)
+# jsig PathFinderGraphHackVisitor__m_fixEnd_2__pOO__xAny_BasicArrayList i64 i64 i64 -> i64
+fn PathFinderGraphHackVisitor__m_fixEnd_2__pOO__xAny_BasicArrayList (this p_graph p_endPathFindingNodeList)
     returning i64
     let this = (jI this)
     let p_graph = (jI p_graph)
@@ -97,15 +97,15 @@ fn PathFinderGraphHackVisitor__m_fixEnd_2__pOO (this p_graph p_endPathFindingNod
     local l_graph : i64 = p_graph
     local l_endPathFindingNodeList : i64 = p_endPathFindingNodeList
     return 0:i64
-# jsig PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO i64 i64 -> i64
-fn PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO (this p_graph)
+# jsig PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO__xAny i64 i64 -> i64
+fn PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO__xAny (this p_graph)
     returning i64
     let this = (jI this)
     let p_graph = (jI p_graph)
     local l_graph : i64 = p_graph
     return 0:i64
-# jsig PathFinderGraphHackVisitor__m_fixPath_3__pOOO i64 i64 i64 i64 -> i64
-fn PathFinderGraphHackVisitor__m_fixPath_3__pOOO (this p_startPathFindingNodeList p_endPathFindingNodeList p_pathList)
+# jsig PathFinderGraphHackVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList i64 i64 i64 i64 -> i64
+fn PathFinderGraphHackVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList (this p_startPathFindingNodeList p_endPathFindingNodeList p_pathList)
     returning i64
     let this = (jI this)
     let p_startPathFindingNodeList = (jI p_startPathFindingNodeList)
@@ -115,15 +115,15 @@ fn PathFinderGraphHackVisitor__m_fixPath_3__pOOO (this p_startPathFindingNodeLis
     local l_endPathFindingNodeList : i64 = p_endPathFindingNodeList
     local l_pathList : i64 = p_pathList
     return 0:i64
-# jsig PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO i64 i64 -> i64
-fn PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO (this p_pathList)
+# jsig PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO__xBasicArrayList i64 i64 -> i64
+fn PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO__xBasicArrayList (this p_pathList)
     returning i64
     let this = (jI this)
     let p_pathList = (jI p_pathList)
     local l_pathList : i64 = p_pathList
     return 0:i64
-# jsig PathFinderGraphHackVisitor__m_isValid_1__pO i64 i64 -> i64
-fn PathFinderGraphHackVisitor__m_isValid_1__pO (this p_graphPath)
+# jsig PathFinderGraphHackVisitor__m_isValid_1__pO__xAny i64 i64 -> i64
+fn PathFinderGraphHackVisitor__m_isValid_1__pO__xAny (this p_graphPath)
     returning i64
     let this = (jI this)
     let p_graphPath = (jI p_graphPath)

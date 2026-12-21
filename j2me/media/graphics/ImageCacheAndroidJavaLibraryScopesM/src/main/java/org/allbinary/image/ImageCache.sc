@@ -71,15 +71,15 @@ fn ImageCache__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageCache__m_addListener_1__pO i64 i64 -> i64
-fn ImageCache__m_addListener_1__pO (this p_renderer)
+# jsig ImageCache__m_addListener_1__pO__xAny i64 i64 -> i64
+fn ImageCache__m_addListener_1__pO__xAny (this p_renderer)
     returning i64
     let this = (jI this)
     let p_renderer = (jI p_renderer)
     local l_renderer : i64 = p_renderer
     return 0:i64
-# jsig ImageCache__m_getIndex_1__pO i64 i64 -> i64
-fn ImageCache__m_getIndex_1__pO (this p_key)
+# jsig ImageCache__m_getIndex_1__pO__xAny i64 i64 -> i64
+fn ImageCache__m_getIndex_1__pO__xAny (this p_key)
     returning i64
     let this = (jI this)
     let p_key = (jI p_key)
@@ -90,12 +90,12 @@ fn ImageCache__m_getIndex_1__pO (this p_key)
     local l_resourceStringArray : i64 = (jgetf_resourceStringArray (deref l_gdResources))
     local l_size : i64 = (jr_alen (deref l_resourceStringArray))
     local l_index : i64 = 0:i64
-    local jfirst_N75324 : bool = true
+    local jfirst_N75549 : bool = true
     loop ()
-        if (not (deref jfirst_N75324))
+        if (not (deref jfirst_N75549))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N75324 = false
+        jfirst_N75549 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         if (jt (jb ((jr_aget (deref l_resourceStringArray) (deref l_index)) == (deref l_key))))
@@ -103,7 +103,7 @@ fn ImageCache__m_getIndex_1__pO (this p_key)
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_putF_3__hSOS (ImageCache__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "unable to find key: ")) (jm_toString_1__hO (StringUtil__s_getInstance_0) (deref l_key)))) this (jgetf_RUN (ImageCache__uget_commonStrings this)))
+    (jm_putF_3__hSOS (ImageCache__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "unable to find key: ")) (jm_toString_1__hO__xAny (StringUtil__s_getInstance_0) (deref l_key)))) this (jgetf_RUN (ImageCache__uget_commonStrings this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jthrow (RuntimeException__new_0))
@@ -147,13 +147,13 @@ fn ImageCache__m_get_3__pSII (this p_caller p_width p_height)
                 return 0:i64
             (ImageCache__uset_nextIndex this (ji ((ImageCache__uget_nextIndex this) + 1:i64)))
             _;
-        (jm_add_1__hO (jr_aget (ImageCache__uget_listOfList this) (deref l_foundIndex)) (deref l_image))
+        (jm_add_1__hO__xImage (jr_aget (ImageCache__uget_listOfList this) (deref l_foundIndex)) (deref l_image))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     return (deref l_image)
-# jsig ImageCache__m_getWithKey_1__pO i64 i64 -> i64
-fn ImageCache__m_getWithKey_1__pO (this p_key)
+# jsig ImageCache__m_getWithKey_1__pO__xAny i64 i64 -> i64
+fn ImageCache__m_getWithKey_1__pO__xAny (this p_key)
     returning i64
     let this = (jI this)
     let p_key = (jI p_key)
@@ -161,21 +161,21 @@ fn ImageCache__m_getWithKey_1__pO (this p_key)
     local l_resourceUtil : i64 = (ResourceUtil__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_resourceId : i64 = (jm_getResourceId_1__hO (deref l_resourceUtil) (deref l_key))
+    local l_resourceId : i64 = (jm_getResourceId_1__hO__xString (deref l_resourceUtil) (deref l_key))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_image : i64 = (jm_getImage_1__hO this (deref l_resourceId))
+    local l_image : i64 = (jm_getImage_1__hO__xInteger this (deref l_resourceId))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_image) == (NullImage__sget_NULL_IMAGE))))
-        local l_inputStream : i64 = (jm_getResourceAsStream_1__hO (deref l_resourceUtil) (deref l_key))
+        local l_inputStream : i64 = (jm_getResourceAsStream_1__hO__xString (deref l_resourceUtil) (deref l_key))
         if ((deref jexc) != 0:i64)
             return 0:i64
         loop ()
             (jm_putF_3__hSOS (ImageCache__uget_logUtil this) (Memory__s_getInfo_0) this (jgetf_GET (ImageCache__uget_commonStrings this)))
             if ((deref jexc) != 0:i64)
                 break;
-            l_image = (jm_createImageFromInputStream_2__hOO this (deref l_key) (deref l_inputStream))
+            l_image = (jm_createImageFromInputStream_2__hOO__xAny_InputStream this (deref l_key) (deref l_inputStream))
             if ((deref jexc) != 0:i64)
                 break;
             break;
@@ -185,7 +185,7 @@ fn ImageCache__m_getWithKey_1__pO (this p_key)
             (jm_put_4__hSOSU (ImageCache__uget_logUtil this) (jr_str "Exception: Trying Again After GC") this (jgetf_GET (ImageCache__uget_commonStrings this)) (deref l_e))
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            (jm_putF_3__hSOS (ImageCache__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "InputStream: ")) (jm_toString_1__hO (StringUtil__s_getInstance_0) (deref l_inputStream)))) this (jgetf_GET (ImageCache__uget_commonStrings this)))
+            (jm_putF_3__hSOS (ImageCache__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "InputStream: ")) (jm_toString_1__hO__xInputStream (StringUtil__s_getInstance_0) (deref l_inputStream)))) this (jgetf_GET (ImageCache__uget_commonStrings this)))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             (jm_gc_0 (ImageCache__uget_tsUtil this))
@@ -200,7 +200,7 @@ fn ImageCache__m_getWithKey_1__pO (this p_key)
             (Thread__s_sleep_1__hI 100:i64)
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            l_image = (jm_createImageFromInputStream_2__hOO this (deref l_key) (deref l_inputStream))
+            l_image = (jm_createImageFromInputStream_2__hOO__xAny_InputStream this (deref l_key) (deref l_inputStream))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -209,7 +209,7 @@ fn ImageCache__m_getWithKey_1__pO (this p_key)
         (jm_close_0 (deref l_inputStream))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_put_2__hOO (ImageCache__uget_hashtable this) (deref l_resourceId) (deref l_image))
+        (jm_put_2__hOO__xInteger_Image (ImageCache__uget_hashtable this) (deref l_resourceId) (deref l_image))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;

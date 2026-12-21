@@ -99,8 +99,8 @@ fn SimpleFileUtil__s_nullReader_0 ()
     returning i64
     (SimpleFileUtil__clinit)
     return (NullReader__sget_NULL_READER)
-# jsig SimpleFileUtil__m_loadFileAsList_3__pOIA i64 i64 i64 i64 -> i64
-fn SimpleFileUtil__m_loadFileAsList_3__pOIA (this p_inputStream p_max p_byteArray1)
+# jsig SimpleFileUtil__m_loadFileAsList_3__pOIA__xInputStream_int_byteA i64 i64 i64 i64 -> i64
+fn SimpleFileUtil__m_loadFileAsList_3__pOIA__xInputStream_int_byteA (this p_inputStream p_max p_byteArray1)
     returning i64
     let this = (jI this)
     let p_inputStream = (jI p_inputStream)
@@ -109,9 +109,9 @@ fn SimpleFileUtil__m_loadFileAsList_3__pOIA (this p_inputStream p_max p_byteArra
     local l_inputStream : i64 = p_inputStream
     local l_max : i64 = p_max
     local l_byteArray1 : i64 = p_byteArray1
-    return (jm_loadFileAsListReturnLine_4__hOIAI this (deref l_inputStream) (deref l_max) (deref l_byteArray1) 0:i64)
-# jsig SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI i64 i64 i64 i64 i64 -> i64
-fn SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI (this p_inputStream p_max p_byteArray1 p_includeReturnLine)
+    return (jm_loadFileAsListReturnLine_4__hOIAI__xInputStream_int_byteA_int this (deref l_inputStream) (deref l_max) (deref l_byteArray1) 0:i64)
+# jsig SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_byteA_int i64 i64 i64 i64 i64 -> i64
+fn SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_byteA_int (this p_inputStream p_max p_byteArray1 p_includeReturnLine)
     returning i64
     let this = (jI this)
     let p_inputStream = (jI p_inputStream)
@@ -132,17 +132,17 @@ fn SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI (this p_inputStream p_max
         local l_outputStream2 : i64 = (ByteArrayOutputStream__new_1 (deref l_max))
         if ((deref jexc) != 0:i64)
             break;
-        l_byteArray = (jm_getByteArray_3__hOOA (SimpleFileUtil__uget_streamUtil this) (deref l_inputStream) (deref l_outputStream2) (deref l_byteArray1))
+        l_byteArray = (jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA (SimpleFileUtil__uget_streamUtil this) (deref l_inputStream) (deref l_outputStream2) (deref l_byteArray1))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_close_1__hO (SimpleFileUtil__uget_streamUtil this) (deref l_inputStream))
+        (jm_close_1__hO__xInputStream (SimpleFileUtil__uget_streamUtil this) (deref l_inputStream))
         if ((deref jexc) != 0:i64)
             break;
         break;
     if (((deref jexc) != 0:i64) and (jr_catch (deref jcid_Exception)))
         local l_e : i64 = (deref jexc)
         jexc = 0:i64
-        (jm_close_1__hO (SimpleFileUtil__uget_streamUtil this) (deref l_inputStream))
+        (jm_close_1__hO__xInputStream (SimpleFileUtil__uget_streamUtil this) (deref l_inputStream))
         if ((deref jexc) != 0:i64)
             return 0:i64
         (jm_put_4__hSOSU (SimpleFileUtil__uget_logUtil this) (jgetf_EXCEPTION (SimpleFileUtil__uget_commonStrings this)) this (jgetf_ADD (SimpleFileUtil__uget_commonStrings this)) (deref l_e))
@@ -189,8 +189,8 @@ fn SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI (this p_inputStream p_max
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_stringList)
-# jsig SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA i64 i64 -> i64
-fn SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA (this p_stringArray)
+# jsig SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA__xStringA i64 i64 -> i64
+fn SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA__xStringA (this p_stringArray)
     returning i64
     let this = (jI this)
     let p_stringArray = (jI p_stringArray)
@@ -200,12 +200,12 @@ fn SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA (this p_stringArray)
         return 0:i64
     local l_size : i64 = (jr_alen (deref l_stringArray))
     local l_index : i64 = 0:i64
-    local jfirst_N71858 : bool = true
+    local jfirst_N73413 : bool = true
     loop ()
-        if (not (deref jfirst_N71858))
+        if (not (deref jfirst_N73413))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N71858 = false
+        jfirst_N73413 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         (jm_append_1__hS (deref l_stringMaker) (jr_aget (deref l_stringArray) (deref l_index)))

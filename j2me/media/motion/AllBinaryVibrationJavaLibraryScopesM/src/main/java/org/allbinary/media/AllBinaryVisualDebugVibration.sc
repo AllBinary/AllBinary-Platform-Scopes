@@ -62,8 +62,8 @@ fn AllBinaryVisualDebugVibration__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO i64 i64 -> i64
-fn AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO (this p_graphics)
+# jsig AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -90,15 +90,15 @@ fn AllBinaryVisualDebugVibration__m_vibrate_3__pIII (this p_duration p_type p_vo
     local l_volume : i64 = p_volume
     (jsetf_delay (AllBinaryVisualDebugVibration__uget_timeDelayHelper this) (deref l_duration))
     return 0:i64
-# jsig AllBinaryVisualDebugVibration__m_paint_1__pO i64 i64 -> i64
-fn AllBinaryVisualDebugVibration__m_paint_1__pO (this p_graphics)
+# jsig AllBinaryVisualDebugVibration__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn AllBinaryVisualDebugVibration__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
     if (jt (jm_isTimeTNT_0 (AllBinaryVisualDebugVibration__uget_timeDelayHelper this)))
         (jsetf_delay (AllBinaryVisualDebugVibration__uget_timeDelayHelper this) (Integer__sget_MAX_VALUE))
-        (jm_process_1__hO (AllBinaryVisualDebugVibration__uget_myFontProcessor this) (deref l_graphics))
+        (jm_process_1__hO__xGraphics (AllBinaryVisualDebugVibration__uget_myFontProcessor this) (deref l_graphics))
         if ((deref jexc) != 0:i64)
             return 0:i64
         (jm_drawString_4__hSIII (deref l_graphics) (AllBinaryVisualDebugVibration__uget_VIBRATING this) (ji ((jm_getLastHalfWidth_0 (AllBinaryVisualDebugVibration__uget_displayInfoSingleton this)) - (jishr (AllBinaryVisualDebugVibration__uget_width this) 1:i64))) 0:i64 (AllBinaryVisualDebugVibration__uget_anchor this))

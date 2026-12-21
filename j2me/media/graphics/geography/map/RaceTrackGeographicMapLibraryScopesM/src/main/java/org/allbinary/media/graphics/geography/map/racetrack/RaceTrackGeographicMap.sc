@@ -48,7 +48,7 @@ fn RaceTrackGeographicMap__init_7 (this p_raceTrackInfo p_raceTrackData p_tiledL
     local l_geographicMapCellPositionBaseFactory : i64 = p_geographicMapCellPositionBaseFactory
     local l_geographicMapCellTypeFactory : i64 = p_geographicMapCellTypeFactory
     local l_customMapGeneratorBaseFactory : i64 = p_customMapGeneratorBaseFactory
-    (BaseRaceTrackGeographicMap__init_7 this (deref l_raceTrackInfo) (deref l_raceTrackData) (jm_getInstance_2__hOO (deref l_tiledLayerFactoryInterface) (deref l_raceTrackInfo) (deref l_raceTrackData)) (jm_getInstance_5__hOOOOO (BasicGeographicMapFactory__new_0) (deref l_raceTrackInfo) (deref l_raceTrackData) (deref l_tiledLayerFactoryInterface) (deref l_geographicMapCellPositionFactoryInterface) (deref l_geographicMapCellTypeFactory)) (deref l_geographicMapCellPositionFactoryInterface) (deref l_geographicMapCellPositionBaseFactory) (deref l_geographicMapCellTypeFactory))
+    (BaseRaceTrackGeographicMap__init_7 this (deref l_raceTrackInfo) (deref l_raceTrackData) (jm_getInstance_2__hOO__xRaceTrackInfo_RaceTrackData (deref l_tiledLayerFactoryInterface) (deref l_raceTrackInfo) (deref l_raceTrackData)) (jm_getInstance_5__hOOOOO__xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory (BasicGeographicMapFactory__new_0) (deref l_raceTrackInfo) (deref l_raceTrackData) (deref l_tiledLayerFactoryInterface) (deref l_geographicMapCellPositionFactoryInterface) (deref l_geographicMapCellTypeFactory)) (deref l_geographicMapCellPositionFactoryInterface) (deref l_geographicMapCellPositionBaseFactory) (deref l_geographicMapCellTypeFactory))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (RaceTrackGeographicMap__initFields this)
@@ -77,8 +77,8 @@ fn RaceTrackGeographicMap__m_getCustomMapGenerator_0 (this)
     returning i64
     let this = (jI this)
     return (RaceTrackGeographicMap__uget_customMapGenerator this)
-# jsig RaceTrackGeographicMap__m_isValid_1__pO i64 i64 -> i64
-fn RaceTrackGeographicMap__m_isValid_1__pO (this p_geographicMapCellPosition)
+# jsig RaceTrackGeographicMap__m_isValid_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn RaceTrackGeographicMap__m_isValid_1__pO__xGeographicMapCellPosition (this p_geographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_geographicMapCellPosition = (jI p_geographicMapCellPosition)

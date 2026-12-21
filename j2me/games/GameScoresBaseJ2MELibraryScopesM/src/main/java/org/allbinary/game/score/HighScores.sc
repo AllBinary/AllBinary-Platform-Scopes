@@ -66,8 +66,8 @@ fn HighScores__new_3 (p_name p_heading p_columnTwoHeading)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig HighScores__m_setList_1__pO i64 i64 -> i64
-fn HighScores__m_setList_1__pO (this p_orderedHighScoresList)
+# jsig HighScores__m_setList_1__pO__xBasicArrayList i64 i64 -> i64
+fn HighScores__m_setList_1__pO__xBasicArrayList (this p_orderedHighScoresList)
     returning i64
     let this = (jI this)
     let p_orderedHighScoresList = (jI p_orderedHighScoresList)
@@ -89,13 +89,13 @@ fn HighScores__m_getTotal_0 (this)
     returning i64
     let this = (jI this)
     return (jm_size_0 (jm_getList_0 this))
-# jsig HighScores__m_addHighScore_1__pO i64 i64 -> i64
-fn HighScores__m_addHighScore_1__pO (this p_newHighScore)
+# jsig HighScores__m_addHighScore_1__pO__xHighScore i64 i64 -> i64
+fn HighScores__m_addHighScore_1__pO__xHighScore (this p_newHighScore)
     returning i64
     let this = (jI this)
     let p_newHighScore = (jI p_newHighScore)
     local l_newHighScore : i64 = p_newHighScore
-    (jm_add_1__hO (HighScores__uget_orderedHighScoresList this) (deref l_newHighScore))
+    (jm_add_1__hO__xHighScore (HighScores__uget_orderedHighScoresList this) (deref l_newHighScore))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -114,8 +114,8 @@ fn HighScores__m_getColumnTwoHeading_0 (this)
     returning i64
     let this = (jI this)
     return (HighScores__uget_columnTwoHeading this)
-# jsig HighScores__m_isBestScore_1__pO i64 i64 -> i64
-fn HighScores__m_isBestScore_1__pO (this p_newHighScore)
+# jsig HighScores__m_isBestScore_1__pO__xHighScore i64 i64 -> i64
+fn HighScores__m_isBestScore_1__pO__xHighScore (this p_newHighScore)
     returning i64
     let this = (jI this)
     let p_newHighScore = (jI p_newHighScore)

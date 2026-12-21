@@ -97,7 +97,7 @@ fn PathParser__s_tokenize_1__pS (p_d)
     local l_res : i64 = (jr_newArray (jm_size_0 (deref l_tokens)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_toArrayType_1__hA (deref l_tokens) (deref l_res))
+    (jm_toArrayType_1__hA__xStringA (deref l_tokens) (deref l_res))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_res)
@@ -231,7 +231,7 @@ fn PathParser__s_parsePath_4__pSAAI (p_d p_outX p_outY p_maxPoints)
                                 l_x3 = (ji ((deref l_x3) + (deref l_curX)))
                                 l_y3 = (ji ((deref l_y3) + (deref l_curY)))
                                 _;
-                            (jm_flattenCubicBezier_12__hIIIIIIIIAAAI (PGUtil__s_getInstance_0) (deref l_curX) (deref l_curY) (deref l_x1) (deref l_y1) (deref l_x2) (deref l_y2) (deref l_x3) (deref l_y3) (deref l_outX) (deref l_outY) (deref l_count) (deref l_maxPoints))
+                            (jm_flattenCubicBezier_12__hIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int (PGUtil__s_getInstance_0) (deref l_curX) (deref l_curY) (deref l_x1) (deref l_y1) (deref l_x2) (deref l_y2) (deref l_x3) (deref l_y3) (deref l_outX) (deref l_outY) (deref l_count) (deref l_maxPoints))
                             if ((deref jexc) != 0:i64)
                                 break;
                             l_curX = (deref l_x3)

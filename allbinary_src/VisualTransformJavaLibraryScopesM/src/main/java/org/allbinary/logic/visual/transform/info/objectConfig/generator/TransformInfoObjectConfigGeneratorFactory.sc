@@ -70,8 +70,8 @@ fn TransformInfoObjectConfigGeneratorFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO i64 i64 -> i64
-fn TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO (this p_transformInfoInterface)
+# jsig TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO__xTransformInfoInterface i64 i64 -> i64
+fn TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO__xTransformInfoInterface (this p_transformInfoInterface)
     returning i64
     let this = (jI this)
     let p_transformInfoInterface = (jI p_transformInfoInterface)
@@ -90,7 +90,7 @@ fn TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO (this p_transf
     if (jt (jb ((jt (jb ((jt (jb ((deref l_type) == 0:i64))) or (jt (jb ((jm_compareTo_1__hS (deref l_type) (jgetf_RESPONSE (InputOutputTypeData__s_getInstance_0))) == 0:i64)))))) or (jt (jm_isChild_0 (deref l_transformInfoInterface))))))
         return (BasicGenerator__new_0)
     else
-        if (jt (jb ((jm_compareTo_1__hU (deref l_type) (jgetf_FILE (InputOutputTypeData__s_getInstance_0))) == 0:i64)))
+        if (jt (jb ((jm_compareTo_1__hS (deref l_type) (jgetf_FILE (InputOutputTypeData__s_getInstance_0))) == 0:i64)))
             return (StoreFileGenerator__new_1 (deref l_transformInfoInterface))
         else
             (jthrow (Exception__new_1 (jr_str "No Such TransformInfoObjectConfigGenerator Type")))

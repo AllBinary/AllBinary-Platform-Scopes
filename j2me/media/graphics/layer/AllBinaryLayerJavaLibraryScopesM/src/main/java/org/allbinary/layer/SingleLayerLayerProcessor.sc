@@ -47,8 +47,8 @@ fn SingleLayerLayerProcessor__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig SingleLayerLayerProcessor__m_process_1__pO i64 i64 -> i64
-fn SingleLayerLayerProcessor__m_process_1__pO (this p_allBinaryLayerManager)
+# jsig SingleLayerLayerProcessor__m_process_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn SingleLayerLayerProcessor__m_process_1__pO__xAllBinaryLayerManager (this p_allBinaryLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)
@@ -56,7 +56,7 @@ fn SingleLayerLayerProcessor__m_process_1__pO (this p_allBinaryLayerManager)
     local l_layerManager : i64 = (jm_getLayerManager_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_processAt_3__hOOI this (deref l_allBinaryLayerManager) (jm_getLayerAt_1__hI (deref l_layerManager) 0:i64) 0:i64)
+    (jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int this (deref l_allBinaryLayerManager) (jm_getLayerAt_1__hI (deref l_layerManager) 0:i64) 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

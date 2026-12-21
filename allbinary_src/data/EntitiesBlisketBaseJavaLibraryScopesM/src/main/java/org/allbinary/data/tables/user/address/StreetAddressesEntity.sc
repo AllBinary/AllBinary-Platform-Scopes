@@ -73,8 +73,8 @@ fn StreetAddressesEntity__new_1 (p_userName)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig StreetAddressesEntity__m_remove_1__pO i64 i64 -> i64
-fn StreetAddressesEntity__m_remove_1__pO (this p_index)
+# jsig StreetAddressesEntity__m_remove_1__pO__xInteger i64 i64 -> i64
+fn StreetAddressesEntity__m_remove_1__pO__xInteger (this p_index)
     returning i64
     let this = (jI this)
     let p_index = (jI p_index)
@@ -86,10 +86,10 @@ fn StreetAddressesEntity__m_remove_1__pO (this p_index)
         (jm_put_2__hSS (deref l_whereHashMap) (UserData__sget_USERNAME) (StreetAddressesEntity__uget_userName this))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_put_2__hSO (deref l_whereHashMap) (StreetAddressData__sget_ID) (jm_toString_0 (deref l_index)))
+        (jm_put_2__hSO__xString_String (deref l_whereHashMap) (StreetAddressData__sget_ID) (jm_toString_0 (deref l_index)))
         if ((deref jexc) != 0:i64)
             break;
-        (AbSqlBean__m_deleteWhere_1__hO this (deref l_whereHashMap))
+        (AbSqlBean__m_deleteWhere_1__hO__xHashMap this (deref l_whereHashMap))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLLOGGING (LogConfigTypeFactory__s_getInstance_0))))
@@ -110,18 +110,18 @@ fn StreetAddressesEntity__m_remove_1__pO (this p_index)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig StreetAddressesEntity__m_add_1__pO i64 i64 -> i64
-fn StreetAddressesEntity__m_add_1__pO (this p_address)
+# jsig StreetAddressesEntity__m_add_1__pO__xStreetAddress i64 i64 -> i64
+fn StreetAddressesEntity__m_add_1__pO__xStreetAddress (this p_address)
     returning i64
     let this = (jI this)
     let p_address = (jI p_address)
     local l_address : i64 = p_address
-    (jm_add_2__hOS this (deref l_address) (jgetf_INTEGER_MAX_VALUE_STRING (TableDataFactory__s_getInstance_0)))
+    (jm_add_2__hOS__xStreetAddress_String this (deref l_address) (jgetf_INTEGER_MAX_VALUE_STRING (TableDataFactory__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig StreetAddressesEntity__m_add_2__pOS i64 i64 i64 -> i64
-fn StreetAddressesEntity__m_add_2__pOS (this p_address p_index)
+# jsig StreetAddressesEntity__m_add_2__pOS__xStreetAddress_String i64 i64 i64 -> i64
+fn StreetAddressesEntity__m_add_2__pOS__xStreetAddress_String (this p_address p_index)
     returning i64
     let this = (jI this)
     let p_address = (jI p_address)
@@ -168,7 +168,7 @@ fn StreetAddressesEntity__m_add_2__pOS (this p_address p_index)
         (jm_add_1__hS (deref l_values) (deref l_time))
         if ((deref jexc) != 0:i64)
             break;
-        (AbSqlBean__m_insert_1__hO this (deref l_values))
+        (AbSqlBean__m_insert_1__hO__xBasicArrayList this (deref l_values))
         if ((deref jexc) != 0:i64)
             break;
         (jm_setDefault_1__hO this (StreetAddressesEntity__u_getLastId_0 this))
@@ -192,8 +192,8 @@ fn StreetAddressesEntity__m_add_2__pOS (this p_address p_index)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig StreetAddressesEntity__m_update_1__pO i64 i64 -> i64
-fn StreetAddressesEntity__m_update_1__pO (this p_address)
+# jsig StreetAddressesEntity__m_update_1__pO__xStreetAddress i64 i64 -> i64
+fn StreetAddressesEntity__m_update_1__pO__xStreetAddress (this p_address)
     returning i64
     let this = (jI this)
     let p_address = (jI p_address)
@@ -211,7 +211,7 @@ fn StreetAddressesEntity__m_update_1__pO (this p_address)
         (jm_put_2__hSS (deref l_whereKeyValuePairs) (UserData__sget_USERNAME) (StreetAddressesEntity__uget_userName this))
         if ((deref jexc) != 0:i64)
             break;
-        (AbSqlBean__m_updateWhere_2__hOO this (deref l_whereKeyValuePairs) (deref l_addressHashMap))
+        (AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap this (deref l_whereKeyValuePairs) (deref l_addressHashMap))
         if ((deref jexc) != 0:i64)
             break;
         (jm_setDefault_1__hS this (jm_getId_0 (deref l_address)))
@@ -254,19 +254,19 @@ fn StreetAddressesEntity__m_get_0 (this)
         (jm_put_2__hSS (deref l_keyAndValue) (UserData__sget_USERNAME) (StreetAddressesEntity__uget_userName this))
         if ((deref jexc) != 0:i64)
             break;
-        local l_addressList : i64 = (AbSqlBean__m_getRows_1__hO this (deref l_keyAndValue))
+        local l_addressList : i64 = (AbSqlBean__m_getRows_1__hO__xHashMap this (deref l_keyAndValue))
         if ((deref jexc) != 0:i64)
             break;
         local l_size : i64 = (jm_size_0 (deref l_addressList))
         if ((deref jexc) != 0:i64)
             break;
         local l_index : i64 = 0:i64
-        local jfirst_N76792 : bool = true
+        local jfirst_N76894 : bool = true
         loop ()
-            if (not (deref jfirst_N76792))
+            if (not (deref jfirst_N76894))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N76792 = false
+            jfirst_N76894 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             local l_addressHashMap : i64 = (jm_get_1__hI (deref l_addressList) (deref l_index))
@@ -276,7 +276,7 @@ fn StreetAddressesEntity__m_get_0 (this)
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jb ((deref l_streetAddress) != 0:i64)))
-                (jm_add_1__hO (deref l_streetAddressVector) (deref l_streetAddress))
+                (jm_add_1__hO__xStreetAddress (deref l_streetAddressVector) (deref l_streetAddress))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
@@ -296,8 +296,8 @@ fn StreetAddressesEntity__m_get_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig StreetAddressesEntity__m_get_1__pO i64 i64 -> i64
-fn StreetAddressesEntity__m_get_1__pO (this p_index)
+# jsig StreetAddressesEntity__m_get_1__pO__xInteger i64 i64 -> i64
+fn StreetAddressesEntity__m_get_1__pO__xInteger (this p_index)
     returning i64
     let this = (jI this)
     let p_index = (jI p_index)
@@ -312,7 +312,7 @@ fn StreetAddressesEntity__m_get_1__pO (this p_index)
         (jm_put_2__hSS (deref l_keyAndValue) (StreetAddressData__sget_ID) (jm_toString_0 (deref l_index)))
         if ((deref jexc) != 0:i64)
             break;
-        local l_addressHashMap : i64 = (AbSqlBean__m_getRow_1__hO this (deref l_keyAndValue))
+        local l_addressHashMap : i64 = (AbSqlBean__m_getRow_1__hO__xHashMap this (deref l_keyAndValue))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_addressHashMap) != 0:i64)))
@@ -348,7 +348,7 @@ fn StreetAddressesEntity__m_getDefault_0 (this)
         (jm_put_2__hSS (deref l_updateKeyAndValue) (UserData__sget_USERNAME) (StreetAddressesEntity__uget_userName this))
         if ((deref jexc) != 0:i64)
             break;
-        l_addressHashMap = (AbSqlBean__m_getRow_1__hO this (deref l_updateKeyAndValue))
+        l_addressHashMap = (AbSqlBean__m_getRow_1__hO__xHashMap this (deref l_updateKeyAndValue))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_addressHashMap) != 0:i64)))
@@ -406,7 +406,7 @@ fn StreetAddressesEntity__m_setDefault_1__pS (this p_value)
             (jm_put_2__hSS (deref l_whereKeyAndValue) (StreetAddressData__sget_ID) (jm_getId_0 (deref l_streetAddress)))
             if ((deref jexc) != 0:i64)
                 break;
-            (AbSqlBean__m_updateWhere_2__hOO this (deref l_whereKeyAndValue) (deref l_updateKeyAndValue))
+            (AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap this (deref l_whereKeyAndValue) (deref l_updateKeyAndValue))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -416,7 +416,7 @@ fn StreetAddressesEntity__m_setDefault_1__pS (this p_value)
         (jm_put_2__hSS (deref l_updateKeyAndValue) (StreetAddressData__sget_DEFAULT) (StreetAddressData__sget_DEFAULT))
         if ((deref jexc) != 0:i64)
             break;
-        (AbSqlBean__m_updateWhere_2__hOO this (deref l_whereKeyAndValue) (deref l_updateKeyAndValue))
+        (AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap this (deref l_whereKeyAndValue) (deref l_updateKeyAndValue))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLLOGGING (LogConfigTypeFactory__s_getInstance_0))))

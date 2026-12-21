@@ -78,7 +78,7 @@ fn IdGeneratorEntity__m_get_1__pS (this p_name)
     (jm_put_2__hSS (deref l_keysAndValues) (IdGeneratorEntity__uget_NAME this) (deref l_name))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_hashMap : i64 = (AbSqlBean__m_getRow_1__hO this (deref l_keysAndValues))
+    local l_hashMap : i64 = (AbSqlBean__m_getRow_1__hO__xHashMap this (deref l_keysAndValues))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((jm_compareTo_1__hS (jm_get_1__hS (deref l_hashMap) (IdGeneratorEntity__uget_NAME this)) (deref l_name)) != 0:i64)))
@@ -90,14 +90,14 @@ fn IdGeneratorEntity__m_get_1__pS (this p_name)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (Long__s_parseLong_1__hS (deref l_value))
-# jsig IdGeneratorEntity__m_insert_1__pO i64 i64 -> i64
-fn IdGeneratorEntity__m_insert_1__pO (this p_values)
+# jsig IdGeneratorEntity__m_insert_1__pO__xBasicArrayList i64 i64 -> i64
+fn IdGeneratorEntity__m_insert_1__pO__xBasicArrayList (this p_values)
     returning i64
     let this = (jI this)
     let p_values = (jI p_values)
     local l_values : i64 = p_values
     loop ()
-        (AbSqlBean__m_insert_1__hO this (deref l_values))
+        (AbSqlBean__m_insert_1__hO__xBasicArrayList this (deref l_values))
         if ((deref jexc) != 0:i64)
             break;
         (jm_putF_3__hSOU (IdGeneratorEntity__uget_logUtil this) (jgetf_SUCCESS (IdGeneratorEntity__uget_commonStrings this)) this (IdGeneratorEntity__uget_INSERT this))
@@ -138,8 +138,8 @@ fn IdGeneratorEntity__m_delete_1__pS (this p_value)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig IdGeneratorEntity__m_update_2__pSO i64 i64 i64 -> i64
-fn IdGeneratorEntity__m_update_2__pSO (this p_name p_value)
+# jsig IdGeneratorEntity__m_update_2__pSO__xString_Long i64 i64 i64 -> i64
+fn IdGeneratorEntity__m_update_2__pSO__xString_Long (this p_name p_value)
     returning i64
     let this = (jI this)
     let p_name = (jI p_name)
@@ -155,17 +155,17 @@ fn IdGeneratorEntity__m_update_2__pSO (this p_name p_value)
     (jm_put_2__hSS (deref l_map) (IdGeneratorEntity__uget_VALUE this) (jm_toString_0 (deref l_value)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_update_1__hO this (deref l_map))
+    (jm_update_1__hO__xHashMap this (deref l_map))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig IdGeneratorEntity__m_update_1__pO i64 i64 -> i64
-fn IdGeneratorEntity__m_update_1__pO (this p_hashMap)
+# jsig IdGeneratorEntity__m_update_1__pO__xHashMap i64 i64 -> i64
+fn IdGeneratorEntity__m_update_1__pO__xHashMap (this p_hashMap)
     returning i64
     let this = (jI this)
     let p_hashMap = (jI p_hashMap)
     local l_hashMap : i64 = p_hashMap
-    (AbSqlBean__m_updateWhere_3__hSOO this (IdGeneratorEntity__uget_NAME this) (jm_get_1__hS (deref l_hashMap) (IdGeneratorEntity__uget_NAME this)) (deref l_hashMap))
+    (AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap this (IdGeneratorEntity__uget_NAME this) (jm_get_1__hS (deref l_hashMap) (IdGeneratorEntity__uget_NAME this)) (deref l_hashMap))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

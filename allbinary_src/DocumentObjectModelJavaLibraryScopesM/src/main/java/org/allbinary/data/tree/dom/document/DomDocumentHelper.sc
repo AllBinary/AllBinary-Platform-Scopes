@@ -106,7 +106,7 @@ fn DomDocumentHelper__s_create_1__pO (p_inputStream)
         local l_builder : i64 = (jm_newDocumentBuilder_0 (deref l_factory))
         if ((deref jexc) != 0:i64)
             break;
-        local l_document : i64 = (jm_parse_1__hO (deref l_builder) (deref l_inputStream))
+        local l_document : i64 = (jm_parse_1__hO__xInputStream (deref l_builder) (deref l_inputStream))
         if ((deref jexc) != 0:i64)
             break;
         return (deref l_document)
@@ -133,7 +133,7 @@ fn DomDocumentHelper__s_create_1__pS (p_xmlString)
         local l_builder : i64 = (jm_newDocumentBuilder_0 (deref l_factory))
         if ((deref jexc) != 0:i64)
             break;
-        local l_document : i64 = (jm_parse_1__hO (deref l_builder) (StringBufferInputStream__new_1 (deref l_xmlString)))
+        local l_document : i64 = (jm_parse_1__hO__xStringBufferInputStream (deref l_builder) (StringBufferInputStream__new_1 (deref l_xmlString)))
         if ((deref jexc) != 0:i64)
             break;
         return (deref l_document)

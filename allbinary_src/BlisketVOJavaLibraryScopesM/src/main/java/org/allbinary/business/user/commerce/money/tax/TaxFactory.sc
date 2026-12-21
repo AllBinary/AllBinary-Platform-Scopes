@@ -76,8 +76,8 @@ fn TaxFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TaxFactory__m_getInstance_2__pOO i64 i64 i64 -> i64
-fn TaxFactory__m_getInstance_2__pOO (this p_abeClientInformation p_storeFrontInterface)
+# jsig TaxFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_StoreFrontInterface i64 i64 i64 -> i64
+fn TaxFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_StoreFrontInterface (this p_abeClientInformation p_storeFrontInterface)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -117,7 +117,7 @@ fn TaxFactory__m_getInstance_2__pOO (this p_abeClientInformation p_storeFrontInt
     local l_transformInfoObjectConfigData : i64 = (TransformInfoObjectConfigData__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_data : i64 = (jm_get_1__hO (CryptFileReader__new_2 (jgetf_UNCRYPTED_EXTENSION (deref l_transformInfoObjectConfigData)) (jgetf_ENCRYPTED_EXTENSION (deref l_transformInfoObjectConfigData))) (deref l_abPath))
+    local l_data : i64 = (jm_get_1__hO__xAbPath (CryptFileReader__new_2 (jgetf_UNCRYPTED_EXTENSION (deref l_transformInfoObjectConfigData)) (jgetf_ENCRYPTED_EXTENSION (deref l_transformInfoObjectConfigData))) (deref l_abPath))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_document : i64 = (DomDocumentHelper__s_create_1__hS (deref l_data))
@@ -127,12 +127,12 @@ fn TaxFactory__m_getInstance_2__pOO (this p_abeClientInformation p_storeFrontInt
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N73078 : bool = true
+    local jfirst_N74206 : bool = true
     loop ()
-        if (not (deref jfirst_N73078))
+        if (not (deref jfirst_N74206))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N73078 = false
+        jfirst_N74206 = false
         if (not (jt (jb ((deref l_index) < (jm_getLength_0 (deref l_taxNameNodeList))))))
             break;
         local l_node : i64 = (jm_item_1__hI (deref l_taxNameNodeList) (deref l_index))
@@ -142,14 +142,14 @@ fn TaxFactory__m_getInstance_2__pOO (this p_abeClientInformation p_storeFrontInt
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_nodeList) != 0:i64)))
-            local l_classNameNode : i64 = (DomSearchHelper__s_getNode_2__hSO (DynamicObjectData__sget_NAME) (deref l_nodeList))
+            local l_classNameNode : i64 = (DomSearchHelper__s_getNode_2__hSO__xString_NodeList (DynamicObjectData__sget_NAME) (deref l_nodeList))
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jb ((deref l_classNameNode) != 0:i64)))
-                local l_className : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_classNameNode))
+                local l_className : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_classNameNode))
                 if ((deref jexc) != 0:i64)
                     break;
-                return (jm_getInstance_2__hOS (AbeFactory__s_getInstance_0) (deref l_abeClientInformation) (deref l_className))
+                return (jm_getInstance_2__hOS__xAbeClientInformationInterface_String (AbeFactory__s_getInstance_0) (deref l_abeClientInformation) (deref l_className))
             else
                 if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_TAX (LogConfigTypeFactory__s_getInstance_0))))
                     (jm_putF_3__hSOS (TaxFactory__uget_logUtil this) (jr_str "Class Node Null") this (jgetf_GET_INSTANCE (TaxFactory__uget_commonStrings this)))

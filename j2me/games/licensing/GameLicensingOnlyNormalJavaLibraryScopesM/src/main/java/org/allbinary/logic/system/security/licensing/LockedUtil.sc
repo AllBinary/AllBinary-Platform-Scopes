@@ -70,8 +70,8 @@ fn LockedUtil__m_isLocked_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig LockedUtil__m_isLockedFeature_1__pO i64 i64 -> i64
-fn LockedUtil__m_isLockedFeature_1__pO (this p_lockableFeatrue)
+# jsig LockedUtil__m_isLockedFeature_1__pO__xLockableFeature i64 i64 -> i64
+fn LockedUtil__m_isLockedFeature_1__pO__xLockableFeature (this p_lockableFeatrue)
     returning i64
     let this = (jI this)
     let p_lockableFeatrue = (jI p_lockableFeatrue)

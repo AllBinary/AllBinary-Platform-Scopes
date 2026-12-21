@@ -94,15 +94,15 @@ fn InGameFeatureChoiceGroups__m_get_0 (this)
     returning i64
     let this = (jI this)
     return (InGameFeatureChoiceGroups__uget_hashtable this)
-# jsig InGameFeatureChoiceGroups__m_add_2__pSO i64 i64 i64 -> i64
-fn InGameFeatureChoiceGroups__m_add_2__pSO (this p_name p_list)
+# jsig InGameFeatureChoiceGroups__m_add_2__pSO__xString_BasicArrayList i64 i64 i64 -> i64
+fn InGameFeatureChoiceGroups__m_add_2__pSO__xString_BasicArrayList (this p_name p_list)
     returning i64
     let this = (jI this)
     let p_name = (jI p_name)
     let p_list = (jI p_list)
     local l_name : i64 = p_name
     local l_list : i64 = p_list
-    (jm_put_2__hSO (InGameFeatureChoiceGroups__uget_hashtable this) (deref l_name) (deref l_list))
+    (jm_put_2__hSO__xString_BasicArrayList (InGameFeatureChoiceGroups__uget_hashtable this) (deref l_name) (deref l_list))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

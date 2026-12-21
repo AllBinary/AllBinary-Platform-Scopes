@@ -70,8 +70,8 @@ fn TransformGeneratorUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TransformGeneratorUtil__m_generate_3__pOOO i64 i64 i64 i64 -> i64
-fn TransformGeneratorUtil__m_generate_3__pOOO (this p_abeClientInformation p_transformInfoInterface p_ownerTransformInfoInterface)
+# jsig TransformGeneratorUtil__m_generate_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_TransformInfoInterface i64 i64 i64 i64 -> i64
+fn TransformGeneratorUtil__m_generate_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_TransformInfoInterface (this p_abeClientInformation p_transformInfoInterface p_ownerTransformInfoInterface)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -86,7 +86,7 @@ fn TransformGeneratorUtil__m_generate_3__pOOO (this p_abeClientInformation p_tra
             if ((deref jexc) != 0:i64)
                 break;
             _;
-        local l_componentInterface : i64 = (jm_getInstance_3__hOSO (TransformFactory__s_getInstance_0) (deref l_abeClientInformation) (jm_getName_0 (deref l_transformInfoInterface)) (deref l_ownerTransformInfoInterface))
+        local l_componentInterface : i64 = (jm_getInstance_3__hOSO__xAbeClientInformationInterface_String_TransformInfoInterface (TransformFactory__s_getInstance_0) (deref l_abeClientInformation) (jm_getName_0 (deref l_transformInfoInterface)) (deref l_ownerTransformInfoInterface))
         if ((deref jexc) != 0:i64)
             break;
         local l_result : i64 = (jm_view_0 (deref l_componentInterface))
@@ -127,8 +127,8 @@ fn TransformGeneratorUtil__m_generate_3__pOOO (this p_abeClientInformation p_tra
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig TransformGeneratorUtil__m_generate_3__pOOO i64 i64 i64 i64 -> i64
-fn TransformGeneratorUtil__m_generate_3__pOOO (this p_abeClientInformation p_transformInfoDomNode p_ownerTransformInfoInterface)
+# jsig TransformGeneratorUtil__m_generate_3__pOOO__xAbeClientInformationInterface_TransformInfoDomNode_TransformInfoInterface i64 i64 i64 i64 -> i64
+fn TransformGeneratorUtil__m_generate_3__pOOO__xAbeClientInformationInterface_TransformInfoDomNode_TransformInfoInterface (this p_abeClientInformation p_transformInfoDomNode p_ownerTransformInfoInterface)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)

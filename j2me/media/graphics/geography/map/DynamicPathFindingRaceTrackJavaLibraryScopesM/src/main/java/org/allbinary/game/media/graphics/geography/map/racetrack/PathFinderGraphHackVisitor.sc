@@ -63,8 +63,8 @@ fn PathFinderGraphHackVisitor__new_4 (p_geographicMapInterface p_edgeMinimum p_m
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PathFinderGraphHackVisitor__m_visit_3__pOOO i64 i64 i64 i64 -> i64
-fn PathFinderGraphHackVisitor__m_visit_3__pOOO (this p_graph p_startPathFindingNodeList p_endPathFindingNodeList)
+# jsig PathFinderGraphHackVisitor__m_visit_3__pOOO__xSimpleWeightedGraph_BasicArrayList_BasicArrayList i64 i64 i64 i64 -> i64
+fn PathFinderGraphHackVisitor__m_visit_3__pOOO__xSimpleWeightedGraph_BasicArrayList_BasicArrayList (this p_graph p_startPathFindingNodeList p_endPathFindingNodeList)
     returning i64
     let this = (jI this)
     let p_graph = (jI p_graph)
@@ -73,18 +73,18 @@ fn PathFinderGraphHackVisitor__m_visit_3__pOOO (this p_graph p_startPathFindingN
     local l_graph : i64 = p_graph
     local l_startPathFindingNodeList : i64 = p_startPathFindingNodeList
     local l_endPathFindingNodeList : i64 = p_endPathFindingNodeList
-    (jm_fixStart_2__hOO this (deref l_graph) (deref l_startPathFindingNodeList))
+    (jm_fixStart_2__hOO__xSimpleWeightedGraph_BasicArrayList this (deref l_graph) (deref l_startPathFindingNodeList))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_fixEnd_2__hOO this (deref l_graph) (deref l_endPathFindingNodeList))
+    (jm_fixEnd_2__hOO__xSimpleWeightedGraph_BasicArrayList this (deref l_graph) (deref l_endPathFindingNodeList))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_fixOverPassEdges_1__hO this (deref l_graph))
+    (jm_fixOverPassEdges_1__hO__xSimpleWeightedGraph this (deref l_graph))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PathFinderGraphHackVisitor__m_fixStart_2__pOO i64 i64 i64 -> i64
-fn PathFinderGraphHackVisitor__m_fixStart_2__pOO (this p_graph p_startPathFindingNodeList)
+# jsig PathFinderGraphHackVisitor__m_fixStart_2__pOO__xSimpleWeightedGraph_BasicArrayList i64 i64 i64 -> i64
+fn PathFinderGraphHackVisitor__m_fixStart_2__pOO__xSimpleWeightedGraph_BasicArrayList (this p_graph p_startPathFindingNodeList)
     returning i64
     let this = (jI this)
     let p_graph = (jI p_graph)
@@ -98,12 +98,12 @@ fn PathFinderGraphHackVisitor__m_fixStart_2__pOO (this p_graph p_startPathFindin
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (ji ((jm_size_0 (deref l_startPathFindingNodeList)) - 1:i64))
-    local jfirst_N71733 : bool = true
+    local jfirst_N72942 : bool = true
     loop ()
-        if (not (deref jfirst_N71733))
+        if (not (deref jfirst_N72942))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N71733 = false
+        jfirst_N72942 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         local l_startPathFindingNode : i64 = (jm_get_1__hI (deref l_startPathFindingNodeList) (deref l_index))
@@ -121,7 +121,7 @@ fn PathFinderGraphHackVisitor__m_fixStart_2__pOO (this p_graph p_startPathFindin
             local l_geographicMapCellPositionNeighbor : i64 = (jm_getAt_2__hII (deref l_geographicMapCellPositionFactory) (deref l_column) (deref l_nextRow))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_removeEdge_2__hOO (deref l_graph) (deref l_geographicMapCellPosition) (deref l_geographicMapCellPositionNeighbor))
+            (jm_removeEdge_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition (deref l_graph) (deref l_geographicMapCellPosition) (deref l_geographicMapCellPositionNeighbor))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -129,8 +129,8 @@ fn PathFinderGraphHackVisitor__m_fixStart_2__pOO (this p_graph p_startPathFindin
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PathFinderGraphHackVisitor__m_fixEnd_2__pOO i64 i64 i64 -> i64
-fn PathFinderGraphHackVisitor__m_fixEnd_2__pOO (this p_graph p_endPathFindingNodeList)
+# jsig PathFinderGraphHackVisitor__m_fixEnd_2__pOO__xSimpleWeightedGraph_BasicArrayList i64 i64 i64 -> i64
+fn PathFinderGraphHackVisitor__m_fixEnd_2__pOO__xSimpleWeightedGraph_BasicArrayList (this p_graph p_endPathFindingNodeList)
     returning i64
     let this = (jI this)
     let p_graph = (jI p_graph)
@@ -144,19 +144,19 @@ fn PathFinderGraphHackVisitor__m_fixEnd_2__pOO (this p_graph p_endPathFindingNod
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (ji ((jm_size_0 (deref l_endPathFindingNodeList)) - 1:i64))
-    local jfirst_N72390 : bool = true
+    local jfirst_N73599 : bool = true
     loop ()
-        if (not (deref jfirst_N72390))
+        if (not (deref jfirst_N73599))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N72390 = false
+        jfirst_N73599 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         local l_endPathFindingNode : i64 = (jm_get_1__hI (deref l_endPathFindingNodeList) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
         local l_geographicMapCellPosition : i64 = (jgetf_geographicMapCellPosition (deref l_endPathFindingNode))
-        (jm_addVertex_1__hO (deref l_graph) (deref l_geographicMapCellPosition))
+        (jm_addVertex_1__hO__xGeographicMapCellPosition (deref l_graph) (deref l_geographicMapCellPosition))
         if ((deref jexc) != 0:i64)
             break;
         local l_column : i64 = (jm_getColumn_0 (deref l_geographicMapCellPosition))
@@ -170,7 +170,7 @@ fn PathFinderGraphHackVisitor__m_fixEnd_2__pOO (this p_graph p_endPathFindingNod
             local l_geographicMapCellPositionNeighbor : i64 = (jm_getAt_2__hII (deref l_geographicMapCellPositionFactory) (deref l_column) (deref l_nextRow))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_addEdge_2__hOO (deref l_graph) (deref l_geographicMapCellPosition) (deref l_geographicMapCellPositionNeighbor))
+            (jm_addEdge_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition (deref l_graph) (deref l_geographicMapCellPosition) (deref l_geographicMapCellPositionNeighbor))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -178,8 +178,8 @@ fn PathFinderGraphHackVisitor__m_fixEnd_2__pOO (this p_graph p_endPathFindingNod
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO i64 i64 -> i64
-fn PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO (this p_graph)
+# jsig PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO__xSimpleWeightedGraph i64 i64 -> i64
+fn PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO__xSimpleWeightedGraph (this p_graph)
     returning i64
     let this = (jI this)
     let p_graph = (jI p_graph)
@@ -192,12 +192,12 @@ fn PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO (this p_graph)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (ji ((jr_alen (deref l_CellPositionArray)) - 1:i64))
-    local jfirst_N73138 : bool = true
+    local jfirst_N74347 : bool = true
     loop ()
-        if (not (deref jfirst_N73138))
+        if (not (deref jfirst_N74347))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N73138 = false
+        jfirst_N74347 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         local l_overPassGeographicMapCellPosition : i64 = (jr_aget (deref l_CellPositionArray) (deref l_index))
@@ -215,27 +215,27 @@ fn PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO (this p_graph)
         local l_leftUnderPassGeographicMapCellPosition : i64 = (jm_getAt_2__hII (deref l_geographicMapCellPositionFactory) (ji ((jm_getColumn_0 (deref l_overPassGeographicMapCellPosition)) - 1:i64)) (jm_getRow_0 (deref l_overPassGeographicMapCellPosition)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_removeEdge_2__hOO (deref l_graph) (deref l_underPassGeographicMapCellPosition) (deref l_rightUnderPassGeographicMapCellPosition))
+        (jm_removeEdge_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition (deref l_graph) (deref l_underPassGeographicMapCellPosition) (deref l_rightUnderPassGeographicMapCellPosition))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_removeEdge_2__hOO (deref l_graph) (deref l_underPassGeographicMapCellPosition) (deref l_leftUnderPassGeographicMapCellPosition))
+        (jm_removeEdge_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition (deref l_graph) (deref l_underPassGeographicMapCellPosition) (deref l_leftUnderPassGeographicMapCellPosition))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_addVertex_1__hO (deref l_graph) (deref l_overPassGeographicMapCellPosition))
+        (jm_addVertex_1__hO__xCellPosition (deref l_graph) (deref l_overPassGeographicMapCellPosition))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_addEdge_2__hOO (deref l_graph) (deref l_overPassGeographicMapCellPosition) (deref l_rightUnderPassGeographicMapCellPosition))
+        (jm_addEdge_2__hOO__xCellPosition_GeographicMapCellPosition (deref l_graph) (deref l_overPassGeographicMapCellPosition) (deref l_rightUnderPassGeographicMapCellPosition))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_addEdge_2__hOO (deref l_graph) (deref l_overPassGeographicMapCellPosition) (deref l_leftUnderPassGeographicMapCellPosition))
+        (jm_addEdge_2__hOO__xCellPosition_GeographicMapCellPosition (deref l_graph) (deref l_overPassGeographicMapCellPosition) (deref l_leftUnderPassGeographicMapCellPosition))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PathFinderGraphHackVisitor__m_fixPath_3__pOOO i64 i64 i64 i64 -> i64
-fn PathFinderGraphHackVisitor__m_fixPath_3__pOOO (this p_startPathFindingNodeList p_endPathFindingNodeList p_pathList)
+# jsig PathFinderGraphHackVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList i64 i64 i64 i64 -> i64
+fn PathFinderGraphHackVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList (this p_startPathFindingNodeList p_endPathFindingNodeList p_pathList)
     returning i64
     let this = (jI this)
     let p_startPathFindingNodeList = (jI p_startPathFindingNodeList)
@@ -245,12 +245,12 @@ fn PathFinderGraphHackVisitor__m_fixPath_3__pOOO (this p_startPathFindingNodeLis
     local l_endPathFindingNodeList : i64 = p_endPathFindingNodeList
     local l_pathList : i64 = p_pathList
     local l_index : i64 = (ji ((jm_size_0 (deref l_startPathFindingNodeList)) - 1:i64))
-    local jfirst_N73882 : bool = true
+    local jfirst_N75091 : bool = true
     loop ()
-        if (not (deref jfirst_N73882))
+        if (not (deref jfirst_N75091))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N73882 = false
+        jfirst_N75091 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         local l_endPathFindingNode : i64 = (jm_get_1__hI (deref l_endPathFindingNodeList) (deref l_index))
@@ -272,12 +272,12 @@ fn PathFinderGraphHackVisitor__m_fixPath_3__pOOO (this p_startPathFindingNodeLis
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_removeOverPassEdges_1__hO this (deref l_pathList))
+    (jm_removeOverPassEdges_1__hO__xBasicArrayList this (deref l_pathList))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO i64 i64 -> i64
-fn PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO (this p_pathList)
+# jsig PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO__xBasicArrayList i64 i64 -> i64
+fn PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO__xBasicArrayList (this p_pathList)
     returning i64
     let this = (jI this)
     let p_pathList = (jI p_pathList)
@@ -290,12 +290,12 @@ fn PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO (this p_pathList)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (ji ((jr_alen (deref l_CellPositionArray)) - 1:i64))
-    local jfirst_N74583 : bool = true
+    local jfirst_N75792 : bool = true
     loop ()
-        if (not (deref jfirst_N74583))
+        if (not (deref jfirst_N75792))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N74583 = false
+        jfirst_N75792 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         local l_overPassGeographicMapCellPosition : i64 = (jr_aget (deref l_CellPositionArray) (deref l_index))
@@ -304,11 +304,11 @@ fn PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO (this p_pathList)
         local l_underPassGeographicMapCellPosition : i64 = (jm_getAt_2__hII (deref l_geographicMapCellPositionFactory) (jm_getColumn_0 (deref l_overPassGeographicMapCellPosition)) (jm_getRow_0 (deref l_overPassGeographicMapCellPosition)))
         if ((deref jexc) != 0:i64)
             break;
-        local l_indexOf : i64 = (jm_indexOf_1__hO (deref l_pathList) (deref l_overPassGeographicMapCellPosition))
+        local l_indexOf : i64 = (jm_indexOf_1__hO__xCellPosition (deref l_pathList) (deref l_overPassGeographicMapCellPosition))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_indexOf) != -1:i64)))
-            (jm_set_2__hIO (deref l_pathList) (deref l_indexOf) (deref l_underPassGeographicMapCellPosition))
+            (jm_set_2__hIO__xint_GeographicMapCellPosition (deref l_pathList) (deref l_indexOf) (deref l_underPassGeographicMapCellPosition))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -316,8 +316,8 @@ fn PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO (this p_pathList)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PathFinderGraphHackVisitor__m_isValid_1__pO i64 i64 -> i64
-fn PathFinderGraphHackVisitor__m_isValid_1__pO (this p_graphPath)
+# jsig PathFinderGraphHackVisitor__m_isValid_1__pO__xGraphPath i64 i64 -> i64
+fn PathFinderGraphHackVisitor__m_isValid_1__pO__xGraphPath (this p_graphPath)
     returning i64
     let this = (jI this)
     let p_graphPath = (jI p_graphPath)

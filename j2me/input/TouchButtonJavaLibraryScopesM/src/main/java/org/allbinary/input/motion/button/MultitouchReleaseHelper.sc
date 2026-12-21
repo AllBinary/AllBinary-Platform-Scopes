@@ -50,15 +50,15 @@ fn MultitouchReleaseHelper__new_1 (p_touchButtonRecognizer)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig MultitouchReleaseHelper__m_release_2__pOI i64 i64 i64 -> i64
-fn MultitouchReleaseHelper__m_release_2__pOI (this p_touchButtonInput p_deviceId)
+# jsig MultitouchReleaseHelper__m_release_2__pOI__xTouchButtonInput_int i64 i64 i64 -> i64
+fn MultitouchReleaseHelper__m_release_2__pOI__xTouchButtonInput_int (this p_touchButtonInput p_deviceId)
     returning i64
     let this = (jI this)
     let p_touchButtonInput = (jI p_touchButtonInput)
     let p_deviceId = (jI p_deviceId)
     local l_touchButtonInput : i64 = p_touchButtonInput
     local l_deviceId : i64 = p_deviceId
-    local l_cancelTouchButtonInput : i64 = (jm_getCancel_1__hO (CancelTouchButtonInputFactory__s_getInstance_0) (deref l_touchButtonInput))
+    local l_cancelTouchButtonInput : i64 = (jm_getCancel_1__hO__xTouchButtonInput (CancelTouchButtonInputFactory__s_getInstance_0) (deref l_touchButtonInput))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_nextTouchButtonInput : i64 = 0:i64
@@ -79,10 +79,10 @@ fn MultitouchReleaseHelper__m_release_2__pOI (this p_touchButtonInput p_deviceId
             l_gameKeyEvent = (jm_getGameKeyEvent_0 (deref l_nextTouchButtonInput))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_fireEvent_1__hO (jgetf_upGameKeyEventHandler (MultitouchReleaseHelper__uget_touchButtonRecognizer this)) (deref l_gameKeyEvent))
+            (jm_fireEvent_1__hO__xGameKeyEvent (jgetf_upGameKeyEventHandler (MultitouchReleaseHelper__uget_touchButtonRecognizer this)) (deref l_gameKeyEvent))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_fireEvent_1__hO (jm_getInstanceForDevice_1__hI (jgetf_upGameKeyEventHandler (MultitouchReleaseHelper__uget_touchButtonRecognizer this)) (deref l_deviceId)) (deref l_gameKeyEvent))
+            (jm_fireEvent_1__hO__xGameKeyEvent (jm_getInstanceForDevice_1__hI (jgetf_upGameKeyEventHandler (MultitouchReleaseHelper__uget_touchButtonRecognizer this)) (deref l_deviceId)) (deref l_gameKeyEvent))
             if ((deref jexc) != 0:i64)
                 break;
             (jm_removeAt_1__hI (jgetf_currentlyPressedTouchButtonSingleton (MultitouchReleaseHelper__uget_touchButtonRecognizer this)) (deref l_index))

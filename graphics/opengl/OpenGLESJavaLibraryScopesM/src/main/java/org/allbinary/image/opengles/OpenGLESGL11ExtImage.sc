@@ -66,8 +66,8 @@ fn OpenGLESGL11ExtImage__new_3 (p_image p_bitmapFactory p_textureFactory)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO i64 i64 -> i64
-fn OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO (this p_displayChangeEvent)
+# jsig OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent i64 i64 -> i64
+fn OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent (this p_displayChangeEvent)
     returning i64
     let this = (jI this)
     let p_displayChangeEvent = (jI p_displayChangeEvent)
@@ -90,8 +90,8 @@ fn OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO (this p_displayChangeEvent
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OpenGLESGL11ExtImage__m_set_1__pO i64 i64 -> i64
-fn OpenGLESGL11ExtImage__m_set_1__pO (this p_gl)
+# jsig OpenGLESGL11ExtImage__m_set_1__pO__xGL i64 i64 -> i64
+fn OpenGLESGL11ExtImage__m_set_1__pO__xGL (this p_gl)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -100,7 +100,7 @@ fn OpenGLESGL11ExtImage__m_set_1__pO (this p_gl)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_gl11 : i64 = (deref l_gl)
-    if (jt (OpenGLESImage__m_initTexture_1__hO this (deref l_gl11)))
+    if (jt (OpenGLESImage__m_initTexture_1__hO__xGL11 this (deref l_gl11)))
         (jm_load_6__hOIIOIZ (OpenGLESGL11ExtImage__uget_textureFactory this) (deref l_gl11) (GL10__sget_GL_TEXTURE_2D) 0:i64 this 0:i64 1:i64)
         if ((deref jexc) != 0:i64)
             return 0:i64
@@ -115,8 +115,8 @@ fn OpenGLESGL11ExtImage__m_set_1__pO (this p_gl)
             return 0:i64
         _;
     return 0:i64
-# jsig OpenGLESGL11ExtImage__m_draw_4__pOIII i64 i64 i64 i64 i64 -> i64
-fn OpenGLESGL11ExtImage__m_draw_4__pOIII (this p_gl p_x p_y p_z)
+# jsig OpenGLESGL11ExtImage__m_draw_4__pOIII__xGL10_int_int_int i64 i64 i64 i64 i64 -> i64
+fn OpenGLESGL11ExtImage__m_draw_4__pOIII__xGL10_int_int_int (this p_gl p_x p_y p_z)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)

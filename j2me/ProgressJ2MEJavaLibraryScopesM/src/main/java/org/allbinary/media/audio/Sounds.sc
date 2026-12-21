@@ -89,12 +89,12 @@ fn Sounds__m_init_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_i : i64 = 0:i64
-    local jfirst_N82500 : bool = true
+    local jfirst_N82586 : bool = true
     loop ()
-        if (not (deref jfirst_N82500))
+        if (not (deref jfirst_N82586))
             l_i = (ji ((deref l_i) + 1:i64))
             _;
-        jfirst_N82500 = false
+        jfirst_N82586 = false
         if (not (jt (jb ((deref l_i) < (jr_alen (deref l_soundInterfaceArray))))))
             break;
         local l_soundInterface : i64 = (jr_aget (deref l_soundInterfaceArray) (deref l_i))
@@ -157,12 +157,12 @@ fn Sounds__m_stopAll_0 (this)
         return 0:i64
     local l_player : i64 = 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N83457 : bool = true
+    local jfirst_N83543 : bool = true
     loop ()
-        if (not (deref jfirst_N83457))
+        if (not (deref jfirst_N83543))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N83457 = false
+        jfirst_N83543 = false
         if (not (jt (jb ((deref l_index) < (jr_alen (deref l_soundInterfaceArray))))))
             break;
         if (jt (jb ((jr_aget (deref l_soundInterfaceArray) (deref l_index)) != 0:i64)))
@@ -197,12 +197,12 @@ fn Sounds__m_closeAll_0 (this)
         return 0:i64
     local l_player : i64 = 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N83962 : bool = true
+    local jfirst_N84048 : bool = true
     loop ()
-        if (not (deref jfirst_N83962))
+        if (not (deref jfirst_N84048))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N83962 = false
+        jfirst_N84048 = false
         if (not (jt (jb ((deref l_index) < (jr_alen (deref l_soundInterfaceArray))))))
             break;
         if (jt (jb ((jr_aget (deref l_soundInterfaceArray) (deref l_index)) != 0:i64)))

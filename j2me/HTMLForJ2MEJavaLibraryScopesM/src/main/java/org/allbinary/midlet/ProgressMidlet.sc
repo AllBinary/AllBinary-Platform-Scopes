@@ -78,7 +78,7 @@ fn ProgressMidlet__m_exitProgress_1__pZ (this p_isProgress)
         local l_runnable : i64 = (ExitRunnable__new_3 this (deref l_processor) (deref l_isProgress))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_runTask_1__hO (deref l_primaryThreadPool) (deref l_runnable))
+        (jm_runTask_1__hO__xRunnable (deref l_primaryThreadPool) (deref l_runnable))
         if ((deref jexc) != 0:i64)
             break;
         break;

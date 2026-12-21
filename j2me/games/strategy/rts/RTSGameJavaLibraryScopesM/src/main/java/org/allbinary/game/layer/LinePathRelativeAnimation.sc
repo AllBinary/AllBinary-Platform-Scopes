@@ -65,8 +65,8 @@ fn LinePathRelativeAnimation__s_getInstance_0 ()
     returning i64
     (LinePathRelativeAnimation__clinit)
     return (LinePathRelativeAnimation__sget_instanceC)
-# jsig LinePathRelativeAnimation__m_paint_4__pOOOO i64 i64 i64 i64 i64 -> i64
-fn LinePathRelativeAnimation__m_paint_4__pOOOO (this p_graphics p_point p_nextPoint p_tiledLayer)
+# jsig LinePathRelativeAnimation__m_paint_4__pOOOO__xGraphics_GPoint_GPoint_Layer i64 i64 i64 i64 i64 -> i64
+fn LinePathRelativeAnimation__m_paint_4__pOOOO__xGraphics_GPoint_GPoint_Layer (this p_graphics p_point p_nextPoint p_tiledLayer)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

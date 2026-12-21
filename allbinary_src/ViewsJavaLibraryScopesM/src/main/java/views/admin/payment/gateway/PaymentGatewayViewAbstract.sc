@@ -40,7 +40,7 @@ fn PaymentGatewayViewAbstract__init_1 (this p_transformInfoInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (PaymentGatewayViewAbstract__initFields this)
-    (jm_getFormData_1__hO this (jm_getRequest_0 (jm_getPageContext_0 this)))
+    (jm_getFormData_1__hO__xHttpServletRequest this (jm_getRequest_0 (jm_getPageContext_0 this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -54,8 +54,8 @@ fn PaymentGatewayViewAbstract__new_1 (p_transformInfoInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PaymentGatewayViewAbstract__m_getFormData_1__pO i64 i64 -> i64
-fn PaymentGatewayViewAbstract__m_getFormData_1__pO (this p_request)
+# jsig PaymentGatewayViewAbstract__m_getFormData_1__pO__xHttpServletRequest i64 i64 -> i64
+fn PaymentGatewayViewAbstract__m_getFormData_1__pO__xHttpServletRequest (this p_request)
     returning i64
     let this = (jI this)
     let p_request = (jI p_request)
@@ -66,7 +66,7 @@ fn PaymentGatewayViewAbstract__m_getFormData_1__pO (this p_request)
     local l_gatewayName : i64 = (jm_getParameter_1__hS (deref l_request) (jm_toString_0 (PaymentGatewayData__sget_NAME)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setPaymentGatewayPrimaryKey_1__hO this (PaymentGatewayPrimaryKey__new_2 (deref l_storeName) (deref l_gatewayName)))
+    (jm_setPaymentGatewayPrimaryKey_1__hO__xPaymentGatewayPrimaryKey this (PaymentGatewayPrimaryKey__new_2 (deref l_storeName) (deref l_gatewayName)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -75,8 +75,8 @@ fn PaymentGatewayViewAbstract__m_getPaymentGatewayPrimaryKey_0 (this)
     returning i64
     let this = (jI this)
     return (PaymentGatewayViewAbstract__uget_paymentGatewayPrimaryKey this)
-# jsig PaymentGatewayViewAbstract__m_setPaymentGatewayPrimaryKey_1__pO i64 i64 -> i64
-fn PaymentGatewayViewAbstract__m_setPaymentGatewayPrimaryKey_1__pO (this p_paymentGatewayPrimaryKey)
+# jsig PaymentGatewayViewAbstract__m_setPaymentGatewayPrimaryKey_1__pO__xPaymentGatewayPrimaryKey i64 i64 -> i64
+fn PaymentGatewayViewAbstract__m_setPaymentGatewayPrimaryKey_1__pO__xPaymentGatewayPrimaryKey (this p_paymentGatewayPrimaryKey)
     returning i64
     let this = (jI this)
     let p_paymentGatewayPrimaryKey = (jI p_paymentGatewayPrimaryKey)

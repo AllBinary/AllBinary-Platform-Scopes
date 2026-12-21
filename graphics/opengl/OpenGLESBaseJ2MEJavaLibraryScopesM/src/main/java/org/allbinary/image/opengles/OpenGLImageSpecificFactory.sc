@@ -72,8 +72,8 @@ fn OpenGLImageSpecificFactory__s_getInstance_0 ()
     returning i64
     (OpenGLImageSpecificFactory__clinit)
     return (OpenGLImageSpecificFactory__sget_instance)
-# jsig OpenGLImageSpecificFactory__m_setImageFactory_1__pO i64 i64 -> i64
-fn OpenGLImageSpecificFactory__m_setImageFactory_1__pO (this p_imageFactory)
+# jsig OpenGLImageSpecificFactory__m_setImageFactory_1__pO__xOpenGLImageFactory i64 i64 -> i64
+fn OpenGLImageSpecificFactory__m_setImageFactory_1__pO__xOpenGLImageFactory (this p_imageFactory)
     returning i64
     let this = (jI this)
     let p_imageFactory = (jI p_imageFactory)

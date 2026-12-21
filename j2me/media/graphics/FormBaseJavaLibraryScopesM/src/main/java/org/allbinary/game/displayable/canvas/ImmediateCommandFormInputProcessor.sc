@@ -64,14 +64,14 @@ fn ImmediateCommandFormInputProcessor__new_4 (p_gameKeyEventList p_playerInputId
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO i64 i64 -> i64
-fn ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO (this p_gameKeyEvent)
+# jsig ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent i64 i64 -> i64
+fn ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent (this p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_gameKeyEvent = (jI p_gameKeyEvent)
     local l_gameKeyEvent : i64 = p_gameKeyEvent
     loop ()
-        (CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO this (deref l_gameKeyEvent))
+        (CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent this (deref l_gameKeyEvent))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_isTimeTNT_0 (ImmediateCommandFormInputProcessor__uget_timeHelper this)))
@@ -93,14 +93,14 @@ fn ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO (this p_gameK
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO i64 i64 -> i64
-fn ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO (this p_gameKeyEvent)
+# jsig ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent i64 i64 -> i64
+fn ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent (this p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_gameKeyEvent = (jI p_gameKeyEvent)
     local l_gameKeyEvent : i64 = p_gameKeyEvent
     loop ()
-        (CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO this (deref l_gameKeyEvent))
+        (CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent this (deref l_gameKeyEvent))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_isTimeTNT_0 (ImmediateCommandFormInputProcessor__uget_timeHelper this)))
@@ -122,14 +122,14 @@ fn ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO (this p_gameKe
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO i64 i64 -> i64
-fn ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO (this p_gameKeyEvent)
+# jsig ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent i64 i64 -> i64
+fn ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent (this p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_gameKeyEvent = (jI p_gameKeyEvent)
     local l_gameKeyEvent : i64 = p_gameKeyEvent
     loop ()
-        (CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO this (deref l_gameKeyEvent))
+        (CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent this (deref l_gameKeyEvent))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_isTimeTNT_0 (ImmediateCommandFormInputProcessor__uget_timeHelper this)))
@@ -151,14 +151,14 @@ fn ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO (this p_gameKeyE
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO i64 i64 -> i64
-fn ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO (this p_motionGestureEvent)
+# jsig ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent i64 i64 -> i64
+fn ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent (this p_motionGestureEvent)
     returning i64
     let this = (jI this)
     let p_motionGestureEvent = (jI p_motionGestureEvent)
     local l_motionGestureEvent : i64 = p_motionGestureEvent
     loop ()
-        (CommandFormInputProcessor__m_onMotionGestureEvent_1__hO this (deref l_motionGestureEvent))
+        (CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent this (deref l_motionGestureEvent))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_isTimeTNT_0 (ImmediateCommandFormInputProcessor__uget_timeHelper this)))

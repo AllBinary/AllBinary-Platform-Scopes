@@ -110,28 +110,28 @@ fn IndexedBasicArrayListCache__m_addDefault_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig IndexedBasicArrayListCache__m_addObject_1__pO i64 i64 -> i64
-fn IndexedBasicArrayListCache__m_addObject_1__pO (this p_anyType)
+# jsig IndexedBasicArrayListCache__m_addObject_1__pO__xAny i64 i64 -> i64
+fn IndexedBasicArrayListCache__m_addObject_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
     local l_anyType : i64 = p_anyType
-    (jm_add_1__hO (IndexedBasicArrayListCache__uget_list this) (deref l_anyType))
+    (jm_add_1__hO__xAny (IndexedBasicArrayListCache__uget_list this) (deref l_anyType))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig IndexedBasicArrayListCache__m_add_1__pO i64 i64 -> i64
-fn IndexedBasicArrayListCache__m_add_1__pO (this p_cacheableInterface)
+# jsig IndexedBasicArrayListCache__m_add_1__pO__xCacheableInterface i64 i64 -> i64
+fn IndexedBasicArrayListCache__m_add_1__pO__xCacheableInterface (this p_cacheableInterface)
     returning i64
     let this = (jI this)
     let p_cacheableInterface = (jI p_cacheableInterface)
     local l_cacheableInterface : i64 = p_cacheableInterface
-    (jm_add_1__hO (IndexedBasicArrayListCache__uget_list this) (deref l_cacheableInterface))
+    (jm_add_1__hO__xCacheableInterface (IndexedBasicArrayListCache__uget_list this) (deref l_cacheableInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig IndexedBasicArrayListCache__m_addArray_1__pA i64 i64 -> i64
-fn IndexedBasicArrayListCache__m_addArray_1__pA (this p_cacheableInterfaces)
+# jsig IndexedBasicArrayListCache__m_addArray_1__pA__xCacheableInterfaceA i64 i64 -> i64
+fn IndexedBasicArrayListCache__m_addArray_1__pA__xCacheableInterfaceA (this p_cacheableInterfaces)
     returning i64
     let this = (jI this)
     let p_cacheableInterfaces = (jI p_cacheableInterfaces)

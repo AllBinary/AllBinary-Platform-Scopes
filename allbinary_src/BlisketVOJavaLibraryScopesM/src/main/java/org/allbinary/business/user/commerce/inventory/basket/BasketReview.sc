@@ -56,13 +56,13 @@ fn BasketReview__m_isValid_0 (this)
     returning i64
     let this = (jI this)
     return 1:i64
-# jsig BasketReview__m_addItem_1__pO i64 i64 -> i64
-fn BasketReview__m_addItem_1__pO (this p_item)
+# jsig BasketReview__m_addItem_1__pO__xItem i64 i64 -> i64
+fn BasketReview__m_addItem_1__pO__xItem (this p_item)
     returning i64
     let this = (jI this)
     let p_item = (jI p_item)
     local l_item : i64 = p_item
-    (jm_add_1__hO (BasketReview__uget_items this) (deref l_item))
+    (jm_add_1__hO__xItem (BasketReview__uget_items this) (deref l_item))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -82,19 +82,19 @@ fn BasketReview__m_removeItem_1__pS (this p_id)
         return 0:i64
     local l_size : i64 = (jr_alen (deref l_itemArray))
     local l_index : i64 = 0:i64
-    local jfirst_N72493 : bool = true
+    local jfirst_N73337 : bool = true
     loop ()
-        if (not (deref jfirst_N72493))
+        if (not (deref jfirst_N73337))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N72493 = false
+        jfirst_N73337 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_item : i64 = (jr_aget (deref l_itemArray) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((jm_compareTo_1__hS (jm_getId_0 (deref l_item)) (deref l_id)) == 0:i64)))
-            (jm_remove_1__hO (BasketReview__uget_items this) (deref l_item))
+            (jm_remove_1__hO__xItem (BasketReview__uget_items this) (deref l_item))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -115,12 +115,12 @@ fn BasketReview__m_adjustItem_2__pSS (this p_id p_num)
         return 0:i64
     local l_size : i64 = (jr_alen (deref l_itemArray))
     local l_index : i64 = 0:i64
-    local jfirst_N72864 : bool = true
+    local jfirst_N73708 : bool = true
     loop ()
-        if (not (deref jfirst_N72864))
+        if (not (deref jfirst_N73708))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N72864 = false
+        jfirst_N73708 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_item : i64 = (jr_aget (deref l_itemArray) (deref l_index))
@@ -145,12 +145,12 @@ fn BasketReview__m_getTotalWeight_0 (this)
         return 0:i64
     local l_size : i64 = (jr_alen (deref l_itemArray))
     local l_index : i64 = 0:i64
-    local jfirst_N73276 : bool = true
+    local jfirst_N74120 : bool = true
     loop ()
-        if (not (deref jfirst_N73276))
+        if (not (deref jfirst_N74120))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N73276 = false
+        jfirst_N74120 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_item : i64 = (jr_aget (deref l_itemArray) (deref l_index))
@@ -180,12 +180,12 @@ fn BasketReview__m_getIds_0 (this)
         return 0:i64
     local l_size : i64 = (jr_alen (deref l_itemArray))
     local l_index : i64 = 0:i64
-    local jfirst_N73741 : bool = true
+    local jfirst_N74585 : bool = true
     loop ()
-        if (not (deref jfirst_N73741))
+        if (not (deref jfirst_N74585))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N73741 = false
+        jfirst_N74585 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_item : i64 = (jr_aget (deref l_itemArray) (deref l_index))
@@ -209,12 +209,12 @@ fn BasketReview__m_getNumberOf_1__pS (this p_id)
         return 0:i64
     local l_size : i64 = (jr_alen (deref l_itemArray))
     local l_index : i64 = 0:i64
-    local jfirst_N74071 : bool = true
+    local jfirst_N74915 : bool = true
     loop ()
-        if (not (deref jfirst_N74071))
+        if (not (deref jfirst_N74915))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N74071 = false
+        jfirst_N74915 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_item : i64 = (jr_aget (deref l_itemArray) (deref l_index))
@@ -226,8 +226,8 @@ fn BasketReview__m_getNumberOf_1__pS (this p_id)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (Integer__new_1 0:i64)
-# jsig BasketReview__m_toXmlNode_1__pO i64 i64 -> i64
-fn BasketReview__m_toXmlNode_1__pO (this p_document)
+# jsig BasketReview__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn BasketReview__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -240,18 +240,18 @@ fn BasketReview__m_toXmlNode_1__pO (this p_document)
         return 0:i64
     local l_size : i64 = (jr_alen (deref l_itemArray))
     local l_index : i64 = 0:i64
-    local jfirst_N74533 : bool = true
+    local jfirst_N75377 : bool = true
     loop ()
-        if (not (deref jfirst_N74533))
+        if (not (deref jfirst_N75377))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N74533 = false
+        jfirst_N75377 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_item : i64 = (jr_aget (deref l_itemArray) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO (ItemView__new_2 (deref l_item) (BasicArrayListD__new_0)) (deref l_document)))
+        (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO__xDocument (ItemView__new_2 (deref l_item) (BasicArrayListD__new_0)) (deref l_document)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

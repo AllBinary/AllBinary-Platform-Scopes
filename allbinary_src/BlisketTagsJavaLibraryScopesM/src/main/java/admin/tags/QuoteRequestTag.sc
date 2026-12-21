@@ -41,10 +41,10 @@ fn QuoteRequestTag__init_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (QuoteRequestTag__initFields this)
-    (jm_setTagHelperFactory_1__hO this (QuoteHelperFactory__new_0))
+    (jm_setTagHelperFactory_1__hO__xQuoteHelperFactory this (QuoteHelperFactory__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setTagRequestHelperFactory_1__hO this (QuoteRequestHelperFactory__new_0))
+    (jm_setTagRequestHelperFactory_1__hO__xQuoteRequestHelperFactory this (QuoteRequestHelperFactory__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

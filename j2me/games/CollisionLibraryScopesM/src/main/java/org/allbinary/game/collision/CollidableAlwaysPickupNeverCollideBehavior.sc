@@ -47,8 +47,8 @@ fn CollidableAlwaysPickupNeverCollideBehavior__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO i64 i64 -> i64
-fn CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO (this p_layerInterface)
+# jsig CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer i64 i64 -> i64
+fn CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer (this p_layerInterface)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)

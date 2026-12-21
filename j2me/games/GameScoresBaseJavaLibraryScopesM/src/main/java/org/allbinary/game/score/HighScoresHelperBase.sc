@@ -53,8 +53,8 @@ fn HighScoresHelperBase__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig HighScoresHelperBase__m_setHighScoresArray_1__pA i64 i64 -> i64
-fn HighScoresHelperBase__m_setHighScoresArray_1__pA (this p_highScoresArrayP)
+# jsig HighScoresHelperBase__m_setHighScoresArray_1__pA__xHighScoresA i64 i64 -> i64
+fn HighScoresHelperBase__m_setHighScoresArray_1__pA__xHighScoresA (this p_highScoresArrayP)
     returning i64
     let this = (jI this)
     let p_highScoresArrayP = (jI p_highScoresArrayP)
@@ -90,8 +90,8 @@ fn HighScoresHelperBase__m_isAnyHighScores_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig HighScoresHelperBase__m_setSelectedHighScores_1__pO i64 i64 -> i64
-fn HighScoresHelperBase__m_setSelectedHighScores_1__pO (this p_selectedHighScores)
+# jsig HighScoresHelperBase__m_setSelectedHighScores_1__pO__xHighScores i64 i64 -> i64
+fn HighScoresHelperBase__m_setSelectedHighScores_1__pO__xHighScores (this p_selectedHighScores)
     returning i64
     let this = (jI this)
     let p_selectedHighScores = (jI p_selectedHighScores)

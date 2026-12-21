@@ -52,8 +52,8 @@ fn TempHorizontalItemIndexDx__new_1 (p_scrollCurrentSelectionForm)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TempHorizontalItemIndexDx__m_getDx_4__pIOII i64 i64 i64 i64 i64 -> i64
-fn TempHorizontalItemIndexDx__m_getDx_4__pIOII (this p_index p_item p_dx p_dy)
+# jsig TempHorizontalItemIndexDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int i64 i64 i64 i64 i64 -> i64
+fn TempHorizontalItemIndexDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int (this p_index p_item p_dx p_dy)
     returning i64
     let this = (jI this)
     let p_index = (jI p_index)
@@ -64,5 +64,5 @@ fn TempHorizontalItemIndexDx__m_getDx_4__pIOII (this p_index p_item p_dx p_dy)
     local l_item : i64 = p_item
     local l_dx : i64 = p_dx
     local l_dy : i64 = p_dy
-    return (jm_getXTempHorizontalForm_4__hIOII (TempHorizontalItemIndexDx__uget_scrollCurrentSelectionForm this) (deref l_index) (deref l_item) (deref l_dx) (deref l_dy))
+    return (jm_getXTempHorizontalForm_4__hIOII__xint_ABCustomItem_int_int (TempHorizontalItemIndexDx__uget_scrollCurrentSelectionForm this) (deref l_index) (deref l_item) (deref l_dx) (deref l_dy))
 

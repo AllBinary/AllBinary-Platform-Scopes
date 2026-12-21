@@ -68,8 +68,8 @@ fn BasicEventHandler__m_removeAllListeners_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicEventHandler__m_addListeners_1__pO i64 i64 -> i64
-fn BasicEventHandler__m_addListeners_1__pO (this p_vector)
+# jsig BasicEventHandler__m_addListeners_1__pO__xBasicArrayList i64 i64 -> i64
+fn BasicEventHandler__m_addListeners_1__pO__xBasicArrayList (this p_vector)
     returning i64
     let this = (jI this)
     let p_vector = (jI p_vector)
@@ -90,15 +90,15 @@ fn BasicEventHandler__m_addListeners_1__pO (this p_vector)
         l_eventListenerInterface = (jm_get_1__hI (deref l_vector) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_addListenerInterface_1__hO this (deref l_eventListenerInterface))
+        (jm_addListenerInterface_1__hO__xEventListenerInterface this (deref l_eventListenerInterface))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicEventHandler__m_removeListeners_1__pO i64 i64 -> i64
-fn BasicEventHandler__m_removeListeners_1__pO (this p_vector)
+# jsig BasicEventHandler__m_removeListeners_1__pO__xBasicArrayList i64 i64 -> i64
+fn BasicEventHandler__m_removeListeners_1__pO__xBasicArrayList (this p_vector)
     returning i64
     let this = (jI this)
     let p_vector = (jI p_vector)
@@ -119,59 +119,59 @@ fn BasicEventHandler__m_removeListeners_1__pO (this p_vector)
         l_eventListenerInterface = (jm_get_1__hI (deref l_vector) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_removeListener_1__hO this (deref l_eventListenerInterface))
+        (jm_removeListener_1__hO__xEventListenerInterface this (deref l_eventListenerInterface))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicEventHandler__m_addListenerSingleThreaded_1__pO i64 i64 -> i64
-fn BasicEventHandler__m_addListenerSingleThreaded_1__pO (this p_eventListenerInterface)
+# jsig BasicEventHandler__m_addListenerSingleThreaded_1__pO__xEventListenerInterface i64 i64 -> i64
+fn BasicEventHandler__m_addListenerSingleThreaded_1__pO__xEventListenerInterface (this p_eventListenerInterface)
     returning i64
     let this = (jI this)
     let p_eventListenerInterface = (jI p_eventListenerInterface)
     local l_eventListenerInterface : i64 = p_eventListenerInterface
-    if (jt (jnot (jm_contains_1__hO (BasicEventHandler__uget_eventListenerInterfaceList this) (deref l_eventListenerInterface))))
-        (jm_add_1__hO (BasicEventHandler__uget_eventListenerInterfaceList this) (deref l_eventListenerInterface))
+    if (jt (jnot (jm_contains_1__hO__xEventListenerInterface (BasicEventHandler__uget_eventListenerInterfaceList this) (deref l_eventListenerInterface))))
+        (jm_add_1__hO__xEventListenerInterface (BasicEventHandler__uget_eventListenerInterfaceList this) (deref l_eventListenerInterface))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     return 0:i64
-# jsig BasicEventHandler__m_addListenerInterface_1__pO i64 i64 -> i64
-fn BasicEventHandler__m_addListenerInterface_1__pO (this p_eventListenerInterface)
+# jsig BasicEventHandler__m_addListenerInterface_1__pO__xEventListenerInterface i64 i64 -> i64
+fn BasicEventHandler__m_addListenerInterface_1__pO__xEventListenerInterface (this p_eventListenerInterface)
     returning i64
     let this = (jI this)
     let p_eventListenerInterface = (jI p_eventListenerInterface)
     local l_eventListenerInterface : i64 = p_eventListenerInterface
-    if (jt (jnot (jm_contains_1__hO (BasicEventHandler__uget_eventListenerInterfaceList this) (deref l_eventListenerInterface))))
-        (jm_add_1__hO (BasicEventHandler__uget_eventListenerInterfaceList this) (deref l_eventListenerInterface))
+    if (jt (jnot (jm_contains_1__hO__xEventListenerInterface (BasicEventHandler__uget_eventListenerInterfaceList this) (deref l_eventListenerInterface))))
+        (jm_add_1__hO__xEventListenerInterface (BasicEventHandler__uget_eventListenerInterfaceList this) (deref l_eventListenerInterface))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     return 0:i64
-# jsig BasicEventHandler__m_removeListenerSingleThreaded_1__pO i64 i64 -> i64
-fn BasicEventHandler__m_removeListenerSingleThreaded_1__pO (this p_eventListenerInterface)
+# jsig BasicEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface i64 i64 -> i64
+fn BasicEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface (this p_eventListenerInterface)
     returning i64
     let this = (jI this)
     let p_eventListenerInterface = (jI p_eventListenerInterface)
     local l_eventListenerInterface : i64 = p_eventListenerInterface
-    (jm_remove_1__hO (BasicEventHandler__uget_eventListenerInterfaceList this) (deref l_eventListenerInterface))
+    (jm_remove_1__hO__xEventListenerInterface (BasicEventHandler__uget_eventListenerInterfaceList this) (deref l_eventListenerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicEventHandler__m_removeListener_1__pO i64 i64 -> i64
-fn BasicEventHandler__m_removeListener_1__pO (this p_eventListenerInterface)
+# jsig BasicEventHandler__m_removeListener_1__pO__xEventListenerInterface i64 i64 -> i64
+fn BasicEventHandler__m_removeListener_1__pO__xEventListenerInterface (this p_eventListenerInterface)
     returning i64
     let this = (jI this)
     let p_eventListenerInterface = (jI p_eventListenerInterface)
     local l_eventListenerInterface : i64 = p_eventListenerInterface
-    (jm_remove_1__hO (BasicEventHandler__uget_eventListenerInterfaceList this) (deref l_eventListenerInterface))
+    (jm_remove_1__hO__xEventListenerInterface (BasicEventHandler__uget_eventListenerInterfaceList this) (deref l_eventListenerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicEventHandler__m_fireEvent_1__pO i64 i64 -> i64
-fn BasicEventHandler__m_fireEvent_1__pO (this p_eventObject)
+# jsig BasicEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn BasicEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject (this p_eventObject)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
@@ -184,7 +184,7 @@ fn BasicEventHandler__m_fireEvent_1__pO (this p_eventObject)
                 l_eventListenerInterface = (jm_get_1__hI (BasicEventHandler__uget_eventListenerInterfaceList this) (deref l_index))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_process_2__hOO this (deref l_eventObject) (deref l_eventListenerInterface))
+                (jm_process_2__hOO__xAllBinaryEventObject_EventListenerInterface this (deref l_eventObject) (deref l_eventListenerInterface))
                 if ((deref jexc) != 0:i64)
                     break;
                 break;
@@ -204,15 +204,15 @@ fn BasicEventHandler__m_fireEvent_1__pO (this p_eventObject)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicEventHandler__m_process_2__pOO i64 i64 i64 -> i64
-fn BasicEventHandler__m_process_2__pOO (this p_eventObject p_eventListenerInterface)
+# jsig BasicEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface i64 i64 i64 -> i64
+fn BasicEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (this p_eventObject p_eventListenerInterface)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
     let p_eventListenerInterface = (jI p_eventListenerInterface)
     local l_eventObject : i64 = p_eventObject
     local l_eventListenerInterface : i64 = p_eventListenerInterface
-    (jm_onEvent_1__hO (deref l_eventListenerInterface) (deref l_eventObject))
+    (jm_onEvent_1__hO__xAllBinaryEventObject (deref l_eventListenerInterface) (deref l_eventObject))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

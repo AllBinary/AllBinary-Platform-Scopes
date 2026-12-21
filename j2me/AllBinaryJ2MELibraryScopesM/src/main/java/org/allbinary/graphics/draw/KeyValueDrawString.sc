@@ -62,8 +62,8 @@ fn KeyValueDrawString__new_2 (p_label p_x)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig KeyValueDrawString__m_updateMeasurement_1__pO i64 i64 -> i64
-fn KeyValueDrawString__m_updateMeasurement_1__pO (this p_graphics)
+# jsig KeyValueDrawString__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn KeyValueDrawString__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -76,15 +76,15 @@ fn KeyValueDrawString__m_updateMeasurement_1__pO (this p_graphics)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig KeyValueDrawString__m_paint_2__pOI i64 i64 i64 -> i64
-fn KeyValueDrawString__m_paint_2__pOI (this p_graphics p_y)
+# jsig KeyValueDrawString__m_paint_2__pOI__xGraphics_int i64 i64 i64 -> i64
+fn KeyValueDrawString__m_paint_2__pOI__xGraphics_int (this p_graphics p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     let p_y = (jI p_y)
     local l_graphics : i64 = p_graphics
     local l_y : i64 = p_y
-    (jm_process_1__hO (KeyValueDrawString__uget_myFontProcessor this) (deref l_graphics))
+    (jm_process_1__hO__xGraphics (KeyValueDrawString__uget_myFontProcessor this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_drawString_4__hSIII (deref l_graphics) (KeyValueDrawString__uget_LABEL this) (KeyValueDrawString__uget_labelX this) (deref l_y) 0:i64)

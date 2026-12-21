@@ -33,36 +33,36 @@ fn ShaderOpenGLProcessor__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ShaderOpenGLProcessor__m_process0_1__pO i64 i64 -> i64
-fn ShaderOpenGLProcessor__m_process0_1__pO (this p_gl)
+# jsig ShaderOpenGLProcessor__m_process0_1__pO__xGL10 i64 i64 -> i64
+fn ShaderOpenGLProcessor__m_process0_1__pO__xGL10 (this p_gl)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
     local l_gl : i64 = p_gl
     return 0:i64
-# jsig ShaderOpenGLProcessor__m_process1_1__pO i64 i64 -> i64
-fn ShaderOpenGLProcessor__m_process1_1__pO (this p_gl)
+# jsig ShaderOpenGLProcessor__m_process1_1__pO__xGL10 i64 i64 -> i64
+fn ShaderOpenGLProcessor__m_process1_1__pO__xGL10 (this p_gl)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
     local l_gl : i64 = p_gl
     return 0:i64
-# jsig ShaderOpenGLProcessor__m_process_1__pO i64 i64 -> i64
-fn ShaderOpenGLProcessor__m_process_1__pO (this p_gl)
+# jsig ShaderOpenGLProcessor__m_process_1__pO__xGL10 i64 i64 -> i64
+fn ShaderOpenGLProcessor__m_process_1__pO__xGL10 (this p_gl)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
     local l_gl : i64 = p_gl
     return 0:i64
-# jsig ShaderOpenGLProcessor__m_process2_1__pO i64 i64 -> i64
-fn ShaderOpenGLProcessor__m_process2_1__pO (this p_gl)
+# jsig ShaderOpenGLProcessor__m_process2_1__pO__xGL10 i64 i64 -> i64
+fn ShaderOpenGLProcessor__m_process2_1__pO__xGL10 (this p_gl)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
     local l_gl : i64 = p_gl
     return 0:i64
-# jsig ShaderOpenGLProcessor__m_process3_1__pO i64 i64 -> i64
-fn ShaderOpenGLProcessor__m_process3_1__pO (this p_gl)
+# jsig ShaderOpenGLProcessor__m_process3_1__pO__xGL10 i64 i64 -> i64
+fn ShaderOpenGLProcessor__m_process3_1__pO__xGL10 (this p_gl)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)

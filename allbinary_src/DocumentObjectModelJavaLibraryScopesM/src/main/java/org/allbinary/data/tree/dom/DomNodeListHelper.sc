@@ -59,12 +59,12 @@ fn DomNodeListHelper__s_getVector_1__pO (p_nodeList)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N67539 : bool = true
+    local jfirst_N67641 : bool = true
     loop ()
-        if (not (deref jfirst_N67539))
+        if (not (deref jfirst_N67641))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N67539 = false
+        jfirst_N67641 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         (jm_add_1__hS (deref l_vector) (DomNodeHelper__s_getTextNodeValue_1__hU (jm_item_1__hI (deref l_nodeList) (deref l_index))))

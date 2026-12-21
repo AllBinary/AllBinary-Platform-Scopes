@@ -72,8 +72,8 @@ fn CellPositionsUtil__s_getInstance_0 ()
     returning i64
     (CellPositionsUtil__clinit)
     return (CellPositionsUtil__sget_instance)
-# jsig CellPositionsUtil__m_getAll_5__pOOIIO i64 i64 i64 i64 i64 i64 -> i64
-fn CellPositionsUtil__m_getAll_5__pOOIIO (this p_geographicMapInterface p_topRightGeographicMapCellPosition p_columns p_rows p_reusableList)
+# jsig CellPositionsUtil__m_getAll_5__pOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList i64 i64 i64 i64 i64 i64 -> i64
+fn CellPositionsUtil__m_getAll_5__pOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList (this p_geographicMapInterface p_topRightGeographicMapCellPosition p_columns p_rows p_reusableList)
     returning i64
     let this = (jI this)
     let p_geographicMapInterface = (jI p_geographicMapInterface)
@@ -121,7 +121,7 @@ fn CellPositionsUtil__m_getAll_5__pOOIIO (this p_geographicMapInterface p_topRig
             local l_geographicMapCellPosition : i64 = (jm_getAt_2__hII (deref l_geographicMapCellPositionFactory) (ji ((jm_getColumn_0 (deref l_topRightGeographicMapCellPosition)) + (deref l_columnIndex))) (ji ((jm_getRow_0 (deref l_topRightGeographicMapCellPosition)) + (deref l_rowIndex))))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_add_1__hO (deref l_reusableList) (deref l_geographicMapCellPosition))
+            (jm_add_1__hO__xGeographicMapCellPosition (deref l_reusableList) (deref l_geographicMapCellPosition))
             if ((deref jexc) != 0:i64)
                 break;
             repeat;
@@ -131,8 +131,8 @@ fn CellPositionsUtil__m_getAll_5__pOOIIO (this p_geographicMapInterface p_topRig
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_reusableList)
-# jsig CellPositionsUtil__m_getAllSurrounding_3__pOOO i64 i64 i64 i64 -> i64
-fn CellPositionsUtil__m_getAllSurrounding_3__pOOO (this p_geographicMapInterface p_occupyList p_reusableList)
+# jsig CellPositionsUtil__m_getAllSurrounding_3__pOOO__xBasicGeographicMap_BasicArrayList_BasicArrayList i64 i64 i64 i64 -> i64
+fn CellPositionsUtil__m_getAllSurrounding_3__pOOO__xBasicGeographicMap_BasicArrayList_BasicArrayList (this p_geographicMapInterface p_occupyList p_reusableList)
     returning i64
     let this = (jI this)
     let p_geographicMapInterface = (jI p_geographicMapInterface)
@@ -171,8 +171,8 @@ fn CellPositionsUtil__m_getAllSurrounding_3__pOOO (this p_geographicMapInterface
             local l_geographicMapCellPosition : i64 = (jm_get_1__hI (deref l_surroundingGeographicMapCellPositionList) (deref l_index2))
             if ((deref jexc) != 0:i64)
                 break;
-            if (jt (jb ((jt (jnot (jm_contains_1__hO (deref l_reusableList) (deref l_geographicMapCellPosition)))) and (jt (jnot (jm_contains_1__hO (deref l_occupyList) (deref l_geographicMapCellPosition)))))))
-                (jm_add_1__hO (deref l_reusableList) (deref l_geographicMapCellPosition))
+            if (jt (jb ((jt (jnot (jm_contains_1__hO__xGeographicMapCellPosition (deref l_reusableList) (deref l_geographicMapCellPosition)))) and (jt (jnot (jm_contains_1__hO__xGeographicMapCellPosition (deref l_occupyList) (deref l_geographicMapCellPosition)))))))
+                (jm_add_1__hO__xGeographicMapCellPosition (deref l_reusableList) (deref l_geographicMapCellPosition))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
@@ -183,8 +183,8 @@ fn CellPositionsUtil__m_getAllSurrounding_3__pOOO (this p_geographicMapInterface
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_reusableList)
-# jsig CellPositionsUtil__m_getAllSurroundingAt_3__pOOO i64 i64 i64 i64 -> i64
-fn CellPositionsUtil__m_getAllSurroundingAt_3__pOOO (this p_geographicMapInterface p_layerGeographicMapCellPosition p_reusableSurroundingList)
+# jsig CellPositionsUtil__m_getAllSurroundingAt_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_BasicArrayList i64 i64 i64 i64 -> i64
+fn CellPositionsUtil__m_getAllSurroundingAt_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_BasicArrayList (this p_geographicMapInterface p_layerGeographicMapCellPosition p_reusableSurroundingList)
     returning i64
     let this = (jI this)
     let p_geographicMapInterface = (jI p_geographicMapInterface)
@@ -223,7 +223,7 @@ fn CellPositionsUtil__m_getAllSurroundingAt_3__pOOO (this p_geographicMapInterfa
             local l_geographicMapCellPosition : i64 = (jm_getAt_2__hII (deref l_geographicMapCellPositionFactory) (deref l_column) (deref l_row))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_add_1__hO (deref l_reusableSurroundingList) (deref l_geographicMapCellPosition))
+            (jm_add_1__hO__xGeographicMapCellPosition (deref l_reusableSurroundingList) (deref l_geographicMapCellPosition))
             if ((deref jexc) != 0:i64)
                 break;
             _;

@@ -69,8 +69,8 @@ fn NotificationUtil__s_getInstance_0 ()
     returning i64
     (NotificationUtil__clinit)
     return (NotificationUtil__sget_SINGLETON)
-# jsig NotificationUtil__m_notify_3__pOSS i64 i64 i64 i64 -> i64
-fn NotificationUtil__m_notify_3__pOSS (this p_command p_resource p_message)
+# jsig NotificationUtil__m_notify_3__pOSS__xCommand_String_String i64 i64 i64 i64 -> i64
+fn NotificationUtil__m_notify_3__pOSS__xCommand_String_String (this p_command p_resource p_message)
     returning i64
     let this = (jI this)
     let p_command = (jI p_command)
@@ -82,7 +82,7 @@ fn NotificationUtil__m_notify_3__pOSS (this p_command p_resource p_message)
     local l_context : i64 = (jm_getContext_0 (ResourceUtil__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_intent : i64 = (jm_getIntent_1__hO (CommandUriAction__s_getInstance_0) (deref l_command))
+    local l_intent : i64 = (jm_getIntent_1__hO__xCommand (CommandUriAction__s_getInstance_0) (deref l_command))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_integer : i64 = (jm_getResourceId_1__hS (ResourceUtil__s_getInstance_0) (deref l_resource))
@@ -91,13 +91,13 @@ fn NotificationUtil__m_notify_3__pOSS (this p_command p_resource p_message)
     local l_notification : i64 = (Notification__new_3 (jm_intValue_0 (deref l_integer)) (deref l_message) (System__s_currentTimeMillis_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_pendingIntent : i64 = (PendingIntent__s_getActivity_4__hOIOI (deref l_context) 0:i64 (deref l_intent) 0:i64)
+    local l_pendingIntent : i64 = (PendingIntent__s_getActivity_4__hOIOI__xContext_int_Intent_int (deref l_context) 0:i64 (deref l_intent) 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLatestEventInfo_4__hOSSO (deref l_notification) (deref l_context) (jm_getLabel_0 (deref l_command)) (deref l_message) (deref l_pendingIntent))
+    (jm_setLatestEventInfo_4__hOSSO__xContext_String_String_PendingIntent (deref l_notification) (deref l_context) (jm_getLabel_0 (deref l_command)) (deref l_message) (deref l_pendingIntent))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_notify_2__hIO (NotificationUtil__uget_notificationManager this) (jm_hashCode_1__hO (TsUtil__s_getInstance_0) (deref l_command)) (deref l_notification))
+    (jm_notify_2__hIO__xint_Notification (NotificationUtil__uget_notificationManager this) (jm_hashCode_1__hO__xCommand (TsUtil__s_getInstance_0) (deref l_command)) (deref l_notification))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

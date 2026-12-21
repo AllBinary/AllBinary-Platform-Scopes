@@ -64,11 +64,11 @@ fn AbResponseHandler__s_sendJspTagRedirect_2__pOO (p_pageContext p_e)
         return 0:i64
     loop ()
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_JSPTAGERROR (LogConfigTypeFactory__s_getInstance_0))))
-            (jm_put_4__hSSSO (deref l_logUtil) (jr_str "Jsp Tag Exception") (jr_str "AbResponseHandler") (jr_str "sendJspRedirect()") (deref l_e))
+            (jm_put_4__hSSSO__xString_String_String_Exception (deref l_logUtil) (jr_str "Jsp Tag Exception") (jr_str "AbResponseHandler") (jr_str "sendJspRedirect()") (deref l_e))
             if ((deref jexc) != 0:i64)
                 break;
             _;
-        (AbResponseHandler__s_sendRedirect_2__hOS (deref l_pageContext) (jgetf_ERRORPAGE (FREEBLISKET_PATH_GLOBALS__s_getInstance_0)))
+        (AbResponseHandler__s_sendRedirect_2__hOS__xPageContext_String (deref l_pageContext) (jgetf_ERRORPAGE (FREEBLISKET_PATH_GLOBALS__s_getInstance_0)))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -76,7 +76,7 @@ fn AbResponseHandler__s_sendJspTagRedirect_2__pOO (p_pageContext p_e)
         local l_e2 : i64 = (deref jexc)
         jexc = 0:i64
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_LICENSINGERROR (LogConfigTypeFactory__s_getInstance_0))))
-            (jm_put_4__hSSSO (deref l_logUtil) (jr_str "Exception in Redirect Handling") (jr_str "AbResponseHandler") (jr_str "sendJspRedirect") (deref l_e))
+            (jm_put_4__hSSSO__xString_String_String_Exception (deref l_logUtil) (jr_str "Exception in Redirect Handling") (jr_str "AbResponseHandler") (jr_str "sendJspRedirect") (deref l_e))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -100,11 +100,11 @@ fn AbResponseHandler__s_sendServletRedirect_2__pOO (p_pageContext p_e)
         return 0:i64
     loop ()
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_JSPTAGERROR (LogConfigTypeFactory__s_getInstance_0))))
-            (jm_put_4__hSSSO (deref l_logUtil) (jr_str "Jsp Tag Exception") (jr_str "AbResponseHandler") (jr_str "sendJspRedirect()") (deref l_e))
+            (jm_put_4__hSSSO__xString_String_String_Exception (deref l_logUtil) (jr_str "Jsp Tag Exception") (jr_str "AbResponseHandler") (jr_str "sendJspRedirect()") (deref l_e))
             if ((deref jexc) != 0:i64)
                 break;
             _;
-        (AbResponseHandler__s_sendRedirect_2__hOS (deref l_pageContext) (jgetf_ERRORPAGE (FREEBLISKET_PATH_GLOBALS__s_getInstance_0)))
+        (AbResponseHandler__s_sendRedirect_2__hOS__xPageContext_String (deref l_pageContext) (jgetf_ERRORPAGE (FREEBLISKET_PATH_GLOBALS__s_getInstance_0)))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -112,7 +112,7 @@ fn AbResponseHandler__s_sendServletRedirect_2__pOO (p_pageContext p_e)
         local l_e2 : i64 = (deref jexc)
         jexc = 0:i64
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_LICENSINGERROR (LogConfigTypeFactory__s_getInstance_0))))
-            (jm_put_4__hSSSO (deref l_logUtil) (jr_str "Exception in Redirect Handling") (jr_str "AbResponseHandler") (jr_str "sendJspRedirect") (deref l_e))
+            (jm_put_4__hSSSO__xString_String_String_Exception (deref l_logUtil) (jr_str "Exception in Redirect Handling") (jr_str "AbResponseHandler") (jr_str "sendJspRedirect") (deref l_e))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -136,11 +136,11 @@ fn AbResponseHandler__s_sendJspTagLicensingRedirect_2__pOO (p_pageContext p_e)
         return 0:i64
     loop ()
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_JSPTAGERROR (LogConfigTypeFactory__s_getInstance_0))))
-            (jm_put_4__hSSSO (deref l_logUtil) (jr_str "Licensing Exception") (jr_str "AbResponseHandler") (jr_str "sendJspTagLicensingRedirect()") (deref l_e))
+            (jm_put_4__hSSSO__xString_String_String_Exception (deref l_logUtil) (jr_str "Licensing Exception") (jr_str "AbResponseHandler") (jr_str "sendJspTagLicensingRedirect()") (deref l_e))
             if ((deref jexc) != 0:i64)
                 break;
             _;
-        (AbResponseHandler__s_sendRedirect_2__hOS (deref l_pageContext) (jgetf_LICENSEERRORPAGE (FREEBLISKET_PATH_GLOBALS__s_getInstance_0)))
+        (AbResponseHandler__s_sendRedirect_2__hOS__xPageContext_String (deref l_pageContext) (jgetf_LICENSEERRORPAGE (FREEBLISKET_PATH_GLOBALS__s_getInstance_0)))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -148,7 +148,7 @@ fn AbResponseHandler__s_sendJspTagLicensingRedirect_2__pOO (p_pageContext p_e)
         local l_e2 : i64 = (deref jexc)
         jexc = 0:i64
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_LICENSINGERROR (LogConfigTypeFactory__s_getInstance_0))))
-            (jm_put_4__hSSSO (deref l_logUtil) (jr_str "Exception in Redirect Handling") (jr_str "AbResponseHandler") (jr_str "sendJspTagLicensingRedirect") (deref l_e))
+            (jm_put_4__hSSSO__xString_String_String_Exception (deref l_logUtil) (jr_str "Exception in Redirect Handling") (jr_str "AbResponseHandler") (jr_str "sendJspTagLicensingRedirect") (deref l_e))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -172,11 +172,11 @@ fn AbResponseHandler__s_sendServletLicensingRedirect_2__pOO (p_pageContext p_e)
         return 0:i64
     loop ()
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_JSPTAGERROR (LogConfigTypeFactory__s_getInstance_0))))
-            (jm_put_4__hSSSO (deref l_logUtil) (jr_str "Licensing Exception") (jr_str "AbResponseHandler") (jr_str "sendServletLicensingRedirect()") (deref l_e))
+            (jm_put_4__hSSSO__xString_String_String_Exception (deref l_logUtil) (jr_str "Licensing Exception") (jr_str "AbResponseHandler") (jr_str "sendServletLicensingRedirect()") (deref l_e))
             if ((deref jexc) != 0:i64)
                 break;
             _;
-        (AbResponseHandler__s_sendRedirect_2__hOS (deref l_pageContext) (jgetf_LICENSEERRORPAGE (FREEBLISKET_PATH_GLOBALS__s_getInstance_0)))
+        (AbResponseHandler__s_sendRedirect_2__hOS__xPageContext_String (deref l_pageContext) (jgetf_LICENSEERRORPAGE (FREEBLISKET_PATH_GLOBALS__s_getInstance_0)))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -184,7 +184,7 @@ fn AbResponseHandler__s_sendServletLicensingRedirect_2__pOO (p_pageContext p_e)
         local l_e2 : i64 = (deref jexc)
         jexc = 0:i64
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_LICENSINGERROR (LogConfigTypeFactory__s_getInstance_0))))
-            (jm_put_4__hSSSO (deref l_logUtil) (jr_str "Exception in Redirect Handling") (jr_str "AbResponseHandler") (jr_str "sendServletLicensingRedirect") (deref l_e))
+            (jm_put_4__hSSSO__xString_String_String_Exception (deref l_logUtil) (jr_str "Exception in Redirect Handling") (jr_str "AbResponseHandler") (jr_str "sendServletLicensingRedirect") (deref l_e))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -219,7 +219,7 @@ fn AbResponseHandler__s_sendRedirect_2__pOS (p_pageContext p_page)
         _;
     else
         loop ()
-            (jm_forward_2__hOO (deref l_requestDispatcher) (deref l_request) (deref l_response))
+            (jm_forward_2__hOO__xHttpServletRequest_HttpServletResponse (deref l_requestDispatcher) (deref l_request) (deref l_response))
             if ((deref jexc) != 0:i64)
                 break;
             break;

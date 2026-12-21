@@ -96,23 +96,23 @@ fn HealthIncludingLifeBar__m_onHealthChange_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig HealthIncludingLifeBar__m_paint_1__pO i64 i64 -> i64
-fn HealthIncludingLifeBar__m_paint_1__pO (this p_graphics)
+# jsig HealthIncludingLifeBar__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn HealthIncludingLifeBar__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_paintXY_3__hOII (HealthIncludingLifeBar__uget_animationInterface this) (deref l_graphics) 0:i64 0:i64)
+    (jm_paintXY_3__hOII__xGraphics_int_int (HealthIncludingLifeBar__uget_animationInterface this) (deref l_graphics) 0:i64 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig HealthIncludingLifeBar__m_paintThreed_1__pO i64 i64 -> i64
-fn HealthIncludingLifeBar__m_paintThreed_1__pO (this p_graphics)
+# jsig HealthIncludingLifeBar__m_paintThreed_1__pO__xGraphics i64 i64 -> i64
+fn HealthIncludingLifeBar__m_paintThreed_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_paintThreedXYZ_4__hOIII (HealthIncludingLifeBar__uget_animationInterface this) (deref l_graphics) 0:i64 0:i64 0:i64)
+    (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (HealthIncludingLifeBar__uget_animationInterface this) (deref l_graphics) 0:i64 0:i64 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

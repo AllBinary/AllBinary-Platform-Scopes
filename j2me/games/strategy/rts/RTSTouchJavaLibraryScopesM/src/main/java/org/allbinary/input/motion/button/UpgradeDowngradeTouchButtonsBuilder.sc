@@ -80,10 +80,10 @@ fn UpgradeDowngradeTouchButtonsBuilder__m_getList_0 (this)
             local l_DOWN : i64 = (TouchButton__s_createButton_6__hUUUUII (jgetf_SPECIAL_BUTTON_ONE (BasicTouchInputFactory__s_getInstance_0)) (TouchButtonDowngradeResource__s_getInstance_0) (jgetf_NORMAL_BUTTON (deref l_commonButtons)) (jgetf_SECOND_FROM_TOP_RIGHT (deref l_basicTouchButtonCellPositionFactory)) (jm_getColumnsRemainderHalf_0 (deref l_touchButtonLocationHelper)) (jm_getRowsRemainderHalf_0 (deref l_touchButtonLocationHelper)))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_add_1__hO (deref l_list) (deref l_UP))
+            (jm_add_1__hO__xTouchButton (deref l_list) (deref l_UP))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_add_1__hO (deref l_list) (deref l_DOWN))
+            (jm_add_1__hO__xTouchButton (deref l_list) (deref l_DOWN))
             if ((deref jexc) != 0:i64)
                 break;
             _;

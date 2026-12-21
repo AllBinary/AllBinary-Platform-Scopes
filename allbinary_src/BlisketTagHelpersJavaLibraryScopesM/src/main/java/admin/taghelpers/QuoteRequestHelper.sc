@@ -92,7 +92,7 @@ fn QuoteRequestHelper__m_insert_0 (this)
         local l_values : i64 = (jm_toVector_0 (QuoteRequestHelper__uget_quoteRequest this))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_insert_1__hO (jm_getQuoteRequestEntityInstance_0 (QuoteRequestEntityFactory__s_getInstance_0)) (deref l_values))
+        (jm_insert_1__hO__xBasicArrayList (jm_getQuoteRequestEntityInstance_0 (QuoteRequestEntityFactory__s_getInstance_0)) (deref l_values))
         if ((deref jexc) != 0:i64)
             break;
         local l_success : i64 = (jr_str "New QuoteRequest Successfully added to the QuoteRequest Table")
@@ -123,7 +123,7 @@ fn QuoteRequestHelper__m_update_0 (this)
         local l_values : i64 = (jm_toHashMap_0 (QuoteRequestHelper__uget_quoteRequest this))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_update_2__hSO (jm_getQuoteRequestEntityInstance_0 (QuoteRequestEntityFactory__s_getInstance_0)) (jm_getUserName_0 (QuoteRequestHelper__uget_quoteRequest this)) (deref l_values))
+        (jm_update_2__hSO__xString_HashMap (jm_getQuoteRequestEntityInstance_0 (QuoteRequestEntityFactory__s_getInstance_0)) (jm_getUserName_0 (QuoteRequestHelper__uget_quoteRequest this)) (deref l_values))
         if ((deref jexc) != 0:i64)
             break;
         local l_success : i64 = (jr_str "New QuoteRequest Successfully updated")

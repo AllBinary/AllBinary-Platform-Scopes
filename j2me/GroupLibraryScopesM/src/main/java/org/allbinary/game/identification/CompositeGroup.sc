@@ -66,8 +66,8 @@ fn CompositeGroup__m_clear_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CompositeGroup__m_add_1__pO i64 i64 -> i64
-fn CompositeGroup__m_add_1__pO (this p_groupInterface)
+# jsig CompositeGroup__m_add_1__pO__xGroup i64 i64 -> i64
+fn CompositeGroup__m_add_1__pO__xGroup (this p_groupInterface)
     returning i64
     let this = (jI this)
     let p_groupInterface = (jI p_groupInterface)
@@ -96,17 +96,17 @@ fn CompositeGroup__m_add_1__pO (this p_groupInterface)
     (jm_putF_3__hSOS (CompositeGroup__uget_logUtil this) (jm_toString_0 (deref l_stringBuffer)) this (jgetf_ADD (deref l_commonStrings)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_1__hO (CompositeGroup__uget_list this) (deref l_groupInterface))
+    (jm_add_1__hO__xGroup (CompositeGroup__uget_list this) (deref l_groupInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CompositeGroup__m_isInGroup_1__pO i64 i64 -> i64
-fn CompositeGroup__m_isInGroup_1__pO (this p_groupInterface)
+# jsig CompositeGroup__m_isInGroup_1__pO__xGroup i64 i64 -> i64
+fn CompositeGroup__m_isInGroup_1__pO__xGroup (this p_groupInterface)
     returning i64
     let this = (jI this)
     let p_groupInterface = (jI p_groupInterface)
     local l_groupInterface : i64 = p_groupInterface
-    if (jt (jm_contains_1__hO (CompositeGroup__uget_list this) (deref l_groupInterface)))
+    if (jt (jm_contains_1__hO__xGroup (CompositeGroup__uget_list this) (deref l_groupInterface)))
         return 1:i64
     else
         return 0:i64

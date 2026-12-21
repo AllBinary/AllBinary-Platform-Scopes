@@ -224,8 +224,8 @@ fn UploadMediaSingleton__m_isWriterMedia_2__pSS (this p_mediaFileType p_aMediaTy
     local l_mediaFileType : i64 = p_mediaFileType
     local l_aMediaType : i64 = p_aMediaType
     return (jm_isMedia_3__hSSO this (deref l_mediaFileType) (deref l_aMediaType) (UploadMediaSingleton__uget_writerFileTypesHashMap this))
-# jsig UploadMediaSingleton__m_isMedia_3__pSSO i64 i64 i64 i64 -> i64
-fn UploadMediaSingleton__m_isMedia_3__pSSO (this p_mediaFileType p_aMediaType p_hashMap)
+# jsig UploadMediaSingleton__m_isMedia_3__pSSO__xString_String_HashMap i64 i64 i64 i64 -> i64
+fn UploadMediaSingleton__m_isMedia_3__pSSO__xString_String_HashMap (this p_mediaFileType p_aMediaType p_hashMap)
     returning i64
     let this = (jI this)
     let p_mediaFileType = (jI p_mediaFileType)

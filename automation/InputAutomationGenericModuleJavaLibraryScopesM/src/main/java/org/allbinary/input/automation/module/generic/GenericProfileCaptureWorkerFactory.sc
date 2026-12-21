@@ -60,12 +60,12 @@ fn GenericProfileCaptureWorkerFactory__s_getInstance_1__pO (p_genericProfile)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N68048 : bool = true
+    local jfirst_N68150 : bool = true
     loop ()
-        if (not (deref jfirst_N68048))
+        if (not (deref jfirst_N68150))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N68048 = false
+        jfirst_N68150 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_genericProfileDataWorkerType : i64 = (jm_get_1__hI (deref l_vector) (deref l_index))

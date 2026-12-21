@@ -51,16 +51,16 @@ fn TransactionResult__init_1 (this p_result)
         local l_tokenizer : i64 = (Tokenizer__new_1 (jgetf_AMPERSAND (CommonSeps__s_getInstance_0)))
         if ((deref jexc) != 0:i64)
             break;
-        local l_tokens : i64 = (jm_getTokensFromString_2__hSO (deref l_tokenizer) (deref l_result) (BasicArrayListD__new_0))
+        local l_tokens : i64 = (jm_getTokensFromString_2__hSO__xString_BasicArrayListD (deref l_tokenizer) (deref l_result) (BasicArrayListD__new_0))
         if ((deref jexc) != 0:i64)
             break;
         local l_tokenizer2 : i64 = (Tokenizer__new_1 (jgetf_EQUALS (CommonSeps__s_getInstance_0)))
         if ((deref jexc) != 0:i64)
             break;
-        local l_hashtable : i64 = (jm_getTokens_1__hO (deref l_tokenizer2) (deref l_tokens))
+        local l_hashtable : i64 = (jm_getTokens_1__hO__xBasicArrayList (deref l_tokenizer2) (deref l_tokens))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_putAll_1__hO (TransactionResult__uget_keyValuePairs this) (deref l_hashtable))
+        (jm_putAll_1__hO__xABHashtable (TransactionResult__uget_keyValuePairs this) (deref l_hashtable))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -209,12 +209,12 @@ fn TransactionResult__m_getValues_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_i : i64 = 0:i64
-    local jfirst_N71551 : bool = true
+    local jfirst_N72777 : bool = true
     loop ()
-        if (not (deref jfirst_N71551))
+        if (not (deref jfirst_N72777))
             l_i = (ji ((deref l_i) + 1:i64))
             _;
-        jfirst_N71551 = false
+        jfirst_N72777 = false
         if (not (jt (jb ((deref l_i) < (deref l_size)))))
             break;
         local l_key : i64 = (jm_get_1__hI (deref l_keyVector) (deref l_i))

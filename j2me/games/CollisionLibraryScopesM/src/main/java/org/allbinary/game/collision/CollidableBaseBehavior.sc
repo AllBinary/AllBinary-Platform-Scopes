@@ -82,15 +82,15 @@ fn CollidableBaseBehavior__m_setCollidable_1__pZ (this p_collidable)
     local l_collidable : i64 = p_collidable
     (CollidableBaseBehavior__uset_collidable this (deref l_collidable))
     return 0:i64
-# jsig CollidableBaseBehavior__m_isCollidable_1__pO i64 i64 -> i64
-fn CollidableBaseBehavior__m_isCollidable_1__pO (this p_ownerLayer)
+# jsig CollidableBaseBehavior__m_isCollidable_1__pO__xCollidableCompositeLayer i64 i64 -> i64
+fn CollidableBaseBehavior__m_isCollidable_1__pO__xCollidableCompositeLayer (this p_ownerLayer)
     returning i64
     let this = (jI this)
     let p_ownerLayer = (jI p_ownerLayer)
     local l_ownerLayer : i64 = p_ownerLayer
     return (CollidableBaseBehavior__uget_collidable this)
-# jsig CollidableBaseBehavior__m_collide_2__pOO i64 i64 i64 -> i64
-fn CollidableBaseBehavior__m_collide_2__pOO (this p_ownerLayer p_allbinaryCollidableLayer)
+# jsig CollidableBaseBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer i64 i64 i64 -> i64
+fn CollidableBaseBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (this p_ownerLayer p_allbinaryCollidableLayer)
     returning i64
     let this = (jI this)
     let p_ownerLayer = (jI p_ownerLayer)
@@ -101,26 +101,26 @@ fn CollidableBaseBehavior__m_collide_2__pOO (this p_ownerLayer p_allbinaryCollid
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CollidableBaseBehavior__m_isCollision_2__pOO i64 i64 i64 -> i64
-fn CollidableBaseBehavior__m_isCollision_2__pOO (this p_ownerLayer p_collisionLayer)
+# jsig CollidableBaseBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer i64 i64 i64 -> i64
+fn CollidableBaseBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (this p_ownerLayer p_collisionLayer)
     returning i64
     let this = (jI this)
     let p_ownerLayer = (jI p_ownerLayer)
     let p_collisionLayer = (jI p_collisionLayer)
     local l_ownerLayer : i64 = p_ownerLayer
     local l_collisionLayer : i64 = p_collisionLayer
-    return (jm_isCollision_2__hOO (CollidableBaseBehavior__uget_layerCollisionUtil this) (deref l_ownerLayer) (deref l_collisionLayer))
-# jsig CollidableBaseBehavior__m_isCollisionInterface_2__pOO i64 i64 i64 -> i64
-fn CollidableBaseBehavior__m_isCollisionInterface_2__pOO (this p_ownerLayer p_collidableInterfaceCompositeInterface)
+    return (jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer (CollidableBaseBehavior__uget_layerCollisionUtil this) (deref l_ownerLayer) (deref l_collisionLayer))
+# jsig CollidableBaseBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface i64 i64 i64 -> i64
+fn CollidableBaseBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface (this p_ownerLayer p_collidableInterfaceCompositeInterface)
     returning i64
     let this = (jI this)
     let p_ownerLayer = (jI p_ownerLayer)
     let p_collidableInterfaceCompositeInterface = (jI p_collidableInterfaceCompositeInterface)
     local l_ownerLayer : i64 = p_ownerLayer
     local l_collidableInterfaceCompositeInterface : i64 = p_collidableInterfaceCompositeInterface
-    return (jm_isCollision_2__hOO (CollidableBaseBehavior__uget_layerCollisionUtil this) (deref l_ownerLayer) (deref l_collidableInterfaceCompositeInterface))
-# jsig CollidableBaseBehavior__m_collideInterface_2__pOO i64 i64 i64 -> i64
-fn CollidableBaseBehavior__m_collideInterface_2__pOO (this p_ownerLayer p_collidableInterfaceCompositeInterface)
+    return (jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer (CollidableBaseBehavior__uget_layerCollisionUtil this) (deref l_ownerLayer) (deref l_collidableInterfaceCompositeInterface))
+# jsig CollidableBaseBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface i64 i64 i64 -> i64
+fn CollidableBaseBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface (this p_ownerLayer p_collidableInterfaceCompositeInterface)
     returning i64
     let this = (jI this)
     let p_ownerLayer = (jI p_ownerLayer)
@@ -131,8 +131,8 @@ fn CollidableBaseBehavior__m_collideInterface_2__pOO (this p_ownerLayer p_collid
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CollidableBaseBehavior__m_paint_2__pOO i64 i64 i64 -> i64
-fn CollidableBaseBehavior__m_paint_2__pOO (this p_ownerLayer p_graphics)
+# jsig CollidableBaseBehavior__m_paint_2__pOO__xCollidableCompositeLayer_Graphics i64 i64 i64 -> i64
+fn CollidableBaseBehavior__m_paint_2__pOO__xCollidableCompositeLayer_Graphics (this p_ownerLayer p_graphics)
     returning i64
     let this = (jI this)
     let p_ownerLayer = (jI p_ownerLayer)
@@ -140,8 +140,8 @@ fn CollidableBaseBehavior__m_paint_2__pOO (this p_ownerLayer p_graphics)
     local l_ownerLayer : i64 = p_ownerLayer
     local l_graphics : i64 = p_graphics
     return 0:i64
-# jsig CollidableBaseBehavior__m_getCollisionTypeWith_1__pO i64 i64 -> i64
-fn CollidableBaseBehavior__m_getCollisionTypeWith_1__pO (this p_layerInterface)
+# jsig CollidableBaseBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer i64 i64 -> i64
+fn CollidableBaseBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer (this p_layerInterface)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)

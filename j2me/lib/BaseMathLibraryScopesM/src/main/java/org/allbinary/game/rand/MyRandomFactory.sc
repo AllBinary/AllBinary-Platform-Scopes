@@ -108,18 +108,18 @@ fn MyRandomFactory__m_getAbsoluteNextIntAllowZero_1__pI (this p_range)
         return 0:i64
     else
         return (jm_abs_1__hI (MyRandomFactory__uget_mathUtil this) (jm_getNextInt_1__hI this (deref l_range)))
-# jsig MyRandomFactory__m_shuffle_1__pA i64 i64 -> i64
-fn MyRandomFactory__m_shuffle_1__pA (this p_intArray)
+# jsig MyRandomFactory__m_shuffle_1__pA__xintA i64 i64 -> i64
+fn MyRandomFactory__m_shuffle_1__pA__xintA (this p_intArray)
     returning i64
     let this = (jI this)
     let p_intArray = (jI p_intArray)
     local l_intArray : i64 = p_intArray
-    (jm_shuffleTotal_2__hAI this (deref l_intArray) (ji ((jr_alen (deref l_intArray)) * 7:i64)))
+    (jm_shuffleTotal_2__hAI__xintA_int this (deref l_intArray) (ji ((jr_alen (deref l_intArray)) * 7:i64)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig MyRandomFactory__m_shuffleTotal_2__pAI i64 i64 i64 -> i64
-fn MyRandomFactory__m_shuffleTotal_2__pAI (this p_intArray p_shuffleTotal)
+# jsig MyRandomFactory__m_shuffleTotal_2__pAI__xintA_int i64 i64 i64 -> i64
+fn MyRandomFactory__m_shuffleTotal_2__pAI__xintA_int (this p_intArray p_shuffleTotal)
     returning i64
     let this = (jI this)
     let p_intArray = (jI p_intArray)
@@ -158,20 +158,20 @@ fn MyRandomFactory__m_shuffleTotal_2__pAI (this p_intArray p_shuffleTotal)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig MyRandomFactory__m_shuffle2_2__pAA i64 i64 i64 -> i64
-fn MyRandomFactory__m_shuffle2_2__pAA (this p_intArray p_intArray2)
+# jsig MyRandomFactory__m_shuffle2_2__pAA__xintA_intA i64 i64 i64 -> i64
+fn MyRandomFactory__m_shuffle2_2__pAA__xintA_intA (this p_intArray p_intArray2)
     returning i64
     let this = (jI this)
     let p_intArray = (jI p_intArray)
     let p_intArray2 = (jI p_intArray2)
     local l_intArray : i64 = p_intArray
     local l_intArray2 : i64 = p_intArray2
-    (jm_shuffle2Total_3__hAAI this (deref l_intArray) (deref l_intArray2) (ji ((jr_alen (deref l_intArray)) * 7:i64)))
+    (jm_shuffle2Total_3__hAAI__xintA_intA_int this (deref l_intArray) (deref l_intArray2) (ji ((jr_alen (deref l_intArray)) * 7:i64)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig MyRandomFactory__m_shuffle2Total_3__pAAI i64 i64 i64 i64 -> i64
-fn MyRandomFactory__m_shuffle2Total_3__pAAI (this p_intArray p_intArray2 p_shuffleTotal)
+# jsig MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int i64 i64 i64 i64 -> i64
+fn MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int (this p_intArray p_intArray2 p_shuffleTotal)
     returning i64
     let this = (jI this)
     let p_intArray = (jI p_intArray)
@@ -284,7 +284,7 @@ fn MyRandomFactory__s_main_1__pA (p_args)
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_shuffle2_2__hAA (deref l_randomFactory) (deref l_intArray) (deref l_intArray2))
+    (jm_shuffle2_2__hAA__xintA_intA (deref l_randomFactory) (deref l_intArray) (deref l_intArray2))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64

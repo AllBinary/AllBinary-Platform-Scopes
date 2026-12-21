@@ -61,8 +61,8 @@ fn OpenGLLogUtil__s_getInstance_0 ()
     returning i64
     (OpenGLLogUtil__clinit)
     return (OpenGLLogUtil__sget_instance)
-# jsig OpenGLLogUtil__m_logError_1__pO i64 i64 -> i64
-fn OpenGLLogUtil__m_logError_1__pO (this p_gl)
+# jsig OpenGLLogUtil__m_logError_1__pO__xGL10 i64 i64 -> i64
+fn OpenGLLogUtil__m_logError_1__pO__xGL10 (this p_gl)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -87,7 +87,7 @@ fn OpenGLLogUtil__m_logError_1__pO (this p_gl)
             local l_maxTextureSize : i64 = (jr_newArray 1:i64)
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            (jm_glGetIntegerv_3__hIAI (deref l_gl) (GL10__sget_GL_MAX_TEXTURE_SIZE) (deref l_maxTextureSize) 0:i64)
+            (jm_glGetIntegerv_3__hIAI__xint_intA_int (deref l_gl) (GL10__sget_GL_MAX_TEXTURE_SIZE) (deref l_maxTextureSize) 0:i64)
             if ((deref jexc) != 0:i64)
                 return 0:i64
             (jm_appendint_1__hI (deref l_stringBuffer) (jr_aget (deref l_maxTextureSize) 0:i64))
@@ -106,8 +106,8 @@ fn OpenGLLogUtil__m_logError_1__pO (this p_gl)
             _;
         _;
     return 0:i64
-# jsig OpenGLLogUtil__m_logError_2__pOO i64 i64 i64 -> i64
-fn OpenGLLogUtil__m_logError_2__pOO (this p_gl p_image)
+# jsig OpenGLLogUtil__m_logError_2__pOO__xGL10_Image i64 i64 i64 -> i64
+fn OpenGLLogUtil__m_logError_2__pOO__xGL10_Image (this p_gl p_image)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -134,7 +134,7 @@ fn OpenGLLogUtil__m_logError_2__pOO (this p_gl p_image)
             local l_maxTextureSize : i64 = (jr_newArray 1:i64)
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            (jm_glGetIntegerv_3__hIAI (deref l_gl) (GL10__sget_GL_MAX_TEXTURE_SIZE) (deref l_maxTextureSize) 0:i64)
+            (jm_glGetIntegerv_3__hIAI__xint_intA_int (deref l_gl) (GL10__sget_GL_MAX_TEXTURE_SIZE) (deref l_maxTextureSize) 0:i64)
             if ((deref jexc) != 0:i64)
                 return 0:i64
             (jm_appendint_1__hI (deref l_stringBuffer) (jr_aget (deref l_maxTextureSize) 0:i64))

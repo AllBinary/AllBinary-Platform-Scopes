@@ -81,8 +81,8 @@ fn AnimationFactorySpriteScaleUtil__s_getInstance_0 ()
     returning i64
     (AnimationFactorySpriteScaleUtil__clinit)
     return (AnimationFactorySpriteScaleUtil__sget_instance)
-# jsig AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII i64 i64 i64 i64 i64 i64 -> i64
-fn AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII (this p_image p_width p_height p_scaleWidth p_scaleHeight)
+# jsig AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int i64 i64 i64 i64 i64 i64 -> i64
+fn AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int (this p_image p_width p_height p_scaleWidth p_scaleHeight)
     returning i64
     let this = (jI this)
     let p_image = (jI p_image)
@@ -104,15 +104,15 @@ fn AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII (this p_image p_widt
         local l_scaleX : i64 = (jd2f (jd ((jf (jd2f (jl2d (deref l_scaleWidth)))) / (jf (jd2f (jl2d (deref l_width)))))))
         local l_scaleY : i64 = (jd2f (jd ((jf (jd2f (jl2d (deref l_scaleHeight)))) / (jf (jd2f (jl2d (deref l_height)))))))
         if (jt (jb ((jt (jb ((jt (jb ((jf (deref l_scaleX)) == (jf (jd 1.0:f64))))) and (jt (jb ((jf (deref l_scaleY)) == (jf (jd 1.0:f64)))))))) or (jt (jb ((jt (jb ((jf (deref l_scaleX)) == (jf (jd 0.0:f64))))) or (jt (jb ((jf (deref l_scaleY)) == (jf (jd 0.0:f64)))))))))))
-            l_scaledImage = (jm_addImage_1__hO (AnimationFactorySpriteScaleUtil__uget_openGLUtil this) (deref l_image))
+            l_scaledImage = (jm_addImage_1__hO__xImage (AnimationFactorySpriteScaleUtil__uget_openGLUtil this) (deref l_image))
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            l_sprite = (jm_createSprite_3__hOII (deref l_spriteFactory) (deref l_scaledImage) (deref l_width) (deref l_height))
+            l_sprite = (jm_createSprite_3__hOII__xImage_int_int (deref l_spriteFactory) (deref l_scaledImage) (deref l_width) (deref l_height))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
         else
-            if (jt (jm_isCustomScaling_1__hO (AnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil this) (deref l_image)))
+            if (jt (jm_isCustomScaling_1__hO__xImage (AnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil this) (deref l_image)))
                 local l_width2 : i64 = (jm_round_1__hD (AnimationFactorySpriteScaleUtil__uget_j2seMath this) (jd2f (jd ((jf (jd2f (jl2d (deref l_scaleWidth)))) - (jf (jd (bitcast 4602678819172646912:i64 f64)))))))
                 if ((deref jexc) != 0:i64)
                     return 0:i64
@@ -135,16 +135,16 @@ fn AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII (this p_image p_widt
             l_scaledImage = (jm_createImage2_7__hOODDDDZ (AnimationFactorySpriteScaleUtil__uget_imageScaleUtil this) (AnimationFactorySpriteScaleUtil__uget_imageCache this) (deref l_image) (deref l_scaleX) (jd 1.0:f64) (deref l_scaleY) (jd 1.0:f64) 1:i64)
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            l_sprite = (jm_createSprite_3__hOII (deref l_spriteFactory) (deref l_scaledImage) (jr_d2i (jd2f (jd ((jf (jd2f (jl2d (deref l_width)))) * (jf (deref l_scaleX)))))) (jr_d2i (jd2f (jd ((jf (jd2f (jl2d (deref l_height)))) * (jf (deref l_scaleY)))))))
+            l_sprite = (jm_createSprite_3__hOII__xImage_int_int (deref l_spriteFactory) (deref l_scaledImage) (jr_d2i (jd2f (jd ((jf (jd2f (jl2d (deref l_width)))) * (jf (deref l_scaleX)))))) (jr_d2i (jd2f (jd ((jf (jd2f (jl2d (deref l_height)))) * (jf (deref l_scaleY)))))))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
         _;
     else
-        l_scaledImage = (jm_addImage_1__hO (AnimationFactorySpriteScaleUtil__uget_openGLUtil this) (deref l_image))
+        l_scaledImage = (jm_addImage_1__hO__xImage (AnimationFactorySpriteScaleUtil__uget_openGLUtil this) (deref l_image))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        l_sprite = (jm_createSprite_3__hOII (deref l_spriteFactory) (deref l_scaledImage) (deref l_width) (deref l_height))
+        l_sprite = (jm_createSprite_3__hOII__xImage_int_int (deref l_spriteFactory) (deref l_scaledImage) (deref l_width) (deref l_height))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;

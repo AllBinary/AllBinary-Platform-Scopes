@@ -51,8 +51,8 @@ fn OpenGLGLUUtils__s_getInstance_0 ()
     returning i64
     (OpenGLGLUUtils__clinit)
     return (OpenGLGLUUtils__sget_instance)
-# jsig OpenGLGLUUtils__m_makeByteBuffer_2__pOZ i64 i64 i64 -> i64
-fn OpenGLGLUUtils__m_makeByteBuffer_2__pOZ (this p_bmp p_flip)
+# jsig OpenGLGLUUtils__m_makeByteBuffer_2__pOZ__xOpenGLBitmap_boolean i64 i64 i64 -> i64
+fn OpenGLGLUUtils__m_makeByteBuffer_2__pOZ__xOpenGLBitmap_boolean (this p_bmp p_flip)
     returning i64
     let this = (jI this)
     let p_bmp = (jI p_bmp)
@@ -63,8 +63,8 @@ fn OpenGLGLUUtils__m_makeByteBuffer_2__pOZ (this p_bmp p_flip)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ (this p_gl p_glVersion p_target p_level p_generateMipMap p_openGLESImage p_border p_flip)
+# jsig OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLESImage_int_boolean i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLESImage_int_boolean (this p_gl p_glVersion p_target p_level p_generateMipMap p_openGLESImage p_border p_flip)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -87,8 +87,8 @@ fn OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ (this p_gl p_glVersion p_target p_l
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ (this p_gl p_glVersion p_target p_level p_generateMipMap p_bitmap p_border p_flip)
+# jsig OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLBitmap_int_boolean i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLBitmap_int_boolean (this p_gl p_glVersion p_target p_level p_generateMipMap p_bitmap p_border p_flip)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)

@@ -72,8 +72,8 @@ fn DrawStringUtil__s_getInstance_0 ()
     returning i64
     (DrawStringUtil__clinit)
     return (DrawStringUtil__sget_instance)
-# jsig DrawStringUtil__m_drawCenterString_6__pOSIIII i64 i64 i64 i64 i64 i64 i64 -> i64
-fn DrawStringUtil__m_drawCenterString_6__pOSIIII (this p_graphics p_string p_offset p_length p_x p_y)
+# jsig DrawStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int i64 i64 i64 i64 i64 i64 i64 -> i64
+fn DrawStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int (this p_graphics p_string p_offset p_length p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -106,8 +106,8 @@ fn DrawStringUtil__m_drawCenterString_6__pOSIIII (this p_graphics p_string p_off
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig DrawStringUtil__m_drawCenterStrings_6__pOAIIII i64 i64 i64 i64 i64 i64 i64 -> i64
-fn DrawStringUtil__m_drawCenterStrings_6__pOAIIII (this p_graphics p_stringArray p_maxWidth p_charHeight p_x p_y)
+# jsig DrawStringUtil__m_drawCenterStrings_6__pOAIIII__xGraphics_StringA_int_int_int_int i64 i64 i64 i64 i64 i64 i64 -> i64
+fn DrawStringUtil__m_drawCenterStrings_6__pOAIIII__xGraphics_StringA_int_int_int_int (this p_graphics p_stringArray p_maxWidth p_charHeight p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -169,7 +169,7 @@ fn DrawStringUtil__m_drawCenterStrings_6__pOAIIII (this p_graphics p_stringArray
                             l_currentLength = (deref l_linePortion)
                             _;
                         _;
-                    (jm_drawCenterString_6__hOSIIII this (deref l_graphics) (deref l_string) (deref l_offset) (deref l_currentLength) (deref l_x) (ji ((deref l_y) + (ji ((ji ((deref l_index) + (do (let jo1 = (deref l_extraLines)) (l_extraLines = (ji (jo1 + 1:i64))) jo1))) * (deref l_charHeight))))))
+                    (jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int this (deref l_graphics) (deref l_string) (deref l_offset) (deref l_currentLength) (deref l_x) (ji ((deref l_y) + (ji ((ji ((deref l_index) + (do (let jo1 = (deref l_extraLines)) (l_extraLines = (ji (jo1 + 1:i64))) jo1))) * (deref l_charHeight))))))
                     if ((deref jexc) != 0:i64)
                         break;
                     l_offset = (ji ((deref l_offset) + (deref l_currentLength)))

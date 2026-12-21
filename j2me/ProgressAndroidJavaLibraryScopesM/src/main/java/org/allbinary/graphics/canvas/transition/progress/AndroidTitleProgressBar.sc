@@ -29,16 +29,16 @@ fn AndroidTitleProgressBar__clinit ()
 fn AndroidTitleProgressBar__initFields (this)
     returning i64
     let this = (jI this)
-    (AndroidTitleProgressBar__uset_showTitleProgressBarRunnable this (ShowTitleProgressBarRunnable__new_2 this this))
+    (AndroidTitleProgressBar__uset_showTitleProgressBarRunnable this (AndroidTitleProgressBar_ShowTitleProgressBarRunnable__new_2 this this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (AndroidTitleProgressBar__uset_dismissTitleProgressBarRunnable this (DismissTitleProgressBarRunnable__new_2 this this))
+    (AndroidTitleProgressBar__uset_dismissTitleProgressBarRunnable this (AndroidTitleProgressBar_DismissTitleProgressBarRunnable__new_2 this this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (AndroidTitleProgressBar__uset_progressDialogPortionSetProgressRunnable this (TitleProgressBarPortionSetProgressRunnable__new_2 this this))
+    (AndroidTitleProgressBar__uset_progressDialogPortionSetProgressRunnable this (AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__new_2 this this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (AndroidTitleProgressBar__uset_progressDialogSetProgressRunnable this (TitleProgressBarSetProgressRunnable__new_2 this this))
+    (AndroidTitleProgressBar__uset_progressDialogSetProgressRunnable this (AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__new_2 this this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (AndroidTitleProgressBar__uset_progressActivity this (NullProgressActivity__sget_NULL_PROGRESS_ACTIVITY))
@@ -75,8 +75,8 @@ fn AndroidTitleProgressBar__new_3 (p_title p_backgroundBasicColor p_foregroundBa
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AndroidTitleProgressBar__m_init_1__pO i64 i64 -> i64
-fn AndroidTitleProgressBar__m_init_1__pO (this p_activity)
+# jsig AndroidTitleProgressBar__m_init_1__pO__xProgressActivityInterface i64 i64 -> i64
+fn AndroidTitleProgressBar__m_init_1__pO__xProgressActivityInterface (this p_activity)
     returning i64
     let this = (jI this)
     let p_activity = (jI p_activity)
@@ -226,54 +226,57 @@ fn AndroidTitleProgressBar__m_waitUntilDisplayed_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig AndroidTitleProgressBar__m_paint_1__pO i64 i64 -> i64
-fn AndroidTitleProgressBar__m_paint_1__pO (this p_graphics)
+# jsig AndroidTitleProgressBar__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn AndroidTitleProgressBar__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
     return 0:i64
-# jclass TitleProgressBarSetProgressRunnable extends ProgressCanvas implements Runnable
-# jfield TitleProgressBarSetProgressRunnable jouter androidTitleProgressBar
-# jouter TitleProgressBarSetProgressRunnable AndroidTitleProgressBar
-global TitleProgressBarSetProgressRunnable__sinit = 0:i64
-# jsig TitleProgressBarSetProgressRunnable__clinit -> i64
-fn TitleProgressBarSetProgressRunnable__clinit ()
+# jclass AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable extends Object implements Runnable
+# jfield AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable jouter androidTitleProgressBar
+# jouter AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable AndroidTitleProgressBar
+global AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__sinit = 0:i64
+# jsig AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__clinit -> i64
+fn AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__clinit ()
     returning i64
-    if ((deref TitleProgressBarSetProgressRunnable__sinit) != 0:i64)
+    if ((deref AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__sinit) != 0:i64)
         return 0:i64
-    TitleProgressBarSetProgressRunnable__sinit = 1:i64
-    (ProgressCanvas__clinit)
+    AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__sinit = 1:i64
+    (Object__clinit)
     return 0:i64
-# jsig TitleProgressBarSetProgressRunnable__initFields i64 -> i64
-fn TitleProgressBarSetProgressRunnable__initFields (this)
+# jsig AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__initFields i64 -> i64
+fn AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__initFields (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig AndroidTitleProgressBar__init_1 i64 i64 -> i64
-fn AndroidTitleProgressBar__init_1 (this p_androidTitleProgressBar)
+# jsig AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__init_2 i64 i64 i64 -> i64
+fn AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__init_2 (this p_jouter p_androidTitleProgressBar)
     returning i64
     let this = (jI this)
+    let p_jouter = (jI p_jouter)
     let p_androidTitleProgressBar = (jI p_androidTitleProgressBar)
+    (AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__uset_jouter this p_jouter)
     local l_androidTitleProgressBar : i64 = p_androidTitleProgressBar
-    (ProgressCanvas__init_0 this)
+    (Object__init_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (AndroidTitleProgressBar__initFields this)
-    (AndroidTitleProgressBar__uset_androidTitleProgressBar this (deref l_androidTitleProgressBar))
+    (AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__initFields this)
+    (AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__uset_androidTitleProgressBar this (deref l_androidTitleProgressBar))
     return 0:i64
-# jsig AndroidTitleProgressBar__new_1 i64 -> i64
-fn AndroidTitleProgressBar__new_1 (p_androidTitleProgressBar)
+# jsig AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__new_2 i64 i64 -> i64
+fn AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__new_2 (p_jouter p_androidTitleProgressBar)
     returning i64
+    let p_jouter = (jI p_jouter)
     let p_androidTitleProgressBar = (jI p_androidTitleProgressBar)
-    (AndroidTitleProgressBar__clinit)
-    local this : i64 = (jnew (deref jcid_AndroidTitleProgressBar) (deref jsize_AndroidTitleProgressBar))
-    (AndroidTitleProgressBar__init_1 (deref this) p_androidTitleProgressBar)
+    (AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__clinit)
+    local this : i64 = (jnew (deref jcid_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable) (deref jsize_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable))
+    (AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__init_2 (deref this) p_jouter p_androidTitleProgressBar)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AndroidTitleProgressBar__m_run_0 i64 -> i64
-fn AndroidTitleProgressBar__m_run_0 (this)
+# jsig AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__m_run_0 i64 -> i64
+fn AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__m_run_0 (this)
     returning i64
     let this = (jI this)
     local l_logUtil : i64 = (LogUtil__s_getInstance_0)
@@ -283,10 +286,10 @@ fn AndroidTitleProgressBar__m_run_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     loop ()
-        local l_value : i64 = (jr_d2i (jm_getValue_0 (AndroidTitleProgressBar__uget_androidTitleProgressBar this)))
+        local l_value : i64 = (jr_d2i (jm_getValue_0 (AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__uget_androidTitleProgressBar this)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_onTitleProgressBarSetProgress_1__hI (jgetf_progressActivity (AndroidTitleProgressBar__uget_androidTitleProgressBar this)) (deref l_value))
+        (jm_onTitleProgressBarSetProgress_1__hI (jgetf_progressActivity (AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__uget_androidTitleProgressBar this)) (deref l_value))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -300,47 +303,50 @@ fn AndroidTitleProgressBar__m_run_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jclass TitleProgressBarPortionSetProgressRunnable extends ProgressCanvas implements Runnable
-# jfield TitleProgressBarPortionSetProgressRunnable jouter androidTitleProgressBar
-# jouter TitleProgressBarPortionSetProgressRunnable AndroidTitleProgressBar
-global TitleProgressBarPortionSetProgressRunnable__sinit = 0:i64
-# jsig TitleProgressBarPortionSetProgressRunnable__clinit -> i64
-fn TitleProgressBarPortionSetProgressRunnable__clinit ()
+# jclass AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable extends Object implements Runnable
+# jfield AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable jouter androidTitleProgressBar
+# jouter AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable AndroidTitleProgressBar
+global AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__sinit = 0:i64
+# jsig AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__clinit -> i64
+fn AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__clinit ()
     returning i64
-    if ((deref TitleProgressBarPortionSetProgressRunnable__sinit) != 0:i64)
+    if ((deref AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__sinit) != 0:i64)
         return 0:i64
-    TitleProgressBarPortionSetProgressRunnable__sinit = 1:i64
-    (ProgressCanvas__clinit)
+    AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__sinit = 1:i64
+    (Object__clinit)
     return 0:i64
-# jsig TitleProgressBarPortionSetProgressRunnable__initFields i64 -> i64
-fn TitleProgressBarPortionSetProgressRunnable__initFields (this)
+# jsig AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__initFields i64 -> i64
+fn AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__initFields (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig AndroidTitleProgressBar__init_1 i64 i64 -> i64
-fn AndroidTitleProgressBar__init_1 (this p_androidTitleProgressBar)
+# jsig AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__init_2 i64 i64 i64 -> i64
+fn AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__init_2 (this p_jouter p_androidTitleProgressBar)
     returning i64
     let this = (jI this)
+    let p_jouter = (jI p_jouter)
     let p_androidTitleProgressBar = (jI p_androidTitleProgressBar)
+    (AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uset_jouter this p_jouter)
     local l_androidTitleProgressBar : i64 = p_androidTitleProgressBar
-    (ProgressCanvas__init_0 this)
+    (Object__init_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (AndroidTitleProgressBar__initFields this)
-    (AndroidTitleProgressBar__uset_androidTitleProgressBar this (deref l_androidTitleProgressBar))
+    (AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__initFields this)
+    (AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uset_androidTitleProgressBar this (deref l_androidTitleProgressBar))
     return 0:i64
-# jsig AndroidTitleProgressBar__new_1 i64 -> i64
-fn AndroidTitleProgressBar__new_1 (p_androidTitleProgressBar)
+# jsig AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__new_2 i64 i64 -> i64
+fn AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__new_2 (p_jouter p_androidTitleProgressBar)
     returning i64
+    let p_jouter = (jI p_jouter)
     let p_androidTitleProgressBar = (jI p_androidTitleProgressBar)
-    (AndroidTitleProgressBar__clinit)
-    local this : i64 = (jnew (deref jcid_AndroidTitleProgressBar) (deref jsize_AndroidTitleProgressBar))
-    (AndroidTitleProgressBar__init_1 (deref this) p_androidTitleProgressBar)
+    (AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__clinit)
+    local this : i64 = (jnew (deref jcid_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable) (deref jsize_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable))
+    (AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__init_2 (deref this) p_jouter p_androidTitleProgressBar)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AndroidTitleProgressBar__m_run_0 i64 -> i64
-fn AndroidTitleProgressBar__m_run_0 (this)
+# jsig AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__m_run_0 i64 -> i64
+fn AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__m_run_0 (this)
     returning i64
     let this = (jI this)
     local l_logUtil : i64 = (LogUtil__s_getInstance_0)
@@ -350,10 +356,10 @@ fn AndroidTitleProgressBar__m_run_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     loop ()
-        local l_value : i64 = (ji (jd2f (jd ((jf (jm_getValue_0 (AndroidTitleProgressBar__uget_androidTitleProgressBar this))) + (jf (jd2f (jd ((jf (jm_getMaxValue_0 (AndroidTitleProgressBar__uget_androidTitleProgressBar this))) / (jf (jgetf_portion (AndroidTitleProgressBar__uget_androidTitleProgressBar this)))))))))))
+        local l_value : i64 = (ji (jd2f (jd ((jf (jm_getValue_0 (AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar this))) + (jf (jd2f (jd ((jf (jm_getMaxValue_0 (AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar this))) / (jf (jgetf_portion (AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar this)))))))))))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_onTitleProgressBarSetProgress_1__hI (jgetf_progressActivity (AndroidTitleProgressBar__uget_androidTitleProgressBar this)) (deref l_value))
+        (jm_onTitleProgressBarSetProgress_1__hI (jgetf_progressActivity (AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar this)) (deref l_value))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -367,47 +373,50 @@ fn AndroidTitleProgressBar__m_run_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jclass ShowTitleProgressBarRunnable extends ProgressCanvas implements Runnable
-# jfield ShowTitleProgressBarRunnable jouter androidTitleProgressBar
-# jouter ShowTitleProgressBarRunnable AndroidTitleProgressBar
-global ShowTitleProgressBarRunnable__sinit = 0:i64
-# jsig ShowTitleProgressBarRunnable__clinit -> i64
-fn ShowTitleProgressBarRunnable__clinit ()
+# jclass AndroidTitleProgressBar_ShowTitleProgressBarRunnable extends Object implements Runnable
+# jfield AndroidTitleProgressBar_ShowTitleProgressBarRunnable jouter androidTitleProgressBar
+# jouter AndroidTitleProgressBar_ShowTitleProgressBarRunnable AndroidTitleProgressBar
+global AndroidTitleProgressBar_ShowTitleProgressBarRunnable__sinit = 0:i64
+# jsig AndroidTitleProgressBar_ShowTitleProgressBarRunnable__clinit -> i64
+fn AndroidTitleProgressBar_ShowTitleProgressBarRunnable__clinit ()
     returning i64
-    if ((deref ShowTitleProgressBarRunnable__sinit) != 0:i64)
+    if ((deref AndroidTitleProgressBar_ShowTitleProgressBarRunnable__sinit) != 0:i64)
         return 0:i64
-    ShowTitleProgressBarRunnable__sinit = 1:i64
-    (ProgressCanvas__clinit)
+    AndroidTitleProgressBar_ShowTitleProgressBarRunnable__sinit = 1:i64
+    (Object__clinit)
     return 0:i64
-# jsig ShowTitleProgressBarRunnable__initFields i64 -> i64
-fn ShowTitleProgressBarRunnable__initFields (this)
+# jsig AndroidTitleProgressBar_ShowTitleProgressBarRunnable__initFields i64 -> i64
+fn AndroidTitleProgressBar_ShowTitleProgressBarRunnable__initFields (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig AndroidTitleProgressBar__init_1 i64 i64 -> i64
-fn AndroidTitleProgressBar__init_1 (this p_androidTitleProgressBar)
+# jsig AndroidTitleProgressBar_ShowTitleProgressBarRunnable__init_2 i64 i64 i64 -> i64
+fn AndroidTitleProgressBar_ShowTitleProgressBarRunnable__init_2 (this p_jouter p_androidTitleProgressBar)
     returning i64
     let this = (jI this)
+    let p_jouter = (jI p_jouter)
     let p_androidTitleProgressBar = (jI p_androidTitleProgressBar)
+    (AndroidTitleProgressBar_ShowTitleProgressBarRunnable__uset_jouter this p_jouter)
     local l_androidTitleProgressBar : i64 = p_androidTitleProgressBar
-    (ProgressCanvas__init_0 this)
+    (Object__init_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (AndroidTitleProgressBar__initFields this)
-    (AndroidTitleProgressBar__uset_androidTitleProgressBar this (deref l_androidTitleProgressBar))
+    (AndroidTitleProgressBar_ShowTitleProgressBarRunnable__initFields this)
+    (AndroidTitleProgressBar_ShowTitleProgressBarRunnable__uset_androidTitleProgressBar this (deref l_androidTitleProgressBar))
     return 0:i64
-# jsig AndroidTitleProgressBar__new_1 i64 -> i64
-fn AndroidTitleProgressBar__new_1 (p_androidTitleProgressBar)
+# jsig AndroidTitleProgressBar_ShowTitleProgressBarRunnable__new_2 i64 i64 -> i64
+fn AndroidTitleProgressBar_ShowTitleProgressBarRunnable__new_2 (p_jouter p_androidTitleProgressBar)
     returning i64
+    let p_jouter = (jI p_jouter)
     let p_androidTitleProgressBar = (jI p_androidTitleProgressBar)
-    (AndroidTitleProgressBar__clinit)
-    local this : i64 = (jnew (deref jcid_AndroidTitleProgressBar) (deref jsize_AndroidTitleProgressBar))
-    (AndroidTitleProgressBar__init_1 (deref this) p_androidTitleProgressBar)
+    (AndroidTitleProgressBar_ShowTitleProgressBarRunnable__clinit)
+    local this : i64 = (jnew (deref jcid_AndroidTitleProgressBar_ShowTitleProgressBarRunnable) (deref jsize_AndroidTitleProgressBar_ShowTitleProgressBarRunnable))
+    (AndroidTitleProgressBar_ShowTitleProgressBarRunnable__init_2 (deref this) p_jouter p_androidTitleProgressBar)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AndroidTitleProgressBar__m_run_0 i64 -> i64
-fn AndroidTitleProgressBar__m_run_0 (this)
+# jsig AndroidTitleProgressBar_ShowTitleProgressBarRunnable__m_run_0 i64 -> i64
+fn AndroidTitleProgressBar_ShowTitleProgressBarRunnable__m_run_0 (this)
     returning i64
     let this = (jI this)
     local l_logUtil : i64 = (LogUtil__s_getInstance_0)
@@ -417,10 +426,10 @@ fn AndroidTitleProgressBar__m_run_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     loop ()
-        local l_maxValue : i64 = (jr_d2i (jm_getMaxValue_0 (AndroidTitleProgressBar__uget_androidTitleProgressBar this)))
+        local l_maxValue : i64 = (jr_d2i (jm_getMaxValue_0 (AndroidTitleProgressBar_ShowTitleProgressBarRunnable__uget_androidTitleProgressBar this)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_onShowTitleProgressBar_2__hIZ (jgetf_progressActivity (AndroidTitleProgressBar__uget_androidTitleProgressBar this)) (deref l_maxValue) 0:i64)
+        (jm_onShowTitleProgressBar_2__hIZ (jgetf_progressActivity (AndroidTitleProgressBar_ShowTitleProgressBarRunnable__uget_androidTitleProgressBar this)) (deref l_maxValue) 0:i64)
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -434,47 +443,50 @@ fn AndroidTitleProgressBar__m_run_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jclass DismissTitleProgressBarRunnable extends ProgressCanvas implements Runnable
-# jfield DismissTitleProgressBarRunnable jouter androidTitleProgressBar
-# jouter DismissTitleProgressBarRunnable AndroidTitleProgressBar
-global DismissTitleProgressBarRunnable__sinit = 0:i64
-# jsig DismissTitleProgressBarRunnable__clinit -> i64
-fn DismissTitleProgressBarRunnable__clinit ()
+# jclass AndroidTitleProgressBar_DismissTitleProgressBarRunnable extends Object implements Runnable
+# jfield AndroidTitleProgressBar_DismissTitleProgressBarRunnable jouter androidTitleProgressBar
+# jouter AndroidTitleProgressBar_DismissTitleProgressBarRunnable AndroidTitleProgressBar
+global AndroidTitleProgressBar_DismissTitleProgressBarRunnable__sinit = 0:i64
+# jsig AndroidTitleProgressBar_DismissTitleProgressBarRunnable__clinit -> i64
+fn AndroidTitleProgressBar_DismissTitleProgressBarRunnable__clinit ()
     returning i64
-    if ((deref DismissTitleProgressBarRunnable__sinit) != 0:i64)
+    if ((deref AndroidTitleProgressBar_DismissTitleProgressBarRunnable__sinit) != 0:i64)
         return 0:i64
-    DismissTitleProgressBarRunnable__sinit = 1:i64
-    (ProgressCanvas__clinit)
+    AndroidTitleProgressBar_DismissTitleProgressBarRunnable__sinit = 1:i64
+    (Object__clinit)
     return 0:i64
-# jsig DismissTitleProgressBarRunnable__initFields i64 -> i64
-fn DismissTitleProgressBarRunnable__initFields (this)
+# jsig AndroidTitleProgressBar_DismissTitleProgressBarRunnable__initFields i64 -> i64
+fn AndroidTitleProgressBar_DismissTitleProgressBarRunnable__initFields (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig AndroidTitleProgressBar__init_1 i64 i64 -> i64
-fn AndroidTitleProgressBar__init_1 (this p_androidTitleProgressBar)
+# jsig AndroidTitleProgressBar_DismissTitleProgressBarRunnable__init_2 i64 i64 i64 -> i64
+fn AndroidTitleProgressBar_DismissTitleProgressBarRunnable__init_2 (this p_jouter p_androidTitleProgressBar)
     returning i64
     let this = (jI this)
+    let p_jouter = (jI p_jouter)
     let p_androidTitleProgressBar = (jI p_androidTitleProgressBar)
+    (AndroidTitleProgressBar_DismissTitleProgressBarRunnable__uset_jouter this p_jouter)
     local l_androidTitleProgressBar : i64 = p_androidTitleProgressBar
-    (ProgressCanvas__init_0 this)
+    (Object__init_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (AndroidTitleProgressBar__initFields this)
-    (AndroidTitleProgressBar__uset_androidTitleProgressBar this (deref l_androidTitleProgressBar))
+    (AndroidTitleProgressBar_DismissTitleProgressBarRunnable__initFields this)
+    (AndroidTitleProgressBar_DismissTitleProgressBarRunnable__uset_androidTitleProgressBar this (deref l_androidTitleProgressBar))
     return 0:i64
-# jsig AndroidTitleProgressBar__new_1 i64 -> i64
-fn AndroidTitleProgressBar__new_1 (p_androidTitleProgressBar)
+# jsig AndroidTitleProgressBar_DismissTitleProgressBarRunnable__new_2 i64 i64 -> i64
+fn AndroidTitleProgressBar_DismissTitleProgressBarRunnable__new_2 (p_jouter p_androidTitleProgressBar)
     returning i64
+    let p_jouter = (jI p_jouter)
     let p_androidTitleProgressBar = (jI p_androidTitleProgressBar)
-    (AndroidTitleProgressBar__clinit)
-    local this : i64 = (jnew (deref jcid_AndroidTitleProgressBar) (deref jsize_AndroidTitleProgressBar))
-    (AndroidTitleProgressBar__init_1 (deref this) p_androidTitleProgressBar)
+    (AndroidTitleProgressBar_DismissTitleProgressBarRunnable__clinit)
+    local this : i64 = (jnew (deref jcid_AndroidTitleProgressBar_DismissTitleProgressBarRunnable) (deref jsize_AndroidTitleProgressBar_DismissTitleProgressBarRunnable))
+    (AndroidTitleProgressBar_DismissTitleProgressBarRunnable__init_2 (deref this) p_jouter p_androidTitleProgressBar)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AndroidTitleProgressBar__m_run_0 i64 -> i64
-fn AndroidTitleProgressBar__m_run_0 (this)
+# jsig AndroidTitleProgressBar_DismissTitleProgressBarRunnable__m_run_0 i64 -> i64
+fn AndroidTitleProgressBar_DismissTitleProgressBarRunnable__m_run_0 (this)
     returning i64
     let this = (jI this)
     local l_logUtil : i64 = (LogUtil__s_getInstance_0)
@@ -484,7 +496,7 @@ fn AndroidTitleProgressBar__m_run_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     loop ()
-        (jm_onDismissTitleProgressBar_0 (jgetf_progressActivity (AndroidTitleProgressBar__uget_androidTitleProgressBar this)))
+        (jm_onDismissTitleProgressBar_0 (jgetf_progressActivity (AndroidTitleProgressBar_DismissTitleProgressBarRunnable__uget_androidTitleProgressBar this)))
         if ((deref jexc) != 0:i64)
             break;
         break;

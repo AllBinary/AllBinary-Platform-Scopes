@@ -72,10 +72,10 @@ fn UserEmailEventConfiguration__init_1 (this p_hashMap)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (UserEmailEventConfiguration__initFields this)
-    (jm_setName_1__hO this (jm_get_1__hS (deref l_hashMap) (UserEmailEventConfigurationData__sget_NAME)))
+    (jm_setName_1__hO__xString this (jm_get_1__hS (deref l_hashMap) (UserEmailEventConfigurationData__sget_NAME)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setEventListenerClassPath_1__hO this (jm_get_1__hS (deref l_hashMap) (UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH)))
+    (jm_setEventListenerClassPath_1__hO__xString this (jm_get_1__hS (deref l_hashMap) (UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_EMAILLOGGING (LogConfigTypeFactory__s_getInstance_0))))

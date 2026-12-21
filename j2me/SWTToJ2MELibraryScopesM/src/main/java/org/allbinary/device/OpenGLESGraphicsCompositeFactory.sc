@@ -69,8 +69,8 @@ fn OpenGLESGraphicsCompositeFactory__s_getInstance_0 ()
     returning i64
     (OpenGLESGraphicsCompositeFactory__clinit)
     return (OpenGLESGraphicsCompositeFactory__sget_instance)
-# jsig OpenGLESGraphicsCompositeFactory__m_set_1__pO i64 i64 -> i64
-fn OpenGLESGraphicsCompositeFactory__m_set_1__pO (this p_openGLESGraphicsFactory)
+# jsig OpenGLESGraphicsCompositeFactory__m_set_1__pO__xOpenGLESGraphicsFactory i64 i64 -> i64
+fn OpenGLESGraphicsCompositeFactory__m_set_1__pO__xOpenGLESGraphicsFactory (this p_openGLESGraphicsFactory)
     returning i64
     let this = (jI this)
     let p_openGLESGraphicsFactory = (jI p_openGLESGraphicsFactory)

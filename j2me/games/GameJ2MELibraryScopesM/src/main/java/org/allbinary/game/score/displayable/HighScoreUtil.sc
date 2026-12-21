@@ -100,8 +100,8 @@ fn HighScoreUtil__new_7 (p_highScoresFactoryInterface p_highScoresHelper p_abeCl
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig HighScoreUtil__m_setHighScoresArray_1__pA i64 i64 -> i64
-fn HighScoreUtil__m_setHighScoresArray_1__pA (this p_highScoresArray)
+# jsig HighScoreUtil__m_setHighScoresArray_1__pA__xHighScoresA i64 i64 -> i64
+fn HighScoreUtil__m_setHighScoresArray_1__pA__xHighScoresA (this p_highScoresArray)
     returning i64
     let this = (jI this)
     let p_highScoresArray = (jI p_highScoresArray)
@@ -144,12 +144,12 @@ fn HighScoreUtil__m_saveHighScore_0 (this)
     local l_highScores : i64 = 0:i64
     local l_highScoresAsString : i64 = 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N80081 : bool = true
+    local jfirst_N80167 : bool = true
     loop ()
-        if (not (deref jfirst_N80081))
+        if (not (deref jfirst_N80167))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N80081 = false
+        jfirst_N80167 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_highScores = (jr_aget (HighScoreUtil__uget_highScoresArray this) (deref l_index))
@@ -171,8 +171,8 @@ fn HighScoreUtil__m_saveHighScore_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig HighScoreUtil__m_submit_1__pO i64 i64 -> i64
-fn HighScoreUtil__m_submit_1__pO (this p_myCanvas)
+# jsig HighScoreUtil__m_submit_1__pO__xMyCanvas i64 i64 -> i64
+fn HighScoreUtil__m_submit_1__pO__xMyCanvas (this p_myCanvas)
     returning i64
     let this = (jI this)
     let p_myCanvas = (jI p_myCanvas)

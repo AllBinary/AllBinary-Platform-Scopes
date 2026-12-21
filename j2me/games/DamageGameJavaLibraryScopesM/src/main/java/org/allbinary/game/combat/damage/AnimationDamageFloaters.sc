@@ -51,12 +51,12 @@ fn AnimationDamageFloaters__init_4 (this p_layerInterface p_animationInterfaceAr
     (AnimationDamageFloaters__initFields this)
     (AnimationDamageFloaters__uset_animationInterfaceArray this (deref l_animationInterfaceArray))
     local l_index : i64 = (ji ((jr_alen (AnimationDamageFloaters__uget_animationInterfaceArray this)) - 1:i64))
-    local jfirst_N71420 : bool = true
+    local jfirst_N71441 : bool = true
     loop ()
-        if (not (deref jfirst_N71420))
+        if (not (deref jfirst_N71441))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N71420 = false
+        jfirst_N71441 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         (jm_setFrame_1__hI (jr_aget (AnimationDamageFloaters__uget_animationInterfaceArray this) (deref l_index)) (ji ((jm_getSize_0 (jr_aget (AnimationDamageFloaters__uget_animationInterfaceArray this) (deref l_index))) - 1:i64)))
@@ -101,8 +101,8 @@ fn AnimationDamageFloaters__m_add_1__pI (this p_damage)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AnimationDamageFloaters__m_paint_1__pO i64 i64 -> i64
-fn AnimationDamageFloaters__m_paint_1__pO (this p_graphics)
+# jsig AnimationDamageFloaters__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn AnimationDamageFloaters__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -118,12 +118,12 @@ fn AnimationDamageFloaters__m_paint_1__pO (this p_graphics)
         if ((deref jexc) != 0:i64)
             break;
         local l_index : i64 = 0:i64
-        local jfirst_N72148 : bool = true
+        local jfirst_N72169 : bool = true
         loop ()
-            if (not (deref jfirst_N72148))
+            if (not (deref jfirst_N72169))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N72148 = false
+            jfirst_N72169 = false
             if (not (jt (jb ((deref l_index) < (jr_alen (AnimationDamageFloaters__uget_animationInterfaceArray this))))))
                 break;
             local l_animationInterface : i64 = (jr_aget (AnimationDamageFloaters__uget_animationInterfaceArray this) (deref l_index))
@@ -133,7 +133,7 @@ fn AnimationDamageFloaters__m_paint_1__pO (this p_graphics)
                 local l_delta : i64 = (ji ((jm_getFrame_0 (deref l_animationInterface)) * 20:i64))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_paintXY_3__hOII (deref l_animationInterface) (deref l_graphics) (ji ((deref l_x) + (AnimationDamageFloaters__uget_dx this))) (ji ((ji ((deref l_y) - (deref l_delta))) + (AnimationDamageFloaters__uget_dy this))))
+                (jm_paintXY_3__hOII__xGraphics_int_int (deref l_animationInterface) (deref l_graphics) (ji ((deref l_x) + (AnimationDamageFloaters__uget_dx this))) (ji ((ji ((deref l_y) - (deref l_delta))) + (AnimationDamageFloaters__uget_dy this))))
                 if ((deref jexc) != 0:i64)
                     break;
                 (jm_nextFrame_0 (deref l_animationInterface))

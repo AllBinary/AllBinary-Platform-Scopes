@@ -75,8 +75,8 @@ fn CustomLoaderHelperFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CustomLoaderHelperFactory__m_getInstance_2__pOO i64 i64 i64 -> i64
-fn CustomLoaderHelperFactory__m_getInstance_2__pOO (this p_hashMap p_pageContext)
+# jsig CustomLoaderHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext i64 i64 i64 -> i64
+fn CustomLoaderHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext (this p_hashMap p_pageContext)
     returning i64
     let this = (jI this)
     let p_hashMap = (jI p_hashMap)
@@ -86,12 +86,12 @@ fn CustomLoaderHelperFactory__m_getInstance_2__pOO (this p_hashMap p_pageContext
     local l_abeClientInformation : i64 = (ServiceClientInformationInterfaceFactory__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (HelperFactory__s_getInstance_5__hOSSOO (deref l_abeClientInformation) (CustomLoaderHelperFactory__uget_FACTORYNAME this) (CustomLoaderHelperFactory__uget_CLASSNAME this) (deref l_hashMap) (deref l_pageContext))
-# jsig CustomLoaderHelperFactory__m_getInstance_1__pO i64 i64 -> i64
-fn CustomLoaderHelperFactory__m_getInstance_1__pO (this p_abeClientInformation)
+    return (HelperFactory__s_getInstance_5__hOSSOO__xAbeClientInformationInterface_String_String_HashMap_PageContext (deref l_abeClientInformation) (CustomLoaderHelperFactory__uget_FACTORYNAME this) (CustomLoaderHelperFactory__uget_CLASSNAME this) (deref l_hashMap) (deref l_pageContext))
+# jsig CustomLoaderHelperFactory__m_getInstance_1__pO__xAbeClientInformationInterface i64 i64 -> i64
+fn CustomLoaderHelperFactory__m_getInstance_1__pO__xAbeClientInformationInterface (this p_abeClientInformation)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
     local l_abeClientInformation : i64 = p_abeClientInformation
-    return (HelperFactory__s_getInstance_3__hOSS (deref l_abeClientInformation) (CustomLoaderHelperFactory__uget_FACTORYNAME this) (CustomLoaderHelperFactory__sget_CLASSNAME))
+    return (HelperFactory__s_getInstance_3__hOSS__xAbeClientInformationInterface_String_String (deref l_abeClientInformation) (CustomLoaderHelperFactory__uget_FACTORYNAME this) (CustomLoaderHelperFactory__sget_CLASSNAME))
 

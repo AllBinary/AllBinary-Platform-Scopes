@@ -73,8 +73,8 @@ fn TableSearchRequest__m_setKeywords_1__pS (this p_value)
     local l_value : i64 = p_value
     (TableSearchRequest__uset_keywords this (deref l_value))
     return 0:i64
-# jsig TableSearchRequest__m_setParams_1__pO i64 i64 -> i64
-fn TableSearchRequest__m_setParams_1__pO (this p_searchParams)
+# jsig TableSearchRequest__m_setParams_1__pO__xSearchParams i64 i64 -> i64
+fn TableSearchRequest__m_setParams_1__pO__xSearchParams (this p_searchParams)
     returning i64
     let this = (jI this)
     let p_searchParams = (jI p_searchParams)
@@ -133,8 +133,8 @@ fn TableSearchRequest__m_getContentType_0 (this)
     returning i64
     let this = (jI this)
     return (TableSearchRequest__uget_contentType this)
-# jsig TableSearchRequest__m_getFileBaseNameNode_1__pO i64 i64 -> i64
-fn TableSearchRequest__m_getFileBaseNameNode_1__pO (this p_document)
+# jsig TableSearchRequest__m_getFileBaseNameNode_1__pO__xDocument i64 i64 -> i64
+fn TableSearchRequest__m_getFileBaseNameNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)

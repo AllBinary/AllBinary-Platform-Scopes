@@ -57,14 +57,14 @@ fn QuoteRequestEntity__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig QuoteRequestEntity__m_insert_1__pO i64 i64 -> i64
-fn QuoteRequestEntity__m_insert_1__pO (this p_values)
+# jsig QuoteRequestEntity__m_insert_1__pO__xBasicArrayList i64 i64 -> i64
+fn QuoteRequestEntity__m_insert_1__pO__xBasicArrayList (this p_values)
     returning i64
     let this = (jI this)
     let p_values = (jI p_values)
     local l_values : i64 = p_values
     loop ()
-        (AbSqlBean__m_insert_1__hO this (deref l_values))
+        (AbSqlBean__m_insert_1__hO__xBasicArrayList this (deref l_values))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLLOGGING (LogConfigTypeFactory__s_getInstance_0))))
@@ -102,7 +102,7 @@ fn QuoteRequestEntity__m_get_2__pSI (this p_userName p_id)
     (jm_put_2__hSS (deref l_row) (jgetf_ID (QuoteRequestData__s_getInstance_0)) (jr_strOfLong (deref l_id)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_quoteRequestHashMap : i64 = (AbSqlBean__m_getRow_1__hO this (deref l_row))
+    local l_quoteRequestHashMap : i64 = (AbSqlBean__m_getRow_1__hO__xHashMap this (deref l_row))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_quoteRequestHashMap) != 0:i64)))
@@ -233,15 +233,15 @@ fn QuoteRequestEntity__m_dropTable_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_result)
-# jsig QuoteRequestEntity__m_update_2__pSO i64 i64 i64 -> i64
-fn QuoteRequestEntity__m_update_2__pSO (this p_userName p_updatedValues)
+# jsig QuoteRequestEntity__m_update_2__pSO__xString_HashMap i64 i64 i64 -> i64
+fn QuoteRequestEntity__m_update_2__pSO__xString_HashMap (this p_userName p_updatedValues)
     returning i64
     let this = (jI this)
     let p_userName = (jI p_userName)
     let p_updatedValues = (jI p_updatedValues)
     local l_userName : i64 = p_userName
     local l_updatedValues : i64 = p_updatedValues
-    (AbSqlBean__m_updateWhere_3__hSSO this (UserData__sget_USERNAME) (deref l_userName) (deref l_updatedValues))
+    (AbSqlBean__m_updateWhere_3__hSSO__xString_String_HashMap this (UserData__sget_USERNAME) (deref l_userName) (deref l_updatedValues))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

@@ -65,8 +65,8 @@ fn AnimationFrameToImageUtil__s_getInstance_0 ()
     returning i64
     (AnimationFrameToImageUtil__clinit)
     return (AnimationFrameToImageUtil__sget_instance)
-# jsig AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO i64 i64 i64 i64 -> i64
-fn AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO (this p_width p_height p_animationInterface)
+# jsig AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animation i64 i64 i64 i64 -> i64
+fn AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animation (this p_width p_height p_animationInterface)
     returning i64
     let this = (jI this)
     let p_width = (jI p_width)
@@ -86,15 +86,15 @@ fn AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO (this p_width p_hei
     (jm_translate_2__hII (deref l_graphics) (deref l_tranlateX) (deref l_tranlateY))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paintXY_3__hOII (deref l_animationInterface) (deref l_graphics) 0:i64 0:i64)
+    (jm_paintXY_3__hOII__xGraphics_int_int (deref l_animationInterface) (deref l_graphics) 0:i64 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_translate_2__hII (deref l_graphics) (ji (0:i64 - (deref l_tranlateX))) (ji (0:i64 - (deref l_tranlateY))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_image)
-# jsig AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO i64 i64 i64 i64 -> i64
-fn AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO (this p_width p_height p_animationInterface)
+# jsig AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO__xint_int_Animation i64 i64 i64 i64 -> i64
+fn AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO__xint_int_Animation (this p_width p_height p_animationInterface)
     returning i64
     let this = (jI this)
     let p_width = (jI p_width)
@@ -109,7 +109,7 @@ fn AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO (this p_width p_height p_a
     local l_graphics : i64 = (jm_getGraphics_0 (deref l_image))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paintXY_3__hOII (deref l_animationInterface) (deref l_graphics) 0:i64 0:i64)
+    (jm_paintXY_3__hOII__xGraphics_int_int (deref l_animationInterface) (deref l_graphics) 0:i64 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_image)

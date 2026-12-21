@@ -58,7 +58,7 @@ fn UserView__new_1 (p_transformInfoInterface)
 fn UserView__m_addDomNodeInterfaces_0 (this)
     returning i64
     let this = (jI this)
-    (jm_addDomNodeInterface_1__hO this (UserDomNode__new_1 (UserView__uget_user this)))
+    (jm_addDomNodeInterface_1__hO__xDomNodeInterface this (UserDomNode__new_1 (UserView__uget_user this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

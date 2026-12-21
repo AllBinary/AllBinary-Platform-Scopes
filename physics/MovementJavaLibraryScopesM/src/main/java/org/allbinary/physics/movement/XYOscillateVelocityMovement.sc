@@ -59,13 +59,13 @@ fn XYOscillateVelocityMovement__new_3 (p_speedBasicDecimal p_oscillateMin p_osci
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig XYOscillateVelocityMovement__m_process_1__pO i64 i64 -> i64
-fn XYOscillateVelocityMovement__m_process_1__pO (this p_layer)
+# jsig XYOscillateVelocityMovement__m_process_1__pO__xAllBinaryGameLayer i64 i64 -> i64
+fn XYOscillateVelocityMovement__m_process_1__pO__xAllBinaryGameLayer (this p_layer)
     returning i64
     let this = (jI this)
     let p_layer = (jI p_layer)
     local l_layer : i64 = p_layer
-    (BasicConstantVelocityMovement__m_process_1__hO this (deref l_layer))
+    (BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer this (deref l_layer))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((XYOscillateVelocityMovement__uget_oscillate this) < (XYOscillateVelocityMovement__uget_oscillateMin this))))

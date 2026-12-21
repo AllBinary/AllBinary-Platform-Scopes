@@ -117,8 +117,8 @@ fn Tokenizer__m_getInsideSep_1__pS (this p_string)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_tokenList)
-# jsig Tokenizer__m_getTokensFromString_2__pSO i64 i64 i64 -> i64
-fn Tokenizer__m_getTokensFromString_2__pSO (this p_string p_tokenVector)
+# jsig Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList i64 i64 i64 -> i64
+fn Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList (this p_string p_tokenVector)
     returning i64
     let this = (jI this)
     let p_string = (jI p_string)
@@ -151,8 +151,8 @@ fn Tokenizer__m_getTokensFromString_2__pSO (this p_string p_tokenVector)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_tokenVector)
-# jsig Tokenizer__m_getTokens_1__pO i64 i64 -> i64
-fn Tokenizer__m_getTokens_1__pO (this p_stringVector)
+# jsig Tokenizer__m_getTokens_1__pO__xBasicArrayList i64 i64 -> i64
+fn Tokenizer__m_getTokens_1__pO__xBasicArrayList (this p_stringVector)
     returning i64
     let this = (jI this)
     let p_stringVector = (jI p_stringVector)
@@ -168,12 +168,12 @@ fn Tokenizer__m_getTokens_1__pO (this p_stringVector)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N69647 : bool = true
+    local jfirst_N70873 : bool = true
     loop ()
-        if (not (deref jfirst_N69647))
+        if (not (deref jfirst_N70873))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N69647 = false
+        jfirst_N70873 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_string = (jr_aget (jgetf_objectArray (deref l_stringVector)) (deref l_index))

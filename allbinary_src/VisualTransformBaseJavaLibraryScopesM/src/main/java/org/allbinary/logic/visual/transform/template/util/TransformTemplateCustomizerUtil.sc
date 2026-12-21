@@ -105,34 +105,34 @@ fn TransformTemplateCustomizerUtil__m_getPageNameHack_2__pSS (this p_viewName p_
     local l_hashMap : i64 = (jm_createHashMap_0 (StdUtil__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_put_2__hAA (deref l_hashMap) (do (let ja1 = (jr_newArray 1:i64)) (jr_aput ja1 0:i64 (jr_concat (deref l_viewName) (deref l_SPACE))) ja1) (deref l_ONE_EMPTY_STRING_ARRAY))
+    (jm_put_2__hAA__xStringA_StringA (deref l_hashMap) (do (let ja1 = (jr_newArray 1:i64)) (jr_aput ja1 0:i64 (jr_concat (deref l_viewName) (deref l_SPACE))) ja1) (deref l_ONE_EMPTY_STRING_ARRAY))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_put_2__hAA (deref l_hashMap) (do (let ja2 = (jr_newArray 1:i64)) (jr_aput ja2 0:i64 (jr_concat (deref l_storeName) (deref l_SPACE))) ja2) (deref l_ONE_EMPTY_STRING_ARRAY))
+    (jm_put_2__hAA__xStringA_StringA (deref l_hashMap) (do (let ja2 = (jr_newArray 1:i64)) (jr_aput ja2 0:i64 (jr_concat (deref l_storeName) (deref l_SPACE))) ja2) (deref l_ONE_EMPTY_STRING_ARRAY))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_put_2__hAA (deref l_hashMap) (do (let ja3 = (jr_newArray 1:i64)) (jr_aput ja3 0:i64 (TransformTemplateCustomizerUtil__uget_CUSTOMIZER_NAME this)) ja3) (deref l_ONE_EMPTY_STRING_ARRAY))
+    (jm_put_2__hAA__xStringA_StringA (deref l_hashMap) (do (let ja3 = (jr_newArray 1:i64)) (jr_aput ja3 0:i64 (TransformTemplateCustomizerUtil__uget_CUSTOMIZER_NAME this)) ja3) (deref l_ONE_EMPTY_STRING_ARRAY))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_put_2__hAA (deref l_hashMap) (do (let ja4 = (jr_newArray 1:i64)) (jr_aput ja4 0:i64 (TransformTemplateCustomizerUtil__uget_BODY_VIEWNAMEKEY this)) ja4) (deref l_ONE_EMPTY_STRING_ARRAY))
+    (jm_put_2__hAA__xStringA_StringA (deref l_hashMap) (do (let ja4 = (jr_newArray 1:i64)) (jr_aput ja4 0:i64 (TransformTemplateCustomizerUtil__uget_BODY_VIEWNAMEKEY this)) ja4) (deref l_ONE_EMPTY_STRING_ARRAY))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_put_2__hAA (deref l_hashMap) (do (let ja5 = (jr_newArray 1:i64)) (jr_aput ja5 0:i64 (TransformTemplateCustomizerUtil__uget_TITLE_VIEWNAMEKEY this)) ja5) (deref l_ONE_EMPTY_STRING_ARRAY))
+    (jm_put_2__hAA__xStringA_StringA (deref l_hashMap) (do (let ja5 = (jr_newArray 1:i64)) (jr_aput ja5 0:i64 (TransformTemplateCustomizerUtil__uget_TITLE_VIEWNAMEKEY this)) ja5) (deref l_ONE_EMPTY_STRING_ARRAY))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_put_2__hAA (deref l_hashMap) (do (let ja6 = (jr_newArray 1:i64)) (jr_aput ja6 0:i64 (TransformTemplateCustomizerUtil__uget_GLOBALS_NEW this)) ja6) (deref l_ONE_EMPTY_STRING_ARRAY))
+    (jm_put_2__hAA__xStringA_StringA (deref l_hashMap) (do (let ja6 = (jr_newArray 1:i64)) (jr_aput ja6 0:i64 (TransformTemplateCustomizerUtil__uget_GLOBALS_NEW this)) ja6) (deref l_ONE_EMPTY_STRING_ARRAY))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_put_2__hAA (deref l_hashMap) (do (let ja7 = (jr_newArray 1:i64)) (jr_aput ja7 0:i64 (TransformTemplateCustomizerUtil__uget_GLOBALS_INSERT this)) ja7) (deref l_ONE_EMPTY_STRING_ARRAY))
+    (jm_put_2__hAA__xStringA_StringA (deref l_hashMap) (do (let ja7 = (jr_newArray 1:i64)) (jr_aput ja7 0:i64 (TransformTemplateCustomizerUtil__uget_GLOBALS_INSERT this)) ja7) (deref l_ONE_EMPTY_STRING_ARRAY))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_put_2__hAA (deref l_hashMap) (do (let ja8 = (jr_newArray 1:i64)) (jr_aput ja8 0:i64 (TransformTemplateCustomizerUtil__uget_GLOBALS_DELETE this)) ja8) (deref l_ONE_EMPTY_STRING_ARRAY))
+    (jm_put_2__hAA__xStringA_StringA (deref l_hashMap) (do (let ja8 = (jr_newArray 1:i64)) (jr_aput ja8 0:i64 (TransformTemplateCustomizerUtil__uget_GLOBALS_DELETE this)) ja8) (deref l_ONE_EMPTY_STRING_ARRAY))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_put_2__hAA (deref l_hashMap) (do (let ja9 = (jr_newArray 1:i64)) (jr_aput ja9 0:i64 (TransformTemplateCustomizerUtil__uget_GLOBALS_EDIT this)) ja9) (deref l_ONE_EMPTY_STRING_ARRAY))
+    (jm_put_2__hAA__xStringA_StringA (deref l_hashMap) (do (let ja9 = (jr_newArray 1:i64)) (jr_aput ja9 0:i64 (TransformTemplateCustomizerUtil__uget_GLOBALS_EDIT this)) ja9) (deref l_ONE_EMPTY_STRING_ARRAY))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_put_2__hAA (deref l_hashMap) (do (let ja10 = (jr_newArray 1:i64)) (jr_aput ja10 0:i64 (TransformTemplateCustomizerUtil__uget_GLOBALS_UPDATE this)) ja10) (deref l_ONE_EMPTY_STRING_ARRAY))
+    (jm_put_2__hAA__xStringA_StringA (deref l_hashMap) (do (let ja10 = (jr_newArray 1:i64)) (jr_aput ja10 0:i64 (TransformTemplateCustomizerUtil__uget_GLOBALS_UPDATE this)) ja10) (deref l_ONE_EMPTY_STRING_ARRAY))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_replace : i64 = 0:i64

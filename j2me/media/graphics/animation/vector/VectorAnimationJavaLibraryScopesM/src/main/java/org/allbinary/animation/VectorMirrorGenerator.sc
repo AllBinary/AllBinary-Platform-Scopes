@@ -73,8 +73,8 @@ fn VectorMirrorGenerator__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig VectorMirrorGenerator__m_getInstance_2__pAI i64 i64 i64 -> i64
-fn VectorMirrorGenerator__m_getInstance_2__pAI (this p_points p_width)
+# jsig VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int i64 i64 i64 -> i64
+fn VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int (this p_points p_width)
     returning i64
     let this = (jI this)
     let p_points = (jI p_points)
@@ -123,7 +123,7 @@ fn VectorMirrorGenerator__m_getInstance_2__pAI (this p_points p_width)
                 repeat;
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_add_1__hO (deref l_pointsBasicArrayList) (deref l_pointBasicArrayList))
+            (jm_add_1__hO__xBasicArrayList (deref l_pointsBasicArrayList) (deref l_pointBasicArrayList))
             if ((deref jexc) != 0:i64)
                 break;
             repeat;
@@ -138,13 +138,13 @@ fn VectorMirrorGenerator__m_getInstance_2__pAI (this p_points p_width)
             jfirst_N69097 = false
             if (not (jt (jb ((deref l_index) < (jr_alen (deref l_points))))))
                 break;
-            (jm_add_1__hU (deref l_pointsBasicArrayList) (jm_getInstance_2__hOI this (jr_aget (jgetf_objectArray (deref l_pointsBasicArrayList)) (deref l_index)) (deref l_width)))
+            (jm_add_1__hU (deref l_pointsBasicArrayList) (jm_getInstance_2__hOI__xBasicArrayList_int this (jr_aget (jgetf_objectArray (deref l_pointsBasicArrayList)) (deref l_index)) (deref l_width)))
             if ((deref jexc) != 0:i64)
                 break;
             repeat;
         if ((deref jexc) != 0:i64)
             break;
-        local l_newPoints : i64 = (jm_toAnimationArrayFromListOfPointList_1__hO (VectorMirrorGenerator__uget_vectorAnimationUtil this) (deref l_pointsBasicArrayList))
+        local l_newPoints : i64 = (jm_toAnimationArrayFromListOfPointList_1__hO__xBasicArrayList (VectorMirrorGenerator__uget_vectorAnimationUtil this) (deref l_pointsBasicArrayList))
         if ((deref jexc) != 0:i64)
             break;
         return (deref l_newPoints)
@@ -161,8 +161,8 @@ fn VectorMirrorGenerator__m_getInstance_2__pAI (this p_points p_width)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig VectorMirrorGenerator__m_getInstance_2__pOI i64 i64 i64 -> i64
-fn VectorMirrorGenerator__m_getInstance_2__pOI (this p_pointBasicArrayList p_width)
+# jsig VectorMirrorGenerator__m_getInstance_2__pOI__xBasicArrayList_int i64 i64 i64 -> i64
+fn VectorMirrorGenerator__m_getInstance_2__pOI__xBasicArrayList_int (this p_pointBasicArrayList p_width)
     returning i64
     let this = (jI this)
     let p_pointBasicArrayList = (jI p_pointBasicArrayList)

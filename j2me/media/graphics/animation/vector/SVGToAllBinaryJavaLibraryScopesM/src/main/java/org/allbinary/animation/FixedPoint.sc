@@ -55,15 +55,15 @@ fn FixedPoint__s_getInstance_0 ()
     returning i64
     (FixedPoint__clinit)
     return (FixedPoint__sget_instance)
-# jsig FixedPoint__m_toFixed_1__pD i64 i64 -> i64
-fn FixedPoint__m_toFixed_1__pD (this p_val)
+# jsig FixedPoint__m_toFixed_1__pD__xdouble i64 i64 -> i64
+fn FixedPoint__m_toFixed_1__pD__xdouble (this p_val)
     returning i64
     let this = (jI this)
     let p_val = (jI p_val)
     local l_val : i64 = p_val
     return (jr_d2i (jd ((jf (deref l_val)) * (jf (jd 65536.0:f64)))))
-# jsig FixedPoint__m_toFixed_1__pD i64 i64 -> i64
-fn FixedPoint__m_toFixed_1__pD (this p_val)
+# jsig FixedPoint__m_toFixed_1__pD__xfloat i64 i64 -> i64
+fn FixedPoint__m_toFixed_1__pD__xfloat (this p_val)
     returning i64
     let this = (jI this)
     let p_val = (jI p_val)

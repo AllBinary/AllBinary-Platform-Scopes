@@ -83,21 +83,21 @@ fn CustomMapGenerator__m_copyMapIntoCustomMap_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (ji ((jr_alen (deref l_mapArray)) - 1:i64))
-    local jfirst_N77438 : bool = true
+    local jfirst_N77459 : bool = true
     loop ()
-        if (not (deref jfirst_N77438))
+        if (not (deref jfirst_N77459))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N77438 = false
+        jfirst_N77459 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         local l_index2 : i64 = (deref l_startIndex2)
-        local jfirst_N77446 : bool = true
+        local jfirst_N77467 : bool = true
         loop ()
-            if (not (deref jfirst_N77446))
+            if (not (deref jfirst_N77467))
                 l_index2 = (ji ((deref l_index2) - 1:i64))
                 _;
-            jfirst_N77446 = false
+            jfirst_N77467 = false
             if (not (jt (jb ((deref l_index2) >= 0:i64))))
                 break;
             (jr_aset (jr_aget (CustomMapGenerator__uget_customMapArray this) (deref l_index)) (deref l_index2) (jm_getCustomType_3__hIIU this (deref l_index2) (deref l_index) (jr_aget (jr_aget (deref l_mapArray) (deref l_index)) (deref l_index2))))
@@ -129,8 +129,8 @@ fn CustomMapGenerator__m_getCustomType_3__pIII (this p_column p_row p_currentTyp
     local l_cellPosition : i64 = (jm_getAt_2__hII (deref l_geographicMapCellPositionFactory) (deref l_column) (deref l_row))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    if (jt (jm_isCellPositionWithDrop_1__hO (CustomMapGenerator__uget_dropCellPositionHistory this) (deref l_cellPosition)))
-        local l_layer : i64 = (jm_getLayerInterface_1__hO (CustomMapGenerator__uget_dropCellPositionHistory this) (deref l_cellPosition))
+    if (jt (jm_isCellPositionWithDrop_1__hO__xCellPosition (CustomMapGenerator__uget_dropCellPositionHistory this) (deref l_cellPosition)))
+        local l_layer : i64 = (jm_getLayerInterface_1__hO__xCellPosition (CustomMapGenerator__uget_dropCellPositionHistory this) (deref l_cellPosition))
         if ((deref jexc) != 0:i64)
             return 0:i64
         if (jt (jb ((deref l_layer) == (AllBinaryLayer__sget_NULL_ALLBINARY_LAYER))))

@@ -66,8 +66,8 @@ fn ByteUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ByteUtil__m_xor_2__pAI i64 i64 i64 -> i64
-fn ByteUtil__m_xor_2__pAI (this p_array p_mask)
+# jsig ByteUtil__m_xor_2__pAI__xbyteA_byte i64 i64 i64 -> i64
+fn ByteUtil__m_xor_2__pAI__xbyteA_byte (this p_array p_mask)
     returning i64
     let this = (jI this)
     let p_array = (jI p_array)
@@ -95,8 +95,8 @@ fn ByteUtil__m_xor_2__pAI (this p_array p_mask)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_bytes)
-# jsig ByteUtil__m_not_1__pA i64 i64 -> i64
-fn ByteUtil__m_not_1__pA (this p_array)
+# jsig ByteUtil__m_not_1__pA__xbyteA i64 i64 -> i64
+fn ByteUtil__m_not_1__pA__xbyteA (this p_array)
     returning i64
     let this = (jI this)
     let p_array = (jI p_array)
@@ -118,8 +118,8 @@ fn ByteUtil__m_not_1__pA (this p_array)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_bytes)
-# jsig ByteUtil__m_xorByte_2__pAI i64 i64 i64 -> i64
-fn ByteUtil__m_xorByte_2__pAI (this p_array p_index)
+# jsig ByteUtil__m_xorByte_2__pAI__xbyteA_int i64 i64 i64 -> i64
+fn ByteUtil__m_xorByte_2__pAI__xbyteA_int (this p_array p_index)
     returning i64
     let this = (jI this)
     let p_array = (jI p_array)
@@ -151,9 +151,9 @@ fn ByteUtil__m_xorByte_2__pAI (this p_array p_index)
     if (jt (jb ((deref l_index) == 7:i64)))
         l_mask = (jr_i8 -127:i64)
         _;
-    return (jm_xor_2__hAI this (deref l_array) (deref l_mask))
-# jsig ByteUtil__m_compare_2__pAA i64 i64 i64 -> i64
-fn ByteUtil__m_compare_2__pAA (this p_newByteArray p_oldByteArray)
+    return (jm_xor_2__hAI__xbyteA_byte this (deref l_array) (deref l_mask))
+# jsig ByteUtil__m_compare_2__pAA__xbyteA_byteA i64 i64 i64 -> i64
+fn ByteUtil__m_compare_2__pAA__xbyteA_byteA (this p_newByteArray p_oldByteArray)
     returning i64
     let this = (jI this)
     let p_newByteArray = (jI p_newByteArray)
@@ -180,8 +180,8 @@ fn ByteUtil__m_compare_2__pAA (this p_newByteArray p_oldByteArray)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 1:i64
-# jsig ByteUtil__m_compareWithStats_4__pAIAA i64 i64 i64 i64 i64 -> i64
-fn ByteUtil__m_compareWithStats_4__pAIAA (this p_newByteArray p_newSize p_oldByteArray p_stats)
+# jsig ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA i64 i64 i64 i64 i64 -> i64
+fn ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA (this p_newByteArray p_newSize p_oldByteArray p_stats)
     returning i64
     let this = (jI this)
     let p_newByteArray = (jI p_newByteArray)

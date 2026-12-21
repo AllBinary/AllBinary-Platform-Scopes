@@ -85,8 +85,8 @@ fn RaceTrackInfo__m_getId_0 (this)
     returning i64
     let this = (jI this)
     return (RaceTrackInfo__uget_id this)
-# jsig RaceTrackInfo__m_setId_1__pO i64 i64 -> i64
-fn RaceTrackInfo__m_setId_1__pO (this p_id)
+# jsig RaceTrackInfo__m_setId_1__pO__xInteger i64 i64 -> i64
+fn RaceTrackInfo__m_setId_1__pO__xInteger (this p_id)
     returning i64
     let this = (jI this)
     let p_id = (jI p_id)
@@ -150,8 +150,8 @@ fn RaceTrackInfo__m_getForegroundBasicColor_0 (this)
     returning i64
     let this = (jI this)
     return (RaceTrackInfo__uget_foregroundBasicColor this)
-# jsig RaceTrackInfo__m_setForegroundBasicColor_1__pO i64 i64 -> i64
-fn RaceTrackInfo__m_setForegroundBasicColor_1__pO (this p_foregroundBasicColor)
+# jsig RaceTrackInfo__m_setForegroundBasicColor_1__pO__xBasicColor i64 i64 -> i64
+fn RaceTrackInfo__m_setForegroundBasicColor_1__pO__xBasicColor (this p_foregroundBasicColor)
     returning i64
     let this = (jI this)
     let p_foregroundBasicColor = (jI p_foregroundBasicColor)
@@ -163,8 +163,8 @@ fn RaceTrackInfo__m_getBackgroundBasicColor_0 (this)
     returning i64
     let this = (jI this)
     return (RaceTrackInfo__uget_backgroundBasicColor this)
-# jsig RaceTrackInfo__m_setBackgroundBasicColor_1__pO i64 i64 -> i64
-fn RaceTrackInfo__m_setBackgroundBasicColor_1__pO (this p_backgroundBasicColor)
+# jsig RaceTrackInfo__m_setBackgroundBasicColor_1__pO__xBasicColor i64 i64 -> i64
+fn RaceTrackInfo__m_setBackgroundBasicColor_1__pO__xBasicColor (this p_backgroundBasicColor)
     returning i64
     let this = (jI this)
     let p_backgroundBasicColor = (jI p_backgroundBasicColor)
@@ -176,8 +176,8 @@ fn RaceTrackInfo__m_getRaceTrackFrictionProperties_0 (this)
     returning i64
     let this = (jI this)
     return (RaceTrackInfo__uget_raceTrackFrictionProperties this)
-# jsig RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO i64 i64 -> i64
-fn RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO (this p_raceTrackFrictionProperties)
+# jsig RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO__xRaceTrackFrictionProperties i64 i64 -> i64
+fn RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO__xRaceTrackFrictionProperties (this p_raceTrackFrictionProperties)
     returning i64
     let this = (jI this)
     let p_raceTrackFrictionProperties = (jI p_raceTrackFrictionProperties)

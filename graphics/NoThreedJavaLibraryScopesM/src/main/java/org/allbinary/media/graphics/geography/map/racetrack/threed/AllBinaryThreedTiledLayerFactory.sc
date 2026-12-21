@@ -65,8 +65,8 @@ fn AllBinaryThreedTiledLayerFactory__s_getInstance_0 ()
     returning i64
     (AllBinaryThreedTiledLayerFactory__clinit)
     return (AllBinaryThreedTiledLayerFactory__sget_instance)
-# jsig AllBinaryThreedTiledLayerFactory__m_getInstance_2__pOO i64 i64 i64 -> i64
-fn AllBinaryThreedTiledLayerFactory__m_getInstance_2__pOO (this p_raceTrackInfo p_raceTrackData)
+# jsig AllBinaryThreedTiledLayerFactory__m_getInstance_2__pOO__xRaceTrackInfo_RaceTrackData i64 i64 i64 -> i64
+fn AllBinaryThreedTiledLayerFactory__m_getInstance_2__pOO__xRaceTrackInfo_RaceTrackData (this p_raceTrackInfo p_raceTrackData)
     returning i64
     let this = (jI this)
     let p_raceTrackInfo = (jI p_raceTrackInfo)

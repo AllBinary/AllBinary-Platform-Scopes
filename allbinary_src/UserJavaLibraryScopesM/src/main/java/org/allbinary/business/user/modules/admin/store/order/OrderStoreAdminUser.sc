@@ -68,21 +68,21 @@ fn OrderStoreAdminUser__new_1 (p_userHashMap)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig OrderStoreAdminUser__m_validateSession_1__pO i64 i64 -> i64
-fn OrderStoreAdminUser__m_validateSession_1__pO (this p_weblisketSession)
+# jsig OrderStoreAdminUser__m_validateSession_1__pO__xWeblisketSessionInterface i64 i64 -> i64
+fn OrderStoreAdminUser__m_validateSession_1__pO__xWeblisketSessionInterface (this p_weblisketSession)
     returning i64
     let this = (jI this)
     let p_weblisketSession = (jI p_weblisketSession)
     local l_weblisketSession : i64 = p_weblisketSession
-    (User__m_validateSession_1__hO this (deref l_weblisketSession))
+    (User__m_validateSession_1__hO__xWeblisketSessionInterface this (deref l_weblisketSession))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_updateSession_1__hO this (deref l_weblisketSession))
+    (jm_updateSession_1__hO__xWeblisketSessionInterface this (deref l_weblisketSession))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OrderStoreAdminUser__m_updateSession_1__pO i64 i64 -> i64
-fn OrderStoreAdminUser__m_updateSession_1__pO (this p_weblisketSession)
+# jsig OrderStoreAdminUser__m_updateSession_1__pO__xWeblisketSessionInterface i64 i64 -> i64
+fn OrderStoreAdminUser__m_updateSession_1__pO__xWeblisketSessionInterface (this p_weblisketSession)
     returning i64
     let this = (jI this)
     let p_weblisketSession = (jI p_weblisketSession)

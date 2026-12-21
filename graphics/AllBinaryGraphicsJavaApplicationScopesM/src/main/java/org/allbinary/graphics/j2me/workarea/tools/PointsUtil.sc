@@ -65,8 +65,8 @@ fn PointsUtil__s_getInstance_0 ()
     returning i64
     (PointsUtil__clinit)
     return (PointsUtil__sget_instance)
-# jsig PointsUtil__m_doTransforms_3__pOOO i64 i64 i64 i64 -> i64
-fn PointsUtil__m_doTransforms_3__pOOO (this p_pointVector p_angle p_fulcrumPoint)
+# jsig PointsUtil__m_doTransforms_3__pOOO__xBasicArrayList_Double_GPoint i64 i64 i64 i64 -> i64
+fn PointsUtil__m_doTransforms_3__pOOO__xBasicArrayList_Double_GPoint (this p_pointVector p_angle p_fulcrumPoint)
     returning i64
     let this = (jI this)
     let p_pointVector = (jI p_pointVector)

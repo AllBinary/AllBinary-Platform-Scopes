@@ -52,8 +52,8 @@ fn CategoryPropertiesView__new_1 (p_categoryPropertiesInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CategoryPropertiesView__m_toXmlNode_1__pO i64 i64 -> i64
-fn CategoryPropertiesView__m_toXmlNode_1__pO (this p_document)
+# jsig CategoryPropertiesView__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn CategoryPropertiesView__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)

@@ -77,13 +77,13 @@ fn ImageComparisonWorker__m_setRunning_1__pZ (this p_running)
     local l_running : i64 = p_running
     (ImageComparisonWorker__uset_running this (deref l_running))
     return 0:i64
-# jsig ImageComparisonWorker__m_onCaptureEvent_1__pO i64 i64 -> i64
-fn ImageComparisonWorker__m_onCaptureEvent_1__pO (this p_capturedImageWorkerResultsEvent)
+# jsig ImageComparisonWorker__m_onCaptureEvent_1__pO__xCapturedImageWorkerResultsEvent i64 i64 -> i64
+fn ImageComparisonWorker__m_onCaptureEvent_1__pO__xCapturedImageWorkerResultsEvent (this p_capturedImageWorkerResultsEvent)
     returning i64
     let this = (jI this)
     let p_capturedImageWorkerResultsEvent = (jI p_capturedImageWorkerResultsEvent)
     local l_capturedImageWorkerResultsEvent : i64 = p_capturedImageWorkerResultsEvent
-    (jm_add_1__hO (ImageComparisonWorker__uget_bufferedImageVector this) (deref l_capturedImageWorkerResultsEvent))
+    (jm_add_1__hO__xCapturedImageWorkerResultsEvent (ImageComparisonWorker__uget_bufferedImageVector this) (deref l_capturedImageWorkerResultsEvent))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((jm_size_0 (ImageComparisonWorker__uget_bufferedImageVector this)) > 1:i64)))
@@ -92,13 +92,13 @@ fn ImageComparisonWorker__m_onCaptureEvent_1__pO (this p_capturedImageWorkerResu
             return 0:i64
         _;
     return 0:i64
-# jsig ImageComparisonWorker__m_onEvent_1__pO i64 i64 -> i64
-fn ImageComparisonWorker__m_onEvent_1__pO (this p_allBinaryEventObject)
+# jsig ImageComparisonWorker__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn ImageComparisonWorker__m_onEvent_1__pO__xAllBinaryEventObject (this p_allBinaryEventObject)
     returning i64
     let this = (jI this)
     let p_allBinaryEventObject = (jI p_allBinaryEventObject)
     local l_allBinaryEventObject : i64 = p_allBinaryEventObject
-    (jm_onCaptureEvent_1__hO this (deref l_allBinaryEventObject))
+    (jm_onCaptureEvent_1__hO__xCapturedImageWorkerResultsEvent this (deref l_allBinaryEventObject))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -139,13 +139,13 @@ fn ImageComparisonWorker__m_run_0 (this)
                 local l_imageComparisonResultFrameCacheable : i64 = (ImageComparisonResultFrameCacheable__new_2 (deref l_imageComparisonResult) (deref l_frame))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_add_1__hO (ImageComparisonResultCacheSingleton__s_getInstance_0) (deref l_imageComparisonResultFrameCacheable))
+                (jm_add_1__hO__xImageComparisonResultFrameCacheable (ImageComparisonResultCacheSingleton__s_getInstance_0) (deref l_imageComparisonResultFrameCacheable))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_fireEvent_1__hO this (ImageComparisonResultsEvent__new_2 this (deref l_imageComparisonResult)))
+                (jm_fireEvent_1__hO__xImageComparisonResultsEvent this (ImageComparisonResultsEvent__new_2 this (deref l_imageComparisonResult)))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_putF_3__hSOS (ImageComparisonWorker__uget_logUtil this) (jm_toString_0 (jm_appendlong_1__hO (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "Image Comparison Result: ")) (jm_toString_0 (deref l_imageComparisonResult))) (jr_str " for frame: ")) (deref l_frame))) this (jgetf_RUN (ImageComparisonWorker__uget_commonStrings this)))
+                (jm_putF_3__hSOS (ImageComparisonWorker__uget_logUtil this) (jm_toString_0 (jm_appendlong_1__hO__xLong (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "Image Comparison Result: ")) (jm_toString_0 (deref l_imageComparisonResult))) (jr_str " for frame: ")) (deref l_frame))) this (jgetf_RUN (ImageComparisonWorker__uget_commonStrings this)))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;

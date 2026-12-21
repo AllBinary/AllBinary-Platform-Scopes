@@ -100,8 +100,8 @@ fn HorizontalScreenPatrolAI__new_3 (p_hashtable p_ownerLayerInterface p_gameInpu
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig HorizontalScreenPatrolAI__m_processAI_1__pO i64 i64 -> i64
-fn HorizontalScreenPatrolAI__m_processAI_1__pO (this p_allBinaryLayerManager)
+# jsig HorizontalScreenPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn HorizontalScreenPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager (this p_allBinaryLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)

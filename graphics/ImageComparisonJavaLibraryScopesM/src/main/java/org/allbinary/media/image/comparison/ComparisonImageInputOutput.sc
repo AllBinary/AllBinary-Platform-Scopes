@@ -65,8 +65,8 @@ fn ComparisonImageInputOutput__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ComparisonImageInputOutput__m_save_1__pO i64 i64 -> i64
-fn ComparisonImageInputOutput__m_save_1__pO (this p_frame)
+# jsig ComparisonImageInputOutput__m_save_1__pO__xLong i64 i64 -> i64
+fn ComparisonImageInputOutput__m_save_1__pO__xLong (this p_frame)
     returning i64
     let this = (jI this)
     let p_frame = (jI p_frame)
@@ -75,7 +75,7 @@ fn ComparisonImageInputOutput__m_save_1__pO (this p_frame)
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_frame) > 0:i64)))
-        local l_imageComparisonResultFrameCacheable : i64 = (jm_get_1__hO (ImageComparisonResultCacheSingleton__s_getInstance_0) (deref l_frame))
+        local l_imageComparisonResultFrameCacheable : i64 = (jm_get_1__hO__xLong (ImageComparisonResultCacheSingleton__s_getInstance_0) (deref l_frame))
         if ((deref jexc) != 0:i64)
             return 0:i64
         if (jt (jb ((deref l_imageComparisonResultFrameCacheable) != 0:i64)))
@@ -98,8 +98,8 @@ fn ComparisonImageInputOutput__m_save_1__pO (this p_frame)
             return 0:i64
         _;
     return 0:i64
-# jsig ComparisonImageInputOutput__m_save_2__pOO i64 i64 i64 -> i64
-fn ComparisonImageInputOutput__m_save_2__pOO (this p_imageComparisonResult p_frame)
+# jsig ComparisonImageInputOutput__m_save_2__pOO__xImageComparisonResult_Long i64 i64 i64 -> i64
+fn ComparisonImageInputOutput__m_save_2__pOO__xImageComparisonResult_Long (this p_imageComparisonResult p_frame)
     returning i64
     let this = (jI this)
     let p_imageComparisonResult = (jI p_imageComparisonResult)
@@ -151,7 +151,7 @@ fn ComparisonImageInputOutput__m_save_2__pOO (this p_imageComparisonResult p_fra
     local l_filePath2 : i64 = (jm_toString_0 (deref l_filePathStringBuffer2))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_bufferedImageCacheables : i64 = (ChangedPixelsUtil__s_generateBufferedImageChacheables_1__hO (deref l_imageComparisonResult))
+    local l_bufferedImageCacheables : i64 = (ChangedPixelsUtil__s_generateBufferedImageChacheables_1__hO__xImageComparisonResult (deref l_imageComparisonResult))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_putF_3__hSOS (ComparisonImageInputOutput__uget_logUtil this) (jr_concat (jr_str "Comparison Image File Path 1: ") (deref l_filePath1)) this (jgetf_SAVE (deref l_commonStrings)))

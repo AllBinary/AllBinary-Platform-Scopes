@@ -47,8 +47,8 @@ fn AllBinaryOrientationSensor__initFields (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AllBinaryOrientationSensor__m_setListener_1__pO i64 i64 -> i64
-fn AllBinaryOrientationSensor__m_setListener_1__pO (this p_completeMotionGestureInputEventListenerInterface)
+# jsig AllBinaryOrientationSensor__m_setListener_1__pO__xCompleteMotionGestureInputEventListenerInterface i64 i64 -> i64
+fn AllBinaryOrientationSensor__m_setListener_1__pO__xCompleteMotionGestureInputEventListenerInterface (this p_completeMotionGestureInputEventListenerInterface)
     returning i64
     let this = (jI this)
     let p_completeMotionGestureInputEventListenerInterface = (jI p_completeMotionGestureInputEventListenerInterface)

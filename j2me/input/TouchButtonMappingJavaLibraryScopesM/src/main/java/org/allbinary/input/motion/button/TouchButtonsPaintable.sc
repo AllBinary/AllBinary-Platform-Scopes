@@ -61,8 +61,8 @@ fn TouchButtonsPaintable__new_1 (p_basicColor)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TouchButtonsPaintable__m_paint_1__pO i64 i64 -> i64
-fn TouchButtonsPaintable__m_paint_1__pO (this p_graphics)
+# jsig TouchButtonsPaintable__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn TouchButtonsPaintable__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -75,30 +75,30 @@ fn TouchButtonsPaintable__m_paint_1__pO (this p_graphics)
         return 0:i64
     local l_touchButton : i64 = 0:i64
     local l_index : i64 = (jm_size_0 (deref l_list))
-    local jfirst_N68955 : bool = true
+    local jfirst_N68982 : bool = true
     loop ()
-        jfirst_N68955 = false
+        jfirst_N68982 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
         l_touchButton = (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_paint_1__hO (deref l_touchButton) (deref l_graphics))
+        (jm_paint_1__hO__xGraphics (deref l_touchButton) (deref l_graphics))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (jm_size_0 (deref l_list))
-    local jfirst_N69114 : bool = true
+    local jfirst_N69141 : bool = true
     loop ()
-        jfirst_N69114 = false
+        jfirst_N69141 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
         l_touchButton = (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_paintHint_1__hO (deref l_touchButton) (deref l_graphics))
+        (jm_paintHint_1__hO__xGraphics (deref l_touchButton) (deref l_graphics))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

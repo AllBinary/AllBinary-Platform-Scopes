@@ -67,8 +67,8 @@ fn SelectableTextItem__m_isFocusable_0 (this)
     returning i64
     let this = (jI this)
     return 1:i64
-# jsig SelectableTextItem__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn SelectableTextItem__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig SelectableTextItem__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn SelectableTextItem__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -77,7 +77,7 @@ fn SelectableTextItem__m_paintXY_3__pOII (this p_graphics p_x p_y)
     local l_graphics : i64 = p_graphics
     local l_x : i64 = p_x
     local l_y : i64 = p_y
-    (jm_process_1__hO (SelectableTextItem__uget_myFontProcessor this) (deref l_graphics))
+    (jm_process_1__hO__xGraphics (SelectableTextItem__uget_myFontProcessor this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_stringComponent : i64 = (jm_getLabelStringComponent_0 this)

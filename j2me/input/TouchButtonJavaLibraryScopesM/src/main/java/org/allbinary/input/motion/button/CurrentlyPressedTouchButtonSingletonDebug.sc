@@ -93,8 +93,8 @@ fn CurrentlyPressedTouchButtonSingletonDebug__s_getInstance_0 ()
     returning i64
     (CurrentlyPressedTouchButtonSingletonDebug__clinit)
     return (CurrentlyPressedTouchButtonSingletonDebug__sget_instanceC)
-# jsig CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO i64 i64 i64 -> i64
-fn CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO (this p_append p_touchButtonInput)
+# jsig CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO__xString_TouchButtonInput i64 i64 i64 -> i64
+fn CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO__xString_TouchButtonInput (this p_append p_touchButtonInput)
     returning i64
     let this = (jI this)
     let p_append = (jI p_append)
@@ -156,53 +156,53 @@ fn CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndNotFired_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO i64 i64 -> i64
-fn CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO (this p_touchButtonInput)
+# jsig CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO__xTouchButtonInput i64 i64 -> i64
+fn CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO__xTouchButtonInput (this p_touchButtonInput)
     returning i64
     let this = (jI this)
     let p_touchButtonInput = (jI p_touchButtonInput)
     local l_touchButtonInput : i64 = p_touchButtonInput
-    (jm_appendTouchButtonInput_2__hSO this (CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED this) (deref l_touchButtonInput))
+    (jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput this (CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED this) (deref l_touchButtonInput))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO i64 i64 -> i64
-fn CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO (this p_touchButtonInput)
+# jsig CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO__xTouchButtonInput i64 i64 -> i64
+fn CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO__xTouchButtonInput (this p_touchButtonInput)
     returning i64
     let this = (jI this)
     let p_touchButtonInput = (jI p_touchButtonInput)
     local l_touchButtonInput : i64 = p_touchButtonInput
-    (jm_appendTouchButtonInput_2__hSO this (CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2 this) (deref l_touchButtonInput))
+    (jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput this (CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2 this) (deref l_touchButtonInput))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO i64 i64 -> i64
-fn CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO (this p_touchButtonInput)
+# jsig CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO__xTouchButtonInput i64 i64 -> i64
+fn CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO__xTouchButtonInput (this p_touchButtonInput)
     returning i64
     let this = (jI this)
     let p_touchButtonInput = (jI p_touchButtonInput)
     local l_touchButtonInput : i64 = p_touchButtonInput
-    (jm_appendTouchButtonInput_2__hSO this (CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED this) (deref l_touchButtonInput))
+    (jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput this (CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED this) (deref l_touchButtonInput))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO i64 i64 -> i64
-fn CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO (this p_touchButtonInput)
+# jsig CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO__xTouchButtonInput i64 i64 -> i64
+fn CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO__xTouchButtonInput (this p_touchButtonInput)
     returning i64
     let this = (jI this)
     let p_touchButtonInput = (jI p_touchButtonInput)
     local l_touchButtonInput : i64 = p_touchButtonInput
-    (jm_appendTouchButtonInput_2__hSO this (CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED this) (deref l_touchButtonInput))
+    (jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput this (CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED this) (deref l_touchButtonInput))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO i64 i64 -> i64
-fn CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO (this p_touchButtonInput)
+# jsig CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO__xTouchButtonInput i64 i64 -> i64
+fn CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO__xTouchButtonInput (this p_touchButtonInput)
     returning i64
     let this = (jI this)
     let p_touchButtonInput = (jI p_touchButtonInput)
     local l_touchButtonInput : i64 = p_touchButtonInput
-    (jm_appendTouchButtonInput_2__hSO this (CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED this) (deref l_touchButtonInput))
+    (jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput this (CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED this) (deref l_touchButtonInput))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -222,13 +222,13 @@ fn CurrentlyPressedTouchButtonSingletonDebug__m_removeAt_1__pI (this p_index)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_touchButtonInput)
-# jsig CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO i64 i64 -> i64
-fn CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO (this p_touchButtonInput)
+# jsig CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO__xTouchButtonInput i64 i64 -> i64
+fn CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO__xTouchButtonInput (this p_touchButtonInput)
     returning i64
     let this = (jI this)
     let p_touchButtonInput = (jI p_touchButtonInput)
     local l_touchButtonInput : i64 = p_touchButtonInput
-    local l_isRemoved : i64 = (CurrentlyPressedTouchButtonSingleton__m_remove_1__hO this (deref l_touchButtonInput))
+    local l_isRemoved : i64 = (CurrentlyPressedTouchButtonSingleton__m_remove_1__hO__xTouchButtonInput this (deref l_touchButtonInput))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (CurrentlyPressedTouchButtonSingletonDebug__uset_listString this (jm_toString_0 (CurrentlyPressedTouchButtonSingletonDebug__uget_list this)))
@@ -238,13 +238,13 @@ fn CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO (this p_touchButton
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_isRemoved)
-# jsig CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO i64 i64 -> i64
-fn CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO (this p_touchButtonInput)
+# jsig CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO__xTouchButtonInput i64 i64 -> i64
+fn CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO__xTouchButtonInput (this p_touchButtonInput)
     returning i64
     let this = (jI this)
     let p_touchButtonInput = (jI p_touchButtonInput)
     local l_touchButtonInput : i64 = p_touchButtonInput
-    (CurrentlyPressedTouchButtonSingleton__m_add_1__hO this (deref l_touchButtonInput))
+    (CurrentlyPressedTouchButtonSingleton__m_add_1__hO__xTouchButtonInput this (deref l_touchButtonInput))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (CurrentlyPressedTouchButtonSingletonDebug__uset_listString this (jm_toString_0 (CurrentlyPressedTouchButtonSingletonDebug__uget_list this)))

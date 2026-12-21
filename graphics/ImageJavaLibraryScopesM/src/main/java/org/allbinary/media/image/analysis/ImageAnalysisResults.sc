@@ -59,8 +59,8 @@ fn ImageAnalysisResults__m_getImageColorRangeResults_0 (this)
     returning i64
     let this = (jI this)
     return (ImageAnalysisResults__uget_imageColorRangeResults this)
-# jsig ImageAnalysisResults__m_setImageColorRangeResults_1__pO i64 i64 -> i64
-fn ImageAnalysisResults__m_setImageColorRangeResults_1__pO (this p_imageColorRangeResults)
+# jsig ImageAnalysisResults__m_setImageColorRangeResults_1__pO__xImageColorRangeResults i64 i64 -> i64
+fn ImageAnalysisResults__m_setImageColorRangeResults_1__pO__xImageColorRangeResults (this p_imageColorRangeResults)
     returning i64
     let this = (jI this)
     let p_imageColorRangeResults = (jI p_imageColorRangeResults)
@@ -85,8 +85,8 @@ fn ImageAnalysisResults__m_getImageColorResults_0 (this)
     returning i64
     let this = (jI this)
     return (ImageAnalysisResults__uget_imageColorResults this)
-# jsig ImageAnalysisResults__m_setImageColorResults_1__pO i64 i64 -> i64
-fn ImageAnalysisResults__m_setImageColorResults_1__pO (this p_imageColorResults)
+# jsig ImageAnalysisResults__m_setImageColorResults_1__pO__xImageColorResults i64 i64 -> i64
+fn ImageAnalysisResults__m_setImageColorResults_1__pO__xImageColorResults (this p_imageColorResults)
     returning i64
     let this = (jI this)
     let p_imageColorResults = (jI p_imageColorResults)

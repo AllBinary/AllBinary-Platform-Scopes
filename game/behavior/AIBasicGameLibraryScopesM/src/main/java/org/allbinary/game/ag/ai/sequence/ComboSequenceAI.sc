@@ -56,8 +56,8 @@ fn ComboSequenceAI__new_3 (p_artificialIntelligenceInterface p_ownerLayerInterfa
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ComboSequenceAI__m_processAI_1__pO i64 i64 -> i64
-fn ComboSequenceAI__m_processAI_1__pO (this p_allBinaryLayerManager)
+# jsig ComboSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn ComboSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager (this p_allBinaryLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)
@@ -67,18 +67,18 @@ fn ComboSequenceAI__m_processAI_1__pO (this p_allBinaryLayerManager)
         return 0:i64
     local l_size : i64 = (jr_alen (deref l_artificialIntelligenceInterfaceArray))
     local l_index : i64 = 0:i64
-    local jfirst_N70244 : bool = true
+    local jfirst_N70265 : bool = true
     loop ()
-        if (not (deref jfirst_N70244))
+        if (not (deref jfirst_N70265))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N70244 = false
+        jfirst_N70265 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         (jm_setIndex_1__hI this (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (SequenceAI__m_processAI_1__hO this (deref l_allBinaryLayerManager))
+        (SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager this (deref l_allBinaryLayerManager))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

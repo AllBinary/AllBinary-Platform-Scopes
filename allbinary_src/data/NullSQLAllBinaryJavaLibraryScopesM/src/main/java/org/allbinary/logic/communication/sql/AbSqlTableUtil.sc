@@ -81,8 +81,8 @@ fn AbSqlTableUtil__s_getInstance_0 ()
     returning i64
     (AbSqlTableUtil__clinit)
     return (AbSqlTableUtil__sget_instance)
-# jsig AbSqlTableUtil__m_backupTable_1__pO i64 i64 -> i64
-fn AbSqlTableUtil__m_backupTable_1__pO (this p_abSqlTable)
+# jsig AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable i64 i64 -> i64
+fn AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable (this p_abSqlTable)
     returning i64
     let this = (jI this)
     let p_abSqlTable = (jI p_abSqlTable)
@@ -91,8 +91,8 @@ fn AbSqlTableUtil__m_backupTable_1__pO (this p_abSqlTable)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jr_concat (jr_concat (AbSqlTableUtil__uget_TABLE_LABEL this) (deref l_tableName)) (jr_str " Backup Failed"))
-# jsig AbSqlTableUtil__m_restoreTable_2__pOO i64 i64 i64 -> i64
-fn AbSqlTableUtil__m_restoreTable_2__pOO (this p_abSqlTable p_portion)
+# jsig AbSqlTableUtil__m_restoreTable_2__pOO__xAbSqlTable_Portion i64 i64 i64 -> i64
+fn AbSqlTableUtil__m_restoreTable_2__pOO__xAbSqlTable_Portion (this p_abSqlTable p_portion)
     returning i64
     let this = (jI this)
     let p_abSqlTable = (jI p_abSqlTable)

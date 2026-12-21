@@ -265,7 +265,7 @@ fn ProfileActionScriptItem__new_1 (p_label)
 fn ProfileActionScriptItem__m_init_0 (this)
     returning i64
     let this = (jI this)
-    (jm_setJPopupMenu_1__hO this (JPopupMenu__new_0))
+    (jm_setJPopupMenu_1__hO__xJPopupMenu this (JPopupMenu__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_jMenuItemEdit : i64 = (JMenuItem__new_1 (ProfileActionScriptItem__uget_EDIT this))
@@ -280,15 +280,15 @@ fn ProfileActionScriptItem__m_init_0 (this)
     (jm_addActionListener_1__hO (deref l_jMenuItemDelete) this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_1__hO (jm_getJPopupMenu_0 this) (deref l_jMenuItemEdit))
+    (jm_add_1__hO__xJMenuItem (jm_getJPopupMenu_0 this) (deref l_jMenuItemEdit))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_1__hO (jm_getJPopupMenu_0 this) (deref l_jMenuItemDelete))
+    (jm_add_1__hO__xJMenuItem (jm_getJPopupMenu_0 this) (deref l_jMenuItemDelete))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ProfileActionScriptItem__m_process_1__pO i64 i64 -> i64
-fn ProfileActionScriptItem__m_process_1__pO (this p_frame)
+# jsig ProfileActionScriptItem__m_process_1__pO__xLong i64 i64 -> i64
+fn ProfileActionScriptItem__m_process_1__pO__xLong (this p_frame)
     returning i64
     let this = (jI this)
     let p_frame = (jI p_frame)
@@ -310,8 +310,8 @@ fn ProfileActionScriptItem__m_showDialog_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ProfileActionScriptItem__m_actionPerformed_1__pO i64 i64 -> i64
-fn ProfileActionScriptItem__m_actionPerformed_1__pO (this p_actionEvent)
+# jsig ProfileActionScriptItem__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn ProfileActionScriptItem__m_actionPerformed_1__pO__xActionEvent (this p_actionEvent)
     returning i64
     let this = (jI this)
     let p_actionEvent = (jI p_actionEvent)
@@ -322,8 +322,8 @@ fn ProfileActionScriptItem__m_actionPerformed_1__pO (this p_actionEvent)
             return 0:i64
         _;
     return 0:i64
-# jsig ProfileActionScriptItem__m_setJPopupMenu_1__pO i64 i64 -> i64
-fn ProfileActionScriptItem__m_setJPopupMenu_1__pO (this p_jPopupMenu)
+# jsig ProfileActionScriptItem__m_setJPopupMenu_1__pO__xJPopupMenu i64 i64 -> i64
+fn ProfileActionScriptItem__m_setJPopupMenu_1__pO__xJPopupMenu (this p_jPopupMenu)
     returning i64
     let this = (jI this)
     let p_jPopupMenu = (jI p_jPopupMenu)

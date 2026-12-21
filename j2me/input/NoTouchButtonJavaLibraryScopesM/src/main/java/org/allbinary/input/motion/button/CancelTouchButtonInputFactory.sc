@@ -105,8 +105,8 @@ fn CancelTouchButtonInputFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CancelTouchButtonInputFactory__m_getCancel_1__pO i64 i64 -> i64
-fn CancelTouchButtonInputFactory__m_getCancel_1__pO (this p_touchButtonInput)
+# jsig CancelTouchButtonInputFactory__m_getCancel_1__pO__xTouchButtonInput i64 i64 -> i64
+fn CancelTouchButtonInputFactory__m_getCancel_1__pO__xTouchButtonInput (this p_touchButtonInput)
     returning i64
     let this = (jI this)
     let p_touchButtonInput = (jI p_touchButtonInput)

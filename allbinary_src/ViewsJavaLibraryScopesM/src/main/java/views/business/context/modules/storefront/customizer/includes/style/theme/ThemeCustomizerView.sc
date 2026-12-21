@@ -58,7 +58,7 @@ fn ThemeCustomizerView__new_1 (p_transformInfoInterface)
 fn ThemeCustomizerView__m_addDomNodeInterfaces_0 (this)
     returning i64
     let this = (jI this)
-    (jm_addDomNodeInterface_1__hO this (ThemeCustomizerView__uget_validationInterface this))
+    (jm_addDomNodeInterface_1__hO__xDomNodeInterface this (ThemeCustomizerView__uget_validationInterface this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

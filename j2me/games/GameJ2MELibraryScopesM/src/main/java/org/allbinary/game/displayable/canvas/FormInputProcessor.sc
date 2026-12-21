@@ -82,7 +82,7 @@ fn FormInputProcessor__m_keyPressedByDevice_2__pII (this p_keyCode p_deviceId)
     local l_keyCode : i64 = p_keyCode
     local l_deviceId : i64 = p_deviceId
     loop ()
-        (PreLogUtil__s_put_3__hSOU (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hU (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jgetf_KEY_CODE_LABEL (FormInputProcessor__uget_inputFactory this))) (deref l_keyCode)) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (jgetf_DEVICE_ID_LABEL (FormInputProcessor__uget_inputFactory this))) (deref l_deviceId))) this (jgetf_KEY_PRESSED (FormInputProcessor__uget_gameInputStrings this)))
+        (PreLogUtil__s_put_3__hSOU (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jgetf_KEY_CODE_LABEL (FormInputProcessor__uget_inputFactory this))) (deref l_keyCode)) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (jgetf_DEVICE_ID_LABEL (FormInputProcessor__uget_inputFactory this))) (deref l_deviceId))) this (jgetf_KEY_PRESSED (FormInputProcessor__uget_gameInputStrings this)))
         if ((deref jexc) != 0:i64)
             break;
         local l_input : i64 = (jm_getInstanceById_1__hI (FormInputProcessor__uget_inputFactory this) (deref l_keyCode))
@@ -91,7 +91,7 @@ fn FormInputProcessor__m_keyPressedByDevice_2__pII (this p_keyCode p_deviceId)
         local l_gameKeyEvent : i64 = (jm_getInstanceForInput_2__hOO (FormInputProcessor__uget_gameKeyEventFactory this) (FormInputProcessor__uget_allBinaryGameCanvas this) (deref l_input))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_fireEventForGameKeyEvent_1__hO (FormInputProcessor__uget_downKeyEventHandler this) (deref l_gameKeyEvent))
+        (jm_fireEventForGameKeyEvent_1__hO__xGameKeyEvent (FormInputProcessor__uget_downKeyEventHandler this) (deref l_gameKeyEvent))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -105,8 +105,8 @@ fn FormInputProcessor__m_keyPressedByDevice_2__pII (this p_keyCode p_deviceId)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig FormInputProcessor__m_keyReleasedByDevice_3__pOII i64 i64 i64 i64 -> i64
-fn FormInputProcessor__m_keyReleasedByDevice_3__pOII (this p_canvas p_keyCode p_deviceId)
+# jsig FormInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int i64 i64 i64 i64 -> i64
+fn FormInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int (this p_canvas p_keyCode p_deviceId)
     returning i64
     let this = (jI this)
     let p_canvas = (jI p_canvas)
@@ -119,21 +119,21 @@ fn FormInputProcessor__m_keyReleasedByDevice_3__pOII (this p_canvas p_keyCode p_
         local l_input : i64 = (jm_getInstanceById_1__hI (FormInputProcessor__uget_inputFactory this) (deref l_keyCode))
         if ((deref jexc) != 0:i64)
             break;
-        if (jt (jm_isEnter_1__hO (FormInputProcessor__uget_platformKeyFactory this) (deref l_input)))
-            (PreLogUtil__s_put_3__hSOU (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hU (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jgetf_KEY_CODE_LABEL (FormInputProcessor__uget_inputFactory this))) (deref l_keyCode)) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (jgetf_DEVICE_ID_LABEL (FormInputProcessor__uget_inputFactory this))) (deref l_deviceId))) this (jgetf_KEY_RELEASED (FormInputProcessor__uget_gameInputStrings this)))
+        if (jt (jm_isEnter_1__hO__xInput (FormInputProcessor__uget_platformKeyFactory this) (deref l_input)))
+            (PreLogUtil__s_put_3__hSOU (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jgetf_KEY_CODE_LABEL (FormInputProcessor__uget_inputFactory this))) (deref l_keyCode)) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (jgetf_DEVICE_ID_LABEL (FormInputProcessor__uget_inputFactory this))) (deref l_deviceId))) this (jgetf_KEY_RELEASED (FormInputProcessor__uget_gameInputStrings this)))
             if ((deref jexc) != 0:i64)
                 break;
             local l_gameKey : i64 = (jgetf_KEY_NUM0 (GameKeyFactory__s_getInstance_0))
             if ((deref jexc) != 0:i64)
                 break;
             local l_gameKeyEventSourceInterface : i64 = (deref l_canvas)
-            local l_gameKeyEvent : i64 = (jm_getInstanceForInput_2__hOO (FormInputProcessor__uget_gameKeyEventFactory this) (deref l_gameKeyEventSourceInterface) (deref l_gameKey))
+            local l_gameKeyEvent : i64 = (jm_getInstanceForInput_2__hOO__xGameKeyEventSourceInterface_GameKey (FormInputProcessor__uget_gameKeyEventFactory this) (deref l_gameKeyEventSourceInterface) (deref l_gameKey))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_fireEvent_1__hO (FormInputProcessor__uget_upGameKeyEventHandler this) (deref l_gameKeyEvent))
+            (jm_fireEvent_1__hO__xGameKeyEvent (FormInputProcessor__uget_upGameKeyEventHandler this) (deref l_gameKeyEvent))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_fireEvent_1__hO (jm_getInstanceForDevice_1__hI (FormInputProcessor__uget_upGameKeyEventHandler this) (deref l_deviceId)) (deref l_gameKeyEvent))
+            (jm_fireEvent_1__hO__xGameKeyEvent (jm_getInstanceForDevice_1__hI (FormInputProcessor__uget_upGameKeyEventHandler this) (deref l_deviceId)) (deref l_gameKeyEvent))
             if ((deref jexc) != 0:i64)
                 break;
             _;

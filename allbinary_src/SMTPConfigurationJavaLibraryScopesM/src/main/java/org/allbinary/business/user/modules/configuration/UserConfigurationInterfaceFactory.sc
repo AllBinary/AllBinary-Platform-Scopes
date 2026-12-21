@@ -61,8 +61,8 @@ fn UserConfigurationInterfaceFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig UserConfigurationInterfaceFactory__s_getInstance_1__pO i64 -> i64
-fn UserConfigurationInterfaceFactory__s_getInstance_1__pO (p_document)
+# jsig UserConfigurationInterfaceFactory__s_getInstance_1__pO__xDocument i64 -> i64
+fn UserConfigurationInterfaceFactory__s_getInstance_1__pO__xDocument (p_document)
     returning i64
     let p_document = (jI p_document)
     (UserConfigurationInterfaceFactory__clinit)
@@ -71,8 +71,8 @@ fn UserConfigurationInterfaceFactory__s_getInstance_1__pO (p_document)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jm_getUserConfigurationInterface_0 (UserConfigurationView__new_1 (deref l_configurationNode)))
-# jsig UserConfigurationInterfaceFactory__s_getInstance_1__pO i64 -> i64
-fn UserConfigurationInterfaceFactory__s_getInstance_1__pO (p_userRole)
+# jsig UserConfigurationInterfaceFactory__s_getInstance_1__pO__xUserRole i64 -> i64
+fn UserConfigurationInterfaceFactory__s_getInstance_1__pO__xUserRole (p_userRole)
     returning i64
     let p_userRole = (jI p_userRole)
     (UserConfigurationInterfaceFactory__clinit)
@@ -80,13 +80,13 @@ fn UserConfigurationInterfaceFactory__s_getInstance_1__pO (p_userRole)
     local l_abPath : i64 = (AbPath__new_2 (jr_concat (URLGLOBALS__s_getMainPath_0) (jgetf_USERCONFIGURATIONPATH (FREEBLISKET_PATH_GLOBALS__s_getInstance_0))) (jr_concat (jr_concat (jr_concat (UserConfigurationInterfaceFactory__sget_configurationName) (jm_toString_0 (deref l_userRole))) (jgetf_EXTENSION_SEP (AbPathData__s_getInstance_0))) (UserConfigurationData__sget_UNCRYPTED_EXTENSION)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_documentString : i64 = (jm_get_1__hO (CryptFileReader__new_2 (UserConfigurationData__sget_UNCRYPTED_EXTENSION) (UserConfigurationData__sget_ENCRYPTED_EXTENSION)) (deref l_abPath))
+    local l_documentString : i64 = (jm_get_1__hO__xAbPath (CryptFileReader__new_2 (UserConfigurationData__sget_UNCRYPTED_EXTENSION) (UserConfigurationData__sget_ENCRYPTED_EXTENSION)) (deref l_abPath))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_document : i64 = (DomDocumentHelper__s_create_1__hS (deref l_documentString))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (UserConfigurationInterfaceFactory__s_getInstance_1__hO (deref l_document))
+    return (UserConfigurationInterfaceFactory__s_getInstance_1__hO__xDocument (deref l_document))
 # jsig UserConfigurationInterfaceFactory__s_getInstance_0 -> i64
 fn UserConfigurationInterfaceFactory__s_getInstance_0 ()
     returning i64

@@ -73,8 +73,8 @@ fn MirrorImageUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig MirrorImageUtil__m_getImage_3__pOZZ i64 i64 i64 i64 -> i64
-fn MirrorImageUtil__m_getImage_3__pOZZ (this p_bufferedImage p_verticle p_horizontal)
+# jsig MirrorImageUtil__m_getImage_3__pOZZ__xBufferedImage_boolean_boolean i64 i64 i64 i64 -> i64
+fn MirrorImageUtil__m_getImage_3__pOZZ__xBufferedImage_boolean_boolean (this p_bufferedImage p_verticle p_horizontal)
     returning i64
     let this = (jI this)
     let p_bufferedImage = (jI p_bufferedImage)
@@ -127,8 +127,8 @@ fn MirrorImageUtil__m_getImage_3__pOZZ (this p_bufferedImage p_verticle p_horizo
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_newBufferedImage)
-# jsig MirrorImageUtil__m_getImages_3__pOZZ i64 i64 i64 i64 -> i64
-fn MirrorImageUtil__m_getImages_3__pOZZ (this p_bufferedImage p_verticle p_horizontal)
+# jsig MirrorImageUtil__m_getImages_3__pOZZ__xBufferedImage_boolean_boolean i64 i64 i64 i64 -> i64
+fn MirrorImageUtil__m_getImages_3__pOZZ__xBufferedImage_boolean_boolean (this p_bufferedImage p_verticle p_horizontal)
     returning i64
     let this = (jI this)
     let p_bufferedImage = (jI p_bufferedImage)

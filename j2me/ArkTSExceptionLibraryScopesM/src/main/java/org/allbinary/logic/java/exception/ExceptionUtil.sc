@@ -73,8 +73,8 @@ fn ExceptionUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ExceptionUtil__m_getStackTrace_1__pO i64 i64 -> i64
-fn ExceptionUtil__m_getStackTrace_1__pO (this p_e)
+# jsig ExceptionUtil__m_getStackTrace_1__pO__xThrowable i64 i64 -> i64
+fn ExceptionUtil__m_getStackTrace_1__pO__xThrowable (this p_e)
     returning i64
     let this = (jI this)
     let p_e = (jI p_e)

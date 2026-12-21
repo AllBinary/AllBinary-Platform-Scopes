@@ -59,7 +59,7 @@ fn ConstrainedMotionRectangles__init_2 (this p_motionRectangleConstraintsInterfa
     if ((deref jexc) != 0:i64)
         return 0:i64
     (ConstrainedMotionRectangles__initFields this)
-    (jm_setMotionRectangleConstraintsInterface_1__hO this (deref l_motionRectangleConstraintsInterface))
+    (jm_setMotionRectangleConstraintsInterface_1__hO__xMotionRectangleConstraintsInterface this (deref l_motionRectangleConstraintsInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -74,8 +74,8 @@ fn ConstrainedMotionRectangles__new_2 (p_motionRectangleConstraintsInterface p_m
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO i64 i64 -> i64
-fn ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO (this p_motionRectangles)
+# jsig ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO__xMotionRectangles i64 i64 -> i64
+fn ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO__xMotionRectangles (this p_motionRectangles)
     returning i64
     let this = (jI this)
     let p_motionRectangles = (jI p_motionRectangles)
@@ -99,12 +99,12 @@ fn ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO (this p_
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N69578 : bool = true
+    local jfirst_N69605 : bool = true
     loop ()
-        if (not (deref jfirst_N69578))
+        if (not (deref jfirst_N69605))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N69578 = false
+        jfirst_N69605 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_motionRectangle : i64 = (jm_get_1__hI (deref l_vector2) (deref l_index))
@@ -113,17 +113,17 @@ fn ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO (this p_
         local l_rectangle : i64 = (jm_getRectangle_0 (deref l_motionRectangle))
         if ((deref jexc) != 0:i64)
             break;
-        local l_isTooSmall : i64 = (jm_isTooSmall_1__hO (jm_getMotionRectangleConstraintsInterface_0 this) (deref l_rectangle))
+        local l_isTooSmall : i64 = (jm_isTooSmall_1__hO__xRectangle (jm_getMotionRectangleConstraintsInterface_0 this) (deref l_rectangle))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (deref l_isTooSmall))
             repeat;
-        local l_isAreaTooSmall : i64 = (jm_isAreaTooSmall_1__hO (jm_getMotionRectangleConstraintsInterface_0 this) (deref l_rectangle))
+        local l_isAreaTooSmall : i64 = (jm_isAreaTooSmall_1__hO__xRectangle (jm_getMotionRectangleConstraintsInterface_0 this) (deref l_rectangle))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (deref l_isAreaTooSmall))
             repeat;
-        local l_isTooBig : i64 = (jm_isTooBig_1__hO (jm_getMotionRectangleConstraintsInterface_0 this) (deref l_rectangle))
+        local l_isTooBig : i64 = (jm_isTooBig_1__hO__xRectangle (jm_getMotionRectangleConstraintsInterface_0 this) (deref l_rectangle))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (deref l_isTooBig))
@@ -134,14 +134,14 @@ fn ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO (this p_
         if (jt (jnot (deref l_isValid)))
             repeat;
         if (jt (jb ((jt (jb ((jt (jb ((jt (jnot (deref l_isTooSmall))) and (jt (jnot (deref l_isAreaTooSmall)))))) and (jt (jnot (deref l_isTooBig)))))) and (jt (deref l_isValid)))))
-            (jm_add_1__hO (deref l_vector) (deref l_motionRectangle))
+            (jm_add_1__hO__xMotionRectangle (deref l_vector) (deref l_motionRectangle))
             if ((deref jexc) != 0:i64)
                 break;
             _;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setVector_1__hO this (deref l_vector))
+    (jm_setVector_1__hO__xBasicArrayList this (deref l_vector))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -150,8 +150,8 @@ fn ConstrainedMotionRectangles__m_getMotionRectangleConstraintsInterface_0 (this
     returning i64
     let this = (jI this)
     return (ConstrainedMotionRectangles__uget_motionRectangleConstraintsInterface this)
-# jsig ConstrainedMotionRectangles__m_setMotionRectangleConstraintsInterface_1__pO i64 i64 -> i64
-fn ConstrainedMotionRectangles__m_setMotionRectangleConstraintsInterface_1__pO (this p_motionRectangleConstraintsInterface)
+# jsig ConstrainedMotionRectangles__m_setMotionRectangleConstraintsInterface_1__pO__xMotionRectangleConstraintsInterface i64 i64 -> i64
+fn ConstrainedMotionRectangles__m_setMotionRectangleConstraintsInterface_1__pO__xMotionRectangleConstraintsInterface (this p_motionRectangleConstraintsInterface)
     returning i64
     let this = (jI this)
     let p_motionRectangleConstraintsInterface = (jI p_motionRectangleConstraintsInterface)

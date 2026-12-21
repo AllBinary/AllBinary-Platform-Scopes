@@ -73,7 +73,7 @@ fn WeaponLayer__init_8 (this p_name p_remoteInfo p_multiPlayerType p_movement p_
         return 0:i64
     (WeaponLayer__initFields this)
     (WeaponLayer__uset_initAnimationInterface this (deref l_animationInterface))
-    (jm_setAnimationInterface_1__hO this (deref l_animationInterface))
+    (jm_setAnimationInterface_1__hO__xAnimation this (deref l_animationInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (WeaponLayer__uset_destroyedAnimationInterface this (deref l_destroyedAnimationInterface))
@@ -97,13 +97,13 @@ fn WeaponLayer__new_8 (p_name p_remoteInfo p_multiPlayerType p_movement p_animat
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig WeaponLayer__m_setCollidableInferface_1__pO i64 i64 -> i64
-fn WeaponLayer__m_setCollidableInferface_1__pO (this p_collidableInferface)
+# jsig WeaponLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior i64 i64 -> i64
+fn WeaponLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior (this p_collidableInferface)
     returning i64
     let this = (jI this)
     let p_collidableInferface = (jI p_collidableInferface)
     local l_collidableInferface : i64 = p_collidableInferface
-    (MultiPlayerGameLayer__m_setCollidableInferface_1__hO this (deref l_collidableInferface))
+    (MultiPlayerGameLayer__m_setCollidableInferface_1__hO__xCollidableBaseBehavior this (deref l_collidableInferface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (WeaponLayer__uset_collidableWeaponBehavior this (jm_getCollidableInferface_0 this))
@@ -124,8 +124,8 @@ fn WeaponLayer__m_initXYZ_3__pIII (this p_x p_y p_z)
     (WeaponLayer__uset_y this (deref l_y))
     (WeaponLayer__uset_z this (deref l_z))
     return 0:i64
-# jsig WeaponLayer__m_init_5__pOIIOO i64 i64 i64 i64 i64 i64 -> i64
-fn WeaponLayer__m_init_5__pOIIOO (this p_sourceLayerInterface p_angle p_otherAngle p_weaponProperties p_scoreable)
+# jsig WeaponLayer__m_init_5__pOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface i64 i64 i64 i64 i64 i64 -> i64
+fn WeaponLayer__m_init_5__pOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface (this p_sourceLayerInterface p_angle p_otherAngle p_weaponProperties p_scoreable)
     returning i64
     let this = (jI this)
     let p_sourceLayerInterface = (jI p_sourceLayerInterface)
@@ -138,7 +138,7 @@ fn WeaponLayer__m_init_5__pOIIOO (this p_sourceLayerInterface p_angle p_otherAng
     local l_otherAngle : i64 = p_otherAngle
     local l_weaponProperties : i64 = p_weaponProperties
     local l_scoreable : i64 = p_scoreable
-    (jm_setWeaponPropertiesP_1__hO this (deref l_weaponProperties))
+    (jm_setWeaponPropertiesP_1__hO__xWeaponProperties this (deref l_weaponProperties))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setReadyForExplosion_1__hZ this 0:i64)
@@ -147,10 +147,10 @@ fn WeaponLayer__m_init_5__pOIIOO (this p_sourceLayerInterface p_angle p_otherAng
     (jm_setAnimationInterface_1__hO this (jm_getInitAnimationInterfaceP_0 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setOwnerLayerInterface_1__hO this (deref l_sourceLayerInterface))
+    (jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer this (deref l_sourceLayerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_init_1__hO (WeaponLayer__uget_collidableWeaponBehavior this) (deref l_sourceLayerInterface))
+    (jm_init_1__hO__xAllBinaryLayer (WeaponLayer__uget_collidableWeaponBehavior this) (deref l_sourceLayerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setGroupInterfaces_0 this)
@@ -188,8 +188,8 @@ fn WeaponLayer__m_setGroupInterfaces_0 (this)
             return 0:i64
         _;
     return 0:i64
-# jsig WeaponLayer__m_processTick_1__pO i64 i64 -> i64
-fn WeaponLayer__m_processTick_1__pO (this p_allBinaryLayerManager)
+# jsig WeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn WeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager (this p_allBinaryLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)
@@ -311,8 +311,8 @@ fn WeaponLayer__m_getInitDamage_0 (this)
     returning i64
     let this = (jI this)
     return (WeaponLayer__uget_initDamage this)
-# jsig WeaponLayer__m_setAnimationInterface_1__pO i64 i64 -> i64
-fn WeaponLayer__m_setAnimationInterface_1__pO (this p_animationInterface)
+# jsig WeaponLayer__m_setAnimationInterface_1__pO__xAnimation i64 i64 -> i64
+fn WeaponLayer__m_setAnimationInterface_1__pO__xAnimation (this p_animationInterface)
     returning i64
     let this = (jI this)
     let p_animationInterface = (jI p_animationInterface)
@@ -329,8 +329,8 @@ fn WeaponLayer__m_getInitAnimationInterfaceP_0 (this)
     returning i64
     let this = (jI this)
     return (WeaponLayer__uget_initAnimationInterface this)
-# jsig WeaponLayer__m_setInitAnimationInterfaceP_1__pO i64 i64 -> i64
-fn WeaponLayer__m_setInitAnimationInterfaceP_1__pO (this p_initAnimationInterface)
+# jsig WeaponLayer__m_setInitAnimationInterfaceP_1__pO__xAnimation i64 i64 -> i64
+fn WeaponLayer__m_setInitAnimationInterfaceP_1__pO__xAnimation (this p_initAnimationInterface)
     returning i64
     let this = (jI this)
     let p_initAnimationInterface = (jI p_initAnimationInterface)
@@ -347,16 +347,16 @@ fn WeaponLayer__m_getOwnerLayerInterface_0 (this)
     returning i64
     let this = (jI this)
     return (WeaponLayer__uget_sourceLayerInterface this)
-# jsig WeaponLayer__m_setOwnerLayerInterface_1__pO i64 i64 -> i64
-fn WeaponLayer__m_setOwnerLayerInterface_1__pO (this p_sourceLayerInterface)
+# jsig WeaponLayer__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer i64 i64 -> i64
+fn WeaponLayer__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer (this p_sourceLayerInterface)
     returning i64
     let this = (jI this)
     let p_sourceLayerInterface = (jI p_sourceLayerInterface)
     local l_sourceLayerInterface : i64 = p_sourceLayerInterface
     (WeaponLayer__uset_sourceLayerInterface this (deref l_sourceLayerInterface))
     return 0:i64
-# jsig WeaponLayer__m_paint_1__pO i64 i64 -> i64
-fn WeaponLayer__m_paint_1__pO (this p_graphics)
+# jsig WeaponLayer__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn WeaponLayer__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -364,12 +364,12 @@ fn WeaponLayer__m_paint_1__pO (this p_graphics)
     local l_viewPosition : i64 = (jm_getViewPosition_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paintXY_3__hOII (WeaponLayer__uget_animationInterface this) (deref l_graphics) (ji ((jm_getX_0 (deref l_viewPosition)) - (jm_getHalfWidth_0 this))) (ji ((jm_getY_0 (deref l_viewPosition)) - (jm_getHalfHeight_0 this))))
+    (jm_paintXY_3__hOII__xGraphics_int_int (WeaponLayer__uget_animationInterface this) (deref l_graphics) (ji ((jm_getX_0 (deref l_viewPosition)) - (jm_getHalfWidth_0 this))) (ji ((jm_getY_0 (deref l_viewPosition)) - (jm_getHalfHeight_0 this))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WeaponLayer__m_paintThreed_1__pO i64 i64 -> i64
-fn WeaponLayer__m_paintThreed_1__pO (this p_graphics)
+# jsig WeaponLayer__m_paintThreed_1__pO__xGraphics i64 i64 -> i64
+fn WeaponLayer__m_paintThreed_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -377,7 +377,7 @@ fn WeaponLayer__m_paintThreed_1__pO (this p_graphics)
     local l_viewPosition : i64 = (jm_getViewPosition_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paintThreedXYZ_4__hOIII (WeaponLayer__uget_animationInterface this) (deref l_graphics) (ji ((jm_getX_0 (deref l_viewPosition)) - (jm_getHalfWidth_0 this))) (ji ((jm_getY_0 (deref l_viewPosition)) - (jm_getHalfHeight_0 this))) (ji ((jm_getZ_0 (deref l_viewPosition)) - (jm_getHalfDepth_0 this))))
+    (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (WeaponLayer__uget_animationInterface this) (deref l_graphics) (ji ((jm_getX_0 (deref l_viewPosition)) - (jm_getHalfWidth_0 this))) (ji ((jm_getY_0 (deref l_viewPosition)) - (jm_getHalfHeight_0 this))) (ji ((jm_getZ_0 (deref l_viewPosition)) - (jm_getHalfDepth_0 this))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -386,8 +386,8 @@ fn WeaponLayer__m_getMovement_0 (this)
     returning i64
     let this = (jI this)
     return (WeaponLayer__uget_movement this)
-# jsig WeaponLayer__m_setMovement_1__pO i64 i64 -> i64
-fn WeaponLayer__m_setMovement_1__pO (this p_movement)
+# jsig WeaponLayer__m_setMovement_1__pO__xMovement i64 i64 -> i64
+fn WeaponLayer__m_setMovement_1__pO__xMovement (this p_movement)
     returning i64
     let this = (jI this)
     let p_movement = (jI p_movement)
@@ -409,8 +409,8 @@ fn WeaponLayer__m_getMultiPlayerType_0 (this)
     returning i64
     let this = (jI this)
     return (WeaponLayer__uget_multiPlayerType this)
-# jsig WeaponLayer__m_setWeaponPropertiesP_1__pO i64 i64 -> i64
-fn WeaponLayer__m_setWeaponPropertiesP_1__pO (this p_weaponProperties)
+# jsig WeaponLayer__m_setWeaponPropertiesP_1__pO__xWeaponProperties i64 i64 -> i64
+fn WeaponLayer__m_setWeaponPropertiesP_1__pO__xWeaponProperties (this p_weaponProperties)
     returning i64
     let this = (jI this)
     let p_weaponProperties = (jI p_weaponProperties)
@@ -427,13 +427,13 @@ fn WeaponLayer__m_implmentsTickableInterface_0 (this)
     returning i64
     let this = (jI this)
     return 1:i64
-# jsig WeaponLayer__m_set_1__pO i64 i64 -> i64
-fn WeaponLayer__m_set_1__pO (this p_gl)
+# jsig WeaponLayer__m_set_1__pO__xGL i64 i64 -> i64
+fn WeaponLayer__m_set_1__pO__xGL (this p_gl)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
     local l_gl : i64 = p_gl
-    (jm_set_1__hO (WeaponLayer__uget_initAnimationInterface this) (deref l_gl))
+    (jm_set_1__hO__xGL (WeaponLayer__uget_initAnimationInterface this) (deref l_gl))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

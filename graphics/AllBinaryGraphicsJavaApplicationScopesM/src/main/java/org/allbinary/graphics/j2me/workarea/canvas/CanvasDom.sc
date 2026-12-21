@@ -307,7 +307,7 @@ fn CanvasDom__init_1 (this p_canvasNode)
         if ((deref jexc) != 0:i64)
             return 0:i64
         if (jt (jb ((deref l_graphicItemNodeList) != 0:i64)))
-            (CanvasDom__uset_graphicItemHashMap this (jm_getInstance_1__hO (GraphicItemFactory__s_getInstance_0) (deref l_graphicItemNodeList)))
+            (CanvasDom__uset_graphicItemHashMap this (jm_getInstance_1__hO__xBasicArrayList (GraphicItemFactory__s_getInstance_0) (deref l_graphicItemNodeList)))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -390,7 +390,7 @@ fn CanvasDom__m_setWorkArea_2__pII (this p_x p_y)
     let p_y = (jI p_y)
     local l_x : i64 = p_x
     local l_y : i64 = p_y
-    (jm_setDimension_1__hO this (IntegerDimension__new_2 (deref l_x) (deref l_y)))
+    (jm_setDimension_1__hO__xIntegerDimension this (IntegerDimension__new_2 (deref l_x) (deref l_y)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -406,8 +406,8 @@ fn CanvasDom__m_setGrid_2__pII (this p_gridX p_gridY)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CanvasDom__m_getPointNode_2__pOS i64 i64 i64 -> i64
-fn CanvasDom__m_getPointNode_2__pOS (this p_point p_pointName)
+# jsig CanvasDom__m_getPointNode_2__pOS__xGPoint_String i64 i64 i64 -> i64
+fn CanvasDom__m_getPointNode_2__pOS__xGPoint_String (this p_point p_pointName)
     returning i64
     let this = (jI this)
     let p_point = (jI p_point)
@@ -426,7 +426,7 @@ fn CanvasDom__m_getPointNode_2__pOS (this p_point p_pointName)
     local l_xTextNode : i64 = (jm_createTextNode_1__hS (deref l_document) (jr_strOfLong (jm_getX_0 (deref l_point))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_xNode) (deref l_xTextNode))
+    (jm_appendChild_1__hO__xNode (deref l_xNode) (deref l_xTextNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_yNode : i64 = (jm_createElement_1__hS (deref l_document) (CanvasDom__uget_Y this))
@@ -435,13 +435,13 @@ fn CanvasDom__m_getPointNode_2__pOS (this p_point p_pointName)
     local l_yTextNode : i64 = (jm_createTextNode_1__hS (deref l_document) (jr_strOfLong (jm_getY_0 (deref l_point))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_yNode) (deref l_yTextNode))
+    (jm_appendChild_1__hO__xNode (deref l_yNode) (deref l_yTextNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_pointNode) (deref l_xNode))
+    (jm_appendChild_1__hO__xNode (deref l_pointNode) (deref l_xNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_pointNode) (deref l_yNode))
+    (jm_appendChild_1__hO__xNode (deref l_pointNode) (deref l_yNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_pointNode)
@@ -461,7 +461,7 @@ fn CanvasDom__m_toDom_0 (this)
     local l_angleTextNode : i64 = (jm_createTextNode_1__hS (deref l_document) (jm_toString_0 (Double__new_1 (jm_getAngle_0 this))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_angleNode) (deref l_angleTextNode))
+    (jm_appendChild_1__hO__xNode (deref l_angleNode) (deref l_angleTextNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_sizeNode : i64 = (jm_getPointNode_2__hUS this (jm_createXY_2__hII (PointFactory__s_getInstance_0) (jm_getWidth_0 (jm_getDimension_0 this)) (jm_getHeight_0 (jm_getDimension_0 this))) (CanvasDom__uget_SIZE this))
@@ -473,7 +473,7 @@ fn CanvasDom__m_toDom_0 (this)
     local l_zoomTextNode : i64 = (jm_createTextNode_1__hS (deref l_document) (jm_toString_0 (Integer__new_1 (jm_getZoom_0 (jm_getGrid_0 this)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_zoomNode) (deref l_zoomTextNode))
+    (jm_appendChild_1__hO__xNode (deref l_zoomNode) (deref l_zoomTextNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_gridNode : i64 = (jm_createElement_1__hS (deref l_document) (CanvasDom__uget_GRID this))
@@ -482,7 +482,7 @@ fn CanvasDom__m_toDom_0 (this)
     local l_gridSizeNode : i64 = (jm_getPointNode_2__hUS this (jgetf_grid (jm_getGrid_0 this)) (CanvasDom__uget_SIZE this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_gridNode) (deref l_gridSizeNode))
+    (jm_appendChild_1__hO__xNode (deref l_gridNode) (deref l_gridSizeNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_enableNode : i64 = (jm_createElement_1__hS (deref l_document) (CanvasDom__uget_ENABLED this))
@@ -491,10 +491,10 @@ fn CanvasDom__m_toDom_0 (this)
     local l_enableTextNode : i64 = (jm_createTextNode_1__hS (deref l_document) (jm_toString_0 (Boolean__new_1 (jm_isGridOn_0 (jm_getGrid_0 this)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_enableNode) (deref l_enableTextNode))
+    (jm_appendChild_1__hO__xNode (deref l_enableNode) (deref l_enableTextNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_gridNode) (deref l_enableNode))
+    (jm_appendChild_1__hO__xNode (deref l_gridNode) (deref l_enableNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_possibleNode : i64 = (jm_createElement_1__hS (deref l_document) (CanvasDom__uget_POSSIBLE this))
@@ -503,10 +503,10 @@ fn CanvasDom__m_toDom_0 (this)
     local l_possibleTextNode : i64 = (jm_createTextNode_1__hS (deref l_document) (jm_toString_0 (Boolean__new_1 (jm_isGridPossible_0 (jm_getGrid_0 this)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_possibleNode) (deref l_possibleTextNode))
+    (jm_appendChild_1__hO__xNode (deref l_possibleNode) (deref l_possibleTextNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_gridNode) (deref l_possibleNode))
+    (jm_appendChild_1__hO__xNode (deref l_gridNode) (deref l_possibleNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_realSizeNode : i64 = (jm_createElement_1__hS (deref l_document) (CanvasDom__uget_REAL_SIZE this))
@@ -524,10 +524,10 @@ fn CanvasDom__m_toDom_0 (this)
     local l_widthTextNode : i64 = (jm_createTextNode_1__hS (deref l_document) (jr_strOfLong (jm_getWidth_0 (deref l_vectorCenterGenerator))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_widthNode) (deref l_widthTextNode))
+    (jm_appendChild_1__hO__xNode (deref l_widthNode) (deref l_widthTextNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_realSizeNode) (deref l_widthNode))
+    (jm_appendChild_1__hO__xNode (deref l_realSizeNode) (deref l_widthNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_heightNode : i64 = (jm_createElement_1__hS (deref l_document) (jgetf_HEIGHT (CanvasDom__uget_graphicsStrings this)))
@@ -536,25 +536,25 @@ fn CanvasDom__m_toDom_0 (this)
     local l_heightTextNode : i64 = (jm_createTextNode_1__hS (deref l_document) (jr_strOfLong (jm_getHeight_0 (deref l_vectorCenterGenerator))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_heightNode) (deref l_heightTextNode))
+    (jm_appendChild_1__hO__xNode (deref l_heightNode) (deref l_heightTextNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_realSizeNode) (deref l_heightNode))
+    (jm_appendChild_1__hO__xNode (deref l_realSizeNode) (deref l_heightNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_frameNode) (deref l_angleNode))
+    (jm_appendChild_1__hO__xNode (deref l_frameNode) (deref l_angleNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_frameNode) (deref l_sizeNode))
+    (jm_appendChild_1__hO__xNode (deref l_frameNode) (deref l_sizeNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_frameNode) (deref l_zoomNode))
+    (jm_appendChild_1__hO__xNode (deref l_frameNode) (deref l_zoomNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_frameNode) (deref l_gridNode))
+    (jm_appendChild_1__hO__xNode (deref l_frameNode) (deref l_gridNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_frameNode) (deref l_realSizeNode))
+    (jm_appendChild_1__hO__xNode (deref l_frameNode) (deref l_realSizeNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_graphicItemNode : i64 = (jm_createElement_1__hS (deref l_document) (CanvasDom__uget_GRAPHICITEMS this))
@@ -565,12 +565,12 @@ fn CanvasDom__m_toDom_0 (this)
         return 0:i64
     local l_size : i64 = (jr_alen (deref l_graphicItemArray))
     local l_index : i64 = 0:i64
-    local jfirst_N78430 : bool = true
+    local jfirst_N79764 : bool = true
     loop ()
-        if (not (deref jfirst_N78430))
+        if (not (deref jfirst_N79764))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N78430 = false
+        jfirst_N79764 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_item : i64 = (jm_get_1__hO (CanvasDom__uget_graphicItemHashMap this) (jr_aget (deref l_graphicItemArray) (deref l_index)))
@@ -586,7 +586,7 @@ fn CanvasDom__m_toDom_0 (this)
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_frameNode) (deref l_graphicItemNode))
+    (jm_appendChild_1__hO__xNode (deref l_frameNode) (deref l_graphicItemNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_frameNode)
@@ -595,8 +595,8 @@ fn CanvasDom__m_getDimension_0 (this)
     returning i64
     let this = (jI this)
     return (CanvasDom__uget_dimension this)
-# jsig CanvasDom__m_setDimension_1__pO i64 i64 -> i64
-fn CanvasDom__m_setDimension_1__pO (this p_dimension)
+# jsig CanvasDom__m_setDimension_1__pO__xIntegerDimension i64 i64 -> i64
+fn CanvasDom__m_setDimension_1__pO__xIntegerDimension (this p_dimension)
     returning i64
     let this = (jI this)
     let p_dimension = (jI p_dimension)

@@ -79,7 +79,7 @@ fn CategoryProperties__init_b_1 (this p_node)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (CategoryProperties__initFields this)
-    (CategoryProperties__uset_category this (CategoryUtil__s_getNameFromNode_1__hO (deref l_node)))
+    (CategoryProperties__uset_category this (CategoryUtil__s_getNameFromNode_1__hO__xNode (deref l_node)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -137,8 +137,8 @@ fn CategoryProperties__m_getValue_0 (this)
     returning i64
     let this = (jI this)
     return (CategoryProperties__uget_category this)
-# jsig CategoryProperties__m_getPath_1__pO i64 i64 -> i64
-fn CategoryProperties__m_getPath_1__pO (this p_categoryHierarchyInterface)
+# jsig CategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface i64 i64 -> i64
+fn CategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface (this p_categoryHierarchyInterface)
     returning i64
     let this = (jI this)
     let p_categoryHierarchyInterface = (jI p_categoryHierarchyInterface)
@@ -201,12 +201,12 @@ fn CategoryProperties__m_getPath_1__pO (this p_categoryHierarchyInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N72457 : bool = true
+    local jfirst_N73755 : bool = true
     loop ()
-        if (not (deref jfirst_N72457))
+        if (not (deref jfirst_N73755))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N72457 = false
+        jfirst_N73755 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         (jm_append_1 (deref l_pathStringBuffer) (jr_strOf (jm_get_1__hI (deref l_list) (deref l_index))))
@@ -281,8 +281,8 @@ fn CategoryProperties__m_toValidationInfoDoc_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig CategoryProperties__m_toValidationInfoNode_1__pO i64 i64 -> i64
-fn CategoryProperties__m_toValidationInfoNode_1__pO (this p_document)
+# jsig CategoryProperties__m_toValidationInfoNode_1__pO__xDocument i64 i64 -> i64
+fn CategoryProperties__m_toValidationInfoNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)

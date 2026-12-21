@@ -71,8 +71,8 @@ fn BasicTerrainInfo__m_getAngle_0 (this)
     returning i64
     let this = (jI this)
     return (BasicTerrainInfo__uget_angle this)
-# jsig BasicTerrainInfo__m_setAngle_1__pO i64 i64 -> i64
-fn BasicTerrainInfo__m_setAngle_1__pO (this p_angle)
+# jsig BasicTerrainInfo__m_setAngle_1__pO__xAngle i64 i64 -> i64
+fn BasicTerrainInfo__m_setAngle_1__pO__xAngle (this p_angle)
     returning i64
     let this = (jI this)
     let p_angle = (jI p_angle)

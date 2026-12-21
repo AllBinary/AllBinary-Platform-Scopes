@@ -79,16 +79,16 @@ fn TerrainEvent__m_getBasicTerrainInfo_0 (this)
     returning i64
     let this = (jI this)
     return (TerrainEvent__uget_basicTerrainInfo this)
-# jsig TerrainEvent__m_setBasicTerrainInfo_1__pO i64 i64 -> i64
-fn TerrainEvent__m_setBasicTerrainInfo_1__pO (this p_basicTerrainInfo)
+# jsig TerrainEvent__m_setBasicTerrainInfo_1__pO__xBasicTerrainInfo i64 i64 -> i64
+fn TerrainEvent__m_setBasicTerrainInfo_1__pO__xBasicTerrainInfo (this p_basicTerrainInfo)
     returning i64
     let this = (jI this)
     let p_basicTerrainInfo = (jI p_basicTerrainInfo)
     local l_basicTerrainInfo : i64 = p_basicTerrainInfo
     (TerrainEvent__uset_basicTerrainInfo this (deref l_basicTerrainInfo))
     return 0:i64
-# jsig TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO i64 i64 -> i64
-fn TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO (this p_basicTerrainInfo)
+# jsig TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO__xBasicTerrainInfo i64 i64 -> i64
+fn TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO__xBasicTerrainInfo (this p_basicTerrainInfo)
     returning i64
     let this = (jI this)
     let p_basicTerrainInfo = (jI p_basicTerrainInfo)

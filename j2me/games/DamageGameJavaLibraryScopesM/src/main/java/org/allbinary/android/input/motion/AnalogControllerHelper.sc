@@ -67,8 +67,8 @@ fn AnalogControllerHelper__new_1 (p_reduceTimeFactor)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AnalogControllerHelper__m_right_2__pOI i64 i64 i64 -> i64
-fn AnalogControllerHelper__m_right_2__pOI (this p_collidableDestroyableDamageableLayer p_xAnalogValue)
+# jsig AnalogControllerHelper__m_right_2__pOI__xCollidableDestroyableDamageableLayer_int i64 i64 i64 -> i64
+fn AnalogControllerHelper__m_right_2__pOI__xCollidableDestroyableDamageableLayer_int (this p_collidableDestroyableDamageableLayer p_xAnalogValue)
     returning i64
     let this = (jI this)
     let p_collidableDestroyableDamageableLayer = (jI p_collidableDestroyableDamageableLayer)
@@ -82,8 +82,8 @@ fn AnalogControllerHelper__m_right_2__pOI (this p_collidableDestroyableDamageabl
             return 0:i64
         _;
     return 0:i64
-# jsig AnalogControllerHelper__m_left_2__pOI i64 i64 i64 -> i64
-fn AnalogControllerHelper__m_left_2__pOI (this p_collidableDestroyableDamageableLayer p_xAnalogValue)
+# jsig AnalogControllerHelper__m_left_2__pOI__xCollidableDestroyableDamageableLayer_int i64 i64 i64 -> i64
+fn AnalogControllerHelper__m_left_2__pOI__xCollidableDestroyableDamageableLayer_int (this p_collidableDestroyableDamageableLayer p_xAnalogValue)
     returning i64
     let this = (jI this)
     let p_collidableDestroyableDamageableLayer = (jI p_collidableDestroyableDamageableLayer)
@@ -97,8 +97,8 @@ fn AnalogControllerHelper__m_left_2__pOI (this p_collidableDestroyableDamageable
             return 0:i64
         _;
     return 0:i64
-# jsig AnalogControllerHelper__m_up_2__pOI i64 i64 i64 -> i64
-fn AnalogControllerHelper__m_up_2__pOI (this p_collidableDestroyableDamageableLayer p_xAnalogValue)
+# jsig AnalogControllerHelper__m_up_2__pOI__xCollidableDestroyableDamageableLayer_int i64 i64 i64 -> i64
+fn AnalogControllerHelper__m_up_2__pOI__xCollidableDestroyableDamageableLayer_int (this p_collidableDestroyableDamageableLayer p_xAnalogValue)
     returning i64
     let this = (jI this)
     let p_collidableDestroyableDamageableLayer = (jI p_collidableDestroyableDamageableLayer)
@@ -112,8 +112,8 @@ fn AnalogControllerHelper__m_up_2__pOI (this p_collidableDestroyableDamageableLa
             return 0:i64
         _;
     return 0:i64
-# jsig AnalogControllerHelper__m_down_2__pOI i64 i64 i64 -> i64
-fn AnalogControllerHelper__m_down_2__pOI (this p_collidableDestroyableDamageableLayer p_xAnalogValue)
+# jsig AnalogControllerHelper__m_down_2__pOI__xCollidableDestroyableDamageableLayer_int i64 i64 i64 -> i64
+fn AnalogControllerHelper__m_down_2__pOI__xCollidableDestroyableDamageableLayer_int (this p_collidableDestroyableDamageableLayer p_xAnalogValue)
     returning i64
     let this = (jI this)
     let p_collidableDestroyableDamageableLayer = (jI p_collidableDestroyableDamageableLayer)

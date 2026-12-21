@@ -50,8 +50,8 @@ fn CollidableNeverCollideBehavior__new_1 (p_isCollidable)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CollidableNeverCollideBehavior__m_isCollision_2__pOO i64 i64 i64 -> i64
-fn CollidableNeverCollideBehavior__m_isCollision_2__pOO (this p_ownerLayer p_allbinaryCollidableLayer)
+# jsig CollidableNeverCollideBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer i64 i64 i64 -> i64
+fn CollidableNeverCollideBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (this p_ownerLayer p_allbinaryCollidableLayer)
     returning i64
     let this = (jI this)
     let p_ownerLayer = (jI p_ownerLayer)
@@ -59,8 +59,8 @@ fn CollidableNeverCollideBehavior__m_isCollision_2__pOO (this p_ownerLayer p_all
     local l_ownerLayer : i64 = p_ownerLayer
     local l_allbinaryCollidableLayer : i64 = p_allbinaryCollidableLayer
     return 0:i64
-# jsig CollidableNeverCollideBehavior__m_collide_2__pOO i64 i64 i64 -> i64
-fn CollidableNeverCollideBehavior__m_collide_2__pOO (this p_ownerLayer p_allbinaryCollidableLayer)
+# jsig CollidableNeverCollideBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer i64 i64 i64 -> i64
+fn CollidableNeverCollideBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (this p_ownerLayer p_allbinaryCollidableLayer)
     returning i64
     let this = (jI this)
     let p_ownerLayer = (jI p_ownerLayer)
@@ -68,8 +68,8 @@ fn CollidableNeverCollideBehavior__m_collide_2__pOO (this p_ownerLayer p_allbina
     local l_ownerLayer : i64 = p_ownerLayer
     local l_allbinaryCollidableLayer : i64 = p_allbinaryCollidableLayer
     return 0:i64
-# jsig CollidableNeverCollideBehavior__m_collideInterface_2__pOO i64 i64 i64 -> i64
-fn CollidableNeverCollideBehavior__m_collideInterface_2__pOO (this p_ownerLayer p_collidableInterfaceCompositeInterface)
+# jsig CollidableNeverCollideBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface i64 i64 i64 -> i64
+fn CollidableNeverCollideBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface (this p_ownerLayer p_collidableInterfaceCompositeInterface)
     returning i64
     let this = (jI this)
     let p_ownerLayer = (jI p_ownerLayer)
@@ -77,8 +77,8 @@ fn CollidableNeverCollideBehavior__m_collideInterface_2__pOO (this p_ownerLayer 
     local l_ownerLayer : i64 = p_ownerLayer
     local l_collidableInterfaceCompositeInterface : i64 = p_collidableInterfaceCompositeInterface
     return 0:i64
-# jsig CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO i64 i64 i64 -> i64
-fn CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO (this p_ownerLayer p_collidableInterfaceCompositeInterface)
+# jsig CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface i64 i64 i64 -> i64
+fn CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface (this p_ownerLayer p_collidableInterfaceCompositeInterface)
     returning i64
     let this = (jI this)
     let p_ownerLayer = (jI p_ownerLayer)

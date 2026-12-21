@@ -98,8 +98,8 @@ fn CompoundIndexedAnimation__m_previousFrame_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CompoundIndexedAnimation__m_setSequence_1__pA i64 i64 -> i64
-fn CompoundIndexedAnimation__m_setSequence_1__pA (this p_sequence)
+# jsig CompoundIndexedAnimation__m_setSequence_1__pA__xintA i64 i64 -> i64
+fn CompoundIndexedAnimation__m_setSequence_1__pA__xintA (this p_sequence)
     returning i64
     let this = (jI this)
     let p_sequence = (jI p_sequence)
@@ -118,8 +118,8 @@ fn CompoundIndexedAnimation__m_nextFrame_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CompoundIndexedAnimation__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn CompoundIndexedAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig CompoundIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn CompoundIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -128,12 +128,12 @@ fn CompoundIndexedAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
     local l_graphics : i64 = p_graphics
     local l_x : i64 = p_x
     local l_y : i64 = p_y
-    (jm_paintXY_3__hOII (jr_aget (CompoundIndexedAnimation__uget_animationInterfaceArray this) (jm_getIndex_0 (CompoundIndexedAnimation__uget_circularIndexUtil this))) (deref l_graphics) (deref l_x) (deref l_y))
+    (jm_paintXY_3__hOII__xGraphics_int_int (jr_aget (CompoundIndexedAnimation__uget_animationInterfaceArray this) (jm_getIndex_0 (CompoundIndexedAnimation__uget_circularIndexUtil this))) (deref l_graphics) (deref l_x) (deref l_y))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII i64 i64 i64 i64 i64 -> i64
-fn CompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII (this p_graphics p_x p_y p_z)
+# jsig CompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int i64 i64 i64 i64 i64 -> i64
+fn CompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int (this p_graphics p_x p_y p_z)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -144,7 +144,7 @@ fn CompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII (this p_graphics p_x p_y 
     local l_x : i64 = p_x
     local l_y : i64 = p_y
     local l_z : i64 = p_z
-    (jm_paintThreedXYZ_4__hOIII (jr_aget (CompoundIndexedAnimation__uget_animationInterfaceArray this) (jm_getIndex_0 (CompoundIndexedAnimation__uget_circularIndexUtil this))) (deref l_graphics) (deref l_x) (deref l_y) (deref l_z))
+    (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (jr_aget (CompoundIndexedAnimation__uget_animationInterfaceArray this) (jm_getIndex_0 (CompoundIndexedAnimation__uget_circularIndexUtil this))) (deref l_graphics) (deref l_x) (deref l_y) (deref l_z))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -202,16 +202,16 @@ fn CompoundIndexedAnimation__m_getAnimationInterfaceArray_0 (this)
     returning i64
     let this = (jI this)
     return (CompoundIndexedAnimation__uget_animationInterfaceArray this)
-# jsig CompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA i64 i64 -> i64
-fn CompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA (this p_animationInterfaceArray)
+# jsig CompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA__xAnimationA i64 i64 -> i64
+fn CompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA__xAnimationA (this p_animationInterfaceArray)
     returning i64
     let this = (jI this)
     let p_animationInterfaceArray = (jI p_animationInterfaceArray)
     local l_animationInterfaceArray : i64 = p_animationInterfaceArray
     (CompoundIndexedAnimation__uset_animationInterfaceArray this (deref l_animationInterfaceArray))
     return 0:i64
-# jsig CompoundIndexedAnimation__m_set_1__pO i64 i64 -> i64
-fn CompoundIndexedAnimation__m_set_1__pO (this p_gl)
+# jsig CompoundIndexedAnimation__m_set_1__pO__xGL i64 i64 -> i64
+fn CompoundIndexedAnimation__m_set_1__pO__xGL (this p_gl)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -222,7 +222,7 @@ fn CompoundIndexedAnimation__m_set_1__pO (this p_gl)
         jfirst_N70214 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
-        (jm_set_1__hO (jr_aget (CompoundIndexedAnimation__uget_animationInterfaceArray this) (deref l_index)) (deref l_gl))
+        (jm_set_1__hO__xGL (jr_aget (CompoundIndexedAnimation__uget_animationInterfaceArray this) (deref l_index)) (deref l_gl))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

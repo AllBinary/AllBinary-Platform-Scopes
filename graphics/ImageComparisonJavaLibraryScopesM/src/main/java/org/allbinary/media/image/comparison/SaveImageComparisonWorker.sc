@@ -57,26 +57,26 @@ fn SaveImageComparisonWorker__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig SaveImageComparisonWorker__m_onImageComparisonResultsEvent_1__pO i64 i64 -> i64
-fn SaveImageComparisonWorker__m_onImageComparisonResultsEvent_1__pO (this p_imageComparisonResultsEvent)
+# jsig SaveImageComparisonWorker__m_onImageComparisonResultsEvent_1__pO__xImageComparisonResultsEvent i64 i64 -> i64
+fn SaveImageComparisonWorker__m_onImageComparisonResultsEvent_1__pO__xImageComparisonResultsEvent (this p_imageComparisonResultsEvent)
     returning i64
     let this = (jI this)
     let p_imageComparisonResultsEvent = (jI p_imageComparisonResultsEvent)
     local l_imageComparisonResultsEvent : i64 = p_imageComparisonResultsEvent
-    (jm_add_1__hO (SaveImageComparisonWorker__uget_imageComparisonInfoVector this) (deref l_imageComparisonResultsEvent))
+    (jm_add_1__hO__xImageComparisonResultsEvent (SaveImageComparisonWorker__uget_imageComparisonInfoVector this) (deref l_imageComparisonResultsEvent))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_run_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig SaveImageComparisonWorker__m_onEvent_1__pO i64 i64 -> i64
-fn SaveImageComparisonWorker__m_onEvent_1__pO (this p_allBinaryEventObject)
+# jsig SaveImageComparisonWorker__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn SaveImageComparisonWorker__m_onEvent_1__pO__xAllBinaryEventObject (this p_allBinaryEventObject)
     returning i64
     let this = (jI this)
     let p_allBinaryEventObject = (jI p_allBinaryEventObject)
     local l_allBinaryEventObject : i64 = p_allBinaryEventObject
-    (jm_onImageComparisonResultsEvent_1__hO this (deref l_allBinaryEventObject))
+    (jm_onImageComparisonResultsEvent_1__hO__xImageComparisonResultsEvent this (deref l_allBinaryEventObject))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -122,7 +122,7 @@ fn SaveImageComparisonWorker__m_run_0 (this)
         (jm_save_2__hOU (ComparisonImageInputOutput__new_0) (deref l_imageComparisonInfo) (jm_getFrameTwo_0 (deref l_imageComparisonInfo)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_remove_1__hO (SaveImageComparisonWorker__uget_imageComparisonInfoVector this) (deref l_imageComparisonInfo))
+        (jm_remove_1__hO__xImageComparisonResult (SaveImageComparisonWorker__uget_imageComparisonInfoVector this) (deref l_imageComparisonInfo))
         if ((deref jexc) != 0:i64)
             break;
         (jm_putF_3__hSOS (SaveImageComparisonWorker__uget_logUtil this) (jr_concat (jgetf_ELAPSED (CommonLabels__s_getInstance_0)) (jr_strOfLong (jm_getElapsedTNT_0 (deref l_timeHelper)))) this (jgetf_RUN (SaveImageComparisonWorker__uget_commonStrings this)))

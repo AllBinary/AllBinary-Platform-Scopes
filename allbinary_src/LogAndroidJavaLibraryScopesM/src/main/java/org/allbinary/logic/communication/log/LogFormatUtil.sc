@@ -106,8 +106,8 @@ fn LogFormatUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig LogFormatUtil__m_get_4__pSSSO i64 i64 i64 i64 i64 -> i64
-fn LogFormatUtil__m_get_4__pSSSO (this p_className p_functionName p_specialMessage p_exception)
+# jsig LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any i64 i64 i64 i64 i64 -> i64
+fn LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any (this p_className p_functionName p_specialMessage p_exception)
     returning i64
     let this = (jI this)
     let p_className = (jI p_className)
@@ -121,7 +121,7 @@ fn LogFormatUtil__m_get_4__pSSSO (this p_className p_functionName p_specialMessa
     local l_stringBuffer : i64 = (jm_getF_2__hSS this (deref l_className) (deref l_functionName))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_append_1 (deref l_stringBuffer) (jr_strOf (jm_getO_1__hO this (deref l_exception))))
+    (jm_append_1 (deref l_stringBuffer) (jr_strOf (jm_getO_1__hO__xAny this (deref l_exception))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_append_1__hS (deref l_stringBuffer) (LogFormatUtil__uget_SPECIAL_MESSAGE this))
@@ -190,8 +190,8 @@ fn LogFormatUtil__m_getF_2__pSS (this p_className p_functionName)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_stringBuffer)
-# jsig LogFormatUtil__m_getO_1__pO i64 i64 -> i64
-fn LogFormatUtil__m_getO_1__pO (this p_exception)
+# jsig LogFormatUtil__m_getO_1__pO__xAny i64 i64 -> i64
+fn LogFormatUtil__m_getO_1__pO__xAny (this p_exception)
     returning i64
     let this = (jI this)
     let p_exception = (jI p_exception)
@@ -220,7 +220,7 @@ fn LogFormatUtil__m_getO_1__pO (this p_exception)
         if ((deref jexc) != 0:i64)
             return 0:i64
         if (jt (jb ((deref l_exception) != (jgetf_NULL_OBJECT (LogFormatUtil__uget_nullUtil this)))))
-            (jm_append_1__hS (deref l_stringBuffer) (jm_getStackTrace_1__hO (LogFormatUtil__uget_exceptionUtil this) (deref l_exception)))
+            (jm_append_1__hS (deref l_stringBuffer) (jm_getStackTrace_1__hO__xThrowable (LogFormatUtil__uget_exceptionUtil this) (deref l_exception)))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;

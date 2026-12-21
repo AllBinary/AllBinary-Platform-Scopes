@@ -47,8 +47,8 @@ fn UserFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig UserFactory__m_getInstance_1__pO i64 i64 -> i64
-fn UserFactory__m_getInstance_1__pO (this p_hashMap)
+# jsig UserFactory__m_getInstance_1__pO__xHashMap i64 i64 -> i64
+fn UserFactory__m_getInstance_1__pO__xHashMap (this p_hashMap)
     returning i64
     let this = (jI this)
     let p_hashMap = (jI p_hashMap)

@@ -103,8 +103,8 @@ fn EmailInfo__new_3 (p_basicEmailInfo p_htmlAttachment p_contentBase)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig EmailInfo__m_init_3__pOSS i64 i64 i64 i64 -> i64
-fn EmailInfo__m_init_3__pOSS (this p_basicEmailInfo p_htmlAttachment p_contentBase)
+# jsig EmailInfo__m_init_3__pOSS__xBasicEmailInfo_String_String i64 i64 i64 i64 -> i64
+fn EmailInfo__m_init_3__pOSS__xBasicEmailInfo_String_String (this p_basicEmailInfo p_htmlAttachment p_contentBase)
     returning i64
     let this = (jI this)
     let p_basicEmailInfo = (jI p_basicEmailInfo)

@@ -81,8 +81,8 @@ fn LogUtil__m_init_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig LogUtil__m_putL_1__pO i64 i64 -> i64
-fn LogUtil__m_putL_1__pO (this p_log)
+# jsig LogUtil__m_putL_1__pO__xLog i64 i64 -> i64
+fn LogUtil__m_putL_1__pO__xLog (this p_log)
     returning i64
     let this = (jI this)
     let p_log = (jI p_log)
@@ -112,7 +112,7 @@ fn LogUtil__m_putL_1__pO (this p_log)
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
-            local l_message : i64 = (jm_get_4__hSSSO (LogUtil__uget_logFormatUtil this) (deref l_className) (deref l_functionName) (deref l_specialMessage) (deref l_exception))
+            local l_message : i64 = (jm_get_4__hSSSO__xString_String_String_Any (LogUtil__uget_logFormatUtil this) (deref l_className) (deref l_functionName) (deref l_specialMessage) (deref l_exception))
             if ((deref jexc) != 0:i64)
                 break;
             (jm_log_2__hUS (LogUtil__uget_logger this) (Level__sget_INFO) (deref l_message))
@@ -127,8 +127,8 @@ fn LogUtil__m_putL_1__pO (this p_log)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig LogUtil__m_put_4__pSOSO i64 i64 i64 i64 i64 -> i64
-fn LogUtil__m_put_4__pSOSO (this p_specialMessage p_anyType p_functionName p_exception)
+# jsig LogUtil__m_put_4__pSOSO__xString_Any_String_Any i64 i64 i64 i64 i64 -> i64
+fn LogUtil__m_put_4__pSOSO__xString_Any_String_Any (this p_specialMessage p_anyType p_functionName p_exception)
     returning i64
     let this = (jI this)
     let p_specialMessage = (jI p_specialMessage)

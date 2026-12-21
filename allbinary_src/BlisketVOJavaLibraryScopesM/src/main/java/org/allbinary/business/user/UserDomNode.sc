@@ -52,8 +52,8 @@ fn UserDomNode__new_1 (p_dataMappingInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig UserDomNode__m_toXmlNode_1__pO i64 i64 -> i64
-fn UserDomNode__m_toXmlNode_1__pO (this p_document)
+# jsig UserDomNode__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn UserDomNode__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -73,7 +73,7 @@ fn UserDomNode__m_toXmlNode_1__pO (this p_document)
     (jm_put_2__hSS (deref l_hashMap) (UserData__sget_PASSWORD) (deref l_EMPTY_STRING))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (ModDomHelper__s_createNameValueNodes_3__hOSO (deref l_document) (UserData__sget_NAME) (deref l_hashMap))
+    return (ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap (deref l_document) (UserData__sget_NAME) (deref l_hashMap))
 # jsig UserDomNode__m_toXmlDoc_0 i64 -> i64
 fn UserDomNode__m_toXmlDoc_0 (this)
     returning i64

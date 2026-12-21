@@ -57,8 +57,8 @@ fn BasketView__new_1 (p_transformInfoInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BasketView__m_toXmlNode_1__pO i64 i64 -> i64
-fn BasketView__m_toXmlNode_1__pO (this p_document)
+# jsig BasketView__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn BasketView__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -85,12 +85,12 @@ fn BasketView__m_toXmlNode_1__pO (this p_document)
             break;
         local l_size : i64 = (jr_alen (deref l_productArray))
         local l_index : i64 = 0:i64
-        local jfirst_N75319 : bool = true
+        local jfirst_N76447 : bool = true
         loop ()
-            if (not (deref jfirst_N75319))
+            if (not (deref jfirst_N76447))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N75319 = false
+            jfirst_N76447 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             local l_product : i64 = (jr_newString1 (jr_aget (deref l_productArray) (deref l_index)))
@@ -103,13 +103,13 @@ fn BasketView__m_toXmlNode_1__pO (this p_document)
                 local l_basicItemView : i64 = (BasicItemView__new_2 (deref l_itemInterface) (BasicArrayListD__new_0))
                 if ((deref jexc) != 0:i64)
                     break;
-                local l_node : i64 = (jm_toXmlNode_1__hO (deref l_basicItemView) (deref l_document))
+                local l_node : i64 = (jm_toXmlNode_1__hO__xDocument (deref l_basicItemView) (deref l_document))
                 if ((deref jexc) != 0:i64)
                     break;
                 local l_numberInBasket : i64 = (jm_toString_0 (jm_getNumberOf_1__hS (deref l_basketInterface) (deref l_product)))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSS (deref l_document) (BasketData__sget_ITEMTOTALINBASKET) (deref l_numberInBasket)))
+                (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String (deref l_document) (BasketData__sget_ITEMTOTALINBASKET) (deref l_numberInBasket)))
                 if ((deref jexc) != 0:i64)
                     break;
                 local l_itemPrice : i64 = (jm_getPrice_0 (deref l_itemInterface))
@@ -121,10 +121,10 @@ fn BasketView__m_toXmlNode_1__pO (this p_document)
                 (jm_multiply_1__hI (deref l_itemTotal) (jm_intValue_0 (jm_getNumberOf_1__hS (deref l_basketInterface) (deref l_product))))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSS (deref l_document) (BasketData__sget_ITEMTOTAL) (jm_toString_0 (deref l_itemTotal))))
+                (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String (deref l_document) (BasketData__sget_ITEMTOTAL) (jm_toString_0 (deref l_itemTotal))))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_appendChild_1__hO (deref l_basketNode) (deref l_node))
+                (jm_appendChild_1__hO__xNode (deref l_basketNode) (deref l_node))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
@@ -143,7 +143,7 @@ fn BasketView__m_toXmlNode_1__pO (this p_document)
         local l_totalNumberTextNode : i64 = (jm_createTextNode_1__hS (deref l_document) (jm_toString_0 (jm_getNumberOfItems_0 (deref l_basketInterface))))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hO (deref l_totalNumberNode) (deref l_totalNumberTextNode))
+        (jm_appendChild_1__hO__xNode (deref l_totalNumberNode) (deref l_totalNumberTextNode))
         if ((deref jexc) != 0:i64)
             break;
         local l_totalWeightNode : i64 = (jm_createElement_1__hS (deref l_document) (BasketData__sget_TOTALWEIGHT))
@@ -152,7 +152,7 @@ fn BasketView__m_toXmlNode_1__pO (this p_document)
         local l_totalWeightTextNode : i64 = (jm_createTextNode_1__hS (deref l_document) (jm_toString_0 (jm_getTotalWeight_0 (deref l_basketInterface))))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hO (deref l_totalWeightNode) (deref l_totalWeightTextNode))
+        (jm_appendChild_1__hO__xNode (deref l_totalWeightNode) (deref l_totalWeightTextNode))
         if ((deref jexc) != 0:i64)
             break;
         local l_subTotalNode : i64 = (jm_createElement_1__hS (deref l_document) (BasketData__sget_SUBTOTAL))
@@ -161,16 +161,16 @@ fn BasketView__m_toXmlNode_1__pO (this p_document)
         local l_subTotalTextNode : i64 = (jm_createTextNode_1__hS (deref l_document) (jm_toString_0 (jm_getSubTotal_0 (deref l_basketInterface))))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hO (deref l_subTotalNode) (deref l_subTotalTextNode))
+        (jm_appendChild_1__hO__xNode (deref l_subTotalNode) (deref l_subTotalTextNode))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hO (deref l_basketNode) (deref l_totalNumberNode))
+        (jm_appendChild_1__hO__xNode (deref l_basketNode) (deref l_totalNumberNode))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hO (deref l_basketNode) (deref l_totalWeightNode))
+        (jm_appendChild_1__hO__xNode (deref l_basketNode) (deref l_totalWeightNode))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hO (deref l_basketNode) (deref l_subTotalNode))
+        (jm_appendChild_1__hO__xNode (deref l_basketNode) (deref l_subTotalNode))
         if ((deref jexc) != 0:i64)
             break;
         return (deref l_basketNode)
@@ -193,7 +193,7 @@ fn BasketView__m_toXmlNode_1__pO (this p_document)
 fn BasketView__m_addDomNodeInterfaces_0 (this)
     returning i64
     let this = (jI this)
-    (jm_addDomNodeInterface_1__hO this this)
+    (jm_addDomNodeInterface_1__hO__xDomNodeInterface this this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

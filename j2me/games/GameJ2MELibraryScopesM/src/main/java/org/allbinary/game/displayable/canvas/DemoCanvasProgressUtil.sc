@@ -52,7 +52,7 @@ fn DemoCanvasProgressUtil__s_showProgress_1__pO (p_demoCanvas)
     let p_demoCanvas = (jI p_demoCanvas)
     (DemoCanvasProgressUtil__clinit)
     local l_demoCanvas : i64 = p_demoCanvas
-    (DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ (deref l_demoCanvas) 0:i64)
+    (DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ__xDemoCanvas_boolean (deref l_demoCanvas) 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -79,7 +79,7 @@ fn DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__pOZ (p_dem
     (jr_aset (deref l_paintableArray) 1:i64 (jm_getDefaultPaintableInterface_0 (deref l_demoCanvas)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setDefaultPaintableInterface_1__hO (deref l_demoCanvas) (PaintableComposite__new_1 (deref l_paintableArray)))
+    (jm_setDefaultPaintableInterface_1__hO__xPaintableComposite (deref l_demoCanvas) (PaintableComposite__new_1 (deref l_paintableArray)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setPaintableInterface_1__hU (deref l_demoCanvas) (jm_getDefaultPaintableInterface_0 (deref l_demoCanvas)))

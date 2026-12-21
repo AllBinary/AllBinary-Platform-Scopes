@@ -78,7 +78,7 @@ fn CachingGeographicMapCellPositionFactory__m_createInstance_4__pIIII (this p_i_
         (jr_aset (jr_aget (CachingGeographicMapCellPositionFactory__uget_geographicMapCellPositionArray this) (deref l_i_row)) (deref l_i_column) (deref l_cellPositionCanBeNull))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_put_2__hSO (deref l_hashtable) (deref l_cellPositionKey) (deref l_cellPositionCanBeNull))
+        (jm_put_2__hSO__xString_Any (deref l_hashtable) (deref l_cellPositionKey) (deref l_cellPositionCanBeNull))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;

@@ -75,14 +75,14 @@ fn MyFontProcessor__s_defaultStringWidth_2__pOI (p_font p_size)
     (MyFontProcessor__clinit)
     local l_font : i64 = p_font
     local l_size : i64 = p_size
-    return (ji ((MyFontProcessor__s_defaultCharWidth_1__hO (deref l_font)) * (deref l_size)))
+    return (ji ((MyFontProcessor__s_defaultCharWidth_1__hO__xFont (deref l_font)) * (deref l_size)))
 # jsig MyFontProcessor__s_getInstance_0 -> i64
 fn MyFontProcessor__s_getInstance_0 ()
     returning i64
     (MyFontProcessor__clinit)
     return (MyFontProcessor__sget_instance)
-# jsig MyFontProcessor__m_process_1__pO i64 i64 -> i64
-fn MyFontProcessor__m_process_1__pO (this p_graphics)
+# jsig MyFontProcessor__m_process_1__pO__xGraphics i64 i64 -> i64
+fn MyFontProcessor__m_process_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

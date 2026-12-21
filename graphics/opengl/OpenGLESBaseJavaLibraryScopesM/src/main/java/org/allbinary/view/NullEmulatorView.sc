@@ -60,22 +60,22 @@ fn NullEmulatorView__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig NullEmulatorView__m_setMidlet_1__pO i64 i64 -> i64
-fn NullEmulatorView__m_setMidlet_1__pO (this p_midlet)
+# jsig NullEmulatorView__m_setMidlet_1__pO__xMIDlet i64 i64 -> i64
+fn NullEmulatorView__m_setMidlet_1__pO__xMIDlet (this p_midlet)
     returning i64
     let this = (jI this)
     let p_midlet = (jI p_midlet)
     local l_midlet : i64 = p_midlet
     return 0:i64
-# jsig NullEmulatorView__m_onEmulatorInitComplete_1__pO i64 i64 -> i64
-fn NullEmulatorView__m_onEmulatorInitComplete_1__pO (this p_midletActivity)
+# jsig NullEmulatorView__m_onEmulatorInitComplete_1__pO__xAny i64 i64 -> i64
+fn NullEmulatorView__m_onEmulatorInitComplete_1__pO__xAny (this p_midletActivity)
     returning i64
     let this = (jI this)
     let p_midletActivity = (jI p_midletActivity)
     local l_midletActivity : i64 = p_midletActivity
     return 0:i64
-# jsig NullEmulatorView__m_onSetDisplayable_1__pO i64 i64 -> i64
-fn NullEmulatorView__m_onSetDisplayable_1__pO (this p_displayable)
+# jsig NullEmulatorView__m_onSetDisplayable_1__pO__xDisplayable i64 i64 -> i64
+fn NullEmulatorView__m_onSetDisplayable_1__pO__xDisplayable (this p_displayable)
     returning i64
     let this = (jI this)
     let p_displayable = (jI p_displayable)

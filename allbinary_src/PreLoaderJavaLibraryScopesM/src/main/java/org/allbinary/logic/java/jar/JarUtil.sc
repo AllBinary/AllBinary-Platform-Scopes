@@ -76,7 +76,7 @@ fn JarUtil__m_show_0 (this)
                         local l_offset : i64 = 0:i64
                         local l_i : i64 = 0:i64
                         loop ()
-                            if (jt (jb ((do (l_i = (jm_read_3__hAII (deref l_jis) (deref l_cache) (deref l_offset) (ji ((jr_alen (deref l_cache)) - (deref l_offset))))) (deref l_i)) != -1:i64)))
+                            if (jt (jb ((do (l_i = (jm_read_3__hAII__xbyteA_int_int (deref l_jis) (deref l_cache) (deref l_offset) (ji ((jr_alen (deref l_cache)) - (deref l_offset))))) (deref l_i)) != -1:i64)))
                                 l_offset = (ji ((deref l_offset) + (deref l_i)))
                                 if (jt (jb ((deref l_offset) >= (jr_alen (deref l_cache)))))
                                     local l_newcache : i64 = (jr_newArray (ji ((jr_alen (deref l_cache)) + 1024:i64)))

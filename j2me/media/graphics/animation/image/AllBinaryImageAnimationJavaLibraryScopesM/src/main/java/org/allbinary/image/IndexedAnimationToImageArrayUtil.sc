@@ -63,18 +63,18 @@ fn IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO (p_width p_height p_s
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N71234 : bool = true
+    local jfirst_N71261 : bool = true
     loop ()
-        if (not (deref jfirst_N71234))
+        if (not (deref jfirst_N71261))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N71234 = false
+        jfirst_N71261 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         (jm_setFrame_1__hI (deref l_sequentialAnimationInterface) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jr_aset (deref l_imageArray) (deref l_index) (jm_getInstanceWH_3__hIIO (AnimationFrameToImageUtil__s_getInstance_0) (deref l_width) (deref l_height) (deref l_sequentialAnimationInterface)))
+        (jr_aset (deref l_imageArray) (deref l_index) (jm_getInstanceWH_3__hIIO__xint_int_IndexedAnimation (AnimationFrameToImageUtil__s_getInstance_0) (deref l_width) (deref l_height) (deref l_sequentialAnimationInterface)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

@@ -232,12 +232,12 @@ fn WindowsHardware__m_toString_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N72061 : bool = true
+    local jfirst_N72104 : bool = true
     loop ()
-        if (not (deref jfirst_N72061))
+        if (not (deref jfirst_N72104))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N72061 = false
+        jfirst_N72104 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_componentInterface : i64 = (jm_get_1__hI (WindowsHardware__uget_componentInterfaceVector this) (deref l_index))
@@ -253,15 +253,15 @@ fn WindowsHardware__m_toString_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jm_toString_0 (deref l_hardwareBuffer))
-# jsig WindowsHardware__m_compareTo_1__pO i64 i64 -> i64
-fn WindowsHardware__m_compareTo_1__pO (this p_hardwareInterface)
+# jsig WindowsHardware__m_compareTo_1__pO__xHardwareInterface i64 i64 -> i64
+fn WindowsHardware__m_compareTo_1__pO__xHardwareInterface (this p_hardwareInterface)
     returning i64
     let this = (jI this)
     let p_hardwareInterface = (jI p_hardwareInterface)
     local l_hardwareInterface : i64 = p_hardwareInterface
     return 1:i64
-# jsig WindowsHardware__m_difference_1__pO i64 i64 -> i64
-fn WindowsHardware__m_difference_1__pO (this p_hardwareInterface)
+# jsig WindowsHardware__m_difference_1__pO__xHardwareInterface i64 i64 -> i64
+fn WindowsHardware__m_difference_1__pO__xHardwareInterface (this p_hardwareInterface)
     returning i64
     let this = (jI this)
     let p_hardwareInterface = (jI p_hardwareInterface)

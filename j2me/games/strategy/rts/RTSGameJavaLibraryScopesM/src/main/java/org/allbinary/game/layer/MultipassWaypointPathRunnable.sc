@@ -178,7 +178,7 @@ fn MultipassWaypointPathRunnable__m_processFirstRunnable_0 (this)
             if ((deref jexc) != 0:i64)
                 break;
             _;
-        (MultipassWaypointPathRunnable__uset_pathFindingInfo this (jm_getPathFindingInfo_1__hO (jm_getWaypoint_0 (jm_getWaypointBehavior_0 (MultipassWaypointPathRunnable__uget_targetPathFindingLayer this))) (deref l_geographicMapCellPosition)))
+        (MultipassWaypointPathRunnable__uset_pathFindingInfo this (jm_getPathFindingInfo_1__hO__xGeographicMapCellPosition (jm_getWaypoint_0 (jm_getWaypointBehavior_0 (MultipassWaypointPathRunnable__uget_targetPathFindingLayer this))) (deref l_geographicMapCellPosition)))
         if ((deref jexc) != 0:i64)
             break;
         local l_localPathFindingInfo : i64 = (MultipassWaypointPathRunnable__uget_pathFindingInfo this)
@@ -284,7 +284,7 @@ fn MultipassWaypointPathRunnable__m_processEndRunnable_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jclass FirstRunnable extends WaypointPathRunnableBase
+# jclass FirstRunnable extends ARunnable
 # jfield FirstRunnable jouter multipassWaypointPathRunnable
 # jouter FirstRunnable MultipassWaypointPathRunnable
 global FirstRunnable__sinit = 0:i64
@@ -294,44 +294,47 @@ fn FirstRunnable__clinit ()
     if ((deref FirstRunnable__sinit) != 0:i64)
         return 0:i64
     FirstRunnable__sinit = 1:i64
-    (WaypointPathRunnableBase__clinit)
+    (ARunnable__clinit)
     return 0:i64
 # jsig FirstRunnable__initFields i64 -> i64
 fn FirstRunnable__initFields (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig MultipassWaypointPathRunnable__init_1 i64 i64 -> i64
-fn MultipassWaypointPathRunnable__init_1 (this p_multipassWaypointPathRunnable)
+# jsig FirstRunnable__init_2 i64 i64 i64 -> i64
+fn FirstRunnable__init_2 (this p_jouter p_multipassWaypointPathRunnable)
     returning i64
     let this = (jI this)
+    let p_jouter = (jI p_jouter)
     let p_multipassWaypointPathRunnable = (jI p_multipassWaypointPathRunnable)
+    (FirstRunnable__uset_jouter this p_jouter)
     local l_multipassWaypointPathRunnable : i64 = p_multipassWaypointPathRunnable
-    (WaypointPathRunnableBase__init_0 this)
+    (ARunnable__init_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (MultipassWaypointPathRunnable__initFields this)
-    (MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable this (deref l_multipassWaypointPathRunnable))
+    (FirstRunnable__initFields this)
+    (FirstRunnable__uset_multipassWaypointPathRunnable this (deref l_multipassWaypointPathRunnable))
     return 0:i64
-# jsig MultipassWaypointPathRunnable__new_1 i64 -> i64
-fn MultipassWaypointPathRunnable__new_1 (p_multipassWaypointPathRunnable)
+# jsig FirstRunnable__new_2 i64 i64 -> i64
+fn FirstRunnable__new_2 (p_jouter p_multipassWaypointPathRunnable)
     returning i64
+    let p_jouter = (jI p_jouter)
     let p_multipassWaypointPathRunnable = (jI p_multipassWaypointPathRunnable)
-    (MultipassWaypointPathRunnable__clinit)
-    local this : i64 = (jnew (deref jcid_MultipassWaypointPathRunnable) (deref jsize_MultipassWaypointPathRunnable))
-    (MultipassWaypointPathRunnable__init_1 (deref this) p_multipassWaypointPathRunnable)
+    (FirstRunnable__clinit)
+    local this : i64 = (jnew (deref jcid_FirstRunnable) (deref jsize_FirstRunnable))
+    (FirstRunnable__init_2 (deref this) p_jouter p_multipassWaypointPathRunnable)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig MultipassWaypointPathRunnable__m_run_0 i64 -> i64
-fn MultipassWaypointPathRunnable__m_run_0 (this)
+# jsig FirstRunnable__m_run_0 i64 -> i64
+fn FirstRunnable__m_run_0 (this)
     returning i64
     let this = (jI this)
-    (jm_processFirstRunnable_0 (MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable this))
+    (jm_processFirstRunnable_0 (FirstRunnable__uget_multipassWaypointPathRunnable this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jclass SecondRunnable extends WaypointPathRunnableBase
+# jclass SecondRunnable extends ARunnable
 # jfield SecondRunnable jouter multipassWaypointPathRunnable
 # jouter SecondRunnable MultipassWaypointPathRunnable
 global SecondRunnable__sinit = 0:i64
@@ -341,44 +344,47 @@ fn SecondRunnable__clinit ()
     if ((deref SecondRunnable__sinit) != 0:i64)
         return 0:i64
     SecondRunnable__sinit = 1:i64
-    (WaypointPathRunnableBase__clinit)
+    (ARunnable__clinit)
     return 0:i64
 # jsig SecondRunnable__initFields i64 -> i64
 fn SecondRunnable__initFields (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig MultipassWaypointPathRunnable__init_1 i64 i64 -> i64
-fn MultipassWaypointPathRunnable__init_1 (this p_multipassWaypointPathRunnable)
+# jsig SecondRunnable__init_2 i64 i64 i64 -> i64
+fn SecondRunnable__init_2 (this p_jouter p_multipassWaypointPathRunnable)
     returning i64
     let this = (jI this)
+    let p_jouter = (jI p_jouter)
     let p_multipassWaypointPathRunnable = (jI p_multipassWaypointPathRunnable)
+    (SecondRunnable__uset_jouter this p_jouter)
     local l_multipassWaypointPathRunnable : i64 = p_multipassWaypointPathRunnable
-    (WaypointPathRunnableBase__init_0 this)
+    (ARunnable__init_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (MultipassWaypointPathRunnable__initFields this)
-    (MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable this (deref l_multipassWaypointPathRunnable))
+    (SecondRunnable__initFields this)
+    (SecondRunnable__uset_multipassWaypointPathRunnable this (deref l_multipassWaypointPathRunnable))
     return 0:i64
-# jsig MultipassWaypointPathRunnable__new_1 i64 -> i64
-fn MultipassWaypointPathRunnable__new_1 (p_multipassWaypointPathRunnable)
+# jsig SecondRunnable__new_2 i64 i64 -> i64
+fn SecondRunnable__new_2 (p_jouter p_multipassWaypointPathRunnable)
     returning i64
+    let p_jouter = (jI p_jouter)
     let p_multipassWaypointPathRunnable = (jI p_multipassWaypointPathRunnable)
-    (MultipassWaypointPathRunnable__clinit)
-    local this : i64 = (jnew (deref jcid_MultipassWaypointPathRunnable) (deref jsize_MultipassWaypointPathRunnable))
-    (MultipassWaypointPathRunnable__init_1 (deref this) p_multipassWaypointPathRunnable)
+    (SecondRunnable__clinit)
+    local this : i64 = (jnew (deref jcid_SecondRunnable) (deref jsize_SecondRunnable))
+    (SecondRunnable__init_2 (deref this) p_jouter p_multipassWaypointPathRunnable)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig MultipassWaypointPathRunnable__m_run_0 i64 -> i64
-fn MultipassWaypointPathRunnable__m_run_0 (this)
+# jsig SecondRunnable__m_run_0 i64 -> i64
+fn SecondRunnable__m_run_0 (this)
     returning i64
     let this = (jI this)
-    (jm_processSecondRunnable_0 (MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable this))
+    (jm_processSecondRunnable_0 (SecondRunnable__uget_multipassWaypointPathRunnable this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jclass EndRunnable extends WaypointPathRunnableBase
+# jclass EndRunnable extends ARunnable
 # jfield EndRunnable jouter multipassWaypointPathRunnable
 # jouter EndRunnable MultipassWaypointPathRunnable
 global EndRunnable__sinit = 0:i64
@@ -388,40 +394,43 @@ fn EndRunnable__clinit ()
     if ((deref EndRunnable__sinit) != 0:i64)
         return 0:i64
     EndRunnable__sinit = 1:i64
-    (WaypointPathRunnableBase__clinit)
+    (ARunnable__clinit)
     return 0:i64
 # jsig EndRunnable__initFields i64 -> i64
 fn EndRunnable__initFields (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig MultipassWaypointPathRunnable__init_1 i64 i64 -> i64
-fn MultipassWaypointPathRunnable__init_1 (this p_multipassWaypointPathRunnable)
+# jsig EndRunnable__init_2 i64 i64 i64 -> i64
+fn EndRunnable__init_2 (this p_jouter p_multipassWaypointPathRunnable)
     returning i64
     let this = (jI this)
+    let p_jouter = (jI p_jouter)
     let p_multipassWaypointPathRunnable = (jI p_multipassWaypointPathRunnable)
+    (EndRunnable__uset_jouter this p_jouter)
     local l_multipassWaypointPathRunnable : i64 = p_multipassWaypointPathRunnable
-    (WaypointPathRunnableBase__init_0 this)
+    (ARunnable__init_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (MultipassWaypointPathRunnable__initFields this)
-    (MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable this (deref l_multipassWaypointPathRunnable))
+    (EndRunnable__initFields this)
+    (EndRunnable__uset_multipassWaypointPathRunnable this (deref l_multipassWaypointPathRunnable))
     return 0:i64
-# jsig MultipassWaypointPathRunnable__new_1 i64 -> i64
-fn MultipassWaypointPathRunnable__new_1 (p_multipassWaypointPathRunnable)
+# jsig EndRunnable__new_2 i64 i64 -> i64
+fn EndRunnable__new_2 (p_jouter p_multipassWaypointPathRunnable)
     returning i64
+    let p_jouter = (jI p_jouter)
     let p_multipassWaypointPathRunnable = (jI p_multipassWaypointPathRunnable)
-    (MultipassWaypointPathRunnable__clinit)
-    local this : i64 = (jnew (deref jcid_MultipassWaypointPathRunnable) (deref jsize_MultipassWaypointPathRunnable))
-    (MultipassWaypointPathRunnable__init_1 (deref this) p_multipassWaypointPathRunnable)
+    (EndRunnable__clinit)
+    local this : i64 = (jnew (deref jcid_EndRunnable) (deref jsize_EndRunnable))
+    (EndRunnable__init_2 (deref this) p_jouter p_multipassWaypointPathRunnable)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig MultipassWaypointPathRunnable__m_run_0 i64 -> i64
-fn MultipassWaypointPathRunnable__m_run_0 (this)
+# jsig EndRunnable__m_run_0 i64 -> i64
+fn EndRunnable__m_run_0 (this)
     returning i64
     let this = (jI this)
-    (jm_processEndRunnable_0 (MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable this))
+    (jm_processEndRunnable_0 (EndRunnable__uget_multipassWaypointPathRunnable this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

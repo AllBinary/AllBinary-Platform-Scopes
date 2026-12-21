@@ -70,8 +70,8 @@ fn GameInitializedEvent__m_getLevel_0 (this)
     returning i64
     let this = (jI this)
     return (GameInitializedEvent__uget_level this)
-# jsig GameInitializedEvent__m_setResourceLoadingLevel_1__pO i64 i64 -> i64
-fn GameInitializedEvent__m_setResourceLoadingLevel_1__pO (this p_resourceLoadingLevel)
+# jsig GameInitializedEvent__m_setResourceLoadingLevel_1__pO__xResourceLoadingLevel i64 i64 -> i64
+fn GameInitializedEvent__m_setResourceLoadingLevel_1__pO__xResourceLoadingLevel (this p_resourceLoadingLevel)
     returning i64
     let this = (jI this)
     let p_resourceLoadingLevel = (jI p_resourceLoadingLevel)

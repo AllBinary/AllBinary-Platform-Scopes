@@ -68,8 +68,8 @@ fn PostGameCommandFactory__s_getInstance_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PostGameCommandFactory__m_addCommands_1__pO i64 i64 -> i64
-fn PostGameCommandFactory__m_addCommands_1__pO (this p_canvas)
+# jsig PostGameCommandFactory__m_addCommands_1__pO__xCanvas i64 i64 -> i64
+fn PostGameCommandFactory__m_addCommands_1__pO__xCanvas (this p_canvas)
     returning i64
     let this = (jI this)
     let p_canvas = (jI p_canvas)

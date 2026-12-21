@@ -93,12 +93,12 @@ fn TestInputAutomationActionWorker__m_process_0 (this)
         return 0:i64
     local l_size : i64 = (jr_alen (deref l_inputTypeNameArray))
     local l_index : i64 = 0:i64
-    local jfirst_N71549 : bool = true
+    local jfirst_N71592 : bool = true
     loop ()
-        if (not (deref jfirst_N71549))
+        if (not (deref jfirst_N71592))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N71549 = false
+        jfirst_N71592 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_inputTypeNameString : i64 = (jr_aget (deref l_inputTypeNameArray) (deref l_index))

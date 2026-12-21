@@ -46,8 +46,8 @@ fn NoGeographicMapCellPositionFactoryInitVisitor__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO i64 i64 i64 -> i64
-fn NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO (this p_tiledLayer p_cellPosition)
+# jsig NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition i64 i64 i64 -> i64
+fn NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition (this p_tiledLayer p_cellPosition)
     returning i64
     let this = (jI this)
     let p_tiledLayer = (jI p_tiledLayer)

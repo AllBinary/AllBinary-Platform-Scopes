@@ -109,8 +109,8 @@ fn InputFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig InputFactory__m_add_2__pIO i64 i64 i64 -> i64
-fn InputFactory__m_add_2__pIO (this p_id p_input)
+# jsig InputFactory__m_add_2__pIO__xint_Input i64 i64 i64 -> i64
+fn InputFactory__m_add_2__pIO__xint_Input (this p_id p_input)
     returning i64
     let this = (jI this)
     let p_id = (jI p_id)

@@ -70,8 +70,8 @@ fn FeaturedResourceRelativeRelationshipFactory__s_getInstance_0 ()
     returning i64
     (FeaturedResourceRelativeRelationshipFactory__clinit)
     return (FeaturedResourceRelativeRelationshipFactory__sget_INSTANCE)
-# jsig FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO i64 i64 i64 -> i64
-fn FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO (this p_resource p_layer)
+# jsig FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO__xString_AllBinaryLayer i64 i64 i64 -> i64
+fn FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO__xString_AllBinaryLayer (this p_resource p_layer)
     returning i64
     let this = (jI this)
     let p_resource = (jI p_resource)
@@ -85,12 +85,12 @@ fn FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2_
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N69844 : bool = true
+    local jfirst_N69865 : bool = true
     loop ()
-        if (not (deref jfirst_N69844))
+        if (not (deref jfirst_N69865))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N69844 = false
+        jfirst_N69865 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_featureInterface : i64 = (jr_aget (jgetf_objectArray (deref l_featureReleaseList)) (deref l_index))
@@ -101,7 +101,7 @@ fn FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2_
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jb ((deref l_list) != (jm_getImmutableInstance_0 (FeaturedResourceRelativeRelationshipFactory__uget_basicArrayListUtil this)))))
-                return (jm_duplicate_2__hOO this (deref l_list) (deref l_layer))
+                return (jm_duplicate_2__hOO__xBasicArrayList_AllBinaryLayer this (deref l_list) (deref l_layer))
             _;
         repeat;
     if ((deref jexc) != 0:i64)
@@ -110,8 +110,8 @@ fn FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2_
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO i64 i64 i64 -> i64
-fn FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO (this p_list p_layer)
+# jsig FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO__xBasicArrayList_AllBinaryLayer i64 i64 i64 -> i64
+fn FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO__xBasicArrayList_AllBinaryLayer (this p_list p_layer)
     returning i64
     let this = (jI this)
     let p_list = (jI p_list)
@@ -128,18 +128,18 @@ fn FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO (this p_list 
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N70436 : bool = true
+    local jfirst_N70457 : bool = true
     loop ()
-        if (not (deref jfirst_N70436))
+        if (not (deref jfirst_N70457))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N70436 = false
+        jfirst_N70457 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_relativeRelationship : i64 = (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (deref l_newList) (RelativeLayerRelationship__new_3 (deref l_layer) (jm_createXY_2__hII (deref l_pointFactory) (jm_getX_0 (deref l_relativeRelationship)) (jm_getY_0 (deref l_relativeRelationship))) (jm_getImmutableInstance_0 (BasicArrayListUtil__s_getInstance_0))))
+        (jm_add_1__hO__xRelativeLayerRelationship (deref l_newList) (RelativeLayerRelationship__new_3 (deref l_layer) (jm_createXY_2__hII (deref l_pointFactory) (jm_getX_0 (deref l_relativeRelationship)) (jm_getY_0 (deref l_relativeRelationship))) (jm_getImmutableInstance_0 (BasicArrayListUtil__s_getInstance_0))))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

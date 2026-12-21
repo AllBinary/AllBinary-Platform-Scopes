@@ -77,8 +77,8 @@ fn WaypointBase__m_getSound_0 (this)
     returning i64
     let this = (jI this)
     return (WaypointBase__uget_sound this)
-# jsig WaypointBase__m_setAllBinaryGameLayerManager_1__pO i64 i64 -> i64
-fn WaypointBase__m_setAllBinaryGameLayerManager_1__pO (this p_allBinaryGameLayerManager)
+# jsig WaypointBase__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager i64 i64 -> i64
+fn WaypointBase__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this p_allBinaryGameLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryGameLayerManager = (jI p_allBinaryGameLayerManager)
@@ -90,8 +90,8 @@ fn WaypointBase__m_getConnectedWaypointList_0 (this)
     returning i64
     let this = (jI this)
     return (WaypointBase__uget_connectedWaypointList this)
-# jsig WaypointBase__m_onEvent_1__pO i64 i64 -> i64
-fn WaypointBase__m_onEvent_1__pO (this p_eventObject)
+# jsig WaypointBase__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn WaypointBase__m_onEvent_1__pO__xAllBinaryEventObject (this p_eventObject)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
@@ -100,8 +100,8 @@ fn WaypointBase__m_onEvent_1__pO (this p_eventObject)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WaypointBase__m_getPathFindingInfo_1__pO i64 i64 -> i64
-fn WaypointBase__m_getPathFindingInfo_1__pO (this p_geographicMapCellPosition)
+# jsig WaypointBase__m_getPathFindingInfo_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn WaypointBase__m_getPathFindingInfo_1__pO__xGeographicMapCellPosition (this p_geographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_geographicMapCellPosition = (jI p_geographicMapCellPosition)
@@ -110,8 +110,8 @@ fn WaypointBase__m_getPathFindingInfo_1__pO (this p_geographicMapCellPosition)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WaypointBase__m_getPathsList_3__pOOO i64 i64 i64 i64 -> i64
-fn WaypointBase__m_getPathsList_3__pOOO (this p_geographicMapCellPosition p_pathFindingInfo p_multipassState)
+# jsig WaypointBase__m_getPathsList_3__pOOO__xGeographicMapCellPosition_PathFindingInfo_MultipassState i64 i64 i64 i64 -> i64
+fn WaypointBase__m_getPathsList_3__pOOO__xGeographicMapCellPosition_PathFindingInfo_MultipassState (this p_geographicMapCellPosition p_pathFindingInfo p_multipassState)
     returning i64
     let this = (jI this)
     let p_geographicMapCellPosition = (jI p_geographicMapCellPosition)
@@ -124,8 +124,8 @@ fn WaypointBase__m_getPathsList_3__pOOO (this p_geographicMapCellPosition p_path
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WaypointBase__m_getPathsListRunnable_1__pO i64 i64 -> i64
-fn WaypointBase__m_getPathsListRunnable_1__pO (this p_geographicMapCellPosition)
+# jsig WaypointBase__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn WaypointBase__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition (this p_geographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_geographicMapCellPosition = (jI p_geographicMapCellPosition)
@@ -134,8 +134,8 @@ fn WaypointBase__m_getPathsListRunnable_1__pO (this p_geographicMapCellPosition)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WaypointBase__m_getPathsListFromCacheOnly_1__pO i64 i64 -> i64
-fn WaypointBase__m_getPathsListFromCacheOnly_1__pO (this p_geographicMapCellPosition)
+# jsig WaypointBase__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn WaypointBase__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition (this p_geographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_geographicMapCellPosition = (jI p_geographicMapCellPosition)
@@ -144,8 +144,8 @@ fn WaypointBase__m_getPathsListFromCacheOnly_1__pO (this p_geographicMapCellPosi
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WaypointBase__m_visit_1__pO i64 i64 -> i64
-fn WaypointBase__m_visit_1__pO (this p_unitLayer)
+# jsig WaypointBase__m_visit_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn WaypointBase__m_visit_1__pO__xPathFindingLayerInterface (this p_unitLayer)
     returning i64
     let this = (jI this)
     let p_unitLayer = (jI p_unitLayer)

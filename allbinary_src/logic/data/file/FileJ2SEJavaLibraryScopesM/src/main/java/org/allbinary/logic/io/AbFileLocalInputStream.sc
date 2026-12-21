@@ -35,7 +35,7 @@ fn AbFileLocalInputStream__init_1 (this p_file)
     let this = (jI this)
     let p_file = (jI p_file)
     local l_file : i64 = p_file
-    (AbFileInputStream__init_1 this (jm_getPath_0 (AbFileNativeUtil__s_get_1__hO (deref l_file))))
+    (AbFileInputStream__init_1 this (jm_getPath_0 (AbFileNativeUtil__s_get_1__hO__xAbFile (deref l_file))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (AbFileLocalInputStream__initFields this)

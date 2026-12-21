@@ -84,8 +84,8 @@ fn ImageUnifierUtil__m_getDefaultConfiguration_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jm_getDefaultConfiguration_0 (deref l_gd))
-# jsig ImageUnifierUtil__m_getImage_2__pAO i64 i64 i64 -> i64
-fn ImageUnifierUtil__m_getImage_2__pAO (this p_bufferedImageArray p_imageUnifierProperties)
+# jsig ImageUnifierUtil__m_getImage_2__pAO__xBufferedImageA_ImageUnifierProperties i64 i64 i64 -> i64
+fn ImageUnifierUtil__m_getImage_2__pAO__xBufferedImageA_ImageUnifierProperties (this p_bufferedImageArray p_imageUnifierProperties)
     returning i64
     let this = (jI this)
     let p_bufferedImageArray = (jI p_bufferedImageArray)

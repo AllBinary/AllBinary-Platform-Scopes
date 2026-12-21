@@ -51,8 +51,8 @@ fn LogUserEmailEventListenerModule__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig LogUserEmailEventListenerModule__m_onEmailSendRequest_1__pO i64 i64 -> i64
-fn LogUserEmailEventListenerModule__m_onEmailSendRequest_1__pO (this p_userEmailInfoEvent)
+# jsig LogUserEmailEventListenerModule__m_onEmailSendRequest_1__pO__xEmailEvent i64 i64 -> i64
+fn LogUserEmailEventListenerModule__m_onEmailSendRequest_1__pO__xEmailEvent (this p_userEmailInfoEvent)
     returning i64
     let this = (jI this)
     let p_userEmailInfoEvent = (jI p_userEmailInfoEvent)

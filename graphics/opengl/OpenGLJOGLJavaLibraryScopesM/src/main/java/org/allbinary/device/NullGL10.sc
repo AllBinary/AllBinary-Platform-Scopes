@@ -161,8 +161,8 @@ fn NullGL10__m_glColorMask_4__pZZZZ (this p_red p_green p_blue p_alpha)
     local l_blue : i64 = p_blue
     local l_alpha : i64 = p_alpha
     return 0:i64
-# jsig NullGL10__m_glColorPointer_4__pIIIO i64 i64 i64 i64 i64 -> i64
-fn NullGL10__m_glColorPointer_4__pIIIO (this p_size p_type p_stride p_pointer)
+# jsig NullGL10__m_glColorPointer_4__pIIIO__xint_int_int_Buffer i64 i64 i64 i64 i64 -> i64
+fn NullGL10__m_glColorPointer_4__pIIIO__xint_int_int_Buffer (this p_size p_type p_stride p_pointer)
     returning i64
     let this = (jI this)
     let p_size = (jI p_size)
@@ -174,8 +174,8 @@ fn NullGL10__m_glColorPointer_4__pIIIO (this p_size p_type p_stride p_pointer)
     local l_stride : i64 = p_stride
     local l_pointer : i64 = p_pointer
     return 0:i64
-# jsig NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO (this p_target p_level p_internalformat p_width p_height p_border p_imageSize p_data)
+# jsig NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO__xint_int_int_int_int_int_int_Buffer i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO__xint_int_int_int_int_int_int_Buffer (this p_target p_level p_internalformat p_width p_height p_border p_imageSize p_data)
     returning i64
     let this = (jI this)
     let p_target = (jI p_target)
@@ -195,8 +195,8 @@ fn NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO (this p_target p_level p_inte
     local l_imageSize : i64 = p_imageSize
     local l_data : i64 = p_data
     return 0:i64
-# jsig NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO (this p_target p_level p_xoffset p_yoffset p_width p_height p_format p_imageSize p_data)
+# jsig NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer (this p_target p_level p_xoffset p_yoffset p_width p_height p_format p_imageSize p_data)
     returning i64
     let this = (jI this)
     let p_target = (jI p_target)
@@ -267,8 +267,8 @@ fn NullGL10__m_glCullFace_1__pI (this p_mode)
     let p_mode = (jI p_mode)
     local l_mode : i64 = p_mode
     return 0:i64
-# jsig NullGL10__m_glDeleteTextures_3__pIAI i64 i64 i64 i64 -> i64
-fn NullGL10__m_glDeleteTextures_3__pIAI (this p_n p_textures p_offset)
+# jsig NullGL10__m_glDeleteTextures_3__pIAI__xint_intA_int i64 i64 i64 i64 -> i64
+fn NullGL10__m_glDeleteTextures_3__pIAI__xint_intA_int (this p_n p_textures p_offset)
     returning i64
     let this = (jI this)
     let p_n = (jI p_n)
@@ -278,8 +278,8 @@ fn NullGL10__m_glDeleteTextures_3__pIAI (this p_n p_textures p_offset)
     local l_textures : i64 = p_textures
     local l_offset : i64 = p_offset
     return 0:i64
-# jsig NullGL10__m_glDeleteTextures_2__pIO i64 i64 i64 -> i64
-fn NullGL10__m_glDeleteTextures_2__pIO (this p_n p_textures)
+# jsig NullGL10__m_glDeleteTextures_2__pIO__xint_IntBuffer i64 i64 i64 -> i64
+fn NullGL10__m_glDeleteTextures_2__pIO__xint_IntBuffer (this p_n p_textures)
     returning i64
     let this = (jI this)
     let p_n = (jI p_n)
@@ -335,8 +335,8 @@ fn NullGL10__m_glDrawArrays_3__pIII (this p_mode p_first p_count)
     local l_first : i64 = p_first
     local l_count : i64 = p_count
     return 0:i64
-# jsig NullGL10__m_glDrawElements_4__pIIIO i64 i64 i64 i64 i64 -> i64
-fn NullGL10__m_glDrawElements_4__pIIIO (this p_mode p_count p_type p_indices)
+# jsig NullGL10__m_glDrawElements_4__pIIIO__xint_int_int_Buffer i64 i64 i64 i64 i64 -> i64
+fn NullGL10__m_glDrawElements_4__pIIIO__xint_int_int_Buffer (this p_mode p_count p_type p_indices)
     returning i64
     let this = (jI this)
     let p_mode = (jI p_mode)
@@ -381,8 +381,8 @@ fn NullGL10__m_glFogf_2__pID (this p_pname p_param)
     local l_pname : i64 = p_pname
     local l_param : i64 = p_param
     return 0:i64
-# jsig NullGL10__m_glFogfv_3__pIAI i64 i64 i64 i64 -> i64
-fn NullGL10__m_glFogfv_3__pIAI (this p_pname p_params p_offset)
+# jsig NullGL10__m_glFogfv_3__pIAI__xint_floatA_int i64 i64 i64 i64 -> i64
+fn NullGL10__m_glFogfv_3__pIAI__xint_floatA_int (this p_pname p_params p_offset)
     returning i64
     let this = (jI this)
     let p_pname = (jI p_pname)
@@ -392,8 +392,8 @@ fn NullGL10__m_glFogfv_3__pIAI (this p_pname p_params p_offset)
     local l_params : i64 = p_params
     local l_offset : i64 = p_offset
     return 0:i64
-# jsig NullGL10__m_glFogfv_2__pIO i64 i64 i64 -> i64
-fn NullGL10__m_glFogfv_2__pIO (this p_pname p_params)
+# jsig NullGL10__m_glFogfv_2__pIO__xint_FloatBuffer i64 i64 i64 -> i64
+fn NullGL10__m_glFogfv_2__pIO__xint_FloatBuffer (this p_pname p_params)
     returning i64
     let this = (jI this)
     let p_pname = (jI p_pname)
@@ -425,8 +425,8 @@ fn NullGL10__m_glFrustumf_6__pDDDDDD (this p_left p_right p_bottom p_top p_zNear
     local l_zNear : i64 = p_zNear
     local l_zFar : i64 = p_zFar
     return 0:i64
-# jsig NullGL10__m_glGenTextures_3__pIAI i64 i64 i64 i64 -> i64
-fn NullGL10__m_glGenTextures_3__pIAI (this p_n p_textures p_offset)
+# jsig NullGL10__m_glGenTextures_3__pIAI__xint_intA_int i64 i64 i64 i64 -> i64
+fn NullGL10__m_glGenTextures_3__pIAI__xint_intA_int (this p_n p_textures p_offset)
     returning i64
     let this = (jI this)
     let p_n = (jI p_n)
@@ -436,8 +436,8 @@ fn NullGL10__m_glGenTextures_3__pIAI (this p_n p_textures p_offset)
     local l_textures : i64 = p_textures
     local l_offset : i64 = p_offset
     return 0:i64
-# jsig NullGL10__m_glGenTextures_2__pIO i64 i64 i64 -> i64
-fn NullGL10__m_glGenTextures_2__pIO (this p_n p_textures)
+# jsig NullGL10__m_glGenTextures_2__pIO__xint_IntBuffer i64 i64 i64 -> i64
+fn NullGL10__m_glGenTextures_2__pIO__xint_IntBuffer (this p_n p_textures)
     returning i64
     let this = (jI this)
     let p_n = (jI p_n)
@@ -450,8 +450,8 @@ fn NullGL10__m_glGetError_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig NullGL10__m_glGetIntegerv_3__pIAI i64 i64 i64 i64 -> i64
-fn NullGL10__m_glGetIntegerv_3__pIAI (this p_pname p_params p_offset)
+# jsig NullGL10__m_glGetIntegerv_3__pIAI__xint_intA_int i64 i64 i64 i64 -> i64
+fn NullGL10__m_glGetIntegerv_3__pIAI__xint_intA_int (this p_pname p_params p_offset)
     returning i64
     let this = (jI this)
     let p_pname = (jI p_pname)
@@ -461,8 +461,8 @@ fn NullGL10__m_glGetIntegerv_3__pIAI (this p_pname p_params p_offset)
     local l_params : i64 = p_params
     local l_offset : i64 = p_offset
     return 0:i64
-# jsig NullGL10__m_glGetIntegerv_2__pIO i64 i64 i64 -> i64
-fn NullGL10__m_glGetIntegerv_2__pIO (this p_pname p_params)
+# jsig NullGL10__m_glGetIntegerv_2__pIO__xint_IntBuffer i64 i64 i64 -> i64
+fn NullGL10__m_glGetIntegerv_2__pIO__xint_IntBuffer (this p_pname p_params)
     returning i64
     let this = (jI this)
     let p_pname = (jI p_pname)
@@ -495,8 +495,8 @@ fn NullGL10__m_glLightModelf_2__pID (this p_pname p_param)
     local l_pname : i64 = p_pname
     local l_param : i64 = p_param
     return 0:i64
-# jsig NullGL10__m_glLightModelfv_3__pIAI i64 i64 i64 i64 -> i64
-fn NullGL10__m_glLightModelfv_3__pIAI (this p_pname p_params p_offset)
+# jsig NullGL10__m_glLightModelfv_3__pIAI__xint_floatA_int i64 i64 i64 i64 -> i64
+fn NullGL10__m_glLightModelfv_3__pIAI__xint_floatA_int (this p_pname p_params p_offset)
     returning i64
     let this = (jI this)
     let p_pname = (jI p_pname)
@@ -506,8 +506,8 @@ fn NullGL10__m_glLightModelfv_3__pIAI (this p_pname p_params p_offset)
     local l_params : i64 = p_params
     local l_offset : i64 = p_offset
     return 0:i64
-# jsig NullGL10__m_glLightModelfv_2__pIO i64 i64 i64 -> i64
-fn NullGL10__m_glLightModelfv_2__pIO (this p_pname p_params)
+# jsig NullGL10__m_glLightModelfv_2__pIO__xint_FloatBuffer i64 i64 i64 -> i64
+fn NullGL10__m_glLightModelfv_2__pIO__xint_FloatBuffer (this p_pname p_params)
     returning i64
     let this = (jI this)
     let p_pname = (jI p_pname)
@@ -526,8 +526,8 @@ fn NullGL10__m_glLightf_3__pIID (this p_light p_pname p_param)
     local l_pname : i64 = p_pname
     local l_param : i64 = p_param
     return 0:i64
-# jsig NullGL10__m_glLightfv_4__pIIAI i64 i64 i64 i64 i64 -> i64
-fn NullGL10__m_glLightfv_4__pIIAI (this p_light p_pname p_params p_offset)
+# jsig NullGL10__m_glLightfv_4__pIIAI__xint_int_floatA_int i64 i64 i64 i64 i64 -> i64
+fn NullGL10__m_glLightfv_4__pIIAI__xint_int_floatA_int (this p_light p_pname p_params p_offset)
     returning i64
     let this = (jI this)
     let p_light = (jI p_light)
@@ -539,8 +539,8 @@ fn NullGL10__m_glLightfv_4__pIIAI (this p_light p_pname p_params p_offset)
     local l_params : i64 = p_params
     local l_offset : i64 = p_offset
     return 0:i64
-# jsig NullGL10__m_glLightfv_3__pIIO i64 i64 i64 i64 -> i64
-fn NullGL10__m_glLightfv_3__pIIO (this p_light p_pname p_params)
+# jsig NullGL10__m_glLightfv_3__pIIO__xint_int_FloatBuffer i64 i64 i64 i64 -> i64
+fn NullGL10__m_glLightfv_3__pIIO__xint_int_FloatBuffer (this p_light p_pname p_params)
     returning i64
     let this = (jI this)
     let p_light = (jI p_light)
@@ -562,8 +562,8 @@ fn NullGL10__m_glLoadIdentity_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig NullGL10__m_glLoadMatrixf_2__pAI i64 i64 i64 -> i64
-fn NullGL10__m_glLoadMatrixf_2__pAI (this p_m p_offset)
+# jsig NullGL10__m_glLoadMatrixf_2__pAI__xfloatA_int i64 i64 i64 -> i64
+fn NullGL10__m_glLoadMatrixf_2__pAI__xfloatA_int (this p_m p_offset)
     returning i64
     let this = (jI this)
     let p_m = (jI p_m)
@@ -571,8 +571,8 @@ fn NullGL10__m_glLoadMatrixf_2__pAI (this p_m p_offset)
     local l_m : i64 = p_m
     local l_offset : i64 = p_offset
     return 0:i64
-# jsig NullGL10__m_glLoadMatrixf_1__pO i64 i64 -> i64
-fn NullGL10__m_glLoadMatrixf_1__pO (this p_m)
+# jsig NullGL10__m_glLoadMatrixf_1__pO__xFloatBuffer i64 i64 -> i64
+fn NullGL10__m_glLoadMatrixf_1__pO__xFloatBuffer (this p_m)
     returning i64
     let this = (jI this)
     let p_m = (jI p_m)
@@ -596,8 +596,8 @@ fn NullGL10__m_glMaterialf_3__pIID (this p_face p_pname p_param)
     local l_pname : i64 = p_pname
     local l_param : i64 = p_param
     return 0:i64
-# jsig NullGL10__m_glMaterialfv_4__pIIAI i64 i64 i64 i64 i64 -> i64
-fn NullGL10__m_glMaterialfv_4__pIIAI (this p_face p_pname p_params p_offset)
+# jsig NullGL10__m_glMaterialfv_4__pIIAI__xint_int_floatA_int i64 i64 i64 i64 i64 -> i64
+fn NullGL10__m_glMaterialfv_4__pIIAI__xint_int_floatA_int (this p_face p_pname p_params p_offset)
     returning i64
     let this = (jI this)
     let p_face = (jI p_face)
@@ -609,8 +609,8 @@ fn NullGL10__m_glMaterialfv_4__pIIAI (this p_face p_pname p_params p_offset)
     local l_params : i64 = p_params
     local l_offset : i64 = p_offset
     return 0:i64
-# jsig NullGL10__m_glMaterialfv_3__pIIO i64 i64 i64 i64 -> i64
-fn NullGL10__m_glMaterialfv_3__pIIO (this p_face p_pname p_params)
+# jsig NullGL10__m_glMaterialfv_3__pIIO__xint_int_FloatBuffer i64 i64 i64 i64 -> i64
+fn NullGL10__m_glMaterialfv_3__pIIO__xint_int_FloatBuffer (this p_face p_pname p_params)
     returning i64
     let this = (jI this)
     let p_face = (jI p_face)
@@ -627,8 +627,8 @@ fn NullGL10__m_glMatrixMode_1__pI (this p_mode)
     let p_mode = (jI p_mode)
     local l_mode : i64 = p_mode
     return 0:i64
-# jsig NullGL10__m_glMultMatrixf_2__pAI i64 i64 i64 -> i64
-fn NullGL10__m_glMultMatrixf_2__pAI (this p_m p_offset)
+# jsig NullGL10__m_glMultMatrixf_2__pAI__xfloatA_int i64 i64 i64 -> i64
+fn NullGL10__m_glMultMatrixf_2__pAI__xfloatA_int (this p_m p_offset)
     returning i64
     let this = (jI this)
     let p_m = (jI p_m)
@@ -636,8 +636,8 @@ fn NullGL10__m_glMultMatrixf_2__pAI (this p_m p_offset)
     local l_m : i64 = p_m
     local l_offset : i64 = p_offset
     return 0:i64
-# jsig NullGL10__m_glMultMatrixf_1__pO i64 i64 -> i64
-fn NullGL10__m_glMultMatrixf_1__pO (this p_m)
+# jsig NullGL10__m_glMultMatrixf_1__pO__xFloatBuffer i64 i64 -> i64
+fn NullGL10__m_glMultMatrixf_1__pO__xFloatBuffer (this p_m)
     returning i64
     let this = (jI this)
     let p_m = (jI p_m)
@@ -669,8 +669,8 @@ fn NullGL10__m_glNormal3f_3__pDDD (this p_nx p_ny p_nz)
     local l_ny : i64 = p_ny
     local l_nz : i64 = p_nz
     return 0:i64
-# jsig NullGL10__m_glNormalPointer_3__pIIO i64 i64 i64 i64 -> i64
-fn NullGL10__m_glNormalPointer_3__pIIO (this p_type p_stride p_pointer)
+# jsig NullGL10__m_glNormalPointer_3__pIIO__xint_int_Buffer i64 i64 i64 i64 -> i64
+fn NullGL10__m_glNormalPointer_3__pIIO__xint_int_Buffer (this p_type p_stride p_pointer)
     returning i64
     let this = (jI this)
     let p_type = (jI p_type)
@@ -732,8 +732,8 @@ fn NullGL10__m_glPushMatrix_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig NullGL10__m_glReadPixels_7__pIIIIIIO i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn NullGL10__m_glReadPixels_7__pIIIIIIO (this p_x p_y p_width p_height p_format p_type p_pixels)
+# jsig NullGL10__m_glReadPixels_7__pIIIIIIO__xint_int_int_int_int_int_Buffer i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn NullGL10__m_glReadPixels_7__pIIIIIIO__xint_int_int_int_int_int_Buffer (this p_x p_y p_width p_height p_format p_type p_pixels)
     returning i64
     let this = (jI this)
     let p_x = (jI p_x)
@@ -857,8 +857,8 @@ fn NullGL10__m_glStencilOp_3__pIII (this p_fail p_zfail p_zpass)
     local l_zfail : i64 = p_zfail
     local l_zpass : i64 = p_zpass
     return 0:i64
-# jsig NullGL10__m_glTexCoordPointer_4__pIIIO i64 i64 i64 i64 i64 -> i64
-fn NullGL10__m_glTexCoordPointer_4__pIIIO (this p_size p_type p_stride p_pointer)
+# jsig NullGL10__m_glTexCoordPointer_4__pIIIO__xint_int_int_Buffer i64 i64 i64 i64 i64 -> i64
+fn NullGL10__m_glTexCoordPointer_4__pIIIO__xint_int_int_Buffer (this p_size p_type p_stride p_pointer)
     returning i64
     let this = (jI this)
     let p_size = (jI p_size)
@@ -881,8 +881,8 @@ fn NullGL10__m_glTexEnvf_3__pIID (this p_target p_pname p_param)
     local l_pname : i64 = p_pname
     local l_param : i64 = p_param
     return 0:i64
-# jsig NullGL10__m_glTexEnvfv_4__pIIAI i64 i64 i64 i64 i64 -> i64
-fn NullGL10__m_glTexEnvfv_4__pIIAI (this p_target p_pname p_params p_offset)
+# jsig NullGL10__m_glTexEnvfv_4__pIIAI__xint_int_floatA_int i64 i64 i64 i64 i64 -> i64
+fn NullGL10__m_glTexEnvfv_4__pIIAI__xint_int_floatA_int (this p_target p_pname p_params p_offset)
     returning i64
     let this = (jI this)
     let p_target = (jI p_target)
@@ -894,8 +894,8 @@ fn NullGL10__m_glTexEnvfv_4__pIIAI (this p_target p_pname p_params p_offset)
     local l_params : i64 = p_params
     local l_offset : i64 = p_offset
     return 0:i64
-# jsig NullGL10__m_glTexEnvfv_3__pIIO i64 i64 i64 i64 -> i64
-fn NullGL10__m_glTexEnvfv_3__pIIO (this p_target p_pname p_params)
+# jsig NullGL10__m_glTexEnvfv_3__pIIO__xint_int_FloatBuffer i64 i64 i64 i64 -> i64
+fn NullGL10__m_glTexEnvfv_3__pIIO__xint_int_FloatBuffer (this p_target p_pname p_params)
     returning i64
     let this = (jI this)
     let p_target = (jI p_target)
@@ -905,8 +905,8 @@ fn NullGL10__m_glTexEnvfv_3__pIIO (this p_target p_pname p_params)
     local l_pname : i64 = p_pname
     local l_params : i64 = p_params
     return 0:i64
-# jsig NullGL10__m_glTexImage2D_9__pIIIIIIIIO i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn NullGL10__m_glTexImage2D_9__pIIIIIIIIO (this p_target p_level p_internalformat p_width p_height p_border p_format p_type p_pixels)
+# jsig NullGL10__m_glTexImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn NullGL10__m_glTexImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer (this p_target p_level p_internalformat p_width p_height p_border p_format p_type p_pixels)
     returning i64
     let this = (jI this)
     let p_target = (jI p_target)
@@ -950,8 +950,8 @@ fn NullGL10__m_glTexParameteri_3__pIII (this p_target p_pname p_param)
     local l_pname : i64 = p_pname
     local l_param : i64 = p_param
     return 0:i64
-# jsig NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO (this p_target p_level p_xoffset p_yoffset p_width p_height p_format p_type p_pixels)
+# jsig NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer (this p_target p_level p_xoffset p_yoffset p_width p_height p_format p_type p_pixels)
     returning i64
     let this = (jI this)
     let p_target = (jI p_target)
@@ -984,8 +984,8 @@ fn NullGL10__m_glTranslatef_3__pDDD (this p_x p_y p_z)
     local l_y : i64 = p_y
     local l_z : i64 = p_z
     return 0:i64
-# jsig NullGL10__m_glVertexPointer_4__pIIIO i64 i64 i64 i64 i64 -> i64
-fn NullGL10__m_glVertexPointer_4__pIIIO (this p_size p_type p_stride p_pointer)
+# jsig NullGL10__m_glVertexPointer_4__pIIIO__xint_int_int_Buffer i64 i64 i64 i64 i64 -> i64
+fn NullGL10__m_glVertexPointer_4__pIIIO__xint_int_int_Buffer (this p_size p_type p_stride p_pointer)
     returning i64
     let this = (jI this)
     let p_size = (jI p_size)

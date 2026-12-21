@@ -128,7 +128,7 @@ fn BasicUriResolver__m_resolve_2__pSS (this p_href p_base)
             if ((deref jexc) != 0:i64)
                 break;
             _;
-        return (StreamSource__new_1 (jm_getInputStream_1__hO (CryptFileReader__new_2 (jgetf_UNCRYPTED_EXTENSION (TransformInfoTemplateData__s_getInstance_0)) (jgetf_ENCRYPTED_EXTENSION (TransformInfoTemplateData__s_getInstance_0))) (deref l_abPath)))
+        return (StreamSource__new_1 (jm_getInputStream_1__hO__xAbPath (CryptFileReader__new_2 (jgetf_UNCRYPTED_EXTENSION (TransformInfoTemplateData__s_getInstance_0)) (jgetf_ENCRYPTED_EXTENSION (TransformInfoTemplateData__s_getInstance_0))) (deref l_abPath)))
     if (((deref jexc) != 0:i64) and (jr_catch (deref jcid_TransformerException)))
         local l_e : i64 = (deref jexc)
         jexc = 0:i64

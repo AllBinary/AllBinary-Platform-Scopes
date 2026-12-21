@@ -69,8 +69,8 @@ fn AnimationFactoryImageScaleUtil__s_getInstance_0 ()
     returning i64
     (AnimationFactoryImageScaleUtil__clinit)
     return (AnimationFactoryImageScaleUtil__sget_instance)
-# jsig AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII i64 i64 i64 i64 i64 i64 -> i64
-fn AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII (this p_image p_width p_height p_scaleWidth p_scaleHeight)
+# jsig AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int i64 i64 i64 i64 i64 i64 -> i64
+fn AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int (this p_image p_width p_height p_scaleWidth p_scaleHeight)
     returning i64
     let this = (jI this)
     let p_image = (jI p_image)
@@ -93,7 +93,7 @@ fn AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII (this p_image p_width
         else
             local l_scaledWidth : i64 = (jr_d2i (jd2f (jd ((jf (deref l_scaleX)) * (jf (jd2f (jl2d (deref l_width))))))))
             local l_scaledHeight : i64 = (jr_d2i (jd2f (jd ((jf (deref l_scaleY)) * (jf (jd2f (jl2d (deref l_height))))))))
-            l_scaledImage = (jm_scale_3__hOII (AnimationFactoryImageScaleUtil__uget_imageScaleUtil this) (deref l_image) (deref l_scaledWidth) (deref l_scaledHeight))
+            l_scaledImage = (jm_scale_3__hOII__xImage_int_int (AnimationFactoryImageScaleUtil__uget_imageScaleUtil this) (deref l_image) (deref l_scaledWidth) (deref l_scaledHeight))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -102,8 +102,8 @@ fn AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII (this p_image p_width
         l_scaledImage = (deref l_image)
         _;
     return (deref l_scaledImage)
-# jsig AnimationFactoryImageScaleUtil__m_processAdjust_1__pO i64 i64 -> i64
-fn AnimationFactoryImageScaleUtil__m_processAdjust_1__pO (this p_baseImageAnimationFactory)
+# jsig AnimationFactoryImageScaleUtil__m_processAdjust_1__pO__xBaseImageAnimationFactory i64 i64 -> i64
+fn AnimationFactoryImageScaleUtil__m_processAdjust_1__pO__xBaseImageAnimationFactory (this p_baseImageAnimationFactory)
     returning i64
     let this = (jI this)
     let p_baseImageAnimationFactory = (jI p_baseImageAnimationFactory)

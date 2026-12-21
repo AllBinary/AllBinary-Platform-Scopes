@@ -62,34 +62,34 @@ fn ABHashtable__m_elements_0 (this)
     returning i64
     let this = (jI this)
     return (Hashtable__m_elements_0 this)
-# jsig ABHashtable__m_contains_1__pO i64 i64 -> i64
-fn ABHashtable__m_contains_1__pO (this p_value)
+# jsig ABHashtable__m_contains_1__pO__xAny i64 i64 -> i64
+fn ABHashtable__m_contains_1__pO__xAny (this p_value)
     returning i64
     let this = (jI this)
     let p_value = (jI p_value)
     local l_value : i64 = p_value
-    return (Hashtable__m_contains_1__hO this (deref l_value))
-# jsig ABHashtable__m_containsValue_1__pO i64 i64 -> i64
-fn ABHashtable__m_containsValue_1__pO (this p_value)
+    return (Hashtable__m_contains_1__hO__xAny this (deref l_value))
+# jsig ABHashtable__m_containsValue_1__pO__xAny i64 i64 -> i64
+fn ABHashtable__m_containsValue_1__pO__xAny (this p_value)
     returning i64
     let this = (jI this)
     let p_value = (jI p_value)
     local l_value : i64 = p_value
-    return (Hashtable__m_containsValue_1__hO this (deref l_value))
-# jsig ABHashtable__m_containsKey_1__pO i64 i64 -> i64
-fn ABHashtable__m_containsKey_1__pO (this p_key)
+    return (Hashtable__m_containsValue_1__hO__xAny this (deref l_value))
+# jsig ABHashtable__m_containsKey_1__pO__xAny i64 i64 -> i64
+fn ABHashtable__m_containsKey_1__pO__xAny (this p_key)
     returning i64
     let this = (jI this)
     let p_key = (jI p_key)
     local l_key : i64 = p_key
-    return (Hashtable__m_containsKey_1__hO this (deref l_key))
-# jsig ABHashtable__m_get_1__pO i64 i64 -> i64
-fn ABHashtable__m_get_1__pO (this p_key)
+    return (Hashtable__m_containsKey_1__hO__xAny this (deref l_key))
+# jsig ABHashtable__m_get_1__pO__xAny i64 i64 -> i64
+fn ABHashtable__m_get_1__pO__xAny (this p_key)
     returning i64
     let this = (jI this)
     let p_key = (jI p_key)
     local l_key : i64 = p_key
-    return (Hashtable__m_get_1__hO this (deref l_key))
+    return (Hashtable__m_get_1__hO__xAny this (deref l_key))
 # jsig ABHashtable__m_clear_0 i64 -> i64
 fn ABHashtable__m_clear_0 (this)
     returning i64
@@ -108,13 +108,13 @@ fn ABHashtable__m_toString_0 (this)
     returning i64
     let this = (jI this)
     return (Hashtable__m_toString_0 this)
-# jsig ABHashtable__m_equals_1__pO i64 i64 -> i64
-fn ABHashtable__m_equals_1__pO (this p_obj)
+# jsig ABHashtable__m_equals_1__pO__xAny i64 i64 -> i64
+fn ABHashtable__m_equals_1__pO__xAny (this p_obj)
     returning i64
     let this = (jI this)
     let p_obj = (jI p_obj)
     local l_obj : i64 = p_obj
-    return (Hashtable__m_equals_1__hO this (deref l_obj))
+    return (Hashtable__m_equals_1__hO__xAny this (deref l_obj))
 # jsig ABHashtable__m_hashCode_0 i64 -> i64
 fn ABHashtable__m_hashCode_0 (this)
     returning i64

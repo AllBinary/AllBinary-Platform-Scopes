@@ -69,8 +69,8 @@ fn OpenGLESImageExclusionUtil__s_getInstance_0 ()
     returning i64
     (OpenGLESImageExclusionUtil__clinit)
     return (OpenGLESImageExclusionUtil__sget_instance)
-# jsig OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO i64 i64 -> i64
-fn OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO (this p_image)
+# jsig OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage i64 i64 -> i64
+fn OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage (this p_image)
     returning i64
     let this = (jI this)
     let p_image = (jI p_image)

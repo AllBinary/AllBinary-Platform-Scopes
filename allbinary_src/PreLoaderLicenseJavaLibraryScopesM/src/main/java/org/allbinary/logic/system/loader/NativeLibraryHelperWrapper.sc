@@ -76,10 +76,10 @@ fn NativeLibraryHelperWrapper__m_load_0 (this)
     local l_myClass : i64 = (jm_loadClass_1__hS (NativeLibraryHelperWrapper__uget_loader this) (jr_str "dynamic.NativeLibraryHelper"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_constructor : i64 = (jm_getConstructor_1__hA (deref l_myClass) (deref l_classes))
+    local l_constructor : i64 = (jm_getConstructor_1__hA__xClassA (deref l_myClass) (deref l_classes))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (NativeLibraryHelperWrapper__uset_anyType this (jm_newInstance_1__hA (deref l_constructor) (deref l_params)))
+    (NativeLibraryHelperWrapper__uset_anyType this (jm_newInstance_1__hA__xAnyA (deref l_constructor) (deref l_params)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_commonStrings : i64 = (CommonStrings__s_getInstance_0)

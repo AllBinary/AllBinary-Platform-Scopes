@@ -49,8 +49,8 @@ fn FillAnimation__new_4 (p_pixelBuffer p_width p_height p_animationBehavior)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig FillAnimation__m_setBasicColorP_1__pO i64 i64 -> i64
-fn FillAnimation__m_setBasicColorP_1__pO (this p_basicColor)
+# jsig FillAnimation__m_setBasicColorP_1__pO__xBasicColor i64 i64 -> i64
+fn FillAnimation__m_setBasicColorP_1__pO__xBasicColor (this p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)
@@ -59,7 +59,7 @@ fn FillAnimation__m_setBasicColorP_1__pO (this p_basicColor)
     if (jt (jb ((jt (jb ((jm_getBasicColorP_0 this) == 0:i64))) or (jt (jb ((jm_intValue_0 (jm_getBasicColorP_0 this)) != (jm_intValue_0 (deref l_basicColor))))))))
         l_changed = 1:i64
         _;
-    (IndexedAnimation__m_setBasicColorP_1__hO this (deref l_basicColor))
+    (IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor this (deref l_basicColor))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (deref l_changed))
@@ -68,8 +68,8 @@ fn FillAnimation__m_setBasicColorP_1__pO (this p_basicColor)
             return 0:i64
         _;
     return 0:i64
-# jsig FillAnimation__m_changeBasicColor_1__pO i64 i64 -> i64
-fn FillAnimation__m_changeBasicColor_1__pO (this p_basicColor)
+# jsig FillAnimation__m_changeBasicColor_1__pO__xBasicColor i64 i64 -> i64
+fn FillAnimation__m_changeBasicColor_1__pO__xBasicColor (this p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)
@@ -78,7 +78,7 @@ fn FillAnimation__m_changeBasicColor_1__pO (this p_basicColor)
     if (jt (jb ((jt (jb ((jm_getChangeBasicColor_0 this) == 0:i64))) or (jt (jb ((jm_intValue_0 (jm_getChangeBasicColor_0 this)) != (jm_intValue_0 (deref l_basicColor))))))))
         l_changed = 1:i64
         _;
-    (IndexedAnimation__m_changeBasicColor_1__hO this (deref l_basicColor))
+    (IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor this (deref l_basicColor))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (deref l_changed))
@@ -129,13 +129,13 @@ fn FillAnimation__m_updateModifiers_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig FillAnimation__m_paint_1__pO i64 i64 -> i64
-fn FillAnimation__m_paint_1__pO (this p_g)
+# jsig FillAnimation__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn FillAnimation__m_paint_1__pO__xGraphics (this p_g)
     returning i64
     let this = (jI this)
     let p_g = (jI p_g)
     local l_g : i64 = p_g
-    (jm_drawRGB_8__hAIIIIIIZ (deref l_g) (FillAnimation__uget_pixelBuffer this) 0:i64 (FillAnimation__uget_width this) 0:i64 0:i64 (FillAnimation__uget_width this) (FillAnimation__uget_height this) 1:i64)
+    (jm_drawRGB_8__hAIIIIIIZ__xintA_int_int_int_int_int_int_boolean (deref l_g) (FillAnimation__uget_pixelBuffer this) 0:i64 (FillAnimation__uget_width this) 0:i64 0:i64 (FillAnimation__uget_width this) (FillAnimation__uget_height this) 1:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

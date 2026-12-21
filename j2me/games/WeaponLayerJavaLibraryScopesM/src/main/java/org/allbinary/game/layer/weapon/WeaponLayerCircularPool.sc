@@ -47,8 +47,8 @@ fn WeaponLayerCircularPool__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO (this p_sourceLayerInterface p_x p_y p_z p_angle p_otherAngle p_weaponProperties p_scoreable)
+# jsig WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface (this p_sourceLayerInterface p_x p_y p_z p_angle p_otherAngle p_weaponProperties p_scoreable)
     returning i64
     let this = (jI this)
     let p_sourceLayerInterface = (jI p_sourceLayerInterface)
@@ -73,7 +73,7 @@ fn WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO (this p_source
     (jm_initXYZ_3__hIII (deref l_weaponLayer) (deref l_x) (deref l_y) (deref l_z))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_init_5__hOIIOO (deref l_weaponLayer) (deref l_sourceLayerInterface) (deref l_angle) (deref l_otherAngle) (deref l_weaponProperties) (deref l_scoreable))
+    (jm_init_5__hOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface (deref l_weaponLayer) (deref l_sourceLayerInterface) (deref l_angle) (deref l_otherAngle) (deref l_weaponProperties) (deref l_scoreable))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_weaponLayer)

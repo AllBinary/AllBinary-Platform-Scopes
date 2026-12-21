@@ -76,5 +76,5 @@ fn TimeStampUtil__m_getAsString_0 (this)
     local l_date : i64 = (Date__new_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (jm_format_1__hO (deref l_simpleDataFormat) (deref l_date))
+    return (jm_format_1__hO__xDate (deref l_simpleDataFormat) (deref l_date))
 

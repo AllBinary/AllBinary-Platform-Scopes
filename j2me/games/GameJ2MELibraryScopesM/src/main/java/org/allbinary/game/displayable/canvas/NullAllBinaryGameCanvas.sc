@@ -68,8 +68,8 @@ fn NullAllBinaryGameCanvas__m_getLayerManager_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NullAllBinaryGameCanvas__m_addCommand_1__pO i64 i64 -> i64
-fn NullAllBinaryGameCanvas__m_addCommand_1__pO (this p_cmd)
+# jsig NullAllBinaryGameCanvas__m_addCommand_1__pO__xCommand i64 i64 -> i64
+fn NullAllBinaryGameCanvas__m_addCommand_1__pO__xCommand (this p_cmd)
     returning i64
     let this = (jI this)
     let p_cmd = (jI p_cmd)
@@ -94,8 +94,8 @@ fn NullAllBinaryGameCanvas__m_getWidth_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NullAllBinaryGameCanvas__m_removeCommand_1__pO i64 i64 -> i64
-fn NullAllBinaryGameCanvas__m_removeCommand_1__pO (this p_cmd)
+# jsig NullAllBinaryGameCanvas__m_removeCommand_1__pO__xCommand i64 i64 -> i64
+fn NullAllBinaryGameCanvas__m_removeCommand_1__pO__xCommand (this p_cmd)
     returning i64
     let this = (jI this)
     let p_cmd = (jI p_cmd)
@@ -104,8 +104,8 @@ fn NullAllBinaryGameCanvas__m_removeCommand_1__pO (this p_cmd)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NullAllBinaryGameCanvas__m_setCommandListener_1__pO i64 i64 -> i64
-fn NullAllBinaryGameCanvas__m_setCommandListener_1__pO (this p_l)
+# jsig NullAllBinaryGameCanvas__m_setCommandListener_1__pO__xCommandListener i64 i64 -> i64
+fn NullAllBinaryGameCanvas__m_setCommandListener_1__pO__xCommandListener (this p_l)
     returning i64
     let this = (jI this)
     let p_l = (jI p_l)

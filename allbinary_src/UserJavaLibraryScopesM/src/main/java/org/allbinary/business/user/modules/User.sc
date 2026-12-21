@@ -94,7 +94,7 @@ fn User__init_b_1 (this p_userHashMap)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (User__initFields this)
-    (jm_getFormData_1__hO this (deref l_userHashMap))
+    (jm_getFormData_1__hO__xHashMap this (deref l_userHashMap))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (User__uset_userConfigurationInterface this (UserConfigurationInterfaceFactory__s_getInstance_1__hO (jm_getRole_0 this)))
@@ -111,8 +111,8 @@ fn User__new_b_1 (p_userHashMap)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig User__m_getFormData_1__pO i64 i64 -> i64
-fn User__m_getFormData_1__pO (this p_userHashMap)
+# jsig User__m_getFormData_1__pO__xHashMap i64 i64 -> i64
+fn User__m_getFormData_1__pO__xHashMap (this p_userHashMap)
     returning i64
     let this = (jI this)
     let p_userHashMap = (jI p_userHashMap)
@@ -123,82 +123,82 @@ fn User__m_getFormData_1__pO (this p_userHashMap)
     local l_stringUtil : i64 = (StringUtil__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_passwordString : i64 = (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (UserData__sget_PASSWORD)))
+    local l_passwordString : i64 = (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (UserData__sget_PASSWORD)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_stringValidationUtil : i64 = (StringValidationUtil__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((jt (jm_isEmpty_1__hS (deref l_stringValidationUtil) (User__uget_userName this))) and (jt (jm_isEmpty_1__hS (deref l_stringValidationUtil) (deref l_passwordString))))))
-        (User__uset_userName this (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (WeblisketSessionData__sget_REMOVABLEUSERNAME))))
+        (User__uset_userName this (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (WeblisketSessionData__sget_REMOVABLEUSERNAME))))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        l_passwordString = (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (WeblisketSessionData__sget_REMOVABLEPASSWORD)))
+        l_passwordString = (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (WeblisketSessionData__sget_REMOVABLEPASSWORD)))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    local l_encryption : i64 = (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (jgetf_ENCRYPTION (EntryData__s_getInstance_0))))
+    local l_encryption : i64 = (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (jgetf_ENCRYPTION (EntryData__s_getInstance_0))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_secret : i64 = (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (UserData__sget_SECRET)))
+    local l_secret : i64 = (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (UserData__sget_SECRET)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (User__uset_password this (Password__new_1 (deref l_passwordString)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (User__uset_prefixName this (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (UserData__sget_PREFIXNAME))))
+    (User__uset_prefixName this (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (UserData__sget_PREFIXNAME))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (User__uset_firstName this (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (UserData__sget_FIRSTNAME))))
+    (User__uset_firstName this (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (UserData__sget_FIRSTNAME))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (User__uset_lastName this (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (UserData__sget_LASTNAME))))
+    (User__uset_lastName this (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (UserData__sget_LASTNAME))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (User__uset_middleName this (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (UserData__sget_MIDDLENAME))))
+    (User__uset_middleName this (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (UserData__sget_MIDDLENAME))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (User__uset_suffixName this (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (UserData__sget_SUFFIXNAME))))
+    (User__uset_suffixName this (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (UserData__sget_SUFFIXNAME))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (User__uset_company this (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (UserData__sget_COMPANY))))
+    (User__uset_company this (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (UserData__sget_COMPANY))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (User__uset_positionAtCompany this (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (UserData__sget_POSITIONATCOMPANY))))
+    (User__uset_positionAtCompany this (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (UserData__sget_POSITIONATCOMPANY))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (User__uset_mainEmail this (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (UserData__sget_MAINEMAIL))))
+    (User__uset_mainEmail this (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (UserData__sget_MAINEMAIL))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (User__uset_secondaryEmail this (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (UserData__sget_SECONDARYEMAIL))))
+    (User__uset_secondaryEmail this (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (UserData__sget_SECONDARYEMAIL))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (User__uset_homePhone this (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (UserData__sget_HOMEPHONE))))
+    (User__uset_homePhone this (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (UserData__sget_HOMEPHONE))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (User__uset_cellPhone this (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (UserData__sget_CELLPHONE))))
+    (User__uset_cellPhone this (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (UserData__sget_CELLPHONE))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (User__uset_workPhone this (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (UserData__sget_WORKPHONE))))
+    (User__uset_workPhone this (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (UserData__sget_WORKPHONE))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (User__uset_otherContact this (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (UserData__sget_OTHERCONTACT))))
+    (User__uset_otherContact this (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (UserData__sget_OTHERCONTACT))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (User__uset_electronicDevice this (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (UserData__sget_ELECTRONICDEVICE))))
+    (User__uset_electronicDevice this (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (UserData__sget_ELECTRONICDEVICE))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (User__uset_fax this (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (UserData__sget_FAX))))
+    (User__uset_fax this (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (UserData__sget_FAX))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (User__uset_role this (UserRoleB__s_getRole_1__hO (jm_get_1__hS (deref l_userHashMap) (jm_toString_0 (UserRoleData__sget_NAME)))))
+    (User__uset_role this (UserRoleB__s_getRole_1__hO__xString (jm_get_1__hS (deref l_userHashMap) (jm_toString_0 (UserRoleData__sget_NAME)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (User__uset_permissions this (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (UserData__sget_PERMISSIONS))))
+    (User__uset_permissions this (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (UserData__sget_PERMISSIONS))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((jt (jnot (jm_isEmpty_1__hS (deref l_stringValidationUtil) (User__uget_permissions this)))) and (jt (jb ((jm_compareTo_1__hS (User__uget_permissions this) (jgetf_NAME (StoreFrontData__s_getInstance_0))) == 0:i64))))))
-        (User__uset_permissions this (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (jgetf_NAME (StoreFrontData__s_getInstance_0)))))
+        (User__uset_permissions this (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (jgetf_NAME (StoreFrontData__s_getInstance_0)))))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -207,7 +207,7 @@ fn User__m_getFormData_1__pO (this p_userHashMap)
             (User__uset_permissions this (jr_str "No Permissions"))
             _;
         _;
-    (User__uset_enable this (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (jgetf_ENABLE (EntryData__s_getInstance_0)))))
+    (User__uset_enable this (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_userHashMap) (jgetf_ENABLE (EntryData__s_getInstance_0)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -424,8 +424,8 @@ fn User__m_setFax_1__pS (this p_value)
     local l_value : i64 = p_value
     (User__uset_fax this (deref l_value))
     return 0:i64
-# jsig User__m_setRole_1__pO i64 i64 -> i64
-fn User__m_setRole_1__pO (this p_role)
+# jsig User__m_setRole_1__pO__xUserRole i64 i64 -> i64
+fn User__m_setRole_1__pO__xUserRole (this p_role)
     returning i64
     let this = (jI this)
     let p_role = (jI p_role)
@@ -771,8 +771,8 @@ fn User__m_toPasswordHashMap_0 (this)
     returning i64
     let this = (jI this)
     return (jm_toHashMap_1__hS (User__uget_password this) (User__uget_secret this))
-# jsig User__m_validateSession_1__pO i64 i64 -> i64
-fn User__m_validateSession_1__pO (this p_weblisketSession)
+# jsig User__m_validateSession_1__pO__xWeblisketSessionInterface i64 i64 -> i64
+fn User__m_validateSession_1__pO__xWeblisketSessionInterface (this p_weblisketSession)
     returning i64
     let this = (jI this)
     let p_weblisketSession = (jI p_weblisketSession)
@@ -787,8 +787,8 @@ fn User__m_validateSession_1__pO (this p_weblisketSession)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig User__m_updateSession_1__pO i64 i64 -> i64
-fn User__m_updateSession_1__pO (this p_weblisketSession)
+# jsig User__m_updateSession_1__pO__xWeblisketSessionInterface i64 i64 -> i64
+fn User__m_updateSession_1__pO__xWeblisketSessionInterface (this p_weblisketSession)
     returning i64
     let this = (jI this)
     let p_weblisketSession = (jI p_weblisketSession)
@@ -809,8 +809,8 @@ fn User__m_toValidationInfoDoc_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig User__m_toValidationInfoNode_1__pO i64 i64 -> i64
-fn User__m_toValidationInfoNode_1__pO (this p_document)
+# jsig User__m_toValidationInfoNode_1__pO__xDocument i64 i64 -> i64
+fn User__m_toValidationInfoNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -821,8 +821,8 @@ fn User__m_getUserConfigurationInterface_0 (this)
     returning i64
     let this = (jI this)
     return (User__uget_userConfigurationInterface this)
-# jsig User__m_setUserConfigurationInterface_1__pO i64 i64 -> i64
-fn User__m_setUserConfigurationInterface_1__pO (this p_userConfigurationInterface)
+# jsig User__m_setUserConfigurationInterface_1__pO__xUserConfigurationInterface i64 i64 -> i64
+fn User__m_setUserConfigurationInterface_1__pO__xUserConfigurationInterface (this p_userConfigurationInterface)
     returning i64
     let this = (jI this)
     let p_userConfigurationInterface = (jI p_userConfigurationInterface)

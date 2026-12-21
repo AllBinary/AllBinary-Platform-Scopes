@@ -393,8 +393,8 @@ fn GameMidlet__m_startApp_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GameMidlet__m_commandAction_2__pOO i64 i64 i64 -> i64
-fn GameMidlet__m_commandAction_2__pOO (this p_command p_displayable)
+# jsig GameMidlet__m_commandAction_2__pOO__xCommand_Displayable i64 i64 i64 -> i64
+fn GameMidlet__m_commandAction_2__pOO__xCommand_Displayable (this p_command p_displayable)
     returning i64
     let this = (jI this)
     let p_command = (jI p_command)
@@ -424,7 +424,7 @@ fn GameMidlet__m_commandAction_2__pOO (this p_command p_displayable)
         local l_gameCanvasRunnableInterface : i64 = (deref l_allbinaryGameCanvasRunnableInterface)
         if (jt (jb ((deref l_command) == (jgetf_SHOW_GAME_CANVAS (deref l_gameCommandsFactory)))))
             if (jt (jb ((jt (jb ((jm_getCurrent_0 (jm_getDisplay_0 this)) != (deref l_gameCanvasRunnableInterface)))) and (jt (jb ((jm_getType_0 (deref l_allbinaryGameCanvasRunnableInterface)) != (jm_getType_0 (NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE))))))))
-                (jm_setDisplay_1__hO this (deref l_gameCanvasRunnableInterface))
+                (jm_setDisplay_1__hO__xDisplayable this (deref l_gameCanvasRunnableInterface))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
@@ -438,7 +438,7 @@ fn GameMidlet__m_commandAction_2__pOO (this p_command p_displayable)
                 (jm_close_0 (deref l_menuListener))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_setDisplay_1__hO this (deref l_gameCanvasRunnableInterface))
+                (jm_setDisplay_1__hO__xDisplayable this (deref l_gameCanvasRunnableInterface))
                 if ((deref jexc) != 0:i64)
                     break;
                 (jm_unPauseAppBackground_1__hZ this 0:i64)
@@ -452,7 +452,7 @@ fn GameMidlet__m_commandAction_2__pOO (this p_command p_displayable)
                         if ((deref jexc) != 0:i64)
                             break;
                         _;
-                    (jm_fireEvent_1__hO (GameMidletEventHandler__s_getInstance_0) (DemoGameMidletEvent__new_2 this (jgetf_NONE (DemoGameMidletStateFactory__s_getInstance_0))))
+                    (jm_fireEvent_1__hO__xDemoGameMidletEvent (GameMidletEventHandler__s_getInstance_0) (DemoGameMidletEvent__new_2 this (jgetf_NONE (DemoGameMidletStateFactory__s_getInstance_0))))
                     if ((deref jexc) != 0:i64)
                         break;
                     _;
@@ -504,8 +504,8 @@ fn GameMidlet__m_commandAction_2__pOO (this p_command p_displayable)
                                 local l_lockableFeature : i64 = (jm_get_1__hI (deref l_list) 0:i64)
                                 if ((deref jexc) != 0:i64)
                                     break;
-                                if (jt (jb ((jt (jb ((jm_size_0 (deref l_list)) > 0:i64))) and (jt (jnot (jm_isPurchased_1__hO (deref l_inApplicationPurchaseFactory) (deref l_lockableFeature)))))))
-                                    (jm_purchase_1__hO (deref l_inApplicationPurchaseFactory) (deref l_lockableFeature))
+                                if (jt (jb ((jt (jb ((jm_size_0 (deref l_list)) > 0:i64))) and (jt (jnot (jm_isPurchased_1__hO__xLockableFeature (deref l_inApplicationPurchaseFactory) (deref l_lockableFeature)))))))
+                                    (jm_purchase_1__hO__xLockableFeature (deref l_inApplicationPurchaseFactory) (deref l_lockableFeature))
                                     if ((deref jexc) != 0:i64)
                                         break;
                                     _;
@@ -552,7 +552,7 @@ fn GameMidlet__m_commandAction_2__pOO (this p_command p_displayable)
                                                 (jm_pauseAppBackground_1__hZ this 0:i64)
                                                 if ((deref jexc) != 0:i64)
                                                     break;
-                                                (jm_setDisplay_1__hO this (deref l_displayable))
+                                                (jm_setDisplay_1__hO__xDisplayable this (deref l_displayable))
                                                 if ((deref jexc) != 0:i64)
                                                     break;
                                                 _;
@@ -565,7 +565,7 @@ fn GameMidlet__m_commandAction_2__pOO (this p_command p_displayable)
                                                     (jm_open_0 (deref l_menuListener))
                                                     if ((deref jexc) != 0:i64)
                                                         break;
-                                                    (jm_setDisplay_1__hO this (deref l_displayable))
+                                                    (jm_setDisplay_1__hO__xDisplayable this (deref l_displayable))
                                                     if ((deref jexc) != 0:i64)
                                                         break;
                                                     _;
@@ -605,7 +605,7 @@ fn GameMidlet__m_commandAction_2__pOO (this p_command p_displayable)
                                                             if (jt (jb ((deref l_command) == (jgetf_DEFAULT_OPTIONS (deref l_gameCommandsFactory)))))
                                                                 local l_tempDisplayable : i64 = (deref l_displayable)
                                                                 if (jt (jb (jisa (jclass (deref l_tempDisplayable)) (deref jcid_GameOptionsForm))))
-                                                                    (jm_setDefault_1__hO (GameFeatureFormUtil__s_getInstance_0) (deref l_tempDisplayable))
+                                                                    (jm_setDefault_1__hO__xCommandForm (GameFeatureFormUtil__s_getInstance_0) (deref l_tempDisplayable))
                                                                     if ((deref jexc) != 0:i64)
                                                                         break;
                                                                     _;
@@ -624,11 +624,11 @@ fn GameMidlet__m_commandAction_2__pOO (this p_command p_displayable)
                                                                         break;
                                                                     _;
                                                                 else
-                                                                    if (jt (jm_isHighScoreCommand_1__hO (HighScoreCommandsFactory__s_getInstance_0) (deref l_command)))
+                                                                    if (jt (jm_isHighScoreCommand_1__hO__xCommand (HighScoreCommandsFactory__s_getInstance_0) (deref l_command)))
                                                                         local l_tempDisplayable : i64 = (deref l_displayable)
                                                                         if (jt (jb (jisa (jclass (deref l_tempDisplayable)) (deref jcid_HighScoresCanvas))))
                                                                             local l_highScoresCanvas : i64 = (deref l_tempDisplayable)
-                                                                            (jm_updateCommand_1__hO (deref l_highScoresCanvas) (deref l_command))
+                                                                            (jm_updateCommand_1__hO__xCommand (deref l_highScoresCanvas) (deref l_command))
                                                                             if ((deref jexc) != 0:i64)
                                                                                 break;
                                                                             _;
@@ -693,7 +693,7 @@ fn GameMidlet__m_commandAction_2__pOO (this p_command p_displayable)
                                                                                             local l_inGameOptionsForm : i64 = (jm_get_0 (deref l_inGameOptionsFormFactory))
                                                                                             if ((deref jexc) != 0:i64)
                                                                                                 break;
-                                                                                            (jm_setItemStateListener_1__hO (deref l_inGameOptionsForm) (deref l_allbinaryGameCanvasRunnableInterface))
+                                                                                            (jm_setItemStateListener_1__hO__xGameCanvasRunnableInterface (deref l_inGameOptionsForm) (deref l_allbinaryGameCanvasRunnableInterface))
                                                                                             if ((deref jexc) != 0:i64)
                                                                                                 break;
                                                                                             (jm_commandAction_2__hUO this (jgetf_SET_MENU_DISPLAYABLE (deref l_gameCommandsFactory)) (deref l_inGameOptionsForm))
@@ -705,7 +705,7 @@ fn GameMidlet__m_commandAction_2__pOO (this p_command p_displayable)
                                                                                                 local l_inGameOptionsForm : i64 = (jm_get_0 (InGameOptionsFormFactory__s_getInstance_0))
                                                                                                 if ((deref jexc) != 0:i64)
                                                                                                     break;
-                                                                                                (jm_setDefault_1__hO (GameFeatureFormUtil__s_getInstance_0) (deref l_inGameOptionsForm))
+                                                                                                (jm_setDefault_1__hO__xInGameOptionsForm (GameFeatureFormUtil__s_getInstance_0) (deref l_inGameOptionsForm))
                                                                                                 if ((deref jexc) != 0:i64)
                                                                                                     break;
                                                                                                 _;
@@ -789,7 +789,7 @@ fn GameMidlet__m_commandAction_2__pOO (this p_command p_displayable)
                                                                                                                 local l_layerManager : i64 = (jm_createGameLayerManager_0 this)
                                                                                                                 if ((deref jexc) != 0:i64)
                                                                                                                     break;
-                                                                                                                (jm_setLoadGameForm_1__hO this (LoadGameForm__new_4 this (jr_str "Load Game") (jm_getBackgroundBasicColor_0 (deref l_layerManager)) (jm_getForegroundBasicColor_0 (deref l_layerManager))))
+                                                                                                                (jm_setLoadGameForm_1__hO__xLoadGameForm this (LoadGameForm__new_4 this (jr_str "Load Game") (jm_getBackgroundBasicColor_0 (deref l_layerManager)) (jm_getForegroundBasicColor_0 (deref l_layerManager))))
                                                                                                                 if ((deref jexc) != 0:i64)
                                                                                                                     break;
                                                                                                                 _;
@@ -1002,8 +1002,8 @@ fn GameMidlet__m_updateFullScreen_0 (this)
             return 0:i64
         _;
     return 0:i64
-# jsig GameMidlet__m_onEvent_1__pO i64 i64 -> i64
-fn GameMidlet__m_onEvent_1__pO (this p_eventObject)
+# jsig GameMidlet__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn GameMidlet__m_onEvent_1__pO__xAllBinaryEventObject (this p_eventObject)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
@@ -1118,8 +1118,8 @@ fn GameMidlet__m_getGameCanvasRunnableInterface_0 (this)
     returning i64
     let this = (jI this)
     return (GameMidlet__uget_allbinaryGameCanvasRunnableInterface this)
-# jsig GameMidlet__m_setGameCanvasRunnableInterface_1__pO i64 i64 -> i64
-fn GameMidlet__m_setGameCanvasRunnableInterface_1__pO (this p_gameCanvasRunnableInterface)
+# jsig GameMidlet__m_setGameCanvasRunnableInterface_1__pO__xGameCanvasRunnableInterface i64 i64 -> i64
+fn GameMidlet__m_setGameCanvasRunnableInterface_1__pO__xGameCanvasRunnableInterface (this p_gameCanvasRunnableInterface)
     returning i64
     let this = (jI this)
     let p_gameCanvasRunnableInterface = (jI p_gameCanvasRunnableInterface)
@@ -1175,11 +1175,11 @@ fn GameMidlet__m_getCurrentStateHashtable_0 (this)
             return 0:i64
         local l_key : i64 = 0:i64
         loop ()
-            if (jt (jm_hasMoreElements_1__hO (GameMidlet__uget_enumerationUtil this) (deref l_enumeration)))
-                l_key = (jm_nextElement_1__hO (GameMidlet__uget_enumerationUtil this) (deref l_enumeration))
+            if (jt (jm_hasMoreElements_1__hO__xEnumeration (GameMidlet__uget_enumerationUtil this) (deref l_enumeration)))
+                l_key = (jm_nextElement_1__hO__xEnumeration (GameMidlet__uget_enumerationUtil this) (deref l_enumeration))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_put_2__hOU (deref l_hashtable) (deref l_key) (jm_get_1__hO (deref l_currentHashtable) (deref l_key)))
+                (jm_put_2__hOU (deref l_hashtable) (deref l_key) (jm_get_1__hO__xAny (deref l_currentHashtable) (deref l_key)))
                 if ((deref jexc) != 0:i64)
                     break;
                 repeat;
@@ -1189,8 +1189,8 @@ fn GameMidlet__m_getCurrentStateHashtable_0 (this)
             return 0:i64
         _;
     return (deref l_hashtable)
-# jsig GameMidlet__m_setLoadGameForm_1__pO i64 i64 -> i64
-fn GameMidlet__m_setLoadGameForm_1__pO (this p_loadGameForm)
+# jsig GameMidlet__m_setLoadGameForm_1__pO__xLoadGameForm i64 i64 -> i64
+fn GameMidlet__m_setLoadGameForm_1__pO__xLoadGameForm (this p_loadGameForm)
     returning i64
     let this = (jI this)
     let p_loadGameForm = (jI p_loadGameForm)

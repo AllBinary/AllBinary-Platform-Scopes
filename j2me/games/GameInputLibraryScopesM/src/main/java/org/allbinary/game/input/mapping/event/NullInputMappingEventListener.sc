@@ -60,15 +60,15 @@ fn NullInputMappingEventListener__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig NullInputMappingEventListener__m_onInputMappingEvent_1__pO i64 i64 -> i64
-fn NullInputMappingEventListener__m_onInputMappingEvent_1__pO (this p_inputMappingEvent)
+# jsig NullInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent i64 i64 -> i64
+fn NullInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent (this p_inputMappingEvent)
     returning i64
     let this = (jI this)
     let p_inputMappingEvent = (jI p_inputMappingEvent)
     local l_inputMappingEvent : i64 = p_inputMappingEvent
     return 0:i64
-# jsig NullInputMappingEventListener__m_onEvent_1__pO i64 i64 -> i64
-fn NullInputMappingEventListener__m_onEvent_1__pO (this p_eventObject)
+# jsig NullInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn NullInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject (this p_eventObject)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)

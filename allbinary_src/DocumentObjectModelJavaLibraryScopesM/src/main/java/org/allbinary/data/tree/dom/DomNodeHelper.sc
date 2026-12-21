@@ -61,12 +61,12 @@ fn DomNodeHelper__s_getFirstChildElement_1__pO (p_parentNode)
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_index : i64 = 0:i64
-        local jfirst_N67243 : bool = true
+        local jfirst_N68371 : bool = true
         loop ()
-            if (not (deref jfirst_N67243))
+            if (not (deref jfirst_N68371))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N67243 = false
+            jfirst_N68371 = false
             if (not (jt (jb ((deref l_index) < (jm_getLength_0 (deref l_nodeList))))))
                 break;
             l_node = (jm_item_1__hI (deref l_nodeList) (deref l_index))
@@ -100,10 +100,10 @@ fn DomNodeHelper__s_getTextNodeValue_2__pSO (p_nodeName p_nodeList)
     (DomNodeHelper__clinit)
     local l_nodeName : i64 = p_nodeName
     local l_nodeList : i64 = p_nodeList
-    local l_node : i64 = (DomSearchHelper__s_getNode_2__hSO (deref l_nodeName) (deref l_nodeList))
+    local l_node : i64 = (DomSearchHelper__s_getNode_2__hSO__xString_NodeList (deref l_nodeName) (deref l_nodeList))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_node))
+    return (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_node))
 # jsig DomNodeHelper__s_getTextNodesValue_1__pO i64 -> i64
 fn DomNodeHelper__s_getTextNodesValue_1__pO (p_node)
     returning i64
@@ -117,12 +117,12 @@ fn DomNodeHelper__s_getTextNodesValue_1__pO (p_node)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N67917 : bool = true
+    local jfirst_N69045 : bool = true
     loop ()
-        if (not (deref jfirst_N67917))
+        if (not (deref jfirst_N69045))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N67917 = false
+        jfirst_N69045 = false
         if (not (jt (jb ((deref l_index) < (jm_getLength_0 (deref l_nodeList))))))
             break;
         local l_nodeTextNode : i64 = (jm_item_1__hI (deref l_nodeList) (deref l_index))

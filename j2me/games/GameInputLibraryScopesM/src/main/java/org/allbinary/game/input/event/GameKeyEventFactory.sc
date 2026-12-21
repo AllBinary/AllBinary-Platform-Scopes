@@ -119,8 +119,8 @@ fn GameKeyEventFactory__m_init_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GameKeyEventFactory__m_getInstanceForKey_2__pOI i64 i64 i64 -> i64
-fn GameKeyEventFactory__m_getInstanceForKey_2__pOI (this p_anyType p_key)
+# jsig GameKeyEventFactory__m_getInstanceForKey_2__pOI__xGameKeyEventSourceInterface_int i64 i64 i64 -> i64
+fn GameKeyEventFactory__m_getInstanceForKey_2__pOI__xGameKeyEventSourceInterface_int (this p_anyType p_key)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
@@ -131,8 +131,8 @@ fn GameKeyEventFactory__m_getInstanceForKey_2__pOI (this p_anyType p_key)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_gameKeyEvent)
-# jsig GameKeyEventFactory__m_getInstanceForInput_2__pOO i64 i64 i64 -> i64
-fn GameKeyEventFactory__m_getInstanceForInput_2__pOO (this p_anyType p_input)
+# jsig GameKeyEventFactory__m_getInstanceForInput_2__pOO__xGameKeyEventSourceInterface_Input i64 i64 i64 -> i64
+fn GameKeyEventFactory__m_getInstanceForInput_2__pOO__xGameKeyEventSourceInterface_Input (this p_anyType p_input)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)

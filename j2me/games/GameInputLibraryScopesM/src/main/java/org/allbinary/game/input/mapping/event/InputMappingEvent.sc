@@ -54,8 +54,8 @@ fn InputMappingEvent__new_1 (p_anyType)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig InputMappingEvent__m_setInputToGameKeyMapping_1__pO i64 i64 -> i64
-fn InputMappingEvent__m_setInputToGameKeyMapping_1__pO (this p_inputToGameKeyMapping)
+# jsig InputMappingEvent__m_setInputToGameKeyMapping_1__pO__xInputToGameKeyMapping i64 i64 -> i64
+fn InputMappingEvent__m_setInputToGameKeyMapping_1__pO__xInputToGameKeyMapping (this p_inputToGameKeyMapping)
     returning i64
     let this = (jI this)
     let p_inputToGameKeyMapping = (jI p_inputToGameKeyMapping)

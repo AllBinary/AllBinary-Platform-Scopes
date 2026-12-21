@@ -72,15 +72,15 @@ fn ImageModifierUtil__s_getInstanceOrCreate_0 ()
     returning i64
     (ImageModifierUtil__clinit)
     return (ImageModifierUtil__sget_instance)
-# jsig ImageModifierUtil__m_setBasicColorP_1__pO i64 i64 -> i64
-fn ImageModifierUtil__m_setBasicColorP_1__pO (this p_basicColor)
+# jsig ImageModifierUtil__m_setBasicColorP_1__pO__xBasicColor i64 i64 -> i64
+fn ImageModifierUtil__m_setBasicColorP_1__pO__xBasicColor (this p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)
     local l_basicColor : i64 = p_basicColor
     return 0:i64
-# jsig ImageModifierUtil__m_setColor_4__pOOIO i64 i64 i64 i64 i64 -> i64
-fn ImageModifierUtil__m_setColor_4__pOOIO (this p_unusedOriginalImage p_image p_imageIndex p_basicColor)
+# jsig ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor i64 i64 i64 i64 i64 -> i64
+fn ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor (this p_unusedOriginalImage p_image p_imageIndex p_basicColor)
     returning i64
     let this = (jI this)
     let p_unusedOriginalImage = (jI p_unusedOriginalImage)
@@ -91,7 +91,7 @@ fn ImageModifierUtil__m_setColor_4__pOOIO (this p_unusedOriginalImage p_image p_
     local l_image : i64 = p_image
     local l_imageIndex : i64 = p_imageIndex
     local l_basicColor : i64 = p_basicColor
-    local l_newBufferedImage : i64 = (jm_getBufferedImage_1__hO (ImageModifierUtil__uget_imageUtil this) (deref l_image))
+    local l_newBufferedImage : i64 = (jm_getBufferedImage_1__hO__xImage (ImageModifierUtil__uget_imageUtil this) (deref l_image))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_r : i64 = (jgetf_red (deref l_basicColor))
@@ -110,21 +110,21 @@ fn ImageModifierUtil__m_setColor_4__pOOIO (this p_unusedOriginalImage p_image p_
     local l_gx : i64 = 0:i64
     local l_bx : i64 = 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N72282 : bool = true
+    local jfirst_N72309 : bool = true
     loop ()
-        if (not (deref jfirst_N72282))
+        if (not (deref jfirst_N72309))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N72282 = false
+        jfirst_N72309 = false
         if (not (jt (jb ((deref l_index) < (deref l_width)))))
             break;
         local l_index2 : i64 = 0:i64
-        local jfirst_N72290 : bool = true
+        local jfirst_N72317 : bool = true
         loop ()
-            if (not (deref jfirst_N72290))
+            if (not (deref jfirst_N72317))
                 l_index2 = (ji ((deref l_index2) + 1:i64))
                 _;
-            jfirst_N72290 = false
+            jfirst_N72317 = false
             if (not (jt (jb ((deref l_index2) < (deref l_height)))))
                 break;
             l_colorModel = (jm_getColorModel_0 (deref l_newBufferedImage))
@@ -133,16 +133,16 @@ fn ImageModifierUtil__m_setColor_4__pOOIO (this p_unusedOriginalImage p_image p_
             l_dataElements = (jm_getDataElements_3__hIIN (jm_getRaster_0 (deref l_newBufferedImage)) (deref l_index) (deref l_index2) 0:i64)
             if ((deref jexc) != 0:i64)
                 break;
-            l_ax = (jm_getAlpha_1__hO (deref l_colorModel) (deref l_dataElements))
+            l_ax = (jm_getAlpha_1__hO__xAny (deref l_colorModel) (deref l_dataElements))
             if ((deref jexc) != 0:i64)
                 break;
-            l_rx = (jm_getRed_1__hO (deref l_colorModel) (deref l_dataElements))
+            l_rx = (jm_getRed_1__hO__xAny (deref l_colorModel) (deref l_dataElements))
             if ((deref jexc) != 0:i64)
                 break;
-            l_gx = (jm_getGreen_1__hO (deref l_colorModel) (deref l_dataElements))
+            l_gx = (jm_getGreen_1__hO__xAny (deref l_colorModel) (deref l_dataElements))
             if ((deref jexc) != 0:i64)
                 break;
-            l_bx = (jm_getBlue_1__hO (deref l_colorModel) (deref l_dataElements))
+            l_bx = (jm_getBlue_1__hO__xAny (deref l_colorModel) (deref l_dataElements))
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jb ((jt (jb ((jt (jb ((deref l_rx) != 0:i64))) or (jt (jb ((deref l_gx) != 0:i64)))))) or (jt (jb ((deref l_bx) != 0:i64))))))
@@ -157,8 +157,8 @@ fn ImageModifierUtil__m_setColor_4__pOOIO (this p_unusedOriginalImage p_image p_
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImageModifierUtil__m_changeColor_4__pOOIO i64 i64 i64 i64 i64 -> i64
-fn ImageModifierUtil__m_changeColor_4__pOOIO (this p_unusedOriginalImage p_image p_imageIndex p_basicColor)
+# jsig ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor i64 i64 i64 i64 i64 -> i64
+fn ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor (this p_unusedOriginalImage p_image p_imageIndex p_basicColor)
     returning i64
     let this = (jI this)
     let p_unusedOriginalImage = (jI p_unusedOriginalImage)
@@ -169,7 +169,7 @@ fn ImageModifierUtil__m_changeColor_4__pOOIO (this p_unusedOriginalImage p_image
     local l_image : i64 = p_image
     local l_imageIndex : i64 = p_imageIndex
     local l_basicColor : i64 = p_basicColor
-    local l_newBufferedImage : i64 = (jm_getBufferedImage_1__hO (ImageModifierUtil__uget_imageUtil this) (deref l_image))
+    local l_newBufferedImage : i64 = (jm_getBufferedImage_1__hO__xImage (ImageModifierUtil__uget_imageUtil this) (deref l_image))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_MAX : i64 = (jd 255.0:f64)
@@ -189,21 +189,21 @@ fn ImageModifierUtil__m_changeColor_4__pOOIO (this p_unusedOriginalImage p_image
     local l_gx : i64 = 0:i64
     local l_bx : i64 = 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N73576 : bool = true
+    local jfirst_N73603 : bool = true
     loop ()
-        if (not (deref jfirst_N73576))
+        if (not (deref jfirst_N73603))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N73576 = false
+        jfirst_N73603 = false
         if (not (jt (jb ((deref l_index) < (deref l_width)))))
             break;
         local l_index2 : i64 = 0:i64
-        local jfirst_N73584 : bool = true
+        local jfirst_N73611 : bool = true
         loop ()
-            if (not (deref jfirst_N73584))
+            if (not (deref jfirst_N73611))
                 l_index2 = (ji ((deref l_index2) + 1:i64))
                 _;
-            jfirst_N73584 = false
+            jfirst_N73611 = false
             if (not (jt (jb ((deref l_index2) < (deref l_height)))))
                 break;
             l_colorModel = (jm_getColorModel_0 (deref l_newBufferedImage))
@@ -212,16 +212,16 @@ fn ImageModifierUtil__m_changeColor_4__pOOIO (this p_unusedOriginalImage p_image
             l_dataElements = (jm_getDataElements_3__hIIN (jm_getRaster_0 (deref l_newBufferedImage)) (deref l_index) (deref l_index2) 0:i64)
             if ((deref jexc) != 0:i64)
                 break;
-            l_ax = (jm_getAlpha_1__hO (deref l_colorModel) (deref l_dataElements))
+            l_ax = (jm_getAlpha_1__hO__xAny (deref l_colorModel) (deref l_dataElements))
             if ((deref jexc) != 0:i64)
                 break;
-            l_rx = (jm_getRed_1__hO (deref l_colorModel) (deref l_dataElements))
+            l_rx = (jm_getRed_1__hO__xAny (deref l_colorModel) (deref l_dataElements))
             if ((deref jexc) != 0:i64)
                 break;
-            l_gx = (jm_getGreen_1__hO (deref l_colorModel) (deref l_dataElements))
+            l_gx = (jm_getGreen_1__hO__xAny (deref l_colorModel) (deref l_dataElements))
             if ((deref jexc) != 0:i64)
                 break;
-            l_bx = (jm_getBlue_1__hO (deref l_colorModel) (deref l_dataElements))
+            l_bx = (jm_getBlue_1__hO__xAny (deref l_colorModel) (deref l_dataElements))
             if ((deref jexc) != 0:i64)
                 break;
             l_rx = (jr_d2i (jd2f (jd ((jf (deref l_rx)) * (jf (deref l_r))))))
@@ -237,8 +237,8 @@ fn ImageModifierUtil__m_changeColor_4__pOOIO (this p_unusedOriginalImage p_image
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImageModifierUtil__m_setAlpha_4__pOOII i64 i64 i64 i64 i64 -> i64
-fn ImageModifierUtil__m_setAlpha_4__pOOII (this p_unusedOriginalImage p_image p_imageIndex p_alphaInt)
+# jsig ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int i64 i64 i64 i64 i64 -> i64
+fn ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int (this p_unusedOriginalImage p_image p_imageIndex p_alphaInt)
     returning i64
     let this = (jI this)
     let p_unusedOriginalImage = (jI p_unusedOriginalImage)
@@ -250,7 +250,7 @@ fn ImageModifierUtil__m_setAlpha_4__pOOII (this p_unusedOriginalImage p_image p_
     local l_imageIndex : i64 = p_imageIndex
     local l_alphaInt : i64 = p_alphaInt
     local l_alpha : i64 = (jr_i8 (deref l_alphaInt))
-    local l_newBufferedImage : i64 = (jm_getBufferedImage_1__hO (ImageModifierUtil__uget_imageUtil this) (deref l_image))
+    local l_newBufferedImage : i64 = (jm_getBufferedImage_1__hO__xImage (ImageModifierUtil__uget_imageUtil this) (deref l_image))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_width : i64 = (jm_getWidth_0 (deref l_image))
@@ -263,21 +263,21 @@ fn ImageModifierUtil__m_setAlpha_4__pOOII (this p_unusedOriginalImage p_image p_
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N74573 : bool = true
+    local jfirst_N74600 : bool = true
     loop ()
-        if (not (deref jfirst_N74573))
+        if (not (deref jfirst_N74600))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N74573 = false
+        jfirst_N74600 = false
         if (not (jt (jb ((deref l_index) < (deref l_width)))))
             break;
         local l_index2 : i64 = 0:i64
-        local jfirst_N74581 : bool = true
+        local jfirst_N74608 : bool = true
         loop ()
-            if (not (deref jfirst_N74581))
+            if (not (deref jfirst_N74608))
                 l_index2 = (ji ((deref l_index2) + 1:i64))
                 _;
-            jfirst_N74581 = false
+            jfirst_N74608 = false
             if (not (jt (jb ((deref l_index2) < (deref l_height)))))
                 break;
             (jm_getPixel_3__hIIA (deref l_raster) (deref l_index) (deref l_index2) (ImageModifierUtil__uget_colorArray this))
@@ -296,8 +296,8 @@ fn ImageModifierUtil__m_setAlpha_4__pOOII (this p_unusedOriginalImage p_image p_
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImageModifierUtil__m_getImageArray_1__pA i64 i64 -> i64
-fn ImageModifierUtil__m_getImageArray_1__pA (this p_originalImageArray)
+# jsig ImageModifierUtil__m_getImageArray_1__pA__xImageA i64 i64 -> i64
+fn ImageModifierUtil__m_getImageArray_1__pA__xImageA (this p_originalImageArray)
     returning i64
     let this = (jI this)
     let p_originalImageArray = (jI p_originalImageArray)
@@ -309,12 +309,12 @@ fn ImageModifierUtil__m_getImageArray_1__pA (this p_originalImageArray)
         local l_size : i64 = (jr_alen (deref l_newImageArray))
         local l_originalImage : i64 = 0:i64
         local l_index : i64 = 0:i64
-        local jfirst_N75156 : bool = true
+        local jfirst_N75183 : bool = true
         loop ()
-            if (not (deref jfirst_N75156))
+            if (not (deref jfirst_N75183))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N75156 = false
+            jfirst_N75183 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             l_originalImage = (jr_aget (deref l_originalImageArray) (deref l_index))
@@ -323,7 +323,7 @@ fn ImageModifierUtil__m_getImageArray_1__pA (this p_originalImageArray)
             local l_image : i64 = (jm_createImageWH_2__hII (ImageCreationUtil__s_getInstance_0) (jm_getWidth_0 (deref l_originalImage)) (jm_getHeight_0 (deref l_originalImage)))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_drawImage_4__hOIII (jm_getGraphics_0 (deref l_image)) (deref l_originalImage) 0:i64 0:i64 (Anchor__sget_TOP_LEFT))
+            (jm_drawImage_4__hOIII__xImage_int_int_int (jm_getGraphics_0 (deref l_image)) (deref l_originalImage) 0:i64 0:i64 (Anchor__sget_TOP_LEFT))
             if ((deref jexc) != 0:i64)
                 break;
             (jr_aset (deref l_newImageArray) (deref l_index) (deref l_image))
@@ -346,8 +346,8 @@ fn ImageModifierUtil__m_getImageArray_1__pA (this p_originalImageArray)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImageModifierUtil__m_handleImage_3__pAIO i64 i64 i64 i64 -> i64
-fn ImageModifierUtil__m_handleImage_3__pAIO (this p_imageArray p_index p_image)
+# jsig ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image i64 i64 i64 i64 -> i64
+fn ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image (this p_imageArray p_index p_image)
     returning i64
     let this = (jI this)
     let p_imageArray = (jI p_imageArray)

@@ -74,19 +74,19 @@ fn KeyboardActionScriptInput__init_1 (this p_node)
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_index : i64 = 0:i64
-        local jfirst_N71479 : bool = true
+        local jfirst_N72777 : bool = true
         loop ()
-            if (not (deref jfirst_N71479))
+            if (not (deref jfirst_N72777))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N71479 = false
+            jfirst_N72777 = false
             if (not (jt (jb ((deref l_index) < (jm_getLength_0 (deref l_nodeList))))))
                 break;
             local l_childNode : i64 = (jm_item_1__hI (deref l_nodeList) (deref l_index))
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jm_startsWith_1__hS (jm_getNodeName_0 (deref l_childNode)) (KeyboardActionScriptInputData__sget_KEY)))
-                local l_keyString : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_childNode))
+                local l_keyString : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_childNode))
                 if ((deref jexc) != 0:i64)
                     break;
                 (jm_add_1__hU (deref l_vector) (Integer__s_valueOfString_1 (deref l_keyString)))
@@ -95,7 +95,7 @@ fn KeyboardActionScriptInput__init_1 (this p_node)
                 _;
             else
                 if (jt (jb ((jm_compareTo_1__hS (jm_getNodeName_0 (deref l_childNode)) (KeyboardActionScriptInputData__sget_DELAY_BETWEEN_KEYS)) == 0:i64)))
-                    local l_time : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_childNode))
+                    local l_time : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_childNode))
                     if ((deref jexc) != 0:i64)
                         break;
                     (jm_setDelayBetweenKeys_1__hI this (jm_intValue_0 (Integer__s_valueOfString_1 (deref l_time))))
@@ -104,7 +104,7 @@ fn KeyboardActionScriptInput__init_1 (this p_node)
                     _;
                 else
                     if (jt (jb ((jm_compareTo_1__hS (jm_getNodeName_0 (deref l_childNode)) (KeyboardActionScriptInputData__sget_PRESS)) == 0:i64)))
-                        local l_value : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_childNode))
+                        local l_value : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_childNode))
                         if ((deref jexc) != 0:i64)
                             break;
                         (jm_setPress_1__hU this (Boolean__s_valueOf_1__hS (deref l_value)))
@@ -113,7 +113,7 @@ fn KeyboardActionScriptInput__init_1 (this p_node)
                         _;
                     else
                         if (jt (jb ((jm_compareTo_1__hS (jm_getNodeName_0 (deref l_childNode)) (KeyboardActionScriptInputData__sget_RELEASE)) == 0:i64)))
-                            local l_value : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_childNode))
+                            local l_value : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_childNode))
                             if ((deref jexc) != 0:i64)
                                 break;
                             (jm_setRelease_1__hU this (Boolean__s_valueOf_1__hS (deref l_value)))
@@ -131,7 +131,7 @@ fn KeyboardActionScriptInput__init_1 (this p_node)
             repeat;
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_setKeyArray_1__hA this (jm_toArrayType_1__hA (deref l_vector) (jr_newArray (jm_size_0 (deref l_vector)))))
+        (jm_setKeyArray_1__hA this (jm_toArrayType_1__hA__xIntegerA (deref l_vector) (jr_newArray (jm_size_0 (deref l_vector)))))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -254,8 +254,8 @@ fn KeyboardActionScriptInput__m_getKeyArray_0 (this)
     returning i64
     let this = (jI this)
     return (KeyboardActionScriptInput__uget_keyArray this)
-# jsig KeyboardActionScriptInput__m_setKeyArray_1__pA i64 i64 -> i64
-fn KeyboardActionScriptInput__m_setKeyArray_1__pA (this p_keyArray)
+# jsig KeyboardActionScriptInput__m_setKeyArray_1__pA__xIntegerA i64 i64 -> i64
+fn KeyboardActionScriptInput__m_setKeyArray_1__pA__xIntegerA (this p_keyArray)
     returning i64
     let this = (jI this)
     let p_keyArray = (jI p_keyArray)
@@ -292,7 +292,7 @@ fn KeyboardActionScriptInput__m_setText_1__pS (this p_text)
     local l_integerArray : i64 = (jm_integerArrayValue_1__hS this (deref l_text))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setKeyArray_1__hA this (deref l_integerArray))
+    (jm_setKeyArray_1__hA__xIntegerA this (deref l_integerArray))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -311,8 +311,8 @@ fn KeyboardActionScriptInput__s_getText_1__pA (p_integerArray)
             local l_nextInteger : i64 = (jr_aget (deref l_integerArray) (deref l_index))
             if ((deref jexc) != 0:i64)
                 break;
-            if (jt (KeyUtil__s_isNormallyDisplayed_1__hO (deref l_nextInteger)))
-                (jm_append_1__hU (deref l_stringBuffer) (AwtKeyEvent__s_getKeyText_1__hO (deref l_nextInteger)))
+            if (jt (KeyUtil__s_isNormallyDisplayed_1__hO__xInteger (deref l_nextInteger)))
+                (jm_append_1__hU (deref l_stringBuffer) (AwtKeyEvent__s_getKeyText_1__hO__xInteger (deref l_nextInteger)))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
@@ -376,7 +376,7 @@ fn KeyboardActionScriptInput__m_integerArrayValue_1__pS (this p_text)
             break;
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_integerArray : i64 = (jm_toArrayType_1__hA (deref l_vector) (jr_newArray (jm_size_0 (deref l_vector))))
+    local l_integerArray : i64 = (jm_toArrayType_1__hA__xIntegerA (deref l_vector) (jr_newArray (jm_size_0 (deref l_vector))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_integerArray)
@@ -388,12 +388,12 @@ fn KeyboardActionScriptInput__m_toHashMap_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N75165 : bool = true
+    local jfirst_N76463 : bool = true
     loop ()
-        if (not (deref jfirst_N75165))
+        if (not (deref jfirst_N76463))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N75165 = false
+        jfirst_N76463 = false
         if (not (jt (jb ((deref l_index) < (jr_alen (jm_getKeyArray_0 this))))))
             break;
         (jm_put_2__hSS (deref l_hashMap) (jr_concat (KeyboardActionScriptInputData__sget_KEY) (jr_strOfLong (deref l_index))) (jr_strOfLong (jr_aget (jm_getKeyArray_0 this) (deref l_index))))
@@ -415,21 +415,21 @@ fn KeyboardActionScriptInput__m_toHashMap_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_hashMap)
-# jsig KeyboardActionScriptInput__m_toXmlNode_1__pO i64 i64 -> i64
-fn KeyboardActionScriptInput__m_toXmlNode_1__pO (this p_document)
+# jsig KeyboardActionScriptInput__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn KeyboardActionScriptInput__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
     local l_document : i64 = p_document
-    local l_node : i64 = (BasicProfileActionScriptInput__m_toXmlNode_1__hO this (deref l_document))
+    local l_node : i64 = (BasicProfileActionScriptInput__m_toXmlNode_1__hO__xDocument this (deref l_document))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNodeWithValueNodes_3__hOSO (deref l_document) (KeyboardActionScriptInputData__sget_NAME) (jm_toHashMap_0 this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_node)
-# jsig KeyboardActionScriptInput__m_process_1__pO i64 i64 -> i64
-fn KeyboardActionScriptInput__m_process_1__pO (this p_frame)
+# jsig KeyboardActionScriptInput__m_process_1__pO__xLong i64 i64 -> i64
+fn KeyboardActionScriptInput__m_process_1__pO__xLong (this p_frame)
     returning i64
     let this = (jI this)
     let p_frame = (jI p_frame)

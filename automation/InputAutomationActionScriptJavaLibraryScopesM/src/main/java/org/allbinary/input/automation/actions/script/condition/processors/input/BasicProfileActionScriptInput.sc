@@ -51,14 +51,14 @@ fn BasicProfileActionScriptInput__init_2 (this p_label p_node)
     local l_actionNode : i64 = (DomSearchHelper__s_getNode_2__hSU (GenericProfileActionScriptInputData__sget_TYPE) (jm_getChildNodes_0 (deref l_node)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_inputTypeString : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_actionNode))
+    local l_inputTypeString : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_actionNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_timeNode : i64 = (DomSearchHelper__s_getNodeNoThrow_2__hSU (GenericProfileActionScriptInputData__sget_DELAY) (jm_getChildNodes_0 (deref l_node)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_timeNode) != 0:i64)))
-        local l_delayString : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_timeNode))
+        local l_delayString : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_timeNode))
         if ((deref jexc) != 0:i64)
             return 0:i64
         (jm_setTime_1__hI this (jm_intValue_0 (Integer__s_valueOfString_1 (deref l_delayString))))
@@ -110,7 +110,7 @@ fn BasicProfileActionScriptInput__init_1 (this p_label)
     local l_iterator : i64 = (jm_iterator_0 (deref l_set))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setInputRobotInterface_1__hU this (jm_get_1__hO (deref l_inputRobotFactory) (jm_next_0 (deref l_iterator))))
+    (jm_setInputRobotInterface_1__hU this (jm_get_1__hO__xString (deref l_inputRobotFactory) (jm_next_0 (deref l_iterator))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setTime_1__hI this 0:i64)
@@ -157,8 +157,8 @@ fn BasicProfileActionScriptInput__m_BasicProfileActionScriptInput_toHashMap_0 (t
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_hashMap)
-# jsig BasicProfileActionScriptInput__m_toXmlNode_1__pO i64 i64 -> i64
-fn BasicProfileActionScriptInput__m_toXmlNode_1__pO (this p_document)
+# jsig BasicProfileActionScriptInput__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn BasicProfileActionScriptInput__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -167,8 +167,8 @@ fn BasicProfileActionScriptInput__m_toXmlNode_1__pO (this p_document)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_node)
-# jsig BasicProfileActionScriptInput__m_setInputRobotInterface_1__pO i64 i64 -> i64
-fn BasicProfileActionScriptInput__m_setInputRobotInterface_1__pO (this p_inputRobotInterface)
+# jsig BasicProfileActionScriptInput__m_setInputRobotInterface_1__pO__xInputRobotInterface i64 i64 -> i64
+fn BasicProfileActionScriptInput__m_setInputRobotInterface_1__pO__xInputRobotInterface (this p_inputRobotInterface)
     returning i64
     let this = (jI this)
     let p_inputRobotInterface = (jI p_inputRobotInterface)

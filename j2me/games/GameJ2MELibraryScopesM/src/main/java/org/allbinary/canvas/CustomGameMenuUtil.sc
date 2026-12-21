@@ -55,7 +55,7 @@ fn CustomGameMenuUtil__s_add_1__pO (p_canvas)
     local l_gameCommandsFactory : i64 = (GameCommandsFactory__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    if (jt (AppletUtil__s_isAppletLoader_1__hO (deref l_canvas)))
+    if (jt (AppletUtil__s_isAppletLoader_1__hO__xMyCanvas (deref l_canvas)))
         _;
     else
         if (jt (J2MEUtil__s_isHTML_0))

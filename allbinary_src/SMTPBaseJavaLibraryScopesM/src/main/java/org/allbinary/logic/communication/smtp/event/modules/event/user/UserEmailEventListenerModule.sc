@@ -55,8 +55,8 @@ fn UserEmailEventListenerModule__new_1 (p_userInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig UserEmailEventListenerModule__m_onEmailSendFailure_1__pO i64 i64 -> i64
-fn UserEmailEventListenerModule__m_onEmailSendFailure_1__pO (this p_emailEvent)
+# jsig UserEmailEventListenerModule__m_onEmailSendFailure_1__pO__xEmailEvent i64 i64 -> i64
+fn UserEmailEventListenerModule__m_onEmailSendFailure_1__pO__xEmailEvent (this p_emailEvent)
     returning i64
     let this = (jI this)
     let p_emailEvent = (jI p_emailEvent)
@@ -67,12 +67,12 @@ fn UserEmailEventListenerModule__m_onEmailSendFailure_1__pO (this p_emailEvent)
     local l_email : i64 = (BasicEmail__new_2 (jm_getEmailInfo_0 (deref l_emailEvent)) (deref l_to))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_offer_1__hO (EmailQueueFactory__s_getInstance_0) (jm_getEmail_0 (deref l_email)))
+    (jm_offer_1__hO__xEmailInterface (EmailQueueFactory__s_getInstance_0) (jm_getEmail_0 (deref l_email)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig UserEmailEventListenerModule__m_onEmailSendRequest_1__pO i64 i64 -> i64
-fn UserEmailEventListenerModule__m_onEmailSendRequest_1__pO (this p_emailEvent)
+# jsig UserEmailEventListenerModule__m_onEmailSendRequest_1__pO__xEmailEvent i64 i64 -> i64
+fn UserEmailEventListenerModule__m_onEmailSendRequest_1__pO__xEmailEvent (this p_emailEvent)
     returning i64
     let this = (jI this)
     let p_emailEvent = (jI p_emailEvent)
@@ -88,7 +88,7 @@ fn UserEmailEventListenerModule__m_onEmailSendRequest_1__pO (this p_emailEvent)
     local l_email : i64 = (BasicEmail__new_2 (jm_getEmailInfo_0 (deref l_emailEvent)) (deref l_to))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_offer_1__hO (EmailQueueFactory__s_getInstance_0) (jm_getEmail_0 (deref l_email)))
+    (jm_offer_1__hO__xEmailInterface (EmailQueueFactory__s_getInstance_0) (jm_getEmail_0 (deref l_email)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

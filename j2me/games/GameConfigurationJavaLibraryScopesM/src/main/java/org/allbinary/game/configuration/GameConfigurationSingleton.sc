@@ -85,13 +85,13 @@ fn GameConfigurationSingleton__m_getOptionsBasicArrayList_0 (this)
     returning i64
     let this = (jI this)
     return (GameConfigurationSingleton__uget_list this)
-# jsig GameConfigurationSingleton__m_add_1__pO i64 i64 -> i64
-fn GameConfigurationSingleton__m_add_1__pO (this p_gameConfiguration)
+# jsig GameConfigurationSingleton__m_add_1__pO__xGameConfiguration i64 i64 -> i64
+fn GameConfigurationSingleton__m_add_1__pO__xGameConfiguration (this p_gameConfiguration)
     returning i64
     let this = (jI this)
     let p_gameConfiguration = (jI p_gameConfiguration)
     local l_gameConfiguration : i64 = p_gameConfiguration
-    (jm_add_1__hO (GameConfigurationSingleton__uget_list this) (deref l_gameConfiguration))
+    (jm_add_1__hO__xGameConfiguration (GameConfigurationSingleton__uget_list this) (deref l_gameConfiguration))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

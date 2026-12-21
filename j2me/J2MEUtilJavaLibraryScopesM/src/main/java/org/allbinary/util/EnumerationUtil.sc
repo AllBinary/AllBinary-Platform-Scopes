@@ -65,22 +65,22 @@ fn EnumerationUtil__s_getInstance_0 ()
     returning i64
     (EnumerationUtil__clinit)
     return (EnumerationUtil__sget_instance)
-# jsig EnumerationUtil__m_hasMoreElements_1__pO i64 i64 -> i64
-fn EnumerationUtil__m_hasMoreElements_1__pO (this p_enumeration)
+# jsig EnumerationUtil__m_hasMoreElements_1__pO__xEnumeration i64 i64 -> i64
+fn EnumerationUtil__m_hasMoreElements_1__pO__xEnumeration (this p_enumeration)
     returning i64
     let this = (jI this)
     let p_enumeration = (jI p_enumeration)
     local l_enumeration : i64 = p_enumeration
     return (jm_hasMoreElements_0 (deref l_enumeration))
-# jsig EnumerationUtil__m_nextElement_1__pO i64 i64 -> i64
-fn EnumerationUtil__m_nextElement_1__pO (this p_enumeration)
+# jsig EnumerationUtil__m_nextElement_1__pO__xEnumeration i64 i64 -> i64
+fn EnumerationUtil__m_nextElement_1__pO__xEnumeration (this p_enumeration)
     returning i64
     let this = (jI this)
     let p_enumeration = (jI p_enumeration)
     local l_enumeration : i64 = p_enumeration
     return (jm_nextElement_0 (deref l_enumeration))
-# jsig EnumerationUtil__m_getAsArray_1__pO i64 i64 -> i64
-fn EnumerationUtil__m_getAsArray_1__pO (this p_enumeration)
+# jsig EnumerationUtil__m_getAsArray_1__pO__xEnumeration i64 i64 -> i64
+fn EnumerationUtil__m_getAsArray_1__pO__xEnumeration (this p_enumeration)
     returning i64
     let this = (jI this)
     let p_enumeration = (jI p_enumeration)
@@ -89,8 +89,8 @@ fn EnumerationUtil__m_getAsArray_1__pO (this p_enumeration)
     if ((deref jexc) != 0:i64)
         return 0:i64
     loop ()
-        if (jt (jm_hasMoreElements_1__hO this (deref l_enumeration)))
-            (jm_add_1__hO (deref l_basicArrayList) (jm_nextElement_1__hO this (deref l_enumeration)))
+        if (jt (jm_hasMoreElements_1__hO__xEnumeration this (deref l_enumeration)))
+            (jm_add_1__hO (deref l_basicArrayList) (jm_nextElement_1__hO__xEnumeration this (deref l_enumeration)))
             if ((deref jexc) != 0:i64)
                 break;
             repeat;

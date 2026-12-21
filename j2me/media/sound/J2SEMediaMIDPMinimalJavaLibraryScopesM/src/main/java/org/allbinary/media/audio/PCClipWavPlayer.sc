@@ -50,10 +50,10 @@ fn PCClipWavPlayer__init_1 (this p_inputStream)
     if ((deref jexc) != 0:i64)
         return 0:i64
     loop ()
-        l_audioInputStream = (AudioSystem__s_getAudioInputStream_1__hO (deref l_inputStream))
+        l_audioInputStream = (AudioSystem__s_getAudioInputStream_1__hO__xInputStream (deref l_inputStream))
         if ((deref jexc) != 0:i64)
             break;
-        l_clip = (jm_create_1__hO this (deref l_audioInputStream))
+        l_clip = (jm_create_1__hO__xAudioInputStream this (deref l_audioInputStream))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_clip) == 0:i64)))
@@ -91,7 +91,7 @@ fn PCClipWavPlayer__new_1 (p_inputStream)
 fn PCClipWavPlayer__m_close_0 (this)
     returning i64
     let this = (jI this)
-    (jm_runTask_1__hO (MusicThreadPool__s_getInstance_0) (PCClipWavPlayer_1__new_1 this))
+    (jm_runTask_1__hO__xARunnable (MusicThreadPool__s_getInstance_0) (PCClipWavPlayer_1__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -118,7 +118,7 @@ fn PCClipWavPlayer__m_getContentType_0 (this)
 fn PCClipWavPlayer__m_start_0 (this)
     returning i64
     let this = (jI this)
-    (jm_runTask_1__hO (MusicThreadPool__s_getInstance_0) (PCClipWavPlayer_2__new_1 this))
+    (jm_runTask_1__hO__xARunnable (MusicThreadPool__s_getInstance_0) (PCClipWavPlayer_2__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -139,8 +139,8 @@ fn PCClipWavPlayer__m_start2_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PCClipWavPlayer__m_create_1__pO i64 i64 -> i64
-fn PCClipWavPlayer__m_create_1__pO (this p_audioInputStream)
+# jsig PCClipWavPlayer__m_create_1__pO__xAudioInputStream i64 i64 -> i64
+fn PCClipWavPlayer__m_create_1__pO__xAudioInputStream (this p_audioInputStream)
     returning i64
     let this = (jI this)
     let p_audioInputStream = (jI p_audioInputStream)
@@ -151,7 +151,7 @@ fn PCClipWavPlayer__m_create_1__pO (this p_audioInputStream)
     (jm_addLineListener_1__hO (deref l_clip) this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_open_1__hO (deref l_clip) (deref l_audioInputStream))
+    (jm_open_1__hO__xAudioInputStream (deref l_clip) (deref l_audioInputStream))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_clip)
@@ -159,7 +159,7 @@ fn PCClipWavPlayer__m_create_1__pO (this p_audioInputStream)
 fn PCClipWavPlayer__m_stop_0 (this)
     returning i64
     let this = (jI this)
-    (jm_runTask_1__hO (MusicThreadPool__s_getInstance_0) (PCClipWavPlayer_3__new_1 this))
+    (jm_runTask_1__hO__xARunnable (MusicThreadPool__s_getInstance_0) (PCClipWavPlayer_3__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -229,8 +229,8 @@ fn PCClipWavPlayer__m_getDuration_0 (this)
     returning i64
     let this = (jI this)
     return (jldiv (jm_getMicrosecondLength_0 (PCClipWavPlayer__uget_clip this)) 1000:i64)
-# jsig PCClipWavPlayer__m_update_1__pO i64 i64 -> i64
-fn PCClipWavPlayer__m_update_1__pO (this p_event)
+# jsig PCClipWavPlayer__m_update_1__pO__xLineEvent i64 i64 -> i64
+fn PCClipWavPlayer__m_update_1__pO__xLineEvent (this p_event)
     returning i64
     let this = (jI this)
     let p_event = (jI p_event)
@@ -240,12 +240,12 @@ fn PCClipWavPlayer__m_update_1__pO (this p_event)
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_index : i64 = 0:i64
-        local jfirst_N85687 : bool = true
+        local jfirst_N85747 : bool = true
         loop ()
-            if (not (deref jfirst_N85687))
+            if (not (deref jfirst_N85747))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N85687 = false
+            jfirst_N85747 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             local l_listener : i64 = (jm_get_1__hI (PCClipWavPlayer__uget_listenersList this) (deref l_size))

@@ -83,8 +83,8 @@ fn LayerInterfaceFactory__m_init_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig LayerInterfaceFactory__m_getNexInstance_4__pOIII i64 i64 i64 i64 i64 -> i64
-fn LayerInterfaceFactory__m_getNexInstance_4__pOIII (this p_hashtable p_x p_y p_z)
+# jsig LayerInterfaceFactory__m_getNexInstance_4__pOIII__xABHashtable_int_int_int i64 i64 i64 i64 i64 -> i64
+fn LayerInterfaceFactory__m_getNexInstance_4__pOIII__xABHashtable_int_int_int (this p_hashtable p_x p_y p_z)
     returning i64
     let this = (jI this)
     let p_hashtable = (jI p_hashtable)
@@ -98,23 +98,23 @@ fn LayerInterfaceFactory__m_getNexInstance_4__pOIII (this p_hashtable p_x p_y p_
     local l_commonStrings : i64 = (CommonStrings__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_putF_3__hSOS (LayerInterfaceFactory__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (LayerInterfaceFactory__uget_HASHTABLE_LABEL this)) (jm_toString_1__hO (StringUtil__s_getInstance_0) (deref l_hashtable)))) this (jgetf_GET_INSTANCE (deref l_commonStrings)))
+    (jm_putF_3__hSOS (LayerInterfaceFactory__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (LayerInterfaceFactory__uget_HASHTABLE_LABEL this)) (jm_toString_1__hO__xABHashtable (StringUtil__s_getInstance_0) (deref l_hashtable)))) this (jgetf_GET_INSTANCE (deref l_commonStrings)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_typeInteger : i64 = (jm_get_1__hO (deref l_hashtable) (Layer__sget_ID))
+    local l_typeInteger : i64 = (jm_get_1__hO__xAny (deref l_hashtable) (Layer__sget_ID))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_layerInterfaceFactoryInterface : i64 = (jr_aget (jgetf_objectArray (LayerInterfaceFactory__uget_list this)) (ji ((jm_intValue_0 (deref l_typeInteger)) - 1:i64)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (jm_getNextInstance_4__hOIII (deref l_layerInterfaceFactoryInterface) (deref l_hashtable) (deref l_x) (deref l_y) (deref l_z))
-# jsig LayerInterfaceFactory__m_add_1__pO i64 i64 -> i64
-fn LayerInterfaceFactory__m_add_1__pO (this p_layerInterfaceFactoryInterface)
+    return (jm_getNextInstance_4__hOIII__xABHashtable_int_int_int (deref l_layerInterfaceFactoryInterface) (deref l_hashtable) (deref l_x) (deref l_y) (deref l_z))
+# jsig LayerInterfaceFactory__m_add_1__pO__xLayerInterfaceFactoryInterface i64 i64 -> i64
+fn LayerInterfaceFactory__m_add_1__pO__xLayerInterfaceFactoryInterface (this p_layerInterfaceFactoryInterface)
     returning i64
     let this = (jI this)
     let p_layerInterfaceFactoryInterface = (jI p_layerInterfaceFactoryInterface)
     local l_layerInterfaceFactoryInterface : i64 = p_layerInterfaceFactoryInterface
-    (jm_add_1__hO (LayerInterfaceFactory__uget_list this) (deref l_layerInterfaceFactoryInterface))
+    (jm_add_1__hO__xLayerInterfaceFactoryInterface (LayerInterfaceFactory__uget_list this) (deref l_layerInterfaceFactoryInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

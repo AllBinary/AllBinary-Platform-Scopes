@@ -70,8 +70,8 @@ fn CustomTextAnimation__new_3 (p_text p_fontSize p_animationBehavior)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CustomTextAnimation__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn CustomTextAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig CustomTextAnimation__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn CustomTextAnimation__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -80,7 +80,7 @@ fn CustomTextAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
     local l_graphics : i64 = p_graphics
     local l_x : i64 = p_x
     local l_y : i64 = p_y
-    (jm_process_1__hO (CustomTextAnimation__uget_myFontProcessor this) (deref l_graphics))
+    (jm_process_1__hO__xGraphics (CustomTextAnimation__uget_myFontProcessor this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_existingFont : i64 = (jm_getFont_0 (deref l_graphics))
@@ -89,10 +89,10 @@ fn CustomTextAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
     (jm_setFont_2__hOO (CustomTextAnimation__uget_fontDebugFactory this) (CustomTextAnimation__uget_font this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (TextAnimation__m_paintXYNoUpdate_3__hOII this (deref l_graphics) (deref l_x) (deref l_y))
+    (TextAnimation__m_paintXYNoUpdate_3__hOII__xGraphics_int_int this (deref l_graphics) (deref l_x) (deref l_y))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setFont_2__hOO (CustomTextAnimation__uget_fontDebugFactory this) (deref l_existingFont) (deref l_graphics))
+    (jm_setFont_2__hOO__xFont_Graphics (CustomTextAnimation__uget_fontDebugFactory this) (deref l_existingFont) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -114,15 +114,15 @@ fn CustomTextAnimation__m_setScale_2__pDD (this p_scaleX p_scaleY)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CustomTextAnimation__m_setTextWithOnMeasure_2__pSO i64 i64 i64 -> i64
-fn CustomTextAnimation__m_setTextWithOnMeasure_2__pSO (this p_text p_textChangeListener)
+# jsig CustomTextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener i64 i64 i64 -> i64
+fn CustomTextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener (this p_text p_textChangeListener)
     returning i64
     let this = (jI this)
     let p_text = (jI p_text)
     let p_textChangeListener = (jI p_textChangeListener)
     local l_text : i64 = p_text
     local l_textChangeListener : i64 = p_textChangeListener
-    (TextAnimation__m_setTextWithOnMeasure_2__hSO this (deref l_text) (deref l_textChangeListener))
+    (TextAnimation__m_setTextWithOnMeasure_2__hSO__xString_TextChangeListener this (deref l_text) (deref l_textChangeListener))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

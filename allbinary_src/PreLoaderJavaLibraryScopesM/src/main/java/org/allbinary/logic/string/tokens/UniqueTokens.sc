@@ -123,8 +123,8 @@ fn UniqueTokens__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO i64 i64 -> i64
-fn UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO (this p_stringVector)
+# jsig UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO__xBasicArrayList i64 i64 -> i64
+fn UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO__xBasicArrayList (this p_stringVector)
     returning i64
     let this = (jI this)
     let p_stringVector = (jI p_stringVector)
@@ -145,16 +145,16 @@ fn UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO (this p_string
                 local l_tokenizer : i64 = (Tokenizer__new_1 (jgetf_COMMA (deref l_commonSeps)))
                 if ((deref jexc) != 0:i64)
                     break;
-                local l_keywordVector : i64 = (jm_getTokensFromString_2__hSO (deref l_tokenizer) (deref l_keywords) (BasicArrayListD__new_0))
+                local l_keywordVector : i64 = (jm_getTokensFromString_2__hSO__xString_BasicArrayListD (deref l_tokenizer) (deref l_keywords) (BasicArrayListD__new_0))
                 if ((deref jexc) != 0:i64)
                     break;
                 local l_forIndex : i64 = 0:i64
-                local jfirst_N68815 : bool = true
+                local jfirst_N69998 : bool = true
                 loop ()
-                    if (not (deref jfirst_N68815))
+                    if (not (deref jfirst_N69998))
                         l_forIndex = (ji ((deref l_forIndex) + 1:i64))
                         _;
-                    jfirst_N68815 = false
+                    jfirst_N69998 = false
                     if (not (jt (jb ((deref l_forIndex) < (jm_size_0 (deref l_keywordVector))))))
                         break;
                     local l_cleanString : i64 = (jm_get_1__hI (deref l_keywordVector) (deref l_forIndex))
@@ -175,16 +175,16 @@ fn UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO (this p_string
                         local l_spaceTokenizer : i64 = (Tokenizer__new_1 (jgetf_SPACE (deref l_commonSeps)))
                         if ((deref jexc) != 0:i64)
                             break;
-                        local l_subKeywordVector : i64 = (jm_getTokensFromString_2__hSO (deref l_spaceTokenizer) (deref l_cleanString) (BasicArrayListD__new_0))
+                        local l_subKeywordVector : i64 = (jm_getTokensFromString_2__hSO__xString_BasicArrayListD (deref l_spaceTokenizer) (deref l_cleanString) (BasicArrayListD__new_0))
                         if ((deref jexc) != 0:i64)
                             break;
                         local l_spaceIndex : i64 = 0:i64
-                        local jfirst_N69234 : bool = true
+                        local jfirst_N70417 : bool = true
                         loop ()
-                            if (not (deref jfirst_N69234))
+                            if (not (deref jfirst_N70417))
                                 l_spaceIndex = (ji ((deref l_spaceIndex) + 1:i64))
                                 _;
-                            jfirst_N69234 = false
+                            jfirst_N70417 = false
                             if (not (jt (jb ((deref l_spaceIndex) < (jm_size_0 (deref l_subKeywordVector))))))
                                 break;
                             local l_subCleanString : i64 = (jm_get_1__hI (deref l_subKeywordVector) (deref l_spaceIndex))
@@ -244,15 +244,15 @@ fn UniqueTokens__m_isSpecialCharacter_1__pS (this p_subCleaningString)
     let p_subCleaningString = (jI p_subCleaningString)
     local l_subCleaningString : i64 = p_subCleaningString
     local l_index : i64 = 0:i64
-    local jfirst_N69864 : bool = true
+    local jfirst_N71047 : bool = true
     loop ()
-        if (not (deref jfirst_N69864))
+        if (not (deref jfirst_N71047))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N69864 = false
+        jfirst_N71047 = false
         if (not (jt (jb ((deref l_index) < (jm_size_0 (UniqueTokens__uget_specialCharacters this))))))
             break;
-        if (jt (jb ((jm_compareTo_1__hO (deref l_subCleaningString) (jm_get_1__hI (UniqueTokens__uget_specialCharacters this) (deref l_index))) == 0:i64)))
+        if (jt (jb ((jm_compareTo_1__hO__xString (deref l_subCleaningString) (jm_get_1__hI (UniqueTokens__uget_specialCharacters this) (deref l_index))) == 0:i64)))
             return 1:i64
         repeat;
     if ((deref jexc) != 0:i64)

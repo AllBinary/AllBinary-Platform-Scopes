@@ -100,8 +100,8 @@ fn ImageCopyUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageCopyUtil__m_createImageForRotation_1__pO i64 i64 -> i64
-fn ImageCopyUtil__m_createImageForRotation_1__pO (this p_originalImage)
+# jsig ImageCopyUtil__m_createImageForRotation_1__pO__xImage i64 i64 -> i64
+fn ImageCopyUtil__m_createImageForRotation_1__pO__xImage (this p_originalImage)
     returning i64
     let this = (jI this)
     let p_originalImage = (jI p_originalImage)
@@ -113,9 +113,9 @@ fn ImageCopyUtil__m_createImageForRotation_1__pO (this p_originalImage)
             return 0:i64
         return (deref l_image)
     else
-        return (jm_createImage_1__hO this (deref l_originalImage))
-# jsig ImageCopyUtil__m_createImage_1__pO i64 i64 -> i64
-fn ImageCopyUtil__m_createImage_1__pO (this p_originalImage)
+        return (jm_createImage_1__hO__xImage this (deref l_originalImage))
+# jsig ImageCopyUtil__m_createImage_1__pO__xImage i64 i64 -> i64
+fn ImageCopyUtil__m_createImage_1__pO__xImage (this p_originalImage)
     returning i64
     let this = (jI this)
     let p_originalImage = (jI p_originalImage)
@@ -128,10 +128,10 @@ fn ImageCopyUtil__m_createImage_1__pO (this p_originalImage)
     local l_originalImage2 : i64 = (deref l_originalImage)
     if (jt (jm_isFeature_1__hU (ImageCopyUtil__uget_features this) (jgetf_OPENGL (ImageCopyUtil__uget_openGLFeatureFactory this))))
         if (jt (jb ((jm_getType_0 (deref l_originalImage)) >= (OpenGLESImage__sget_TYPE))))
-            local l_openGLESImage : i64 = (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO (deref l_originalImage))
+            local l_openGLESImage : i64 = (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage (deref l_originalImage))
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            l_originalImage2 = (SwtOpenGLESImageBridge__s_getBitmapImage_1__hO (deref l_openGLESImage))
+            l_originalImage2 = (SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage (deref l_openGLESImage))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -153,8 +153,8 @@ fn ImageCopyUtil__m_createImage_1__pO (this p_originalImage)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_image)
-# jsig ImageCopyUtil__m_createImageWH_4__pOIIZ i64 i64 i64 i64 i64 -> i64
-fn ImageCopyUtil__m_createImageWH_4__pOIIZ (this p_originalImage p_width p_height p_mutable)
+# jsig ImageCopyUtil__m_createImageWH_4__pOIIZ__xImage_int_int_boolean i64 i64 i64 i64 i64 -> i64
+fn ImageCopyUtil__m_createImageWH_4__pOIIZ__xImage_int_int_boolean (this p_originalImage p_width p_height p_mutable)
     returning i64
     let this = (jI this)
     let p_originalImage = (jI p_originalImage)
@@ -173,12 +173,12 @@ fn ImageCopyUtil__m_createImageWH_4__pOIIZ (this p_originalImage p_width p_heigh
         return (deref l_originalImage)
     if (jt (jm_isFeature_1__hU (ImageCopyUtil__uget_features this) (jgetf_OPENGL (ImageCopyUtil__uget_openGLFeatureFactory this))))
         if (jt (SwtOpenGLESImageBridge__s_isCustomScaling_2__hOO (ImageCopyUtil__uget_openGLESImageExclusionUtil this) (deref l_originalImage)))
-            return (jm_createImage2_4__hOIIZ this (deref l_originalImage) (deref l_width) (deref l_height) (deref l_mutable))
+            return (jm_createImage2_4__hOIIZ__xImage_int_int_boolean this (deref l_originalImage) (deref l_width) (deref l_height) (deref l_mutable))
         if (jt (jb ((jm_getType_0 (deref l_originalImage)) >= (OpenGLESImage__sget_TYPE))))
-            local l_openGLESImage : i64 = (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO (deref l_originalImage))
+            local l_openGLESImage : i64 = (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage (deref l_originalImage))
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            l_originalImage2 = (SwtOpenGLESImageBridge__s_getBitmapImage_1__hO (deref l_openGLESImage))
+            l_originalImage2 = (SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage (deref l_openGLESImage))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -193,7 +193,7 @@ fn ImageCopyUtil__m_createImageWH_4__pOIIZ (this p_originalImage p_width p_heigh
             local l_imageData : i64 = (jm_scaledTo_2__hII (deref l_imageData2) (deref l_width) (deref l_height))
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            l_image = (SwtMutableImage__new_1 (SwtDeviceComponent__s_createImage_1__hO (deref l_imageData)))
+            l_image = (SwtMutableImage__new_1 (SwtDeviceComponent__s_createImage_1__hO__xImageData (deref l_imageData)))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -213,7 +213,7 @@ fn ImageCopyUtil__m_createImageWH_4__pOIIZ (this p_originalImage p_width p_heigh
                 local l_imageData : i64 = (jm_scaledTo_2__hII (deref l_imageData2) (deref l_width) (deref l_height))
                 if ((deref jexc) != 0:i64)
                     return 0:i64
-                l_image = (SwtImmutableImage__new_2 (jm_getName_0 (deref l_originalImage)) (SwtDeviceComponent__s_createImage_1__hO (deref l_imageData)))
+                l_image = (SwtImmutableImage__new_2 (jm_getName_0 (deref l_originalImage)) (SwtDeviceComponent__s_createImage_1__hO__xImageData (deref l_imageData)))
                 if ((deref jexc) != 0:i64)
                     return 0:i64
                 _;
@@ -236,8 +236,8 @@ fn ImageCopyUtil__m_createImageWH_4__pOIIZ (this p_originalImage p_width p_heigh
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_image)
-# jsig ImageCopyUtil__m_createImage2_4__pOIIZ i64 i64 i64 i64 i64 -> i64
-fn ImageCopyUtil__m_createImage2_4__pOIIZ (this p_originalImage p_width p_height p_mutable)
+# jsig ImageCopyUtil__m_createImage2_4__pOIIZ__xImage_int_int_boolean i64 i64 i64 i64 i64 -> i64
+fn ImageCopyUtil__m_createImage2_4__pOIIZ__xImage_int_int_boolean (this p_originalImage p_width p_height p_mutable)
     returning i64
     let this = (jI this)
     let p_originalImage = (jI p_originalImage)
@@ -260,7 +260,7 @@ fn ImageCopyUtil__m_createImage2_4__pOIIZ (this p_originalImage p_width p_height
         if ((deref jexc) != 0:i64)
             return 0:i64
         if (jt (jb ((jm_getType_0 (deref l_originalImage)) >= (OpenGLESImage__sget_TYPE))))
-            local l_openGLESImage : i64 = (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO (deref l_originalImage))
+            local l_openGLESImage : i64 = (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage (deref l_originalImage))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             local l_openGLESImageProperties : i64 = (jgetf_openGLESImageProperties (deref l_openGLESImage))
@@ -280,7 +280,7 @@ fn ImageCopyUtil__m_createImage2_4__pOIIZ (this p_originalImage p_width p_height
                 (jsetf_scaleX2 (deref l_openGLESImageProperties) (jd2f (jd ((jf (jgetf_scaleX2 (deref l_openGLESImageProperties))) + (jf (jd2f (jd ((jf (jd 1.0:f64)) / (jf (jd2f (jl2d (deref l_openGLWidth))))))))))))
                 (jsetf_scaleY2 (deref l_openGLESImageProperties) (jd2f (jd ((jf (jgetf_scaleY2 (deref l_openGLESImageProperties))) + (jf (jd2f (jd ((jf (jd 1.0:f64)) / (jf (jd2f (jl2d (deref l_openGLHeight))))))))))))
                 _;
-            l_image = (SwtOpenGLESImageBridge__s_asImage_1__hO (deref l_openGLESImage))
+            l_image = (SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage (deref l_openGLESImage))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -331,7 +331,7 @@ fn ImageCopyUtil__m_createImage2_4__pOIIZ (this p_originalImage p_width p_height
                     (jsetf_scaleY (deref l_openGLESImageProperties) (jd 1.0:f64))
                     _;
                 _;
-            l_image = (SwtOpenGLESImageBridge__s_asImage_1__hO (deref l_openGLESImage))
+            l_image = (SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage (deref l_openGLESImage))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -346,7 +346,7 @@ fn ImageCopyUtil__m_createImage2_4__pOIIZ (this p_originalImage p_width p_height
                 local l_imageData : i64 = (jm_scaledTo_2__hII (deref l_imageData2) (deref l_width) (deref l_height))
                 if ((deref jexc) != 0:i64)
                     return 0:i64
-                l_image = (SwtMutableImage__new_1 (SwtDeviceComponent__s_createImage_1__hO (deref l_imageData)))
+                l_image = (SwtMutableImage__new_1 (SwtDeviceComponent__s_createImage_1__hO__xImageData (deref l_imageData)))
                 if ((deref jexc) != 0:i64)
                     return 0:i64
                 _;
@@ -365,7 +365,7 @@ fn ImageCopyUtil__m_createImage2_4__pOIIZ (this p_originalImage p_width p_height
                 local l_imageData : i64 = (jm_scaledTo_2__hII (deref l_imageData2) (deref l_width) (deref l_height))
                 if ((deref jexc) != 0:i64)
                     return 0:i64
-                l_image = (SwtImmutableImage__new_2 (jm_getName_0 (deref l_originalImage)) (SwtDeviceComponent__s_createImage_1__hO (deref l_imageData)))
+                l_image = (SwtImmutableImage__new_2 (jm_getName_0 (deref l_originalImage)) (SwtDeviceComponent__s_createImage_1__hO__xImageData (deref l_imageData)))
                 if ((deref jexc) != 0:i64)
                     return 0:i64
                 _;
@@ -380,8 +380,8 @@ fn ImageCopyUtil__m_createImage2_4__pOIIZ (this p_originalImage p_width p_height
             return 0:i64
         _;
     return (deref l_image)
-# jsig ImageCopyUtil__m_createImageScale_3__pODZ i64 i64 i64 i64 -> i64
-fn ImageCopyUtil__m_createImageScale_3__pODZ (this p_originalImage p_canvasScale p_resize)
+# jsig ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean i64 i64 i64 i64 -> i64
+fn ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean (this p_originalImage p_canvasScale p_resize)
     returning i64
     let this = (jI this)
     let p_originalImage = (jI p_originalImage)
@@ -409,7 +409,7 @@ fn ImageCopyUtil__m_createImageScale_3__pODZ (this p_originalImage p_canvasScale
             l_newHeight = (deref l_newWidth)
             _;
         _;
-    local l_image : i64 = (jm_createImageWH_4__hOIIZ this (deref l_originalImage) (deref l_newWidth) (deref l_newHeight) 1:i64)
+    local l_image : i64 = (jm_createImageWH_4__hOIIZ__xImage_int_int_boolean this (deref l_originalImage) (deref l_newWidth) (deref l_newHeight) 1:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jm_isMutable_0 (deref l_image)))
@@ -436,36 +436,36 @@ fn ImageCopyUtil__m_createImageScale_3__pODZ (this p_originalImage p_canvasScale
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_i : i64 = 0:i64
-        local jfirst_N91548 : bool = true
+        local jfirst_N91888 : bool = true
         loop ()
-            if (not (deref jfirst_N91548))
+            if (not (deref jfirst_N91888))
                 l_i = (ji ((deref l_i) + 1:i64))
                 _;
-            jfirst_N91548 = false
+            jfirst_N91888 = false
             if (not (jt (jb ((deref l_i) < (deref l_height)))))
                 break;
-            (jm_getPixels_5__hIIIAI (deref l_originalImageData) 0:i64 (deref l_i) (deref l_width) (deref l_originalPixelArray) (ji ((deref l_i) * (deref l_width))))
+            (jm_getPixels_5__hIIIAI__xint_int_int_intA_int (deref l_originalImageData) 0:i64 (deref l_i) (deref l_width) (deref l_originalPixelArray) (ji ((deref l_i) * (deref l_width))))
             if ((deref jexc) != 0:i64)
                 break;
             repeat;
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_index : i64 = (deref l_halfWidthDelta)
-        local jfirst_N91698 : bool = true
+        local jfirst_N92038 : bool = true
         loop ()
-            if (not (deref jfirst_N91698))
+            if (not (deref jfirst_N92038))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N91698 = false
+            jfirst_N92038 = false
             if (not (jt (jb ((deref l_index) < (deref l_width)))))
                 break;
             local l_index2 : i64 = (deref l_halfHeightDelta)
-            local jfirst_N91706 : bool = true
+            local jfirst_N92046 : bool = true
             loop ()
-                if (not (deref jfirst_N91706))
+                if (not (deref jfirst_N92046))
                     l_index2 = (ji ((deref l_index2) + 1:i64))
                     _;
-                jfirst_N91706 = false
+                jfirst_N92046 = false
                 if (not (jt (jb ((deref l_index2) < (deref l_height)))))
                     break;
                 (jr_aset (deref l_newPixelArray) (ji ((deref l_index) + (ji ((deref l_index2) * (deref l_width))))) (jr_aget (deref l_originalPixelArray) (ji ((ji ((deref l_index) - (deref l_halfWidthDelta))) + (ji ((ji ((deref l_index2) - (deref l_halfHeightDelta))) * (deref l_width)))))))
@@ -477,7 +477,7 @@ fn ImageCopyUtil__m_createImageScale_3__pODZ (this p_originalImage p_canvasScale
             repeat;
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_setPixels_5__hIIIAI (jm_getImageData_0 (jm_getImage_0 (deref l_mutableImage2))) 0:i64 0:i64 (jm_getWidth_0 (deref l_image)) (deref l_newPixelArray) 0:i64)
+        (jm_setPixels_5__hIIIAI__xint_int_int_intA_int (jm_getImageData_0 (jm_getImage_0 (deref l_mutableImage2))) 0:i64 0:i64 (jm_getWidth_0 (deref l_image)) (deref l_newPixelArray) 0:i64)
         if ((deref jexc) != 0:i64)
             return 0:i64
         return (deref l_image)
@@ -505,36 +505,36 @@ fn ImageCopyUtil__m_createImageScale_3__pODZ (this p_originalImage p_canvasScale
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_i : i64 = 0:i64
-        local jfirst_N90394 : bool = true
+        local jfirst_N90734 : bool = true
         loop ()
-            if (not (deref jfirst_N90394))
+            if (not (deref jfirst_N90734))
                 l_i = (ji ((deref l_i) + 1:i64))
                 _;
-            jfirst_N90394 = false
+            jfirst_N90734 = false
             if (not (jt (jb ((deref l_i) < (deref l_height)))))
                 break;
-            (jm_getPixels_5__hIIIAI (deref l_originalImageData) 0:i64 (deref l_i) (deref l_width) (deref l_originalPixelArray) (ji ((deref l_i) * (deref l_width))))
+            (jm_getPixels_5__hIIIAI__xint_int_int_intA_int (deref l_originalImageData) 0:i64 (deref l_i) (deref l_width) (deref l_originalPixelArray) (ji ((deref l_i) * (deref l_width))))
             if ((deref jexc) != 0:i64)
                 break;
             repeat;
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_index : i64 = (deref l_halfWidthDelta)
-        local jfirst_N90544 : bool = true
+        local jfirst_N90884 : bool = true
         loop ()
-            if (not (deref jfirst_N90544))
+            if (not (deref jfirst_N90884))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N90544 = false
+            jfirst_N90884 = false
             if (not (jt (jb ((deref l_index) < (deref l_width)))))
                 break;
             local l_index2 : i64 = (deref l_halfHeightDelta)
-            local jfirst_N90552 : bool = true
+            local jfirst_N90892 : bool = true
             loop ()
-                if (not (deref jfirst_N90552))
+                if (not (deref jfirst_N90892))
                     l_index2 = (ji ((deref l_index2) + 1:i64))
                     _;
-                jfirst_N90552 = false
+                jfirst_N90892 = false
                 if (not (jt (jb ((deref l_index2) < (deref l_height)))))
                     break;
                 (jr_aset (deref l_newPixelArray) (ji ((deref l_index) + (ji ((deref l_index2) * (deref l_width))))) (jr_aget (deref l_originalPixelArray) (ji ((ji ((deref l_index) - (deref l_halfWidthDelta))) + (ji ((ji ((deref l_index2) - (deref l_halfHeightDelta))) * (deref l_width)))))))
@@ -546,7 +546,7 @@ fn ImageCopyUtil__m_createImageScale_3__pODZ (this p_originalImage p_canvasScale
             repeat;
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_setPixels_5__hIIIAI (jm_getImageData_0 (jm_getImage_0 (deref l_originalImmutableImage))) 0:i64 0:i64 (jm_getWidth_0 (deref l_image)) (deref l_newPixelArray) 0:i64)
+        (jm_setPixels_5__hIIIAI__xint_int_int_intA_int (jm_getImageData_0 (jm_getImage_0 (deref l_originalImmutableImage))) 0:i64 0:i64 (jm_getWidth_0 (deref l_image)) (deref l_newPixelArray) 0:i64)
         if ((deref jexc) != 0:i64)
             return 0:i64
         return (deref l_image)

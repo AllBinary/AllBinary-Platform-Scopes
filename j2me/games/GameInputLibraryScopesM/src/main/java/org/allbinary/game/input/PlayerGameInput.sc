@@ -61,44 +61,44 @@ fn PlayerGameInput__new_3 (p_gameKeyEventList p_removalGameKeyEventList p_player
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PlayerGameInput__m_onPressGameKeyEvent_1__pO i64 i64 -> i64
-fn PlayerGameInput__m_onPressGameKeyEvent_1__pO (this p_gameKeyEvent)
+# jsig PlayerGameInput__m_onPressGameKeyEvent_1__pO__xGameKeyEvent i64 i64 -> i64
+fn PlayerGameInput__m_onPressGameKeyEvent_1__pO__xGameKeyEvent (this p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_gameKeyEvent = (jI p_gameKeyEvent)
     local l_gameKeyEvent : i64 = p_gameKeyEvent
-    (jm_add_1__hO this (deref l_gameKeyEvent))
+    (jm_add_1__hO__xGameKeyEvent this (deref l_gameKeyEvent))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addForRemoval_1__hO this (deref l_gameKeyEvent))
+    (jm_addForRemoval_1__hO__xGameKeyEvent this (deref l_gameKeyEvent))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PlayerGameInput__m_onDownGameKeyEvent_1__pO i64 i64 -> i64
-fn PlayerGameInput__m_onDownGameKeyEvent_1__pO (this p_gameKeyEvent)
+# jsig PlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent i64 i64 -> i64
+fn PlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent (this p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_gameKeyEvent = (jI p_gameKeyEvent)
     local l_gameKeyEvent : i64 = p_gameKeyEvent
-    (jm_add_1__hO this (deref l_gameKeyEvent))
+    (jm_add_1__hO__xGameKeyEvent this (deref l_gameKeyEvent))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PlayerGameInput__m_onDownKeyEvent_1__pO i64 i64 -> i64
-fn PlayerGameInput__m_onDownKeyEvent_1__pO (this p_gameKeyEvent)
+# jsig PlayerGameInput__m_onDownKeyEvent_1__pO__xGameKeyEvent i64 i64 -> i64
+fn PlayerGameInput__m_onDownKeyEvent_1__pO__xGameKeyEvent (this p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_gameKeyEvent = (jI p_gameKeyEvent)
     local l_gameKeyEvent : i64 = p_gameKeyEvent
-    (jm_add_1__hO this (deref l_gameKeyEvent))
+    (jm_add_1__hO__xGameKeyEvent this (deref l_gameKeyEvent))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addForRemoval_1__hO this (deref l_gameKeyEvent))
+    (jm_addForRemoval_1__hO__xGameKeyEvent this (deref l_gameKeyEvent))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PlayerGameInput__m_onDownKey_1__pO i64 i64 -> i64
-fn PlayerGameInput__m_onDownKey_1__pO (this p_gameKeyEvent)
+# jsig PlayerGameInput__m_onDownKey_1__pO__xInteger i64 i64 -> i64
+fn PlayerGameInput__m_onDownKey_1__pO__xInteger (this p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_gameKeyEvent = (jI p_gameKeyEvent)
@@ -107,25 +107,25 @@ fn PlayerGameInput__m_onDownKey_1__pO (this p_gameKeyEvent)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PlayerGameInput__m_onUpGameKeyEvent_1__pO i64 i64 -> i64
-fn PlayerGameInput__m_onUpGameKeyEvent_1__pO (this p_gameKeyEvent)
+# jsig PlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent i64 i64 -> i64
+fn PlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent (this p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_gameKeyEvent = (jI p_gameKeyEvent)
     local l_gameKeyEvent : i64 = p_gameKeyEvent
-    (jm_addForRemoval_1__hO this (deref l_gameKeyEvent))
+    (jm_addForRemoval_1__hO__xGameKeyEvent this (deref l_gameKeyEvent))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PlayerGameInput__m_onUpKeyEvent_1__pO i64 i64 -> i64
-fn PlayerGameInput__m_onUpKeyEvent_1__pO (this p_gameKeyEvent)
+# jsig PlayerGameInput__m_onUpKeyEvent_1__pO__xInteger i64 i64 -> i64
+fn PlayerGameInput__m_onUpKeyEvent_1__pO__xInteger (this p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_gameKeyEvent = (jI p_gameKeyEvent)
     local l_gameKeyEvent : i64 = p_gameKeyEvent
     return 0:i64
-# jsig PlayerGameInput__m_onEvent_1__pO i64 i64 -> i64
-fn PlayerGameInput__m_onEvent_1__pO (this p_eventObject)
+# jsig PlayerGameInput__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn PlayerGameInput__m_onEvent_1__pO__xAllBinaryEventObject (this p_eventObject)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)

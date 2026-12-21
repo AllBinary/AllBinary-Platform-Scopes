@@ -60,13 +60,13 @@ fn TechRTSFormInput__new_1 (p_groupInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO i64 i64 -> i64
-fn TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO (this p_allBinaryGameLayerManager)
+# jsig TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager i64 i64 -> i64
+fn TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this p_allBinaryGameLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryGameLayerManager = (jI p_allBinaryGameLayerManager)
     local l_allBinaryGameLayerManager : i64 = p_allBinaryGameLayerManager
-    (RTSFormInput__m_setAllBinaryGameLayerManager_1__hO this (deref l_allBinaryGameLayerManager))
+    (RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager this (deref l_allBinaryGameLayerManager))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_geographicMapCompositeInterface : i64 = (deref l_allBinaryGameLayerManager)
@@ -77,8 +77,8 @@ fn TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO (this p_allBinaryGameL
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig TechRTSFormInput__m_processGameSpecific_5__pOOOOI i64 i64 i64 i64 i64 i64 -> i64
-fn TechRTSFormInput__m_processGameSpecific_5__pOOOOI (this p_associatedRtsLayer p_rtsPlayerLayerInterface p_layerManager p_item p_itemIndex)
+# jsig TechRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int i64 i64 i64 i64 i64 i64 -> i64
+fn TechRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int (this p_associatedRtsLayer p_rtsPlayerLayerInterface p_layerManager p_item p_itemIndex)
     returning i64
     let this = (jI this)
     let p_associatedRtsLayer = (jI p_associatedRtsLayer)
@@ -91,7 +91,7 @@ fn TechRTSFormInput__m_processGameSpecific_5__pOOOOI (this p_associatedRtsLayer 
     local l_layerManager : i64 = p_layerManager
     local l_item : i64 = p_item
     local l_itemIndex : i64 = p_itemIndex
-    (RTSFormInput__m_process_1__hO this (deref l_layerManager))
+    (RTSFormInput__m_process_1__hO__xAllBinaryLayerManager this (deref l_layerManager))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_commonStrings : i64 = (CommonStrings__s_getInstance_0)

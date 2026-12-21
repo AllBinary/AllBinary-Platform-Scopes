@@ -60,15 +60,15 @@ fn LayerBounds__m_getRectangleP_0 (this)
     returning i64
     let this = (jI this)
     return (LayerBounds__uget_rectangle this)
-# jsig LayerBounds__m_visit_1__pO i64 i64 -> i64
-fn LayerBounds__m_visit_1__pO (this p_boundsVisitorInterface)
+# jsig LayerBounds__m_visit_1__pO__xBoundsVisitorInterface i64 i64 -> i64
+fn LayerBounds__m_visit_1__pO__xBoundsVisitorInterface (this p_boundsVisitorInterface)
     returning i64
     let this = (jI this)
     let p_boundsVisitorInterface = (jI p_boundsVisitorInterface)
     local l_boundsVisitorInterface : i64 = p_boundsVisitorInterface
     return 0:i64
-# jsig LayerBounds__m_onEvent_1__pO i64 i64 -> i64
-fn LayerBounds__m_onEvent_1__pO (this p_eventObject)
+# jsig LayerBounds__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn LayerBounds__m_onEvent_1__pO__xAllBinaryEventObject (this p_eventObject)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
@@ -77,8 +77,8 @@ fn LayerBounds__m_onEvent_1__pO (this p_eventObject)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig LayerBounds__m_onBoundsChangeEvent_1__pO i64 i64 -> i64
-fn LayerBounds__m_onBoundsChangeEvent_1__pO (this p_boundsChangeEvent)
+# jsig LayerBounds__m_onBoundsChangeEvent_1__pO__xBoundsChangeEvent i64 i64 -> i64
+fn LayerBounds__m_onBoundsChangeEvent_1__pO__xBoundsChangeEvent (this p_boundsChangeEvent)
     returning i64
     let this = (jI this)
     let p_boundsChangeEvent = (jI p_boundsChangeEvent)

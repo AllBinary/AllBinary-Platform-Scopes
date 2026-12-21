@@ -81,7 +81,7 @@ fn CompoundAnimationInterfaceFactory__m_getInstance_1__pI (this p_instanceId)
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (jm_createAnimation_1__hA this (deref l_animationInterfaceArray))
+    return (jm_createAnimation_1__hA__xAnimationA this (deref l_animationInterfaceArray))
 # jsig CompoundAnimationInterfaceFactory__m_createArray_1__pI i64 i64 -> i64
 fn CompoundAnimationInterfaceFactory__m_createArray_1__pI (this p_size)
     returning i64
@@ -89,8 +89,8 @@ fn CompoundAnimationInterfaceFactory__m_createArray_1__pI (this p_size)
     let p_size = (jI p_size)
     local l_size : i64 = p_size
     return (jgetf_EMPTY_ARRAY (NullAnimationFactory__s_getFactoryInstance_0))
-# jsig CompoundAnimationInterfaceFactory__m_createAnimation_1__pA i64 i64 -> i64
-fn CompoundAnimationInterfaceFactory__m_createAnimation_1__pA (this p_animationInterfaceArray)
+# jsig CompoundAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA i64 i64 -> i64
+fn CompoundAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA (this p_animationInterfaceArray)
     returning i64
     let this = (jI this)
     let p_animationInterfaceArray = (jI p_animationInterfaceArray)
@@ -101,8 +101,8 @@ fn CompoundAnimationInterfaceFactory__m_getBasicAnimationInterfaceFactoryInterfa
     returning i64
     let this = (jI this)
     return (CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP this)
-# jsig CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO i64 i64 -> i64
-fn CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO (this p_scaleProperties)
+# jsig CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties i64 i64 -> i64
+fn CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties (this p_scaleProperties)
     returning i64
     let this = (jI this)
     let p_scaleProperties = (jI p_scaleProperties)
@@ -117,7 +117,7 @@ fn CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO (this p_scalePrope
         jfirst_N67688 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
-        (jm_setInitialScale_1__hO (jr_aget (CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP this) (deref l_index)) (deref l_scaleProperties))
+        (jm_setInitialScale_1__hO__xScaleProperties (jr_aget (CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP this) (deref l_index)) (deref l_scaleProperties))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

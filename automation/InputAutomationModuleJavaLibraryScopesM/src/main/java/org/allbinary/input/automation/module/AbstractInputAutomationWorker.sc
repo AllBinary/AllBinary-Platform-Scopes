@@ -57,8 +57,8 @@ fn AbstractInputAutomationWorker__new_1 (p_inputAutomationActionInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AbstractInputAutomationWorker__m_setThread_1__pO i64 i64 -> i64
-fn AbstractInputAutomationWorker__m_setThread_1__pO (this p_thread)
+# jsig AbstractInputAutomationWorker__m_setThread_1__pO__xThread i64 i64 -> i64
+fn AbstractInputAutomationWorker__m_setThread_1__pO__xThread (this p_thread)
     returning i64
     let this = (jI this)
     let p_thread = (jI p_thread)
@@ -190,8 +190,8 @@ fn AbstractInputAutomationWorker__m_getInputAutomationActionInterface_0 (this)
     returning i64
     let this = (jI this)
     return (AbstractInputAutomationWorker__uget_inputAutomationActionInterface this)
-# jsig AbstractInputAutomationWorker__m_setInputAutomationActionInterface_1__pO i64 i64 -> i64
-fn AbstractInputAutomationWorker__m_setInputAutomationActionInterface_1__pO (this p_inputAutomationActionInterface)
+# jsig AbstractInputAutomationWorker__m_setInputAutomationActionInterface_1__pO__xInputAutomationActionInterface i64 i64 -> i64
+fn AbstractInputAutomationWorker__m_setInputAutomationActionInterface_1__pO__xInputAutomationActionInterface (this p_inputAutomationActionInterface)
     returning i64
     let this = (jI this)
     let p_inputAutomationActionInterface = (jI p_inputAutomationActionInterface)
@@ -203,8 +203,8 @@ fn AbstractInputAutomationWorker__m_getCaptureWorker_0 (this)
     returning i64
     let this = (jI this)
     return (AbstractInputAutomationWorker__uget_captureWorkerInterface this)
-# jsig AbstractInputAutomationWorker__m_setCaptureWorker_1__pO i64 i64 -> i64
-fn AbstractInputAutomationWorker__m_setCaptureWorker_1__pO (this p_captureWorkerInterface)
+# jsig AbstractInputAutomationWorker__m_setCaptureWorker_1__pO__xCaptureWorkerInterface i64 i64 -> i64
+fn AbstractInputAutomationWorker__m_setCaptureWorker_1__pO__xCaptureWorkerInterface (this p_captureWorkerInterface)
     returning i64
     let this = (jI this)
     let p_captureWorkerInterface = (jI p_captureWorkerInterface)
@@ -216,8 +216,8 @@ fn AbstractInputAutomationWorker__m_getImageComparisonWorker_0 (this)
     returning i64
     let this = (jI this)
     return (AbstractInputAutomationWorker__uget_imageComparisonWorker this)
-# jsig AbstractInputAutomationWorker__m_setImageComparisonWorker_1__pO i64 i64 -> i64
-fn AbstractInputAutomationWorker__m_setImageComparisonWorker_1__pO (this p_imageComparisonWorker)
+# jsig AbstractInputAutomationWorker__m_setImageComparisonWorker_1__pO__xImageComparisonWorker i64 i64 -> i64
+fn AbstractInputAutomationWorker__m_setImageComparisonWorker_1__pO__xImageComparisonWorker (this p_imageComparisonWorker)
     returning i64
     let this = (jI this)
     let p_imageComparisonWorker = (jI p_imageComparisonWorker)
@@ -229,8 +229,8 @@ fn AbstractInputAutomationWorker__m_getMotionRectanglesWorker_0 (this)
     returning i64
     let this = (jI this)
     return (AbstractInputAutomationWorker__uget_motionRectanglesWorker this)
-# jsig AbstractInputAutomationWorker__m_setMotionRectanglesWorker_1__pO i64 i64 -> i64
-fn AbstractInputAutomationWorker__m_setMotionRectanglesWorker_1__pO (this p_motionRectanglesWorker)
+# jsig AbstractInputAutomationWorker__m_setMotionRectanglesWorker_1__pO__xMotionRectanglesWorker i64 i64 -> i64
+fn AbstractInputAutomationWorker__m_setMotionRectanglesWorker_1__pO__xMotionRectanglesWorker (this p_motionRectanglesWorker)
     returning i64
     let this = (jI this)
     let p_motionRectanglesWorker = (jI p_motionRectanglesWorker)

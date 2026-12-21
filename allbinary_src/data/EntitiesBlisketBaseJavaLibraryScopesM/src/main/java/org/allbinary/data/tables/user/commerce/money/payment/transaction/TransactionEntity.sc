@@ -69,13 +69,13 @@ fn TransactionEntity__m_remove_2__pSS (this p_userName p_orderNumber)
         local l_whereHashMap : i64 = (jm_createHashMap_0 (StdUtil__s_getInstance_0))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_put_2__hSO (deref l_whereHashMap) (OrderData__sget_ID) (deref l_orderNumber))
+        (jm_put_2__hSO__xString_String (deref l_whereHashMap) (OrderData__sget_ID) (deref l_orderNumber))
         if ((deref jexc) != 0:i64)
             break;
         (jm_put_2__hSS (deref l_whereHashMap) (UserData__sget_USERNAME) (deref l_userName))
         if ((deref jexc) != 0:i64)
             break;
-        (AbSqlBean__m_deleteWhere_1__hO this (deref l_whereHashMap))
+        (AbSqlBean__m_deleteWhere_1__hO__xHashMap this (deref l_whereHashMap))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLLOGGING (LogConfigTypeFactory__s_getInstance_0))))
@@ -96,8 +96,8 @@ fn TransactionEntity__m_remove_2__pSS (this p_userName p_orderNumber)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig TransactionEntity__m_add_3__pSSO i64 i64 i64 i64 -> i64
-fn TransactionEntity__m_add_3__pSSO (this p_userName p_orderNumber p_paymentTransactionInterface)
+# jsig TransactionEntity__m_add_3__pSSO__xString_String_PaymentTransactionInterface i64 i64 i64 i64 -> i64
+fn TransactionEntity__m_add_3__pSSO__xString_String_PaymentTransactionInterface (this p_userName p_orderNumber p_paymentTransactionInterface)
     returning i64
     let this = (jI this)
     let p_userName = (jI p_userName)
@@ -131,7 +131,7 @@ fn TransactionEntity__m_add_3__pSSO (this p_userName p_orderNumber p_paymentTran
         (jm_add_1__hS (deref l_values) (deref l_time))
         if ((deref jexc) != 0:i64)
             break;
-        (AbSqlBean__m_insert_1__hO this (deref l_values))
+        (AbSqlBean__m_insert_1__hO__xBasicArrayList this (deref l_values))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLLOGGING (LogConfigTypeFactory__s_getInstance_0))))

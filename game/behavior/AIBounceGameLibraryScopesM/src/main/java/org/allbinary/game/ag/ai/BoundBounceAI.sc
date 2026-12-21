@@ -65,8 +65,8 @@ fn BoundBounceAI__new_4 (p_ownerLayerInterface p_gameInput p_layerBounds p_bound
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BoundBounceAI__m_paint_1__pO i64 i64 -> i64
-fn BoundBounceAI__m_paint_1__pO (this p_graphics)
+# jsig BoundBounceAI__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn BoundBounceAI__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -78,8 +78,8 @@ fn BoundBounceAI__m_paint_1__pO (this p_graphics)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BoundBounceAI__m_processAI_1__pO i64 i64 -> i64
-fn BoundBounceAI__m_processAI_1__pO (this p_allBinaryLayerManager)
+# jsig BoundBounceAI__m_processAI_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn BoundBounceAI__m_processAI_1__pO__xAllBinaryLayerManager (this p_allBinaryLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)

@@ -67,8 +67,8 @@ fn StringMaker__m_appendchar_1__pC (this p_c)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return this
-# jsig StringMaker__m_appendCharArray_3__pAII i64 i64 i64 i64 -> i64
-fn StringMaker__m_appendCharArray_3__pAII (this p_charArray p_start p_end)
+# jsig StringMaker__m_appendCharArray_3__pAII__xcharA_int_int i64 i64 i64 i64 -> i64
+fn StringMaker__m_appendCharArray_3__pAII__xcharA_int_int (this p_charArray p_start p_end)
     returning i64
     let this = (jI this)
     let p_charArray = (jI p_charArray)

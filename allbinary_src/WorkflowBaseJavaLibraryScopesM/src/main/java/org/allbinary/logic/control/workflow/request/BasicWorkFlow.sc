@@ -50,10 +50,10 @@ fn BasicWorkFlow__init_0 (this)
     (BasicWorkFlow__uset_workFlowDoc this (DomDocumentHelper__s_create_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_workFlowNode : i64 = (jm_createElement_1__hU (BasicWorkFlow__uget_workFlowDoc this) (jgetf_WORKFLOW (WorkFlowData__s_getInstance_0)))
+    local l_workFlowNode : i64 = (jm_createElement_1__hS (BasicWorkFlow__uget_workFlowDoc this) (jgetf_WORKFLOW (WorkFlowData__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (BasicWorkFlow__uget_workFlowDoc this) (deref l_workFlowNode))
+    (jm_appendChild_1__hO__xNode (BasicWorkFlow__uget_workFlowDoc this) (deref l_workFlowNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -90,7 +90,7 @@ fn BasicWorkFlow__init_2 (this p_hashMap p_pageContext)
     (BasicWorkFlow__uset_workFlowName this (jm_get_1__hS (deref l_requestHashMap) (jgetf_NAME (WorkFlowData__s_getInstance_0))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (BasicWorkFlow__uset_workFlowDoc this (DomDocumentHelper__s_create_1__hO (jm_get_1__hS (deref l_requestHashMap) (jgetf_DATA (WorkFlowData__s_getInstance_0)))))
+    (BasicWorkFlow__uset_workFlowDoc this (DomDocumentHelper__s_create_1__hO__xString (jm_get_1__hS (deref l_requestHashMap) (jgetf_DATA (WorkFlowData__s_getInstance_0)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -121,7 +121,7 @@ fn BasicWorkFlow__init_1 (this p_hashMap)
     (BasicWorkFlow__uset_storeName this (jm_get_1__hS (deref l_hashMap) (jgetf_NAME (StoreFrontData__s_getInstance_0))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (BasicWorkFlow__uset_workFlowDoc this (DomDocumentHelper__s_create_1__hO (jm_get_1__hS (deref l_hashMap) (jgetf_DATA (WorkFlowData__s_getInstance_0)))))
+    (BasicWorkFlow__uset_workFlowDoc this (DomDocumentHelper__s_create_1__hO__xString (jm_get_1__hS (deref l_hashMap) (jgetf_DATA (WorkFlowData__s_getInstance_0)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -205,8 +205,8 @@ fn BasicWorkFlow__m_toHashMap_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_hashMap)
-# jsig BasicWorkFlow__m_toXmlNode_1__pO i64 i64 -> i64
-fn BasicWorkFlow__m_toXmlNode_1__pO (this p_document)
+# jsig BasicWorkFlow__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn BasicWorkFlow__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -218,7 +218,7 @@ fn BasicWorkFlow__m_toXmlNode_1__pO (this p_document)
         local l_keySet : i64 = (jm_keySet_0 (deref l_hashMap))
         if ((deref jexc) != 0:i64)
             break;
-        local l_node : i64 = (jm_createElement_1__hU (deref l_document) (jgetf_WORKFLOW (WorkFlowData__s_getInstance_0)))
+        local l_node : i64 = (jm_createElement_1__hS (deref l_document) (jgetf_WORKFLOW (WorkFlowData__s_getInstance_0)))
         if ((deref jexc) != 0:i64)
             break;
         local l_nameArray : i64 = (jm_toArray_0 (deref l_keySet))
@@ -226,12 +226,12 @@ fn BasicWorkFlow__m_toXmlNode_1__pO (this p_document)
             break;
         local l_size : i64 = (jr_alen (deref l_nameArray))
         local l_index : i64 = 0:i64
-        local jfirst_N74795 : bool = true
+        local jfirst_N76093 : bool = true
         loop ()
-            if (not (deref jfirst_N74795))
+            if (not (deref jfirst_N76093))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N74795 = false
+            jfirst_N76093 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             local l_name : i64 = (jr_aget (deref l_nameArray) (deref l_index))
@@ -240,7 +240,7 @@ fn BasicWorkFlow__m_toXmlNode_1__pO (this p_document)
             local l_value : i64 = (jm_get_1__hS (deref l_hashMap) (deref l_name))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSS (deref l_document) (deref l_name) (deref l_value)))
+            (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String (deref l_document) (deref l_name) (deref l_value)))
             if ((deref jexc) != 0:i64)
                 break;
             repeat;
@@ -306,8 +306,8 @@ fn BasicWorkFlow__m_toValidationInfoDoc_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig BasicWorkFlow__m_toValidationInfoNode_1__pO i64 i64 -> i64
-fn BasicWorkFlow__m_toValidationInfoNode_1__pO (this p_document)
+# jsig BasicWorkFlow__m_toValidationInfoNode_1__pO__xDocument i64 i64 -> i64
+fn BasicWorkFlow__m_toValidationInfoNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)

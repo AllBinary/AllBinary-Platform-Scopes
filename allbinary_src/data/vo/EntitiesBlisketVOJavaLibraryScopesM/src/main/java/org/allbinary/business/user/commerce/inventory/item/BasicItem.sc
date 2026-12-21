@@ -126,7 +126,7 @@ fn BasicItem__init_1 (this p_itemHashMap)
     (BasicItem__uset_customs this (jm_get_1__hS (deref l_itemHashMap) (jgetf_CUSTOMS (BasicItem__uget_basicItemData this))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setDownloads_1__hO this (jm_get_1__hS (deref l_itemHashMap) (jgetf_DOWNLOADS (BasicItem__uget_basicItemData this))))
+    (jm_setDownloads_1__hO__xString this (jm_get_1__hS (deref l_itemHashMap) (jgetf_DOWNLOADS (BasicItem__uget_basicItemData this))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (BasicItem__uset_groups this (jm_get_1__hS (deref l_itemHashMap) (jgetf_GROUPS (BasicItem__uget_basicItemData this))))
@@ -375,8 +375,8 @@ fn BasicItem__m_setLastModified_1__pS (this p_value)
     local l_value : i64 = p_value
     (BasicItem__uset_lastModified this (deref l_value))
     return 0:i64
-# jsig BasicItem__m_setPrice_1__pO i64 i64 -> i64
-fn BasicItem__m_setPrice_1__pO (this p_value)
+# jsig BasicItem__m_setPrice_1__pO__xMoney i64 i64 -> i64
+fn BasicItem__m_setPrice_1__pO__xMoney (this p_value)
     returning i64
     let this = (jI this)
     let p_value = (jI p_value)

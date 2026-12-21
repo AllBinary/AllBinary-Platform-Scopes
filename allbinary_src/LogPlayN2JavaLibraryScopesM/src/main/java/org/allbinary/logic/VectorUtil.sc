@@ -65,16 +65,16 @@ fn VectorUtil__s_getInstance_0 ()
     returning i64
     (VectorUtil__clinit)
     return (VectorUtil__sget_instance)
-# jsig VectorUtil__m_getSize_1__pO i64 i64 -> i64
-fn VectorUtil__m_getSize_1__pO (this p_anyType)
+# jsig VectorUtil__m_getSize_1__pO__xAny i64 i64 -> i64
+fn VectorUtil__m_getSize_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
     local l_anyType : i64 = p_anyType
     local l_vector : i64 = (deref l_anyType)
     return (jm_size_0 (deref l_vector))
-# jsig VectorUtil__m_elementAt_2__pOI i64 i64 i64 -> i64
-fn VectorUtil__m_elementAt_2__pOI (this p_anyType p_index)
+# jsig VectorUtil__m_elementAt_2__pOI__xAny_int i64 i64 i64 -> i64
+fn VectorUtil__m_elementAt_2__pOI__xAny_int (this p_anyType p_index)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)

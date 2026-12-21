@@ -77,23 +77,23 @@ fn HealthBar__m_onHealthChange_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig HealthBar__m_paint_1__pO i64 i64 -> i64
-fn HealthBar__m_paint_1__pO (this p_graphics)
+# jsig HealthBar__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn HealthBar__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_paintXY_3__hOII (HealthBar__uget_animationInterface this) (deref l_graphics) 0:i64 0:i64)
+    (jm_paintXY_3__hOII__xGraphics_int_int (HealthBar__uget_animationInterface this) (deref l_graphics) 0:i64 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig HealthBar__m_paintThreed_1__pO i64 i64 -> i64
-fn HealthBar__m_paintThreed_1__pO (this p_graphics)
+# jsig HealthBar__m_paintThreed_1__pO__xGraphics i64 i64 -> i64
+fn HealthBar__m_paintThreed_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_paintThreedXYZ_4__hOIII (HealthBar__uget_animationInterface this) (deref l_graphics) 0:i64 0:i64 0:i64)
+    (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (HealthBar__uget_animationInterface this) (deref l_graphics) 0:i64 0:i64 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

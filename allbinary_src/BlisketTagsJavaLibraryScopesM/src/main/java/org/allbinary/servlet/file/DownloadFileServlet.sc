@@ -59,8 +59,8 @@ fn DownloadFileServlet__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig DownloadFileServlet__m_processRequest_2__pOO i64 i64 i64 -> i64
-fn DownloadFileServlet__m_processRequest_2__pOO (this p_request p_response)
+# jsig DownloadFileServlet__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse i64 i64 i64 -> i64
+fn DownloadFileServlet__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse (this p_request p_response)
     returning i64
     let this = (jI this)
     let p_request = (jI p_request)
@@ -69,7 +69,7 @@ fn DownloadFileServlet__m_processRequest_2__pOO (this p_request p_response)
     local l_response : i64 = p_response
     local l_inputStream : i64 = 0:i64
     loop ()
-        (jm_init_1__hO (BlisketServletUtil__s_getInstance_0) (deref l_request))
+        (jm_init_1__hO__xHttpServletRequest (BlisketServletUtil__s_getInstance_0) (deref l_request))
         if ((deref jexc) != 0:i64)
             break;
         local l_requestPath : i64 = (jm_getRequestURI_0 (deref l_request))
@@ -107,12 +107,12 @@ fn DownloadFileServlet__m_processRequest_2__pOO (this p_request p_response)
         local l_hashMap : i64 = (jm_createHashMap_0 (StdUtil__s_getInstance_0))
         if ((deref jexc) != 0:i64)
             break;
-        local l_authenticationHelper : i64 = (jm_getInstance_2__hOO (AuthenticationHelperFactory__new_0) (deref l_hashMap) (deref l_request))
+        local l_authenticationHelper : i64 = (jm_getInstance_2__hOO__xHashMap_HttpServletRequest (AuthenticationHelperFactory__new_0) (deref l_hashMap) (deref l_request))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_isAuthenticated_0 (deref l_authenticationHelper)))
-            if (jt (jm_isAuthorized_2__hOS (AuthenticationHelperUtil__s_getInstance_0) (deref l_authenticationHelper) (deref l_filePath)))
-                l_inputStream = (jm_getFile_1__hO (CloudStreamUtil__s_getInstance_0) (deref l_file))
+            if (jt (jm_isAuthorized_2__hOS__xAuthenticationHelper_String (AuthenticationHelperUtil__s_getInstance_0) (deref l_authenticationHelper) (deref l_filePath)))
+                l_inputStream = (jm_getFile_1__hO__xAbFile (CloudStreamUtil__s_getInstance_0) (deref l_file))
                 if ((deref jexc) != 0:i64)
                     break;
                 local l_contentType : i64 = (jm_getMimeType_1__hS (DownloadFileServlet__u_getServletContext_0 this) (jm_getName_0 (deref l_file)))
@@ -181,7 +181,7 @@ fn DownloadFileServlet__m_processRequest_2__pOO (this p_request p_response)
     (jm_close_1__hU (StreamUtil__s_getInstance_0) (jm_getOutputStream_0 (deref l_response)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    if (jt (jnot (jm_close_1__hO (StreamUtil__s_getInstance_0) (deref l_inputStream))))
+    if (jt (jnot (jm_close_1__hO__xInputStream (StreamUtil__s_getInstance_0) (deref l_inputStream))))
         _;
     if ((deref jexc) == 0:i64)
         jexc = (deref jsave_N72801)
@@ -189,27 +189,27 @@ fn DownloadFileServlet__m_processRequest_2__pOO (this p_request p_response)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig DownloadFileServlet__m_doGet_2__pOO i64 i64 i64 -> i64
-fn DownloadFileServlet__m_doGet_2__pOO (this p_request p_response)
+# jsig DownloadFileServlet__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse i64 i64 i64 -> i64
+fn DownloadFileServlet__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse (this p_request p_response)
     returning i64
     let this = (jI this)
     let p_request = (jI p_request)
     let p_response = (jI p_response)
     local l_request : i64 = p_request
     local l_response : i64 = p_response
-    (jm_processRequest_2__hOO this (deref l_request) (deref l_response))
+    (jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse this (deref l_request) (deref l_response))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig DownloadFileServlet__m_doPost_2__pOO i64 i64 i64 -> i64
-fn DownloadFileServlet__m_doPost_2__pOO (this p_request p_response)
+# jsig DownloadFileServlet__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse i64 i64 i64 -> i64
+fn DownloadFileServlet__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse (this p_request p_response)
     returning i64
     let this = (jI this)
     let p_request = (jI p_request)
     let p_response = (jI p_response)
     local l_request : i64 = p_request
     local l_response : i64 = p_response
-    (jm_processRequest_2__hOO this (deref l_request) (deref l_response))
+    (jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse this (deref l_request) (deref l_response))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

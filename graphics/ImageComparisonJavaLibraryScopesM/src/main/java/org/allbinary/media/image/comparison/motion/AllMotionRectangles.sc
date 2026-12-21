@@ -53,7 +53,7 @@ fn AllMotionRectangles__init_1 (this p_imageComparisonResult)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (AllMotionRectangles__initFields this)
-    (jm_createMotionRectangles_1__hO this (deref l_imageComparisonResult))
+    (jm_createMotionRectangles_1__hO__xImageComparisonResult this (deref l_imageComparisonResult))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -67,8 +67,8 @@ fn AllMotionRectangles__new_1 (p_imageComparisonResult)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AllMotionRectangles__m_createMotionRectangles_1__pO i64 i64 -> i64
-fn AllMotionRectangles__m_createMotionRectangles_1__pO (this p_imageComparisonInfo)
+# jsig AllMotionRectangles__m_createMotionRectangles_1__pO__xImageComparisonResult i64 i64 -> i64
+fn AllMotionRectangles__m_createMotionRectangles_1__pO__xImageComparisonResult (this p_imageComparisonInfo)
     returning i64
     let this = (jI this)
     let p_imageComparisonInfo = (jI p_imageComparisonInfo)
@@ -80,26 +80,26 @@ fn AllMotionRectangles__m_createMotionRectangles_1__pO (this p_imageComparisonIn
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N67928 : bool = true
+    local jfirst_N67955 : bool = true
     loop ()
-        if (not (deref jfirst_N67928))
+        if (not (deref jfirst_N67955))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N67928 = false
+        jfirst_N67955 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_pixelDelta : i64 = (jm_get_1__hI (deref l_vector) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_addPixelDeltaToAMotionRectangle_1__hO this (deref l_pixelDelta))
+        (jm_addPixelDeltaToAMotionRectangle_1__hO__xPixelDelta this (deref l_pixelDelta))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO i64 i64 -> i64
-fn AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO (this p_pixelDelta)
+# jsig AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO__xPixelDelta i64 i64 -> i64
+fn AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO__xPixelDelta (this p_pixelDelta)
     returning i64
     let this = (jI this)
     let p_pixelDelta = (jI p_pixelDelta)
@@ -111,18 +111,18 @@ fn AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO (this p_p
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N68245 : bool = true
+    local jfirst_N68272 : bool = true
     loop ()
-        if (not (deref jfirst_N68245))
+        if (not (deref jfirst_N68272))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N68245 = false
+        jfirst_N68272 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_motionRectangle : i64 = (jm_get_1__hI (deref l_vector) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        if (jt (AllMotionRectangles__u_shouldPixelDeltaPartOfMotionRectangle_2__hOO this (deref l_motionRectangle) (deref l_pixelDelta)))
+        if (jt (AllMotionRectangles__u_shouldPixelDeltaPartOfMotionRectangle_2__hOO__xMotionRectangle_PixelDelta this (deref l_motionRectangle) (deref l_pixelDelta)))
             local l_newWidth : i64 = (ji ((jm_getX_0 (jm_getPoint_0 (deref l_pixelDelta))) - (jgetf_x (jm_getRectangle_0 (deref l_motionRectangle)))))
             if ((deref jexc) != 0:i64)
                 break;
@@ -147,29 +147,29 @@ fn AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO (this p_p
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AllMotionRectangles__m_addPixelDeltaToAMotionRectangle_1__pO i64 i64 -> i64
-fn AllMotionRectangles__m_addPixelDeltaToAMotionRectangle_1__pO (this p_pixelDelta)
+# jsig AllMotionRectangles__m_addPixelDeltaToAMotionRectangle_1__pO__xPixelDelta i64 i64 -> i64
+fn AllMotionRectangles__m_addPixelDeltaToAMotionRectangle_1__pO__xPixelDelta (this p_pixelDelta)
     returning i64
     let this = (jI this)
     let p_pixelDelta = (jI p_pixelDelta)
     local l_pixelDelta : i64 = p_pixelDelta
-    if (jt (jnot (AllMotionRectangles__u_addPixelDeltaToExistingMotionRectangle_1__hO this (deref l_pixelDelta))))
+    if (jt (jnot (AllMotionRectangles__u_addPixelDeltaToExistingMotionRectangle_1__hO__xPixelDelta this (deref l_pixelDelta))))
         local l_newRectangle : i64 = (Rectangle__new_4 (jm_getX_0 (jm_getPoint_0 (deref l_pixelDelta))) (jm_getY_0 (jm_getPoint_0 (deref l_pixelDelta))) 1:i64 1:i64)
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_motionRectangle : i64 = (MotionRectangle__new_1 (deref l_newRectangle))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_add_1__hO (jm_getPixelDeltaVector_0 (deref l_motionRectangle)) (deref l_pixelDelta))
+        (jm_add_1__hO__xPixelDelta (jm_getPixelDeltaVector_0 (deref l_motionRectangle)) (deref l_pixelDelta))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_add_1__hO (jm_getVector_0 this) (deref l_motionRectangle))
+        (jm_add_1__hO__xMotionRectangle (jm_getVector_0 this) (deref l_motionRectangle))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     return 0:i64
-# jsig AllMotionRectangles__m_shouldPixelDeltaPartOfMotionRectangle_2__pOO i64 i64 i64 -> i64
-fn AllMotionRectangles__m_shouldPixelDeltaPartOfMotionRectangle_2__pOO (this p_motionRectangle p_pixelDelta)
+# jsig AllMotionRectangles__m_shouldPixelDeltaPartOfMotionRectangle_2__pOO__xMotionRectangle_PixelDelta i64 i64 i64 -> i64
+fn AllMotionRectangles__m_shouldPixelDeltaPartOfMotionRectangle_2__pOO__xMotionRectangle_PixelDelta (this p_motionRectangle p_pixelDelta)
     returning i64
     let this = (jI this)
     let p_motionRectangle = (jI p_motionRectangle)
@@ -186,10 +186,10 @@ fn AllMotionRectangles__m_shouldPixelDeltaPartOfMotionRectangle_2__pOO (this p_m
         l_isPixelLeftOfTheRectangle = 1:i64
         _;
     if (jt (jnot (deref l_isPixelLeftOfTheRectangle)))
-        return (jm_isPixelDeltaLikelyPartOfMotionRectangle_2__hOO this (deref l_motionRectangle) (deref l_pixelDelta))
+        return (jm_isPixelDeltaLikelyPartOfMotionRectangle_2__hOO__xMotionRectangle_PixelDelta this (deref l_motionRectangle) (deref l_pixelDelta))
     return 0:i64
-# jsig AllMotionRectangles__m_isPixelDeltaLikelyPartOfMotionRectangle_2__pOO i64 i64 i64 -> i64
-fn AllMotionRectangles__m_isPixelDeltaLikelyPartOfMotionRectangle_2__pOO (this p_motionRectangle p_pixelDelta)
+# jsig AllMotionRectangles__m_isPixelDeltaLikelyPartOfMotionRectangle_2__pOO__xMotionRectangle_PixelDelta i64 i64 i64 -> i64
+fn AllMotionRectangles__m_isPixelDeltaLikelyPartOfMotionRectangle_2__pOO__xMotionRectangle_PixelDelta (this p_motionRectangle p_pixelDelta)
     returning i64
     let this = (jI this)
     let p_motionRectangle = (jI p_motionRectangle)

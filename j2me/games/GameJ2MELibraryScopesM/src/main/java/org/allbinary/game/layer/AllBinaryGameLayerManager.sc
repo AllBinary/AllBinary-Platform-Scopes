@@ -125,8 +125,8 @@ fn AllBinaryGameLayerManager__m_getBackgroundBasicColor_0 (this)
     returning i64
     let this = (jI this)
     return (AllBinaryGameLayerManager__uget_backgroundBasicColor this)
-# jsig AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO i64 i64 -> i64
-fn AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO (this p_backgroundBasicColor)
+# jsig AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO__xBasicColor i64 i64 -> i64
+fn AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO__xBasicColor (this p_backgroundBasicColor)
     returning i64
     let this = (jI this)
     let p_backgroundBasicColor = (jI p_backgroundBasicColor)
@@ -141,8 +141,8 @@ fn AllBinaryGameLayerManager__m_getForegroundBasicColor_0 (this)
     returning i64
     let this = (jI this)
     return (AllBinaryGameLayerManager__uget_foregroundBasicColor this)
-# jsig AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO i64 i64 -> i64
-fn AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO (this p_foregroundBasicColor)
+# jsig AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO__xBasicColor i64 i64 -> i64
+fn AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO__xBasicColor (this p_foregroundBasicColor)
     returning i64
     let this = (jI this)
     let p_foregroundBasicColor = (jI p_foregroundBasicColor)
@@ -157,16 +157,16 @@ fn AllBinaryGameLayerManager__m_getGameInfo_0 (this)
     returning i64
     let this = (jI this)
     return (AllBinaryGameLayerManager__uget_gameInfo this)
-# jsig AllBinaryGameLayerManager__m_setGameInfo_1__pO i64 i64 -> i64
-fn AllBinaryGameLayerManager__m_setGameInfo_1__pO (this p_gameInfo)
+# jsig AllBinaryGameLayerManager__m_setGameInfo_1__pO__xGameInfo i64 i64 -> i64
+fn AllBinaryGameLayerManager__m_setGameInfo_1__pO__xGameInfo (this p_gameInfo)
     returning i64
     let this = (jI this)
     let p_gameInfo = (jI p_gameInfo)
     local l_gameInfo : i64 = p_gameInfo
     (AllBinaryGameLayerManager__uset_gameInfo this (deref l_gameInfo))
     return 0:i64
-# jsig AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO i64 i64 -> i64
-fn AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO (this p_list)
+# jsig AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO__xBasicArrayList i64 i64 -> i64
+fn AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO__xBasicArrayList (this p_list)
     returning i64
     let this = (jI this)
     let p_list = (jI p_list)
@@ -190,12 +190,12 @@ fn AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO (this p_list)
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayerProcessorArray_1__hA this (deref l_layerProcessorInterfaceArray))
+    (jm_setLayerProcessorArray_1__hA__xLayerProcessorA this (deref l_layerProcessorInterfaceArray))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO i64 i64 -> i64
-fn AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO (this p_playerGameInputCompositeInterface)
+# jsig AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO__xPlayerGameInputCompositeInterface i64 i64 -> i64
+fn AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO__xPlayerGameInputCompositeInterface (this p_playerGameInputCompositeInterface)
     returning i64
     let this = (jI this)
     let p_playerGameInputCompositeInterface = (jI p_playerGameInputCompositeInterface)

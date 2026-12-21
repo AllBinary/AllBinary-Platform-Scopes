@@ -57,8 +57,8 @@ fn CryptServiceFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CryptServiceFactory__m_getService_2__pOO i64 i64 i64 -> i64
-fn CryptServiceFactory__m_getService_2__pOO (this p_bundle p_registration)
+# jsig CryptServiceFactory__m_getService_2__pOO__xBundle_ServiceRegistration i64 i64 i64 -> i64
+fn CryptServiceFactory__m_getService_2__pOO__xBundle_ServiceRegistration (this p_bundle p_registration)
     returning i64
     let this = (jI this)
     let p_bundle = (jI p_bundle)
@@ -69,8 +69,8 @@ fn CryptServiceFactory__m_getService_2__pOO (this p_bundle p_registration)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (CryptServiceFactory__uget_cryptService this)
-# jsig CryptServiceFactory__m_ungetService_3__pOOO i64 i64 i64 i64 -> i64
-fn CryptServiceFactory__m_ungetService_3__pOOO (this p_bundle p_registration p_service)
+# jsig CryptServiceFactory__m_ungetService_3__pOOO__xBundle_ServiceRegistration_Any i64 i64 i64 i64 -> i64
+fn CryptServiceFactory__m_ungetService_3__pOOO__xBundle_ServiceRegistration_Any (this p_bundle p_registration p_service)
     returning i64
     let this = (jI this)
     let p_bundle = (jI p_bundle)

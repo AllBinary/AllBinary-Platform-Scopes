@@ -47,8 +47,8 @@ fn CssElementsValidationFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CssElementsValidationFactory__s_getInstance_1__pO i64 -> i64
-fn CssElementsValidationFactory__s_getInstance_1__pO (p_cssElementStyleNodeList)
+# jsig CssElementsValidationFactory__s_getInstance_1__pO__xBasicArrayList i64 -> i64
+fn CssElementsValidationFactory__s_getInstance_1__pO__xBasicArrayList (p_cssElementStyleNodeList)
     returning i64
     let p_cssElementStyleNodeList = (jI p_cssElementStyleNodeList)
     (CssElementsValidationFactory__clinit)
@@ -62,29 +62,29 @@ fn CssElementsValidationFactory__s_getInstance_1__pO (p_cssElementStyleNodeList)
     local l_cssElementStyleNode : i64 = 0:i64
     local l_cssValidationInterface : i64 = 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N68173 : bool = true
+    local jfirst_N69471 : bool = true
     loop ()
-        if (not (deref jfirst_N68173))
+        if (not (deref jfirst_N69471))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N68173 = false
+        jfirst_N69471 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_cssElementStyleNode = (jm_get_1__hI (deref l_cssElementStyleNodeList) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        l_cssValidationInterface = (CssElementValidationFactory__s_getInstance_1__hO (deref l_cssElementStyleNode))
+        l_cssValidationInterface = (CssElementValidationFactory__s_getInstance_1__hO__xNode (deref l_cssElementStyleNode))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (deref l_styles) (deref l_cssValidationInterface))
+        (jm_add_1__hO__xValidationInterface (deref l_styles) (deref l_cssValidationInterface))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_styles)
-# jsig CssElementsValidationFactory__s_getInstance_1__pO i64 -> i64
-fn CssElementsValidationFactory__s_getInstance_1__pO (p_hashMap)
+# jsig CssElementsValidationFactory__s_getInstance_1__pO__xHashMap i64 -> i64
+fn CssElementsValidationFactory__s_getInstance_1__pO__xHashMap (p_hashMap)
     returning i64
     let p_hashMap = (jI p_hashMap)
     (CssElementsValidationFactory__clinit)

@@ -77,7 +77,7 @@ fn AbstractInputAutomationFactory__init_2 (this p_name p_jPanel)
     local l_url : i64 = (jm_getResource_1__hS (jr_classNameOf this) (jr_str "/help/Help.hs"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (AbstractInputAutomationFactory__uset_helpSet this (jm_getHelpSet_1__hO (JavaHelpUtil__s_getInstance_0) (deref l_url)))
+    (AbstractInputAutomationFactory__uset_helpSet this (jm_getHelpSet_1__hO__xURL (JavaHelpUtil__s_getInstance_0) (deref l_url)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

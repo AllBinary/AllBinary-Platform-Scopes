@@ -70,8 +70,8 @@ fn OSGIServiceUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig OSGIServiceUtil__m_getServicesObjectVector_2__pOA i64 i64 i64 -> i64
-fn OSGIServiceUtil__m_getServicesObjectVector_2__pOA (this p_bundleContext p_serviceReferences)
+# jsig OSGIServiceUtil__m_getServicesObjectVector_2__pOA__xBundleContext_ServiceReferenceA i64 i64 i64 -> i64
+fn OSGIServiceUtil__m_getServicesObjectVector_2__pOA__xBundleContext_ServiceReferenceA (this p_bundleContext p_serviceReferences)
     returning i64
     let this = (jI this)
     let p_bundleContext = (jI p_bundleContext)
@@ -99,7 +99,7 @@ fn OSGIServiceUtil__m_getServicesObjectVector_2__pOA (this p_bundleContext p_ser
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jb ((deref l_serviceReference) != 0:i64)))
-                local l_osgiServiceInterface : i64 = (jm_getService_1__hO (deref l_bundleContext) (deref l_serviceReference))
+                local l_osgiServiceInterface : i64 = (jm_getService_1__hO__xServiceReference (deref l_bundleContext) (deref l_serviceReference))
                 if ((deref jexc) != 0:i64)
                     break;
                 if (jt (jb ((deref l_osgiServiceInterface) == 0:i64)))
@@ -107,7 +107,7 @@ fn OSGIServiceUtil__m_getServicesObjectVector_2__pOA (this p_bundleContext p_ser
                     if ((deref jexc) != 0:i64)
                         break;
                     _;
-                (jm_add_1__hO (deref l_vector) (deref l_osgiServiceInterface))
+                (jm_add_1__hO__xOSGIServiceInterface (deref l_vector) (deref l_osgiServiceInterface))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;

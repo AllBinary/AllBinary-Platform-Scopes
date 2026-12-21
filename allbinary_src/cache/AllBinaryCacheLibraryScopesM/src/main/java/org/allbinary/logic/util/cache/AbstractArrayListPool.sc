@@ -66,8 +66,8 @@ fn AbstractArrayListPool__m_clear_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AbstractArrayListPool__m_remove_1__pO i64 i64 -> i64
-fn AbstractArrayListPool__m_remove_1__pO (this p_key)
+# jsig AbstractArrayListPool__m_remove_1__pO__xAny i64 i64 -> i64
+fn AbstractArrayListPool__m_remove_1__pO__xAny (this p_key)
     returning i64
     let this = (jI this)
     let p_key = (jI p_key)
@@ -76,18 +76,18 @@ fn AbstractArrayListPool__m_remove_1__pO (this p_key)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AbstractArrayListPool__m_add_1__pO i64 i64 -> i64
-fn AbstractArrayListPool__m_add_1__pO (this p_cacheableInterface)
+# jsig AbstractArrayListPool__m_add_1__pO__xCacheableInterface i64 i64 -> i64
+fn AbstractArrayListPool__m_add_1__pO__xCacheableInterface (this p_cacheableInterface)
     returning i64
     let this = (jI this)
     let p_cacheableInterface = (jI p_cacheableInterface)
     local l_cacheableInterface : i64 = p_cacheableInterface
-    (jm_add_1__hO (AbstractArrayListPool__uget_buffers this) (deref l_cacheableInterface))
+    (jm_add_1__hO__xCacheableInterface (AbstractArrayListPool__uget_buffers this) (deref l_cacheableInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AbstractArrayListPool__m_addArray_1__pA i64 i64 -> i64
-fn AbstractArrayListPool__m_addArray_1__pA (this p_cacheableInterfaces)
+# jsig AbstractArrayListPool__m_addArray_1__pA__xCacheableInterfaceA i64 i64 -> i64
+fn AbstractArrayListPool__m_addArray_1__pA__xCacheableInterfaceA (this p_cacheableInterfaces)
     returning i64
     let this = (jI this)
     let p_cacheableInterfaces = (jI p_cacheableInterfaces)

@@ -306,8 +306,8 @@ fn PCKeyFactory__s_getInstance_0 ()
     returning i64
     (PCKeyFactory__clinit)
     return (PCKeyFactory__sget_SINGLETON)
-# jsig PCKeyFactory__m_isSubmission_1__pO i64 i64 -> i64
-fn PCKeyFactory__m_isSubmission_1__pO (this p_input)
+# jsig PCKeyFactory__m_isSubmission_1__pO__xInput i64 i64 -> i64
+fn PCKeyFactory__m_isSubmission_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
@@ -315,8 +315,8 @@ fn PCKeyFactory__m_isSubmission_1__pO (this p_input)
     if (jt (jb ((deref l_input) == (PCKeyFactory__uget_ENTER this))))
         return 1:i64
     return 0:i64
-# jsig PCKeyFactory__m_isDelete_1__pO i64 i64 -> i64
-fn PCKeyFactory__m_isDelete_1__pO (this p_input)
+# jsig PCKeyFactory__m_isDelete_1__pO__xInput i64 i64 -> i64
+fn PCKeyFactory__m_isDelete_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
@@ -324,8 +324,8 @@ fn PCKeyFactory__m_isDelete_1__pO (this p_input)
     if (jt (jb ((deref l_input) == (PCKeyFactory__uget_DEL this))))
         return 1:i64
     return 0:i64
-# jsig PCKeyFactory__m_isBackSpace_1__pO i64 i64 -> i64
-fn PCKeyFactory__m_isBackSpace_1__pO (this p_input)
+# jsig PCKeyFactory__m_isBackSpace_1__pO__xInput i64 i64 -> i64
+fn PCKeyFactory__m_isBackSpace_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
@@ -333,8 +333,8 @@ fn PCKeyFactory__m_isBackSpace_1__pO (this p_input)
     if (jt (jb ((deref l_input) == (PCKeyFactory__uget_BACK_SPACE this))))
         return 1:i64
     return 0:i64
-# jsig PCKeyFactory__m_isUp_1__pO i64 i64 -> i64
-fn PCKeyFactory__m_isUp_1__pO (this p_input)
+# jsig PCKeyFactory__m_isUp_1__pO__xInput i64 i64 -> i64
+fn PCKeyFactory__m_isUp_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
@@ -342,8 +342,8 @@ fn PCKeyFactory__m_isUp_1__pO (this p_input)
     if (jt (jb ((jt (jb ((deref l_input) == (PCKeyFactory__uget_DPAD_UP this)))) or (jt (jb ((deref l_input) == (PCKeyFactory__uget_DPAD_UP2 this)))))))
         return 1:i64
     return 0:i64
-# jsig PCKeyFactory__m_isDown_1__pO i64 i64 -> i64
-fn PCKeyFactory__m_isDown_1__pO (this p_input)
+# jsig PCKeyFactory__m_isDown_1__pO__xInput i64 i64 -> i64
+fn PCKeyFactory__m_isDown_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
@@ -351,8 +351,8 @@ fn PCKeyFactory__m_isDown_1__pO (this p_input)
     if (jt (jb ((jt (jb ((deref l_input) == (PCKeyFactory__uget_DPAD_DOWN this)))) or (jt (jb ((deref l_input) == (PCKeyFactory__uget_DPAD_DOWN2 this)))))))
         return 1:i64
     return 0:i64
-# jsig PCKeyFactory__m_isLeft_1__pO i64 i64 -> i64
-fn PCKeyFactory__m_isLeft_1__pO (this p_input)
+# jsig PCKeyFactory__m_isLeft_1__pO__xInput i64 i64 -> i64
+fn PCKeyFactory__m_isLeft_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
@@ -360,8 +360,8 @@ fn PCKeyFactory__m_isLeft_1__pO (this p_input)
     if (jt (jb ((jt (jb ((deref l_input) == (PCKeyFactory__uget_DPAD_LEFT this)))) or (jt (jb ((deref l_input) == (PCKeyFactory__uget_DPAD_LEFT2 this)))))))
         return 1:i64
     return 0:i64
-# jsig PCKeyFactory__m_isRight_1__pO i64 i64 -> i64
-fn PCKeyFactory__m_isRight_1__pO (this p_input)
+# jsig PCKeyFactory__m_isRight_1__pO__xInput i64 i64 -> i64
+fn PCKeyFactory__m_isRight_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
@@ -369,8 +369,8 @@ fn PCKeyFactory__m_isRight_1__pO (this p_input)
     if (jt (jb ((jt (jb ((deref l_input) == (PCKeyFactory__uget_DPAD_RIGHT this)))) or (jt (jb ((deref l_input) == (PCKeyFactory__uget_DPAD_RIGHT2 this)))))))
         return 1:i64
     return 0:i64
-# jsig PCKeyFactory__m_isEnter_1__pO i64 i64 -> i64
-fn PCKeyFactory__m_isEnter_1__pO (this p_input)
+# jsig PCKeyFactory__m_isEnter_1__pO__xInput i64 i64 -> i64
+fn PCKeyFactory__m_isEnter_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)

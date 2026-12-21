@@ -51,8 +51,8 @@ fn PolygonRasterizer__s_getInstance_0 ()
     returning i64
     (PolygonRasterizer__clinit)
     return (PolygonRasterizer__sget_instance)
-# jsig PolygonRasterizer__m_getPixelBuffer_6__pSAAAII i64 i64 i64 i64 i64 i64 i64 -> i64
-fn PolygonRasterizer__m_getPixelBuffer_6__pSAAAII (this p_svgPath p_pathX p_pathY p_pixelBuffer p_width p_height)
+# jsig PolygonRasterizer__m_getPixelBuffer_6__pSAAAII__xString_intA_intA_intA_int_int i64 i64 i64 i64 i64 i64 i64 -> i64
+fn PolygonRasterizer__m_getPixelBuffer_6__pSAAAII__xString_intA_intA_intA_int_int (this p_svgPath p_pathX p_pathY p_pixelBuffer p_width p_height)
     returning i64
     let this = (jI this)
     let p_svgPath = (jI p_svgPath)
@@ -67,7 +67,7 @@ fn PolygonRasterizer__m_getPixelBuffer_6__pSAAAII (this p_svgPath p_pathX p_path
     local l_pixelBuffer : i64 = p_pixelBuffer
     local l_width : i64 = p_width
     local l_height : i64 = p_height
-    local l_pointCount : i64 = (PathParser__s_parsePath_4__hSAAI (deref l_svgPath) (deref l_pathX) (deref l_pathY) (jr_alen (deref l_pathX)))
+    local l_pointCount : i64 = (PathParser__s_parsePath_4__hSAAI__xString_intA_intA_int (deref l_svgPath) (deref l_pathX) (deref l_pathY) (jr_alen (deref l_pathX)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_i : i64 = 0:i64
@@ -85,12 +85,12 @@ fn PolygonRasterizer__m_getPixelBuffer_6__pSAAAII (this p_svgPath p_pathX p_path
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_fillPolygon_7__hAAIAIII (PolygonRasterizer__s_getInstance_0) (deref l_pathX) (deref l_pathY) (deref l_pointCount) (deref l_pixelBuffer) (deref l_width) (deref l_height) (ji 4294902015:i64))
+    (jm_fillPolygon_7__hAAIAIII__xintA_intA_int_intA_int_int_int (PolygonRasterizer__s_getInstance_0) (deref l_pathX) (deref l_pathY) (deref l_pointCount) (deref l_pixelBuffer) (deref l_width) (deref l_height) (ji 4294902015:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_pixelBuffer)
-# jsig PolygonRasterizer__m_fillPolygon_7__pAAIAIII i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn PolygonRasterizer__m_fillPolygon_7__pAAIAIII (this p_polyX p_polyY p_numPoints p_buffer p_width p_height p_colorRGB)
+# jsig PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int (this p_polyX p_polyY p_numPoints p_buffer p_width p_height p_colorRGB)
     returning i64
     let this = (jI this)
     let p_polyX = (jI p_polyX)
@@ -277,8 +277,8 @@ fn PolygonRasterizer__m_fillPolygon_7__pAAIAIII (this p_polyX p_polyY p_numPoint
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PolygonRasterizer__m_main_1__pA i64 i64 -> i64
-fn PolygonRasterizer__m_main_1__pA (this p_args)
+# jsig PolygonRasterizer__m_main_1__pA__xStringA i64 i64 -> i64
+fn PolygonRasterizer__m_main_1__pA__xStringA (this p_args)
     returning i64
     let this = (jI this)
     let p_args = (jI p_args)
@@ -295,7 +295,7 @@ fn PolygonRasterizer__m_main_1__pA (this p_args)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_svgPath : i64 = (jr_str "M 32.139812,81.554575 14.450128,74.294372 V 50.000034 25.705697 l 17.73231,-7.268329 C 41.935209,14.439788 49.953112,11.168898 50,11.168723 c 0.04689,-1.74e-4 8.064791,3.270238 17.817562,7.267583 l 17.73231,7.267899 V 50 74.295795 l -17.73231,7.2679 c -9.752771,3.997344 -17.789855,7.264116 -17.860188,7.259492 -0.07033,-0.0046 -8.088235,-3.275499 -17.817562,-7.268612 z")
-    (jm_getPixelBuffer_6__hSAAAII (PolygonRasterizer__s_getInstance_0) (deref l_svgPath) (deref l_pathX) (deref l_pathY) (deref l_pixelBuffer) (deref l_width) (deref l_height))
+    (jm_getPixelBuffer_6__hSAAAII__xString_intA_intA_intA_int_int (PolygonRasterizer__s_getInstance_0) (deref l_svgPath) (deref l_pathX) (deref l_pathY) (deref l_pixelBuffer) (deref l_width) (deref l_height))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

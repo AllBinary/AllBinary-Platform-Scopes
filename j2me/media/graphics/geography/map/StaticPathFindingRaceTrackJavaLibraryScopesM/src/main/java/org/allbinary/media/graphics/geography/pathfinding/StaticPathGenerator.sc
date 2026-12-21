@@ -57,8 +57,8 @@ fn StaticPathGenerator__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig StaticPathGenerator__m_init_2__pOI i64 i64 i64 -> i64
-fn StaticPathGenerator__m_init_2__pOI (this p_geographicMapInterface p_totalPaths)
+# jsig StaticPathGenerator__m_init_2__pOI__xAny_int i64 i64 i64 -> i64
+fn StaticPathGenerator__m_init_2__pOI__xAny_int (this p_geographicMapInterface p_totalPaths)
     returning i64
     let this = (jI this)
     let p_geographicMapInterface = (jI p_geographicMapInterface)
@@ -66,8 +66,8 @@ fn StaticPathGenerator__m_init_2__pOI (this p_geographicMapInterface p_totalPath
     local l_geographicMapInterface : i64 = p_geographicMapInterface
     local l_totalPaths : i64 = p_totalPaths
     return 0:i64
-# jsig StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__pOO i64 i64 i64 -> i64
-fn StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__pOO (this p_geographicMapCellPositionFactory p_pathList)
+# jsig StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__pOO__xBasicGeographicMapCellPositionFactory_BasicArrayList i64 i64 i64 -> i64
+fn StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__pOO__xBasicGeographicMapCellPositionFactory_BasicArrayList (this p_geographicMapCellPositionFactory p_pathList)
     returning i64
     let this = (jI this)
     let p_geographicMapCellPositionFactory = (jI p_geographicMapCellPositionFactory)
@@ -97,15 +97,15 @@ fn StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeographicMap
         l_geographicMapCellPosition = (jm_getAt_2__hII (deref l_geographicMapCellPositionFactory) (jm_getColumn_0 (deref l_basicGeographicMapCellPosition)) (jm_getRow_0 (deref l_basicGeographicMapCellPosition)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (deref l_list) (deref l_geographicMapCellPosition))
+        (jm_add_1__hO__xGeographicMapCellPosition (deref l_list) (deref l_geographicMapCellPosition))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_list)
-# jsig StaticPathGenerator__m_createList_4__pOOOI i64 i64 i64 i64 i64 -> i64
-fn StaticPathGenerator__m_createList_4__pOOOI (this p_geographicMapInterface p_geographicMapCellHistory p_pathFindingInfo p_totalPaths)
+# jsig StaticPathGenerator__m_createList_4__pOOOI__xBasicGeographicMap_GeographicMapCellHistory_PathFindingInfo_int i64 i64 i64 i64 i64 -> i64
+fn StaticPathGenerator__m_createList_4__pOOOI__xBasicGeographicMap_GeographicMapCellHistory_PathFindingInfo_int (this p_geographicMapInterface p_geographicMapCellHistory p_pathFindingInfo p_totalPaths)
     returning i64
     let this = (jI this)
     let p_geographicMapInterface = (jI p_geographicMapInterface)
@@ -126,7 +126,7 @@ fn StaticPathGenerator__m_createList_4__pOOOI (this p_geographicMapInterface p_g
         local l_mapIdInteger : i64 = (jm_getDataId_0 (jm_getAllBinaryTiledLayer_0 (deref l_geographicMapInterface)))
         if ((deref jexc) != 0:i64)
             break;
-        local l_list : i64 = (jm_getOrCreate_1__hO (deref l_pathCacheFactory) (deref l_mapIdInteger))
+        local l_list : i64 = (jm_getOrCreate_1__hO__xInteger (deref l_pathCacheFactory) (deref l_mapIdInteger))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_list) == (jm_getImmutableInstance_0 (StaticPathGenerator__uget_basicArrayListUtil this)))))
@@ -158,23 +158,23 @@ fn StaticPathGenerator__m_createList_4__pOOOI (this p_geographicMapInterface p_g
                 jfirst_N72558 = false
                 if (not (jt (jb ((deref l_index) < (deref l_size)))))
                     break;
-                l_pathList = (jm_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__hOO this (deref l_geographicMapCellPositionFactory) (jm_get_1__hI (deref l_basicList) (deref l_index)))
+                l_pathList = (jm_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__hOO__xBasicGeographicMapCellPositionFactory_BasicArrayList this (deref l_geographicMapCellPositionFactory) (jm_get_1__hI (deref l_basicList) (deref l_index)))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_add_1__hO (deref l_list) (deref l_pathList))
+                (jm_add_1__hO__xBasicArrayList (deref l_list) (deref l_pathList))
                 if ((deref jexc) != 0:i64)
                     break;
                 repeat;
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_add_2__hOO (deref l_pathCacheFactory) (deref l_mapIdInteger) (deref l_list))
+            (jm_add_2__hOO__xInteger_BasicArrayList (deref l_pathCacheFactory) (deref l_mapIdInteger) (deref l_list))
             if ((deref jexc) != 0:i64)
                 break;
             (jm_remove_1__hU (deref l_pathCacheFactory) (jm_getAt_1__hI (deref l_smallIntegerSingletonFactory) (deref l_id)))
             if ((deref jexc) != 0:i64)
                 break;
             _;
-        (jm_putF_3__hSOS (StaticPathGenerator__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "Using Cached Path(s): ")) (jm_toString_1__hO (StringUtil__s_getInstance_0) (deref l_list)))) this (jgetf_GET_INSTANCE (deref l_commonStrings)))
+        (jm_putF_3__hSOS (StaticPathGenerator__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "Using Cached Path(s): ")) (jm_toString_1__hO__xBasicArrayList (StringUtil__s_getInstance_0) (deref l_list)))) this (jgetf_GET_INSTANCE (deref l_commonStrings)))
         if ((deref jexc) != 0:i64)
             break;
         return (deref l_list)

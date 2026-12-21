@@ -65,8 +65,8 @@ fn BlisketServletUtil__s_getInstance_0 ()
     returning i64
     (BlisketServletUtil__clinit)
     return (BlisketServletUtil__sget_instance)
-# jsig BlisketServletUtil__m_init_1__pO i64 i64 -> i64
-fn BlisketServletUtil__m_init_1__pO (this p_request)
+# jsig BlisketServletUtil__m_init_1__pO__xHttpServletRequest i64 i64 -> i64
+fn BlisketServletUtil__m_init_1__pO__xHttpServletRequest (this p_request)
     returning i64
     let this = (jI this)
     let p_request = (jI p_request)
@@ -77,7 +77,7 @@ fn BlisketServletUtil__m_init_1__pO (this p_request)
     (jm_setWebappPath_1__hU (deref l_urlGlobals) (jm_getRealPath_1__hS (jm_getServletContext_0 (deref l_request)) (jgetf_SEPARATOR (AbPathData__s_getInstance_0))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (URLGLOBALS__s_init_1__hO (deref l_urlGlobals))
+    (URLGLOBALS__s_init_1__hO__xAppUrlGlobals (deref l_urlGlobals))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (WebappClassLoaderInfo__s_setLoader_1__hU (jm_getClassLoader_0 (BlisketServletUtil__u_getClass_0 this)))

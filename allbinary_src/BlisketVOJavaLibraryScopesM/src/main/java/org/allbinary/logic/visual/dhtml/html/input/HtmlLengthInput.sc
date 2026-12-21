@@ -69,8 +69,8 @@ fn HtmlLengthInput__new_5 (p_before p_type p_name p_value p_after)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig HtmlLengthInput__m_setMaxLength_1__pO i64 i64 -> i64
-fn HtmlLengthInput__m_setMaxLength_1__pO (this p_length)
+# jsig HtmlLengthInput__m_setMaxLength_1__pO__xInteger i64 i64 -> i64
+fn HtmlLengthInput__m_setMaxLength_1__pO__xInteger (this p_length)
     returning i64
     let this = (jI this)
     let p_length = (jI p_length)
@@ -78,12 +78,12 @@ fn HtmlLengthInput__m_setMaxLength_1__pO (this p_length)
     (HtmlLengthInput__uset_length this (jr_newString1 (jm_toString_0 (deref l_length))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (HtmlLengthInput__u_addAttribute_2__hSI this (HtmlLengthInput__uget_MAXLENGTH this) (jr_alen this))
+    (HtmlLengthInput__u_addAttribute_2__hSI this (HtmlLengthInput__uget_MAXLENGTH this) (HtmlLengthInput__uget_length this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig HtmlLengthInput__m_setSize_1__pO i64 i64 -> i64
-fn HtmlLengthInput__m_setSize_1__pO (this p_size)
+# jsig HtmlLengthInput__m_setSize_1__pO__xInteger i64 i64 -> i64
+fn HtmlLengthInput__m_setSize_1__pO__xInteger (this p_size)
     returning i64
     let this = (jI this)
     let p_size = (jI p_size)

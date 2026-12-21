@@ -46,8 +46,8 @@ fn DiveAndDirectionalTrackingAICompositeVisitorFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO i64 i64 -> i64
-fn DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO (this p_diveBombAI)
+# jsig DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO__xDiveAndDirectionalTrackingAI i64 i64 -> i64
+fn DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO__xDiveAndDirectionalTrackingAI (this p_diveBombAI)
     returning i64
     let this = (jI this)
     let p_diveBombAI = (jI p_diveBombAI)

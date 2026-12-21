@@ -58,23 +58,23 @@ fn ArrayAI__new_3 (p_artificialIntelligenceInterface p_ownerLayerInterface p_gam
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ArrayAI__m_processAI_1__pO i64 i64 -> i64
-fn ArrayAI__m_processAI_1__pO (this p_allBinaryLayerManager)
+# jsig ArrayAI__m_processAI_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn ArrayAI__m_processAI_1__pO__xAllBinaryLayerManager (this p_allBinaryLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)
     local l_allBinaryLayerManager : i64 = p_allBinaryLayerManager
     local l_size : i64 = (jr_alen (ArrayAI__uget_artificialIntelligenceInterfaceArray this))
     local l_index : i64 = 0:i64
-    local jfirst_N70194 : bool = true
+    local jfirst_N70215 : bool = true
     loop ()
-        if (not (deref jfirst_N70194))
+        if (not (deref jfirst_N70215))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N70194 = false
+        jfirst_N70215 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
-        (jm_processAI_1__hO (jr_aget (ArrayAI__uget_artificialIntelligenceInterfaceArray this) (deref l_index)) (deref l_allBinaryLayerManager))
+        (jm_processAI_1__hO__xAllBinaryLayerManager (jr_aget (ArrayAI__uget_artificialIntelligenceInterfaceArray this) (deref l_index)) (deref l_allBinaryLayerManager))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

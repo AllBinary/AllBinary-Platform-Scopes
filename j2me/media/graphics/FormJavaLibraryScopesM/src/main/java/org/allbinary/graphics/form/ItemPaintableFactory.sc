@@ -65,8 +65,8 @@ fn ItemPaintableFactory__s_getInstance_0 ()
     returning i64
     (ItemPaintableFactory__clinit)
     return (ItemPaintableFactory__sget_instance)
-# jsig ItemPaintableFactory__m_getInstanceItemPaintable_1__pO i64 i64 -> i64
-fn ItemPaintableFactory__m_getInstanceItemPaintable_1__pO (this p_paintableForm)
+# jsig ItemPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm i64 i64 -> i64
+fn ItemPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm (this p_paintableForm)
     returning i64
     let this = (jI this)
     let p_paintableForm = (jI p_paintableForm)

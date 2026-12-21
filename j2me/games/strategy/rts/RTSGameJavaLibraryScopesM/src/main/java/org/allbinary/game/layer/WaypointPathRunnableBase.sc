@@ -72,15 +72,15 @@ fn WaypointPathRunnableBase__m_setRunning_1__pZ (this p_isRunning)
     local l_isRunning : i64 = p_isRunning
     (WaypointPathRunnableBase__uset_runningP this (deref l_isRunning))
     return 0:i64
-# jsig WaypointPathRunnableBase__m_setThread_1__pO i64 i64 -> i64
-fn WaypointPathRunnableBase__m_setThread_1__pO (this p_thread)
+# jsig WaypointPathRunnableBase__m_setThread_1__pO__xThread i64 i64 -> i64
+fn WaypointPathRunnableBase__m_setThread_1__pO__xThread (this p_thread)
     returning i64
     let this = (jI this)
     let p_thread = (jI p_thread)
     local l_thread : i64 = p_thread
     return 0:i64
-# jsig WaypointPathRunnableBase__m_setTargetLayer_1__pO i64 i64 -> i64
-fn WaypointPathRunnableBase__m_setTargetLayer_1__pO (this p_waypointLayer)
+# jsig WaypointPathRunnableBase__m_setTargetLayer_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn WaypointPathRunnableBase__m_setTargetLayer_1__pO__xPathFindingLayerInterface (this p_waypointLayer)
     returning i64
     let this = (jI this)
     let p_waypointLayer = (jI p_waypointLayer)
@@ -97,7 +97,7 @@ fn WaypointPathRunnableBase__m_setPriority_0 (this)
     local l_pathFindingLayer : i64 = (WaypointPathRunnableBase__uget_pathFindingLayer this)
     local l_targetLayer : i64 = (WaypointPathRunnableBase__uget_targetPathFindingLayer this)
     if (jt (jb ((deref l_targetLayer) != 0:i64)))
-        local l_distance : i64 = (jm_getDistance_2__hOO (WaypointPathRunnableBase__uget_layerDistanceUtil this) (deref l_targetLayer) (deref l_pathFindingLayer))
+        local l_distance : i64 = (jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer (WaypointPathRunnableBase__uget_layerDistanceUtil this) (deref l_targetLayer) (deref l_pathFindingLayer))
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_distanceCategory : i64 = (jidiv (deref l_distance) 70:i64)
@@ -109,8 +109,8 @@ fn WaypointPathRunnableBase__m_getTargetLayer_0 (this)
     returning i64
     let this = (jI this)
     return (WaypointPathRunnableBase__uget_targetPathFindingLayer this)
-# jsig WaypointPathRunnableBase__m_setUnitLayer_1__pO i64 i64 -> i64
-fn WaypointPathRunnableBase__m_setUnitLayer_1__pO (this p_unitLayer)
+# jsig WaypointPathRunnableBase__m_setUnitLayer_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn WaypointPathRunnableBase__m_setUnitLayer_1__pO__xPathFindingLayerInterface (this p_unitLayer)
     returning i64
     let this = (jI this)
     let p_unitLayer = (jI p_unitLayer)

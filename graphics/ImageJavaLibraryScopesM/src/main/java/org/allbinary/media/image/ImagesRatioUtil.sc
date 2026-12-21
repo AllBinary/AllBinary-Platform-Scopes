@@ -73,8 +73,8 @@ fn ImagesRatioUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImagesRatioUtil__m_isEqual_2__pAI i64 i64 i64 -> i64
-fn ImagesRatioUtil__m_isEqual_2__pAI (this p_bufferedImageArray p_totalImages)
+# jsig ImagesRatioUtil__m_isEqual_2__pAI__xBufferedImageA_int i64 i64 i64 -> i64
+fn ImagesRatioUtil__m_isEqual_2__pAI__xBufferedImageA_int (this p_bufferedImageArray p_totalImages)
     returning i64
     let this = (jI this)
     let p_bufferedImageArray = (jI p_bufferedImageArray)
@@ -103,8 +103,8 @@ fn ImagesRatioUtil__m_isEqual_2__pAI (this p_bufferedImageArray p_totalImages)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 1:i64
-# jsig ImagesRatioUtil__m_getAverage_2__pAI i64 i64 i64 -> i64
-fn ImagesRatioUtil__m_getAverage_2__pAI (this p_bufferedImageArray p_totalImages)
+# jsig ImagesRatioUtil__m_getAverage_2__pAI__xBufferedImageA_int i64 i64 i64 -> i64
+fn ImagesRatioUtil__m_getAverage_2__pAI__xBufferedImageA_int (this p_bufferedImageArray p_totalImages)
     returning i64
     let this = (jI this)
     let p_bufferedImageArray = (jI p_bufferedImageArray)
@@ -132,8 +132,8 @@ fn ImagesRatioUtil__m_getAverage_2__pAI (this p_bufferedImageArray p_totalImages
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jd ((jf (deref l_ratio)) / (jf (jl2d (deref l_end)))))
-# jsig ImagesRatioUtil__m_fudge_2__pOD i64 i64 i64 -> i64
-fn ImagesRatioUtil__m_fudge_2__pOD (this p_bufferedImage p_ratio)
+# jsig ImagesRatioUtil__m_fudge_2__pOD__xBufferedImage_double i64 i64 i64 -> i64
+fn ImagesRatioUtil__m_fudge_2__pOD__xBufferedImage_double (this p_bufferedImage p_ratio)
     returning i64
     let this = (jI this)
     let p_bufferedImage = (jI p_bufferedImage)
@@ -242,8 +242,8 @@ fn ImagesRatioUtil__m_fudge_2__pOD (this p_bufferedImage p_ratio)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_newBufferedImage)
-# jsig ImagesRatioUtil__m_fudge_3__pAID i64 i64 i64 i64 -> i64
-fn ImagesRatioUtil__m_fudge_3__pAID (this p_bufferedImageArray p_totalImages p_ratio)
+# jsig ImagesRatioUtil__m_fudge_3__pAID__xBufferedImageA_int_double i64 i64 i64 i64 -> i64
+fn ImagesRatioUtil__m_fudge_3__pAID__xBufferedImageA_int_double (this p_bufferedImageArray p_totalImages p_ratio)
     returning i64
     let this = (jI this)
     let p_bufferedImageArray = (jI p_bufferedImageArray)

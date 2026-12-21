@@ -111,13 +111,13 @@ fn NoTemplateTransformInfoObjectConfig__new_3 (p_transformInfoInterface p_name p
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig NoTemplateTransformInfoObjectConfig__m_generate_1__pO i64 i64 -> i64
-fn NoTemplateTransformInfoObjectConfig__m_generate_1__pO (this p_objectConfigDocument)
+# jsig NoTemplateTransformInfoObjectConfig__m_generate_1__pO__xDocument i64 i64 -> i64
+fn NoTemplateTransformInfoObjectConfig__m_generate_1__pO__xDocument (this p_objectConfigDocument)
     returning i64
     let this = (jI this)
     let p_objectConfigDocument = (jI p_objectConfigDocument)
     local l_objectConfigDocument : i64 = p_objectConfigDocument
-    local l_docString : i64 = (XmlDocumentHelper__s_toString_1__hO (deref l_objectConfigDocument))
+    local l_docString : i64 = (XmlDocumentHelper__s_toString_1__hO__xDocument (deref l_objectConfigDocument))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_VIEW (LogConfigTypeFactory__s_getInstance_0))))
@@ -156,7 +156,7 @@ fn NoTemplateTransformInfoObjectConfig__m_generate_1__pO (this p_objectConfigDoc
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_VIEW (LogConfigTypeFactory__s_getInstance_0))))
-        (jm_putF_3__hSOS (NoTemplateTransformInfoObjectConfig__uget_logUtil this) (jr_concat (jr_str "Final ObjectConfig: ") (XmlDocumentHelper__s_toString_1__hO (deref l_newObjectConfigDocument))) this (jr_str "generate()"))
+        (jm_putF_3__hSOS (NoTemplateTransformInfoObjectConfig__uget_logUtil this) (jr_concat (jr_str "Final ObjectConfig: ") (XmlDocumentHelper__s_toString_1__hO__xDocument (deref l_newObjectConfigDocument))) this (jr_str "generate()"))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;

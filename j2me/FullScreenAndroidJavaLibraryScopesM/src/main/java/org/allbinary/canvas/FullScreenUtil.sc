@@ -65,8 +65,8 @@ fn FullScreenUtil__s_getInstance_0 ()
     returning i64
     (FullScreenUtil__clinit)
     return (FullScreenUtil__sget_instance)
-# jsig FullScreenUtil__m_initOnRun_2__pOO i64 i64 i64 -> i64
-fn FullScreenUtil__m_initOnRun_2__pOO (this p_fullScreenInterface p_commandListener)
+# jsig FullScreenUtil__m_initOnRun_2__pOO__xCanvas_CommandListener i64 i64 i64 -> i64
+fn FullScreenUtil__m_initOnRun_2__pOO__xCanvas_CommandListener (this p_fullScreenInterface p_commandListener)
     returning i64
     let this = (jI this)
     let p_fullScreenInterface = (jI p_fullScreenInterface)
@@ -74,8 +74,8 @@ fn FullScreenUtil__m_initOnRun_2__pOO (this p_fullScreenInterface p_commandListe
     local l_fullScreenInterface : i64 = p_fullScreenInterface
     local l_commandListener : i64 = p_commandListener
     return 0:i64
-# jsig FullScreenUtil__m_init_1__pO i64 i64 -> i64
-fn FullScreenUtil__m_init_1__pO (this p_fullScreenInterface)
+# jsig FullScreenUtil__m_init_1__pO__xCanvas i64 i64 -> i64
+fn FullScreenUtil__m_init_1__pO__xCanvas (this p_fullScreenInterface)
     returning i64
     let this = (jI this)
     let p_fullScreenInterface = (jI p_fullScreenInterface)
@@ -88,8 +88,8 @@ fn FullScreenUtil__m_isScreenChange_1__pZ (this p_isFullScreen)
     let p_isFullScreen = (jI p_isFullScreen)
     local l_isFullScreen : i64 = p_isFullScreen
     return 0:i64
-# jsig FullScreenUtil__m_isScreenChangeCanvas_1__pO i64 i64 -> i64
-fn FullScreenUtil__m_isScreenChangeCanvas_1__pO (this p_fullScreenInterface)
+# jsig FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas i64 i64 -> i64
+fn FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas (this p_fullScreenInterface)
     returning i64
     let this = (jI this)
     let p_fullScreenInterface = (jI p_fullScreenInterface)

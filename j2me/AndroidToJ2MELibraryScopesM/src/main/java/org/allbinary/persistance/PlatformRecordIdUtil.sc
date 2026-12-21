@@ -69,8 +69,8 @@ fn PlatformRecordIdUtil__s_getInstance_0 ()
     returning i64
     (PlatformRecordIdUtil__clinit)
     return (PlatformRecordIdUtil__sget_instance)
-# jsig PlatformRecordIdUtil__m_getRecordId_2__pOS i64 i64 i64 -> i64
-fn PlatformRecordIdUtil__m_getRecordId_2__pOS (this p_abeClientInformation p_baseRecordId)
+# jsig PlatformRecordIdUtil__m_getRecordId_2__pOS__xAbeClientInformationInterface_String i64 i64 i64 -> i64
+fn PlatformRecordIdUtil__m_getRecordId_2__pOS__xAbeClientInformationInterface_String (this p_abeClientInformation p_baseRecordId)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)

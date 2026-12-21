@@ -117,8 +117,8 @@ fn RequestParams__new_b_1 (p_pageContext)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig RequestParams__m_setMap_1__pO i64 i64 -> i64
-fn RequestParams__m_setMap_1__pO (this p_map)
+# jsig RequestParams__m_setMap_1__pO__xMap i64 i64 -> i64
+fn RequestParams__m_setMap_1__pO__xMap (this p_map)
     returning i64
     let this = (jI this)
     let p_map = (jI p_map)
@@ -130,8 +130,8 @@ fn RequestParams__m_getMap_0 (this)
     returning i64
     let this = (jI this)
     return (RequestParams__uget_map this)
-# jsig RequestParams__m_toXmlNode_1__pO i64 i64 -> i64
-fn RequestParams__m_toXmlNode_1__pO (this p_document)
+# jsig RequestParams__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn RequestParams__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -151,12 +151,12 @@ fn RequestParams__m_toXmlNode_1__pO (this p_document)
             break;
         local l_size : i64 = (jr_alen (deref l_keyArray))
         local l_i : i64 = 0:i64
-        local jfirst_N70374 : bool = true
+        local jfirst_N71672 : bool = true
         loop ()
-            if (not (deref jfirst_N70374))
+            if (not (deref jfirst_N71672))
                 l_i = (ji ((deref l_i) + 1:i64))
                 _;
-            jfirst_N70374 = false
+            jfirst_N71672 = false
             if (not (jt (jb ((deref l_i) < (deref l_size)))))
                 break;
             local l_key : i64 = (jr_aget (deref l_keyArray) (deref l_i))
@@ -183,7 +183,7 @@ fn RequestParams__m_toXmlNode_1__pO (this p_document)
             (jm_putF_3__hSOS (RequestParams__uget_logUtil this) (jm_toString_0 (deref l_stringBuffer)) this (jr_str "toXmlNode(document)"))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_4__hOSOO (deref l_document) (RequestData__sget_PARAMETER) (jr_newString1 (deref l_key)) (jr_newString1 (jr_aget (deref l_values) 0:i64))))
+            (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_4__hOSOO__xDocument_String_String_String (deref l_document) (RequestData__sget_PARAMETER) (jr_newString1 (deref l_key)) (jr_newString1 (jr_aget (deref l_values) 0:i64))))
             if ((deref jexc) != 0:i64)
                 break;
             repeat;
@@ -218,12 +218,12 @@ fn RequestParams__m_toHashMap_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_i : i64 = 0:i64
-    local jfirst_N71326 : bool = true
+    local jfirst_N72624 : bool = true
     loop ()
-        if (not (deref jfirst_N71326))
+        if (not (deref jfirst_N72624))
             l_i = (ji ((deref l_i) + 1:i64))
             _;
-        jfirst_N71326 = false
+        jfirst_N72624 = false
         if (not (jt (jb ((deref l_i) < (deref l_size)))))
             break;
         local l_key : i64 = (jr_aget (deref l_keyArray) (deref l_i))
@@ -232,7 +232,7 @@ fn RequestParams__m_toHashMap_0 (this)
         local l_values : i64 = (jm_get_1__hS (RequestParams__uget_map this) (deref l_key))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_put_2__hOO (deref l_hashMap) (jr_newString1 (deref l_key)) (jr_newString1 (jr_aget (deref l_values) 0:i64)))
+        (jm_put_2__hOO__xString_String (deref l_hashMap) (jr_newString1 (deref l_key)) (jr_newString1 (jr_aget (deref l_values) 0:i64)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

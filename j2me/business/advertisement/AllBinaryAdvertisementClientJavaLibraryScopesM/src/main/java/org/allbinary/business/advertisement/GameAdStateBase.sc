@@ -55,15 +55,15 @@ fn GameAdStateBase__new_1 (p_adConfiguration)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig GameAdStateBase__m_initViewArray_1__pA i64 i64 -> i64
-fn GameAdStateBase__m_initViewArray_1__pA (this p_viewArray)
+# jsig GameAdStateBase__m_initViewArray_1__pA__xAnyA i64 i64 -> i64
+fn GameAdStateBase__m_initViewArray_1__pA__xAnyA (this p_viewArray)
     returning i64
     let this = (jI this)
     let p_viewArray = (jI p_viewArray)
     local l_viewArray : i64 = p_viewArray
     return 0:i64
-# jsig GameAdStateBase__m_onStart_1__pO i64 i64 -> i64
-fn GameAdStateBase__m_onStart_1__pO (this p_anyType)
+# jsig GameAdStateBase__m_onStart_1__pO__xAny i64 i64 -> i64
+fn GameAdStateBase__m_onStart_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
@@ -99,8 +99,8 @@ fn GameAdStateBase__m_hide_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig GameAdStateBase__m_onEvent_1__pO i64 i64 -> i64
-fn GameAdStateBase__m_onEvent_1__pO (this p_eventObject)
+# jsig GameAdStateBase__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn GameAdStateBase__m_onEvent_1__pO__xAllBinaryEventObject (this p_eventObject)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
@@ -109,8 +109,8 @@ fn GameAdStateBase__m_onEvent_1__pO (this p_eventObject)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GameAdStateBase__m_processAdState_2__pOO i64 i64 i64 -> i64
-fn GameAdStateBase__m_processAdState_2__pOO (this p_gameState p_gameType)
+# jsig GameAdStateBase__m_processAdState_2__pOO__xGameState_GameType i64 i64 i64 -> i64
+fn GameAdStateBase__m_processAdState_2__pOO__xGameState_GameType (this p_gameState p_gameType)
     returning i64
     let this = (jI this)
     let p_gameState = (jI p_gameState)

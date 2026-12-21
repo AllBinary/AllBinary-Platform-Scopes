@@ -89,8 +89,8 @@ fn BaseGameInitialization__m_initKey_1__pI (this p_portion)
     let p_portion = (jI p_portion)
     local l_portion : i64 = p_portion
     return 0:i64
-# jsig BaseGameInitialization__m_initKeyMapping_2__pOI i64 i64 i64 -> i64
-fn BaseGameInitialization__m_initKeyMapping_2__pOI (this p_abeClientInformation p_portion)
+# jsig BaseGameInitialization__m_initKeyMapping_2__pOI__xAbeClientInformationInterface_int i64 i64 i64 -> i64
+fn BaseGameInitialization__m_initKeyMapping_2__pOI__xAbeClientInformationInterface_int (this p_abeClientInformation p_portion)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -98,7 +98,7 @@ fn BaseGameInitialization__m_initKeyMapping_2__pOI (this p_abeClientInformation 
     local l_abeClientInformation : i64 = p_abeClientInformation
     local l_portion : i64 = p_portion
     if (jt (jm_isChangedFeature_1__hU (ChangedGameFeatureListener__s_getInstance_0) (jgetf_INPUT_MAPPING (InputFeatureFactory__s_getInstance_0))))
-        (jm_init_1__hO (jm_getPersistentInputMappingInstance_0 (PlatformInputMappingFactory__s_getInstance_0)) (deref l_abeClientInformation))
+        (jm_init_1__hO__xAbeClientInformationInterface (jm_getPersistentInputMappingInstance_0 (PlatformInputMappingFactory__s_getInstance_0)) (deref l_abeClientInformation))
         if ((deref jexc) != 0:i64)
             return 0:i64
         (jm_addNormalPortion_2__hIS (ProgressCanvasFactory__s_getInstance_0) 50:i64 (jr_str "Game Keys"))
@@ -109,8 +109,8 @@ fn BaseGameInitialization__m_initKeyMapping_2__pOI (this p_abeClientInformation 
             return 0:i64
         _;
     return 0:i64
-# jsig BaseGameInitialization__m_init_3__pOOI i64 i64 i64 i64 -> i64
-fn BaseGameInitialization__m_init_3__pOOI (this p_abeClientInformation p_commandListener p_level)
+# jsig BaseGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int i64 i64 i64 i64 -> i64
+fn BaseGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int (this p_abeClientInformation p_commandListener p_level)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -133,7 +133,7 @@ fn BaseGameInitialization__m_init_3__pOOI (this p_abeClientInformation p_command
         (jm_initKey_1__hI this (jm_getPortion_0 this))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_initKeyMapping_2__hOI this (deref l_abeClientInformation) (jm_getPortion_0 this))
+        (jm_initKeyMapping_2__hOI__xAbeClientInformationInterface_int this (deref l_abeClientInformation) (jm_getPortion_0 this))
         if ((deref jexc) != 0:i64)
             return 0:i64
         (jm_init_0 (GameKeyEventFactory__s_getInstance_0))

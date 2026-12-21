@@ -84,8 +84,8 @@ fn PreGameSelectionGameInputProcessor__m_process_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PreGameSelectionGameInputProcessor__m_onInput_1__pO i64 i64 -> i64
-fn PreGameSelectionGameInputProcessor__m_onInput_1__pO (this p_list)
+# jsig PreGameSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList i64 i64 -> i64
+fn PreGameSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList (this p_list)
     returning i64
     let this = (jI this)
     let p_list = (jI p_list)
@@ -105,7 +105,7 @@ fn PreGameSelectionGameInputProcessor__m_onInput_1__pO (this p_list)
         local l_anyType : i64 = (jm_get_1__hI (deref l_list) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        local l_key : i64 = (GameKeyEventUtil__s_getKey_1__hO (deref l_anyType))
+        local l_key : i64 = (GameKeyEventUtil__s_getKey_1__hO__xAny (deref l_anyType))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((jt (jb ((jt (jb ((jt (jb ((deref l_key) == (Canvas__sget_LEFT)))) or (jt (jb ((deref l_key) == (Canvas__sget_RIGHT))))))) or (jt (jb ((deref l_key) == (Canvas__sget_UP))))))) or (jt (jb ((deref l_key) == (Canvas__sget_DOWN)))))))
@@ -128,7 +128,7 @@ fn PreGameSelectionGameInputProcessor__m_onInput_1__pO (this p_list)
                         (jm_setRunning_1__hZ (PreGameSelectionGameInputProcessor__uget_abRunnable this) 1:i64)
                         if ((deref jexc) != 0:i64)
                             break;
-                        (jm_processThread_1__hO (ThreadObjectUtil__s_getInstance_0) (PreGameSelectionGameInputProcessor__uget_abRunnable this))
+                        (jm_processThread_1__hO__xABRunnable (ThreadObjectUtil__s_getInstance_0) (PreGameSelectionGameInputProcessor__uget_abRunnable this))
                         if ((deref jexc) != 0:i64)
                             break;
                         _;
@@ -152,8 +152,8 @@ fn PreGameSelectionGameInputProcessor__m_getPreGameSelectorPaintable_0 (this)
     returning i64
     let this = (jI this)
     return (PreGameSelectionGameInputProcessor__uget_preGameSelectorPaintable this)
-# jsig PreGameSelectionGameInputProcessor__m_processInput_1__pO i64 i64 -> i64
-fn PreGameSelectionGameInputProcessor__m_processInput_1__pO (this p_layerManager)
+# jsig PreGameSelectionGameInputProcessor__m_processInput_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn PreGameSelectionGameInputProcessor__m_processInput_1__pO__xAllBinaryLayerManager (this p_layerManager)
     returning i64
     let this = (jI this)
     let p_layerManager = (jI p_layerManager)
@@ -174,7 +174,7 @@ fn PreGameSelectionGameInputProcessor__m_getPlayerGameInput_0 (this)
     returning i64
     let this = (jI this)
     return (PreGameSelectionGameInputProcessor__uget_playerGameInput this)
-# jclass PreGameSelectionRunnable extends Processor
+# jclass PreGameSelectionRunnable extends ABRunnable
 # jfield PreGameSelectionRunnable jouter inputProcessor
 # jouter PreGameSelectionRunnable PreGameSelectionGameInputProcessor
 global PreGameSelectionRunnable__sinit = 0:i64
@@ -184,37 +184,40 @@ fn PreGameSelectionRunnable__clinit ()
     if ((deref PreGameSelectionRunnable__sinit) != 0:i64)
         return 0:i64
     PreGameSelectionRunnable__sinit = 1:i64
-    (Processor__clinit)
+    (ABRunnable__clinit)
     return 0:i64
 # jsig PreGameSelectionRunnable__initFields i64 -> i64
 fn PreGameSelectionRunnable__initFields (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig PreGameSelectionGameInputProcessor__init_1 i64 i64 -> i64
-fn PreGameSelectionGameInputProcessor__init_1 (this p_inputProcessor)
+# jsig PreGameSelectionRunnable__init_2 i64 i64 i64 -> i64
+fn PreGameSelectionRunnable__init_2 (this p_jouter p_inputProcessor)
     returning i64
     let this = (jI this)
+    let p_jouter = (jI p_jouter)
     let p_inputProcessor = (jI p_inputProcessor)
+    (PreGameSelectionRunnable__uset_jouter this p_jouter)
     local l_inputProcessor : i64 = p_inputProcessor
-    (Processor__init_0 this)
+    (ABRunnable__init_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (PreGameSelectionGameInputProcessor__initFields this)
-    (PreGameSelectionGameInputProcessor__uset_inputProcessor this (deref l_inputProcessor))
+    (PreGameSelectionRunnable__initFields this)
+    (PreGameSelectionRunnable__uset_inputProcessor this (deref l_inputProcessor))
     return 0:i64
-# jsig PreGameSelectionGameInputProcessor__new_1 i64 -> i64
-fn PreGameSelectionGameInputProcessor__new_1 (p_inputProcessor)
+# jsig PreGameSelectionRunnable__new_2 i64 i64 -> i64
+fn PreGameSelectionRunnable__new_2 (p_jouter p_inputProcessor)
     returning i64
+    let p_jouter = (jI p_jouter)
     let p_inputProcessor = (jI p_inputProcessor)
-    (PreGameSelectionGameInputProcessor__clinit)
-    local this : i64 = (jnew (deref jcid_PreGameSelectionGameInputProcessor) (deref jsize_PreGameSelectionGameInputProcessor))
-    (PreGameSelectionGameInputProcessor__init_1 (deref this) p_inputProcessor)
+    (PreGameSelectionRunnable__clinit)
+    local this : i64 = (jnew (deref jcid_PreGameSelectionRunnable) (deref jsize_PreGameSelectionRunnable))
+    (PreGameSelectionRunnable__init_2 (deref this) p_jouter p_inputProcessor)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PreGameSelectionGameInputProcessor__m_run_0 i64 -> i64
-fn PreGameSelectionGameInputProcessor__m_run_0 (this)
+# jsig PreGameSelectionRunnable__m_run_0 i64 -> i64
+fn PreGameSelectionRunnable__m_run_0 (this)
     returning i64
     let this = (jI this)
     loop ()
@@ -224,10 +227,10 @@ fn PreGameSelectionGameInputProcessor__m_run_0 (this)
         (jm_add_1__hU (SecondaryPlayerQueueFactory__s_getInstance_0) (SelectSound__s_getInstance_0))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_setGameState_1__hU (jgetf_gameCanvas (PreGameSelectionGameInputProcessor__uget_inputProcessor this)) (jgetf_nextGameState (PreGameSelectionGameInputProcessor__uget_inputProcessor this)))
+        (jm_setGameState_1__hU (jgetf_gameCanvas (PreGameSelectionRunnable__uget_inputProcessor this)) (jgetf_nextGameState (PreGameSelectionRunnable__uget_inputProcessor this)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_removeListener_1__hU (GameKeyEventHandler__s_getInstance_0) (jm_getPlayerGameInput_0 (PreGameSelectionGameInputProcessor__uget_inputProcessor this)))
+        (jm_removeListener_1__hU (GameKeyEventHandler__s_getInstance_0) (jm_getPlayerGameInput_0 (PreGameSelectionRunnable__uget_inputProcessor this)))
         if ((deref jexc) != 0:i64)
             break;
         (jm_setRunning_1__hZ this 0:i64)

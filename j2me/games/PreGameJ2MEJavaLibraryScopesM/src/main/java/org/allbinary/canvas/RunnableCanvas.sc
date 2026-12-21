@@ -111,7 +111,7 @@ fn RunnableCanvas__init_3 (this p_commandListener p_childNameList p_hasParam)
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_commandListener) != 0:i64)))
-        (jm_initCommands_1__hO this (deref l_commandListener))
+        (jm_initCommands_1__hO__xCommandListener this (deref l_commandListener))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -135,8 +135,8 @@ fn RunnableCanvas__new_3 (p_commandListener p_childNameList p_hasParam)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig RunnableCanvas__m_initCommands_1__pO i64 i64 -> i64
-fn RunnableCanvas__m_initCommands_1__pO (this p_cmdListener)
+# jsig RunnableCanvas__m_initCommands_1__pO__xCommandListener i64 i64 -> i64
+fn RunnableCanvas__m_initCommands_1__pO__xCommandListener (this p_cmdListener)
     returning i64
     let this = (jI this)
     let p_cmdListener = (jI p_cmdListener)
@@ -153,8 +153,8 @@ fn RunnableCanvas__m_isMainCanvas_0 (this)
         return 1:i64
     else
         return 0:i64
-# jsig RunnableCanvas__m_setThread_1__pO i64 i64 -> i64
-fn RunnableCanvas__m_setThread_1__pO (this p_thread)
+# jsig RunnableCanvas__m_setThread_1__pO__xThread i64 i64 -> i64
+fn RunnableCanvas__m_setThread_1__pO__xThread (this p_thread)
     returning i64
     let this = (jI this)
     let p_thread = (jI p_thread)

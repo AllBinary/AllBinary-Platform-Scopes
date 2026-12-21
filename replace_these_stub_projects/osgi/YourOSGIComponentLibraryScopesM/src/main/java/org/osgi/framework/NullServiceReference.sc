@@ -58,8 +58,8 @@ fn NullServiceReference__m_getPropertyKeys_0 (this)
     returning i64
     let this = (jI this)
     return (jm_getArrayInstance_0 (StringUtil__s_getInstance_0))
-# jsig NullServiceReference__m_compareTo_1__pO i64 i64 -> i64
-fn NullServiceReference__m_compareTo_1__pO (this p_o)
+# jsig NullServiceReference__m_compareTo_1__pO__xAny i64 i64 -> i64
+fn NullServiceReference__m_compareTo_1__pO__xAny (this p_o)
     returning i64
     let this = (jI this)
     let p_o = (jI p_o)

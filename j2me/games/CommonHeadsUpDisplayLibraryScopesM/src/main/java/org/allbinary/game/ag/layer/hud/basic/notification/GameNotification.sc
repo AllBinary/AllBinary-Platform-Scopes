@@ -70,8 +70,8 @@ fn GameNotification__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig GameNotification__m_add_3__pSOO i64 i64 i64 i64 -> i64
-fn GameNotification__m_add_3__pSOO (this p_string p_seconds p_basicColor)
+# jsig GameNotification__m_add_3__pSOO__xString_Integer_BasicColor i64 i64 i64 i64 -> i64
+fn GameNotification__m_add_3__pSOO__xString_Integer_BasicColor (this p_string p_seconds p_basicColor)
     returning i64
     let this = (jI this)
     let p_string = (jI p_string)
@@ -84,10 +84,10 @@ fn GameNotification__m_add_3__pSOO (this p_string p_seconds p_basicColor)
         (jm_add_1__hS (GameNotification__uget_stringList this) (deref l_string))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_add_1__hO (GameNotification__uget_timeList this) (deref l_seconds))
+        (jm_add_1__hO__xInteger (GameNotification__uget_timeList this) (deref l_seconds))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_add_1__hO (GameNotification__uget_colorList this) (deref l_basicColor))
+        (jm_add_1__hO__xBasicColor (GameNotification__uget_colorList this) (deref l_basicColor))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;

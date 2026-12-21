@@ -72,8 +72,8 @@ fn ThreadUtil__s_getInstance_0 ()
     returning i64
     (ThreadUtil__clinit)
     return (ThreadUtil__sget_instance)
-# jsig ThreadUtil__m_isRunning_1__pO i64 i64 -> i64
-fn ThreadUtil__m_isRunning_1__pO (this p_thread)
+# jsig ThreadUtil__m_isRunning_1__pO__xThread i64 i64 -> i64
+fn ThreadUtil__m_isRunning_1__pO__xThread (this p_thread)
     returning i64
     let this = (jI this)
     let p_thread = (jI p_thread)
@@ -82,13 +82,13 @@ fn ThreadUtil__m_isRunning_1__pO (this p_thread)
         return 1:i64
     else
         return 0:i64
-# jsig ThreadUtil__m_join_1__pO i64 i64 -> i64
-fn ThreadUtil__m_join_1__pO (this p_thread)
+# jsig ThreadUtil__m_join_1__pO__xThread i64 i64 -> i64
+fn ThreadUtil__m_join_1__pO__xThread (this p_thread)
     returning i64
     let this = (jI this)
     let p_thread = (jI p_thread)
     local l_thread : i64 = p_thread
-    if (jt (jm_isRunning_1__hO (ThreadUtil__s_getInstance_0) (deref l_thread)))
+    if (jt (jm_isRunning_1__hO__xThread (ThreadUtil__s_getInstance_0) (deref l_thread)))
         (jm_putF_3__hSOS (ThreadUtil__uget_logUtil this) (jr_str "Waiting for Thread To Join/End") this (ThreadUtil__uget_JOIN this))
         if ((deref jexc) != 0:i64)
             return 0:i64

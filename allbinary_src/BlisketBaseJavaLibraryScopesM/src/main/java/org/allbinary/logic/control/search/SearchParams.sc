@@ -202,35 +202,35 @@ fn SearchParams__m_getEndPageInt_0 (this)
         return (Integer__new_1 (SearchParams__uget_endPage this))
     else
         return (Integer__new_1 0:i64)
-# jsig SearchParams__m_getParamsNode_1__pO i64 i64 -> i64
-fn SearchParams__m_getParamsNode_1__pO (this p_document)
+# jsig SearchParams__m_getParamsNode_1__pO__xDocument i64 i64 -> i64
+fn SearchParams__m_getParamsNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
     local l_document : i64 = p_document
-    local l_paramsNode : i64 = (ModDomHelper__s_createNameValueNodes_3__hOSS (deref l_document) (SearchData__sget_PARAMS) (SearchData__sget_PARAMS))
+    local l_paramsNode : i64 = (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String (deref l_document) (SearchData__sget_PARAMS) (SearchData__sget_PARAMS))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_paramsNode) (jm_getFieldsNode_1__hO this (deref l_document)))
+    (jm_appendChild_1__hO (deref l_paramsNode) (jm_getFieldsNode_1__hO__xDocument this (deref l_document)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_paramsNode) (jm_getOrderNode_1__hO this (deref l_document)))
+    (jm_appendChild_1__hO (deref l_paramsNode) (jm_getOrderNode_1__hO__xDocument this (deref l_document)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_paramsNode) (jm_getSortByNode_1__hO this (deref l_document)))
+    (jm_appendChild_1__hO (deref l_paramsNode) (jm_getSortByNode_1__hO__xDocument this (deref l_document)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_paramsNode) (jm_getLengthNode_1__hO this (deref l_document)))
+    (jm_appendChild_1__hO (deref l_paramsNode) (jm_getLengthNode_1__hO__xDocument this (deref l_document)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_paramsNode)
-# jsig SearchParams__m_getFieldsNode_1__pO i64 i64 -> i64
-fn SearchParams__m_getFieldsNode_1__pO (this p_document)
+# jsig SearchParams__m_getFieldsNode_1__pO__xDocument i64 i64 -> i64
+fn SearchParams__m_getFieldsNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
     local l_document : i64 = p_document
-    local l_fieldsNode : i64 = (ModDomHelper__s_createNameValueNodes_3__hOSS (deref l_document) (SearchData__sget_FIELDS) (jm_toString_0 (Integer__new_1 (jm_size_0 (SearchParams__uget_columnsAndSearchValues this)))))
+    local l_fieldsNode : i64 = (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String (deref l_document) (SearchData__sget_FIELDS) (jm_toString_0 (Integer__new_1 (jm_size_0 (SearchParams__uget_columnsAndSearchValues this)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_set : i64 = (jm_keySet_0 (SearchParams__uget_columnsAndSearchValues this))
@@ -241,12 +241,12 @@ fn SearchParams__m_getFieldsNode_1__pO (this p_document)
         return 0:i64
     local l_size : i64 = (jr_alen (deref l_searchValueArray))
     local l_index : i64 = 0:i64
-    local jfirst_N70871 : bool = true
+    local jfirst_N72169 : bool = true
     loop ()
-        if (not (deref jfirst_N70871))
+        if (not (deref jfirst_N72169))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N70871 = false
+        jfirst_N72169 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_key : i64 = (jr_aget (deref l_searchValueArray) (deref l_index))
@@ -255,32 +255,32 @@ fn SearchParams__m_getFieldsNode_1__pO (this p_document)
         local l_searchValue : i64 = (jm_get_1__hS (SearchParams__uget_columnsAndSearchValues this) (deref l_key))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hU (deref l_fieldsNode) (ModDomHelper__s_createNameValueNodes_4__hOSSS (deref l_document) (SearchData__sget_FIELD) (deref l_key) (ToDomHelper__s_convertNull_1__hS (deref l_searchValue))))
+        (jm_appendChild_1__hU (deref l_fieldsNode) (ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String (deref l_document) (SearchData__sget_FIELD) (deref l_key) (ToDomHelper__s_convertNull_1__hS (deref l_searchValue))))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_fieldsNode)
-# jsig SearchParams__m_getOrderNode_1__pO i64 i64 -> i64
-fn SearchParams__m_getOrderNode_1__pO (this p_document)
+# jsig SearchParams__m_getOrderNode_1__pO__xDocument i64 i64 -> i64
+fn SearchParams__m_getOrderNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
     local l_document : i64 = p_document
-    return (ModDomHelper__s_createNameValueNodes_3__hOSS (deref l_document) (SearchData__sget_ORDER) (ToDomHelper__s_convertNull_1__hO (jm_getOrder_0 this)))
-# jsig SearchParams__m_getSortByNode_1__pO i64 i64 -> i64
-fn SearchParams__m_getSortByNode_1__pO (this p_document)
+    return (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String (deref l_document) (SearchData__sget_ORDER) (ToDomHelper__s_convertNull_1__hO (jm_getOrder_0 this)))
+# jsig SearchParams__m_getSortByNode_1__pO__xDocument i64 i64 -> i64
+fn SearchParams__m_getSortByNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
     local l_document : i64 = p_document
-    return (ModDomHelper__s_createNameValueNodes_3__hOSS (deref l_document) (SearchData__sget_SORTBY) (ToDomHelper__s_convertNull_1__hO (jm_getSortBy_0 this)))
-# jsig SearchParams__m_getLengthNode_1__pO i64 i64 -> i64
-fn SearchParams__m_getLengthNode_1__pO (this p_document)
+    return (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String (deref l_document) (SearchData__sget_SORTBY) (ToDomHelper__s_convertNull_1__hO (jm_getSortBy_0 this)))
+# jsig SearchParams__m_getLengthNode_1__pO__xDocument i64 i64 -> i64
+fn SearchParams__m_getLengthNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
     local l_document : i64 = p_document
-    return (ModDomHelper__s_createNameValueNodes_3__hOSS (deref l_document) (SearchData__sget_LENGTH) (ToDomHelper__s_convertNull_1__hO (jm_getLength_0 this)))
+    return (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String (deref l_document) (SearchData__sget_LENGTH) (ToDomHelper__s_convertNull_1__hO (jm_getLength_0 this)))
 

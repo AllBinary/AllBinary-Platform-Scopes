@@ -138,11 +138,11 @@ fn InsertTemplateCustomizerTransformInfoObjectConfig__m_set_1__pS (this p_aParen
         if ((deref jexc) != 0:i64)
             return 0:i64
         if (jt (jb ((deref l_componentNode) != 0:i64)))
-            (jm_removeChild_1__hO (deref l_document) (deref l_componentNode))
+            (jm_removeChild_1__hO__xNode (deref l_document) (deref l_componentNode))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
-        (jm_appendChild_1__hU (jm_item_1__hI (deref l_parentComponentsNodeList) 0:i64) (jm_toXmlNode_1__hO (TransformInfoDomNodeView__new_1 (deref l_aParentViewName)) (deref l_document)))
+        (jm_appendChild_1__hU (jm_item_1__hI (deref l_parentComponentsNodeList) 0:i64) (jm_toXmlNode_1__hO__xDocument (TransformInfoDomNodeView__new_1 (deref l_aParentViewName)) (deref l_document)))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -158,13 +158,13 @@ fn InsertTemplateCustomizerTransformInfoObjectConfig__m_set_1__pS (this p_aParen
         local l_parentComponentsNode : i64 = (jm_createElement_1__hS (deref l_document) (jgetf_NAME (TransformInfosData__s_getInstance_0)))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_appendChild_1__hO (deref l_objectConfigNode) (deref l_parentComponentsNode))
+        (jm_appendChild_1__hO__xNode (deref l_objectConfigNode) (deref l_parentComponentsNode))
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_transformInfoDomNodeView : i64 = (TransformInfoDomNodeView__new_1 (deref l_aParentViewName))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_appendChild_1__hU (deref l_parentComponentsNode) (jm_toXmlNode_1__hO (deref l_transformInfoDomNodeView) (deref l_document)))
+        (jm_appendChild_1__hU (deref l_parentComponentsNode) (jm_toXmlNode_1__hO__xDocument (deref l_transformInfoDomNodeView) (deref l_document)))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;

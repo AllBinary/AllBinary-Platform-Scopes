@@ -57,8 +57,8 @@ fn GeographicMapCellPositionEventUtil__new_1 (p_anyType)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig GeographicMapCellPositionEventUtil__m_update_1__pO i64 i64 -> i64
-fn GeographicMapCellPositionEventUtil__m_update_1__pO (this p_geographicMapCellPositionTracking)
+# jsig GeographicMapCellPositionEventUtil__m_update_1__pO__xGeographicMapCellPositionTracking i64 i64 -> i64
+fn GeographicMapCellPositionEventUtil__m_update_1__pO__xGeographicMapCellPositionTracking (this p_geographicMapCellPositionTracking)
     returning i64
     let this = (jI this)
     let p_geographicMapCellPositionTracking = (jI p_geographicMapCellPositionTracking)
@@ -70,8 +70,8 @@ fn GeographicMapCellPositionEventUtil__m_update_1__pO (this p_geographicMapCellP
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GeographicMapCellPositionEventUtil__m_remove_1__pO i64 i64 -> i64
-fn GeographicMapCellPositionEventUtil__m_remove_1__pO (this p_geographicMapCellPositionTracking)
+# jsig GeographicMapCellPositionEventUtil__m_remove_1__pO__xGeographicMapCellPositionTracking i64 i64 -> i64
+fn GeographicMapCellPositionEventUtil__m_remove_1__pO__xGeographicMapCellPositionTracking (this p_geographicMapCellPositionTracking)
     returning i64
     let this = (jI this)
     let p_geographicMapCellPositionTracking = (jI p_geographicMapCellPositionTracking)

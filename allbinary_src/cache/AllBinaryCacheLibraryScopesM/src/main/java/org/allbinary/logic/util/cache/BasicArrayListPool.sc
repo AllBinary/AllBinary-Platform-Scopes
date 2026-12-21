@@ -58,8 +58,8 @@ fn BasicArrayListPool__m_clear_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicArrayListPool__m_remove_1__pO i64 i64 -> i64
-fn BasicArrayListPool__m_remove_1__pO (this p_key)
+# jsig BasicArrayListPool__m_remove_1__pO__xAny i64 i64 -> i64
+fn BasicArrayListPool__m_remove_1__pO__xAny (this p_key)
     returning i64
     let this = (jI this)
     let p_key = (jI p_key)
@@ -70,9 +70,9 @@ fn BasicArrayListPool__m_remove_1__pO (this p_key)
     if (jt (jb ((deref l_size) > 0:i64)))
         return (jm_removeAt_1__hI (BasicArrayListPool__uget_buffers this) (ji ((deref l_size) - 1:i64)))
     else
-        return (jm_getInstance_1__hO (BasicArrayListPool__uget_cacheableInterfaceFactoryInterface this) (deref l_key))
-# jsig BasicArrayListPool__m_addAll_1__pO i64 i64 -> i64
-fn BasicArrayListPool__m_addAll_1__pO (this p_usedList)
+        return (jm_getInstance_1__hO__xAny (BasicArrayListPool__uget_cacheableInterfaceFactoryInterface this) (deref l_key))
+# jsig BasicArrayListPool__m_addAll_1__pO__xBasicArrayList i64 i64 -> i64
+fn BasicArrayListPool__m_addAll_1__pO__xBasicArrayList (this p_usedList)
     returning i64
     let this = (jI this)
     let p_usedList = (jI p_usedList)
@@ -86,7 +86,7 @@ fn BasicArrayListPool__m_addAll_1__pO (this p_usedList)
         local l_anyType : i64 = (jr_aget (jgetf_objectArray (deref l_usedList)) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO this (deref l_anyType))
+        (jm_add_1__hO__xCacheableInterface this (deref l_anyType))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
@@ -96,8 +96,8 @@ fn BasicArrayListPool__m_addAll_1__pO (this p_usedList)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicArrayListPool__m_releaseUsedBackToPool_1__pO i64 i64 -> i64
-fn BasicArrayListPool__m_releaseUsedBackToPool_1__pO (this p_usedList)
+# jsig BasicArrayListPool__m_releaseUsedBackToPool_1__pO__xBasicArrayList i64 i64 -> i64
+fn BasicArrayListPool__m_releaseUsedBackToPool_1__pO__xBasicArrayList (this p_usedList)
     returning i64
     let this = (jI this)
     let p_usedList = (jI p_usedList)
@@ -115,7 +115,7 @@ fn BasicArrayListPool__m_releaseUsedBackToPool_1__pO (this p_usedList)
             (jm_removeAt_1__hI (deref l_usedList) (deref l_index))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_add_1__hO this (deref l_list))
+            (jm_add_1__hO__xBasicArrayListCacheable this (deref l_list))
             if ((deref jexc) != 0:i64)
                 break;
             _;

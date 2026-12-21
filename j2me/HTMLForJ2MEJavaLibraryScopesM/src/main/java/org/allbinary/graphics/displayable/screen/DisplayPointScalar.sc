@@ -65,8 +65,8 @@ fn DisplayPointScalar__s_getInstance_0 ()
     returning i64
     (DisplayPointScalar__clinit)
     return (DisplayPointScalar__sget_instance)
-# jsig DisplayPointScalar__m_process_1__pO i64 i64 -> i64
-fn DisplayPointScalar__m_process_1__pO (this p_point)
+# jsig DisplayPointScalar__m_process_1__pO__xGPoint i64 i64 -> i64
+fn DisplayPointScalar__m_process_1__pO__xGPoint (this p_point)
     returning i64
     let this = (jI this)
     let p_point = (jI p_point)

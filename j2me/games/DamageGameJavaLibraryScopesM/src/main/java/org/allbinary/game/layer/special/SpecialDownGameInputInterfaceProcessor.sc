@@ -50,8 +50,8 @@ fn SpecialDownGameInputInterfaceProcessor__new_1 (p_collidableDestroyableDamagea
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig SpecialDownGameInputInterfaceProcessor__m_processEvent_2__pOO i64 i64 i64 -> i64
-fn SpecialDownGameInputInterfaceProcessor__m_processEvent_2__pOO (this p_allbinaryLayerManager p_gameKeyEvent)
+# jsig SpecialDownGameInputInterfaceProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent i64 i64 i64 -> i64
+fn SpecialDownGameInputInterfaceProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this p_allbinaryLayerManager p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_allbinaryLayerManager = (jI p_allbinaryLayerManager)

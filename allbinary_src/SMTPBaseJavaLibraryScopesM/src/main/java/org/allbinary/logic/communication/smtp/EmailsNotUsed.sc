@@ -57,8 +57,8 @@ fn EmailsNotUsed__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig EmailsNotUsed__m_toXmlNode_1__pO i64 i64 -> i64
-fn EmailsNotUsed__m_toXmlNode_1__pO (this p_document)
+# jsig EmailsNotUsed__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn EmailsNotUsed__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -76,22 +76,22 @@ fn EmailsNotUsed__m_toXmlNode_1__pO (this p_document)
         if ((deref jexc) != 0:i64)
             break;
         local l_index : i64 = 0:i64
-        local jfirst_N70765 : bool = true
+        local jfirst_N72063 : bool = true
         loop ()
-            if (not (deref jfirst_N70765))
+            if (not (deref jfirst_N72063))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N70765 = false
+            jfirst_N72063 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             local l_email : i64 = (jm_get_1__hI (EmailsNotUsed__uget_emailInfoVector this) (deref l_index))
             if ((deref jexc) != 0:i64)
                 break;
-            local l_emailNode : i64 = (jm_toXmlNode_1__hO (deref l_email) (deref l_document))
+            local l_emailNode : i64 = (jm_toXmlNode_1__hO__xDocument (deref l_email) (deref l_document))
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jb ((deref l_emailNode) != 0:i64)))
-                (jm_appendChild_1__hO (deref l_node) (deref l_emailNode))
+                (jm_appendChild_1__hO__xNode (deref l_node) (deref l_emailNode))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
@@ -113,7 +113,7 @@ fn EmailsNotUsed__m_toXmlNode_1__pO (this p_document)
                 return 0:i64
             _;
         local l_error : i64 = (jr_str "Error Processing Order.  Please contact us if error persists.<p/>")
-        return (BasicErrorNodeUtil__s_get_2__hOS (deref l_document) (deref l_error))
+        return (BasicErrorNodeUtil__s_get_2__hOS__xDocument_String (deref l_document) (deref l_error))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

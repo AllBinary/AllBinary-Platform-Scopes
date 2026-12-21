@@ -120,27 +120,27 @@ fn RecordStoreHighScores__s_getInstance_6__pOOSSSO (p_abeClientInformation p_gam
     local l_heading : i64 = p_heading
     local l_columnTwoHeading : i64 = p_columnTwoHeading
     local l_recordComparatorInterface : i64 = p_recordComparatorInterface
-    local l_highScoresCanBeNull : i64 = (jm_get_1__hO (RecordStoreHighScores__sget_hashTable) (deref l_highScoreName))
+    local l_highScoresCanBeNull : i64 = (jm_get_1__hO__xAny (RecordStoreHighScores__sget_hashTable) (deref l_highScoreName))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_highScoresCanBeNull) == 0:i64)))
         local l_highScores : i64 = (RecordStoreHighScores__new_6 (deref l_abeClientInformation) (deref l_gameInfo) (deref l_highScoreName) (deref l_heading) (deref l_columnTwoHeading) (deref l_recordComparatorInterface))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_put_2__hSO (RecordStoreHighScores__sget_hashTable) (jm_getName_0 (deref l_highScores)) (deref l_highScores))
+        (jm_put_2__hSO__xString_HighScores (RecordStoreHighScores__sget_hashTable) (jm_getName_0 (deref l_highScores)) (deref l_highScores))
         if ((deref jexc) != 0:i64)
             return 0:i64
         return (deref l_highScores)
     return (deref l_highScoresCanBeNull)
-# jsig RecordStoreHighScores__m_getRecordId_1__pO i64 i64 -> i64
-fn RecordStoreHighScores__m_getRecordId_1__pO (this p_abeClientInformation)
+# jsig RecordStoreHighScores__m_getRecordId_1__pO__xAbeClientInformationInterface i64 i64 -> i64
+fn RecordStoreHighScores__m_getRecordId_1__pO__xAbeClientInformationInterface (this p_abeClientInformation)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
     local l_abeClientInformation : i64 = p_abeClientInformation
-    return (jm_getRecordId_2__hOS (RecordStoreHighScores__uget_platformRecordIdUtil this) (deref l_abeClientInformation) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_UNDERSCORE (CommonSeps__s_getInstance_0))) (jm_getName_0 this)) (RecordStoreHighScores__uget_RECORD_ID this))))
-# jsig RecordStoreHighScores__m_addHighScore_1__pO i64 i64 -> i64
-fn RecordStoreHighScores__m_addHighScore_1__pO (this p_newHighScore)
+    return (jm_getRecordId_2__hOS__xAbeClientInformationInterface_String (RecordStoreHighScores__uget_platformRecordIdUtil this) (deref l_abeClientInformation) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_UNDERSCORE (CommonSeps__s_getInstance_0))) (jm_getName_0 this)) (RecordStoreHighScores__uget_RECORD_ID this))))
+# jsig RecordStoreHighScores__m_addHighScore_1__pO__xHighScore i64 i64 -> i64
+fn RecordStoreHighScores__m_addHighScore_1__pO__xHighScore (this p_newHighScore)
     returning i64
     let this = (jI this)
     let p_newHighScore = (jI p_newHighScore)
@@ -164,7 +164,7 @@ fn RecordStoreHighScores__m_addHighScore_1__pO (this p_newHighScore)
         local l_highScoreBytes : i64 = (jm_getAsBytes_0 (deref l_newHighScore))
         if ((deref jexc) != 0:i64)
             break;
-        local l_recordId : i64 = (jm_addRecord_3__hAII (deref l_recordStore) (deref l_highScoreBytes) 0:i64 (jr_alen (deref l_highScoreBytes)))
+        local l_recordId : i64 = (jm_addRecord_3__hAII__xbyteA_int_int (deref l_recordStore) (deref l_highScoreBytes) 0:i64 (jr_alen (deref l_highScoreBytes)))
         if ((deref jexc) != 0:i64)
             break;
         (jm_load_0 this)
@@ -196,7 +196,7 @@ fn RecordStoreHighScores__m_addHighScore_1__pO (this p_newHighScore)
                 _;
             _;
         _;
-    local jsave_N74206 : i64 = (deref jexc)
+    local jsave_N74249 : i64 = (deref jexc)
     jexc = 0:i64
     loop ()
         if (jt (jb ((deref l_recordStore) != 0:i64)))
@@ -218,7 +218,7 @@ fn RecordStoreHighScores__m_addHighScore_1__pO (this p_newHighScore)
     if ((deref jexc) != 0:i64)
         return 0:i64
     if ((deref jexc) == 0:i64)
-        jexc = (deref jsave_N74206)
+        jexc = (deref jsave_N74249)
         _;
     if ((deref jexc) != 0:i64)
         return 0:i64
@@ -247,7 +247,7 @@ fn RecordStoreHighScores__m_removeLowestHighScore_0 (this)
                 local l_id : i64 = (jm_nextRecordId_0 (deref l_recordEnum))
                 if ((deref jexc) != 0:i64)
                     break;
-                l_recordAsBytes = (jm_getRecord_2__hOI (RecordStoreHighScores__uget_tsUtil this) (deref l_recordStore) (deref l_id))
+                l_recordAsBytes = (jm_getRecord_2__hOI__xRecordStore_int (RecordStoreHighScores__uget_tsUtil this) (deref l_recordStore) (deref l_id))
                 if ((deref jexc) != 0:i64)
                     break;
                 if (jt (jb ((deref l_recordAsBytes) != 0:i64)))
@@ -300,7 +300,7 @@ fn RecordStoreHighScores__m_removeLowestHighScore_0 (this)
                 return 0:i64
             _;
         _;
-    local jsave_N75288 : i64 = (deref jexc)
+    local jsave_N75331 : i64 = (deref jexc)
     jexc = 0:i64
     loop ()
         if (jt (jb ((deref l_recordStore) != 0:i64)))
@@ -322,7 +322,7 @@ fn RecordStoreHighScores__m_removeLowestHighScore_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     if ((deref jexc) == 0:i64)
-        jexc = (deref jsave_N75288)
+        jexc = (deref jsave_N75331)
         _;
     if ((deref jexc) != 0:i64)
         return 0:i64
@@ -336,7 +336,7 @@ fn RecordStoreHighScores__m_load_0 (this)
         l_recordStore = (RecordStore__s_openRecordStore_2__hOZ (jm_getRecordId_1__hO this (RecordStoreHighScores__uget_abeClientInformation this)) 1:i64)
         if ((deref jexc) != 0:i64)
             break;
-        (jm_setList_1__hO this (BasicArrayListD__new_0))
+        (jm_setList_1__hO__xBasicArrayListD this (BasicArrayListD__new_0))
         if ((deref jexc) != 0:i64)
             break;
         local l_recordEnum : i64 = (jm_enumerateRecords_3__hUUZ (deref l_recordStore) (NullRecordFilter__sget_NULL_RECORD_FILTER) (NullRecordComparator__sget_NULL_RECORD_COMPARATOR) 1:i64)
@@ -350,7 +350,7 @@ fn RecordStoreHighScores__m_load_0 (this)
                 local l_id : i64 = (jm_nextRecordId_0 (deref l_recordEnum))
                 if ((deref jexc) != 0:i64)
                     break;
-                l_recordAsBytes = (jm_getRecord_2__hOI (RecordStoreHighScores__uget_tsUtil this) (deref l_recordStore) (deref l_id))
+                l_recordAsBytes = (jm_getRecord_2__hOI__xRecordStore_int (RecordStoreHighScores__uget_tsUtil this) (deref l_recordStore) (deref l_id))
                 if ((deref jexc) != 0:i64)
                     break;
                 if (jt (jb ((deref l_recordAsBytes) != 0:i64)))
@@ -378,12 +378,12 @@ fn RecordStoreHighScores__m_load_0 (this)
                             break;
                         local l_lastIndex : i64 = (deref l_size)
                         local l_index : i64 = 0:i64
-                        local jfirst_N77882 : bool = true
+                        local jfirst_N77925 : bool = true
                         loop ()
-                            if (not (deref jfirst_N77882))
+                            if (not (deref jfirst_N77925))
                                 l_index = (ji ((deref l_index) + 1:i64))
                                 _;
-                            jfirst_N77882 = false
+                            jfirst_N77925 = false
                             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                                 break;
                             local l_highScore : i64 = (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index))
@@ -395,7 +395,7 @@ fn RecordStoreHighScores__m_load_0 (this)
                             repeat;
                         if ((deref jexc) != 0:i64)
                             break;
-                        (jm_addAt_2__hIO (deref l_list) (deref l_lastIndex) (deref l_newHighScore))
+                        (jm_addAt_2__hIO__xint_HighScore (deref l_list) (deref l_lastIndex) (deref l_newHighScore))
                         if ((deref jexc) != 0:i64)
                             break;
                         break;
@@ -452,7 +452,7 @@ fn RecordStoreHighScores__m_load_0 (this)
                 _;
             _;
         _;
-    local jsave_N76851 : i64 = (deref jexc)
+    local jsave_N76894 : i64 = (deref jexc)
     jexc = 0:i64
     loop ()
         if (jt (jb ((deref l_recordStore) != 0:i64)))
@@ -474,7 +474,7 @@ fn RecordStoreHighScores__m_load_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     if ((deref jexc) == 0:i64)
-        jexc = (deref jsave_N76851)
+        jexc = (deref jsave_N76894)
         _;
     if ((deref jexc) != 0:i64)
         return 0:i64
@@ -490,8 +490,8 @@ fn RecordStoreHighScores__m_isTooManyHighScores_0 (this)
         if ((deref jexc) != 0:i64)
             return 0:i64
         return 1:i64
-# jsig RecordStoreHighScores__m_isBestScore_1__pO i64 i64 -> i64
-fn RecordStoreHighScores__m_isBestScore_1__pO (this p_newHighScore)
+# jsig RecordStoreHighScores__m_isBestScore_1__pO__xHighScore i64 i64 -> i64
+fn RecordStoreHighScores__m_isBestScore_1__pO__xHighScore (this p_newHighScore)
     returning i64
     let this = (jI this)
     let p_newHighScore = (jI p_newHighScore)
@@ -510,12 +510,12 @@ fn RecordStoreHighScores__m_isBestScore_1__pO (this p_newHighScore)
             if ((deref jexc) != 0:i64)
                 break;
             local l_index : i64 = 0:i64
-            local jfirst_N79105 : bool = true
+            local jfirst_N79148 : bool = true
             loop ()
-                if (not (deref jfirst_N79105))
+                if (not (deref jfirst_N79148))
                     l_index = (ji ((deref l_index) + 1:i64))
                     _;
-                jfirst_N79105 = false
+                jfirst_N79148 = false
                 if (not (jt (jb ((deref l_index) < (deref l_size)))))
                     break;
                 local l_highScore : i64 = (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index))
@@ -564,12 +564,12 @@ fn RecordStoreHighScores__m_toString_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N79856 : bool = true
+    local jfirst_N79899 : bool = true
     loop ()
-        if (not (deref jfirst_N79856))
+        if (not (deref jfirst_N79899))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N79856 = false
+        jfirst_N79899 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_highScore : i64 = (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index))

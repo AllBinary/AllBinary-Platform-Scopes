@@ -71,7 +71,7 @@ fn NewUserFactory__s_getInstance_1__pO (p_transformInfoInterface)
     (jm_put_2__hSS (deref l_hashMap) (jm_toString_0 (UserRoleData__sget_NAME)) (deref l_role))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (CreateUserFactory__s_getInstance_1__hO (deref l_hashMap))
+    return (CreateUserFactory__s_getInstance_1__hO__xHashMap (deref l_hashMap))
 # jsig NewUserFactory__s_getInstance_2__pOO i64 i64 -> i64
 fn NewUserFactory__s_getInstance_2__pOO (p_httpServletRequest p_propertiesHashMap)
     returning i64
@@ -90,7 +90,7 @@ fn NewUserFactory__s_getInstance_2__pOO (p_httpServletRequest p_propertiesHashMa
         (jm_put_2__hSS (deref l_requestHashMap) (jm_toString_0 (UserRoleData__sget_NAME)) (deref l_roleString))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        return (CreateUserFactory__s_getInstance_1__hO (deref l_requestHashMap))
+        return (CreateUserFactory__s_getInstance_1__hO__xHashMap (deref l_requestHashMap))
     else
         (jthrow (Exception__new_1 (jr_str "Null HashMap")))
         if ((deref jexc) != 0:i64)

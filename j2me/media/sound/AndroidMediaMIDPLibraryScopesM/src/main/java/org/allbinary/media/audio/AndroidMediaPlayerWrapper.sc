@@ -81,7 +81,7 @@ fn AndroidMediaPlayerWrapper__init_1 (this p_resource)
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
-            (jm_setMediaPlayer_1__hO this (deref l_mediaPlayer))
+            (jm_setMediaPlayer_1__hO__xMediaPlayer this (deref l_mediaPlayer))
             if ((deref jexc) != 0:i64)
                 break;
             (jm_setLooping_1__hZ (AndroidMediaPlayerWrapper__uget_mediaPlayer this) 0:i64)
@@ -131,23 +131,23 @@ fn AndroidMediaPlayerWrapper__m_setLoopCount_1__pI (this p_count)
             _;
         _;
     return 0:i64
-# jsig AndroidMediaPlayerWrapper__m_addPlayerListener_1__pO i64 i64 -> i64
-fn AndroidMediaPlayerWrapper__m_addPlayerListener_1__pO (this p_playerListener)
+# jsig AndroidMediaPlayerWrapper__m_addPlayerListener_1__pO__xPlayerListener i64 i64 -> i64
+fn AndroidMediaPlayerWrapper__m_addPlayerListener_1__pO__xPlayerListener (this p_playerListener)
     returning i64
     let this = (jI this)
     let p_playerListener = (jI p_playerListener)
     local l_playerListener : i64 = p_playerListener
-    (BasicPlayer__m_addPlayerListener_1__hO this (deref l_playerListener))
+    (BasicPlayer__m_addPlayerListener_1__hO__xPlayerListener this (deref l_playerListener))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AndroidMediaPlayerWrapper__m_removePlayerListener_1__pO i64 i64 -> i64
-fn AndroidMediaPlayerWrapper__m_removePlayerListener_1__pO (this p_playerListener)
+# jsig AndroidMediaPlayerWrapper__m_removePlayerListener_1__pO__xPlayerListener i64 i64 -> i64
+fn AndroidMediaPlayerWrapper__m_removePlayerListener_1__pO__xPlayerListener (this p_playerListener)
     returning i64
     let this = (jI this)
     let p_playerListener = (jI p_playerListener)
     local l_playerListener : i64 = p_playerListener
-    (BasicPlayer__m_removePlayerListener_1__hO this (deref l_playerListener))
+    (BasicPlayer__m_removePlayerListener_1__hO__xPlayerListener this (deref l_playerListener))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -247,12 +247,12 @@ fn AndroidMediaPlayerWrapper__m_update_1__pS (this p_event)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N75437 : bool = true
+    local jfirst_N75557 : bool = true
     loop ()
-        if (not (deref jfirst_N75437))
+        if (not (deref jfirst_N75557))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N75437 = false
+        jfirst_N75557 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_listener : i64 = (jr_aget (jgetf_objectArray (AndroidMediaPlayerWrapper__uget_listenersList this)) (deref l_index))
@@ -282,8 +282,8 @@ fn AndroidMediaPlayerWrapper__m_getDuration_0 (this)
     returning i64
     let this = (jI this)
     return (jm_getDuration_0 (AndroidMediaPlayerWrapper__uget_mediaPlayer this))
-# jsig AndroidMediaPlayerWrapper__m_setMediaPlayer_1__pO i64 i64 -> i64
-fn AndroidMediaPlayerWrapper__m_setMediaPlayer_1__pO (this p_mediaPlayer)
+# jsig AndroidMediaPlayerWrapper__m_setMediaPlayer_1__pO__xMediaPlayer i64 i64 -> i64
+fn AndroidMediaPlayerWrapper__m_setMediaPlayer_1__pO__xMediaPlayer (this p_mediaPlayer)
     returning i64
     let this = (jI this)
     let p_mediaPlayer = (jI p_mediaPlayer)

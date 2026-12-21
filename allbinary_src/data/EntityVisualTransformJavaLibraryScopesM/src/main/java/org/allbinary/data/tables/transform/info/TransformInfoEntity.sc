@@ -72,14 +72,14 @@ fn TransformInfoEntity__new_3 (p_transformInfoObjectConfigGeneratorFactoryInterf
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TransformInfoEntity__m_insert_1__pO i64 i64 -> i64
-fn TransformInfoEntity__m_insert_1__pO (this p_values)
+# jsig TransformInfoEntity__m_insert_1__pO__xBasicArrayList i64 i64 -> i64
+fn TransformInfoEntity__m_insert_1__pO__xBasicArrayList (this p_values)
     returning i64
     let this = (jI this)
     let p_values = (jI p_values)
     local l_values : i64 = p_values
     loop ()
-        (AbSqlBean__m_insert_1__hO this (deref l_values))
+        (AbSqlBean__m_insert_1__hO__xBasicArrayList this (deref l_values))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLLOGGING (LogConfigTypeFactory__s_getInstance_0))))
@@ -128,8 +128,8 @@ fn TransformInfoEntity__m_delete_1__pS (this p_value)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig TransformInfoEntity__m_get_3__pSOO i64 i64 i64 i64 -> i64
-fn TransformInfoEntity__m_get_3__pSOO (this p_name p_propertiesHashMap p_pageContext)
+# jsig TransformInfoEntity__m_get_3__pSOO__xString_HashMap_PageContext i64 i64 i64 i64 -> i64
+fn TransformInfoEntity__m_get_3__pSOO__xString_HashMap_PageContext (this p_name p_propertiesHashMap p_pageContext)
     returning i64
     let this = (jI this)
     let p_name = (jI p_name)
@@ -147,7 +147,7 @@ fn TransformInfoEntity__m_get_3__pSOO (this p_name p_propertiesHashMap p_pageCon
     (jm_put_2__hSS (deref l_keysAndValues) (jgetf_NAME (deref l_transformInfoData)) (deref l_name))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_hashMap : i64 = (AbSqlBean__m_getRow_1__hO this (deref l_keysAndValues))
+    local l_hashMap : i64 = (AbSqlBean__m_getRow_1__hO__xHashMap this (deref l_keysAndValues))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_hashMap) != 0:i64)))
@@ -156,7 +156,7 @@ fn TransformInfoEntity__m_get_3__pSOO (this p_name p_propertiesHashMap p_pageCon
             return 0:i64
         if (jt (jb ((deref l_anyType) != 0:i64)))
             local l_string : i64 = (deref l_anyType)
-            (jm_put_2__hSO (deref l_hashMap) (jgetf_OBJECTCONFIG (deref l_transformInfoData)) (jr_newString1 (Encoder__s_decode_1__hS (deref l_string))))
+            (jm_put_2__hSO__xString_String (deref l_hashMap) (jgetf_OBJECTCONFIG (deref l_transformInfoData)) (jr_newString1 (Encoder__s_decode_1__hS (deref l_string))))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -165,11 +165,11 @@ fn TransformInfoEntity__m_get_3__pSOO (this p_name p_propertiesHashMap p_pageCon
             return 0:i64
         if (jt (jb ((deref l_objectData) != 0:i64)))
             local l_string : i64 = (deref l_objectData)
-            (jm_put_2__hSO (deref l_hashMap) (jgetf_DATA (deref l_transformInfoData)) (jr_newString1 (Encoder__s_decode_1__hS (deref l_string))))
+            (jm_put_2__hSO__xString_String (deref l_hashMap) (jgetf_DATA (deref l_transformInfoData)) (jr_newString1 (Encoder__s_decode_1__hS (deref l_string))))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
-        return (jm_getInstance_3__hOOO (TransformInfoEntity__uget_transformInfoFactoryInterface this) (deref l_hashMap) (deref l_propertiesHashMap) (deref l_pageContext))
+        return (jm_getInstance_3__hOOO__xHashMap_HashMap_PageContext (TransformInfoEntity__uget_transformInfoFactoryInterface this) (deref l_hashMap) (deref l_propertiesHashMap) (deref l_pageContext))
     else
         return 0:i64
 # jsig TransformInfoEntity__m_getObjectConfigs_1__pS i64 i64 -> i64
@@ -188,12 +188,12 @@ fn TransformInfoEntity__m_getObjectConfigs_1__pS (this p_storeName)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_i : i64 = 0:i64
-    local jfirst_N76768 : bool = true
+    local jfirst_N76870 : bool = true
     loop ()
-        if (not (deref jfirst_N76768))
+        if (not (deref jfirst_N76870))
             l_i = (ji ((deref l_i) + 1:i64))
             _;
-        jfirst_N76768 = false
+        jfirst_N76870 = false
         if (not (jt (jb ((deref l_i) < (deref l_size)))))
             break;
         local l_objectConfigString : i64 = (jm_get_1__hI (deref l_objectConfigColumnVector) (deref l_i))
@@ -225,12 +225,12 @@ fn TransformInfoEntity__m_getNames_1__pS (this p_storeName)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_i : i64 = 0:i64
-    local jfirst_N77317 : bool = true
+    local jfirst_N77419 : bool = true
     loop ()
-        if (not (deref jfirst_N77317))
+        if (not (deref jfirst_N77419))
             l_i = (ji ((deref l_i) + 1:i64))
             _;
-        jfirst_N77317 = false
+        jfirst_N77419 = false
         if (not (jt (jb ((deref l_i) < (deref l_size)))))
             break;
         local l_viewNameString : i64 = (jm_get_1__hI (deref l_columnVector) (deref l_i))
@@ -346,13 +346,13 @@ fn TransformInfoEntity__m_createTable_0 (this)
     returning i64
     let this = (jI this)
     return (AbSqlBean__m_createTable_1__hO this (jm_createTableStatement_0 this))
-# jsig TransformInfoEntity__m_update_1__pO i64 i64 -> i64
-fn TransformInfoEntity__m_update_1__pO (this p_updatedValues)
+# jsig TransformInfoEntity__m_update_1__pO__xHashMap i64 i64 -> i64
+fn TransformInfoEntity__m_update_1__pO__xHashMap (this p_updatedValues)
     returning i64
     let this = (jI this)
     let p_updatedValues = (jI p_updatedValues)
     local l_updatedValues : i64 = p_updatedValues
-    (AbSqlBean__m_updateWhere_3__hSOO this (jgetf_NAME (TransformInfoData__s_getInstance_0)) (jm_get_1__hS (deref l_updatedValues) (jgetf_NAME (TransformInfoData__s_getInstance_0))) (deref l_updatedValues))
+    (AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap this (jgetf_NAME (TransformInfoData__s_getInstance_0)) (jm_get_1__hS (deref l_updatedValues) (jgetf_NAME (TransformInfoData__s_getInstance_0))) (deref l_updatedValues))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

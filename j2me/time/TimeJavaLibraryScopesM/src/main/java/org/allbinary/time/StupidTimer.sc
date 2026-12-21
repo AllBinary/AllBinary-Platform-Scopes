@@ -45,8 +45,8 @@ fn StupidTimer__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig StupidTimer__m_visitBool_1__pO i64 i64 -> i64
-fn StupidTimer__m_visitBool_1__pO (this p_visitorInterface)
+# jsig StupidTimer__m_visitBool_1__pO__xVisitor i64 i64 -> i64
+fn StupidTimer__m_visitBool_1__pO__xVisitor (this p_visitorInterface)
     returning i64
     let this = (jI this)
     let p_visitorInterface = (jI p_visitorInterface)
@@ -58,8 +58,8 @@ fn StupidTimer__m_visitBool_1__pO (this p_visitorInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_result2)
-# jsig StupidTimer__m_visit_2__pOO i64 i64 i64 -> i64
-fn StupidTimer__m_visit_2__pOO (this p_visitorInterface p_timeDelayHelper)
+# jsig StupidTimer__m_visit_2__pOO__xVisitor_TimeDelayHelper i64 i64 i64 -> i64
+fn StupidTimer__m_visit_2__pOO__xVisitor_TimeDelayHelper (this p_visitorInterface p_timeDelayHelper)
     returning i64
     let this = (jI this)
     let p_visitorInterface = (jI p_visitorInterface)
@@ -68,12 +68,12 @@ fn StupidTimer__m_visit_2__pOO (this p_visitorInterface p_timeDelayHelper)
     local l_timeDelayHelper : i64 = p_timeDelayHelper
     local l_tookTooLong : i64 = 0:i64
     local l_WAITING_FOR : i64 = (jr_str "Waiting for: ")
-    (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (deref l_WAITING_FOR)) (jm_toString_1__hO (StringUtil__s_getInstance_0) (deref l_visitorInterface)))) this (jgetf_VISIT (StupidTimer__uget_commonStrings this)))
+    (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (deref l_WAITING_FOR)) (jm_toString_1__hO__xVisitor (StringUtil__s_getInstance_0) (deref l_visitorInterface)))) this (jgetf_VISIT (StupidTimer__uget_commonStrings this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
     loop ()
-        if (jt (jm_visitBool_1__hO this (deref l_visitorInterface)))
+        if (jt (jm_visitBool_1__hO__xVisitor this (deref l_visitorInterface)))
             if (jt (jb ((jirem (deref l_index) 10:i64) == 0:i64)))
                 (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (deref l_WAITING_FOR)) (deref l_index))) this (jgetf_VISIT (StupidTimer__uget_commonStrings this)))
                 if ((deref jexc) != 0:i64)
@@ -92,7 +92,7 @@ fn StupidTimer__m_visit_2__pOO (this p_visitorInterface p_timeDelayHelper)
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (deref l_tookTooLong))
-        (jm_put_4__hSOSO (StupidTimer__uget_logUtil this) (jgetf_EXCEPTION (StupidTimer__uget_commonStrings this)) this (jgetf_VISIT (StupidTimer__uget_commonStrings this)) (Exception__new_1 (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "Took Too Long: ")) (jm_toString_1__hO (StringUtil__s_getInstance_0) (deref l_visitorInterface))))))
+        (jm_put_4__hSOSO (StupidTimer__uget_logUtil this) (jgetf_EXCEPTION (StupidTimer__uget_commonStrings this)) this (jgetf_VISIT (StupidTimer__uget_commonStrings this)) (Exception__new_1 (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "Took Too Long: ")) (jm_toString_1__hO__xVisitor (StringUtil__s_getInstance_0) (deref l_visitorInterface))))))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;

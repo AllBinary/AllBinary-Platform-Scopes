@@ -60,7 +60,7 @@ fn AllBinarySpriteRotationAnimationFactory__s_createWH_2__pOO (p_image p_animati
     (AllBinarySpriteRotationAnimationFactory__clinit)
     local l_image : i64 = p_image
     local l_animationBehaviorFactory : i64 = p_animationBehaviorFactory
-    return (AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO (deref l_image) 0:i64 0:i64 (deref l_animationBehaviorFactory))
+    return (AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO__xImage_int_int_AnimationBehaviorFactory (deref l_image) 0:i64 0:i64 (deref l_animationBehaviorFactory))
 # jsig AllBinarySpriteRotationAnimationFactory__s_createDXY_4__pOIIO i64 i64 i64 i64 -> i64
 fn AllBinarySpriteRotationAnimationFactory__s_createDXY_4__pOIIO (p_image p_dx p_dy p_animationBehaviorFactory)
     returning i64
@@ -199,8 +199,8 @@ fn AllBinarySpriteRotationAnimationFactory__m_getInstance_1__pI (this p_instance
         return (AllBinaryAdjustedSpriteRotationAnimation__new_5 (deref l_sprite) (jm_getImage_0 this) (jgetf_dx (AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor this)) (jgetf_dy (AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor this)) (jm_getOrCreateInstance_0 (AllBinarySpriteRotationAnimationFactory__uget_animationBehaviorFactory this)))
     else
         return (AllBinarySpriteRotationAnimation__new_3 (deref l_sprite) (jm_getImage_0 this) (jm_getOrCreateInstance_0 (AllBinarySpriteRotationAnimationFactory__uget_animationBehaviorFactory this)))
-# jsig AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO i64 i64 -> i64
-fn AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO (this p_animationInterface)
+# jsig AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation i64 i64 -> i64
+fn AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation (this p_animationInterface)
     returning i64
     let this = (jI this)
     let p_animationInterface = (jI p_animationInterface)

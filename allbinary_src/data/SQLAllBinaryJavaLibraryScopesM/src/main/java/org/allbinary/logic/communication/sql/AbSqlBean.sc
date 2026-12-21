@@ -151,8 +151,8 @@ fn AbSqlBean__m_getField_3__pSSS (this p_key p_value p_requestedField)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AbSqlBean__m_getField_2__pOS i64 i64 i64 -> i64
-fn AbSqlBean__m_getField_2__pOS (this p_keysAndValues p_requestedField)
+# jsig AbSqlBean__m_getField_2__pOS__xHashMap_String i64 i64 i64 -> i64
+fn AbSqlBean__m_getField_2__pOS__xHashMap_String (this p_keysAndValues p_requestedField)
     returning i64
     let this = (jI this)
     let p_keysAndValues = (jI p_keysAndValues)
@@ -275,8 +275,8 @@ fn AbSqlBean__m_getField_2__pOS (this p_keysAndValues p_requestedField)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AbSqlBean__m_isSubsetOfEntry_3__pSSO i64 i64 i64 i64 -> i64
-fn AbSqlBean__m_isSubsetOfEntry_3__pSSO (this p_key p_value p_columnsAndValues)
+# jsig AbSqlBean__m_isSubsetOfEntry_3__pSSO__xString_String_HashMap i64 i64 i64 i64 -> i64
+fn AbSqlBean__m_isSubsetOfEntry_3__pSSO__xString_String_HashMap (this p_key p_value p_columnsAndValues)
     returning i64
     let this = (jI this)
     let p_key = (jI p_key)
@@ -370,7 +370,7 @@ fn AbSqlBean__m_isSubsetOfEntry_3__pSSO (this p_key p_value p_columnsAndValues)
                     l_field = (jm_toString_0 (jm_getObject_1__hS (deref l_rset) (deref l_columnName)))
                     if ((deref jexc) != 0:i64)
                         break;
-                    if (jt (jb ((jm_compareTo_1__hO (deref l_field) (jm_get_1__hS (deref l_columnsAndValues) (deref l_columnName))) != 0:i64)))
+                    if (jt (jb ((jm_compareTo_1__hO__xString (deref l_field) (jm_get_1__hS (deref l_columnsAndValues) (deref l_columnName))) != 0:i64)))
                         return (GLOBALS2__sget_NOTASUBSET)
                     repeat;
                 if ((deref jexc) != 0:i64)

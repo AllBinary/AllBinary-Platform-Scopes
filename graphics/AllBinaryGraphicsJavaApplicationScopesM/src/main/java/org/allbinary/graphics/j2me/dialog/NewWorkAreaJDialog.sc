@@ -64,40 +64,40 @@ fn NewWorkAreaJDialog__init_4 (this p_parent p_modal p_dimension p_newName)
         local l_submitButton : i64 = (JButton__new_1 (jr_str "Ok"))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_addActionListener_1__hO (deref l_submitButton) (NewWorkAreaJDialog_1__new_1 this))
+        (jm_addActionListener_1__hO__xActionListener (deref l_submitButton) (NewWorkAreaJDialog_1__new_1 this))
         if ((deref jexc) != 0:i64)
             break;
         (jm_setSize_2__hII this 150:i64 100:i64)
         if ((deref jexc) != 0:i64)
             break;
-        (jm_setLayout_1__hO (jm_getContentPane_0 this) (GridLayout__new_2 5:i64 2:i64))
+        (jm_setLayout_1__hO__xGridLayout (jm_getContentPane_0 this) (GridLayout__new_2 5:i64 2:i64))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (jm_getContentPane_0 this) (JLabel__new_1 (jr_str "Please enter")))
+        (jm_add_1__hO__xJLabel (jm_getContentPane_0 this) (JLabel__new_1 (jr_str "Please enter")))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (jm_getContentPane_0 this) (JLabel__new_1 (jr_str " the size.")))
+        (jm_add_1__hO__xJLabel (jm_getContentPane_0 this) (JLabel__new_1 (jr_str " the size.")))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (jm_getContentPane_0 this) (JLabel__new_1 (jr_str "Name:")))
+        (jm_add_1__hO__xJLabel (jm_getContentPane_0 this) (JLabel__new_1 (jr_str "Name:")))
         if ((deref jexc) != 0:i64)
             break;
         (jm_add_1__hO (jm_getContentPane_0 this) (NewWorkAreaJDialog__uget_nameJTextField this))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (jm_getContentPane_0 this) (JLabel__new_1 (jr_str "X: ")))
+        (jm_add_1__hO__xJLabel (jm_getContentPane_0 this) (JLabel__new_1 (jr_str "X: ")))
         if ((deref jexc) != 0:i64)
             break;
         (jm_add_1__hO (jm_getContentPane_0 this) (NewWorkAreaJDialog__uget_xSizeJTextField this))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (jm_getContentPane_0 this) (JLabel__new_1 (jr_str "Y: ")))
+        (jm_add_1__hO__xJLabel (jm_getContentPane_0 this) (JLabel__new_1 (jr_str "Y: ")))
         if ((deref jexc) != 0:i64)
             break;
         (jm_add_1__hO (jm_getContentPane_0 this) (NewWorkAreaJDialog__uget_ySizeJTextField this))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (jm_getContentPane_0 this) (deref l_submitButton))
+        (jm_add_1__hO__xJButton (jm_getContentPane_0 this) (deref l_submitButton))
         if ((deref jexc) != 0:i64)
             break;
         (jm_show_0 this)
@@ -149,10 +149,10 @@ fn NewWorkAreaJDialog__m_disposeNewDialog_0 (this)
         local l_workAreaJPanel : i64 = (WorkAreaJPanel__new_4 (deref l_newName) (NewWorkAreaJDialog__uget_dimension this) (jm_intValue_0 (deref l_canvasWidth)) (jm_intValue_0 (deref l_canvasHeight)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_setLayout_1__hO (deref l_workAreaJPanel) (GridLayout__new_2 1:i64 1:i64))
+        (jm_setLayout_1__hO__xGridLayout (deref l_workAreaJPanel) (GridLayout__new_2 1:i64 1:i64))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (NewWorkAreaJDialog__uget_parent this) (deref l_workAreaJPanel))
+        (jm_add_1__hO__xWorkAreaJPanelInterface (NewWorkAreaJDialog__uget_parent this) (deref l_workAreaJPanel))
         if ((deref jexc) != 0:i64)
             break;
         (jm_dispose_0 this)
@@ -173,15 +173,15 @@ fn NewWorkAreaJDialog__m_disposeNewDialog_0 (this)
 fn NewWorkAreaJDialog__m_initComponents_0 (this)
     returning i64
     let this = (jI this)
-    (NewWorkAreaJDialog__u_addWindowListener_1__hO this (NewWorkAreaJDialog_2__new_1 this))
+    (NewWorkAreaJDialog__u_addWindowListener_1__hO__xWindowAdapter this (NewWorkAreaJDialog_2__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (NewWorkAreaJDialog__u_pack_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NewWorkAreaJDialog__m_closeDialog_1__pO i64 i64 -> i64
-fn NewWorkAreaJDialog__m_closeDialog_1__pO (this p_evt)
+# jsig NewWorkAreaJDialog__m_closeDialog_1__pO__xAwtWindowEvent i64 i64 -> i64
+fn NewWorkAreaJDialog__m_closeDialog_1__pO__xAwtWindowEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -236,8 +236,8 @@ fn NewWorkAreaJDialog_1__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig NewWorkAreaJDialog_1__m_actionPerformed_1__pO i64 i64 -> i64
-fn NewWorkAreaJDialog_1__m_actionPerformed_1__pO (this p_evt)
+# jsig NewWorkAreaJDialog_1__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn NewWorkAreaJDialog_1__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -279,13 +279,13 @@ fn NewWorkAreaJDialog_2__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig NewWorkAreaJDialog_2__m_windowClosing_1__pO i64 i64 -> i64
-fn NewWorkAreaJDialog_2__m_windowClosing_1__pO (this p_evt)
+# jsig NewWorkAreaJDialog_2__m_windowClosing_1__pO__xAwtWindowEvent i64 i64 -> i64
+fn NewWorkAreaJDialog_2__m_windowClosing_1__pO__xAwtWindowEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (NewWorkAreaJDialog_2__u_closeDialog_1__hU this (deref l_evt))
+    (NewWorkAreaJDialog_2__u_closeDialog_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

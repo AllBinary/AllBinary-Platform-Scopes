@@ -64,13 +64,13 @@ fn BlankModuleConfigurationJPanel__m_initComponents_0 (this)
     local l_layout : i64 = (GroupLayout__new_1 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO this (deref l_layout))
+    (jm_setLayout_1__hO__xGroupLayout this (deref l_layout))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setHorizontalGroup_1__hU (deref l_layout) (jm_addGroup_2__hUU (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jgetf_TRAILING (GroupLayout__sget_Alignment)) (jm_addGap_3__hIII (jm_addComponent_1__hO (jm_addContainerGap_2__hII (jm_createSequentialGroup_0 (deref l_layout)) 231:i64 (Short__sget_MAX_VALUE)) (BlankModuleConfigurationJPanel__uget_jLabel1 this)) 225:i64 225:i64 225:i64)))
+    (jm_setHorizontalGroup_1__hU (deref l_layout) (jm_addGroup_2__hUU (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jgetf_TRAILING (GroupLayout__sget_Alignment)) (jm_addGap_3__hIII (jm_addComponent_1__hO__xJLabel (jm_addContainerGap_2__hII (jm_createSequentialGroup_0 (deref l_layout)) 231:i64 (Short__sget_MAX_VALUE)) (BlankModuleConfigurationJPanel__uget_jLabel1 this)) 225:i64 225:i64 225:i64)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setVerticalGroup_1__hU (deref l_layout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addContainerGap_2__hII (jm_addComponent_1__hO (jm_addContainerGap_0 (jm_createSequentialGroup_0 (deref l_layout))) (BlankModuleConfigurationJPanel__uget_jLabel1 this)) 362:i64 (Short__sget_MAX_VALUE))))
+    (jm_setVerticalGroup_1__hU (deref l_layout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addContainerGap_2__hII (jm_addComponent_1__hO__xJLabel (jm_addContainerGap_0 (jm_createSequentialGroup_0 (deref l_layout))) (BlankModuleConfigurationJPanel__uget_jLabel1 this)) 362:i64 (Short__sget_MAX_VALUE))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

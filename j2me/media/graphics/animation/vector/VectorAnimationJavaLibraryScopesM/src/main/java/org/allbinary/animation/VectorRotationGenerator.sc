@@ -76,15 +76,15 @@ fn VectorRotationGenerator__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig VectorRotationGenerator__m_getInstance_1__pO i64 i64 -> i64
-fn VectorRotationGenerator__m_getInstance_1__pO (this p_vectorRotationInfo)
+# jsig VectorRotationGenerator__m_getInstance_1__pO__xVectorInfo i64 i64 -> i64
+fn VectorRotationGenerator__m_getInstance_1__pO__xVectorInfo (this p_vectorRotationInfo)
     returning i64
     let this = (jI this)
     let p_vectorRotationInfo = (jI p_vectorRotationInfo)
     local l_vectorRotationInfo : i64 = p_vectorRotationInfo
     return (jm_getInstanceFrames_4__hIIUI this (jm_getWidth_0 (deref l_vectorRotationInfo)) (jm_getHeight_0 (deref l_vectorRotationInfo)) (jm_getPoints_0 (deref l_vectorRotationInfo)) (jm_getTotalFrames_0 (deref l_vectorRotationInfo)))
-# jsig VectorRotationGenerator__m_getInstanceFrames_4__pIIAI i64 i64 i64 i64 i64 -> i64
-fn VectorRotationGenerator__m_getInstanceFrames_4__pIIAI (this p_width p_height p_points p_frames)
+# jsig VectorRotationGenerator__m_getInstanceFrames_4__pIIAI__xint_int_intAA_int i64 i64 i64 i64 i64 -> i64
+fn VectorRotationGenerator__m_getInstanceFrames_4__pIIAI__xint_int_intAA_int (this p_width p_height p_points p_frames)
     returning i64
     let this = (jI this)
     let p_width = (jI p_width)
@@ -135,7 +135,7 @@ fn VectorRotationGenerator__m_getInstanceFrames_4__pIIAI (this p_width p_height 
                 break;
         if ((deref jexc) != 0:i64)
             break;
-        local l_newPoints : i64 = (jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI (VectorRotationGenerator__uget_vectorAnimationUtil this) (deref l_pointsBasicArrayList) (jm_size_0 (deref l_pointBasicArrayList)))
+        local l_newPoints : i64 = (jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int (VectorRotationGenerator__uget_vectorAnimationUtil this) (deref l_pointsBasicArrayList) (jm_size_0 (deref l_pointBasicArrayList)))
         if ((deref jexc) != 0:i64)
             break;
         return (deref l_newPoints)
@@ -152,8 +152,8 @@ fn VectorRotationGenerator__m_getInstanceFrames_4__pIIAI (this p_width p_height 
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig VectorRotationGenerator__m_getListAtAngle_4__pIIOO i64 i64 i64 i64 i64 -> i64
-fn VectorRotationGenerator__m_getListAtAngle_4__pIIOO (this p_width p_height p_pointBasicArrayList p_angle)
+# jsig VectorRotationGenerator__m_getListAtAngle_4__pIIOO__xint_int_BasicArrayList_Angle i64 i64 i64 i64 i64 -> i64
+fn VectorRotationGenerator__m_getListAtAngle_4__pIIOO__xint_int_BasicArrayList_Angle (this p_width p_height p_pointBasicArrayList p_angle)
     returning i64
     let this = (jI this)
     let p_width = (jI p_width)
@@ -173,7 +173,7 @@ fn VectorRotationGenerator__m_getListAtAngle_4__pIIOO (this p_width p_height p_p
     (jm_translate_2__hII (deref l_graphicsPipe) (ji (0:i64 - (jishr (deref l_width) 1:i64))) (ji (0:i64 - (jishr (deref l_height) 1:i64))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_rotateToAngle_1__hO (deref l_graphicsPipe) (deref l_angle))
+    (jm_rotateToAngle_1__hO__xAngle (deref l_graphicsPipe) (deref l_angle))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_translate_2__hII (deref l_graphicsPipe) (jishr (deref l_width) 1:i64) (jishr (deref l_height) 1:i64))

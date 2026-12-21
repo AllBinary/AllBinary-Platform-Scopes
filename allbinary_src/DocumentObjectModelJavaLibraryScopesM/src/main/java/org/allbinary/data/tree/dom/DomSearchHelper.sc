@@ -59,12 +59,12 @@ fn DomSearchHelper__s_getNodeNoThrow_2__pSO (p_nodeName p_nodeList)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N67134 : bool = true
+    local jfirst_N68262 : bool = true
     loop ()
-        if (not (deref jfirst_N67134))
+        if (not (deref jfirst_N68262))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N67134 = false
+        jfirst_N68262 = false
         if (not (jt (jb ((deref l_index) < (deref l_numberOfNodes)))))
             break;
         local l_node : i64 = (jm_item_1__hI (deref l_nodeList) (deref l_index))
@@ -84,7 +84,7 @@ fn DomSearchHelper__s_getNode_2__pSO (p_nodeName p_nodeList)
     (DomSearchHelper__clinit)
     local l_nodeName : i64 = p_nodeName
     local l_nodeList : i64 = p_nodeList
-    local l_node : i64 = (DomSearchHelper__s_getNodeNoThrow_2__hSO (deref l_nodeName) (deref l_nodeList))
+    local l_node : i64 = (DomSearchHelper__s_getNodeNoThrow_2__hSO__xString_NodeList (deref l_nodeName) (deref l_nodeList))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_node) != 0:i64)))
@@ -103,7 +103,7 @@ fn DomSearchHelper__s_getChildNodeList_2__pSO (p_nodeName p_nodeList)
     (DomSearchHelper__clinit)
     local l_nodeName : i64 = p_nodeName
     local l_nodeList : i64 = p_nodeList
-    local l_node : i64 = (DomSearchHelper__s_getNode_2__hSO (deref l_nodeName) (deref l_nodeList))
+    local l_node : i64 = (DomSearchHelper__s_getNode_2__hSO__xString_NodeList (deref l_nodeName) (deref l_nodeList))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jm_getChildNodes_0 (deref l_node))
@@ -115,7 +115,7 @@ fn DomSearchHelper__s_getAllNodes_2__pSO (p_nodeName p_nodeList)
     (DomSearchHelper__clinit)
     local l_nodeName : i64 = p_nodeName
     local l_nodeList : i64 = p_nodeList
-    local l_vector : i64 = (DomSearchHelper__s_getAllNodesNoThrow_2__hSO (deref l_nodeName) (deref l_nodeList))
+    local l_vector : i64 = (DomSearchHelper__s_getAllNodesNoThrow_2__hSO__xString_NodeList (deref l_nodeName) (deref l_nodeList))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_vector) == 0:i64)))
@@ -141,19 +141,19 @@ fn DomSearchHelper__s_getAllNodesNoThrow_2__pSO (p_nodeName p_nodeList)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N68120 : bool = true
+    local jfirst_N69248 : bool = true
     loop ()
-        if (not (deref jfirst_N68120))
+        if (not (deref jfirst_N69248))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N68120 = false
+        jfirst_N69248 = false
         if (not (jt (jb ((deref l_index) < (deref l_numberOfNodes)))))
             break;
         local l_node : i64 = (jm_item_1__hI (deref l_nodeList) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((jm_compareTo_1__hS (jm_getNodeName_0 (deref l_node)) (deref l_nodeName)) == 0:i64)))
-            (jm_add_1__hO (deref l_nodeVector) (deref l_node))
+            (jm_add_1__hO__xNode (deref l_nodeVector) (deref l_node))
             if ((deref jexc) != 0:i64)
                 break;
             _;

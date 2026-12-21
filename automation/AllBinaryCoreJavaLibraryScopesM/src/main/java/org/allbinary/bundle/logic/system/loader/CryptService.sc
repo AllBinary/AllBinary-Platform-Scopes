@@ -63,8 +63,8 @@ fn CryptService__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CryptService__m_getDecryptedInputStream_3__pOSO i64 i64 i64 i64 -> i64
-fn CryptService__m_getDecryptedInputStream_3__pOSO (this p_abeClientInformation p_name p_inputStream)
+# jsig CryptService__m_getDecryptedInputStream_3__pOSO__xAbeClientInformationInterface_String_InputStream i64 i64 i64 i64 -> i64
+fn CryptService__m_getDecryptedInputStream_3__pOSO__xAbeClientInformationInterface_String_InputStream (this p_abeClientInformation p_name p_inputStream)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -74,17 +74,17 @@ fn CryptService__m_getDecryptedInputStream_3__pOSO (this p_abeClientInformation 
     local l_name : i64 = p_name
     local l_inputStream : i64 = p_inputStream
     loop ()
-        local l_key : i64 = (jm_getKey_2__hOS (AbKeys__s_getInstance_0) (deref l_abeClientInformation) (deref l_name))
+        local l_key : i64 = (jm_getKey_2__hOS__xAbeClientInformationInterface_String (AbKeys__s_getInstance_0) (deref l_abeClientInformation) (deref l_name))
         if ((deref jexc) != 0:i64)
             break;
-        local l_decrypted : i64 = (jm_decrypt_2__hOS (CryptService__uget_abCryptUtil this) (deref l_inputStream) (deref l_key))
+        local l_decrypted : i64 = (jm_decrypt_2__hOS__xInputStream_String (CryptService__uget_abCryptUtil this) (deref l_inputStream) (deref l_key))
         if ((deref jexc) != 0:i64)
             break;
         return (ByteArrayInputStream__new_1 (deref l_decrypted))
     if (((deref jexc) != 0:i64) and (jr_catch (deref jcid_LicensingException)))
         local l_e : i64 = (deref jexc)
         jexc = 0:i64
-        (jm_showLicenseDialog_2__hOU this (deref l_abeClientInformation) (deref l_e))
+        (jm_showLicenseDialog_2__hOU__xAbeClientInformationInterface_Exception this (deref l_abeClientInformation) (deref l_e))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -92,7 +92,7 @@ fn CryptService__m_getDecryptedInputStream_3__pOSO (this p_abeClientInformation 
         if (((deref jexc) != 0:i64) and (jr_catch (deref jcid_Exception)))
             local l_e : i64 = (deref jexc)
             jexc = 0:i64
-            (jm_showLicenseDialog_2__hOU this (deref l_abeClientInformation) (deref l_e))
+            (jm_showLicenseDialog_2__hOU__xAbeClientInformationInterface_Exception this (deref l_abeClientInformation) (deref l_e))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -100,8 +100,8 @@ fn CryptService__m_getDecryptedInputStream_3__pOSO (this p_abeClientInformation 
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CryptService__m_showLicenseDialog_2__pOO i64 i64 i64 -> i64
-fn CryptService__m_showLicenseDialog_2__pOO (this p_abeClientInformation p_e)
+# jsig CryptService__m_showLicenseDialog_2__pOO__xAbeClientInformationInterface_Exception i64 i64 i64 -> i64
+fn CryptService__m_showLicenseDialog_2__pOO__xAbeClientInformationInterface_Exception (this p_abeClientInformation p_e)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -116,7 +116,7 @@ fn CryptService__m_showLicenseDialog_2__pOO (this p_abeClientInformation p_e)
         if ((deref jexc) != 0:i64)
             break;
         loop ()
-            local l_abeLicenseInterface : i64 = (jm_getLicenseInstance_1__hO (AbeLicenseInterfaceFactory__s_getInstance_0) (deref l_abeClientInformation))
+            local l_abeLicenseInterface : i64 = (jm_getLicenseInstance_1__hO__xAbeClientInformationInterface (AbeLicenseInterfaceFactory__s_getInstance_0) (deref l_abeClientInformation))
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jb ((deref l_abeLicenseInterface) != (AbeNoLicense__s_getInstance_0))))
@@ -136,7 +136,7 @@ fn CryptService__m_showLicenseDialog_2__pOO (this p_abeClientInformation p_e)
             _;
         if ((deref jexc) != 0:i64)
             break;
-        (jm_addCloseListener_1__hO (deref l_basicTextJDialog) (ExitCloseListener__new_0))
+        (jm_addCloseListener_1__hO__xExitCloseListener (deref l_basicTextJDialog) (ExitCloseListener__new_0))
         if ((deref jexc) != 0:i64)
             break;
         (jm_setVisible_1__hZ (deref l_basicTextJDialog) 1:i64)

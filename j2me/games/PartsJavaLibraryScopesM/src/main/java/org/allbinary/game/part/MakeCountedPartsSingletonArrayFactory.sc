@@ -72,8 +72,8 @@ fn MakeCountedPartsSingletonArrayFactory__s_getInstance_0 ()
     returning i64
     (MakeCountedPartsSingletonArrayFactory__clinit)
     return (MakeCountedPartsSingletonArrayFactory__sget_instance)
-# jsig MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA i64 i64 -> i64
-fn MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA (this p_partInterfaceArray)
+# jsig MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA i64 i64 -> i64
+fn MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA (this p_partInterfaceArray)
     returning i64
     let this = (jI this)
     let p_partInterfaceArray = (jI p_partInterfaceArray)
@@ -82,12 +82,12 @@ fn MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA (this p_partInterfa
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N69594 : bool = true
+    local jfirst_N69600 : bool = true
     loop ()
-        if (not (deref jfirst_N69594))
+        if (not (deref jfirst_N69600))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N69594 = false
+        jfirst_N69600 = false
         if (not (jt (jb ((deref l_index) < (jr_alen (deref l_partInterfaceArray))))))
             break;
         (jm_add_1__hO (MakeCountedPartsSingletonArrayFactory__uget_list this) (jr_aget (deref l_partInterfaceArray) (deref l_index)))
@@ -104,18 +104,18 @@ fn MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA (this p_partInterfa
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N69846 : bool = true
+    local jfirst_N69852 : bool = true
     loop ()
-        if (not (deref jfirst_N69846))
+        if (not (deref jfirst_N69852))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N69846 = false
+        jfirst_N69852 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_layerInterfaceFactoryInterface = (jr_aget (jgetf_objectArray (deref l_countedBasicArrayList)) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (MakeCountedPartsSingletonArrayFactory__uget_list this) (CountedLayerInterfaceFactoryPart__new_2 0:i64 (deref l_layerInterfaceFactoryInterface)))
+        (jm_add_1__hO__xCountedLayerInterfaceFactoryPart (MakeCountedPartsSingletonArrayFactory__uget_list this) (CountedLayerInterfaceFactoryPart__new_2 0:i64 (deref l_layerInterfaceFactoryInterface)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
@@ -147,12 +147,12 @@ fn MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA (this p_partInterfa
         return 0:i64
     local l_newSize : i64 = (jr_alen (deref l_newPartInterfaceArray))
     local l_index : i64 = 0:i64
-    local jfirst_N70449 : bool = true
+    local jfirst_N70455 : bool = true
     loop ()
-        if (not (deref jfirst_N70449))
+        if (not (deref jfirst_N70455))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N70449 = false
+        jfirst_N70455 = false
         if (not (jt (jb ((deref l_index) < (deref l_newSize)))))
             break;
         (jr_aset (deref l_newPartInterfaceArray) (deref l_index) (jm_get_1__hI (MakeCountedPartsSingletonArrayFactory__uget_list this) (deref l_index)))

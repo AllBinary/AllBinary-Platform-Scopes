@@ -43,7 +43,7 @@ fn UpdateValidationUserView__init_1 (this p_transformInfoInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (UpdateValidationUserView__initFields this)
-    (UpdateValidationUserView__uset_user this (NewUserFactory__s_getInstance_1__hO (deref l_transformInfoInterface)))
+    (UpdateValidationUserView__uset_user this (NewUserFactory__s_getInstance_1__hO__xTransformInfoInterface (deref l_transformInfoInterface)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -125,8 +125,8 @@ fn UpdateValidationUserView__m_toValidationInfoDoc_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig UpdateValidationUserView__m_toValidationInfoNode_1__pO i64 i64 -> i64
-fn UpdateValidationUserView__m_toValidationInfoNode_1__pO (this p_document)
+# jsig UpdateValidationUserView__m_toValidationInfoNode_1__pO__xDocument i64 i64 -> i64
+fn UpdateValidationUserView__m_toValidationInfoNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)

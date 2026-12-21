@@ -57,7 +57,7 @@ fn ImageTool__s_main_1__pA (p_args)
     let p_args = (jI p_args)
     (ImageTool__clinit)
     local l_args : i64 = p_args
-    (EventQueue__s_invokeLater_1__hO (ImageTool_1__new_1 0:i64))
+    (EventQueue__s_invokeLater_1__hO__xARunnable (ImageTool_1__new_1 0:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

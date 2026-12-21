@@ -72,7 +72,7 @@ fn KeyCharDefaultComboBoxModelFactory__s_getInstance_0 ()
         local l_keyStroke : i64 = (KeyStroke__s_getKeyStroke_2__hII (jm_intValue_0 (deref l_nextKey)) 0:i64)
         if ((deref jexc) != 0:i64)
             break;
-        local l_keyChar : i64 = (KeyStrokeMap__s_getChar_1__hO (deref l_keyStroke))
+        local l_keyChar : i64 = (KeyStrokeMap__s_getChar_1__hO__xKeyStroke (deref l_keyStroke))
         if ((deref jexc) != 0:i64)
             break;
         (jm_addElement_1__hS (deref l_defaultComboBoxModel) (jr_strOfChar (deref l_keyChar)))

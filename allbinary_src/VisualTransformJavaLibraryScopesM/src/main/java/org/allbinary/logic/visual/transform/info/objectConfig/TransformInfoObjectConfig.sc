@@ -106,7 +106,7 @@ fn TransformInfoObjectConfig__init_2 (this p_transformInfoInterface p_document)
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_node) != 0:i64)))
-        (jm_setOutputTypeName_1__hS this (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_node)))
+        (jm_setOutputTypeName_1__hS this (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_node)))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -176,7 +176,7 @@ fn TransformInfoObjectConfig__init_3 (this p_transformInfoInterface p_name p_typ
     local l_objectConfigNode : i64 = (jm_item_1__hI (jm_getElementsByTagName_1__hS (TransformInfoObjectConfig__uget_document this) (jgetf_NAME (TransformInfoObjectConfigData__s_getInstance_0))) 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_objectConfigNode) (deref l_configNameAttr))
+    (jm_appendChild_1__hO__xAttr (deref l_objectConfigNode) (deref l_configNameAttr))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_VIEW (LogConfigTypeFactory__s_getInstance_0))))
@@ -229,7 +229,7 @@ fn TransformInfoObjectConfig__m_createDocument_0 (this)
     local l_objectConfigNode : i64 = (jm_createElement_1__hS (TransformInfoObjectConfig__uget_document this) (jgetf_NAME (TransformInfoObjectConfigData__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (TransformInfoObjectConfig__uget_document this) (deref l_objectConfigNode))
+    (jm_appendChild_1__hO__xNode (TransformInfoObjectConfig__uget_document this) (deref l_objectConfigNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -243,16 +243,16 @@ fn TransformInfoObjectConfig__m_toXmlDoc_0 (this)
     returning i64
     let this = (jI this)
     return (TransformInfoObjectConfig__uget_document this)
-# jsig TransformInfoObjectConfig__m_setDocument_1__pO i64 i64 -> i64
-fn TransformInfoObjectConfig__m_setDocument_1__pO (this p_document)
+# jsig TransformInfoObjectConfig__m_setDocument_1__pO__xDocument i64 i64 -> i64
+fn TransformInfoObjectConfig__m_setDocument_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
     local l_document : i64 = p_document
     (TransformInfoObjectConfig__uset_document this (deref l_document))
     return 0:i64
-# jsig TransformInfoObjectConfig__m_containsView_1__pO i64 i64 -> i64
-fn TransformInfoObjectConfig__m_containsView_1__pO (this p_transformInfoInterface)
+# jsig TransformInfoObjectConfig__m_containsView_1__pO__xTransformInfoInterface i64 i64 -> i64
+fn TransformInfoObjectConfig__m_containsView_1__pO__xTransformInfoInterface (this p_transformInfoInterface)
     returning i64
     let this = (jI this)
     let p_transformInfoInterface = (jI p_transformInfoInterface)
@@ -267,12 +267,12 @@ fn TransformInfoObjectConfig__m_containsView_1__pO (this p_transformInfoInterfac
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N73165 : bool = true
+    local jfirst_N74293 : bool = true
     loop ()
-        if (not (deref jfirst_N73165))
+        if (not (deref jfirst_N74293))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N73165 = false
+        jfirst_N74293 = false
         if (not (jt (jb ((deref l_index) < (deref l_numberOfViews)))))
             break;
         local l_viewNode : i64 = (jm_item_1__hI (deref l_viewNodeList) (deref l_index))
@@ -373,18 +373,18 @@ fn TransformInfoObjectConfig__m_getTransformDomNodes_1__pS (this p_nodeName)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N74757 : bool = true
+    local jfirst_N75885 : bool = true
     loop ()
-        if (not (deref jfirst_N74757))
+        if (not (deref jfirst_N75885))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N74757 = false
+        jfirst_N75885 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_viewNode : i64 = (jm_get_1__hI (deref l_viewNodeVector) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (deref l_viewVector) (TransformInfoDomNode__new_1 (deref l_viewNode)))
+        (jm_add_1__hO__xTransformInfoDomNode (deref l_viewVector) (TransformInfoDomNode__new_1 (deref l_viewNode)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
@@ -407,12 +407,12 @@ fn TransformInfoObjectConfig__m_getTransforms_1__pS (this p_nodeName)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N75154 : bool = true
+    local jfirst_N76282 : bool = true
     loop ()
-        if (not (deref jfirst_N75154))
+        if (not (deref jfirst_N76282))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N75154 = false
+        jfirst_N76282 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_viewNode : i64 = (jm_get_1__hI (deref l_viewNodeVector) (deref l_index))
@@ -453,12 +453,12 @@ fn TransformInfoObjectConfig__m_getTransformsGroup_1__pS (this p_group)
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_index : i64 = 0:i64
-        local jfirst_N76007 : bool = true
+        local jfirst_N77135 : bool = true
         loop ()
-            if (not (deref jfirst_N76007))
+            if (not (deref jfirst_N77135))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N76007 = false
+            jfirst_N77135 = false
             if (not (jt (jb ((deref l_index) < (deref l_length)))))
                 break;
             local l_node : i64 = (jm_item_1__hI (deref l_componentsNodeList) (deref l_index))
@@ -494,18 +494,18 @@ fn TransformInfoObjectConfig__m_getTransformsGroup_1__pS (this p_group)
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_index : i64 = 0:i64
-        local jfirst_N76645 : bool = true
+        local jfirst_N77773 : bool = true
         loop ()
-            if (not (deref jfirst_N76645))
+            if (not (deref jfirst_N77773))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N76645 = false
+            jfirst_N77773 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             local l_viewNode : i64 = (jm_get_1__hI (deref l_viewNodeVector) (deref l_index))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_add_1__hO (deref l_viewVector) (TransformInfoDomNode__new_1 (deref l_viewNode)))
+            (jm_add_1__hO__xTransformInfoDomNode (deref l_viewVector) (TransformInfoDomNode__new_1 (deref l_viewNode)))
             if ((deref jexc) != 0:i64)
                 break;
             repeat;
@@ -572,15 +572,15 @@ fn TransformInfoObjectConfig__m_getInputOutputTypeName_0 (this)
     local l_node : i64 = (DomSearchHelper__s_getNode_2__hSU (jgetf_NAME (InputOutputTypeData__s_getInstance_0)) (jm_getChildNodes_0 (jm_getRootNode_0 this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_node))
+    return (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_node))
 # jsig TransformInfoObjectConfig__m_getInputOutputTypeFile_0 i64 -> i64
 fn TransformInfoObjectConfig__m_getInputOutputTypeFile_0 (this)
     returning i64
     let this = (jI this)
-    local l_node : i64 = (DomSearchHelper__s_getNode_2__hUU (jgetf_FILE (InputOutputTypeData__s_getInstance_0)) (jm_getChildNodes_0 (jm_getRootNode_0 this)))
+    local l_node : i64 = (DomSearchHelper__s_getNode_2__hSU (jgetf_FILE (InputOutputTypeData__s_getInstance_0)) (jm_getChildNodes_0 (jm_getRootNode_0 this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_node))
+    return (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_node))
 # jsig TransformInfoObjectConfig__m_getImportUriPath_0 i64 -> i64
 fn TransformInfoObjectConfig__m_getImportUriPath_0 (this)
     returning i64
@@ -588,7 +588,7 @@ fn TransformInfoObjectConfig__m_getImportUriPath_0 (this)
     local l_node : i64 = (DomSearchHelper__s_getNode_2__hSU (jgetf_ROOT_IMPORT_URI (XslData__s_getInstance_0)) (jm_getChildNodes_0 (jm_getRootNode_0 this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_node))
+    return (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_node))
 # jsig TransformInfoObjectConfig__m_toString_0 i64 -> i64
 fn TransformInfoObjectConfig__m_toString_0 (this)
     returning i64

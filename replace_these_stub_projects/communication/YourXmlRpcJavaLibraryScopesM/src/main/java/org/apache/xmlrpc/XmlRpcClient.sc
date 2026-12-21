@@ -54,8 +54,8 @@ fn XmlRpcClient__m_setBasicAuthentication_2__pSS (this p_user p_password)
     local l_user : i64 = p_user
     local l_password : i64 = p_password
     return 0:i64
-# jsig XmlRpcClient__m_execute_2__pSO i64 i64 i64 -> i64
-fn XmlRpcClient__m_execute_2__pSO (this p_method p_params)
+# jsig XmlRpcClient__m_execute_2__pSO__xString_BasicArrayList i64 i64 i64 -> i64
+fn XmlRpcClient__m_execute_2__pSO__xString_BasicArrayList (this p_method p_params)
     returning i64
     let this = (jI this)
     let p_method = (jI p_method)
@@ -63,8 +63,8 @@ fn XmlRpcClient__m_execute_2__pSO (this p_method p_params)
     local l_method : i64 = p_method
     local l_params : i64 = p_params
     return (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))
-# jsig XmlRpcClient__m_executeWithCrypt_3__pSOO i64 i64 i64 i64 -> i64
-fn XmlRpcClient__m_executeWithCrypt_3__pSOO (this p_method p_params p_cryptInterface)
+# jsig XmlRpcClient__m_executeWithCrypt_3__pSOO__xString_BasicArrayList_CryptInterface i64 i64 i64 i64 -> i64
+fn XmlRpcClient__m_executeWithCrypt_3__pSOO__xString_BasicArrayList_CryptInterface (this p_method p_params p_cryptInterface)
     returning i64
     let this = (jI this)
     let p_method = (jI p_method)

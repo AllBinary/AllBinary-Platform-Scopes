@@ -52,8 +52,8 @@ fn WebStoreAdminUserFactory__m_getInstance_0 (this)
     returning i64
     let this = (jI this)
     return (WebStoreAdminUser__new_0)
-# jsig WebStoreAdminUserFactory__m_getInstance_1__pO i64 i64 -> i64
-fn WebStoreAdminUserFactory__m_getInstance_1__pO (this p_hashMap)
+# jsig WebStoreAdminUserFactory__m_getInstance_1__pO__xHashMap i64 i64 -> i64
+fn WebStoreAdminUserFactory__m_getInstance_1__pO__xHashMap (this p_hashMap)
     returning i64
     let this = (jI this)
     let p_hashMap = (jI p_hashMap)

@@ -73,7 +73,7 @@ fn OSGIActivatorUtil__s_registerAsService_4__pOOSO (p_bundleContext p_anyType p_
     local l_anyType : i64 = p_anyType
     local l_serviceName : i64 = p_serviceName
     local l_properties : i64 = p_properties
-    local l_serviceRegistration : i64 = (jm_registerService_3__hSOO (deref l_bundleContext) (deref l_serviceName) (deref l_anyType) (deref l_properties))
+    local l_serviceRegistration : i64 = (jm_registerService_3__hSOO__xString_Any_ABHashtable (deref l_bundleContext) (deref l_serviceName) (deref l_anyType) (deref l_properties))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_serviceReference : i64 = (jm_getReference_0 (deref l_serviceRegistration))

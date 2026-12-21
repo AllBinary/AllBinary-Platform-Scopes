@@ -70,8 +70,8 @@ fn StoreCustomizerComponentUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig StoreCustomizerComponentUtil__m_generate_2__pOO i64 i64 i64 -> i64
-fn StoreCustomizerComponentUtil__m_generate_2__pOO (this p_abeClientInformation p_transformInfoInterface)
+# jsig StoreCustomizerComponentUtil__m_generate_2__pOO__xAbeClientInformationInterface_TransformInfoInterface i64 i64 i64 -> i64
+fn StoreCustomizerComponentUtil__m_generate_2__pOO__xAbeClientInformationInterface_TransformInfoInterface (this p_abeClientInformation p_transformInfoInterface)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -86,25 +86,25 @@ fn StoreCustomizerComponentUtil__m_generate_2__pOO (this p_abeClientInformation 
     local l_customizerUtil : i64 = (CustomizerUtil__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_allCustomizedViews : i64 = (jm_getTransformInfoObjectConfigGroupComponentNodes_1__hO (deref l_customizerUtil) (deref l_transformInfoInterface))
+    local l_allCustomizedViews : i64 = (jm_getTransformInfoObjectConfigGroupComponentNodes_1__hO__xTransformInfoInterface (deref l_customizerUtil) (deref l_transformInfoInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_size : i64 = (jm_size_0 (deref l_allCustomizedViews))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N70557 : bool = true
+    local jfirst_N70659 : bool = true
     loop ()
-        if (not (deref jfirst_N70557))
+        if (not (deref jfirst_N70659))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N70557 = false
+        jfirst_N70659 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_nextTransformInfoInterface : i64 = (jm_get_1__hI (deref l_allCustomizedViews) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        local l_allViewsToBeModified : i64 = (jm_getTransformInfoObjectConfigComponentNodesToCustomize_2__hOO (deref l_customizerUtil) (deref l_transformInfoInterface) (deref l_nextTransformInfoInterface))
+        local l_allViewsToBeModified : i64 = (jm_getTransformInfoObjectConfigComponentNodesToCustomize_2__hOO__xTransformInfoInterface_TransformInfo (deref l_customizerUtil) (deref l_transformInfoInterface) (deref l_nextTransformInfoInterface))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_VIEW (LogConfigTypeFactory__s_getInstance_0))))
@@ -112,15 +112,15 @@ fn StoreCustomizerComponentUtil__m_generate_2__pOO (this p_abeClientInformation 
             if ((deref jexc) != 0:i64)
                 break;
             _;
-        (jm_generate_3__hOOO this (deref l_abeClientInformation) (deref l_transformInfoInterface) (deref l_allViewsToBeModified))
+        (jm_generate_3__hOOO__xAbeClientInformationInterface_TransformInfoInterface_BasicArrayList this (deref l_abeClientInformation) (deref l_transformInfoInterface) (deref l_allViewsToBeModified))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))
-# jsig StoreCustomizerComponentUtil__m_generate_3__pOOO i64 i64 i64 i64 -> i64
-fn StoreCustomizerComponentUtil__m_generate_3__pOOO (this p_abeClientInformation p_transformInfoInterface p_allViewsToBeModifiedVector)
+# jsig StoreCustomizerComponentUtil__m_generate_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_BasicArrayList i64 i64 i64 i64 -> i64
+fn StoreCustomizerComponentUtil__m_generate_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_BasicArrayList (this p_abeClientInformation p_transformInfoInterface p_allViewsToBeModifiedVector)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -136,18 +136,18 @@ fn StoreCustomizerComponentUtil__m_generate_3__pOOO (this p_abeClientInformation
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N71134 : bool = true
+    local jfirst_N71236 : bool = true
     loop ()
-        if (not (deref jfirst_N71134))
+        if (not (deref jfirst_N71236))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N71134 = false
+        jfirst_N71236 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_nextTransformInfoInterface : i64 = (jm_get_1__hI (deref l_allViewsToBeModifiedVector) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        local l_specifiedTransformInfoInterface : i64 = (jm_getTransformInfoInterfaceToCustomize_2__hOO (deref l_customizerUtil) (deref l_transformInfoInterface) (deref l_nextTransformInfoInterface))
+        local l_specifiedTransformInfoInterface : i64 = (jm_getTransformInfoInterfaceToCustomize_2__hOO__xTransformInfoInterface_TransformInfo (deref l_customizerUtil) (deref l_transformInfoInterface) (deref l_nextTransformInfoInterface))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_VIEW (LogConfigTypeFactory__s_getInstance_0))))
@@ -155,7 +155,7 @@ fn StoreCustomizerComponentUtil__m_generate_3__pOOO (this p_abeClientInformation
             if ((deref jexc) != 0:i64)
                 break;
             _;
-        (jm_generate_3__hOOO (TransformGeneratorUtil__s_getInstance_0) (deref l_abeClientInformation) (deref l_nextTransformInfoInterface) (deref l_specifiedTransformInfoInterface))
+        (jm_generate_3__hOOO__xAbeClientInformationInterface_TransformInfo_TransformInfoInterface (TransformGeneratorUtil__s_getInstance_0) (deref l_abeClientInformation) (deref l_nextTransformInfoInterface) (deref l_specifiedTransformInfoInterface))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

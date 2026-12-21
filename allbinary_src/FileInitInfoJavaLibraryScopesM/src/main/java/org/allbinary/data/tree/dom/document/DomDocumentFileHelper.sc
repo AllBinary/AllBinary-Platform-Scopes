@@ -54,7 +54,7 @@ fn DomDocumentFileHelper__s_createDocument_1__pO (p_xmlFile)
     (DomDocumentFileHelper__clinit)
     local l_xmlFile : i64 = p_xmlFile
     loop ()
-        return (DomDocumentHelper__s_create_1__hU (AbFileInputStream__s_createFromAbFile_1__hO (deref l_xmlFile)))
+        return (DomDocumentHelper__s_create_1__hU (AbFileInputStream__s_createFromAbFile_1__hO__xAbFile (deref l_xmlFile)))
 # jsig DomDocumentFileHelper__s_save_2__pOO i64 i64 -> i64
 fn DomDocumentFileHelper__s_save_2__pOO (p_file p_document)
     returning i64
@@ -82,13 +82,13 @@ fn DomDocumentFileHelper__s_save_2__pOO (p_file p_document)
         (jm_createNewFile_0 (deref l_file))
         if ((deref jexc) != 0:i64)
             break;
-        l_dataOutputStream = (jm_getInstanceForAbFile_1__hO (DataOutputStreamFactory__s_getInstance_0) (deref l_file))
+        l_dataOutputStream = (jm_getInstanceForAbFile_1__hO__xAbFile (DataOutputStreamFactory__s_getInstance_0) (deref l_file))
         if ((deref jexc) != 0:i64)
             break;
         local l_streamResult : i64 = (StreamResult__new_1 (deref l_dataOutputStream))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_transform_2__hOO (deref l_copyTransformer) (deref l_domSource) (deref l_streamResult))
+        (jm_transform_2__hOO__xDOMSource_StreamResult (deref l_copyTransformer) (deref l_domSource) (deref l_streamResult))
         if ((deref jexc) != 0:i64)
             break;
         (jm_flush_0 (deref l_dataOutputStream))
@@ -102,13 +102,13 @@ fn DomDocumentFileHelper__s_save_2__pOO (p_file p_document)
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    local jsave_N70172 : i64 = (deref jexc)
+    local jsave_N71470 : i64 = (deref jexc)
     jexc = 0:i64
-    (jm_close_1__hO (StreamUtil__s_getInstance_0) (deref l_dataOutputStream))
+    (jm_close_1__hO__xAbDataOutputStream (StreamUtil__s_getInstance_0) (deref l_dataOutputStream))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if ((deref jexc) == 0:i64)
-        jexc = (deref jsave_N70172)
+        jexc = (deref jsave_N71470)
         _;
     if ((deref jexc) != 0:i64)
         return 0:i64

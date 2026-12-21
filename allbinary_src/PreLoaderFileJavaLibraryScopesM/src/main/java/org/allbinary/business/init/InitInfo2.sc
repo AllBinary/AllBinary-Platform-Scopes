@@ -69,18 +69,18 @@ fn InitInfo2__s_getInstance_0 ()
     returning i64
     (InitInfo2__clinit)
     return (InitInfo2__sget_instance)
-# jsig InitInfo2__m_isTestHtmlPathValid_1__pO i64 i64 -> i64
-fn InitInfo2__m_isTestHtmlPathValid_1__pO (this p_value)
+# jsig InitInfo2__m_isTestHtmlPathValid_1__pO__xAbPath i64 i64 -> i64
+fn InitInfo2__m_isTestHtmlPathValid_1__pO__xAbPath (this p_value)
     returning i64
     let this = (jI this)
     let p_value = (jI p_value)
     local l_value : i64 = p_value
-    return (jm_create_1__hO (InitInfo2__uget_directory this) (deref l_value))
-# jsig InitInfo2__m_isMainPathValid_1__pO i64 i64 -> i64
-fn InitInfo2__m_isMainPathValid_1__pO (this p_value)
+    return (jm_create_1__hO__xAbPath (InitInfo2__uget_directory this) (deref l_value))
+# jsig InitInfo2__m_isMainPathValid_1__pO__xAbPath i64 i64 -> i64
+fn InitInfo2__m_isMainPathValid_1__pO__xAbPath (this p_value)
     returning i64
     let this = (jI this)
     let p_value = (jI p_value)
     local l_value : i64 = p_value
-    return (jm_create_1__hO (InitInfo2__uget_directory this) (deref l_value))
+    return (jm_create_1__hO__xAbPath (InitInfo2__uget_directory this) (deref l_value))
 

@@ -70,8 +70,8 @@ fn AbKeys__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AbKeys__m_getKey_2__pOS i64 i64 i64 -> i64
-fn AbKeys__m_getKey_2__pOS (this p_abeClientInformation p_keyName)
+# jsig AbKeys__m_getKey_2__pOS__xAbeClientInformationInterface_String i64 i64 i64 -> i64
+fn AbKeys__m_getKey_2__pOS__xAbeClientInformationInterface_String (this p_abeClientInformation p_keyName)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -84,7 +84,7 @@ fn AbKeys__m_getKey_2__pOS (this p_abeClientInformation p_keyName)
             break;
         if (jt (jb ((jt (jb ((jt (jb ((jt (jb ((jm_compareTo_1__hS (deref l_keyName) (jr_str "DirectX 8")) == 0:i64))) or (jt (jb ((jm_compareTo_1__hS (deref l_keyName) (jr_str "DirectX")) == 0:i64)))))) or (jt (jb ((jm_compareTo_1__hS (deref l_keyName) (jr_str "Low Level")) == 0:i64)))))) or (jt (jb ((jm_compareTo_1__hS (deref l_keyName) (jr_str "System Drivers")) == 0:i64))))))
             return (jr_str "Temp For Input Library")
-        return (jm_getKey_1__hS (jm_getLicenseInstance_1__hO (AbeLicenseInterfaceFactory__s_getInstance_0) (deref l_abeClientInformation)) (deref l_keyName))
+        return (jm_getKey_1__hS (jm_getLicenseInstance_1__hO__xAbeClientInformationInterface (AbeLicenseInterfaceFactory__s_getInstance_0) (deref l_abeClientInformation)) (deref l_keyName))
     if (((deref jexc) != 0:i64) and (jr_catch (deref jcid_LicensingException)))
         local l_e : i64 = (deref jexc)
         jexc = 0:i64

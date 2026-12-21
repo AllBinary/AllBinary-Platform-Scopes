@@ -46,8 +46,8 @@ fn CapitalEventHandler__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CapitalEventHandler__m_process_2__pOO i64 i64 i64 -> i64
-fn CapitalEventHandler__m_process_2__pOO (this p_eventObject p_eventListenerInterface)
+# jsig CapitalEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface i64 i64 i64 -> i64
+fn CapitalEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (this p_eventObject p_eventListenerInterface)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
@@ -55,7 +55,7 @@ fn CapitalEventHandler__m_process_2__pOO (this p_eventObject p_eventListenerInte
     local l_eventObject : i64 = p_eventObject
     local l_eventListenerInterface : i64 = p_eventListenerInterface
     local l_capitalEventListenerInterface : i64 = (deref l_eventListenerInterface)
-    (jm_onCapitalChangeEvent_1__hO (deref l_capitalEventListenerInterface) (deref l_eventObject))
+    (jm_onCapitalChangeEvent_1__hO__xCapitalEvent (deref l_capitalEventListenerInterface) (deref l_eventObject))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

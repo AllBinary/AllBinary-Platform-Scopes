@@ -49,7 +49,7 @@ fn HttpFilePermissions__init_1 (this p_fullPath)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (HttpFilePermissions__initFields this)
-    (HttpFilePermissions__uset_file this (AbFile__s_createAbFileFromAbPath_1__hO (AbPath__new_2 (jm_toFileSystemString_0 (deref l_fullPath)) (jgetf_FILE (FileUploadData__s_getInstance_0)))))
+    (HttpFilePermissions__uset_file this (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath (AbPath__new_2 (jm_toFileSystemString_0 (deref l_fullPath)) (jgetf_FILE (FileUploadData__s_getInstance_0)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_VIEWERROR (LogConfigTypeFactory__s_getInstance_0))))

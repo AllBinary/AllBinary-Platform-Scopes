@@ -65,8 +65,8 @@ fn ColorCacheable__m_getColor_0 (this)
     returning i64
     let this = (jI this)
     return (ColorCacheable__uget_color this)
-# jsig ColorCacheable__m_setColor_1__pO i64 i64 -> i64
-fn ColorCacheable__m_setColor_1__pO (this p_color)
+# jsig ColorCacheable__m_setColor_1__pO__xColor i64 i64 -> i64
+fn ColorCacheable__m_setColor_1__pO__xColor (this p_color)
     returning i64
     let this = (jI this)
     let p_color = (jI p_color)

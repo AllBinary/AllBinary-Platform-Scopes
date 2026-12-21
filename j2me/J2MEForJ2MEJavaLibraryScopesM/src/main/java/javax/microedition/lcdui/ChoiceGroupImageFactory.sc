@@ -113,8 +113,8 @@ fn ChoiceGroupImageFactory__m_getImageArray_0 (this)
     returning i64
     let this = (jI this)
     return (ChoiceGroupImageFactory__uget_imageArray this)
-# jsig ChoiceGroupImageFactory__m_init_1__pA i64 i64 -> i64
-fn ChoiceGroupImageFactory__m_init_1__pA (this p_imageArray)
+# jsig ChoiceGroupImageFactory__m_init_1__pA__xImageA i64 i64 -> i64
+fn ChoiceGroupImageFactory__m_init_1__pA__xImageA (this p_imageArray)
     returning i64
     let this = (jI this)
     let p_imageArray = (jI p_imageArray)

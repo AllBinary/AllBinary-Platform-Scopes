@@ -47,8 +47,8 @@ fn SimpleWeaponProperties__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig SimpleWeaponProperties__m_set_1__pO i64 i64 -> i64
-fn SimpleWeaponProperties__m_set_1__pO (this p_simpleWeaponProperties)
+# jsig SimpleWeaponProperties__m_set_1__pO__xSimpleWeaponProperties i64 i64 -> i64
+fn SimpleWeaponProperties__m_set_1__pO__xSimpleWeaponProperties (this p_simpleWeaponProperties)
     returning i64
     let this = (jI this)
     let p_simpleWeaponProperties = (jI p_simpleWeaponProperties)

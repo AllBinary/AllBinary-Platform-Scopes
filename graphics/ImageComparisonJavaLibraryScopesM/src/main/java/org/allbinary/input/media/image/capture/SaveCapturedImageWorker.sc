@@ -70,26 +70,26 @@ fn SaveCapturedImageWorker__m_setRunning_1__pZ (this p_running)
     local l_running : i64 = p_running
     (SaveCapturedImageWorker__uset_running this (deref l_running))
     return 0:i64
-# jsig SaveCapturedImageWorker__m_onCaptureEvent_1__pO i64 i64 -> i64
-fn SaveCapturedImageWorker__m_onCaptureEvent_1__pO (this p_capturedImageEvent)
+# jsig SaveCapturedImageWorker__m_onCaptureEvent_1__pO__xCapturedImageWorkerResultsEvent i64 i64 -> i64
+fn SaveCapturedImageWorker__m_onCaptureEvent_1__pO__xCapturedImageWorkerResultsEvent (this p_capturedImageEvent)
     returning i64
     let this = (jI this)
     let p_capturedImageEvent = (jI p_capturedImageEvent)
     local l_capturedImageEvent : i64 = p_capturedImageEvent
-    (jm_add_1__hO (SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector this) (deref l_capturedImageEvent))
+    (jm_add_1__hO__xCapturedImageWorkerResultsEvent (SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector this) (deref l_capturedImageEvent))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_run_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig SaveCapturedImageWorker__m_onEvent_1__pO i64 i64 -> i64
-fn SaveCapturedImageWorker__m_onEvent_1__pO (this p_allBinaryEventObject)
+# jsig SaveCapturedImageWorker__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn SaveCapturedImageWorker__m_onEvent_1__pO__xAllBinaryEventObject (this p_allBinaryEventObject)
     returning i64
     let this = (jI this)
     let p_allBinaryEventObject = (jI p_allBinaryEventObject)
     local l_allBinaryEventObject : i64 = p_allBinaryEventObject
-    (jm_onCaptureEvent_1__hO this (deref l_allBinaryEventObject))
+    (jm_onCaptureEvent_1__hO__xCapturedImageWorkerResultsEvent this (deref l_allBinaryEventObject))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -119,7 +119,7 @@ fn SaveCapturedImageWorker__m_run_0 (this)
         (jm_save_2__hOU (CapturedImageInputOutput__new_0) (deref l_screenBufferedImage) (jm_getFrame_0 (deref l_capturedImageWorkerResultsEvent)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_remove_1__hO (SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector this) (deref l_capturedImageWorkerResultsEvent))
+        (jm_remove_1__hO__xCapturedImageWorkerResultsEvent (SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector this) (deref l_capturedImageWorkerResultsEvent))
         if ((deref jexc) != 0:i64)
             break;
         (jm_putF_3__hSOS (SaveCapturedImageWorker__uget_logUtil this) (jr_concat (jgetf_ELAPSED (CommonLabels__s_getInstance_0)) (jr_strOfLong (jm_getElapsedTNT_0 (deref l_timeHelper)))) this (jgetf_RUN (SaveCapturedImageWorker__uget_commonStrings this)))

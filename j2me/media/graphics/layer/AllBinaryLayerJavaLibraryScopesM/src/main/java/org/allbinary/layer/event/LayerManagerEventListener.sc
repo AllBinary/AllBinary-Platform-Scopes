@@ -46,22 +46,22 @@ fn LayerManagerEventListener__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig LayerManagerEventListener__m_onEvent_1__pO i64 i64 -> i64
-fn LayerManagerEventListener__m_onEvent_1__pO (this p_eventObject)
+# jsig LayerManagerEventListener__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn LayerManagerEventListener__m_onEvent_1__pO__xAllBinaryEventObject (this p_eventObject)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
     local l_eventObject : i64 = p_eventObject
     return 0:i64
-# jsig LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO i64 i64 -> i64
-fn LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO (this p_layerManagerEvent)
+# jsig LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent i64 i64 -> i64
+fn LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent (this p_layerManagerEvent)
     returning i64
     let this = (jI this)
     let p_layerManagerEvent = (jI p_layerManagerEvent)
     local l_layerManagerEvent : i64 = p_layerManagerEvent
     return 0:i64
-# jsig LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO i64 i64 -> i64
-fn LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO (this p_layerManagerEvent)
+# jsig LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent i64 i64 -> i64
+fn LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent (this p_layerManagerEvent)
     returning i64
     let this = (jI this)
     let p_layerManagerEvent = (jI p_layerManagerEvent)

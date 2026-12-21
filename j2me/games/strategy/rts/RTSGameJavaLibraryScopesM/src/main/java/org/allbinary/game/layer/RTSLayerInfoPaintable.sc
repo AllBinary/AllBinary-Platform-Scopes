@@ -59,26 +59,26 @@ fn RTSLayerInfoPaintable__m_update_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RTSLayerInfoPaintable__m_paint_1__pO i64 i64 -> i64
-fn RTSLayerInfoPaintable__m_paint_1__pO (this p_graphics)
+# jsig RTSLayerInfoPaintable__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn RTSLayerInfoPaintable__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_paint_1__hO (RTSLayerInfoPaintable__uget_initUpdatePaintable this) (deref l_graphics))
+    (jm_paint_1__hO__xGraphics (RTSLayerInfoPaintable__uget_initUpdatePaintable this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO i64 i64 -> i64
-fn RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO (this p_hudPaintable)
+# jsig RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO__xInitUpdatePaintable i64 i64 -> i64
+fn RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO__xInitUpdatePaintable (this p_hudPaintable)
     returning i64
     let this = (jI this)
     let p_hudPaintable = (jI p_hudPaintable)
     local l_hudPaintable : i64 = p_hudPaintable
     (RTSLayerInfoPaintable__uset_initUpdatePaintable this (deref l_hudPaintable))
     return 0:i64
-# jsig RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO i64 i64 -> i64
-fn RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO (this p_hudPaintable)
+# jsig RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO__xSelectionHudPaintable i64 i64 -> i64
+fn RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO__xSelectionHudPaintable (this p_hudPaintable)
     returning i64
     let this = (jI this)
     let p_hudPaintable = (jI p_hudPaintable)

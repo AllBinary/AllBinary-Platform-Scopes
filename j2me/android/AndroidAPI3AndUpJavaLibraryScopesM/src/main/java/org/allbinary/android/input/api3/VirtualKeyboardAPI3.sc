@@ -95,8 +95,8 @@ fn VirtualKeyboardAPI3__new_1 (p_activity)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig VirtualKeyboardAPI3__m_onEvent_1__pO i64 i64 -> i64
-fn VirtualKeyboardAPI3__m_onEvent_1__pO (this p_eventObject)
+# jsig VirtualKeyboardAPI3__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn VirtualKeyboardAPI3__m_onEvent_1__pO__xAllBinaryEventObject (this p_eventObject)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
@@ -105,8 +105,8 @@ fn VirtualKeyboardAPI3__m_onEvent_1__pO (this p_eventObject)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig VirtualKeyboardAPI3__m_onVirtualKeyboardEvent_1__pO i64 i64 -> i64
-fn VirtualKeyboardAPI3__m_onVirtualKeyboardEvent_1__pO (this p_virtualKeyboardEvent)
+# jsig VirtualKeyboardAPI3__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent i64 i64 -> i64
+fn VirtualKeyboardAPI3__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent (this p_virtualKeyboardEvent)
     returning i64
     let this = (jI this)
     let p_virtualKeyboardEvent = (jI p_virtualKeyboardEvent)

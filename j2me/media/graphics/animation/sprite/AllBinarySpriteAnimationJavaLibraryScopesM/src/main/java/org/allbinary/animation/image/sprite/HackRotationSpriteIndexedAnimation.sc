@@ -67,8 +67,8 @@ fn HackRotationSpriteIndexedAnimation__m_getAnimationSize_0 (this)
     returning i64
     let this = (jI this)
     return (jm_getSize_0 this)
-# jsig HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII i64 i64 i64 i64 i64 -> i64
-fn HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII (this p_g p_frame p_x p_y)
+# jsig HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int i64 i64 i64 i64 i64 -> i64
+fn HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int (this p_g p_frame p_x p_y)
     returning i64
     let this = (jI this)
     let p_g = (jI p_g)
@@ -82,12 +82,12 @@ fn HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII (this p_g p_frame p
     (jm_setFrame_1__hI this (deref l_frame))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paintXY_3__hOII this (deref l_g) (deref l_x) (deref l_y))
+    (jm_paintXY_3__hOII__xGraphics_int_int this (deref l_g) (deref l_x) (deref l_y))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII (this p_g p_x p_y)
+# jsig HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int (this p_g p_x p_y)
     returning i64
     let this = (jI this)
     let p_g = (jI p_g)
@@ -99,17 +99,17 @@ fn HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII (this p_g p_x p_y)
     (jm_setPosition_2__hII (HackRotationSpriteIndexedAnimation__uget_sprite this) (deref l_x) (deref l_y))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paint_1__hO this (deref l_g))
+    (jm_paint_1__hO__xGraphics this (deref l_g))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig HackRotationSpriteIndexedAnimation__m_paint_1__pO i64 i64 -> i64
-fn HackRotationSpriteIndexedAnimation__m_paint_1__pO (this p_g)
+# jsig HackRotationSpriteIndexedAnimation__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn HackRotationSpriteIndexedAnimation__m_paint_1__pO__xGraphics (this p_g)
     returning i64
     let this = (jI this)
     let p_g = (jI p_g)
     local l_g : i64 = p_g
-    (jm_paint_1__hO (HackRotationSpriteIndexedAnimation__uget_sprite this) (deref l_g))
+    (jm_paint_1__hO__xGraphics (HackRotationSpriteIndexedAnimation__uget_sprite this) (deref l_g))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -149,8 +149,8 @@ fn HackRotationSpriteIndexedAnimation__m_getFrame_0 (this)
     returning i64
     let this = (jI this)
     return (jm_getFrame_0 (HackRotationSpriteIndexedAnimation__uget_sprite this))
-# jsig HackRotationSpriteIndexedAnimation__m_setSequence_1__pA i64 i64 -> i64
-fn HackRotationSpriteIndexedAnimation__m_setSequence_1__pA (this p_sequence)
+# jsig HackRotationSpriteIndexedAnimation__m_setSequence_1__pA__xintA i64 i64 -> i64
+fn HackRotationSpriteIndexedAnimation__m_setSequence_1__pA__xintA (this p_sequence)
     returning i64
     let this = (jI this)
     let p_sequence = (jI p_sequence)

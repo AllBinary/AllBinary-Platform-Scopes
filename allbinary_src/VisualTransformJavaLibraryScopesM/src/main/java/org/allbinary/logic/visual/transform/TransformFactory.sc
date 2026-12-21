@@ -73,8 +73,8 @@ fn TransformFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TransformFactory__m_getInstance_3__pOSO i64 i64 i64 i64 -> i64
-fn TransformFactory__m_getInstance_3__pOSO (this p_abeClientInformation p_viewName p_ownerTransformInfoInterface)
+# jsig TransformFactory__m_getInstance_3__pOSO__xAbeClientInformationInterface_String_TransformInfoInterface i64 i64 i64 i64 -> i64
+fn TransformFactory__m_getInstance_3__pOSO__xAbeClientInformationInterface_String_TransformInfoInterface (this p_abeClientInformation p_viewName p_ownerTransformInfoInterface)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -104,7 +104,7 @@ fn TransformFactory__m_getInstance_3__pOSO (this p_abeClientInformation p_viewNa
         (jm_setChild_0 (deref l_transformInfoInterface))
         if ((deref jexc) != 0:i64)
             break;
-        local l_anyType : i64 = (jm_getInstance_2__hOO (TransformInfoObjectFactory__s_getInstance_0) (deref l_abeClientInformation) (deref l_transformInfoInterface))
+        local l_anyType : i64 = (jm_getInstance_2__hOO__xAbeClientInformationInterface_TransformInfoInterface (TransformInfoObjectFactory__s_getInstance_0) (deref l_abeClientInformation) (deref l_transformInfoInterface))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_TAGHELPERFACTORY (LogConfigTypeFactory__s_getInstance_0))))
@@ -128,8 +128,8 @@ fn TransformFactory__m_getInstance_3__pOSO (this p_abeClientInformation p_viewNa
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig TransformFactory__m_getInstance_3__pOOO i64 i64 i64 i64 -> i64
-fn TransformFactory__m_getInstance_3__pOOO (this p_abeClientInformation p_propertiesHashMap p_pageContext)
+# jsig TransformFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMap_PageContext i64 i64 i64 i64 -> i64
+fn TransformFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMap_PageContext (this p_abeClientInformation p_propertiesHashMap p_pageContext)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -150,20 +150,20 @@ fn TransformFactory__m_getInstance_3__pOOO (this p_abeClientInformation p_proper
         local l_transformInfoEntity : i64 = (TransformInfoEntityBuilder__s_getInstance_0)
         if ((deref jexc) != 0:i64)
             break;
-        local l_transformInfoInterface : i64 = (jm_get_3__hOOO (deref l_transformInfoEntity) (jm_get_1__hS (deref l_propertiesHashMap) (jgetf_NAME (deref l_transformInfoData))) (deref l_propertiesHashMap) (deref l_pageContext))
+        local l_transformInfoInterface : i64 = (jm_get_3__hOOO__xString_HashMap_PageContext (deref l_transformInfoEntity) (jm_get_1__hS (deref l_propertiesHashMap) (jgetf_NAME (deref l_transformInfoData))) (deref l_propertiesHashMap) (deref l_pageContext))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_transformInfoInterface) != 0:i64)))
-            (jm_override_1__hO (deref l_transformInfoInterface) (deref l_propertiesHashMap))
+            (jm_override_1__hO__xHashMap (deref l_transformInfoInterface) (deref l_propertiesHashMap))
             if ((deref jexc) != 0:i64)
                 break;
             _;
         else
-            l_transformInfoInterface = (TransformInfoHttpFactory__s_getInstance_2__hOO (deref l_propertiesHashMap) (deref l_pageContext))
+            l_transformInfoInterface = (TransformInfoHttpFactory__s_getInstance_2__hOO__xHashMap_PageContext (deref l_propertiesHashMap) (deref l_pageContext))
             if ((deref jexc) != 0:i64)
                 break;
             _;
-        local l_anyType : i64 = (jm_getInstance_2__hOO (TransformInfoObjectFactory__s_getInstance_0) (deref l_abeClientInformation) (deref l_transformInfoInterface))
+        local l_anyType : i64 = (jm_getInstance_2__hOO__xAbeClientInformationInterface_TransformInfoInterface (TransformInfoObjectFactory__s_getInstance_0) (deref l_abeClientInformation) (deref l_transformInfoInterface))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_TAGHELPERFACTORY (LogConfigTypeFactory__s_getInstance_0))))
@@ -199,8 +199,8 @@ fn TransformFactory__m_getInstance_3__pOOO (this p_abeClientInformation p_proper
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig TransformFactory__m_getInstance_2__pOO i64 i64 i64 -> i64
-fn TransformFactory__m_getInstance_2__pOO (this p_abeClientInformation p_transformInfoInterface)
+# jsig TransformFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface i64 i64 i64 -> i64
+fn TransformFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface (this p_abeClientInformation p_transformInfoInterface)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -213,7 +213,7 @@ fn TransformFactory__m_getInstance_2__pOO (this p_abeClientInformation p_transfo
             if ((deref jexc) != 0:i64)
                 break;
             _;
-        local l_anyType : i64 = (jm_getInstance_2__hOO (TransformInfoObjectFactory__s_getInstance_0) (deref l_abeClientInformation) (deref l_transformInfoInterface))
+        local l_anyType : i64 = (jm_getInstance_2__hOO__xAbeClientInformationInterface_TransformInfoInterface (TransformInfoObjectFactory__s_getInstance_0) (deref l_abeClientInformation) (deref l_transformInfoInterface))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_TAGHELPERFACTORY (LogConfigTypeFactory__s_getInstance_0))))

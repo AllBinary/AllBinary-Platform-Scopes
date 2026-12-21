@@ -79,8 +79,8 @@ fn CanvasDrawLineString__new_2 (p_x p_y)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CanvasDrawLineString__m_updateMeasurement_1__pO i64 i64 -> i64
-fn CanvasDrawLineString__m_updateMeasurement_1__pO (this p_graphics)
+# jsig CanvasDrawLineString__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn CanvasDrawLineString__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -95,8 +95,8 @@ fn CanvasDrawLineString__m_updateMeasurement_1__pO (this p_graphics)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CanvasDrawLineString__m_paint_3__pOSI i64 i64 i64 i64 -> i64
-fn CanvasDrawLineString__m_paint_3__pOSI (this p_graphics p_string p_line)
+# jsig CanvasDrawLineString__m_paint_3__pOSI__xGraphics_String_int i64 i64 i64 i64 -> i64
+fn CanvasDrawLineString__m_paint_3__pOSI__xGraphics_String_int (this p_graphics p_string p_line)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -105,10 +105,10 @@ fn CanvasDrawLineString__m_paint_3__pOSI (this p_graphics p_string p_line)
     local l_graphics : i64 = p_graphics
     local l_string : i64 = p_string
     local l_line : i64 = p_line
-    (jm_process_1__hO (CanvasDrawLineString__uget_myFontProcessor this) (deref l_graphics))
+    (jm_process_1__hO__xGraphics (CanvasDrawLineString__uget_myFontProcessor this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_drawCenterString_6__hOSIIII (CanvasDrawLineString__uget_drawStringUtil this) (deref l_graphics) (deref l_string) 0:i64 (jm_length_0 (deref l_string)) (CanvasDrawLineString__uget_x this) (ji ((CanvasDrawLineString__uget_y this) + (ji ((deref l_line) * (CanvasDrawLineString__uget_fontHeight this))))))
+    (jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int (CanvasDrawLineString__uget_drawStringUtil this) (deref l_graphics) (deref l_string) 0:i64 (jm_length_0 (deref l_string)) (CanvasDrawLineString__uget_x this) (ji ((CanvasDrawLineString__uget_y this) + (ji ((deref l_line) * (CanvasDrawLineString__uget_fontHeight this))))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

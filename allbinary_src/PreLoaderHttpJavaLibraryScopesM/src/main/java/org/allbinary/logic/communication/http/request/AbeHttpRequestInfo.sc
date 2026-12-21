@@ -52,22 +52,22 @@ fn AbeHttpRequestInfo__init_1 (this p_hashMap)
     local l_stringUtil : i64 = (StringUtil__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (AbeHttpRequestInfo__uset_httpUserAgent this (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_hashMap) (jgetf_HTTP_USER_AGENT (AbeHttpRequestInfo__uget_abeHttpRequestInfoData this)))))
+    (AbeHttpRequestInfo__uset_httpUserAgent this (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_hashMap) (jgetf_HTTP_USER_AGENT (AbeHttpRequestInfo__uget_abeHttpRequestInfoData this)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (AbeHttpRequestInfo__uset_remoteAddress this (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_hashMap) (jgetf_REMOTE_ADDRESS (AbeHttpRequestInfo__uget_abeHttpRequestInfoData this)))))
+    (AbeHttpRequestInfo__uset_remoteAddress this (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_hashMap) (jgetf_REMOTE_ADDRESS (AbeHttpRequestInfo__uget_abeHttpRequestInfoData this)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (AbeHttpRequestInfo__uset_remoteHost this (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_hashMap) (jgetf_REMOTE_HOST (AbeHttpRequestInfo__uget_abeHttpRequestInfoData this)))))
+    (AbeHttpRequestInfo__uset_remoteHost this (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_hashMap) (jgetf_REMOTE_HOST (AbeHttpRequestInfo__uget_abeHttpRequestInfoData this)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (AbeHttpRequestInfo__uset_remoteHostByAddr this (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_hashMap) (jgetf_REMOTE_HOST_BY_ADDRESS (AbeHttpRequestInfo__uget_abeHttpRequestInfoData this)))))
+    (AbeHttpRequestInfo__uset_remoteHostByAddr this (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_hashMap) (jgetf_REMOTE_HOST_BY_ADDRESS (AbeHttpRequestInfo__uget_abeHttpRequestInfoData this)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (AbeHttpRequestInfo__uset_remotePort this (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_hashMap) (jgetf_REMOTE_PORT (AbeHttpRequestInfo__uget_abeHttpRequestInfoData this)))))
+    (AbeHttpRequestInfo__uset_remotePort this (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_hashMap) (jgetf_REMOTE_PORT (AbeHttpRequestInfo__uget_abeHttpRequestInfoData this)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (AbeHttpRequestInfo__uset_requestedFilePath this (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_hashMap) (jgetf_REQUEST_FILE_PATH (AbeHttpRequestInfo__uget_abeHttpRequestInfoData this)))))
+    (AbeHttpRequestInfo__uset_requestedFilePath this (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_hashMap) (jgetf_REQUEST_FILE_PATH (AbeHttpRequestInfo__uget_abeHttpRequestInfoData this)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

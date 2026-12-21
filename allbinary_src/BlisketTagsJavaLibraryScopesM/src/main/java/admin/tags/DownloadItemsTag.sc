@@ -37,10 +37,10 @@ fn DownloadItemsTag__init_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (DownloadItemsTag__initFields this)
-    (jm_setTagHelperFactory_1__hO this (DownloadItemsHelperFactory__new_0))
+    (jm_setTagHelperFactory_1__hO__xDownloadItemsHelperFactory this (DownloadItemsHelperFactory__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setTagRequestHelperFactory_1__hO this (DownloadItemsRequestHelperFactory__new_0))
+    (jm_setTagRequestHelperFactory_1__hO__xDownloadItemsRequestHelperFactory this (DownloadItemsRequestHelperFactory__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -67,7 +67,7 @@ fn DownloadItemsTag__m_doStartTag_0 (this)
                     (jm_isValid_2__hOO (ParentInventoryTagHelper__s_getInstance_0) this (deref l_parentTag))
                     if ((deref jexc) != 0:i64)
                         break;
-                    (jm_put_2__hSO (jm_getPropertiesHashMap_0 this) (AbTagData__sget_PARENT) (deref l_parentTag))
+                    (jm_put_2__hSO__xString_Tag (jm_getPropertiesHashMap_0 this) (AbTagData__sget_PARENT) (deref l_parentTag))
                     if ((deref jexc) != 0:i64)
                         break;
                     _;

@@ -47,8 +47,8 @@ fn RectangleCollisionUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig RectangleCollisionUtil__s_isCollision_2__pOO i64 i64 -> i64
-fn RectangleCollisionUtil__s_isCollision_2__pOO (p_rectangle p_point)
+# jsig RectangleCollisionUtil__s_isCollision_2__pOO__xRectangle_GPoint i64 i64 -> i64
+fn RectangleCollisionUtil__s_isCollision_2__pOO__xRectangle_GPoint (p_rectangle p_point)
     returning i64
     let p_rectangle = (jI p_rectangle)
     let p_point = (jI p_point)
@@ -59,8 +59,8 @@ fn RectangleCollisionUtil__s_isCollision_2__pOO (p_rectangle p_point)
         return 0:i64
     else
         return 1:i64
-# jsig RectangleCollisionUtil__s_isCollision_2__pOO i64 i64 -> i64
-fn RectangleCollisionUtil__s_isCollision_2__pOO (p_rectangle1 p_rectangle2)
+# jsig RectangleCollisionUtil__s_isCollision_2__pOO__xRectangle_Rectangle i64 i64 -> i64
+fn RectangleCollisionUtil__s_isCollision_2__pOO__xRectangle_Rectangle (p_rectangle1 p_rectangle2)
     returning i64
     let p_rectangle1 = (jI p_rectangle1)
     let p_rectangle2 = (jI p_rectangle2)

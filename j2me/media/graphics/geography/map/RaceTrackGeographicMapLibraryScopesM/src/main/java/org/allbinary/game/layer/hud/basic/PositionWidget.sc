@@ -81,13 +81,13 @@ fn PositionWidget__m_set_1__pI (this p_position)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PositionWidget__m_paint_1__pO i64 i64 -> i64
-fn PositionWidget__m_paint_1__pO (this p_graphics)
+# jsig PositionWidget__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn PositionWidget__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (BasicHud__m_paintString_2__hOS this (deref l_graphics) (PositionWidget__uget_positionString this))
+    (BasicHud__m_paintString_2__hOS__xGraphics_String this (deref l_graphics) (PositionWidget__uget_positionString this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

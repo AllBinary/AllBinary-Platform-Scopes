@@ -51,8 +51,8 @@ fn UserEmailEventHandler__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig UserEmailEventHandler__m_receiveEmailInfo_2__pOO i64 i64 i64 -> i64
-fn UserEmailEventHandler__m_receiveEmailInfo_2__pOO (this p_userEmailEventNameData p_emailInfo)
+# jsig UserEmailEventHandler__m_receiveEmailInfo_2__pOO__xUserEmailEventNameData_EmailInfo i64 i64 i64 -> i64
+fn UserEmailEventHandler__m_receiveEmailInfo_2__pOO__xUserEmailEventNameData_EmailInfo (this p_userEmailEventNameData p_emailInfo)
     returning i64
     let this = (jI this)
     let p_userEmailEventNameData = (jI p_userEmailEventNameData)
@@ -65,8 +65,8 @@ fn UserEmailEventHandler__m_receiveEmailInfo_2__pOO (this p_userEmailEventNameDa
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig UserEmailEventHandler__m_addListener_1__pO i64 i64 -> i64
-fn UserEmailEventHandler__m_addListener_1__pO (this p_vector)
+# jsig UserEmailEventHandler__m_addListener_1__pO__xBasicArrayList i64 i64 -> i64
+fn UserEmailEventHandler__m_addListener_1__pO__xBasicArrayList (this p_vector)
     returning i64
     let this = (jI this)
     let p_vector = (jI p_vector)
@@ -86,30 +86,30 @@ fn UserEmailEventHandler__m_addListener_1__pO (this p_vector)
         local l_userEmailEventListenerInterface : i64 = (jm_get_1__hI (deref l_vector) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_addListener_1__hO this (deref l_userEmailEventListenerInterface))
+        (jm_addListener_1__hO__xUserEmailEventListenerInterface this (deref l_userEmailEventListenerInterface))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig UserEmailEventHandler__m_addListener_1__pO i64 i64 -> i64
-fn UserEmailEventHandler__m_addListener_1__pO (this p_emailEventListenerInterface)
+# jsig UserEmailEventHandler__m_addListener_1__pO__xUserEmailEventListenerInterface i64 i64 -> i64
+fn UserEmailEventHandler__m_addListener_1__pO__xUserEmailEventListenerInterface (this p_emailEventListenerInterface)
     returning i64
     let this = (jI this)
     let p_emailEventListenerInterface = (jI p_emailEventListenerInterface)
     local l_emailEventListenerInterface : i64 = p_emailEventListenerInterface
-    (jm_add_1__hO (UserEmailEventHandler__uget_emailVector this) (deref l_emailEventListenerInterface))
+    (jm_add_1__hO__xUserEmailEventListenerInterface (UserEmailEventHandler__uget_emailVector this) (deref l_emailEventListenerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig UserEmailEventHandler__m_removeListener_1__pO i64 i64 -> i64
-fn UserEmailEventHandler__m_removeListener_1__pO (this p_emailEventListenerInterface)
+# jsig UserEmailEventHandler__m_removeListener_1__pO__xUserEmailEventListenerInterface i64 i64 -> i64
+fn UserEmailEventHandler__m_removeListener_1__pO__xUserEmailEventListenerInterface (this p_emailEventListenerInterface)
     returning i64
     let this = (jI this)
     let p_emailEventListenerInterface = (jI p_emailEventListenerInterface)
     local l_emailEventListenerInterface : i64 = p_emailEventListenerInterface
-    (jm_remove_1__hO (UserEmailEventHandler__uget_emailVector this) (deref l_emailEventListenerInterface))
+    (jm_remove_1__hO__xUserEmailEventListenerInterface (UserEmailEventHandler__uget_emailVector this) (deref l_emailEventListenerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -135,7 +135,7 @@ fn UserEmailEventHandler__m_fireEmailEvent_0 (this)
         local l_emailEventListenerInterface : i64 = (jm_get_1__hI (UserEmailEventHandler__uget_emailVector this) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_onEmailSendRequest_1__hO (deref l_emailEventListenerInterface) (deref l_emailEvent))
+        (jm_onEmailSendRequest_1__hO__xEmailEvent (deref l_emailEventListenerInterface) (deref l_emailEvent))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

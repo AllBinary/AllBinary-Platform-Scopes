@@ -81,8 +81,8 @@ fn GameFeatureUtil__s_getInstance_0 ()
     returning i64
     (GameFeatureUtil__clinit)
     return (GameFeatureUtil__sget_instance)
-# jsig GameFeatureUtil__m_setDefault_1__pO i64 i64 -> i64
-fn GameFeatureUtil__m_setDefault_1__pO (this p_choiceGroup)
+# jsig GameFeatureUtil__m_setDefault_1__pO__xChoiceGroup i64 i64 -> i64
+fn GameFeatureUtil__m_setDefault_1__pO__xChoiceGroup (this p_choiceGroup)
     returning i64
     let this = (jI this)
     let p_choiceGroup = (jI p_choiceGroup)
@@ -96,7 +96,7 @@ fn GameFeatureUtil__m_setDefault_1__pO (this p_choiceGroup)
     local l_selectedArray_return : i64 = (jr_newArray (jm_size_0 (deref l_choiceGroup)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_total : i64 = (jm_getSelectedFlags_1__hA (deref l_choiceGroup) (deref l_selectedArray_return))
+    local l_total : i64 = (jm_getSelectedFlags_1__hA__xbooleanA (deref l_choiceGroup) (deref l_selectedArray_return))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_append_1__hS (deref l_stringBuffer) (jr_str "Multiple Total Choices: "))
@@ -112,12 +112,12 @@ fn GameFeatureUtil__m_setDefault_1__pO (this p_choiceGroup)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N75207 : bool = true
+    local jfirst_N75258 : bool = true
     loop ()
-        if (not (deref jfirst_N75207))
+        if (not (deref jfirst_N75258))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N75207 = false
+        jfirst_N75258 = false
         if (not (jt (jb ((deref l_index) < (jr_alen (deref l_selectedArray_return))))))
             break;
         local l_isSelected : i64 = (jr_aget (deref l_selectedArray_return) (deref l_index))
@@ -147,8 +147,8 @@ fn GameFeatureUtil__m_setDefault_1__pO (this p_choiceGroup)
         local l_gameFeature : i64 = (Feature__s_getInstance_1__hS (deref l_selectedChoiceLabel))
         if ((deref jexc) != 0:i64)
             break;
-        if (jt (jm_isDefault_1__hO (deref l_features) (deref l_gameFeature)))
-            (jm_add_1__hO (deref l_features) (deref l_gameFeature))
+        if (jt (jm_isDefault_1__hO__xFeature (deref l_features) (deref l_gameFeature)))
+            (jm_add_1__hO__xFeature (deref l_features) (deref l_gameFeature))
             if ((deref jexc) != 0:i64)
                 break;
             (jm_setSelectedIndex_2__hIZ (deref l_choiceGroup) (deref l_index) 1:i64)
@@ -156,7 +156,7 @@ fn GameFeatureUtil__m_setDefault_1__pO (this p_choiceGroup)
                 break;
             _;
         else
-            (jm_remove_1__hO (deref l_features) (deref l_gameFeature))
+            (jm_remove_1__hO__xFeature (deref l_features) (deref l_gameFeature))
             if ((deref jexc) != 0:i64)
                 break;
             (jm_setSelectedIndex_2__hIZ (deref l_choiceGroup) (deref l_index) 0:i64)
@@ -167,8 +167,8 @@ fn GameFeatureUtil__m_setDefault_1__pO (this p_choiceGroup)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GameFeatureUtil__m_updateMultiple_1__pO i64 i64 -> i64
-fn GameFeatureUtil__m_updateMultiple_1__pO (this p_choiceGroup)
+# jsig GameFeatureUtil__m_updateMultiple_1__pO__xChoiceGroup i64 i64 -> i64
+fn GameFeatureUtil__m_updateMultiple_1__pO__xChoiceGroup (this p_choiceGroup)
     returning i64
     let this = (jI this)
     let p_choiceGroup = (jI p_choiceGroup)
@@ -182,7 +182,7 @@ fn GameFeatureUtil__m_updateMultiple_1__pO (this p_choiceGroup)
     local l_selectedArray_return : i64 = (jr_newArray (jm_size_0 (deref l_choiceGroup)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_total : i64 = (jm_getSelectedFlags_1__hA (deref l_choiceGroup) (deref l_selectedArray_return))
+    local l_total : i64 = (jm_getSelectedFlags_1__hA__xbooleanA (deref l_choiceGroup) (deref l_selectedArray_return))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_append_1__hS (deref l_stringBuffer) (jr_str "Multiple Total Choices: "))
@@ -198,12 +198,12 @@ fn GameFeatureUtil__m_updateMultiple_1__pO (this p_choiceGroup)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N76309 : bool = true
+    local jfirst_N76360 : bool = true
     loop ()
-        if (not (deref jfirst_N76309))
+        if (not (deref jfirst_N76360))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N76309 = false
+        jfirst_N76360 = false
         if (not (jt (jb ((deref l_index) < (jr_alen (deref l_selectedArray_return))))))
             break;
         local l_isSelected : i64 = (jr_aget (deref l_selectedArray_return) (deref l_index))
@@ -233,14 +233,14 @@ fn GameFeatureUtil__m_updateMultiple_1__pO (this p_choiceGroup)
         local l_gameFeature : i64 = (Feature__s_getInstance_1__hS (deref l_selectedChoiceLabel))
         if ((deref jexc) != 0:i64)
             break;
-        if (jt (jb ((jt (jnot (deref l_isSelected))) and (jt (jm_isFeature_1__hO (deref l_features) (deref l_gameFeature))))))
-            (jm_remove_1__hO (deref l_features) (deref l_gameFeature))
+        if (jt (jb ((jt (jnot (deref l_isSelected))) and (jt (jm_isFeature_1__hO__xFeature (deref l_features) (deref l_gameFeature))))))
+            (jm_remove_1__hO__xFeature (deref l_features) (deref l_gameFeature))
             if ((deref jexc) != 0:i64)
                 break;
             _;
         else
-            if (jt (jb ((jt (deref l_isSelected)) and (jt (jnot (jm_isFeature_1__hO (deref l_features) (deref l_gameFeature)))))))
-                (jm_add_1__hO (deref l_features) (deref l_gameFeature))
+            if (jt (jb ((jt (deref l_isSelected)) and (jt (jnot (jm_isFeature_1__hO__xFeature (deref l_features) (deref l_gameFeature)))))))
+                (jm_add_1__hO__xFeature (deref l_features) (deref l_gameFeature))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
@@ -249,8 +249,8 @@ fn GameFeatureUtil__m_updateMultiple_1__pO (this p_choiceGroup)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO i64 i64 -> i64
-fn GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO (this p_choiceGroup)
+# jsig GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO__xChoiceGroup i64 i64 -> i64
+fn GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO__xChoiceGroup (this p_choiceGroup)
     returning i64
     let this = (jI this)
     let p_choiceGroup = (jI p_choiceGroup)
@@ -264,7 +264,7 @@ fn GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO (this p_choiceGroup)
     local l_selectedArray_return : i64 = (jr_newArray (jm_size_0 (deref l_choiceGroup)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_total : i64 = (jm_getSelectedFlags_1__hA (deref l_choiceGroup) (deref l_selectedArray_return))
+    local l_total : i64 = (jm_getSelectedFlags_1__hA__xbooleanA (deref l_choiceGroup) (deref l_selectedArray_return))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_append_1__hS (deref l_stringBuffer) (jr_str "Exclusive Total Choices: 1=="))
@@ -277,12 +277,12 @@ fn GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO (this p_choiceGroup)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N77365 : bool = true
+    local jfirst_N77416 : bool = true
     loop ()
-        if (not (deref jfirst_N77365))
+        if (not (deref jfirst_N77416))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N77365 = false
+        jfirst_N77416 = false
         if (not (jt (jb ((deref l_index) < (jr_alen (deref l_selectedArray_return))))))
             break;
         local l_isSelected : i64 = (jr_aget (deref l_selectedArray_return) (deref l_index))
@@ -329,8 +329,8 @@ fn GameFeatureUtil__m_isExclusive_1__pS (this p_itemLabel)
         return 0:i64
     local l_name : i64 = 0:i64
     loop ()
-        if (jt (jm_hasMoreElements_1__hO (GameFeatureUtil__uget_enumerationUtil this) (deref l_enumeration)))
-            l_name = (jm_nextElement_1__hO (GameFeatureUtil__uget_enumerationUtil this) (deref l_enumeration))
+        if (jt (jm_hasMoreElements_1__hO__xEnumeration (GameFeatureUtil__uget_enumerationUtil this) (deref l_enumeration)))
+            l_name = (jm_nextElement_1__hO__xEnumeration (GameFeatureUtil__uget_enumerationUtil this) (deref l_enumeration))
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jb ((jm_compareTo_2__hSS (GameFeatureUtil__uget_tsUtil this) (deref l_itemLabel) (deref l_name)) == 0:i64)))
@@ -356,68 +356,68 @@ fn GameFeatureUtil__m_updateExclusive_1__pS (this p_selectedChoiceLabel)
     local l_hashtable : i64 = (jm_get_0 (GameFeatureChoiceGroups__s_getExclusiveInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_objectArray : i64 = (jm_getKeysAsArray_1__hO (HashtableUtil__s_getInstance_0) (deref l_hashtable))
+    local l_objectArray : i64 = (jm_getKeysAsArray_1__hO__xABHashtable (HashtableUtil__s_getInstance_0) (deref l_hashtable))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_basicArrayList : i64 = 0:i64
     local l_anyType : i64 = 0:i64
     local l_size : i64 = (jr_alen (deref l_objectArray))
     local l_index : i64 = 0:i64
-    local jfirst_N78590 : bool = true
+    local jfirst_N78641 : bool = true
     loop ()
-        if (not (deref jfirst_N78590))
+        if (not (deref jfirst_N78641))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N78590 = false
+        jfirst_N78641 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_anyType = (jr_aget (deref l_objectArray) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        l_basicArrayList = (jm_get_1__hO (deref l_hashtable) (deref l_anyType))
+        l_basicArrayList = (jm_get_1__hO__xAny (deref l_hashtable) (deref l_anyType))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_updateExclusiveList_2__hOO this (deref l_gameFeature) (deref l_basicArrayList))
+        (jm_updateExclusiveList_2__hOO__xFeature_BasicArrayList this (deref l_gameFeature) (deref l_basicArrayList))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GameFeatureUtil__m_updateExclusiveList_2__pOO i64 i64 i64 -> i64
-fn GameFeatureUtil__m_updateExclusiveList_2__pOO (this p_gameFeature p_list)
+# jsig GameFeatureUtil__m_updateExclusiveList_2__pOO__xFeature_BasicArrayList i64 i64 i64 -> i64
+fn GameFeatureUtil__m_updateExclusiveList_2__pOO__xFeature_BasicArrayList (this p_gameFeature p_list)
     returning i64
     let this = (jI this)
     let p_gameFeature = (jI p_gameFeature)
     let p_list = (jI p_list)
     local l_gameFeature : i64 = p_gameFeature
     local l_list : i64 = p_list
-    if (jt (jm_contains_1__hO (deref l_list) (deref l_gameFeature)))
+    if (jt (jm_contains_1__hO__xFeature (deref l_list) (deref l_gameFeature)))
         local l_features : i64 = (Features__s_getInstance_0)
         if ((deref jexc) != 0:i64)
             return 0:i64
-        local l_addIndex : i64 = (jm_indexOf_1__hO (deref l_list) (deref l_gameFeature))
+        local l_addIndex : i64 = (jm_indexOf_1__hO__xFeature (deref l_list) (deref l_gameFeature))
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_size : i64 = (jm_size_0 (deref l_list))
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_index : i64 = 0:i64
-        local jfirst_N79033 : bool = true
+        local jfirst_N79084 : bool = true
         loop ()
-            if (not (deref jfirst_N79033))
+            if (not (deref jfirst_N79084))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N79033 = false
+            jfirst_N79084 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             if (jt (jb ((deref l_addIndex) != (deref l_index))))
-                (jm_remove_1__hO (deref l_features) (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index)))
+                (jm_remove_1__hO__xFeature (deref l_features) (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index)))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
             else
-                (jm_add_1__hO (deref l_features) (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index)))
+                (jm_add_1__hO__xFeature (deref l_features) (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index)))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;

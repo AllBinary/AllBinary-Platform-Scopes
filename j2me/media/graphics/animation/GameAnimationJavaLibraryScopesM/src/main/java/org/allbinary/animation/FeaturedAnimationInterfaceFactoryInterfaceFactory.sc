@@ -96,12 +96,12 @@ fn FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3__pSII (
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N69182 : bool = true
+    local jfirst_N69194 : bool = true
     loop ()
-        if (not (deref jfirst_N69182))
+        if (not (deref jfirst_N69194))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N69182 = false
+        jfirst_N69194 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_featureInterface : i64 = (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index))
@@ -153,19 +153,19 @@ fn FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfa
     local l_featureInterface : i64 = 0:i64
     local l_animationInterfaceFactoryInterface : i64 = 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N70174 : bool = true
+    local jfirst_N70186 : bool = true
     loop ()
-        if (not (deref jfirst_N70174))
+        if (not (deref jfirst_N70186))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N70174 = false
+        jfirst_N70186 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_featureInterface = (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_isFeature_0 (deref l_featureInterface)))
-            (jm_add_1__hO (deref l_resourceTypeAvailableList) (deref l_featureInterface))
+            (jm_add_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface (deref l_resourceTypeAvailableList) (deref l_featureInterface))
             if ((deref jexc) != 0:i64)
                 break;
             l_animationInterfaceFactoryInterface = (jm_getBasicAnimationInterfaceFactoryInstance_1__hS (deref l_featureInterface) (deref l_resource))
@@ -205,12 +205,12 @@ fn FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfa
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_index : i64 = 0:i64
-        local jfirst_N71419 : bool = true
+        local jfirst_N71431 : bool = true
         loop ()
-            if (not (deref jfirst_N71419))
+            if (not (deref jfirst_N71431))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N71419 = false
+            jfirst_N71431 = false
             if (not (jt (jb ((deref l_index) < (deref l_size2)))))
                 break;
             (jm_append_1__hS (deref l_stringBuffer) (jm_toString_0 (jm_get_1__hI (deref l_resourceTypeAvailableList) (deref l_index))))
@@ -229,12 +229,12 @@ fn FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfa
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_index : i64 = 0:i64
-        local jfirst_N71660 : bool = true
+        local jfirst_N71672 : bool = true
         loop ()
-            if (not (deref jfirst_N71660))
+            if (not (deref jfirst_N71672))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N71660 = false
+            jfirst_N71672 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             (jm_append_1__hS (deref l_stringBuffer) (jgetf_NEW_LINE (CommonSeps__s_getInstance_0)))
@@ -244,7 +244,7 @@ fn FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfa
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jm_isFeature_0 (deref l_featureInterface)))
-                (jm_append_1__hS (deref l_stringBuffer) (jm_toString_1__hO (StringUtil__s_getInstance_0) (deref l_featureInterface)))
+                (jm_append_1__hS (deref l_stringBuffer) (jm_toString_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface (StringUtil__s_getInstance_0) (deref l_featureInterface)))
                 if ((deref jexc) != 0:i64)
                     break;
                 (jm_append_1__hS (deref l_stringBuffer) (deref l_HAS_KEY))
@@ -269,12 +269,12 @@ fn FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfa
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_index : i64 = 0:i64
-        local jfirst_N70538 : bool = true
+        local jfirst_N70550 : bool = true
         loop ()
-            if (not (deref jfirst_N70538))
+            if (not (deref jfirst_N70550))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N70538 = false
+            jfirst_N70550 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             l_featureInterface = (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index))

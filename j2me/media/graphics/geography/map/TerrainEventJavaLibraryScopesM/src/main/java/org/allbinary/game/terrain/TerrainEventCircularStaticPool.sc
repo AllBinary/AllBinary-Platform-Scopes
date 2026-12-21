@@ -73,12 +73,12 @@ fn TerrainEventCircularStaticPool__s_getInstance_0 ()
 fn TerrainEventCircularStaticPool__m_init_0 (this)
     returning i64
     let this = (jI this)
-    (jm_initAllBinaryEventCircularPool_1__hO (TerrainEventCircularStaticPool__uget_EVENT_POOL this) (TerrainEventFactory__new_0))
+    (jm_initAllBinaryEventCircularPool_1__hO__xTerrainEventFactory (TerrainEventCircularStaticPool__uget_EVENT_POOL this) (TerrainEventFactory__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig TerrainEventCircularStaticPool__m_getNext_1__pO i64 i64 -> i64
-fn TerrainEventCircularStaticPool__m_getNext_1__pO (this p_basicTerrainInfo)
+# jsig TerrainEventCircularStaticPool__m_getNext_1__pO__xBasicTerrainInfo i64 i64 -> i64
+fn TerrainEventCircularStaticPool__m_getNext_1__pO__xBasicTerrainInfo (this p_basicTerrainInfo)
     returning i64
     let this = (jI this)
     let p_basicTerrainInfo = (jI p_basicTerrainInfo)
@@ -86,7 +86,7 @@ fn TerrainEventCircularStaticPool__m_getNext_1__pO (this p_basicTerrainInfo)
     local l_trackingEvent : i64 = (jm_getNextInstance_0 (TerrainEventCircularStaticPool__uget_EVENT_POOL this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setBasicTerrainInfoForCircularStaticPool_1__hO (deref l_trackingEvent) (deref l_basicTerrainInfo))
+    (jm_setBasicTerrainInfoForCircularStaticPool_1__hO__xBasicTerrainInfo (deref l_trackingEvent) (deref l_basicTerrainInfo))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_trackingEvent)

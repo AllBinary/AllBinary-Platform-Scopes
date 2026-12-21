@@ -46,7 +46,7 @@ fn CompoundTransform__init_1 (this p_transformInfoInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (CompoundTransform__initFields this)
-    (jm_setURIResolver_1__hO this (StoreUriResolver__new_2 (jm_getTransformInfoInterface_0 this) (jm_getURIResolver_0 this)))
+    (jm_setURIResolver_1__hO__xURIResolver this (StoreUriResolver__new_2 (jm_getTransformInfoInterface_0 this) (jm_getURIResolver_0 this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_objectConfig : i64 = (CompoundContextTransformInfoObjectConfig__new_3 (CompoundTransform__uget_abeClientInformation this) (jm_getTransformInfoInterface_0 this) (jm_toXmlDoc_0 (jm_getObjectConfigInterface_0 (jm_getTransformInfoInterface_0 this))))
@@ -60,7 +60,7 @@ fn CompoundTransform__init_1 (this p_transformInfoInterface)
     local l_templateInputStream : i64 = (jm_createInputStream_0 (deref l_objectConfig))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setInputStream_1__hO this (deref l_templateInputStream))
+    (jm_setInputStream_1__hO__xInputStream this (deref l_templateInputStream))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

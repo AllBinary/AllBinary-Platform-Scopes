@@ -73,12 +73,12 @@ fn TrackingEventCircularStaticPool__s_getInstance_0 ()
 fn TrackingEventCircularStaticPool__m_init_0 (this)
     returning i64
     let this = (jI this)
-    (jm_initAllBinaryEventCircularPool_1__hO (TrackingEventCircularStaticPool__uget_EVENT_POOL this) (TrackingEventFactory__new_0))
+    (jm_initAllBinaryEventCircularPool_1__hO__xTrackingEventFactory (TrackingEventCircularStaticPool__uget_EVENT_POOL this) (TrackingEventFactory__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig TrackingEventCircularStaticPool__m_getNextInstance_1__pO i64 i64 -> i64
-fn TrackingEventCircularStaticPool__m_getNextInstance_1__pO (this p_layerInterface)
+# jsig TrackingEventCircularStaticPool__m_getNextInstance_1__pO__xAllBinaryLayer i64 i64 -> i64
+fn TrackingEventCircularStaticPool__m_getNextInstance_1__pO__xAllBinaryLayer (this p_layerInterface)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)
@@ -86,7 +86,7 @@ fn TrackingEventCircularStaticPool__m_getNextInstance_1__pO (this p_layerInterfa
     local l_trackingEvent : i64 = (jm_getNextInstance_0 (TrackingEventCircularStaticPool__uget_EVENT_POOL this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayerInterfaceForCircularStaticPool_1__hO (deref l_trackingEvent) (deref l_layerInterface))
+    (jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer (deref l_trackingEvent) (deref l_layerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_trackingEvent)

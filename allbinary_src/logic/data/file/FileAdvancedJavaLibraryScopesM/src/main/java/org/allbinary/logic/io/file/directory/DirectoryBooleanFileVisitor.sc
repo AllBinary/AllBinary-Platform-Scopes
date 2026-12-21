@@ -47,15 +47,15 @@ fn DirectoryBooleanFileVisitor__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig DirectoryBooleanFileVisitor__m_visit_1__pO i64 i64 -> i64
-fn DirectoryBooleanFileVisitor__m_visit_1__pO (this p_anyType)
+# jsig DirectoryBooleanFileVisitor__m_visit_1__pO__xAny i64 i64 -> i64
+fn DirectoryBooleanFileVisitor__m_visit_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
     local l_anyType : i64 = p_anyType
-    return (jm_visit_1__hO this (deref l_anyType))
-# jsig DirectoryBooleanFileVisitor__m_visit_1__pO i64 i64 -> i64
-fn DirectoryBooleanFileVisitor__m_visit_1__pO (this p_file)
+    return (jm_visit_1__hO__xAbFile this (deref l_anyType))
+# jsig DirectoryBooleanFileVisitor__m_visit_1__pO__xAbFile i64 i64 -> i64
+fn DirectoryBooleanFileVisitor__m_visit_1__pO__xAbFile (this p_file)
     returning i64
     let this = (jI this)
     let p_file = (jI p_file)

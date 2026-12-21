@@ -65,8 +65,8 @@ fn ModifierOpenGLESImageProcessor__s_getInstance_0 ()
     returning i64
     (ModifierOpenGLESImageProcessor__clinit)
     return (ModifierOpenGLESImageProcessor__sget_instanceC)
-# jsig ModifierOpenGLESImageProcessor__m_colorMask_5__pODDDD i64 i64 i64 i64 i64 i64 -> i64
-fn ModifierOpenGLESImageProcessor__m_colorMask_5__pODDDD (this p_gl p_red p_green p_blue p_alpha)
+# jsig ModifierOpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float i64 i64 i64 i64 i64 i64 -> i64
+fn ModifierOpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float (this p_gl p_red p_green p_blue p_alpha)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)

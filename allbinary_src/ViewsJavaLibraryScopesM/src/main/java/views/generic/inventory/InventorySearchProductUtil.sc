@@ -75,8 +75,8 @@ fn InventorySearchProductUtil__s_getInstance_0 ()
     returning i64
     (InventorySearchProductUtil__clinit)
     return (InventorySearchProductUtil__sget_instance)
-# jsig InventorySearchProductUtil__m_getProduct_3__pOOS i64 i64 i64 i64 -> i64
-fn InventorySearchProductUtil__m_getProduct_3__pOOS (this p_abeClientInformation p_searchRequest p_product)
+# jsig InventorySearchProductUtil__m_getProduct_3__pOOS__xAbeClientInformationInterface_SearchRequest_String i64 i64 i64 i64 -> i64
+fn InventorySearchProductUtil__m_getProduct_3__pOOS__xAbeClientInformationInterface_SearchRequest_String (this p_abeClientInformation p_searchRequest p_product)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -93,7 +93,7 @@ fn InventorySearchProductUtil__m_getProduct_3__pOOS (this p_abeClientInformation
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_itemInterface) != 0:i64)))
-            local l_viewDocumentInterface : i64 = (TransformStoreDocumentFactory__s_getInstance_1__hO (deref l_searchRequest))
+            local l_viewDocumentInterface : i64 = (TransformStoreDocumentFactory__s_getInstance_1__hO__xSearchRequest (deref l_searchRequest))
             if ((deref jexc) != 0:i64)
                 break;
             (jm_appendChild_1__hU (jm_getBaseNode_0 (deref l_viewDocumentInterface)) (jm_toXmlNode_1__hU (BasicItemView__new_2 (deref l_itemInterface) (BasicArrayListD__new_0)) (jm_getDoc_0 (deref l_viewDocumentInterface))))

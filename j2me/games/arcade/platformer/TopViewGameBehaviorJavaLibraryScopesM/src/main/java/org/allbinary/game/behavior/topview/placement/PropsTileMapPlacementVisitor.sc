@@ -53,8 +53,8 @@ fn PropsTileMapPlacementVisitor__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PropsTileMapPlacementVisitor__m_visit_2__pOA i64 i64 i64 -> i64
-fn PropsTileMapPlacementVisitor__m_visit_2__pOA (this p_lastMap p_mapData)
+# jsig PropsTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA i64 i64 i64 -> i64
+fn PropsTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA (this p_lastMap p_mapData)
     returning i64
     let this = (jI this)
     let p_lastMap = (jI p_lastMap)
@@ -73,27 +73,27 @@ fn PropsTileMapPlacementVisitor__m_visit_2__pOA (this p_lastMap p_mapData)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N70340 : bool = true
+    local jfirst_N70367 : bool = true
     loop ()
-        if (not (deref jfirst_N70340))
+        if (not (deref jfirst_N70367))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N70340 = false
+        jfirst_N70367 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_index2 : i64 = 0:i64
-        local jfirst_N70348 : bool = true
+        local jfirst_N70375 : bool = true
         loop ()
-            if (not (deref jfirst_N70348))
+            if (not (deref jfirst_N70375))
                 l_index2 = (ji ((deref l_index2) + 1:i64))
                 _;
-            jfirst_N70348 = false
+            jfirst_N70375 = false
             if (not (jt (jb ((deref l_index2) < (deref l_size2)))))
                 break;
             if (jt (jb ((jr_aget (jr_aget (deref l_mapArray) (deref l_index)) (deref l_index2)) == 14:i64)))
                 _;
             else
-                (jm_visit2_4__hAAII this (deref l_mapArray) (deref l_mapData) (deref l_index) (deref l_index2))
+                (jm_visit2_4__hAAII__xintAA_intAA_int_int this (deref l_mapArray) (deref l_mapData) (deref l_index) (deref l_index2))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
@@ -189,8 +189,8 @@ fn PropsTileMapPlacementVisitor__m_visit_2__pOA (this p_lastMap p_mapData)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PropsTileMapPlacementVisitor__m_visit2_4__pAAII i64 i64 i64 i64 i64 -> i64
-fn PropsTileMapPlacementVisitor__m_visit2_4__pAAII (this p_mapArray p_mapData p_index p_index2)
+# jsig PropsTileMapPlacementVisitor__m_visit2_4__pAAII__xintAA_intAA_int_int i64 i64 i64 i64 i64 -> i64
+fn PropsTileMapPlacementVisitor__m_visit2_4__pAAII__xintAA_intAA_int_int (this p_mapArray p_mapData p_index p_index2)
     returning i64
     let this = (jI this)
     let p_mapArray = (jI p_mapArray)
@@ -208,12 +208,12 @@ fn PropsTileMapPlacementVisitor__m_visit2_4__pAAII (this p_mapArray p_mapData p_
     local l_countY : i64 = 0:i64
     local l_index3 : i64 = (ji ((deref l_index) - 1:i64))
     local l_index4 : i64 = (ji ((deref l_index2) - 1:i64))
-    local jfirst_N71962 : bool = true
+    local jfirst_N71989 : bool = true
     loop ()
-        if (not (deref jfirst_N71962))
+        if (not (deref jfirst_N71989))
             l_index4 = (ji ((deref l_index4) - 1:i64))
             _;
-        jfirst_N71962 = false
+        jfirst_N71989 = false
         if (not (jt (jb ((deref l_index4) > 0:i64))))
             break;
         l_index3 = (ji ((deref l_index3) - 1:i64))
@@ -222,21 +222,21 @@ fn PropsTileMapPlacementVisitor__m_visit2_4__pAAII (this p_mapArray p_mapData p_
         if (jt (jb ((jt (jb ((jr_aget (jr_aget (deref l_mapArray) (deref l_index3)) (deref l_index4)) != 14:i64))) or (jt (jb ((jr_aget (jr_aget (deref l_mapData) (deref l_index3)) (deref l_index4)) != 0:i64))))))
             if (jt (jb ((jt (jb ((deref l_countX) > 10:i64))) and (jt (jb ((deref l_countY) > 10:i64))))))
                 local l_index5 : i64 = (ji ((deref l_index3) + 1:i64))
-                local jfirst_N72182 : bool = true
+                local jfirst_N72209 : bool = true
                 loop ()
-                    if (not (deref jfirst_N72182))
+                    if (not (deref jfirst_N72209))
                         l_index5 = (ji ((deref l_index5) + 1:i64))
                         _;
-                    jfirst_N72182 = false
+                    jfirst_N72209 = false
                     if (not (jt (jb ((deref l_index5) < (ji ((deref l_index) - 1:i64))))))
                         break;
                     local l_index6 : i64 = (ji ((deref l_index4) + 1:i64))
-                    local jfirst_N72190 : bool = true
+                    local jfirst_N72217 : bool = true
                     loop ()
-                        if (not (deref jfirst_N72190))
+                        if (not (deref jfirst_N72217))
                             l_index6 = (ji ((deref l_index6) + 1:i64))
                             _;
-                        jfirst_N72190 = false
+                        jfirst_N72217 = false
                         if (not (jt (jb ((deref l_index6) < (ji ((deref l_index2) - 1:i64))))))
                             break;
                         if (jt (jb ((jt (jb ((jr_aget (jr_aget (deref l_mapArray) (deref l_index5)) (deref l_index6)) != 14:i64))) or (jt (jb ((jr_aget (jr_aget (deref l_mapData) (deref l_index5)) (deref l_index6)) != 0:i64))))))

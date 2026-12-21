@@ -110,8 +110,8 @@ fn DiveAndDirectionalTrackingAI__new_4 (p_ownerLayerInterface p_artificialIntell
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig DiveAndDirectionalTrackingAI__m_processAI_1__pO i64 i64 -> i64
-fn DiveAndDirectionalTrackingAI__m_processAI_1__pO (this p_allBinaryLayerManager)
+# jsig DiveAndDirectionalTrackingAI__m_processAI_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn DiveAndDirectionalTrackingAI__m_processAI_1__pO__xAllBinaryLayerManager (this p_allBinaryLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)
@@ -125,7 +125,7 @@ fn DiveAndDirectionalTrackingAI__m_processAI_1__pO (this p_allBinaryLayerManager
             return 0:i64
         _;
     if (jt (jnot (DiveAndDirectionalTrackingAI__uget_diveP this)))
-        (jm_target_1__hO this (deref l_allBinaryLayerManager))
+        (jm_target_1__hO__xAllBinaryLayerManager this (deref l_allBinaryLayerManager))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -153,8 +153,8 @@ fn DiveAndDirectionalTrackingAI__m_init_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig DiveAndDirectionalTrackingAI__m_target_1__pO i64 i64 -> i64
-fn DiveAndDirectionalTrackingAI__m_target_1__pO (this p_allBinaryLayerManager)
+# jsig DiveAndDirectionalTrackingAI__m_target_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn DiveAndDirectionalTrackingAI__m_target_1__pO__xAllBinaryLayerManager (this p_allBinaryLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)
@@ -232,7 +232,7 @@ fn DiveAndDirectionalTrackingAI__m_target_1__pO (this p_allBinaryLayerManager)
                     return 0:i64
                 _;
             else
-                (jm_processAI_1__hO (DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface this) (deref l_allBinaryLayerManager))
+                (jm_processAI_1__hO__xAllBinaryLayerManager (DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface this) (deref l_allBinaryLayerManager))
                 if ((deref jexc) != 0:i64)
                     return 0:i64
                 _;
@@ -416,8 +416,8 @@ fn DiveAndDirectionalTrackingAI__m_isBeyondTarget_0 (this)
                         return 0:i64
                 else
                     return 0:i64
-# jsig DiveAndDirectionalTrackingAI__m_onEvent_1__pO i64 i64 -> i64
-fn DiveAndDirectionalTrackingAI__m_onEvent_1__pO (this p_eventObject)
+# jsig DiveAndDirectionalTrackingAI__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn DiveAndDirectionalTrackingAI__m_onEvent_1__pO__xAllBinaryEventObject (this p_eventObject)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
@@ -426,18 +426,18 @@ fn DiveAndDirectionalTrackingAI__m_onEvent_1__pO (this p_eventObject)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig DiveAndDirectionalTrackingAI__m_onMovement_1__pO i64 i64 -> i64
-fn DiveAndDirectionalTrackingAI__m_onMovement_1__pO (this p_trackingEvent)
+# jsig DiveAndDirectionalTrackingAI__m_onMovement_1__pO__xTrackingEvent i64 i64 -> i64
+fn DiveAndDirectionalTrackingAI__m_onMovement_1__pO__xTrackingEvent (this p_trackingEvent)
     returning i64
     let this = (jI this)
     let p_trackingEvent = (jI p_trackingEvent)
     local l_trackingEvent : i64 = p_trackingEvent
-    (jm_add_1__hO (DiveAndDirectionalTrackingAI__uget_list this) (deref l_trackingEvent))
+    (jm_add_1__hO__xTrackingEvent (DiveAndDirectionalTrackingAI__uget_list this) (deref l_trackingEvent))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO i64 i64 -> i64
-fn DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO (this p_destroyedEvent)
+# jsig DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO__xDestroyedEvent i64 i64 -> i64
+fn DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO__xDestroyedEvent (this p_destroyedEvent)
     returning i64
     let this = (jI this)
     let p_destroyedEvent = (jI p_destroyedEvent)
@@ -449,10 +449,13 @@ fn DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO (this p_destroyedEvent)
         (jm_removeListener_1__hO (DestroyedEventHandler__s_getInstance_0) this)
         if ((deref jexc) != 0:i64)
             return 0:i64
+        (jm_clear_0 (DiveAndDirectionalTrackingAI__uget_list this))
+        if ((deref jexc) != 0:i64)
+            return 0:i64
         _;
     return 0:i64
-# jsig DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO i64 i64 -> i64
-fn DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO (this p_lastDirection)
+# jsig DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO__xDirection i64 i64 -> i64
+fn DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO__xDirection (this p_lastDirection)
     returning i64
     let this = (jI this)
     let p_lastDirection = (jI p_lastDirection)

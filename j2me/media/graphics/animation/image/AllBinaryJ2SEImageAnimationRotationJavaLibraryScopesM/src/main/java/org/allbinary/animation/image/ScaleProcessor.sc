@@ -75,8 +75,8 @@ fn ScaleProcessor__s_getInstance_0 ()
     returning i64
     (ScaleProcessor__clinit)
     return (ScaleProcessor__sget_instanceC)
-# jsig ScaleProcessor__m_update_8__pOAAIDDDD i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn ScaleProcessor__m_update_8__pOAAIDDDD (this p_originalImage p_originalImageArray p_ximageToShowArray p_unused p_scaleX p_scaleY p_maxScaleX p_maxScaleY)
+# jsig ScaleProcessor__m_update_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn ScaleProcessor__m_update_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float (this p_originalImage p_originalImageArray p_ximageToShowArray p_unused p_scaleX p_scaleY p_maxScaleX p_maxScaleY)
     returning i64
     let this = (jI this)
     let p_originalImage = (jI p_originalImage)
@@ -96,7 +96,7 @@ fn ScaleProcessor__m_update_8__pOAAIDDDD (this p_originalImage p_originalImageAr
     local l_maxScaleX : i64 = p_maxScaleX
     local l_maxScaleY : i64 = p_maxScaleY
     loop ()
-        (jm_scale2_8__hOAAIDDDD (ScaleProcessor__uget_imageScaleUtil this) (deref l_originalImage) (deref l_originalImageArray) (deref l_ximageToShowArray) (deref l_unused) (deref l_scaleX) (deref l_scaleY) (deref l_maxScaleX) (deref l_maxScaleY))
+        (jm_scale2_8__hOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float (ScaleProcessor__uget_imageScaleUtil this) (deref l_originalImage) (deref l_originalImageArray) (deref l_ximageToShowArray) (deref l_unused) (deref l_scaleX) (deref l_scaleY) (deref l_maxScaleX) (deref l_maxScaleY))
         if ((deref jexc) != 0:i64)
             break;
         break;

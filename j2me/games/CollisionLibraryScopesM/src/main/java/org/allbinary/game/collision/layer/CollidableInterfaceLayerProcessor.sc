@@ -47,8 +47,8 @@ fn CollidableInterfaceLayerProcessor__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CollidableInterfaceLayerProcessor__m_processAt_3__pOOI i64 i64 i64 i64 -> i64
-fn CollidableInterfaceLayerProcessor__m_processAt_3__pOOI (this p_allBinaryLayerManager p_layerInterface p_index)
+# jsig CollidableInterfaceLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int i64 i64 i64 i64 -> i64
+fn CollidableInterfaceLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int (this p_allBinaryLayerManager p_layerInterface p_index)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)
@@ -58,14 +58,14 @@ fn CollidableInterfaceLayerProcessor__m_processAt_3__pOOI (this p_allBinaryLayer
     local l_layerInterface : i64 = p_layerInterface
     local l_index : i64 = p_index
     local l_collidableInterfaceCompositeInterface : i64 = (deref l_layerInterface)
-    if (jt (jm_isCollidable_1__hO (jm_getCollidableInferface_0 (deref l_collidableInterfaceCompositeInterface)) (deref l_collidableInterfaceCompositeInterface)))
+    if (jt (jm_isCollidable_1__hO__xCollidableCompositeLayer (jm_getCollidableInferface_0 (deref l_collidableInterfaceCompositeInterface)) (deref l_collidableInterfaceCompositeInterface)))
         (jm_process_3__hUOI (AllBinaryCollisionManager__s_getInstance_0) (jm_getLayerManager_0 this) (deref l_collidableInterfaceCompositeInterface) (deref l_index))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     return 0:i64
-# jsig CollidableInterfaceLayerProcessor__m_isProcessorLayer_1__pO i64 i64 -> i64
-fn CollidableInterfaceLayerProcessor__m_isProcessorLayer_1__pO (this p_layerInterface)
+# jsig CollidableInterfaceLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer i64 i64 -> i64
+fn CollidableInterfaceLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer (this p_layerInterface)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)

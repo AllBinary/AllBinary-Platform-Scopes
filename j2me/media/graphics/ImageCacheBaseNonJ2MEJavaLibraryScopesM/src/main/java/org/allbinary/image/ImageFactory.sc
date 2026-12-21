@@ -83,23 +83,23 @@ fn ImageFactory__m_createImage_3__pSII (this p_caller p_width p_height)
     local l_width : i64 = p_width
     local l_height : i64 = p_height
     return (Image__s_createImageWH_2__hII (deref l_width) (deref l_height))
-# jsig ImageFactory__m_createImageFromInputStream_2__pOO i64 i64 i64 -> i64
-fn ImageFactory__m_createImageFromInputStream_2__pOO (this p_key p_inputStream)
+# jsig ImageFactory__m_createImageFromInputStream_2__pOO__xAny_InputStream i64 i64 i64 -> i64
+fn ImageFactory__m_createImageFromInputStream_2__pOO__xAny_InputStream (this p_key p_inputStream)
     returning i64
     let this = (jI this)
     let p_key = (jI p_key)
     let p_inputStream = (jI p_inputStream)
     local l_key : i64 = p_key
     local l_inputStream : i64 = p_inputStream
-    local l_image : i64 = (Image__s_createImageFromInputStream_1__hO (deref l_inputStream))
+    local l_image : i64 = (Image__s_createImageFromInputStream_1__hO__xInputStream (deref l_inputStream))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_image)
-# jsig ImageFactory__m_createImageFromInputStream_1__pO i64 i64 -> i64
-fn ImageFactory__m_createImageFromInputStream_1__pO (this p_inputStream)
+# jsig ImageFactory__m_createImageFromInputStream_1__pO__xInputStream i64 i64 -> i64
+fn ImageFactory__m_createImageFromInputStream_1__pO__xInputStream (this p_inputStream)
     returning i64
     let this = (jI this)
     let p_inputStream = (jI p_inputStream)
     local l_inputStream : i64 = p_inputStream
-    return (Image__s_createImageFromInputStream_1__hO (deref l_inputStream))
+    return (Image__s_createImageFromInputStream_1__hO__xInputStream (deref l_inputStream))
 

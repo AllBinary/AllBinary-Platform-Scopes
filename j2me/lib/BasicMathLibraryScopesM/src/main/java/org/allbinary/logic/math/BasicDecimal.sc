@@ -104,8 +104,8 @@ fn BasicDecimal__m_setlong_1__pL (this p_value)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicDecimal__m_set_1__pO i64 i64 -> i64
-fn BasicDecimal__m_set_1__pO (this p_bigDecimal)
+# jsig BasicDecimal__m_set_1__pO__xBasicDecimal i64 i64 -> i64
+fn BasicDecimal__m_set_1__pO__xBasicDecimal (this p_bigDecimal)
     returning i64
     let this = (jI this)
     let p_bigDecimal = (jI p_bigDecimal)
@@ -139,8 +139,8 @@ fn BasicDecimal__m_addlong_1__pL (this p_value)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicDecimal__m_add_1__pO i64 i64 -> i64
-fn BasicDecimal__m_add_1__pO (this p_bigDecimal)
+# jsig BasicDecimal__m_add_1__pO__xBasicDecimal i64 i64 -> i64
+fn BasicDecimal__m_add_1__pO__xBasicDecimal (this p_bigDecimal)
     returning i64
     let this = (jI this)
     let p_bigDecimal = (jI p_bigDecimal)
@@ -174,8 +174,8 @@ fn BasicDecimal__m_subtractlong_1__pL (this p_value)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicDecimal__m_subtract_1__pO i64 i64 -> i64
-fn BasicDecimal__m_subtract_1__pO (this p_bigDecimal)
+# jsig BasicDecimal__m_subtract_1__pO__xBasicDecimal i64 i64 -> i64
+fn BasicDecimal__m_subtract_1__pO__xBasicDecimal (this p_bigDecimal)
     returning i64
     let this = (jI this)
     let p_bigDecimal = (jI p_bigDecimal)
@@ -209,8 +209,8 @@ fn BasicDecimal__m_multiplylong_1__pL (this p_value)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicDecimal__m_multiply_1__pO i64 i64 -> i64
-fn BasicDecimal__m_multiply_1__pO (this p_bigDecimal)
+# jsig BasicDecimal__m_multiply_1__pO__xBasicDecimal i64 i64 -> i64
+fn BasicDecimal__m_multiply_1__pO__xBasicDecimal (this p_bigDecimal)
     returning i64
     let this = (jI this)
     let p_bigDecimal = (jI p_bigDecimal)
@@ -244,8 +244,8 @@ fn BasicDecimal__m_dividelong_1__pL (this p_value)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicDecimal__m_divide_1__pO i64 i64 -> i64
-fn BasicDecimal__m_divide_1__pO (this p_bigDecimal)
+# jsig BasicDecimal__m_divide_1__pO__xBasicDecimal i64 i64 -> i64
+fn BasicDecimal__m_divide_1__pO__xBasicDecimal (this p_bigDecimal)
     returning i64
     let this = (jI this)
     let p_bigDecimal = (jI p_bigDecimal)

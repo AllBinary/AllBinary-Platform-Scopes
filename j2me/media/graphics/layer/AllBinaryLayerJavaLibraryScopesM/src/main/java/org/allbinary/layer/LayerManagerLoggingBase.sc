@@ -46,15 +46,15 @@ fn LayerManagerLoggingBase__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig LayerManagerLoggingBase__m_append_1__pO i64 i64 -> i64
-fn LayerManagerLoggingBase__m_append_1__pO (this p_layerInterface)
+# jsig LayerManagerLoggingBase__m_append_1__pO__xAllBinaryLayer i64 i64 -> i64
+fn LayerManagerLoggingBase__m_append_1__pO__xAllBinaryLayer (this p_layerInterface)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)
     local l_layerInterface : i64 = p_layerInterface
     return 0:i64
-# jsig LayerManagerLoggingBase__m_appendAt_2__pOI i64 i64 i64 -> i64
-fn LayerManagerLoggingBase__m_appendAt_2__pOI (this p_layerInterface p_index)
+# jsig LayerManagerLoggingBase__m_appendAt_2__pOI__xAllBinaryLayer_int i64 i64 i64 -> i64
+fn LayerManagerLoggingBase__m_appendAt_2__pOI__xAllBinaryLayer_int (this p_layerInterface p_index)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)
@@ -62,15 +62,15 @@ fn LayerManagerLoggingBase__m_appendAt_2__pOI (this p_layerInterface p_index)
     local l_layerInterface : i64 = p_layerInterface
     local l_index : i64 = p_index
     return 0:i64
-# jsig LayerManagerLoggingBase__m_remove_1__pO i64 i64 -> i64
-fn LayerManagerLoggingBase__m_remove_1__pO (this p_layerInterface)
+# jsig LayerManagerLoggingBase__m_remove_1__pO__xAllBinaryLayer i64 i64 -> i64
+fn LayerManagerLoggingBase__m_remove_1__pO__xAllBinaryLayer (this p_layerInterface)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)
     local l_layerInterface : i64 = p_layerInterface
     return 0:i64
-# jsig LayerManagerLoggingBase__m_removeResult_3__pOOZ i64 i64 i64 i64 -> i64
-fn LayerManagerLoggingBase__m_removeResult_3__pOOZ (this p_layerManager p_layerInterface p_result)
+# jsig LayerManagerLoggingBase__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean i64 i64 i64 i64 -> i64
+fn LayerManagerLoggingBase__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean (this p_layerManager p_layerInterface p_result)
     returning i64
     let this = (jI this)
     let p_layerManager = (jI p_layerManager)

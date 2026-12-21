@@ -92,8 +92,8 @@ fn VectorToImageArrayRotationAnimationFactory__m_getAngleIncrement_0 (this)
     returning i64
     let this = (jI this)
     return (VectorToImageArrayRotationAnimationFactory__uget_angleIncrement this)
-# jsig VectorToImageArrayRotationAnimationFactory__m_setInitialScale_1__pO i64 i64 -> i64
-fn VectorToImageArrayRotationAnimationFactory__m_setInitialScale_1__pO (this p_scaleProperties)
+# jsig VectorToImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties i64 i64 -> i64
+fn VectorToImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties (this p_scaleProperties)
     returning i64
     let this = (jI this)
     let p_scaleProperties = (jI p_scaleProperties)

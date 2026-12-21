@@ -54,13 +54,13 @@ fn LogBuffer__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig LogBuffer__m_add_1__pO i64 i64 -> i64
-fn LogBuffer__m_add_1__pO (this p_log)
+# jsig LogBuffer__m_add_1__pO__xLog i64 i64 -> i64
+fn LogBuffer__m_add_1__pO__xLog (this p_log)
     returning i64
     let this = (jI this)
     let p_log = (jI p_log)
     local l_log : i64 = p_log
-    (jm_add_1__hO (LogBuffer__uget_logEntryVector this) (deref l_log))
+    (jm_add_1__hO__xLog (LogBuffer__uget_logEntryVector this) (deref l_log))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -83,7 +83,7 @@ fn LogBuffer__m_logAll_0 (this)
         local l_log : i64 = (jm_get_1__hI (LogBuffer__uget_logEntryVector this) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_putL_1__hO (LogBuffer__uget_logUtil this) (deref l_log))
+        (jm_putL_1__hO__xLog (LogBuffer__uget_logUtil this) (deref l_log))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

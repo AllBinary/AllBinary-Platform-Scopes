@@ -71,8 +71,8 @@ fn PathAnimation__new_2 (p_pathFindingLayer p_linePathAnimation)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PathAnimation__m_setAllBinaryGameLayerManager_1__pO i64 i64 -> i64
-fn PathAnimation__m_setAllBinaryGameLayerManager_1__pO (this p_allBinaryGameLayerManager)
+# jsig PathAnimation__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager i64 i64 -> i64
+fn PathAnimation__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this p_allBinaryGameLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryGameLayerManager = (jI p_allBinaryGameLayerManager)
@@ -84,8 +84,8 @@ fn PathAnimation__m_nextFrame_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig PathAnimation__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn PathAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig PathAnimation__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn PathAnimation__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -121,12 +121,12 @@ fn PathAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
                 local l_point : i64 = 0:i64
                 local l_start : i64 = (ji ((deref l_size) - 2:i64))
                 local l_index : i64 = 0:i64
-                local jfirst_N76923 : bool = true
+                local jfirst_N76944 : bool = true
                 loop ()
-                    if (not (deref jfirst_N76923))
+                    if (not (deref jfirst_N76944))
                         l_index = (ji ((deref l_index) + 1:i64))
                         _;
-                    jfirst_N76923 = false
+                    jfirst_N76944 = false
                     if (not (jt (jb ((deref l_index) < (ji ((deref l_size) - 1:i64))))))
                         break;
                     if (jt (jb ((deref l_index) == (deref l_start))))
@@ -138,7 +138,7 @@ fn PathAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
                             break;
                         _;
                     else
-                        if (jt (jm_isVisited_1__hO (deref l_geographicMapCellHistory) (deref l_geographicMapCellPosition)))
+                        if (jt (jm_isVisited_1__hO__xGeographicMapCellPosition (deref l_geographicMapCellHistory) (deref l_geographicMapCellPosition)))
                             (jm_setBasicColorP_1__hO this (PathAnimation__uget_endColor this))
                             if ((deref jexc) != 0:i64)
                                 break;
@@ -167,7 +167,7 @@ fn PathAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
                     l_nextPoint = (jm_getMidPoint_0 (deref l_geographicMapCellPosition))
                     if ((deref jexc) != 0:i64)
                         break;
-                    (jm_paint_4__hOOOO (PathAnimation__uget_linePathAnimation this) (deref l_graphics) (deref l_point) (deref l_nextPoint) (deref l_tiledLayer))
+                    (jm_paint_4__hOOOO__xGraphics_GPoint_GPoint_AllBinaryTiledLayer (PathAnimation__uget_linePathAnimation this) (deref l_graphics) (deref l_point) (deref l_nextPoint) (deref l_tiledLayer))
                     if ((deref jexc) != 0:i64)
                         break;
                     repeat;

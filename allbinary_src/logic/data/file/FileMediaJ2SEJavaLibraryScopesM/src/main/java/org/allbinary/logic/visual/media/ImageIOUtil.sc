@@ -38,7 +38,7 @@ fn ImageIOUtil__s_read_1__pO (p_file)
     let p_file = (jI p_file)
     (ImageIOUtil__clinit)
     local l_file : i64 = p_file
-    return (ImageIO__s_read_1__hU (AbFileNativeUtil__s_get_1__hO (deref l_file)))
+    return (ImageIO__s_read_1__hU (AbFileNativeUtil__s_get_1__hO__xAbFile (deref l_file)))
 # jsig ImageIOUtil__s_write_3__pOSO i64 i64 i64 -> i64
 fn ImageIOUtil__s_write_3__pOSO (p_renderedImage p_name p_file)
     returning i64
@@ -49,5 +49,5 @@ fn ImageIOUtil__s_write_3__pOSO (p_renderedImage p_name p_file)
     local l_renderedImage : i64 = p_renderedImage
     local l_name : i64 = p_name
     local l_file : i64 = p_file
-    return (ImageIO__s_write_3__hOSU (deref l_renderedImage) (deref l_name) (AbFileNativeUtil__s_get_1__hO (deref l_file)))
+    return (ImageIO__s_write_3__hOSU (deref l_renderedImage) (deref l_name) (AbFileNativeUtil__s_get_1__hO__xAbFile (deref l_file)))
 

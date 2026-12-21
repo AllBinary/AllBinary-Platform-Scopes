@@ -69,8 +69,8 @@ fn SWTJOGLProcessor__s_getInstance_0 ()
     returning i64
     (SWTJOGLProcessor__clinit)
     return (SWTJOGLProcessor__sget_instance)
-# jsig SWTJOGLProcessor__m_init_2__pOO i64 i64 i64 -> i64
-fn SWTJOGLProcessor__m_init_2__pOO (this p_display p_comp)
+# jsig SWTJOGLProcessor__m_init_2__pOO__xAny_Any i64 i64 i64 -> i64
+fn SWTJOGLProcessor__m_init_2__pOO__xAny_Any (this p_display p_comp)
     returning i64
     let this = (jI this)
     let p_display = (jI p_display)
@@ -83,8 +83,8 @@ fn SWTJOGLProcessor__m_isHolderCreated_0 (this)
     returning i64
     let this = (jI this)
     return (jgetf_isCreated (SWTJOGLProcessor__uget_glHolder this))
-# jsig SWTJOGLProcessor__m_setRenderer_1__pO i64 i64 -> i64
-fn SWTJOGLProcessor__m_setRenderer_1__pO (this p_renderer)
+# jsig SWTJOGLProcessor__m_setRenderer_1__pO__xAny i64 i64 -> i64
+fn SWTJOGLProcessor__m_setRenderer_1__pO__xAny (this p_renderer)
     returning i64
     let this = (jI this)
     let p_renderer = (jI p_renderer)
@@ -105,8 +105,8 @@ fn SWTJOGLProcessor__m_onSurfaceCreated_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO i64 i64 -> i64
-fn SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO (this p_event)
+# jsig SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO__xAny i64 i64 -> i64
+fn SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO__xAny (this p_event)
     returning i64
     let this = (jI this)
     let p_event = (jI p_event)
@@ -131,8 +131,8 @@ fn SWTJOGLProcessor__m_addListener_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig SWTJOGLProcessor__m_addListeners_1__pO i64 i64 -> i64
-fn SWTJOGLProcessor__m_addListeners_1__pO (this p_midlet)
+# jsig SWTJOGLProcessor__m_addListeners_1__pO__xMIDlet i64 i64 -> i64
+fn SWTJOGLProcessor__m_addListeners_1__pO__xMIDlet (this p_midlet)
     returning i64
     let this = (jI this)
     let p_midlet = (jI p_midlet)
@@ -159,15 +159,15 @@ fn SWTJOGLProcessor__m_setCustom_3__pIID (this p_width p_height p_ratio)
     local l_height : i64 = p_height
     local l_ratio : i64 = p_ratio
     return 0:i64
-# jsig SWTJOGLProcessor__m_setRatioProcessor_1__pO i64 i64 -> i64
-fn SWTJOGLProcessor__m_setRatioProcessor_1__pO (this p_ratioProcessor)
+# jsig SWTJOGLProcessor__m_setRatioProcessor_1__pO__xRatioProcessor i64 i64 -> i64
+fn SWTJOGLProcessor__m_setRatioProcessor_1__pO__xRatioProcessor (this p_ratioProcessor)
     returning i64
     let this = (jI this)
     let p_ratioProcessor = (jI p_ratioProcessor)
     local l_ratioProcessor : i64 = p_ratioProcessor
     return 0:i64
-# jsig SWTJOGLProcessor__m_charWidth_2__pOC i64 i64 i64 -> i64
-fn SWTJOGLProcessor__m_charWidth_2__pOC (this p_font p_ch)
+# jsig SWTJOGLProcessor__m_charWidth_2__pOC__xFont_char i64 i64 i64 -> i64
+fn SWTJOGLProcessor__m_charWidth_2__pOC__xFont_char (this p_font p_ch)
     returning i64
     let this = (jI this)
     let p_font = (jI p_font)
@@ -178,8 +178,8 @@ fn SWTJOGLProcessor__m_charWidth_2__pOC (this p_font p_ch)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig SWTJOGLProcessor__m_charsWidth_4__pOAII i64 i64 i64 i64 i64 -> i64
-fn SWTJOGLProcessor__m_charsWidth_4__pOAII (this p_font p_ch p_offset p_length)
+# jsig SWTJOGLProcessor__m_charsWidth_4__pOAII__xFont_charA_int_int i64 i64 i64 i64 i64 -> i64
+fn SWTJOGLProcessor__m_charsWidth_4__pOAII__xFont_charA_int_int (this p_font p_ch p_offset p_length)
     returning i64
     let this = (jI this)
     let p_font = (jI p_font)
@@ -194,8 +194,8 @@ fn SWTJOGLProcessor__m_charsWidth_4__pOAII (this p_font p_ch p_offset p_length)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig SWTJOGLProcessor__m_stringWidth_2__pOS i64 i64 i64 -> i64
-fn SWTJOGLProcessor__m_stringWidth_2__pOS (this p_font p_str)
+# jsig SWTJOGLProcessor__m_stringWidth_2__pOS__xFont_String i64 i64 i64 -> i64
+fn SWTJOGLProcessor__m_stringWidth_2__pOS__xFont_String (this p_font p_str)
     returning i64
     let this = (jI this)
     let p_font = (jI p_font)
@@ -206,8 +206,8 @@ fn SWTJOGLProcessor__m_stringWidth_2__pOS (this p_font p_str)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig SWTJOGLProcessor__m_substringWidth_4__pOSII i64 i64 i64 i64 i64 -> i64
-fn SWTJOGLProcessor__m_substringWidth_4__pOSII (this p_font p_str p_offset p_len)
+# jsig SWTJOGLProcessor__m_substringWidth_4__pOSII__xFont_String_int_int i64 i64 i64 i64 i64 -> i64
+fn SWTJOGLProcessor__m_substringWidth_4__pOSII__xFont_String_int_int (this p_font p_str p_offset p_len)
     returning i64
     let this = (jI this)
     let p_font = (jI p_font)
@@ -247,8 +247,8 @@ fn SWTJOGLProcessor_1__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig SWTJOGLProcessor_1__m_run_1__pO i64 i64 -> i64
-fn SWTJOGLProcessor_1__m_run_1__pO (this p_renderer)
+# jsig SWTJOGLProcessor_1__m_run_1__pO__xAny i64 i64 -> i64
+fn SWTJOGLProcessor_1__m_run_1__pO__xAny (this p_renderer)
     returning i64
     let this = (jI this)
     let p_renderer = (jI p_renderer)

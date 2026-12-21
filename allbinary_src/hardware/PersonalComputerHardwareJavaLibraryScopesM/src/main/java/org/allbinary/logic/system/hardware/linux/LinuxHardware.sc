@@ -100,10 +100,10 @@ fn LinuxHardware__init_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_cpu) != 0:i64)))
-        (jm_add_1__hO (LinuxHardware__uget_cpuInterfaceVector this) (deref l_cpu))
+        (jm_add_1__hO__xCpu (LinuxHardware__uget_cpuInterfaceVector this) (deref l_cpu))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_add_1__hO (LinuxHardware__uget_componentInterfaceVector this) (deref l_cpu))
+        (jm_add_1__hO__xCpu (LinuxHardware__uget_componentInterfaceVector this) (deref l_cpu))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -130,7 +130,7 @@ fn LinuxHardware__m_init_1__pS (this p_filePath)
     local l_filePath : i64 = p_filePath
     local l_lineNumberReader : i64 = 0:i64
     loop ()
-        (jm_init_2__hOS this (deref l_lineNumberReader) (deref l_filePath))
+        (jm_init_2__hOS__xLineNumberReader_String this (deref l_lineNumberReader) (deref l_filePath))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -149,8 +149,8 @@ fn LinuxHardware__m_init_1__pS (this p_filePath)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig LinuxHardware__m_init_2__pOS i64 i64 i64 -> i64
-fn LinuxHardware__m_init_2__pOS (this p_lineNumberReader p_filePath)
+# jsig LinuxHardware__m_init_2__pOS__xLineNumberReader_String i64 i64 i64 -> i64
+fn LinuxHardware__m_init_2__pOS__xLineNumberReader_String (this p_lineNumberReader p_filePath)
     returning i64
     let this = (jI this)
     let p_lineNumberReader = (jI p_lineNumberReader)
@@ -283,7 +283,7 @@ fn LinuxHardware__m_init_2__pOS (this p_lineNumberReader p_filePath)
                     if ((deref jexc) != 0:i64)
                         break;
                     if (jt (jb ((deref l_componentInterface) != 0:i64)))
-                        (jm_add_1__hO (LinuxHardware__uget_componentInterfaceVector this) (deref l_componentInterface))
+                        (jm_add_1__hO__xHardwareComponentInterface (LinuxHardware__uget_componentInterfaceVector this) (deref l_componentInterface))
                         if ((deref jexc) != 0:i64)
                             break;
                         _;
@@ -304,7 +304,7 @@ fn LinuxHardware__m_init_2__pOS (this p_lineNumberReader p_filePath)
         if ((deref jexc) != 0:i64)
             break;
         break;
-    local jsave_N91296 : i64 = (deref jexc)
+    local jsave_N91345 : i64 = (deref jexc)
     jexc = 0:i64
     if (jt (jb ((deref l_lineNumberReader) != 0:i64)))
         (jm_close_0 (deref l_lineNumberReader))
@@ -312,7 +312,7 @@ fn LinuxHardware__m_init_2__pOS (this p_lineNumberReader p_filePath)
             return 0:i64
         _;
     if ((deref jexc) == 0:i64)
-        jexc = (deref jsave_N91296)
+        jexc = (deref jsave_N91345)
         _;
     if ((deref jexc) != 0:i64)
         return 0:i64
@@ -412,12 +412,12 @@ fn LinuxHardware__m_toString_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N94618 : bool = true
+    local jfirst_N94667 : bool = true
     loop ()
-        if (not (deref jfirst_N94618))
+        if (not (deref jfirst_N94667))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N94618 = false
+        jfirst_N94667 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_componentInterface : i64 = (jm_get_1__hI (LinuxHardware__uget_componentInterfaceVector this) (deref l_index))
@@ -442,15 +442,15 @@ fn LinuxHardware__m_toString_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jm_toString_0 (deref l_hardwareBuffer))
-# jsig LinuxHardware__m_compareTo_1__pO i64 i64 -> i64
-fn LinuxHardware__m_compareTo_1__pO (this p_hardwareInterface)
+# jsig LinuxHardware__m_compareTo_1__pO__xHardwareInterface i64 i64 -> i64
+fn LinuxHardware__m_compareTo_1__pO__xHardwareInterface (this p_hardwareInterface)
     returning i64
     let this = (jI this)
     let p_hardwareInterface = (jI p_hardwareInterface)
     local l_hardwareInterface : i64 = p_hardwareInterface
     return 1:i64
-# jsig LinuxHardware__m_difference_1__pO i64 i64 -> i64
-fn LinuxHardware__m_difference_1__pO (this p_hardwareInterface)
+# jsig LinuxHardware__m_difference_1__pO__xHardwareInterface i64 i64 -> i64
+fn LinuxHardware__m_difference_1__pO__xHardwareInterface (this p_hardwareInterface)
     returning i64
     let this = (jI this)
     let p_hardwareInterface = (jI p_hardwareInterface)

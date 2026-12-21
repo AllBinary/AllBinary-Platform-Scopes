@@ -111,14 +111,14 @@ fn PlayerGameNotificationHud__new_4 (p_location p_direction p_bufferZone p_basic
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PlayerGameNotificationHud__m_updateMeasurement_1__pO i64 i64 -> i64
-fn PlayerGameNotificationHud__m_updateMeasurement_1__pO (this p_graphics)
+# jsig PlayerGameNotificationHud__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn PlayerGameNotificationHud__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
     loop ()
-        (GameNotificationHud__m_updateMeasurement_1__hO this (deref l_graphics))
+        (GameNotificationHud__m_updateMeasurement_1__hO__xGraphics this (deref l_graphics))
         if ((deref jexc) != 0:i64)
             break;
         local l_font : i64 = (jm_getFont_0 (deref l_graphics))
@@ -168,8 +168,8 @@ fn PlayerGameNotificationHud__m_getPoint_2__pII (this p_x p_y)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (PlayerGameNotificationHud__uget_point this)
-# jsig PlayerGameNotificationHud__m_add_4__pSOOO i64 i64 i64 i64 i64 -> i64
-fn PlayerGameNotificationHud__m_add_4__pSOOO (this p_string p_seconds p_basicColor p_permanent)
+# jsig PlayerGameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean i64 i64 i64 i64 i64 -> i64
+fn PlayerGameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean (this p_string p_seconds p_basicColor p_permanent)
     returning i64
     let this = (jI this)
     let p_string = (jI p_string)
@@ -187,7 +187,7 @@ fn PlayerGameNotificationHud__m_add_4__pSOOO (this p_string p_seconds p_basicCol
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
-        (jm_add_3__hSOO (PlayerGameNotificationHud__uget_permanentGameNotification this) (deref l_string) (deref l_seconds) (deref l_basicColor))
+        (jm_add_3__hSOO__xString_Integer_BasicColor (PlayerGameNotificationHud__uget_permanentGameNotification this) (deref l_string) (deref l_seconds) (deref l_basicColor))
         if ((deref jexc) != 0:i64)
             return 0:i64
         (jm_setSize_1__hI (PlayerGameNotificationHud__uget_circularIndexUtil this) (jm_getSize_0 (PlayerGameNotificationHud__uget_permanentGameNotification this)))
@@ -195,7 +195,7 @@ fn PlayerGameNotificationHud__m_add_4__pSOOO (this p_string p_seconds p_basicCol
             return 0:i64
         _;
     else
-        (jm_add_3__hSOO (PlayerGameNotificationHud__uget_gameNotification this) (deref l_string) (deref l_seconds) (deref l_basicColor))
+        (jm_add_3__hSOO__xString_Integer_BasicColor (PlayerGameNotificationHud__uget_gameNotification this) (deref l_string) (deref l_seconds) (deref l_basicColor))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -263,7 +263,7 @@ fn PlayerGameNotificationHud__m_setAndRemoveProcess_0 (this)
         l_iTime = 500:i64
         _;
     (jsetf_delay (PlayerGameNotificationHud__uget_timeDelayHelper this) (deref l_iTime))
-    (jm_setBasicColorP_1__hO this (jm_removeAt_1__hI (jgetf_colorList (PlayerGameNotificationHud__uget_gameNotification this)) 0:i64))
+    (jm_setBasicColorP_1__hO__xBasicColor this (jm_removeAt_1__hI (jgetf_colorList (PlayerGameNotificationHud__uget_gameNotification this)) 0:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -301,7 +301,7 @@ fn PlayerGameNotificationHud__m_setNextUnremoveableProcess_0 (this)
     (jsetf_delay (PlayerGameNotificationHud__uget_timeDelayHelper this) (ji ((jm_intValue_0 (deref l_time)) * 1000:i64)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setBasicColorP_1__hO this (jr_aget (jgetf_objectArray (jgetf_colorList (PlayerGameNotificationHud__uget_permanentGameNotification this))) (deref l_index)))
+    (jm_setBasicColorP_1__hO__xBasicColor this (jr_aget (jgetf_objectArray (jgetf_colorList (PlayerGameNotificationHud__uget_permanentGameNotification this))) (deref l_index)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_next_0 (PlayerGameNotificationHud__uget_circularIndexUtil this))
@@ -319,16 +319,16 @@ fn PlayerGameNotificationHud__m_clear_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PlayerGameNotificationHud__m_paint_1__pO i64 i64 -> i64
-fn PlayerGameNotificationHud__m_paint_1__pO (this p_graphics)
+# jsig PlayerGameNotificationHud__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn PlayerGameNotificationHud__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_process_1__hO (PlayerGameNotificationHud__uget_myFontProcessor this) (deref l_graphics))
+    (jm_process_1__hO__xGraphics (PlayerGameNotificationHud__uget_myFontProcessor this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (GameNotificationHud__m_paintString_2__hOS this (deref l_graphics) (PlayerGameNotificationHud__uget_string this))
+    (GameNotificationHud__m_paintString_2__hOS__xGraphics_String this (deref l_graphics) (PlayerGameNotificationHud__uget_string this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

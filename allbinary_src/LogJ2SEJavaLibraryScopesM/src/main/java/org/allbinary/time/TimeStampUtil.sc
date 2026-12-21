@@ -80,5 +80,5 @@ fn TimeStampUtil__m_getAsString_0 (this)
     local l_date : i64 = (jm_getTime_0 (deref l_calendar))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (jm_format_1__hO (TimeStampUtil__uget_simpleDataFormat this) (deref l_date))
+    return (jm_format_1__hO__xDate (TimeStampUtil__uget_simpleDataFormat this) (deref l_date))
 

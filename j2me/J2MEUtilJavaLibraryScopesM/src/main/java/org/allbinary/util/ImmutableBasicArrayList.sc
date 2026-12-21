@@ -55,8 +55,8 @@ fn ImmutableBasicArrayList__new_2 (p_name p_size)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImmutableBasicArrayList__m_add_1__pO i64 i64 -> i64
-fn ImmutableBasicArrayList__m_add_1__pO (this p_e)
+# jsig ImmutableBasicArrayList__m_add_1__pO__xAny i64 i64 -> i64
+fn ImmutableBasicArrayList__m_add_1__pO__xAny (this p_e)
     returning i64
     let this = (jI this)
     let p_e = (jI p_e)
@@ -65,8 +65,8 @@ fn ImmutableBasicArrayList__m_add_1__pO (this p_e)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 1:i64
-# jsig ImmutableBasicArrayList__m_addAt_2__pIO i64 i64 i64 -> i64
-fn ImmutableBasicArrayList__m_addAt_2__pIO (this p_index p_element)
+# jsig ImmutableBasicArrayList__m_addAt_2__pIO__xint_Any i64 i64 i64 -> i64
+fn ImmutableBasicArrayList__m_addAt_2__pIO__xint_Any (this p_index p_element)
     returning i64
     let this = (jI this)
     let p_index = (jI p_index)

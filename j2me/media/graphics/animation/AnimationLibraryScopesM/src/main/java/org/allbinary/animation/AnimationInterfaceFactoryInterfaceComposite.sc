@@ -64,8 +64,8 @@ fn AnimationInterfaceFactoryInterfaceComposite__m_getAnimationInterfaceFactoryIn
     returning i64
     let this = (jI this)
     return (AnimationInterfaceFactoryInterfaceComposite__uget_animationInterfaceFactoryInterfaceArray this)
-# jsig AnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO i64 i64 -> i64
-fn AnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO (this p_scaleProperties)
+# jsig AnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties i64 i64 -> i64
+fn AnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties (this p_scaleProperties)
     returning i64
     let this = (jI this)
     let p_scaleProperties = (jI p_scaleProperties)

@@ -65,8 +65,8 @@ fn Rectangle__m_getPoint_0 (this)
     returning i64
     let this = (jI this)
     return (Rectangle__uget_point this)
-# jsig Rectangle__m_setPoint_1__pO i64 i64 -> i64
-fn Rectangle__m_setPoint_1__pO (this p_point)
+# jsig Rectangle__m_setPoint_1__pO__xGPoint i64 i64 -> i64
+fn Rectangle__m_setPoint_1__pO__xGPoint (this p_point)
     returning i64
     let this = (jI this)
     let p_point = (jI p_point)

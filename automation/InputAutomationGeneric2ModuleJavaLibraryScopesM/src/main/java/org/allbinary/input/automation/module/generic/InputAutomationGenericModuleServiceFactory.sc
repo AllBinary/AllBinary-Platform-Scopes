@@ -62,7 +62,7 @@ fn InputAutomationGenericModuleServiceFactory__init_0 (this)
         (jr_aset (deref l_inputAutomationModuleInterfaceArray) 0:i64 (GenericModuleFactory__new_0))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_setInputAutomationModuleInterfaceArray_1__hA this (deref l_inputAutomationModuleInterfaceArray))
+        (jm_setInputAutomationModuleInterfaceArray_1__hA__xInputAutomationModuleFactoryInterfaceA this (deref l_inputAutomationModuleInterfaceArray))
         if ((deref jexc) != 0:i64)
             break;
         break;

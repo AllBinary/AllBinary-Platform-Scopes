@@ -58,8 +58,8 @@ fn MotionRectangleConstraints__m_getMaxDimension_0 (this)
     returning i64
     let this = (jI this)
     return (MotionRectangleConstraints__uget_maxDimension this)
-# jsig MotionRectangleConstraints__m_isTooSmall_1__pO i64 i64 -> i64
-fn MotionRectangleConstraints__m_isTooSmall_1__pO (this p_rectangle)
+# jsig MotionRectangleConstraints__m_isTooSmall_1__pO__xRectangle i64 i64 -> i64
+fn MotionRectangleConstraints__m_isTooSmall_1__pO__xRectangle (this p_rectangle)
     returning i64
     let this = (jI this)
     let p_rectangle = (jI p_rectangle)
@@ -68,8 +68,8 @@ fn MotionRectangleConstraints__m_isTooSmall_1__pO (this p_rectangle)
         return 1:i64
     else
         return 0:i64
-# jsig MotionRectangleConstraints__m_isAreaTooSmall_1__pO i64 i64 -> i64
-fn MotionRectangleConstraints__m_isAreaTooSmall_1__pO (this p_rectangle)
+# jsig MotionRectangleConstraints__m_isAreaTooSmall_1__pO__xRectangle i64 i64 -> i64
+fn MotionRectangleConstraints__m_isAreaTooSmall_1__pO__xRectangle (this p_rectangle)
     returning i64
     let this = (jI this)
     let p_rectangle = (jI p_rectangle)
@@ -78,8 +78,8 @@ fn MotionRectangleConstraints__m_isAreaTooSmall_1__pO (this p_rectangle)
         return 1:i64
     else
         return 0:i64
-# jsig MotionRectangleConstraints__m_isTooBig_1__pO i64 i64 -> i64
-fn MotionRectangleConstraints__m_isTooBig_1__pO (this p_rectangle)
+# jsig MotionRectangleConstraints__m_isTooBig_1__pO__xRectangle i64 i64 -> i64
+fn MotionRectangleConstraints__m_isTooBig_1__pO__xRectangle (this p_rectangle)
     returning i64
     let this = (jI this)
     let p_rectangle = (jI p_rectangle)
@@ -88,8 +88,8 @@ fn MotionRectangleConstraints__m_isTooBig_1__pO (this p_rectangle)
         return 1:i64
     else
         return 0:i64
-# jsig MotionRectangleConstraints__m_isValid_3__pOOO i64 i64 i64 i64 -> i64
-fn MotionRectangleConstraints__m_isValid_3__pOOO (this p_frame p_bufferedImage p_rectangle)
+# jsig MotionRectangleConstraints__m_isValid_3__pOOO__xLong_BufferedImage_Rectangle i64 i64 i64 i64 -> i64
+fn MotionRectangleConstraints__m_isValid_3__pOOO__xLong_BufferedImage_Rectangle (this p_frame p_bufferedImage p_rectangle)
     returning i64
     let this = (jI this)
     let p_frame = (jI p_frame)
@@ -102,16 +102,16 @@ fn MotionRectangleConstraints__m_isValid_3__pOOO (this p_frame p_bufferedImage p
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig MotionRectangleConstraints__m_setMinDimension_1__pO i64 i64 -> i64
-fn MotionRectangleConstraints__m_setMinDimension_1__pO (this p_minDimension)
+# jsig MotionRectangleConstraints__m_setMinDimension_1__pO__xDimension i64 i64 -> i64
+fn MotionRectangleConstraints__m_setMinDimension_1__pO__xDimension (this p_minDimension)
     returning i64
     let this = (jI this)
     let p_minDimension = (jI p_minDimension)
     local l_minDimension : i64 = p_minDimension
     (MotionRectangleConstraints__uset_minDimension this (deref l_minDimension))
     return 0:i64
-# jsig MotionRectangleConstraints__m_setMaxDimension_1__pO i64 i64 -> i64
-fn MotionRectangleConstraints__m_setMaxDimension_1__pO (this p_maxDimension)
+# jsig MotionRectangleConstraints__m_setMaxDimension_1__pO__xDimension i64 i64 -> i64
+fn MotionRectangleConstraints__m_setMaxDimension_1__pO__xDimension (this p_maxDimension)
     returning i64
     let this = (jI this)
     let p_maxDimension = (jI p_maxDimension)

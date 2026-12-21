@@ -60,8 +60,8 @@ fn ScoreComparator__m_getBestScore_0 (this)
     returning i64
     let this = (jI this)
     return (do (if (jt (ScoreComparator__uget_isHighestBest this)) (Long__sget_MAX_VALUE)) (else 0:i64))
-# jsig ScoreComparator__m_compare_2__pAA i64 i64 i64 -> i64
-fn ScoreComparator__m_compare_2__pAA (this p_recordOne p_recordTwo)
+# jsig ScoreComparator__m_compare_2__pAA__xbyteA_byteA i64 i64 i64 -> i64
+fn ScoreComparator__m_compare_2__pAA__xbyteA_byteA (this p_recordOne p_recordTwo)
     returning i64
     let this = (jI this)
     let p_recordOne = (jI p_recordOne)

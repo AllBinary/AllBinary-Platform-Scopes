@@ -93,8 +93,8 @@ fn SpriteSplitterUtil__s_getInstance_0 ()
     returning i64
     (SpriteSplitterUtil__clinit)
     return (SpriteSplitterUtil__sget_instance)
-# jsig SpriteSplitterUtil__m_process_9__pOIIIIIISO i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn SpriteSplitterUtil__m_process_9__pOIIIIIISO (this p_imageProcessorInput p_totalFrames p_totalAnimations p_widthReduction p_heightReduction p_increaseWidth p_increaseHeight p_spriteType p_visitor)
+# jsig SpriteSplitterUtil__m_process_9__pOIIIIIISO__xImageProcessorInput_int_int_int_int_int_int_String_ImageProcessedVisitor i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn SpriteSplitterUtil__m_process_9__pOIIIIIISO__xImageProcessorInput_int_int_int_int_int_int_String_ImageProcessedVisitor (this p_imageProcessorInput p_totalFrames p_totalAnimations p_widthReduction p_heightReduction p_increaseWidth p_increaseHeight p_spriteType p_visitor)
     returning i64
     let this = (jI this)
     let p_imageProcessorInput = (jI p_imageProcessorInput)
@@ -214,7 +214,7 @@ fn SpriteSplitterUtil__m_process_9__pOIIIIIISO (this p_imageProcessorInput p_tot
             local l_imageUnifierCell : i64 = (ImageUnifierCell__new_2 (Integer__s_valueOf_1__hI (ji ((deref l_cellWidth) - (ji (2:i64 * (deref l_widthReduction)))))) (Integer__s_valueOf_1__hI (ji ((deref l_cellHeight) - (ji (2:i64 * (deref l_heightReduction)))))))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_setImageUnifierCell_1__hO (deref l_imageUnifierProperties) (deref l_imageUnifierCell))
+            (jm_setImageUnifierCell_1__hO__xImageUnifierCell (deref l_imageUnifierProperties) (deref l_imageUnifierCell))
             if ((deref jexc) != 0:i64)
                 break;
             local l_index2 : i64 = 0:i64
@@ -248,10 +248,10 @@ fn SpriteSplitterUtil__m_process_9__pOIIIIIISO (this p_imageProcessorInput p_tot
                     repeat;
                 if ((deref jexc) != 0:i64)
                     break;
-                local l_generatedBufferedImage : i64 = (jm_getImage_2__hAO (ImageUnifierUtil__s_getInstance_0) (deref l_tempBufferedImageArray) (deref l_imageUnifierProperties))
+                local l_generatedBufferedImage : i64 = (jm_getImage_2__hAO__xBufferedImageA_ImageUnifierProperties (ImageUnifierUtil__s_getInstance_0) (deref l_tempBufferedImageArray) (deref l_imageUnifierProperties))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_visit_3__hOSI (deref l_visitor) (deref l_generatedBufferedImage) (deref l_nameEnding) (deref l_index))
+                (jm_visit_3__hOSI__xBufferedImage_String_int (deref l_visitor) (deref l_generatedBufferedImage) (deref l_nameEnding) (deref l_index))
                 if ((deref jexc) != 0:i64)
                     break;
                 repeat;
@@ -333,7 +333,7 @@ fn SpriteSplitterUtil__m_process_9__pOIIIIIISO (this p_imageProcessorInput p_tot
                     local l_imageUnifierCell : i64 = (ImageUnifierCell__new_2 (ji ((Integer__s_valueOf_1__hI (ji ((deref l_cellWidth) - (ji (2:i64 * (deref l_widthReduction)))))) + (deref l_increaseWidth))) (Integer__s_valueOf_1__hI (ji ((ji ((deref l_cellHeight) - (ji (2:i64 * (deref l_heightReduction))))) + (deref l_increaseHeight)))))
                     if ((deref jexc) != 0:i64)
                         break;
-                    (jm_setImageUnifierCell_1__hO (deref l_imageUnifierProperties) (deref l_imageUnifierCell))
+                    (jm_setImageUnifierCell_1__hO__xImageUnifierCell (deref l_imageUnifierProperties) (deref l_imageUnifierCell))
                     if ((deref jexc) != 0:i64)
                         break;
                     (jm_putF_3__hSOS (SpriteSplitterUtil__uget_logUtil this) (jr_str "Processing Rows from Cells for each Direction") this (jgetf_RUN (SpriteSplitterUtil__uget_commonStrings this)))
@@ -370,10 +370,10 @@ fn SpriteSplitterUtil__m_process_9__pOIIIIIISO (this p_imageProcessorInput p_tot
                             repeat;
                         if ((deref jexc) != 0:i64)
                             break;
-                        local l_generatedBufferedImage : i64 = (jm_getImage_2__hAO (ImageUnifierUtil__s_getInstance_0) (deref l_tempBufferedImageArray) (deref l_imageUnifierProperties))
+                        local l_generatedBufferedImage : i64 = (jm_getImage_2__hAO__xBufferedImageA_ImageUnifierProperties (ImageUnifierUtil__s_getInstance_0) (deref l_tempBufferedImageArray) (deref l_imageUnifierProperties))
                         if ((deref jexc) != 0:i64)
                             break;
-                        (jm_visit_3__hOSI (deref l_visitor) (deref l_generatedBufferedImage) (deref l_nameEnding) (deref l_index))
+                        (jm_visit_3__hOSI__xBufferedImage_String_int (deref l_visitor) (deref l_generatedBufferedImage) (deref l_nameEnding) (deref l_index))
                         if ((deref jexc) != 0:i64)
                             break;
                         repeat;

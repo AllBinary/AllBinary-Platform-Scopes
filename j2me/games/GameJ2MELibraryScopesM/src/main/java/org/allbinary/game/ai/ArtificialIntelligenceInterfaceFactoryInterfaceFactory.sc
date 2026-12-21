@@ -77,13 +77,13 @@ fn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__s_getInstance_0 ()
     returning i64
     (ArtificialIntelligenceInterfaceFactoryInterfaceFactory__clinit)
     return (ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sget_SINGLETON)
-# jsig ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO i64 i64 -> i64
-fn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO (this p_hashtable)
+# jsig ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO__xABHashtable i64 i64 -> i64
+fn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO__xABHashtable (this p_hashtable)
     returning i64
     let this = (jI this)
     let p_hashtable = (jI p_hashtable)
     local l_hashtable : i64 = p_hashtable
-    local l_typeInteger : i64 = (jm_get_1__hO (deref l_hashtable) (BasicAI__sget_ID))
+    local l_typeInteger : i64 = (jm_get_1__hO__xAny (deref l_hashtable) (BasicAI__sget_ID))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_type : i64 = (jm_intValue_0 (deref l_typeInteger))
@@ -93,13 +93,13 @@ fn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromColl
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_artificialIntelligenceInterfaceFactoryInterface)
-# jsig ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO i64 i64 -> i64
-fn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO (this p_artificialIntelligenceInterfaceFactoryInterface)
+# jsig ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO__xArtificialIntelligenceInterfaceFactoryInterface i64 i64 -> i64
+fn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO__xArtificialIntelligenceInterfaceFactoryInterface (this p_artificialIntelligenceInterfaceFactoryInterface)
     returning i64
     let this = (jI this)
     let p_artificialIntelligenceInterfaceFactoryInterface = (jI p_artificialIntelligenceInterfaceFactoryInterface)
     local l_artificialIntelligenceInterfaceFactoryInterface : i64 = p_artificialIntelligenceInterfaceFactoryInterface
-    (jm_add_1__hO (ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list this) (deref l_artificialIntelligenceInterfaceFactoryInterface))
+    (jm_add_1__hO__xArtificialIntelligenceInterfaceFactoryInterface (ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list this) (deref l_artificialIntelligenceInterfaceFactoryInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

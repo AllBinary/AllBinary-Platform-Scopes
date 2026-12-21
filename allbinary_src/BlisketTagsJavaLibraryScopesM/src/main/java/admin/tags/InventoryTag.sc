@@ -38,10 +38,10 @@ fn InventoryTag__init_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (InventoryTag__initFields this)
-    (jm_setTagHelperFactory_1__hO this (InventoryHelperFactory__new_0))
+    (jm_setTagHelperFactory_1__hO__xInventoryHelperFactory this (InventoryHelperFactory__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setTagRequestHelperFactory_1__hO this (InventoryRequestHelperFactory__new_0))
+    (jm_setTagRequestHelperFactory_1__hO__xInventoryRequestHelperFactory this (InventoryRequestHelperFactory__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -76,7 +76,7 @@ fn InventoryTag__m_doStartTag_0 (this)
                     (jm_isValid_2__hOO (ParentInventoryTagHelper__s_getInstance_0) this (deref l_parentTag))
                     if ((deref jexc) != 0:i64)
                         break;
-                    (jm_put_2__hSO (jm_getPropertiesHashMap_0 this) (AbTagData__sget_PARENT) (deref l_parentTag))
+                    (jm_put_2__hSO__xString_Tag (jm_getPropertiesHashMap_0 this) (AbTagData__sget_PARENT) (deref l_parentTag))
                     if ((deref jexc) != 0:i64)
                         break;
                     (jm_put_2__hSS (jm_getPropertiesHashMap_0 this) (jgetf_NAME (StoreFrontData__s_getInstance_0)) (InventoryTag__uget_storeName this))

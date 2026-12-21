@@ -77,8 +77,8 @@ fn DirectoryOrIncludeFileExtensionBooleanFileVisitor__new_2 (p_filterStringBasic
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig DirectoryOrIncludeFileExtensionBooleanFileVisitor__m_visit_1__pO i64 i64 -> i64
-fn DirectoryOrIncludeFileExtensionBooleanFileVisitor__m_visit_1__pO (this p_file)
+# jsig DirectoryOrIncludeFileExtensionBooleanFileVisitor__m_visit_1__pO__xAbFile i64 i64 -> i64
+fn DirectoryOrIncludeFileExtensionBooleanFileVisitor__m_visit_1__pO__xAbFile (this p_file)
     returning i64
     let this = (jI this)
     let p_file = (jI p_file)
@@ -86,7 +86,7 @@ fn DirectoryOrIncludeFileExtensionBooleanFileVisitor__m_visit_1__pO (this p_file
     if (jt (jm_isDirectory_0 (deref l_file)))
         return 1:i64
     if (jt (jb ((jt (jb ((DirectoryOrIncludeFileExtensionBooleanFileVisitor__uget_includesString this) == 0:i64))) or (jt (jb ((jm_indexOf_1__hS (jm_getAbsolutePath_0 (deref l_file)) (DirectoryOrIncludeFileExtensionBooleanFileVisitor__uget_includesString this)) >= 0:i64))))))
-        return (IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO this (deref l_file))
+        return (IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO__xAbFile this (deref l_file))
     else
         return 0:i64
 

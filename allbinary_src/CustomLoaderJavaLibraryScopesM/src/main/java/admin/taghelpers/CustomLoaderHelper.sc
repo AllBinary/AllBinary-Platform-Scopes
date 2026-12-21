@@ -97,7 +97,7 @@ fn CustomLoaderHelper__m_setWebappPath_1__pS (this p_path)
         (jm_setWebappPath_1__hS (deref l_urlGlobals) (deref l_path))
         if ((deref jexc) != 0:i64)
             break;
-        (URLGLOBALS__s_init_1__hO (deref l_urlGlobals))
+        (URLGLOBALS__s_init_1__hO__xAppUrlGlobals (deref l_urlGlobals))
         if ((deref jexc) != 0:i64)
             break;
         break;

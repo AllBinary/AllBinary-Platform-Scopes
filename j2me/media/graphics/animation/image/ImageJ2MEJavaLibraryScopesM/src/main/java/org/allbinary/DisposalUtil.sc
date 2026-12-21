@@ -65,15 +65,15 @@ fn DisposalUtil__s_getInstance_0 ()
     returning i64
     (DisposalUtil__clinit)
     return (DisposalUtil__sget_instance)
-# jsig DisposalUtil__m_disposeImage_1__pO i64 i64 -> i64
-fn DisposalUtil__m_disposeImage_1__pO (this p_image)
+# jsig DisposalUtil__m_disposeImage_1__pO__xImage i64 i64 -> i64
+fn DisposalUtil__m_disposeImage_1__pO__xImage (this p_image)
     returning i64
     let this = (jI this)
     let p_image = (jI p_image)
     local l_image : i64 = p_image
     return 0:i64
-# jsig DisposalUtil__m_disposeResource_1__pO i64 i64 -> i64
-fn DisposalUtil__m_disposeResource_1__pO (this p_resource)
+# jsig DisposalUtil__m_disposeResource_1__pO__xResource i64 i64 -> i64
+fn DisposalUtil__m_disposeResource_1__pO__xResource (this p_resource)
     returning i64
     let this = (jI this)
     let p_resource = (jI p_resource)

@@ -77,8 +77,8 @@ fn SavedCaptureImagesWorker__new_1 (p_savedCaptureGenericProfileDataWorkerType)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig SavedCaptureImagesWorker__m_setThread_1__pO i64 i64 -> i64
-fn SavedCaptureImagesWorker__m_setThread_1__pO (this p_thread)
+# jsig SavedCaptureImagesWorker__m_setThread_1__pO__xThread i64 i64 -> i64
+fn SavedCaptureImagesWorker__m_setThread_1__pO__xThread (this p_thread)
     returning i64
     let this = (jI this)
     let p_thread = (jI p_thread)
@@ -141,17 +141,17 @@ fn SavedCaptureImagesWorker__m_run_0 (this)
                 if ((deref jexc) != 0:i64)
                     break;
                 if (jt (jm_isFile_0 (deref l_file)))
-                    local l_bufferedImage : i64 = (ImageIO__s_read_1__hO (deref l_file))
+                    local l_bufferedImage : i64 = (ImageIO__s_read_1__hO__xFile (deref l_file))
                     if ((deref jexc) != 0:i64)
                         break;
                     (SavedCaptureImagesWorker__sset_index (jladd (SavedCaptureImagesWorker__sget_index) 1:i64))
-                    (jm_add_1__hO (CapturedBufferedImagesCacheSingleton__s_getInstance_0) (BufferedImageFrameCacheable__new_2 (deref l_bufferedImage) (deref l_frame)))
+                    (jm_add_1__hO__xBufferedImageFrameCacheable (CapturedBufferedImagesCacheSingleton__s_getInstance_0) (BufferedImageFrameCacheable__new_2 (deref l_bufferedImage) (deref l_frame)))
                     if ((deref jexc) != 0:i64)
                         break;
                     local l_capturedImageEvent : i64 = (CapturedImageWorkerResultsEvent__new_3 this (deref l_frame) (deref l_bufferedImage))
                     if ((deref jexc) != 0:i64)
                         break;
-                    (jm_fireEvent_1__hO this (deref l_capturedImageEvent))
+                    (jm_fireEvent_1__hO__xCapturedImageWorkerResultsEvent this (deref l_capturedImageEvent))
                     if ((deref jexc) != 0:i64)
                         break;
                     _;

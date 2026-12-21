@@ -83,8 +83,8 @@ fn PickupBehavior__new_2 (p_ownerLayerInterface p_countedIndex)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PickupBehavior__m_doPickup_1__pO i64 i64 -> i64
-fn PickupBehavior__m_doPickup_1__pO (this p_pickupProcessorInterface)
+# jsig PickupBehavior__m_doPickup_1__pO__xPickupProcessorInterface i64 i64 -> i64
+fn PickupBehavior__m_doPickup_1__pO__xPickupProcessorInterface (this p_pickupProcessorInterface)
     returning i64
     let this = (jI this)
     let p_pickupProcessorInterface = (jI p_pickupProcessorInterface)
@@ -110,8 +110,8 @@ fn PickupBehavior__m_doPickup_1__pO (this p_pickupProcessorInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PickupBehavior__m_doPickupLayer_1__pO i64 i64 -> i64
-fn PickupBehavior__m_doPickupLayer_1__pO (this p_pickupLayerInterface)
+# jsig PickupBehavior__m_doPickupLayer_1__pO__xPickedUpLayerInterface i64 i64 -> i64
+fn PickupBehavior__m_doPickupLayer_1__pO__xPickedUpLayerInterface (this p_pickupLayerInterface)
     returning i64
     let this = (jI this)
     let p_pickupLayerInterface = (jI p_pickupLayerInterface)
@@ -127,14 +127,14 @@ fn PickupBehavior__m_doPickupLayer_1__pO (this p_pickupLayerInterface)
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((jt (jb ((jt (jb ((jt (jb ((deref l_pickedUpLayerType) == (jgetf_BEAM (deref l_pickedUpLayerTypeFactory))))) or (jt (jb ((deref l_pickedUpLayerType) == (jgetf_MINE (deref l_pickedUpLayerTypeFactory)))))))) or (jt (jb ((deref l_pickedUpLayerType) == (jgetf_PROJECTILE (deref l_pickedUpLayerTypeFactory)))))))) or (jt (jb ((deref l_pickedUpLayerType) == (jgetf_ENHANCEMENT (deref l_pickedUpLayerTypeFactory))))))))
-            (jm_add_1__hO this (deref l_pickedUpLayerInterfaceFactoryInterface))
+            (jm_add_1__hO__xCountedPickedUpLayerInterfaceFactoryInterface this (deref l_pickedUpLayerInterfaceFactoryInterface))
             if ((deref jexc) != 0:i64)
                 break;
             _;
         else
             if (jt (jb ((jm_getPickedUpLayerType_0 (deref l_pickedUpLayerInterfaceFactoryInterface)) == (jgetf_PART (deref l_pickedUpLayerTypeFactory)))))
                 local l_collidableDestroyableDamageableLayer : i64 = (PickupBehavior__uget_ownerLayerInterface this)
-                (jm_addPart_1__hO (deref l_collidableDestroyableDamageableLayer) (deref l_pickedUpLayerInterfaceFactoryInterface))
+                (jm_addPart_1__hO__xPickedUpLayerInterfaceFactoryInterface (deref l_collidableDestroyableDamageableLayer) (deref l_pickedUpLayerInterfaceFactoryInterface))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
@@ -143,7 +143,7 @@ fn PickupBehavior__m_doPickupLayer_1__pO (this p_pickupLayerInterface)
                     _;
                 else
                     local l_pickupProcessorInterface : i64 = (deref l_pickedUpLayerInterfaceFactoryInterface)
-                    (jm_doPickup_1__hO this (deref l_pickupProcessorInterface))
+                    (jm_doPickup_1__hO__xPickupProcessorInterface this (deref l_pickupProcessorInterface))
                     if ((deref jexc) != 0:i64)
                         break;
                     _;
@@ -166,8 +166,8 @@ fn PickupBehavior__m_doPickupLayer_1__pO (this p_pickupLayerInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PickupBehavior__m_add_1__pO i64 i64 -> i64
-fn PickupBehavior__m_add_1__pO (this p_countedPickedUpLayerInterfaceFactoryInterface)
+# jsig PickupBehavior__m_add_1__pO__xCountedPickedUpLayerInterfaceFactoryInterface i64 i64 -> i64
+fn PickupBehavior__m_add_1__pO__xCountedPickedUpLayerInterfaceFactoryInterface (this p_countedPickedUpLayerInterfaceFactoryInterface)
     returning i64
     let this = (jI this)
     let p_countedPickedUpLayerInterfaceFactoryInterface = (jI p_countedPickedUpLayerInterfaceFactoryInterface)
@@ -175,12 +175,12 @@ fn PickupBehavior__m_add_1__pO (this p_countedPickedUpLayerInterfaceFactoryInter
     local l_partIndex : i64 = (ji ((jm_getId_0 (deref l_countedPickedUpLayerInterfaceFactoryInterface)) + (PickupBehavior__uget_countedIndex this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addAt_2__hOI this (deref l_countedPickedUpLayerInterfaceFactoryInterface) (deref l_partIndex))
+    (jm_addAt_2__hOI__xCountedPickedUpLayerInterfaceFactoryInterface_int this (deref l_countedPickedUpLayerInterfaceFactoryInterface) (deref l_partIndex))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PickupBehavior__m_addAt_2__pOI i64 i64 i64 -> i64
-fn PickupBehavior__m_addAt_2__pOI (this p_countedPickedUpLayerInterfaceFactoryInterface p_partIndex)
+# jsig PickupBehavior__m_addAt_2__pOI__xCountedPickedUpLayerInterfaceFactoryInterface_int i64 i64 i64 -> i64
+fn PickupBehavior__m_addAt_2__pOI__xCountedPickedUpLayerInterfaceFactoryInterface_int (this p_countedPickedUpLayerInterfaceFactoryInterface p_partIndex)
     returning i64
     let this = (jI this)
     let p_countedPickedUpLayerInterfaceFactoryInterface = (jI p_countedPickedUpLayerInterfaceFactoryInterface)
@@ -195,8 +195,8 @@ fn PickupBehavior__m_addAt_2__pOI (this p_countedPickedUpLayerInterfaceFactoryIn
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA i64 i64 -> i64
-fn PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA (this p_pickedUpLayerTypeArray)
+# jsig PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA__xPickedUpLayerTypeA i64 i64 -> i64
+fn PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA__xPickedUpLayerTypeA (this p_pickedUpLayerTypeArray)
     returning i64
     let this = (jI this)
     let p_pickedUpLayerTypeArray = (jI p_pickedUpLayerTypeArray)
@@ -209,12 +209,12 @@ fn PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA (this p
     local l_nextCountedLayerInterfaceFactory : i64 = 0:i64
     local l_countedPickedUpLayerInterfaceFactory : i64 = 0:i64
     local l_index : i64 = (PickupBehavior__uget_countedIndex this)
-    local jfirst_N74677 : bool = true
+    local jfirst_N74698 : bool = true
     loop ()
-        if (not (deref jfirst_N74677))
+        if (not (deref jfirst_N74698))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N74677 = false
+        jfirst_N74698 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_nextCountedLayerInterfaceFactory = (jr_aget (jm_getPartInterfaceArray_0 (deref l_collidableDestroyableDamageableLayer)) (deref l_index))
@@ -224,9 +224,9 @@ fn PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA (this p
         if ((deref jexc) != 0:i64)
             break;
         local l_index2 : i64 = (jr_alen (deref l_pickedUpLayerTypeArray))
-        local jfirst_N74775 : bool = true
+        local jfirst_N74796 : bool = true
         loop ()
-            jfirst_N74775 = false
+            jfirst_N74796 = false
             if (not (jt (jb ((do (l_index2 = (ji ((deref l_index2) - 1:i64))) (deref l_index2)) >= 0:i64))))
                 break;
             if (jt (jb ((jm_getPickedUpLayerType_0 (deref l_countedPickedUpLayerInterfaceFactory)) == (jr_aget (deref l_pickedUpLayerTypeArray) (deref l_index2)))))
@@ -254,12 +254,12 @@ fn PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI (this p_slotIn
     local l_size : i64 = (jr_alen (deref l_partInterfaceArray))
     local l_nextCountedLayerInterfaceFactory : i64 = 0:i64
     local l_index : i64 = (PickupBehavior__uget_countedIndex this)
-    local jfirst_N75310 : bool = true
+    local jfirst_N75331 : bool = true
     loop ()
-        if (not (deref jfirst_N75310))
+        if (not (deref jfirst_N75331))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N75310 = false
+        jfirst_N75331 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_nextCountedLayerInterfaceFactory = (jr_aget (jm_getPartInterfaceArray_0 (deref l_collidableDestroyableDamageableLayer)) (deref l_index))

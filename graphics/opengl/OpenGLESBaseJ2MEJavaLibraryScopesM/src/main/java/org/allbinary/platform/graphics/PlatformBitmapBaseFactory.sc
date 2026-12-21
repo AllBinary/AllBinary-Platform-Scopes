@@ -60,8 +60,8 @@ fn PlatformBitmapBaseFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PlatformBitmapBaseFactory__m_createBitmap_1__pO i64 i64 -> i64
-fn PlatformBitmapBaseFactory__m_createBitmap_1__pO (this p_image)
+# jsig PlatformBitmapBaseFactory__m_createBitmap_1__pO__xImage i64 i64 -> i64
+fn PlatformBitmapBaseFactory__m_createBitmap_1__pO__xImage (this p_image)
     returning i64
     let this = (jI this)
     let p_image = (jI p_image)

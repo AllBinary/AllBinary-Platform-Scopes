@@ -61,8 +61,8 @@ fn ImageComparisonSearchWorker__new_1 (p_imageSearchConstraintsInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageComparisonSearchWorker__m_onImageComparisonResultsEvent_1__pO i64 i64 -> i64
-fn ImageComparisonSearchWorker__m_onImageComparisonResultsEvent_1__pO (this p_imageComparisonResultsEvent)
+# jsig ImageComparisonSearchWorker__m_onImageComparisonResultsEvent_1__pO__xImageComparisonResultsEvent i64 i64 -> i64
+fn ImageComparisonSearchWorker__m_onImageComparisonResultsEvent_1__pO__xImageComparisonResultsEvent (this p_imageComparisonResultsEvent)
     returning i64
     let this = (jI this)
     let p_imageComparisonResultsEvent = (jI p_imageComparisonResultsEvent)
@@ -74,13 +74,13 @@ fn ImageComparisonSearchWorker__m_onImageComparisonResultsEvent_1__pO (this p_im
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImageComparisonSearchWorker__m_onEvent_1__pO i64 i64 -> i64
-fn ImageComparisonSearchWorker__m_onEvent_1__pO (this p_allBinaryEventObject)
+# jsig ImageComparisonSearchWorker__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn ImageComparisonSearchWorker__m_onEvent_1__pO__xAllBinaryEventObject (this p_allBinaryEventObject)
     returning i64
     let this = (jI this)
     let p_allBinaryEventObject = (jI p_allBinaryEventObject)
     local l_allBinaryEventObject : i64 = p_allBinaryEventObject
-    (jm_onImageComparisonResultsEvent_1__hO this (deref l_allBinaryEventObject))
+    (jm_onImageComparisonResultsEvent_1__hO__xImageComparisonResultsEvent this (deref l_allBinaryEventObject))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -123,7 +123,7 @@ fn ImageComparisonSearchWorker__m_run_0 (this)
         local l_latestBufferedImage : i64 = (jr_aget (jm_getBufferedImages_0 (deref l_imageComparisonInfo)) 1:i64)
         if ((deref jexc) != 0:i64)
             break;
-        (jm_remove_1__hO (ImageComparisonSearchWorker__uget_imageComparisonInfoVector this) (deref l_imageComparisonInfo))
+        (jm_remove_1__hO__xImageComparisonResult (ImageComparisonSearchWorker__uget_imageComparisonInfoVector this) (deref l_imageComparisonInfo))
         if ((deref jexc) != 0:i64)
             break;
         (ImageComparisonSearchWorker__uset_index this (jladd (ImageComparisonSearchWorker__uget_index this) 1:i64))

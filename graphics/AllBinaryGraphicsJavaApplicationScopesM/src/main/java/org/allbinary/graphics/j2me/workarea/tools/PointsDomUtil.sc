@@ -84,8 +84,8 @@ fn PointsDomUtil__s_getInstance_0 ()
     returning i64
     (PointsDomUtil__clinit)
     return (PointsDomUtil__sget_instance)
-# jsig PointsDomUtil__m_toDom_2__pOO i64 i64 i64 -> i64
-fn PointsDomUtil__m_toDom_2__pOO (this p_canvasDom p_pointVector)
+# jsig PointsDomUtil__m_toDom_2__pOO__xCanvasDom_BasicArrayList i64 i64 i64 -> i64
+fn PointsDomUtil__m_toDom_2__pOO__xCanvasDom_BasicArrayList (this p_canvasDom p_pointVector)
     returning i64
     let this = (jI this)
     let p_canvasDom = (jI p_canvasDom)
@@ -130,33 +130,33 @@ fn PointsDomUtil__m_toDom_2__pOO (this p_canvasDom p_pointVector)
             local l_secondPoint : i64 = (jm_get_1__hI (deref l_pointVector) (deref l_index))
             if ((deref jexc) != 0:i64)
                 break;
-            local l_pointOneNode : i64 = (jm_getPointNode_2__hOS this (deref l_firstPoint) (PointsDomUtil__uget_POINTONE this))
+            local l_pointOneNode : i64 = (jm_getPointNode_2__hOS__xGPoint_String this (deref l_firstPoint) (PointsDomUtil__uget_POINTONE this))
             if ((deref jexc) != 0:i64)
                 break;
-            local l_pointTwoNode : i64 = (jm_getPointNode_2__hOS this (deref l_secondPoint) (PointsDomUtil__uget_POINTTWO this))
+            local l_pointTwoNode : i64 = (jm_getPointNode_2__hOS__xGPoint_String this (deref l_secondPoint) (PointsDomUtil__uget_POINTTWO this))
             if ((deref jexc) != 0:i64)
                 break;
-            local l_rotatedPointOneNode : i64 = (jm_getPointNode_2__hOS this (deref l_rotatedFirstPoint) (PointsDomUtil__uget_ROTATEDPOINTONE this))
+            local l_rotatedPointOneNode : i64 = (jm_getPointNode_2__hOS__xGPoint_String this (deref l_rotatedFirstPoint) (PointsDomUtil__uget_ROTATEDPOINTONE this))
             if ((deref jexc) != 0:i64)
                 break;
-            local l_rotatedPointTwoNode : i64 = (jm_getPointNode_2__hOS this (deref l_rotatedSecondPoint) (PointsDomUtil__uget_ROTATEDPOINTTWO this))
+            local l_rotatedPointTwoNode : i64 = (jm_getPointNode_2__hOS__xGPoint_String this (deref l_rotatedSecondPoint) (PointsDomUtil__uget_ROTATEDPOINTTWO this))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_appendChild_1__hO (deref l_lineNode) (deref l_pointOneNode))
+            (jm_appendChild_1__hO__xNode (deref l_lineNode) (deref l_pointOneNode))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_appendChild_1__hO (deref l_lineNode) (deref l_pointTwoNode))
+            (jm_appendChild_1__hO__xNode (deref l_lineNode) (deref l_pointTwoNode))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_appendChild_1__hO (deref l_lineNode) (deref l_rotatedPointOneNode))
+            (jm_appendChild_1__hO__xNode (deref l_lineNode) (deref l_rotatedPointOneNode))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_appendChild_1__hO (deref l_lineNode) (deref l_rotatedPointTwoNode))
+            (jm_appendChild_1__hO__xNode (deref l_lineNode) (deref l_rotatedPointTwoNode))
             if ((deref jexc) != 0:i64)
                 break;
             l_firstPoint = (deref l_secondPoint)
             l_rotatedFirstPoint = (deref l_rotatedSecondPoint)
-            (jm_appendChild_1__hO (deref l_linesNode) (deref l_lineNode))
+            (jm_appendChild_1__hO__xNode (deref l_linesNode) (deref l_lineNode))
             if ((deref jexc) != 0:i64)
                 break;
             l_index = (ji ((deref l_index) + 1:i64))
@@ -166,8 +166,8 @@ fn PointsDomUtil__m_toDom_2__pOO (this p_canvasDom p_pointVector)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_linesNode)
-# jsig PointsDomUtil__m_getPointNode_2__pOS i64 i64 i64 -> i64
-fn PointsDomUtil__m_getPointNode_2__pOS (this p_point p_pointName)
+# jsig PointsDomUtil__m_getPointNode_2__pOS__xGPoint_String i64 i64 i64 -> i64
+fn PointsDomUtil__m_getPointNode_2__pOS__xGPoint_String (this p_point p_pointName)
     returning i64
     let this = (jI this)
     let p_point = (jI p_point)
@@ -186,7 +186,7 @@ fn PointsDomUtil__m_getPointNode_2__pOS (this p_point p_pointName)
     local l_xTextNode : i64 = (jm_createTextNode_1__hS (deref l_document) (jr_strOfLong (jm_getX_0 (deref l_point))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_xNode) (deref l_xTextNode))
+    (jm_appendChild_1__hO__xNode (deref l_xNode) (deref l_xTextNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_yNode : i64 = (jm_createElement_1__hS (deref l_document) (jgetf_Y (PositionStrings__s_getInstance_0)))
@@ -195,13 +195,13 @@ fn PointsDomUtil__m_getPointNode_2__pOS (this p_point p_pointName)
     local l_yTextNode : i64 = (jm_createTextNode_1__hS (deref l_document) (jr_strOfLong (jm_getY_0 (deref l_point))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_yNode) (deref l_yTextNode))
+    (jm_appendChild_1__hO__xNode (deref l_yNode) (deref l_yTextNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_pointNode) (deref l_xNode))
+    (jm_appendChild_1__hO__xNode (deref l_pointNode) (deref l_xNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_pointNode) (deref l_yNode))
+    (jm_appendChild_1__hO__xNode (deref l_pointNode) (deref l_yNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_pointNode)

@@ -54,8 +54,8 @@ fn MotionRectanglesImageInputOutput__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig MotionRectanglesImageInputOutput__m_save_1__pO i64 i64 -> i64
-fn MotionRectanglesImageInputOutput__m_save_1__pO (this p_frame)
+# jsig MotionRectanglesImageInputOutput__m_save_1__pO__xLong i64 i64 -> i64
+fn MotionRectanglesImageInputOutput__m_save_1__pO__xLong (this p_frame)
     returning i64
     let this = (jI this)
     let p_frame = (jI p_frame)
@@ -63,32 +63,32 @@ fn MotionRectanglesImageInputOutput__m_save_1__pO (this p_frame)
     local l_commonStrings : i64 = (CommonStrings__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_motionRectanglesResultsFrameCacheable : i64 = (jm_get_1__hO (AllMotionRectanglesResultsCacheSingleton__s_getInstance_0) (deref l_frame))
+    local l_motionRectanglesResultsFrameCacheable : i64 = (jm_get_1__hO__xLong (AllMotionRectanglesResultsCacheSingleton__s_getInstance_0) (deref l_frame))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_motionRectanglesResultsFrameCacheable) != 0:i64)))
         local l_motionRectangles : i64 = (jm_getMotionRectangles_0 (deref l_motionRectanglesResultsFrameCacheable))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_save_2__hOO this (deref l_motionRectangles) (deref l_frame))
+        (jm_save_2__hOO__xMotionRectangles_Long this (deref l_motionRectangles) (deref l_frame))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        l_motionRectanglesResultsFrameCacheable = (jm_get_1__hO (ConsolidatedMotionRectanglesResultsCacheSingleton__s_getInstance_0) (deref l_frame))
-        if ((deref jexc) != 0:i64)
-            return 0:i64
-        l_motionRectangles = (jm_getMotionRectangles_0 (deref l_motionRectanglesResultsFrameCacheable))
-        if ((deref jexc) != 0:i64)
-            return 0:i64
-        (jm_save_2__hOO this (deref l_motionRectangles) (deref l_frame))
-        if ((deref jexc) != 0:i64)
-            return 0:i64
-        l_motionRectanglesResultsFrameCacheable = (jm_get_1__hO (ConstrainedMotionRectanglesResultsCacheSingleton__s_getInstance_0) (deref l_frame))
+        l_motionRectanglesResultsFrameCacheable = (jm_get_1__hO__xLong (ConsolidatedMotionRectanglesResultsCacheSingleton__s_getInstance_0) (deref l_frame))
         if ((deref jexc) != 0:i64)
             return 0:i64
         l_motionRectangles = (jm_getMotionRectangles_0 (deref l_motionRectanglesResultsFrameCacheable))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_save_2__hOO this (deref l_motionRectangles) (deref l_frame))
+        (jm_save_2__hOO__xMotionRectangles_Long this (deref l_motionRectangles) (deref l_frame))
+        if ((deref jexc) != 0:i64)
+            return 0:i64
+        l_motionRectanglesResultsFrameCacheable = (jm_get_1__hO__xLong (ConstrainedMotionRectanglesResultsCacheSingleton__s_getInstance_0) (deref l_frame))
+        if ((deref jexc) != 0:i64)
+            return 0:i64
+        l_motionRectangles = (jm_getMotionRectangles_0 (deref l_motionRectanglesResultsFrameCacheable))
+        if ((deref jexc) != 0:i64)
+            return 0:i64
+        (jm_save_2__hOO__xMotionRectangles_Long this (deref l_motionRectangles) (deref l_frame))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -98,8 +98,8 @@ fn MotionRectanglesImageInputOutput__m_save_1__pO (this p_frame)
             return 0:i64
         _;
     return 0:i64
-# jsig MotionRectanglesImageInputOutput__m_save_2__pOO i64 i64 i64 -> i64
-fn MotionRectanglesImageInputOutput__m_save_2__pOO (this p_motionRectangles p_frame)
+# jsig MotionRectanglesImageInputOutput__m_save_2__pOO__xMotionRectangles_Long i64 i64 i64 -> i64
+fn MotionRectanglesImageInputOutput__m_save_2__pOO__xMotionRectangles_Long (this p_motionRectangles p_frame)
     returning i64
     let this = (jI this)
     let p_motionRectangles = (jI p_motionRectangles)
@@ -182,15 +182,15 @@ fn MotionRectanglesImageInputOutput__m_save_2__pOO (this p_motionRectangles p_fr
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N72815 : bool = true
+    local jfirst_N72842 : bool = true
     loop ()
-        if (not (deref jfirst_N72815))
+        if (not (deref jfirst_N72842))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N72815 = false
+        jfirst_N72842 = false
         if (not (jt (jb ((deref l_index) < (MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES this)))))
             break;
-        (jr_aset (deref l_bufferedImageCacheables) (deref l_index) (jm_remove_1__hO (deref l_poolInterface) (deref l_bufferedImageInfo)))
+        (jr_aset (deref l_bufferedImageCacheables) (deref l_index) (jm_remove_1__hO__xBufferedImageInfo (deref l_poolInterface) (deref l_bufferedImageInfo)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
@@ -209,12 +209,12 @@ fn MotionRectanglesImageInputOutput__m_save_2__pOO (this p_motionRectangles p_fr
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N73216 : bool = true
+    local jfirst_N73243 : bool = true
     loop ()
-        if (not (deref jfirst_N73216))
+        if (not (deref jfirst_N73243))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N73216 = false
+        jfirst_N73243 = false
         if (not (jt (jb ((deref l_index) < (MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES this)))))
             break;
         (jr_aset (deref l_bufferedImageGraphicsArray) (deref l_index) (jm_getGraphics_0 (jm_getBufferedImage_0 (jr_aget (deref l_bufferedImageCacheables) (deref l_index)))))
@@ -230,12 +230,12 @@ fn MotionRectanglesImageInputOutput__m_save_2__pOO (this p_motionRectangles p_fr
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index2 : i64 = 0:i64
-    local jfirst_N73454 : bool = true
+    local jfirst_N73481 : bool = true
     loop ()
-        if (not (deref jfirst_N73454))
+        if (not (deref jfirst_N73481))
             l_index2 = (ji ((deref l_index2) + 1:i64))
             _;
-        jfirst_N73454 = false
+        jfirst_N73481 = false
         if (not (jt (jb ((deref l_index2) < (deref l_size)))))
             break;
         local l_motionRectangle : i64 = (jm_get_1__hI (deref l_rectangelList) (deref l_index2))
@@ -245,12 +245,12 @@ fn MotionRectanglesImageInputOutput__m_save_2__pOO (this p_motionRectangles p_fr
         if ((deref jexc) != 0:i64)
             break;
         local l_index : i64 = 0:i64
-        local jfirst_N73571 : bool = true
+        local jfirst_N73598 : bool = true
         loop ()
-            if (not (deref jfirst_N73571))
+            if (not (deref jfirst_N73598))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N73571 = false
+            jfirst_N73598 = false
             if (not (jt (jb ((deref l_index) < (MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES this)))))
                 break;
             (jm_setColor_1__hU (jr_aget (deref l_bufferedImageGraphicsArray) (deref l_index)) (Color__sget_ORANGE))

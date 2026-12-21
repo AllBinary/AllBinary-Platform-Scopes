@@ -60,7 +60,7 @@ fn BasicAIProcessor__init_6 (this p_name p_geographicMapCellHistory p_geographic
     (jm_setName_1__hS this (deref l_name))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setNewPath_2__hOO this (deref l_geographicMapCellHistory) (deref l_chosenPathList))
+    (jm_setNewPath_2__hOO__xGeographicMapCellHistory_BasicArrayList this (deref l_geographicMapCellHistory) (deref l_chosenPathList))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (BasicAIProcessor__uset_basicAI this (BasicDirectionAIHelper__new_2 (jm_getName_0 this) (deref l_angleInfo)))
@@ -82,15 +82,15 @@ fn BasicAIProcessor__new_6 (p_name p_geographicMapCellHistory p_geographicMapCel
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BasicAIProcessor__m_setNewPath_2__pOO i64 i64 i64 -> i64
-fn BasicAIProcessor__m_setNewPath_2__pOO (this p_geographicMapCellHistory p_chosenPathList)
+# jsig BasicAIProcessor__m_setNewPath_2__pOO__xGeographicMapCellHistory_BasicArrayList i64 i64 i64 -> i64
+fn BasicAIProcessor__m_setNewPath_2__pOO__xGeographicMapCellHistory_BasicArrayList (this p_geographicMapCellHistory p_chosenPathList)
     returning i64
     let this = (jI this)
     let p_geographicMapCellHistory = (jI p_geographicMapCellHistory)
     let p_chosenPathList = (jI p_chosenPathList)
     local l_geographicMapCellHistory : i64 = p_geographicMapCellHistory
     local l_chosenPathList : i64 = p_chosenPathList
-    (jm_setGeographicMapCellHistory_1__hO this (deref l_geographicMapCellHistory))
+    (jm_setGeographicMapCellHistory_1__hO__xGeographicMapCellHistory this (deref l_geographicMapCellHistory))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (BasicAIProcessor__uset_geographicMapCellPositionBasicArrayList this (deref l_chosenPathList))
@@ -105,18 +105,18 @@ fn BasicAIProcessor__m_init_0 (this)
     (BasicAIProcessor__uset_geographicMapCellPathHistoryInfo this (GeographicMapCellPathHistoryInfo__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setPreviousOnPathGeographicMapCellPosition_1__hO (BasicAIProcessor__uget_geographicMapCellPathHistoryInfo this) (jm_get_1__hI (BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList this) (ji ((jm_size_0 (BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList this)) - 1:i64))))
+    (jm_setPreviousOnPathGeographicMapCellPosition_1__hO__xGeographicMapCellPosition (BasicAIProcessor__uget_geographicMapCellPathHistoryInfo this) (jm_get_1__hI (BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList this) (ji ((jm_size_0 (BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList this)) - 1:i64))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setNextOnPathGeographicMapCellPosition_1__hO (BasicAIProcessor__uget_geographicMapCellPathHistoryInfo this) (jm_get_1__hI (BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList this) (ji ((jm_size_0 (BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList this)) - 1:i64))))
+    (jm_setNextOnPathGeographicMapCellPosition_1__hO__xGeographicMapCellPosition (BasicAIProcessor__uget_geographicMapCellPathHistoryInfo this) (jm_get_1__hI (BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList this) (ji ((jm_size_0 (BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList this)) - 1:i64))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_update_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicAIProcessor__m_goTowardNextChosenOnPathPosition_1__pO i64 i64 -> i64
-fn BasicAIProcessor__m_goTowardNextChosenOnPathPosition_1__pO (this p_currentGeographicMapCellPosition)
+# jsig BasicAIProcessor__m_goTowardNextChosenOnPathPosition_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn BasicAIProcessor__m_goTowardNextChosenOnPathPosition_1__pO__xGeographicMapCellPosition (this p_currentGeographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_currentGeographicMapCellPosition = (jI p_currentGeographicMapCellPosition)
@@ -125,15 +125,15 @@ fn BasicAIProcessor__m_goTowardNextChosenOnPathPosition_1__pO (this p_currentGeo
     local l_goToGeographicMapCellPosition : i64 = (jm_getNextChosenOnPathGeographicMapCellPosition_0 (BasicAIProcessor__uget_geographicMapCellPathHistoryInfo this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_geographicMapDirectionData : i64 = (jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO (BasicAIProcessor__uget_geographicMapDirectionUtil this) (deref l_currentGeographicMapCellPosition) (deref l_goToGeographicMapCellPosition))
+    local l_geographicMapDirectionData : i64 = (jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition (BasicAIProcessor__uget_geographicMapDirectionUtil this) (deref l_currentGeographicMapCellPosition) (deref l_goToGeographicMapCellPosition))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_geographicMapDirectionData) == (jgetf_NOT_BORDERED_WITH (DirectionFactory__s_getInstance_0)))))
-        l_geographicMapDirectionData = (jm_getDirectionFromCellPositionToCellPosition_2__hOO (BasicAIProcessor__uget_geographicMapDirectionUtil this) (deref l_currentGeographicMapCellPosition) (deref l_goToGeographicMapCellPosition))
+        l_geographicMapDirectionData = (jm_getDirectionFromCellPositionToCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition (BasicAIProcessor__uget_geographicMapDirectionUtil this) (deref l_currentGeographicMapCellPosition) (deref l_goToGeographicMapCellPosition))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    l_keyDirection = (jm_getAIKeyPressedFromDirection_1__hO (BasicAIProcessor__uget_basicAI this) (deref l_geographicMapDirectionData))
+    l_keyDirection = (jm_getAIKeyPressedFromDirection_1__hO__xDirection (BasicAIProcessor__uget_basicAI this) (deref l_geographicMapDirectionData))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_keyDirection)
@@ -148,8 +148,8 @@ fn BasicAIProcessor__m_update_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicAIProcessor__m_processAI_2__pOO i64 i64 i64 -> i64
-fn BasicAIProcessor__m_processAI_2__pOO (this p_myManager p_currentGeographicMapCellPosition)
+# jsig BasicAIProcessor__m_processAI_2__pOO__xAllBinaryLayerManager_GeographicMapCellPosition i64 i64 i64 -> i64
+fn BasicAIProcessor__m_processAI_2__pOO__xAllBinaryLayerManager_GeographicMapCellPosition (this p_myManager p_currentGeographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_myManager = (jI p_myManager)
@@ -157,19 +157,19 @@ fn BasicAIProcessor__m_processAI_2__pOO (this p_myManager p_currentGeographicMap
     local l_myManager : i64 = p_myManager
     local l_currentGeographicMapCellPosition : i64 = p_currentGeographicMapCellPosition
     local l_keyDirection : i64 = -1:i64
-    if (jt (jm_contains_1__hO (BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList this) (deref l_currentGeographicMapCellPosition)))
+    if (jt (jm_contains_1__hO__xGeographicMapCellPosition (BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList this) (deref l_currentGeographicMapCellPosition)))
         (jm_update_0 this)
         if ((deref jexc) != 0:i64)
             return 0:i64
-        l_keyDirection = (jm_goTowardNextChosenOnPathPosition_1__hO this (deref l_currentGeographicMapCellPosition))
+        l_keyDirection = (jm_goTowardNextChosenOnPathPosition_1__hO__xGeographicMapCellPosition this (deref l_currentGeographicMapCellPosition))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_setPreviousOnPathGeographicMapCellPosition_1__hO (BasicAIProcessor__uget_geographicMapCellPathHistoryInfo this) (deref l_currentGeographicMapCellPosition))
+        (jm_setPreviousOnPathGeographicMapCellPosition_1__hO__xGeographicMapCellPosition (BasicAIProcessor__uget_geographicMapCellPathHistoryInfo this) (deref l_currentGeographicMapCellPosition))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     else
-        l_keyDirection = (jm_goTowardNextChosenOnPathPosition_1__hO this (deref l_currentGeographicMapCellPosition))
+        l_keyDirection = (jm_goTowardNextChosenOnPathPosition_1__hO__xGeographicMapCellPosition this (deref l_currentGeographicMapCellPosition))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -192,8 +192,8 @@ fn BasicAIProcessor__m_getGeographicMapCellPathHistoryInfo_0 (this)
     returning i64
     let this = (jI this)
     return (BasicAIProcessor__uget_geographicMapCellPathHistoryInfo this)
-# jsig BasicAIProcessor__m_setGeographicMapCellPathHistoryInfo_1__pO i64 i64 -> i64
-fn BasicAIProcessor__m_setGeographicMapCellPathHistoryInfo_1__pO (this p_geographicMapCellPathHistoryInfo)
+# jsig BasicAIProcessor__m_setGeographicMapCellPathHistoryInfo_1__pO__xGeographicMapCellPathHistoryInfo i64 i64 -> i64
+fn BasicAIProcessor__m_setGeographicMapCellPathHistoryInfo_1__pO__xGeographicMapCellPathHistoryInfo (this p_geographicMapCellPathHistoryInfo)
     returning i64
     let this = (jI this)
     let p_geographicMapCellPathHistoryInfo = (jI p_geographicMapCellPathHistoryInfo)
@@ -205,8 +205,8 @@ fn BasicAIProcessor__m_getGeographicMapCellHistory_0 (this)
     returning i64
     let this = (jI this)
     return (BasicAIProcessor__uget_geographicMapCellHistory this)
-# jsig BasicAIProcessor__m_setGeographicMapCellHistory_1__pO i64 i64 -> i64
-fn BasicAIProcessor__m_setGeographicMapCellHistory_1__pO (this p_geographicMapCellHistory)
+# jsig BasicAIProcessor__m_setGeographicMapCellHistory_1__pO__xGeographicMapCellHistory i64 i64 -> i64
+fn BasicAIProcessor__m_setGeographicMapCellHistory_1__pO__xGeographicMapCellHistory (this p_geographicMapCellHistory)
     returning i64
     let this = (jI this)
     let p_geographicMapCellHistory = (jI p_geographicMapCellHistory)

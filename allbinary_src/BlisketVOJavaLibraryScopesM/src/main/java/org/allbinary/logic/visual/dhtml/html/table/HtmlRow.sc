@@ -75,13 +75,13 @@ fn HtmlRow__new_2 (p_before p_after)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig HtmlRow__m_addCell_1__pO i64 i64 -> i64
-fn HtmlRow__m_addCell_1__pO (this p_htmlCell)
+# jsig HtmlRow__m_addCell_1__pO__xHtmlCell i64 i64 -> i64
+fn HtmlRow__m_addCell_1__pO__xHtmlCell (this p_htmlCell)
     returning i64
     let this = (jI this)
     let p_htmlCell = (jI p_htmlCell)
     local l_htmlCell : i64 = p_htmlCell
-    (jm_add_1__hO (HtmlRow__uget_htmlCellsVector this) (deref l_htmlCell))
+    (jm_add_1__hO__xHtmlCell (HtmlRow__uget_htmlCellsVector this) (deref l_htmlCell))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (HtmlRow__uset_numberOfColumns this (ji ((HtmlRow__uget_numberOfColumns this) + 1:i64)))

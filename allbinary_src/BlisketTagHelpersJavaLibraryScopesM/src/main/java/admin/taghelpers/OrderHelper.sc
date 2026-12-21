@@ -50,7 +50,7 @@ fn OrderHelper__init_2 (this p_propertiesHashMap p_pageContext)
     (OrderHelper__uset_request this (jm_getRequest_0 (deref l_pageContext)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_storeName : i64 = (jm_get_1__hU (deref l_propertiesHashMap) (jgetf_NAME (StoreFrontData__s_getInstance_0)))
+    local l_storeName : i64 = (jm_get_1__hS (deref l_propertiesHashMap) (jgetf_NAME (StoreFrontData__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jnot (jm_isEmpty_1__hS (StringValidationUtil__s_getInstance_0) (deref l_storeName))))
@@ -104,7 +104,7 @@ fn OrderHelper__m_setPaymentGateway_0 (this)
             local l_paymentType : i64 = (jm_get_1__hI (deref l_paymentTypeVector) 0:i64)
             if ((deref jexc) != 0:i64)
                 break;
-            local l_paymentGatewayInterface : i64 = (jm_getPaymentGatewayInterface_2__hSO (deref l_paymentGatewayEntityInterface) (jm_getStoreName_0 (OrderHelper__uget_weblisketSession this)) (deref l_paymentType))
+            local l_paymentGatewayInterface : i64 = (jm_getPaymentGatewayInterface_2__hSO__xString_BasicPaymentType (deref l_paymentGatewayEntityInterface) (jm_getStoreName_0 (OrderHelper__uget_weblisketSession this)) (deref l_paymentType))
             if ((deref jexc) != 0:i64)
                 break;
             local l_paymentGateway : i64 = (jm_getName_0 (deref l_paymentGatewayInterface))
@@ -193,7 +193,7 @@ fn OrderHelper__m_process_0 (this)
         (jm_setStoreName_1__hS (deref l_order) (jm_getName_0 (OrderHelper__uget_storeFrontInterface this)))
         if ((deref jexc) != 0:i64)
             break;
-        local l_result : i64 = (jm_process_2__hSO (OrderProcessorUtil__s_getInstance_0) (jm_getUserName_0 (OrderHelper__uget_weblisketSession this)) (deref l_order))
+        local l_result : i64 = (jm_process_2__hSO__xString_Order (OrderProcessorUtil__s_getInstance_0) (jm_getUserName_0 (OrderHelper__uget_weblisketSession this)) (deref l_order))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLTAGS (LogConfigTypeFactory__s_getInstance_0))))

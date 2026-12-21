@@ -137,11 +137,11 @@ fn InitInfoEntity__m_get_0 (this)
         (jm_put_2__hSS (deref l_keyAndValue) (InitInfoEntity__uget_NOTHING this) (InitInfoEntity__uget_NOTHING this))
         if ((deref jexc) != 0:i64)
             break;
-        local l_hashMap : i64 = (InitInfoEntity__u_getRow_1__hO this (deref l_keyAndValue))
+        local l_hashMap : i64 = (InitInfoEntity__u_getRow_1__hO__xHashMap this (deref l_keyAndValue))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_hashMap) != 0:i64)))
-            (jm_set_1__hO (InitInfo__s_getInstance_0) (deref l_hashMap))
+            (jm_set_1__hO__xHashMap (InitInfo__s_getInstance_0) (deref l_hashMap))
             if ((deref jexc) != 0:i64)
                 break;
             return 1:i64
@@ -175,7 +175,7 @@ fn InitInfoEntity__m_is_0 (this)
         (jm_put_2__hSS (deref l_keyAndValue) (InitInfoEntity__uget_NOTHING this) (InitInfoEntity__uget_NOTHING this))
         if ((deref jexc) != 0:i64)
             break;
-        local l_hashMap : i64 = (InitInfoEntity__u_getRow_1__hO this (deref l_keyAndValue))
+        local l_hashMap : i64 = (InitInfoEntity__u_getRow_1__hO__xHashMap this (deref l_keyAndValue))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_hashMap) != 0:i64)))
@@ -227,7 +227,7 @@ fn InitInfoEntity__m_add_0 (this)
         (jm_add_1__hS (deref l_values) (jm_getMainPath_0 (InitInfo__s_getInstance_0)))
         if ((deref jexc) != 0:i64)
             break;
-        (InitInfoEntity__u_insert_1__hO this (deref l_values))
+        (InitInfoEntity__u_insert_1__hO__xBasicArrayList this (deref l_values))
         if ((deref jexc) != 0:i64)
             break;
         break;

@@ -59,8 +59,8 @@ fn InterfaceCastProxy__s_newInstance_1__pO (p_anyType)
     (InterfaceCastProxy__clinit)
     local l_anyType : i64 = p_anyType
     return (Proxy__s_newProxyInstance_3__hUUO (jm_getClassLoader_0 (jr_classNameOf (deref l_anyType))) (jm_getInterfaces_0 (jr_classNameOf (deref l_anyType))) (InterfaceCastProxy__new_1 (deref l_anyType)))
-# jsig InterfaceCastProxy__m_invoke_3__pOOA i64 i64 i64 i64 -> i64
-fn InterfaceCastProxy__m_invoke_3__pOOA (this p_proxyObject p_proxyMethod p_proxyArgs)
+# jsig InterfaceCastProxy__m_invoke_3__pOOA__xAny_Method_AnyA i64 i64 i64 i64 -> i64
+fn InterfaceCastProxy__m_invoke_3__pOOA__xAny_Method_AnyA (this p_proxyObject p_proxyMethod p_proxyArgs)
     returning i64
     let this = (jI this)
     let p_proxyObject = (jI p_proxyObject)

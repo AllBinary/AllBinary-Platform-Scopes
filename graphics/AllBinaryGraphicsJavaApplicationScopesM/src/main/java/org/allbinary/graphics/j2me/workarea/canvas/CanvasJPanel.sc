@@ -114,7 +114,7 @@ fn CanvasJPanel__init_4 (this p_workAreaJTreeJPanel p_dimension p_x p_y)
         (jm_initMyComponents_0 this)
         if ((deref jexc) != 0:i64)
             break;
-        (jm_setSize_1__hO this (deref l_dimension))
+        (jm_setSize_1__hO__xDimension this (deref l_dimension))
         if ((deref jexc) != 0:i64)
             break;
         (jm_setCanvasSize_2__hII this (deref l_x) (deref l_y))
@@ -171,7 +171,7 @@ fn CanvasJPanel__init_3 (this p_workAreaJTreeJPanel p_dimension p_canvasDom)
         (jm_initMyComponents_0 this)
         if ((deref jexc) != 0:i64)
             break;
-        (jm_setSize_1__hO this (deref l_dimension))
+        (jm_setSize_1__hO__xDimension this (deref l_dimension))
         if ((deref jexc) != 0:i64)
             break;
         (jm_setCanvasSize_2__hII this (jm_getWidth_0 (jm_getDimension_0 (deref l_canvasDom))) (jm_getHeight_0 (jm_getDimension_0 (deref l_canvasDom))))
@@ -185,18 +185,18 @@ fn CanvasJPanel__init_3 (this p_workAreaJTreeJPanel p_dimension p_canvasDom)
             break;
         local l_size : i64 = (jr_alen (deref l_graphicItemArray))
         local l_index : i64 = 0:i64
-        local jfirst_N80077 : bool = true
+        local jfirst_N81375 : bool = true
         loop ()
-            if (not (deref jfirst_N80077))
+            if (not (deref jfirst_N81375))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N80077 = false
+            jfirst_N81375 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             local l_graphicItemTreeNode : i64 = (jr_aget (deref l_graphicItemArray) (deref l_index))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_add_1__hO (CanvasJPanel__uget_canvasTreeNode this) (deref l_graphicItemTreeNode))
+            (jm_add_1__hO__xMutableTreeNode (CanvasJPanel__uget_canvasTreeNode this) (deref l_graphicItemTreeNode))
             if ((deref jexc) != 0:i64)
                 break;
             repeat;
@@ -262,7 +262,7 @@ fn CanvasJPanel__m_initMyComponents_0 (this)
     (jsetf_grid (CanvasJPanel__uget_grid this) (jm_createXY_2__hII (PointFactory__s_getInstance_0) 0:i64 0:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setCanvasDimension_1__hO this (IntegerDimension__new_2 0:i64 0:i64))
+    (jm_setCanvasDimension_1__hO__xIntegerDimension this (IntegerDimension__new_2 0:i64 0:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (CanvasJPanel__uset_selectedTool this 0:i64)
@@ -288,7 +288,7 @@ fn CanvasJPanel__m_getTreeNode_0 (this)
 fn CanvasJPanel__m_initComponents_0 (this)
     returning i64
     let this = (jI this)
-    (CanvasJPanel__u_setLayout_1__hO this (GridLayout__new_2 1:i64 1:i64))
+    (CanvasJPanel__u_setLayout_1__hO__xGridLayout this (GridLayout__new_2 1:i64 1:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -319,13 +319,13 @@ fn CanvasJPanel__m_setCanvasSize_2__pII (this p_x p_y)
     if (jt (jb ((deref l_y) > (jm_getHeight_0 this))))
         (jsetf_isGridPossible (CanvasJPanel__uget_grid this) 0:i64)
         _;
-    (jm_setCanvasDimension_1__hO this (IntegerDimension__new_2 (deref l_x) (deref l_y)))
+    (jm_setCanvasDimension_1__hO__xIntegerDimension this (IntegerDimension__new_2 (deref l_x) (deref l_y)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jsetf_isChanged (CanvasJPanel__uget_grid this) 1:i64)
     return 0:i64
-# jsig CanvasJPanel__m_setGrid_1__pO i64 i64 -> i64
-fn CanvasJPanel__m_setGrid_1__pO (this p_point)
+# jsig CanvasJPanel__m_setGrid_1__pO__xGPoint i64 i64 -> i64
+fn CanvasJPanel__m_setGrid_1__pO__xGPoint (this p_point)
     returning i64
     let this = (jI this)
     let p_point = (jI p_point)
@@ -415,18 +415,18 @@ fn CanvasJPanel__m_explodeAll_0 (this)
         return 0:i64
     local l_size : i64 = (jr_alen (deref l_graphicItemArray))
     local l_index : i64 = 0:i64
-    local jfirst_N82834 : bool = true
+    local jfirst_N84132 : bool = true
     loop ()
-        if (not (deref jfirst_N82834))
+        if (not (deref jfirst_N84132))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N82834 = false
+        jfirst_N84132 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_graphicItemNode : i64 = (jr_aget (deref l_graphicItemArray) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        local l_graphicItem : i64 = (jm_get_1__hO (jm_getGraphicItemHashMap_0 this) (deref l_graphicItemNode))
+        local l_graphicItem : i64 = (jm_get_1__hO__xMutableTreeNode (jm_getGraphicItemHashMap_0 this) (deref l_graphicItemNode))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((jm_getName_0 (deref l_graphicItem)) == (LinesGraphicItem__s_getStaticName_0))))
@@ -442,14 +442,14 @@ fn CanvasJPanel__m_explodeAll_0 (this)
                     if ((deref jexc) != 0:i64)
                         break;
                     if (jt (jb ((jt (jb ((deref l_pointOne) != 0:i64))) and (jt (jb ((deref l_pointTwo) != 0:i64))))))
-                        (jm_addPoint_1__hO (deref l_newGraphicItem) (deref l_pointOne))
+                        (jm_addPoint_1__hO__xGPoint (deref l_newGraphicItem) (deref l_pointOne))
                         if ((deref jexc) != 0:i64)
                             break;
-                        (jm_addPoint_1__hO (deref l_newGraphicItem) (deref l_pointTwo))
+                        (jm_addPoint_1__hO__xGPoint (deref l_newGraphicItem) (deref l_pointTwo))
                         if ((deref jexc) != 0:i64)
                             break;
                         _;
-                    (jm_add_1__hO (deref l_newPoints) (deref l_newGraphicItem))
+                    (jm_add_1__hO__xGraphicItemInterface (deref l_newPoints) (deref l_newGraphicItem))
                     if ((deref jexc) != 0:i64)
                         break;
                     repeat;
@@ -465,12 +465,12 @@ fn CanvasJPanel__m_explodeAll_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N83527 : bool = true
+    local jfirst_N84825 : bool = true
     loop ()
-        if (not (deref jfirst_N83527))
+        if (not (deref jfirst_N84825))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N83527 = false
+        jfirst_N84825 = false
         if (not (jt (jb ((deref l_index) < (deref l_size2)))))
             break;
         local l_newGraphicItem : i64 = (jm_get_1__hI (deref l_newPoints) (deref l_index))
@@ -508,12 +508,12 @@ fn CanvasJPanel__m_explode_2__pII (this p_howMuch p_explosionType)
         return 0:i64
     local l_size : i64 = (jr_alen (deref l_graphicItemArray))
     local l_index : i64 = 0:i64
-    local jfirst_N83973 : bool = true
+    local jfirst_N85271 : bool = true
     loop ()
-        if (not (deref jfirst_N83973))
+        if (not (deref jfirst_N85271))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N83973 = false
+        jfirst_N85271 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_item : i64 = (jm_get_1__hO (jm_getGraphicItemHashMap_0 this) (jr_aget (deref l_graphicItemArray) (deref l_index)))
@@ -525,10 +525,10 @@ fn CanvasJPanel__m_explode_2__pII (this p_howMuch p_explosionType)
         local l_newPoints : i64 = (Points__new_0)
         if ((deref jexc) != 0:i64)
             break;
-        (jm_addPoints_1__hO (deref l_newPoints) (deref l_basicArrayList))
+        (jm_addPoints_1__hO__xBasicArrayList (deref l_newPoints) (deref l_basicArrayList))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_setPointsInterface_1__hO (deref l_item) (deref l_newPoints))
+        (jm_setPointsInterface_1__hO__xPoints (deref l_item) (deref l_newPoints))
         if ((deref jexc) != 0:i64)
             break;
         local l_angleDelta : i64 = (jm_getNextRandomAngle_1__hI (RandomRotationFactory__s_getInstance_0) (deref l_howMuch))
@@ -556,12 +556,12 @@ fn CanvasJPanel__m_mirror_0 (this)
         return 0:i64
     local l_size : i64 = (jr_alen (deref l_graphicItemArray))
     local l_index : i64 = 0:i64
-    local jfirst_N84670 : bool = true
+    local jfirst_N85968 : bool = true
     loop ()
-        if (not (deref jfirst_N84670))
+        if (not (deref jfirst_N85968))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N84670 = false
+        jfirst_N85968 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_item : i64 = (jm_get_1__hO (jm_getGraphicItemHashMap_0 this) (jr_aget (deref l_graphicItemArray) (deref l_index)))
@@ -573,10 +573,10 @@ fn CanvasJPanel__m_mirror_0 (this)
         local l_newPoints : i64 = (Points__new_0)
         if ((deref jexc) != 0:i64)
             break;
-        (jm_addPoints_1__hO (deref l_newPoints) (deref l_basicArrayList))
+        (jm_addPoints_1__hO__xBasicArrayList (deref l_newPoints) (deref l_basicArrayList))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_setPointsInterface_1__hO (deref l_item) (deref l_newPoints))
+        (jm_setPointsInterface_1__hO__xPoints (deref l_item) (deref l_newPoints))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
@@ -614,7 +614,7 @@ fn CanvasJPanel__m_setNewTool_0 (this)
         (jm_put_2__hOO (jm_getGraphicItemHashMap_0 this) (deref l_newNode) (CanvasJPanel__uget_selectedTool this))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (CanvasJPanel__uget_canvasTreeNode this) (deref l_newNode))
+        (jm_add_1__hO__xMutableTreeNode (CanvasJPanel__uget_canvasTreeNode this) (deref l_newNode))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((jm_getSelectedTool_0 this) == 0:i64)))
@@ -630,8 +630,8 @@ fn CanvasJPanel__m_setNewTool_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CanvasJPanel__m_duplicateGraphicItem_1__pO i64 i64 -> i64
-fn CanvasJPanel__m_duplicateGraphicItem_1__pO (this p_graphicItem)
+# jsig CanvasJPanel__m_duplicateGraphicItem_1__pO__xGraphicItemInterface i64 i64 -> i64
+fn CanvasJPanel__m_duplicateGraphicItem_1__pO__xGraphicItemInterface (this p_graphicItem)
     returning i64
     let this = (jI this)
     let p_graphicItem = (jI p_graphicItem)
@@ -646,8 +646,8 @@ fn CanvasJPanel__m_duplicateGraphicItem_1__pO (this p_graphicItem)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CanvasJPanel__m_duplicateGraphicItemHashMap_1__pO i64 i64 -> i64
-fn CanvasJPanel__m_duplicateGraphicItemHashMap_1__pO (this p_hashMap)
+# jsig CanvasJPanel__m_duplicateGraphicItemHashMap_1__pO__xHashMap i64 i64 -> i64
+fn CanvasJPanel__m_duplicateGraphicItemHashMap_1__pO__xHashMap (this p_hashMap)
     returning i64
     let this = (jI this)
     let p_hashMap = (jI p_hashMap)
@@ -657,21 +657,21 @@ fn CanvasJPanel__m_duplicateGraphicItemHashMap_1__pO (this p_hashMap)
         return 0:i64
     local l_size : i64 = (jr_alen (deref l_mutableTreeNodeArray))
     local l_index : i64 = 0:i64
-    local jfirst_N85809 : bool = true
+    local jfirst_N87107 : bool = true
     loop ()
-        if (not (deref jfirst_N85809))
+        if (not (deref jfirst_N87107))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N85809 = false
+        jfirst_N87107 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_treeNode : i64 = (jr_aget (deref l_mutableTreeNodeArray) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        local l_graphicItem : i64 = (jm_get_1__hO (deref l_hashMap) (deref l_treeNode))
+        local l_graphicItem : i64 = (jm_get_1__hO__xMutableTreeNode (deref l_hashMap) (deref l_treeNode))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_duplicateGraphicItem_1__hO this (deref l_graphicItem))
+        (jm_duplicateGraphicItem_1__hO__xGraphicItemInterface this (deref l_graphicItem))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
@@ -710,8 +710,8 @@ fn CanvasJPanel__m_getSelectedTool_0 (this)
     returning i64
     let this = (jI this)
     return (CanvasJPanel__uget_selectedTool this)
-# jsig CanvasJPanel__m_drawItems_1__pO i64 i64 -> i64
-fn CanvasJPanel__m_drawItems_1__pO (this p_graphics)
+# jsig CanvasJPanel__m_drawItems_1__pO__xGraphics i64 i64 -> i64
+fn CanvasJPanel__m_drawItems_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -724,12 +724,12 @@ fn CanvasJPanel__m_drawItems_1__pO (this p_graphics)
         return 0:i64
     local l_size : i64 = (jr_alen (deref l_graphicItemArray))
     local l_index : i64 = 0:i64
-    local jfirst_N86743 : bool = true
+    local jfirst_N88041 : bool = true
     loop ()
-        if (not (deref jfirst_N86743))
+        if (not (deref jfirst_N88041))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N86743 = false
+        jfirst_N88041 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_item : i64 = (jm_get_1__hO (jm_getGraphicItemHashMap_0 this) (jr_aget (deref l_graphicItemArray) (deref l_index)))
@@ -742,8 +742,8 @@ fn CanvasJPanel__m_drawItems_1__pO (this p_graphics)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CanvasJPanel__m_drawGrid_1__pO i64 i64 -> i64
-fn CanvasJPanel__m_drawGrid_1__pO (this p_graphics)
+# jsig CanvasJPanel__m_drawGrid_1__pO__xGraphics i64 i64 -> i64
+fn CanvasJPanel__m_drawGrid_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -766,12 +766,12 @@ fn CanvasJPanel__m_drawGrid_1__pO (this p_graphics)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_value : i64 = (deref l_yAdjust)
-    local jfirst_N87336 : bool = true
+    local jfirst_N88634 : bool = true
     loop ()
-        if (not (deref jfirst_N87336))
+        if (not (deref jfirst_N88634))
             l_value = (ji ((deref l_value) + (jm_getYPixelsPerWorkAreaPixel_0 this)))
             _;
-        jfirst_N87336 = false
+        jfirst_N88634 = false
         if (not (jt (jb ((deref l_value) <= (ji ((jm_getHeight_0 this) - (deref l_yAdjust)))))))
             break;
         (jm_drawLine_4__hIIII (deref l_graphics) (deref l_xLeft) (deref l_value) (deref l_xRight) (deref l_value))
@@ -781,12 +781,12 @@ fn CanvasJPanel__m_drawGrid_1__pO (this p_graphics)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_value : i64 = (deref l_xAdjust)
-    local jfirst_N87496 : bool = true
+    local jfirst_N88794 : bool = true
     loop ()
-        if (not (deref jfirst_N87496))
+        if (not (deref jfirst_N88794))
             l_value = (ji ((deref l_value) + (jm_getYPixelsPerWorkAreaPixel_0 this)))
             _;
-        jfirst_N87496 = false
+        jfirst_N88794 = false
         if (not (jt (jb ((deref l_value) <= (ji ((jm_getWidth_0 this) - (deref l_xAdjust)))))))
             break;
         (jm_drawLine_4__hIIII (deref l_graphics) (deref l_value) (deref l_yUpper) (deref l_value) (deref l_yLower))
@@ -796,8 +796,8 @@ fn CanvasJPanel__m_drawGrid_1__pO (this p_graphics)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CanvasJPanel__m_paint_1__pO i64 i64 -> i64
-fn CanvasJPanel__m_paint_1__pO (this p_graphics)
+# jsig CanvasJPanel__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn CanvasJPanel__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -814,11 +814,11 @@ fn CanvasJPanel__m_paint_1__pO (this p_graphics)
                 (jm_setDefaultGrid_0 this)
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_drawGrid_1__hO this (deref l_graphics))
+                (jm_drawGrid_1__hO__xGraphics this (deref l_graphics))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
-            (jm_drawItems_1__hO this (deref l_graphics))
+            (jm_drawItems_1__hO__xGraphics this (deref l_graphics))
             if ((deref jexc) != 0:i64)
                 break;
             (jm_drawString_3__hSUU (deref l_graphics) (jm_toString_0 (Double__new_1 (jm_getAngle_0 this))) (ji ((jm_getWidth_0 this) - 75:i64)) (ji ((jm_getHeight_0 this) - 15:i64)))
@@ -856,20 +856,20 @@ fn CanvasJPanel__m_changed_0 (this)
     let this = (jI this)
     (jsetf_isChanged (CanvasJPanel__uget_grid this) 1:i64)
     return 0:i64
-# jsig CanvasJPanel__m_mouseClicked_1__pO i64 i64 -> i64
-fn CanvasJPanel__m_mouseClicked_1__pO (this p_mouseEvent)
+# jsig CanvasJPanel__m_mouseClicked_1__pO__xMouseEvent i64 i64 -> i64
+fn CanvasJPanel__m_mouseClicked_1__pO__xMouseEvent (this p_mouseEvent)
     returning i64
     let this = (jI this)
     let p_mouseEvent = (jI p_mouseEvent)
     local l_mouseEvent : i64 = p_mouseEvent
-    (jm_setStatusNoLog_1__hS (StatusFactory__s_getInstance_0) (jr_concat (jgetf_MOUSE_CLICKED_LABEL (MouseStrings__s_getInstance_0)) (jr_strOf (jm_logMouseEvent_1__hO this (deref l_mouseEvent)))))
+    (jm_setStatusNoLog_1__hS (StatusFactory__s_getInstance_0) (jr_concat (jgetf_MOUSE_CLICKED_LABEL (MouseStrings__s_getInstance_0)) (jr_strOf (jm_logMouseEvent_1__hO__xMouseEvent this (deref l_mouseEvent)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((jt (jb ((jm_getSelectedTool_0 this) != 0:i64))) and (jt (jm_isActive_0 (jm_getSelectedTool_0 this))))))
         local l_graphicItem : i64 = (jm_getSelectedTool_0 this)
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_mouseClicked_3__hOII (deref l_graphicItem) (deref l_mouseEvent) (jm_getXPixelsPerWorkAreaPixel_0 this) (jm_getYPixelsPerWorkAreaPixel_0 this))
+        (jm_mouseClicked_3__hOII__xMouseEvent_int_int (deref l_graphicItem) (deref l_mouseEvent) (jm_getXPixelsPerWorkAreaPixel_0 this) (jm_getYPixelsPerWorkAreaPixel_0 this))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -881,7 +881,7 @@ fn CanvasJPanel__m_mouseClicked_1__pO (this p_mouseEvent)
         if ((deref jexc) != 0:i64)
             return 0:i64
         if (jt (jb ((deref l_graphicItem) != 0:i64)))
-            (jm_mouseClicked_3__hOII (deref l_graphicItem) (deref l_mouseEvent) (jm_getXPixelsPerWorkAreaPixel_0 this) (jm_getYPixelsPerWorkAreaPixel_0 this))
+            (jm_mouseClicked_3__hOII__xMouseEvent_int_int (deref l_graphicItem) (deref l_mouseEvent) (jm_getXPixelsPerWorkAreaPixel_0 this) (jm_getYPixelsPerWorkAreaPixel_0 this))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -900,40 +900,40 @@ fn CanvasJPanel__m_mouseClicked_1__pO (this p_mouseEvent)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CanvasJPanel__m_mouseEntered_1__pO i64 i64 -> i64
-fn CanvasJPanel__m_mouseEntered_1__pO (this p_mouseEvent)
+# jsig CanvasJPanel__m_mouseEntered_1__pO__xMouseEvent i64 i64 -> i64
+fn CanvasJPanel__m_mouseEntered_1__pO__xMouseEvent (this p_mouseEvent)
     returning i64
     let this = (jI this)
     let p_mouseEvent = (jI p_mouseEvent)
     local l_mouseEvent : i64 = p_mouseEvent
-    (jm_setStatusNoLog_1__hO (StatusFactory__s_getInstance_0) (jm_logMouseEvent_1__hO this (deref l_mouseEvent)))
+    (jm_setStatusNoLog_1__hO (StatusFactory__s_getInstance_0) (jm_logMouseEvent_1__hO__xMouseEvent this (deref l_mouseEvent)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CanvasJPanel__m_mouseExited_1__pO i64 i64 -> i64
-fn CanvasJPanel__m_mouseExited_1__pO (this p_mouseEvent)
+# jsig CanvasJPanel__m_mouseExited_1__pO__xMouseEvent i64 i64 -> i64
+fn CanvasJPanel__m_mouseExited_1__pO__xMouseEvent (this p_mouseEvent)
     returning i64
     let this = (jI this)
     let p_mouseEvent = (jI p_mouseEvent)
     local l_mouseEvent : i64 = p_mouseEvent
-    (jm_setStatusNoLog_1__hO (StatusFactory__s_getInstance_0) (jm_logMouseEvent_1__hO this (deref l_mouseEvent)))
+    (jm_setStatusNoLog_1__hO (StatusFactory__s_getInstance_0) (jm_logMouseEvent_1__hO__xMouseEvent this (deref l_mouseEvent)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CanvasJPanel__m_mousePressed_1__pO i64 i64 -> i64
-fn CanvasJPanel__m_mousePressed_1__pO (this p_mouseEvent)
+# jsig CanvasJPanel__m_mousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn CanvasJPanel__m_mousePressed_1__pO__xMouseEvent (this p_mouseEvent)
     returning i64
     let this = (jI this)
     let p_mouseEvent = (jI p_mouseEvent)
     local l_mouseEvent : i64 = p_mouseEvent
-    (jm_setStatusNoLog_1__hS (StatusFactory__s_getInstance_0) (jr_concat (jgetf_MOUSE_PRESSED_LABEL (MouseStrings__s_getInstance_0)) (jr_strOf (jm_logMouseEvent_1__hO this (deref l_mouseEvent)))))
+    (jm_setStatusNoLog_1__hS (StatusFactory__s_getInstance_0) (jr_concat (jgetf_MOUSE_PRESSED_LABEL (MouseStrings__s_getInstance_0)) (jr_strOf (jm_logMouseEvent_1__hO__xMouseEvent this (deref l_mouseEvent)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((jm_getSelectedTool_0 this) != 0:i64)))
         local l_graphicItem : i64 = (jm_getSelectedTool_0 this)
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_mousePressed_3__hOII (deref l_graphicItem) (deref l_mouseEvent) (jm_getXPixelsPerWorkAreaPixel_0 this) (jm_getYPixelsPerWorkAreaPixel_0 this))
+        (jm_mousePressed_3__hOII__xMouseEvent_int_int (deref l_graphicItem) (deref l_mouseEvent) (jm_getXPixelsPerWorkAreaPixel_0 this) (jm_getYPixelsPerWorkAreaPixel_0 this))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -945,20 +945,20 @@ fn CanvasJPanel__m_mousePressed_1__pO (this p_mouseEvent)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CanvasJPanel__m_mouseReleased_1__pO i64 i64 -> i64
-fn CanvasJPanel__m_mouseReleased_1__pO (this p_mouseEvent)
+# jsig CanvasJPanel__m_mouseReleased_1__pO__xMouseEvent i64 i64 -> i64
+fn CanvasJPanel__m_mouseReleased_1__pO__xMouseEvent (this p_mouseEvent)
     returning i64
     let this = (jI this)
     let p_mouseEvent = (jI p_mouseEvent)
     local l_mouseEvent : i64 = p_mouseEvent
-    (jm_setStatusNoLog_1__hS (StatusFactory__s_getInstance_0) (jr_concat (jgetf_MOUSE_RELEASED_LABEL (MouseStrings__s_getInstance_0)) (jr_strOf (jm_logMouseEvent_1__hO this (deref l_mouseEvent)))))
+    (jm_setStatusNoLog_1__hS (StatusFactory__s_getInstance_0) (jr_concat (jgetf_MOUSE_RELEASED_LABEL (MouseStrings__s_getInstance_0)) (jr_strOf (jm_logMouseEvent_1__hO__xMouseEvent this (deref l_mouseEvent)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_graphicItem : i64 = (jm_getSelectedTool_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_graphicItem) != 0:i64)))
-        (jm_mouseReleased_3__hOII (deref l_graphicItem) (deref l_mouseEvent) (jm_getXPixelsPerWorkAreaPixel_0 this) (jm_getYPixelsPerWorkAreaPixel_0 this))
+        (jm_mouseReleased_3__hOII__xMouseEvent_int_int (deref l_graphicItem) (deref l_mouseEvent) (jm_getXPixelsPerWorkAreaPixel_0 this) (jm_getYPixelsPerWorkAreaPixel_0 this))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -970,20 +970,20 @@ fn CanvasJPanel__m_mouseReleased_1__pO (this p_mouseEvent)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CanvasJPanel__m_mouseDragged_1__pO i64 i64 -> i64
-fn CanvasJPanel__m_mouseDragged_1__pO (this p_mouseEvent)
+# jsig CanvasJPanel__m_mouseDragged_1__pO__xMouseEvent i64 i64 -> i64
+fn CanvasJPanel__m_mouseDragged_1__pO__xMouseEvent (this p_mouseEvent)
     returning i64
     let this = (jI this)
     let p_mouseEvent = (jI p_mouseEvent)
     local l_mouseEvent : i64 = p_mouseEvent
-    (jm_setStatusNoLog_1__hS (StatusFactory__s_getInstance_0) (jr_concat (jgetf_MOUSE_DRAGGED_LABEL (MouseStrings__s_getInstance_0)) (jr_strOf (jm_logMouseEvent_1__hO this (deref l_mouseEvent)))))
+    (jm_setStatusNoLog_1__hS (StatusFactory__s_getInstance_0) (jr_concat (jgetf_MOUSE_DRAGGED_LABEL (MouseStrings__s_getInstance_0)) (jr_strOf (jm_logMouseEvent_1__hO__xMouseEvent this (deref l_mouseEvent)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_graphicItem : i64 = (jm_getSelectedTool_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_graphicItem) != 0:i64)))
-        (jm_mouseDragged_3__hOII (deref l_graphicItem) (deref l_mouseEvent) (jm_getXPixelsPerWorkAreaPixel_0 this) (jm_getYPixelsPerWorkAreaPixel_0 this))
+        (jm_mouseDragged_3__hOII__xMouseEvent_int_int (deref l_graphicItem) (deref l_mouseEvent) (jm_getXPixelsPerWorkAreaPixel_0 this) (jm_getYPixelsPerWorkAreaPixel_0 this))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -995,20 +995,20 @@ fn CanvasJPanel__m_mouseDragged_1__pO (this p_mouseEvent)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CanvasJPanel__m_mouseMoved_1__pO i64 i64 -> i64
-fn CanvasJPanel__m_mouseMoved_1__pO (this p_mouseEvent)
+# jsig CanvasJPanel__m_mouseMoved_1__pO__xMouseEvent i64 i64 -> i64
+fn CanvasJPanel__m_mouseMoved_1__pO__xMouseEvent (this p_mouseEvent)
     returning i64
     let this = (jI this)
     let p_mouseEvent = (jI p_mouseEvent)
     local l_mouseEvent : i64 = p_mouseEvent
-    (jm_setStatusNoLog_1__hS (StatusFactory__s_getInstance_0) (jr_concat (jgetf_MOUSE_MOVED_LABEL (MouseStrings__s_getInstance_0)) (jr_strOf (jm_logMouseEvent_1__hO this (deref l_mouseEvent)))))
+    (jm_setStatusNoLog_1__hS (StatusFactory__s_getInstance_0) (jr_concat (jgetf_MOUSE_MOVED_LABEL (MouseStrings__s_getInstance_0)) (jr_strOf (jm_logMouseEvent_1__hO__xMouseEvent this (deref l_mouseEvent)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((jt (jb ((jm_getSelectedTool_0 this) != 0:i64))) and (jt (jm_isActive_0 (jm_getSelectedTool_0 this))))))
         local l_graphicItem : i64 = (jm_getSelectedTool_0 this)
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_mouseMoved_3__hOII (deref l_graphicItem) (deref l_mouseEvent) (jm_getXPixelsPerWorkAreaPixel_0 this) (jm_getYPixelsPerWorkAreaPixel_0 this))
+        (jm_mouseMoved_3__hOII__xMouseEvent_int_int (deref l_graphicItem) (deref l_mouseEvent) (jm_getXPixelsPerWorkAreaPixel_0 this) (jm_getYPixelsPerWorkAreaPixel_0 this))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -1020,8 +1020,8 @@ fn CanvasJPanel__m_mouseMoved_1__pO (this p_mouseEvent)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CanvasJPanel__m_logMouseEvent_1__pO i64 i64 -> i64
-fn CanvasJPanel__m_logMouseEvent_1__pO (this p_mouseEvent)
+# jsig CanvasJPanel__m_logMouseEvent_1__pO__xMouseEvent i64 i64 -> i64
+fn CanvasJPanel__m_logMouseEvent_1__pO__xMouseEvent (this p_mouseEvent)
     returning i64
     let this = (jI this)
     let p_mouseEvent = (jI p_mouseEvent)
@@ -1045,8 +1045,8 @@ fn CanvasJPanel__m_logMouseEvent_1__pO (this p_mouseEvent)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jm_toString_0 (deref l_stringBuffer))
-# jsig CanvasJPanel__m_keyPressed_1__pO i64 i64 -> i64
-fn CanvasJPanel__m_keyPressed_1__pO (this p_keyEvent)
+# jsig CanvasJPanel__m_keyPressed_1__pO__xAwtKeyEvent i64 i64 -> i64
+fn CanvasJPanel__m_keyPressed_1__pO__xAwtKeyEvent (this p_keyEvent)
     returning i64
     let this = (jI this)
     let p_keyEvent = (jI p_keyEvent)
@@ -1060,12 +1060,12 @@ fn CanvasJPanel__m_keyPressed_1__pO (this p_keyEvent)
             break;
         local l_size : i64 = (jr_alen (deref l_graphicItemArray))
         local l_index : i64 = 0:i64
-        local jfirst_N90952 : bool = true
+        local jfirst_N92250 : bool = true
         loop ()
-            if (not (deref jfirst_N90952))
+            if (not (deref jfirst_N92250))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N90952 = false
+            jfirst_N92250 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             local l_graphicItemInterface : i64 = (jm_get_1__hO (CanvasJPanel__uget_graphicItemHashMap this) (jr_aget (deref l_graphicItemArray) (deref l_index)))
@@ -1125,7 +1125,7 @@ fn CanvasJPanel__m_keyPressed_1__pO (this p_keyEvent)
         local l_graphicItem : i64 = (jm_getSelectedTool_0 this)
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_keyPressed_1__hO (deref l_graphicItem) (deref l_keyEvent))
+        (jm_keyPressed_1__hO__xAwtKeyEvent (deref l_graphicItem) (deref l_keyEvent))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -1139,22 +1139,22 @@ fn CanvasJPanel__m_keyPressed_1__pO (this p_keyEvent)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CanvasJPanel__m_keyReleased_1__pO i64 i64 -> i64
-fn CanvasJPanel__m_keyReleased_1__pO (this p_keyEvent)
+# jsig CanvasJPanel__m_keyReleased_1__pO__xAwtKeyEvent i64 i64 -> i64
+fn CanvasJPanel__m_keyReleased_1__pO__xAwtKeyEvent (this p_keyEvent)
     returning i64
     let this = (jI this)
     let p_keyEvent = (jI p_keyEvent)
     local l_keyEvent : i64 = p_keyEvent
     return 0:i64
-# jsig CanvasJPanel__m_keyTyped_1__pO i64 i64 -> i64
-fn CanvasJPanel__m_keyTyped_1__pO (this p_keyEvent)
+# jsig CanvasJPanel__m_keyTyped_1__pO__xAwtKeyEvent i64 i64 -> i64
+fn CanvasJPanel__m_keyTyped_1__pO__xAwtKeyEvent (this p_keyEvent)
     returning i64
     let this = (jI this)
     let p_keyEvent = (jI p_keyEvent)
     local l_keyEvent : i64 = p_keyEvent
     return 0:i64
-# jsig CanvasJPanel__m_delete_1__pO i64 i64 -> i64
-fn CanvasJPanel__m_delete_1__pO (this p_evt)
+# jsig CanvasJPanel__m_delete_1__pO__xMyGraphicItemEvent i64 i64 -> i64
+fn CanvasJPanel__m_delete_1__pO__xMyGraphicItemEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -1172,8 +1172,8 @@ fn CanvasJPanel__m_delete_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CanvasJPanel__m_deselect_1__pO i64 i64 -> i64
-fn CanvasJPanel__m_deselect_1__pO (this p_evt)
+# jsig CanvasJPanel__m_deselect_1__pO__xMyGraphicItemEvent i64 i64 -> i64
+fn CanvasJPanel__m_deselect_1__pO__xMyGraphicItemEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -1193,8 +1193,8 @@ fn CanvasJPanel__m_deselect_1__pO (this p_evt)
             return 0:i64
         _;
     return 0:i64
-# jsig CanvasJPanel__m_highlight_1__pO i64 i64 -> i64
-fn CanvasJPanel__m_highlight_1__pO (this p_evt)
+# jsig CanvasJPanel__m_highlight_1__pO__xMyGraphicItemEvent i64 i64 -> i64
+fn CanvasJPanel__m_highlight_1__pO__xMyGraphicItemEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -1240,8 +1240,8 @@ fn CanvasJPanel__m_duplicate_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_newCanvasJPanel)
-# jsig CanvasJPanel__m_duplicate_1__pO i64 i64 -> i64
-fn CanvasJPanel__m_duplicate_1__pO (this p_event)
+# jsig CanvasJPanel__m_duplicate_1__pO__xMyGraphicItemEvent i64 i64 -> i64
+fn CanvasJPanel__m_duplicate_1__pO__xMyGraphicItemEvent (this p_event)
     returning i64
     let this = (jI this)
     let p_event = (jI p_event)
@@ -1249,11 +1249,11 @@ fn CanvasJPanel__m_duplicate_1__pO (this p_event)
     local l_treeNode : i64 = (jm_getTreeNode_0 (deref l_event))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_graphicItem : i64 = (jm_get_1__hO (jm_getGraphicItemHashMap_0 this) (deref l_treeNode))
+    local l_graphicItem : i64 = (jm_get_1__hO__xMutableTreeNode (jm_getGraphicItemHashMap_0 this) (deref l_treeNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_graphicItem) != 0:i64)))
-        (jm_duplicateGraphicItem_1__hO this (deref l_graphicItem))
+        (jm_duplicateGraphicItem_1__hO__xGraphicItemInterface this (deref l_graphicItem))
         if ((deref jexc) != 0:i64)
             return 0:i64
         (jm_updateTree_0 (CanvasJPanel__uget_workAreaJTreeJPanel this))
@@ -1267,8 +1267,8 @@ fn CanvasJPanel__m_duplicate_1__pO (this p_event)
             return 0:i64
         _;
     return 0:i64
-# jsig CanvasJPanel__m_rotate_1__pO i64 i64 -> i64
-fn CanvasJPanel__m_rotate_1__pO (this p_event)
+# jsig CanvasJPanel__m_rotate_1__pO__xMyGraphicItemEvent i64 i64 -> i64
+fn CanvasJPanel__m_rotate_1__pO__xMyGraphicItemEvent (this p_event)
     returning i64
     let this = (jI this)
     let p_event = (jI p_event)
@@ -1276,7 +1276,7 @@ fn CanvasJPanel__m_rotate_1__pO (this p_event)
     local l_treeNode : i64 = (jm_getTreeNode_0 (deref l_event))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_graphicItem : i64 = (jm_get_1__hO (jm_getGraphicItemHashMap_0 this) (deref l_treeNode))
+    local l_graphicItem : i64 = (jm_get_1__hO__xMutableTreeNode (jm_getGraphicItemHashMap_0 this) (deref l_treeNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_graphicItem) != 0:i64)))
@@ -1290,8 +1290,8 @@ fn CanvasJPanel__m_getCanvasDimension_0 (this)
     returning i64
     let this = (jI this)
     return (CanvasJPanel__uget_canvasDimension this)
-# jsig CanvasJPanel__m_setCanvasDimension_1__pO i64 i64 -> i64
-fn CanvasJPanel__m_setCanvasDimension_1__pO (this p_canvasDimension)
+# jsig CanvasJPanel__m_setCanvasDimension_1__pO__xIntegerDimension i64 i64 -> i64
+fn CanvasJPanel__m_setCanvasDimension_1__pO__xIntegerDimension (this p_canvasDimension)
     returning i64
     let this = (jI this)
     let p_canvasDimension = (jI p_canvasDimension)

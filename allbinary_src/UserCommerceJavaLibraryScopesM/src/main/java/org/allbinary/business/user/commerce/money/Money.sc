@@ -136,8 +136,8 @@ fn Money__m_isValid_0 (this)
         return 1:i64
     else
         return 0:i64
-# jsig Money__m_add_1__pO i64 i64 -> i64
-fn Money__m_add_1__pO (this p_moreMoney)
+# jsig Money__m_add_1__pO__xMoney i64 i64 -> i64
+fn Money__m_add_1__pO__xMoney (this p_moreMoney)
     returning i64
     let this = (jI this)
     let p_moreMoney = (jI p_moreMoney)
@@ -166,8 +166,8 @@ fn Money__m_subtract_1__pS (this p_usDollarStr)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig Money__m_multiply_1__pO i64 i64 -> i64
-fn Money__m_multiply_1__pO (this p_multiplier)
+# jsig Money__m_multiply_1__pO__xFloat i64 i64 -> i64
+fn Money__m_multiply_1__pO__xFloat (this p_multiplier)
     returning i64
     let this = (jI this)
     let p_multiplier = (jI p_multiplier)

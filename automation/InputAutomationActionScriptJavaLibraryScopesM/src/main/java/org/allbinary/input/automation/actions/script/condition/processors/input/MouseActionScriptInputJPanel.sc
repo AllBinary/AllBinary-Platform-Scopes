@@ -65,7 +65,7 @@ fn MouseActionScriptInputJPanel__init_1 (this p_mouseActionScriptInputInterface)
     (jm_addElement_1__hS (deref l_defaultComboBoxModel) (InputRobot__sget_NAME))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setModel_1__hO (MouseActionScriptInputJPanel__uget_inputAutomationTypeJComboBox this) (deref l_defaultComboBoxModel))
+    (jm_setModel_1__hO__xDefaultComboBoxModel (MouseActionScriptInputJPanel__uget_inputAutomationTypeJComboBox this) (deref l_defaultComboBoxModel))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_set_0 this)
@@ -219,8 +219,8 @@ fn MouseActionScriptInputJPanel__m_getMouseActionJDialog_0 (this)
     returning i64
     let this = (jI this)
     return (MouseActionScriptInputJPanel__uget_mouseActionJDialog this)
-# jsig MouseActionScriptInputJPanel__m_setMouseActionJDialog_1__pO i64 i64 -> i64
-fn MouseActionScriptInputJPanel__m_setMouseActionJDialog_1__pO (this p_mouseActionJDialog)
+# jsig MouseActionScriptInputJPanel__m_setMouseActionJDialog_1__pO__xJDialog i64 i64 -> i64
+fn MouseActionScriptInputJPanel__m_setMouseActionJDialog_1__pO__xJDialog (this p_mouseActionJDialog)
     returning i64
     let this = (jI this)
     let p_mouseActionJDialog = (jI p_mouseActionJDialog)
@@ -282,7 +282,7 @@ fn MouseActionScriptInputJPanel__m_initComponents_0 (this)
     (MouseActionScriptInputJPanel__uset_jLabel1 this (JLabel__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setMinimumSize_1__hO (MouseActionScriptInputJPanel__uget_mouseActionJDialog this) (Dimension__new_2 275:i64 185:i64))
+    (jm_setMinimumSize_1__hO__xDimension (MouseActionScriptInputJPanel__uget_mouseActionJDialog this) (Dimension__new_2 275:i64 185:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (MouseActionScriptInputJPanel__uget_titleJLabel this) (jr_str "Mouse Input Options"))
@@ -291,7 +291,7 @@ fn MouseActionScriptInputJPanel__m_initComponents_0 (this)
     (jm_setText_1__hS (MouseActionScriptInputJPanel__uget_okJButton this) (jr_str "OK"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (MouseActionScriptInputJPanel__uget_okJButton this) (MouseActionScriptInputJPanel_1__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (MouseActionScriptInputJPanel__uget_okJButton this) (MouseActionScriptInputJPanel_1__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (MouseActionScriptInputJPanel__uget_jLabel2 this) (jr_str "Buttons:"))
@@ -306,7 +306,7 @@ fn MouseActionScriptInputJPanel__m_initComponents_0 (this)
     (jm_setBorder_1__hU (MouseActionScriptInputJPanel__uget_button1JCheckBox this) (BorderFactory__s_createEmptyBorder_4__hIIII 0:i64 0:i64 0:i64 0:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setMargin_1__hO (MouseActionScriptInputJPanel__uget_button1JCheckBox this) (Insets__new_4 0:i64 0:i64 0:i64 0:i64))
+    (jm_setMargin_1__hO__xInsets (MouseActionScriptInputJPanel__uget_button1JCheckBox this) (Insets__new_4 0:i64 0:i64 0:i64 0:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (MouseActionScriptInputJPanel__uget_button2JCheckBox this) (jgetf_TWO (CommonPhoneStrings__s_getInstance_0)))
@@ -315,10 +315,10 @@ fn MouseActionScriptInputJPanel__m_initComponents_0 (this)
     (jm_setBorder_1__hU (MouseActionScriptInputJPanel__uget_button2JCheckBox this) (BorderFactory__s_createEmptyBorder_4__hIIII 0:i64 0:i64 0:i64 0:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setMargin_1__hO (MouseActionScriptInputJPanel__uget_button2JCheckBox this) (Insets__new_4 0:i64 0:i64 0:i64 0:i64))
+    (jm_setMargin_1__hO__xInsets (MouseActionScriptInputJPanel__uget_button2JCheckBox this) (Insets__new_4 0:i64 0:i64 0:i64 0:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (MouseActionScriptInputJPanel__uget_button2JCheckBox this) (MouseActionScriptInputJPanel_2__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (MouseActionScriptInputJPanel__uget_button2JCheckBox this) (MouseActionScriptInputJPanel_2__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (MouseActionScriptInputJPanel__uget_jLabel4 this) (jr_str "x:"))
@@ -345,22 +345,22 @@ fn MouseActionScriptInputJPanel__m_initComponents_0 (this)
     local l_mouseActionJDialogLayout : i64 = (GroupLayout__new_1 (jm_getContentPane_0 (MouseActionScriptInputJPanel__uget_mouseActionJDialog this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO (jm_getContentPane_0 (MouseActionScriptInputJPanel__uget_mouseActionJDialog this)) (deref l_mouseActionJDialogLayout))
+    (jm_setLayout_1__hO__xGroupLayout (jm_getContentPane_0 (MouseActionScriptInputJPanel__uget_mouseActionJDialog this)) (deref l_mouseActionJDialogLayout))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setHorizontalGroup_1__hU (deref l_mouseActionJDialogLayout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_mouseActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addContainerGap_0 (jm_addGroup_1__hU (jm_addContainerGap_0 (jm_createSequentialGroup_0 (deref l_mouseActionJDialogLayout))) (jm_addGroup_2__hUU (jm_addComponent_1__hO (jm_createParallelGroup_1__hU (deref l_mouseActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (MouseActionScriptInputJPanel__uget_inputTypeJLabel this)) (jgetf_TRAILING (GroupLayout__sget_Alignment)) (jm_addGroup_1__hU (jm_addGroup_1__hU (jm_createSequentialGroup_0 (deref l_mouseActionJDialogLayout)) (jm_addGroup_1__hU (jm_addGroup_2__hUU (jm_createParallelGroup_1__hU (deref l_mouseActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jgetf_TRAILING (GroupLayout__sget_Alignment)) (jm_addGap_3__hIII (jm_addComponent_1__hO (jm_createSequentialGroup_0 (deref l_mouseActionJDialogLayout)) (MouseActionScriptInputJPanel__uget_jLabel2 this)) 25:i64 25:i64 25:i64)) (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_createSequentialGroup_0 (deref l_mouseActionJDialogLayout)) (jm_addComponent_1__hO (jm_addComponent_1__hO (jm_createParallelGroup_1__hU (deref l_mouseActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (MouseActionScriptInputJPanel__uget_jLabel3 this)) (MouseActionScriptInputJPanel__uget_jLabel6 this))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))))) (jm_addGroup_1__hU (jm_addGroup_1__hU (jm_addGroup_2__hUU (jm_addGroup_1__hU (jm_addComponent_5__hOUUII (jm_createParallelGroup_1__hU (deref l_mouseActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (MouseActionScriptInputJPanel__uget_mouseDelayJTextField this) (jgetf_TRAILING (GroupLayout__sget_Alignment)) (GroupLayout__sget_DEFAULT_SIZE) 154:i64 (Short__sget_MAX_VALUE)) (jm_addGap_3__hIII (jm_addComponent_1__hO (jm_createSequentialGroup_0 (deref l_mouseActionJDialogLayout)) (MouseActionScriptInputJPanel__uget_titleJLabel this)) 45:i64 45:i64 45:i64)) (jgetf_TRAILING (GroupLayout__sget_Alignment)) (jm_addComponent_4__hOIII (jm_addPreferredGap_1__hU (jm_createSequentialGroup_0 (deref l_mouseActionJDialogLayout)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (MouseActionScriptInputJPanel__uget_inputAutomationTypeJComboBox this) 0:i64 154:i64 (Short__sget_MAX_VALUE))) (jm_addComponent_1__hO (jm_addPreferredGap_1__hU (jm_addComponent_1__hO (jm_createSequentialGroup_0 (deref l_mouseActionJDialogLayout)) (MouseActionScriptInputJPanel__uget_button1JCheckBox this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (MouseActionScriptInputJPanel__uget_button2JCheckBox this))) (jm_addComponent_4__hOUII (jm_addPreferredGap_1__hU (jm_addComponent_1__hO (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_createSequentialGroup_0 (deref l_mouseActionJDialogLayout)) (jm_addGroup_1__hU (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_mouseActionJDialogLayout) (jgetf_TRAILING (GroupLayout__sget_Alignment))) (jm_addComponent_1__hO (jm_addPreferredGap_1__hU (jm_createSequentialGroup_0 (deref l_mouseActionJDialogLayout)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (MouseActionScriptInputJPanel__uget_okJButton this))) (jm_addComponent_4__hOUIU (jm_addPreferredGap_3__hUII (jm_addComponent_1__hO (jm_createSequentialGroup_0 (deref l_mouseActionJDialogLayout)) (MouseActionScriptInputJPanel__uget_jLabel4 this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement)) 5:i64 (Short__sget_MAX_VALUE)) (MouseActionScriptInputJPanel__uget_mouseXJTextField this) (GroupLayout__sget_PREFERRED_SIZE) 59:i64 (GroupLayout__sget_PREFERRED_SIZE)))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (MouseActionScriptInputJPanel__uget_jLabel5 this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (MouseActionScriptInputJPanel__uget_mouseYJTextField this) (GroupLayout__sget_DEFAULT_SIZE) 62:i64 (Short__sget_MAX_VALUE)))))))))
+    (jm_setHorizontalGroup_1__hU (deref l_mouseActionJDialogLayout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_mouseActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addContainerGap_0 (jm_addGroup_1__hU (jm_addContainerGap_0 (jm_createSequentialGroup_0 (deref l_mouseActionJDialogLayout))) (jm_addGroup_2__hUU (jm_addComponent_1__hO__xJLabel (jm_createParallelGroup_1__hU (deref l_mouseActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (MouseActionScriptInputJPanel__uget_inputTypeJLabel this)) (jgetf_TRAILING (GroupLayout__sget_Alignment)) (jm_addGroup_1__hU (jm_addGroup_1__hU (jm_createSequentialGroup_0 (deref l_mouseActionJDialogLayout)) (jm_addGroup_1__hU (jm_addGroup_2__hUU (jm_createParallelGroup_1__hU (deref l_mouseActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jgetf_TRAILING (GroupLayout__sget_Alignment)) (jm_addGap_3__hIII (jm_addComponent_1__hO__xJLabel (jm_createSequentialGroup_0 (deref l_mouseActionJDialogLayout)) (MouseActionScriptInputJPanel__uget_jLabel2 this)) 25:i64 25:i64 25:i64)) (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_createSequentialGroup_0 (deref l_mouseActionJDialogLayout)) (jm_addComponent_1__hO__xJLabel (jm_addComponent_1__hO__xJLabel (jm_createParallelGroup_1__hU (deref l_mouseActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (MouseActionScriptInputJPanel__uget_jLabel3 this)) (MouseActionScriptInputJPanel__uget_jLabel6 this))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))))) (jm_addGroup_1__hU (jm_addGroup_1__hU (jm_addGroup_2__hUU (jm_addGroup_1__hU (jm_addComponent_5__hOUUII (jm_createParallelGroup_1__hU (deref l_mouseActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (MouseActionScriptInputJPanel__uget_mouseDelayJTextField this) (jgetf_TRAILING (GroupLayout__sget_Alignment)) (GroupLayout__sget_DEFAULT_SIZE) 154:i64 (Short__sget_MAX_VALUE)) (jm_addGap_3__hIII (jm_addComponent_1__hO__xJLabel (jm_createSequentialGroup_0 (deref l_mouseActionJDialogLayout)) (MouseActionScriptInputJPanel__uget_titleJLabel this)) 45:i64 45:i64 45:i64)) (jgetf_TRAILING (GroupLayout__sget_Alignment)) (jm_addComponent_4__hOIII__xJComboBox_int_int_short (jm_addPreferredGap_1__hU (jm_createSequentialGroup_0 (deref l_mouseActionJDialogLayout)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (MouseActionScriptInputJPanel__uget_inputAutomationTypeJComboBox this) 0:i64 154:i64 (Short__sget_MAX_VALUE))) (jm_addComponent_1__hO__xJCheckBox (jm_addPreferredGap_1__hU (jm_addComponent_1__hO__xJCheckBox (jm_createSequentialGroup_0 (deref l_mouseActionJDialogLayout)) (MouseActionScriptInputJPanel__uget_button1JCheckBox this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (MouseActionScriptInputJPanel__uget_button2JCheckBox this))) (jm_addComponent_4__hOUII (jm_addPreferredGap_1__hU (jm_addComponent_1__hO__xJLabel (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_createSequentialGroup_0 (deref l_mouseActionJDialogLayout)) (jm_addGroup_1__hU (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_mouseActionJDialogLayout) (jgetf_TRAILING (GroupLayout__sget_Alignment))) (jm_addComponent_1__hO__xJButton (jm_addPreferredGap_1__hU (jm_createSequentialGroup_0 (deref l_mouseActionJDialogLayout)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (MouseActionScriptInputJPanel__uget_okJButton this))) (jm_addComponent_4__hOUIU (jm_addPreferredGap_3__hUII (jm_addComponent_1__hO__xJLabel (jm_createSequentialGroup_0 (deref l_mouseActionJDialogLayout)) (MouseActionScriptInputJPanel__uget_jLabel4 this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement)) 5:i64 (Short__sget_MAX_VALUE)) (MouseActionScriptInputJPanel__uget_mouseXJTextField this) (GroupLayout__sget_PREFERRED_SIZE) 59:i64 (GroupLayout__sget_PREFERRED_SIZE)))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (MouseActionScriptInputJPanel__uget_jLabel5 this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (MouseActionScriptInputJPanel__uget_mouseYJTextField this) (GroupLayout__sget_DEFAULT_SIZE) 62:i64 (Short__sget_MAX_VALUE)))))))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setVerticalGroup_1__hU (deref l_mouseActionJDialogLayout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_mouseActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addContainerGap_0 (jm_addComponent_1__hO (jm_addPreferredGap_3__hUUI (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addComponent_1__hO (jm_createSequentialGroup_0 (deref l_mouseActionJDialogLayout)) (MouseActionScriptInputJPanel__uget_titleJLabel this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addComponent_4__hOUUU (jm_addComponent_1__hO (jm_createParallelGroup_1__hU (deref l_mouseActionJDialogLayout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (MouseActionScriptInputJPanel__uget_inputTypeJLabel this)) (MouseActionScriptInputJPanel__uget_inputAutomationTypeJComboBox this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addGroup_1__hU (jm_addComponent_4__hOUIU (jm_createParallelGroup_1__hU (deref l_mouseActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (MouseActionScriptInputJPanel__uget_jLabel2 this) (GroupLayout__sget_PREFERRED_SIZE) 15:i64 (GroupLayout__sget_PREFERRED_SIZE)) (jm_addComponent_1__hO (jm_addComponent_1__hO (jm_createParallelGroup_1__hU (deref l_mouseActionJDialogLayout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (MouseActionScriptInputJPanel__uget_button1JCheckBox this)) (MouseActionScriptInputJPanel__uget_button2JCheckBox this)))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addComponent_4__hOUUU (jm_addComponent_1__hO (jm_createParallelGroup_1__hU (deref l_mouseActionJDialogLayout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (MouseActionScriptInputJPanel__uget_jLabel6 this)) (MouseActionScriptInputJPanel__uget_mouseDelayJTextField this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addComponent_4__hOUUU (jm_addComponent_4__hOUUU (jm_addComponent_1__hO (jm_addComponent_1__hO (jm_addComponent_1__hO (jm_createParallelGroup_1__hU (deref l_mouseActionJDialogLayout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (MouseActionScriptInputJPanel__uget_jLabel3 this)) (MouseActionScriptInputJPanel__uget_jLabel4 this)) (MouseActionScriptInputJPanel__uget_jLabel5 this)) (MouseActionScriptInputJPanel__uget_mouseYJTextField this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE)) (MouseActionScriptInputJPanel__uget_mouseXJTextField this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement)) (GroupLayout__sget_DEFAULT_SIZE) (Short__sget_MAX_VALUE)) (MouseActionScriptInputJPanel__uget_okJButton this)))))
+    (jm_setVerticalGroup_1__hU (deref l_mouseActionJDialogLayout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_mouseActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addContainerGap_0 (jm_addComponent_1__hO__xJButton (jm_addPreferredGap_3__hUUI (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addComponent_1__hO__xJLabel (jm_createSequentialGroup_0 (deref l_mouseActionJDialogLayout)) (MouseActionScriptInputJPanel__uget_titleJLabel this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addComponent_4__hOUUU (jm_addComponent_1__hO__xJLabel (jm_createParallelGroup_1__hU (deref l_mouseActionJDialogLayout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (MouseActionScriptInputJPanel__uget_inputTypeJLabel this)) (MouseActionScriptInputJPanel__uget_inputAutomationTypeJComboBox this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addGroup_1__hU (jm_addComponent_4__hOUIU (jm_createParallelGroup_1__hU (deref l_mouseActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (MouseActionScriptInputJPanel__uget_jLabel2 this) (GroupLayout__sget_PREFERRED_SIZE) 15:i64 (GroupLayout__sget_PREFERRED_SIZE)) (jm_addComponent_1__hO__xJCheckBox (jm_addComponent_1__hO__xJCheckBox (jm_createParallelGroup_1__hU (deref l_mouseActionJDialogLayout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (MouseActionScriptInputJPanel__uget_button1JCheckBox this)) (MouseActionScriptInputJPanel__uget_button2JCheckBox this)))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addComponent_4__hOUUU (jm_addComponent_1__hO__xJLabel (jm_createParallelGroup_1__hU (deref l_mouseActionJDialogLayout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (MouseActionScriptInputJPanel__uget_jLabel6 this)) (MouseActionScriptInputJPanel__uget_mouseDelayJTextField this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addComponent_4__hOUUU (jm_addComponent_4__hOUUU (jm_addComponent_1__hO__xJLabel (jm_addComponent_1__hO__xJLabel (jm_addComponent_1__hO__xJLabel (jm_createParallelGroup_1__hU (deref l_mouseActionJDialogLayout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (MouseActionScriptInputJPanel__uget_jLabel3 this)) (MouseActionScriptInputJPanel__uget_jLabel4 this)) (MouseActionScriptInputJPanel__uget_jLabel5 this)) (MouseActionScriptInputJPanel__uget_mouseYJTextField this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE)) (MouseActionScriptInputJPanel__uget_mouseXJTextField this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement)) (GroupLayout__sget_DEFAULT_SIZE) (Short__sget_MAX_VALUE)) (MouseActionScriptInputJPanel__uget_okJButton this)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (MouseActionScriptInputJPanel__u_setMinimumSize_1__hO this (Dimension__new_2 100:i64 0:i64))
+    (MouseActionScriptInputJPanel__u_setMinimumSize_1__hO__xDimension this (Dimension__new_2 100:i64 0:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (MouseActionScriptInputJPanel__uget_mouseActionJButton this) (jr_str "Edit"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (MouseActionScriptInputJPanel__uget_mouseActionJButton this) (MouseActionScriptInputJPanel_3__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (MouseActionScriptInputJPanel__uget_mouseActionJButton this) (MouseActionScriptInputJPanel_3__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (MouseActionScriptInputJPanel__uget_jLabel1 this) (jr_str "Mouse:"))
@@ -369,25 +369,25 @@ fn MouseActionScriptInputJPanel__m_initComponents_0 (this)
     local l_layout : i64 = (GroupLayout__new_1 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO this (deref l_layout))
+    (jm_setLayout_1__hO__xGroupLayout this (deref l_layout))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setHorizontalGroup_1__hU (deref l_layout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addComponent_1__hO (jm_addPreferredGap_3__hUII (jm_addComponent_1__hO (jm_createSequentialGroup_0 (deref l_layout)) (MouseActionScriptInputJPanel__uget_jLabel1 this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement)) 36:i64 (Short__sget_MAX_VALUE)) (MouseActionScriptInputJPanel__uget_mouseActionJButton this))))
+    (jm_setHorizontalGroup_1__hU (deref l_layout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addComponent_1__hO__xJButton (jm_addPreferredGap_3__hUII (jm_addComponent_1__hO__xJLabel (jm_createSequentialGroup_0 (deref l_layout)) (MouseActionScriptInputJPanel__uget_jLabel1 this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement)) 36:i64 (Short__sget_MAX_VALUE)) (MouseActionScriptInputJPanel__uget_mouseActionJButton this))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setVerticalGroup_1__hU (deref l_layout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addComponent_1__hO (jm_addComponent_1__hO (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (MouseActionScriptInputJPanel__uget_jLabel1 this)) (MouseActionScriptInputJPanel__uget_mouseActionJButton this))))
+    (jm_setVerticalGroup_1__hU (deref l_layout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addComponent_1__hO__xJButton (jm_addComponent_1__hO__xJLabel (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (MouseActionScriptInputJPanel__uget_jLabel1 this)) (MouseActionScriptInputJPanel__uget_mouseActionJButton this))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig MouseActionScriptInputJPanel__m_button2JCheckBoxActionPerformed_1__pO i64 i64 -> i64
-fn MouseActionScriptInputJPanel__m_button2JCheckBoxActionPerformed_1__pO (this p_evt)
+# jsig MouseActionScriptInputJPanel__m_button2JCheckBoxActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn MouseActionScriptInputJPanel__m_button2JCheckBoxActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
     return 0:i64
-# jsig MouseActionScriptInputJPanel__m_okJButtonActionPerformed_1__pO i64 i64 -> i64
-fn MouseActionScriptInputJPanel__m_okJButtonActionPerformed_1__pO (this p_evt)
+# jsig MouseActionScriptInputJPanel__m_okJButtonActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn MouseActionScriptInputJPanel__m_okJButtonActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -410,8 +410,8 @@ fn MouseActionScriptInputJPanel__m_okJButtonActionPerformed_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig MouseActionScriptInputJPanel__m_mouseActionJButtonActionPerformed_1__pO i64 i64 -> i64
-fn MouseActionScriptInputJPanel__m_mouseActionJButtonActionPerformed_1__pO (this p_evt)
+# jsig MouseActionScriptInputJPanel__m_mouseActionJButtonActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn MouseActionScriptInputJPanel__m_mouseActionJButtonActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -445,13 +445,13 @@ fn MouseActionScriptInputJPanel_1__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig MouseActionScriptInputJPanel_1__m_actionPerformed_1__pO i64 i64 -> i64
-fn MouseActionScriptInputJPanel_1__m_actionPerformed_1__pO (this p_evt)
+# jsig MouseActionScriptInputJPanel_1__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn MouseActionScriptInputJPanel_1__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (MouseActionScriptInputJPanel_1__u_okJButtonActionPerformed_1__hU this (deref l_evt))
+    (MouseActionScriptInputJPanel_1__u_okJButtonActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -480,13 +480,13 @@ fn MouseActionScriptInputJPanel_2__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig MouseActionScriptInputJPanel_2__m_actionPerformed_1__pO i64 i64 -> i64
-fn MouseActionScriptInputJPanel_2__m_actionPerformed_1__pO (this p_evt)
+# jsig MouseActionScriptInputJPanel_2__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn MouseActionScriptInputJPanel_2__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (MouseActionScriptInputJPanel_2__u_button2JCheckBoxActionPerformed_1__hU this (deref l_evt))
+    (MouseActionScriptInputJPanel_2__u_button2JCheckBoxActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -515,13 +515,13 @@ fn MouseActionScriptInputJPanel_3__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig MouseActionScriptInputJPanel_3__m_actionPerformed_1__pO i64 i64 -> i64
-fn MouseActionScriptInputJPanel_3__m_actionPerformed_1__pO (this p_evt)
+# jsig MouseActionScriptInputJPanel_3__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn MouseActionScriptInputJPanel_3__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (MouseActionScriptInputJPanel_3__u_mouseActionJButtonActionPerformed_1__hU this (deref l_evt))
+    (MouseActionScriptInputJPanel_3__u_mouseActionJButtonActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

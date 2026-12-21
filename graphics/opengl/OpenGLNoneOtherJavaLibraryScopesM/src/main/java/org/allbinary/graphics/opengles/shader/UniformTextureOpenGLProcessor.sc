@@ -53,8 +53,8 @@ fn UniformTextureOpenGLProcessor__new_2 (p_shaderComposite p_handleIndex)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig UniformTextureOpenGLProcessor__m_process_3__pOOI i64 i64 i64 i64 -> i64
-fn UniformTextureOpenGLProcessor__m_process_3__pOOI (this p_gl p_unused p_index)
+# jsig UniformTextureOpenGLProcessor__m_process_3__pOOI__xGL10_Any_int i64 i64 i64 i64 -> i64
+fn UniformTextureOpenGLProcessor__m_process_3__pOOI__xGL10_Any_int (this p_gl p_unused p_index)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)

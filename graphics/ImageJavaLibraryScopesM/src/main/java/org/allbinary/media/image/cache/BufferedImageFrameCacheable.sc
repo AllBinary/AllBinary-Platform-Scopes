@@ -43,7 +43,7 @@ fn BufferedImageFrameCacheable__init_2 (this p_bufferedImage p_frame)
         return 0:i64
     (BufferedImageFrameCacheable__initFields this)
     (BufferedImageFrameCacheable__uset_frame this (deref l_frame))
-    (jm_setBufferedImage_1__hO this (deref l_bufferedImage))
+    (jm_setBufferedImage_1__hO__xBufferedImage this (deref l_bufferedImage))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -68,8 +68,8 @@ fn BufferedImageFrameCacheable__m_getBufferedImage_0 (this)
     returning i64
     let this = (jI this)
     return (BufferedImageFrameCacheable__uget_bufferedImage this)
-# jsig BufferedImageFrameCacheable__m_setBufferedImage_1__pO i64 i64 -> i64
-fn BufferedImageFrameCacheable__m_setBufferedImage_1__pO (this p_bufferedImage)
+# jsig BufferedImageFrameCacheable__m_setBufferedImage_1__pO__xBufferedImage i64 i64 -> i64
+fn BufferedImageFrameCacheable__m_setBufferedImage_1__pO__xBufferedImage (this p_bufferedImage)
     returning i64
     let this = (jI this)
     let p_bufferedImage = (jI p_bufferedImage)
@@ -81,8 +81,8 @@ fn BufferedImageFrameCacheable__m_getFrame_0 (this)
     returning i64
     let this = (jI this)
     return (BufferedImageFrameCacheable__uget_frame this)
-# jsig BufferedImageFrameCacheable__m_setFrame_1__pO i64 i64 -> i64
-fn BufferedImageFrameCacheable__m_setFrame_1__pO (this p_frame)
+# jsig BufferedImageFrameCacheable__m_setFrame_1__pO__xLong i64 i64 -> i64
+fn BufferedImageFrameCacheable__m_setFrame_1__pO__xLong (this p_frame)
     returning i64
     let this = (jI this)
     let p_frame = (jI p_frame)

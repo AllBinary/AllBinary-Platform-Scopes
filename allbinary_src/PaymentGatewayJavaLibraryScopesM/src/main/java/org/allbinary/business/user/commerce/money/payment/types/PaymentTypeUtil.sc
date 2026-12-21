@@ -130,13 +130,13 @@ fn PaymentTypeUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PaymentTypeUtil__m_add_1__pO i64 i64 -> i64
-fn PaymentTypeUtil__m_add_1__pO (this p_paymentType)
+# jsig PaymentTypeUtil__m_add_1__pO__xPaymentType i64 i64 -> i64
+fn PaymentTypeUtil__m_add_1__pO__xPaymentType (this p_paymentType)
     returning i64
     let this = (jI this)
     let p_paymentType = (jI p_paymentType)
     local l_paymentType : i64 = p_paymentType
-    (jm_add_1__hO (PaymentTypeUtil__uget_paymentTypeVector this) (deref l_paymentType))
+    (jm_add_1__hO__xPaymentType (PaymentTypeUtil__uget_paymentTypeVector this) (deref l_paymentType))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -150,12 +150,12 @@ fn PaymentTypeUtil__m_get_1__pS (this p_paymentTypeString)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_i : i64 = 0:i64
-    local jfirst_N72947 : bool = true
+    local jfirst_N74245 : bool = true
     loop ()
-        if (not (deref jfirst_N72947))
+        if (not (deref jfirst_N74245))
             l_i = (ji ((deref l_i) + 1:i64))
             _;
-        jfirst_N72947 = false
+        jfirst_N74245 = false
         if (not (jt (jb ((deref l_i) < (deref l_size)))))
             break;
         local l_paymentType : i64 = (jm_get_1__hI (PaymentTypeUtil__uget_paymentTypeVector this) (deref l_i))
@@ -203,7 +203,7 @@ fn PaymentTypeUtil__m_initDefault_1__pS (this p_storeName)
         local l_abPath : i64 = (AbPath__new_2 (jm_toString_0 (deref l_stringBuffer)) (PaymentTypeUtil__uget_SHIPPINGMETHODSFILENAME this))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        local l_data : i64 = (jm_get_1__hO (CryptFileReader__new_2 (jgetf_UNCRYPTED_EXTENSION (TransformInfoObjectConfigData__s_getInstance_0)) (jgetf_ENCRYPTED_EXTENSION (TransformInfoObjectConfigData__s_getInstance_0))) (deref l_abPath))
+        local l_data : i64 = (jm_get_1__hO__xAbPath (CryptFileReader__new_2 (jgetf_UNCRYPTED_EXTENSION (TransformInfoObjectConfigData__s_getInstance_0)) (jgetf_ENCRYPTED_EXTENSION (TransformInfoObjectConfigData__s_getInstance_0))) (deref l_abPath))
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_document : i64 = (DomDocumentHelper__s_create_1__hS (deref l_data))
@@ -213,12 +213,12 @@ fn PaymentTypeUtil__m_initDefault_1__pS (this p_storeName)
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_index : i64 = 0:i64
-        local jfirst_N73966 : bool = true
+        local jfirst_N75264 : bool = true
         loop ()
-            if (not (deref jfirst_N73966))
+            if (not (deref jfirst_N75264))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N73966 = false
+            jfirst_N75264 = false
             if (not (jt (jb ((deref l_index) < (jm_getLength_0 (deref l_nodeList))))))
                 break;
             local l_node : i64 = (jm_item_1__hI (deref l_nodeList) (deref l_index))
@@ -227,7 +227,7 @@ fn PaymentTypeUtil__m_initDefault_1__pS (this p_storeName)
             local l_defaultPaymentGatewayNode : i64 = (DomSearchHelper__s_getNode_2__hSU (jgetf_DEFAULT (EntryData__s_getInstance_0)) (jm_getChildNodes_0 (deref l_node)))
             if ((deref jexc) != 0:i64)
                 break;
-            local l_defaultPaymentGatewayNodeValue : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_defaultPaymentGatewayNode))
+            local l_defaultPaymentGatewayNodeValue : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_defaultPaymentGatewayNode))
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_PAYMENT (LogConfigTypeFactory__s_getInstance_0))))
@@ -263,15 +263,15 @@ fn PaymentTypeUtil__m_getDefault_1__pS (this p_storeName)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PaymentTypeUtil__m_isContain_1__pO i64 i64 -> i64
-fn PaymentTypeUtil__m_isContain_1__pO (this p_paymentType)
+# jsig PaymentTypeUtil__m_isContain_1__pO__xPaymentType i64 i64 -> i64
+fn PaymentTypeUtil__m_isContain_1__pO__xPaymentType (this p_paymentType)
     returning i64
     let this = (jI this)
     let p_paymentType = (jI p_paymentType)
     local l_paymentType : i64 = p_paymentType
-    return (jm_contains_1__hO (PaymentTypeUtil__uget_paymentTypeVector this) (deref l_paymentType))
-# jsig PaymentTypeUtil__m_difference_1__pO i64 i64 -> i64
-fn PaymentTypeUtil__m_difference_1__pO (this p_a_PaymentTypeVector)
+    return (jm_contains_1__hO__xPaymentType (PaymentTypeUtil__uget_paymentTypeVector this) (deref l_paymentType))
+# jsig PaymentTypeUtil__m_difference_1__pO__xBasicArrayList i64 i64 -> i64
+fn PaymentTypeUtil__m_difference_1__pO__xBasicArrayList (this p_a_PaymentTypeVector)
     returning i64
     let this = (jI this)
     let p_a_PaymentTypeVector = (jI p_a_PaymentTypeVector)
@@ -283,19 +283,19 @@ fn PaymentTypeUtil__m_difference_1__pO (this p_a_PaymentTypeVector)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_i : i64 = 0:i64
-    local jfirst_N74984 : bool = true
+    local jfirst_N76282 : bool = true
     loop ()
-        if (not (deref jfirst_N74984))
+        if (not (deref jfirst_N76282))
             l_i = (ji ((deref l_i) + 1:i64))
             _;
-        jfirst_N74984 = false
+        jfirst_N76282 = false
         if (not (jt (jb ((deref l_i) < (deref l_size)))))
             break;
         local l_paymentType : i64 = (jm_get_1__hI (PaymentTypeUtil__uget_paymentTypeVector this) (deref l_i))
         if ((deref jexc) != 0:i64)
             break;
-        if (jt (jnot (jm_contains_1__hO (deref l_a_PaymentTypeVector) (deref l_paymentType))))
-            (jm_add_1__hO (deref l_diff) (deref l_paymentType))
+        if (jt (jnot (jm_contains_1__hO__xPaymentType (deref l_a_PaymentTypeVector) (deref l_paymentType))))
+            (jm_add_1__hO__xPaymentType (deref l_diff) (deref l_paymentType))
             if ((deref jexc) != 0:i64)
                 break;
             _;

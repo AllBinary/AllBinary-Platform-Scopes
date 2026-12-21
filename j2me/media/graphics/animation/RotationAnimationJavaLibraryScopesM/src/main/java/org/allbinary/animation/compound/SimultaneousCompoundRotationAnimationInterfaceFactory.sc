@@ -65,8 +65,8 @@ fn SimultaneousCompoundRotationAnimationInterfaceFactory__m_createArray_1__pI (t
     let p_size = (jI p_size)
     local l_size : i64 = p_size
     return (jr_newArray (deref l_size))
-# jsig SimultaneousCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA i64 i64 -> i64
-fn SimultaneousCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA (this p_animationInterfaceArray)
+# jsig SimultaneousCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA i64 i64 -> i64
+fn SimultaneousCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA (this p_animationInterfaceArray)
     returning i64
     let this = (jI this)
     let p_animationInterfaceArray = (jI p_animationInterfaceArray)

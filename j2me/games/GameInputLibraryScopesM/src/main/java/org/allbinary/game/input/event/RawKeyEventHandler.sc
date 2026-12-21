@@ -109,8 +109,8 @@ fn RawKeyEventHandler__m_removeAllListeners_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RawKeyEventHandler__m_addListeners_1__pO i64 i64 -> i64
-fn RawKeyEventHandler__m_addListeners_1__pO (this p_vector)
+# jsig RawKeyEventHandler__m_addListeners_1__pO__xBasicArrayList i64 i64 -> i64
+fn RawKeyEventHandler__m_addListeners_1__pO__xBasicArrayList (this p_vector)
     returning i64
     let this = (jI this)
     let p_vector = (jI p_vector)
@@ -131,54 +131,54 @@ fn RawKeyEventHandler__m_addListeners_1__pO (this p_vector)
         l_eventListenerInterface = (jm_get_1__hI (deref l_vector) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_addListener_1__hO this (deref l_eventListenerInterface))
+        (jm_addListener_1__hO__xRawKeyEventListener this (deref l_eventListenerInterface))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RawKeyEventHandler__m_addListenerSingleThreaded_1__pO i64 i64 -> i64
-fn RawKeyEventHandler__m_addListenerSingleThreaded_1__pO (this p_eventListenerInterface)
+# jsig RawKeyEventHandler__m_addListenerSingleThreaded_1__pO__xRawKeyEventListener i64 i64 -> i64
+fn RawKeyEventHandler__m_addListenerSingleThreaded_1__pO__xRawKeyEventListener (this p_eventListenerInterface)
     returning i64
     let this = (jI this)
     let p_eventListenerInterface = (jI p_eventListenerInterface)
     local l_eventListenerInterface : i64 = p_eventListenerInterface
-    if (jt (jnot (jm_contains_1__hO (RawKeyEventHandler__uget_eventListenerInterfaceList this) (deref l_eventListenerInterface))))
-        (jm_add_1__hO (RawKeyEventHandler__uget_eventListenerInterfaceList this) (deref l_eventListenerInterface))
+    if (jt (jnot (jm_contains_1__hO__xRawKeyEventListener (RawKeyEventHandler__uget_eventListenerInterfaceList this) (deref l_eventListenerInterface))))
+        (jm_add_1__hO__xRawKeyEventListener (RawKeyEventHandler__uget_eventListenerInterfaceList this) (deref l_eventListenerInterface))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     return 0:i64
-# jsig RawKeyEventHandler__m_addListener_1__pO i64 i64 -> i64
-fn RawKeyEventHandler__m_addListener_1__pO (this p_eventListenerInterface)
+# jsig RawKeyEventHandler__m_addListener_1__pO__xRawKeyEventListener i64 i64 -> i64
+fn RawKeyEventHandler__m_addListener_1__pO__xRawKeyEventListener (this p_eventListenerInterface)
     returning i64
     let this = (jI this)
     let p_eventListenerInterface = (jI p_eventListenerInterface)
     local l_eventListenerInterface : i64 = p_eventListenerInterface
-    if (jt (jnot (jm_contains_1__hO (RawKeyEventHandler__uget_eventListenerInterfaceList this) (deref l_eventListenerInterface))))
-        (jm_add_1__hO (RawKeyEventHandler__uget_eventListenerInterfaceList this) (deref l_eventListenerInterface))
+    if (jt (jnot (jm_contains_1__hO__xRawKeyEventListener (RawKeyEventHandler__uget_eventListenerInterfaceList this) (deref l_eventListenerInterface))))
+        (jm_add_1__hO__xRawKeyEventListener (RawKeyEventHandler__uget_eventListenerInterfaceList this) (deref l_eventListenerInterface))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     return 0:i64
-# jsig RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO i64 i64 -> i64
-fn RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO (this p_eventListenerInterface)
+# jsig RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xRawKeyEventListener i64 i64 -> i64
+fn RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xRawKeyEventListener (this p_eventListenerInterface)
     returning i64
     let this = (jI this)
     let p_eventListenerInterface = (jI p_eventListenerInterface)
     local l_eventListenerInterface : i64 = p_eventListenerInterface
-    (jm_remove_1__hO (RawKeyEventHandler__uget_eventListenerInterfaceList this) (deref l_eventListenerInterface))
+    (jm_remove_1__hO__xRawKeyEventListener (RawKeyEventHandler__uget_eventListenerInterfaceList this) (deref l_eventListenerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RawKeyEventHandler__m_removeListener_1__pO i64 i64 -> i64
-fn RawKeyEventHandler__m_removeListener_1__pO (this p_eventListenerInterface)
+# jsig RawKeyEventHandler__m_removeListener_1__pO__xRawKeyEventListener i64 i64 -> i64
+fn RawKeyEventHandler__m_removeListener_1__pO__xRawKeyEventListener (this p_eventListenerInterface)
     returning i64
     let this = (jI this)
     let p_eventListenerInterface = (jI p_eventListenerInterface)
     local l_eventListenerInterface : i64 = p_eventListenerInterface
-    (jm_remove_1__hO (RawKeyEventHandler__uget_eventListenerInterfaceList this) (deref l_eventListenerInterface))
+    (jm_remove_1__hO__xRawKeyEventListener (RawKeyEventHandler__uget_eventListenerInterfaceList this) (deref l_eventListenerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -200,7 +200,7 @@ fn RawKeyEventHandler__m_fireEvent_3__pIIZ (this p_keyCode p_deviceId p_repeated
                 l_eventListenerInterface = (jm_get_1__hI (RawKeyEventHandler__uget_eventListenerInterfaceList this) (deref l_index))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_process_4__hIIZO this (deref l_keyCode) (deref l_deviceId) (deref l_repeated) (deref l_eventListenerInterface))
+                (jm_process_4__hIIZO__xint_int_boolean_RawKeyEventListener this (deref l_keyCode) (deref l_deviceId) (deref l_repeated) (deref l_eventListenerInterface))
                 if ((deref jexc) != 0:i64)
                     break;
                 break;
@@ -223,8 +223,8 @@ fn RawKeyEventHandler__m_fireEvent_3__pIIZ (this p_keyCode p_deviceId p_repeated
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RawKeyEventHandler__m_process_4__pIIZO i64 i64 i64 i64 i64 -> i64
-fn RawKeyEventHandler__m_process_4__pIIZO (this p_keyCode p_deviceId p_repeated p_eventListenerInterface)
+# jsig RawKeyEventHandler__m_process_4__pIIZO__xint_int_boolean_RawKeyEventListener i64 i64 i64 i64 i64 -> i64
+fn RawKeyEventHandler__m_process_4__pIIZO__xint_int_boolean_RawKeyEventListener (this p_keyCode p_deviceId p_repeated p_eventListenerInterface)
     returning i64
     let this = (jI this)
     let p_keyCode = (jI p_keyCode)

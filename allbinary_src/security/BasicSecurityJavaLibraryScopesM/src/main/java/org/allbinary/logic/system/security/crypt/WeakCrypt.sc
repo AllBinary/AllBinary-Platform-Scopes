@@ -112,7 +112,7 @@ fn WeakCrypt__m_encrypt_1__pS (this p_value)
         local l_crypted : i64 = (jm_encrypt_1__hU (WeakCrypt__uget_abCrypt this) (jm_getByteArray_1__hS (WeakCrypt__uget_tsUtil this) (deref l_value)))
         if ((deref jexc) != 0:i64)
             break;
-        return (DatabaseEncoder__s_encode_1__hA (deref l_crypted))
+        return (DatabaseEncoder__s_encode_1__hA__xbyteA (deref l_crypted))
     if (((deref jexc) != 0:i64) and (jr_catch (deref jcid_Exception)))
         local l_e : i64 = (deref jexc)
         jexc = 0:i64

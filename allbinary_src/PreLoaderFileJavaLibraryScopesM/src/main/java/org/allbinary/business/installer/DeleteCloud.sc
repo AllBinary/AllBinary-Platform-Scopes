@@ -75,10 +75,10 @@ fn DeleteCloud__m_delete_3__pSII (this p_prePath p_current p_total)
             local l_path : i64 = (AbPath__new_2 (jm_toString_0 (deref l_stringBuffer)) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)))
             if ((deref jexc) != 0:i64)
                 break;
-            local l_file : i64 = (AbFile__s_createAbFileFromAbPath_1__hO (deref l_path))
+            local l_file : i64 = (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath (deref l_path))
             if ((deref jexc) != 0:i64)
                 break;
-            local l_fileBasicArrayList : i64 = (jm_search_2__hOZ (Directory__s_getInstance_0) (deref l_file) 1:i64)
+            local l_fileBasicArrayList : i64 = (jm_search_2__hOZ__xAbFile_boolean (Directory__s_getInstance_0) (deref l_file) 1:i64)
             if ((deref jexc) != 0:i64)
                 break;
             local l_size : i64 = (jm_size_0 (deref l_fileBasicArrayList))

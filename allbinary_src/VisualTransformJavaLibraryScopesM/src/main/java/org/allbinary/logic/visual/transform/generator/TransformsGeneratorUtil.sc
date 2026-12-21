@@ -70,8 +70,8 @@ fn TransformsGeneratorUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_3__pOOS i64 i64 i64 i64 -> i64
-fn TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_3__pOOS (this p_abeClientInformation p_transformInfoInterface p_group)
+# jsig TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_3__pOOS__xAbeClientInformationInterface_TransformInfoInterface_String i64 i64 i64 i64 -> i64
+fn TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_3__pOOS__xAbeClientInformationInterface_TransformInfoInterface_String (this p_abeClientInformation p_transformInfoInterface p_group)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -88,7 +88,7 @@ fn TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_3__pOOS (this p
     local l_transformInfoObjectConfigInterface : i64 = (jm_getObjectConfigInterface_0 (deref l_transformInfoInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_result : i64 = (jm_generateComponentsFromObjectConfig_4__hOOOS this (deref l_abeClientInformation) (deref l_transformInfoObjectConfigInterface) (deref l_transformInfoInterface) (deref l_group))
+    local l_result : i64 = (jm_generateComponentsFromObjectConfig_4__hOOOS__xAbeClientInformationInterface_TransformInfoObjectConfigInterface_TransformInfoInterface_String this (deref l_abeClientInformation) (deref l_transformInfoObjectConfigInterface) (deref l_transformInfoInterface) (deref l_group))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_VIEW (LogConfigTypeFactory__s_getInstance_0))))
@@ -97,8 +97,8 @@ fn TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_3__pOOS (this p
             return 0:i64
         _;
     return (deref l_result)
-# jsig TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_4__pOOOS i64 i64 i64 i64 i64 -> i64
-fn TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_4__pOOOS (this p_abeClientInformation p_transformInfoObjectConfigInterface p_transformInfoInterface p_group)
+# jsig TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_4__pOOOS__xAbeClientInformationInterface_TransformInfoObjectConfigInterface_TransformInfoInterface_String i64 i64 i64 i64 i64 -> i64
+fn TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_4__pOOOS__xAbeClientInformationInterface_TransformInfoObjectConfigInterface_TransformInfoInterface_String (this p_abeClientInformation p_transformInfoObjectConfigInterface p_transformInfoInterface p_group)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -146,18 +146,18 @@ fn TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_4__pOOOS (this 
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N70642 : bool = true
+    local jfirst_N70744 : bool = true
     loop ()
-        if (not (deref jfirst_N70642))
+        if (not (deref jfirst_N70744))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N70642 = false
+        jfirst_N70744 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_transformInfoObjectConfigComponent : i64 = (jm_get_1__hI (deref l_transformInfoObjectConfigComponentVector) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_generate_3__hOOO (TransformGeneratorUtil__s_getInstance_0) (deref l_abeClientInformation) (deref l_transformInfoObjectConfigComponent) (deref l_transformInfoInterface))
+        (jm_generate_3__hOOO__xAbeClientInformationInterface_TransformInfoDomNode_TransformInfoInterface (TransformGeneratorUtil__s_getInstance_0) (deref l_abeClientInformation) (deref l_transformInfoObjectConfigComponent) (deref l_transformInfoInterface))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

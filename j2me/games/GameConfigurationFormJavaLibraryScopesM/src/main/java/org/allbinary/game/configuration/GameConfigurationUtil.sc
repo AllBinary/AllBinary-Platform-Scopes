@@ -84,15 +84,15 @@ fn GameConfigurationUtil__s_getInstance_0 ()
     returning i64
     (GameConfigurationUtil__clinit)
     return (GameConfigurationUtil__sget_instance)
-# jsig GameConfigurationUtil__m_change_2__pOO i64 i64 i64 -> i64
-fn GameConfigurationUtil__m_change_2__pOO (this p_gameOptionsForm p_gauge)
+# jsig GameConfigurationUtil__m_change_2__pOO__xGameOptionsForm_GameConfigurationGauge i64 i64 i64 -> i64
+fn GameConfigurationUtil__m_change_2__pOO__xGameOptionsForm_GameConfigurationGauge (this p_gameOptionsForm p_gauge)
     returning i64
     let this = (jI this)
     let p_gameOptionsForm = (jI p_gameOptionsForm)
     let p_gauge = (jI p_gauge)
     local l_gameOptionsForm : i64 = p_gameOptionsForm
     local l_gauge : i64 = p_gauge
-    (jm_update_1__hO this (deref l_gauge))
+    (jm_update_1__hO__xGameConfigurationGauge this (deref l_gauge))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_gameConfigurationSingleton : i64 = (GameConfigurationSingleton__s_getInstance_0)
@@ -101,12 +101,12 @@ fn GameConfigurationUtil__m_change_2__pOO (this p_gameOptionsForm p_gauge)
     local l_gameConfiguration : i64 = (jm_getInstanceByName_1__hS (deref l_gameConfigurationSingleton) (jm_getLabel_0 (deref l_gauge)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_updateChallange_2__hOO this (deref l_gameOptionsForm) (deref l_gameConfiguration))
+    (jm_updateChallange_2__hOO__xGameOptionsForm_GameConfiguration this (deref l_gameOptionsForm) (deref l_gameConfiguration))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GameConfigurationUtil__m_update_1__pO i64 i64 -> i64
-fn GameConfigurationUtil__m_update_1__pO (this p_gauge)
+# jsig GameConfigurationUtil__m_update_1__pO__xGameConfigurationGauge i64 i64 -> i64
+fn GameConfigurationUtil__m_update_1__pO__xGameConfigurationGauge (this p_gauge)
     returning i64
     let this = (jI this)
     let p_gauge = (jI p_gauge)
@@ -147,12 +147,12 @@ fn GameConfigurationUtil__m_update_1__pO (this p_gauge)
     (jm_putF_3__hSOS (GameConfigurationUtil__uget_logUtil this) (jm_toString_0 (deref l_stringBuffer)) this (jgetf_UPDATE (GameConfigurationUtil__uget_commonStrings this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setValue_1__hO (deref l_gameConfiguration) (deref l_value))
+    (jm_setValue_1__hO__xInteger (deref l_gameConfiguration) (deref l_value))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GameConfigurationUtil__m_setDefault_1__pO i64 i64 -> i64
-fn GameConfigurationUtil__m_setDefault_1__pO (this p_gauge)
+# jsig GameConfigurationUtil__m_setDefault_1__pO__xGameConfigurationGauge i64 i64 -> i64
+fn GameConfigurationUtil__m_setDefault_1__pO__xGameConfigurationGauge (this p_gauge)
     returning i64
     let this = (jI this)
     let p_gauge = (jI p_gauge)
@@ -188,8 +188,8 @@ fn GameConfigurationUtil__m_setDefault_1__pO (this p_gauge)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GameConfigurationUtil__m_updateChallange_2__pOO i64 i64 i64 -> i64
-fn GameConfigurationUtil__m_updateChallange_2__pOO (this p_gameOptionsForm p_gameConfiguration)
+# jsig GameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameConfiguration i64 i64 i64 -> i64
+fn GameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameConfiguration (this p_gameOptionsForm p_gameConfiguration)
     returning i64
     let this = (jI this)
     let p_gameOptionsForm = (jI p_gameOptionsForm)
@@ -222,12 +222,12 @@ fn GameConfigurationUtil__m_updateChallange_2__pOO (this p_gameOptionsForm p_gam
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_index : i64 = 0:i64
-        local jfirst_N79827 : bool = true
+        local jfirst_N81035 : bool = true
         loop ()
-            if (not (deref jfirst_N79827))
+            if (not (deref jfirst_N81035))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N79827 = false
+            jfirst_N81035 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             local l_item : i64 = (jm_get_1__hI (deref l_gameOptionsForm) (deref l_index))

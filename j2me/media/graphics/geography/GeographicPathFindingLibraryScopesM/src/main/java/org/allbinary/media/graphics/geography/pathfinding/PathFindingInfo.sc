@@ -92,28 +92,28 @@ fn PathFindingInfo__m_getPathFinder_0 (this)
     returning i64
     let this = (jI this)
     return (PathFindingInfo__uget_pathFinder this)
-# jsig PathFindingInfo__m_addStartPathFindingNode_1__pO i64 i64 -> i64
-fn PathFindingInfo__m_addStartPathFindingNode_1__pO (this p_startPathFindingNode)
+# jsig PathFindingInfo__m_addStartPathFindingNode_1__pO__xPathFindingNode i64 i64 -> i64
+fn PathFindingInfo__m_addStartPathFindingNode_1__pO__xPathFindingNode (this p_startPathFindingNode)
     returning i64
     let this = (jI this)
     let p_startPathFindingNode = (jI p_startPathFindingNode)
     local l_startPathFindingNode : i64 = p_startPathFindingNode
-    (jm_add_1__hO (PathFindingInfo__uget_startPathFindingNodeList this) (deref l_startPathFindingNode))
+    (jm_add_1__hO__xPathFindingNode (PathFindingInfo__uget_startPathFindingNodeList this) (deref l_startPathFindingNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PathFindingInfo__m_addEndPathFindingNode_1__pO i64 i64 -> i64
-fn PathFindingInfo__m_addEndPathFindingNode_1__pO (this p_endPathFindingNode)
+# jsig PathFindingInfo__m_addEndPathFindingNode_1__pO__xPathFindingNode i64 i64 -> i64
+fn PathFindingInfo__m_addEndPathFindingNode_1__pO__xPathFindingNode (this p_endPathFindingNode)
     returning i64
     let this = (jI this)
     let p_endPathFindingNode = (jI p_endPathFindingNode)
     local l_endPathFindingNode : i64 = p_endPathFindingNode
-    (jm_add_1__hO (PathFindingInfo__uget_endPathFindingNodeList this) (deref l_endPathFindingNode))
+    (jm_add_1__hO__xPathFindingNode (PathFindingInfo__uget_endPathFindingNodeList this) (deref l_endPathFindingNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PathFindingInfo__m_setPathFinder_1__pO i64 i64 -> i64
-fn PathFindingInfo__m_setPathFinder_1__pO (this p_pathFinder)
+# jsig PathFindingInfo__m_setPathFinder_1__pO__xGeographicPathFinderBase i64 i64 -> i64
+fn PathFindingInfo__m_setPathFinder_1__pO__xGeographicPathFinderBase (this p_pathFinder)
     returning i64
     let this = (jI this)
     let p_pathFinder = (jI p_pathFinder)

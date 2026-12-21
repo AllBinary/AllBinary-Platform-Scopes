@@ -92,8 +92,8 @@ fn LicenseInitInfoUtil__m_setFilePath_1__pS (this p_filePath)
     local l_filePath : i64 = p_filePath
     (LicenseInitInfoUtil__uset_filePath this (deref l_filePath))
     return 0:i64
-# jsig LicenseInitInfoUtil__m_write_1__pO i64 i64 -> i64
-fn LicenseInitInfoUtil__m_write_1__pO (this p_initData)
+# jsig LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo i64 i64 -> i64
+fn LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo (this p_initData)
     returning i64
     let this = (jI this)
     let p_initData = (jI p_initData)
@@ -113,7 +113,7 @@ fn LicenseInitInfoUtil__m_write_1__pO (this p_initData)
         local l_licenseIdCrypted : i64 = (jm_getByteArray_1__hU (deref l_tsUtil) (jm_encrypt_1__hS (WeakCrypt__new_1 1:i64) (jm_getLicenseId_0 (deref l_initData))))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_writeUTF_1__hS (deref l_dataOutputStream) (DatabaseEncoder__s_encode_1__hA (deref l_licenseIdCrypted)))
+        (jm_writeUTF_1__hS (deref l_dataOutputStream) (DatabaseEncoder__s_encode_1__hA__xbyteA (deref l_licenseIdCrypted)))
         if ((deref jexc) != 0:i64)
             break;
         local l_numberOfLicenseServers : i64 = (jm_getNumberOfServers_0 (deref l_initData))
@@ -124,18 +124,18 @@ fn LicenseInitInfoUtil__m_write_1__pO (this p_initData)
             break;
         local l_licenseServerCrypted : i64 = 0:i64
         local l_index : i64 = 0:i64
-        local jfirst_N71528 : bool = true
+        local jfirst_N71648 : bool = true
         loop ()
-            if (not (deref jfirst_N71528))
+            if (not (deref jfirst_N71648))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N71528 = false
+            jfirst_N71648 = false
             if (not (jt (jb ((deref l_index) < (deref l_numberOfLicenseServers)))))
                 break;
             l_licenseServerCrypted = (jm_getByteArray_1__hU (deref l_tsUtil) (jm_encrypt_1__hS (WeakCrypt__new_1 3:i64) (jm_getServer_1__hI (deref l_initData) (deref l_index))))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_writeUTF_1__hS (deref l_dataOutputStream) (DatabaseEncoder__s_encode_1__hA (deref l_licenseServerCrypted)))
+            (jm_writeUTF_1__hS (deref l_dataOutputStream) (DatabaseEncoder__s_encode_1__hA__xbyteA (deref l_licenseServerCrypted)))
             if ((deref jexc) != 0:i64)
                 break;
             repeat;
@@ -209,12 +209,12 @@ fn LicenseInitInfoUtil__m_readAgain_1__pI (this p_initializeCounter)
                 break;
             local l_licenseServerDecoded : i64 = 0:i64
             local l_index : i64 = 0:i64
-            local jfirst_N72911 : bool = true
+            local jfirst_N73031 : bool = true
             loop ()
-                if (not (deref jfirst_N72911))
+                if (not (deref jfirst_N73031))
                     l_index = (ji ((deref l_index) + 1:i64))
                     _;
-                jfirst_N72911 = false
+                jfirst_N73031 = false
                 if (not (jt (jb ((deref l_index) < (deref l_numberOfLicenseServers)))))
                     break;
                 l_decodedByteArray = (DatabaseEncoder__s_decode_1__hS (jm_readUTF_0 (deref l_iData)))

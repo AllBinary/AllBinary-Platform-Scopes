@@ -81,7 +81,7 @@ fn LazyImageRotationAnimation__init_5 (this p_layoutIndex p_instanceId p_scalePr
     (LazyImageRotationAnimation__uset_NULL_INDEX_ANIMATION this (jm_getInstance_1__hI (NullRotationAnimationFactory__s_getFactoryInstance_0) 0:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (LazyImageRotationAnimation__uset_animation this (ActualRotationAnimation__new_1 this))
+    (LazyImageRotationAnimation__uset_animation this (ActualRotationAnimation__initCaptured (ActualRotationAnimation__new_1 this) (deref l_animationBehavior)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -111,7 +111,7 @@ fn LazyImageRotationAnimation__m_setRealAnimation_0 (this)
         (LazyImageRotationAnimation__uset_animation this (jm_getInstance_1__hI (LazyImageRotationAnimation__uget_animationInterfaceFactoryInterface this) (LazyImageRotationAnimation__uget_instanceId this)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_setState_1__hO (LazyImageRotationAnimation__uget_animation this) (deref l_animation))
+        (jm_setState_1__hO__xIndexedAnimation (LazyImageRotationAnimation__uget_animation this) (deref l_animation))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -142,13 +142,13 @@ fn LazyImageRotationAnimation__m_getAnimationBehavior_0 (this)
     returning i64
     let this = (jI this)
     return (jm_getAnimationBehavior_0 (LazyImageRotationAnimation__uget_animation this))
-# jsig LazyImageRotationAnimation__m_set_1__pO i64 i64 -> i64
-fn LazyImageRotationAnimation__m_set_1__pO (this p_gl)
+# jsig LazyImageRotationAnimation__m_set_1__pO__xGL i64 i64 -> i64
+fn LazyImageRotationAnimation__m_set_1__pO__xGL (this p_gl)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
     local l_gl : i64 = p_gl
-    (jm_set_1__hO (LazyImageRotationAnimation__uget_animation this) (deref l_gl))
+    (jm_set_1__hO__xGL (LazyImageRotationAnimation__uget_animation this) (deref l_gl))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -248,13 +248,13 @@ fn LazyImageRotationAnimation__m_previousRotationZ_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig LazyImageRotationAnimation__m_changeBasicColor_1__pO i64 i64 -> i64
-fn LazyImageRotationAnimation__m_changeBasicColor_1__pO (this p_basicColor)
+# jsig LazyImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor i64 i64 -> i64
+fn LazyImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor (this p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)
     local l_basicColor : i64 = p_basicColor
-    (jm_changeBasicColor_1__hO (LazyImageRotationAnimation__uget_animation this) (deref l_basicColor))
+    (jm_changeBasicColor_1__hO__xBasicColor (LazyImageRotationAnimation__uget_animation this) (deref l_basicColor))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -347,13 +347,13 @@ fn LazyImageRotationAnimation__m_isLastFrame_0 (this)
     returning i64
     let this = (jI this)
     return (jm_isLastFrame_0 (LazyImageRotationAnimation__uget_animation this))
-# jsig LazyImageRotationAnimation__m_setSequence_1__pA i64 i64 -> i64
-fn LazyImageRotationAnimation__m_setSequence_1__pA (this p_sequence)
+# jsig LazyImageRotationAnimation__m_setSequence_1__pA__xintA i64 i64 -> i64
+fn LazyImageRotationAnimation__m_setSequence_1__pA__xintA (this p_sequence)
     returning i64
     let this = (jI this)
     let p_sequence = (jI p_sequence)
     local l_sequence : i64 = p_sequence
-    (jm_setSequence_1__hA (LazyImageRotationAnimation__uget_animation this) (deref l_sequence))
+    (jm_setSequence_1__hA__xintA (LazyImageRotationAnimation__uget_animation this) (deref l_sequence))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -367,8 +367,8 @@ fn LazyImageRotationAnimation__m_getWidth_0 (this)
     returning i64
     let this = (jI this)
     return (jm_getWidth_0 (LazyImageRotationAnimation__uget_animation this))
-# jsig LazyImageRotationAnimation__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn LazyImageRotationAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig LazyImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn LazyImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -378,7 +378,7 @@ fn LazyImageRotationAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
     local l_x : i64 = p_x
     local l_y : i64 = p_y
     loop ()
-        (jm_paintXY_3__hOII (LazyImageRotationAnimation__uget_animation this) (deref l_graphics) (deref l_x) (deref l_y))
+        (jm_paintXY_3__hOII__xGraphics_int_int (LazyImageRotationAnimation__uget_animation this) (deref l_graphics) (deref l_x) (deref l_y))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -392,8 +392,8 @@ fn LazyImageRotationAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII i64 i64 i64 i64 i64 -> i64
-fn LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII (this p_graphics p_x p_y p_z)
+# jsig LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int i64 i64 i64 i64 i64 -> i64
+fn LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int (this p_graphics p_x p_y p_z)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -405,7 +405,7 @@ fn LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII (this p_graphics p_x p_
     local l_y : i64 = p_y
     local l_z : i64 = p_z
     loop ()
-        (jm_paintThreedXYZ_4__hOIII (LazyImageRotationAnimation__uget_animation this) (deref l_graphics) (deref l_x) (deref l_y) (deref l_z))
+        (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (LazyImageRotationAnimation__uget_animation this) (deref l_graphics) (deref l_x) (deref l_y) (deref l_z))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -431,7 +431,16 @@ fn LazyImageRotationAnimation__m_toString_0 (this)
         return 0:i64
     return (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_appendint_1__hU (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (RotationAnimation__m_toString_0 this)) (jgetf_SPACE (deref l_commonSeps))) (jm_getName_0 (deref l_image))) (jgetf_SPACE (deref l_commonSeps))) (ji (jm_getWidth_0 (deref l_image)))) (jgetf_SPACE (deref l_commonSeps))) (jm_getHeight_0 (deref l_image))))
 # jclass ActualRotationAnimation extends RotationAnimation
-# jfield ActualRotationAnimation lazyImageRotationAnimation index
+# jfield ActualRotationAnimation lazyImageRotationAnimation index c_animationBehavior
+# jsig ActualRotationAnimation__initCaptured i64 i64 -> i64
+fn ActualRotationAnimation__initCaptured (this p_c_animationBehavior)
+    returning i64
+    let this = (jI this)
+    let p_c_animationBehavior = (jI p_c_animationBehavior)
+    if (this == 0:i64)
+        return 0:i64
+    (ActualRotationAnimation__uset_c_animationBehavior this p_c_animationBehavior)
+    return this
 # jouter ActualRotationAnimation LazyImageRotationAnimation
 global ActualRotationAnimation__sinit = 0:i64
 # jsig ActualRotationAnimation__clinit -> i64
@@ -447,43 +456,43 @@ fn ActualRotationAnimation__initFields (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig LazyImageRotationAnimation__init_1 i64 i64 -> i64
-fn LazyImageRotationAnimation__init_1 (this p_lazyImageRotationAnimation)
+# jsig ActualRotationAnimation__init_1 i64 i64 -> i64
+fn ActualRotationAnimation__init_1 (this p_lazyImageRotationAnimation)
     returning i64
     let this = (jI this)
     let p_lazyImageRotationAnimation = (jI p_lazyImageRotationAnimation)
     local l_lazyImageRotationAnimation : i64 = p_lazyImageRotationAnimation
-    (RotationAnimation__init_3 this (AngleInfo__s_getInstance_1__hI (jgetf_QUARTER_TOTAL_ANGLE (AngleFactory__s_getInstance_0))) (CircularIndexUtil__s_createInstance_1__hI 4:i64) (LazyImageRotationAnimation__uget_animationBehavior this))
+    (RotationAnimation__init_3 this (AngleInfo__s_getInstance_1__hI (jgetf_QUARTER_TOTAL_ANGLE (AngleFactory__s_getInstance_0))) (CircularIndexUtil__s_createInstance_1__hI 4:i64) (ActualRotationAnimation__uget_c_animationBehavior this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (LazyImageRotationAnimation__initFields this)
-    (LazyImageRotationAnimation__uset_lazyImageRotationAnimation this (deref l_lazyImageRotationAnimation))
+    (ActualRotationAnimation__initFields this)
+    (ActualRotationAnimation__uset_lazyImageRotationAnimation this (deref l_lazyImageRotationAnimation))
     return 0:i64
-# jsig LazyImageRotationAnimation__new_1 i64 -> i64
-fn LazyImageRotationAnimation__new_1 (p_lazyImageRotationAnimation)
+# jsig ActualRotationAnimation__new_1 i64 -> i64
+fn ActualRotationAnimation__new_1 (p_lazyImageRotationAnimation)
     returning i64
     let p_lazyImageRotationAnimation = (jI p_lazyImageRotationAnimation)
-    (LazyImageRotationAnimation__clinit)
-    local this : i64 = (jnew (deref jcid_LazyImageRotationAnimation) (deref jsize_LazyImageRotationAnimation))
-    (LazyImageRotationAnimation__init_1 (deref this) p_lazyImageRotationAnimation)
+    (ActualRotationAnimation__clinit)
+    local this : i64 = (jnew (deref jcid_ActualRotationAnimation) (deref jsize_ActualRotationAnimation))
+    (ActualRotationAnimation__init_1 (deref this) p_lazyImageRotationAnimation)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig LazyImageRotationAnimation__m_setFrame_1__pI i64 i64 -> i64
-fn LazyImageRotationAnimation__m_setFrame_1__pI (this p_index)
+# jsig ActualRotationAnimation__m_setFrame_1__pI i64 i64 -> i64
+fn ActualRotationAnimation__m_setFrame_1__pI (this p_index)
     returning i64
     let this = (jI this)
     let p_index = (jI p_index)
     local l_index : i64 = p_index
-    (LazyImageRotationAnimation__uset_index this (deref l_index))
+    (ActualRotationAnimation__uset_index this (deref l_index))
     return 0:i64
-# jsig LazyImageRotationAnimation__m_getFrame_0 i64 -> i64
-fn LazyImageRotationAnimation__m_getFrame_0 (this)
+# jsig ActualRotationAnimation__m_getFrame_0 i64 -> i64
+fn ActualRotationAnimation__m_getFrame_0 (this)
     returning i64
     let this = (jI this)
-    return (LazyImageRotationAnimation__uget_index this)
-# jsig LazyImageRotationAnimation__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn LazyImageRotationAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
+    return (ActualRotationAnimation__uget_index this)
+# jsig ActualRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn ActualRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -493,10 +502,10 @@ fn LazyImageRotationAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
     local l_x : i64 = p_x
     local l_y : i64 = p_y
     loop ()
-        (jm_insertFirst_1__hO (ImageCacheFactory__s_getInstance_0) this)
+        (jm_insertFirst_1__hO (ImageCacheFactory__s_getInstance_0) (ActualRotationAnimation__uget_jouter this))
         if ((deref jexc) != 0:i64)
             break;
-        (jsetf_animation (LazyImageRotationAnimation__uget_lazyImageRotationAnimation this) (jgetf_NULL_INDEX_ANIMATION (LazyImageRotationAnimation__uget_lazyImageRotationAnimation this)))
+        (jsetf_animation (ActualRotationAnimation__uget_lazyImageRotationAnimation this) (jgetf_NULL_INDEX_ANIMATION (ActualRotationAnimation__uget_lazyImageRotationAnimation this)))
         break;
     if (((deref jexc) != 0:i64) and (jr_catch (deref jcid_Exception)))
         local l_e : i64 = (deref jexc)
@@ -504,15 +513,15 @@ fn LazyImageRotationAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
         local l_logUtil : i64 = (LogUtil__s_getInstance_0)
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_put_4__hSOSU (deref l_logUtil) (jgetf_EXCEPTION (LazyImageRotationAnimation__uget_commonStrings this)) this (jgetf_PROCESS (LazyImageRotationAnimation__uget_commonStrings this)) (deref l_e))
+        (jm_put_4__hSOSU (deref l_logUtil) (jgetf_EXCEPTION (ActualRotationAnimation__uget_commonStrings this)) this (jgetf_PROCESS (ActualRotationAnimation__uget_commonStrings this)) (deref l_e))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII i64 i64 i64 i64 i64 -> i64
-fn LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII (this p_graphics p_x p_y p_z)
+# jsig ActualRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int i64 i64 i64 i64 i64 -> i64
+fn ActualRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int (this p_graphics p_x p_y p_z)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -524,10 +533,10 @@ fn LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII (this p_graphics p_x p_
     local l_y : i64 = p_y
     local l_z : i64 = p_z
     loop ()
-        (jm_insertFirst_1__hO (ImageCacheFactory__s_getInstance_0) this)
+        (jm_insertFirst_1__hO (ImageCacheFactory__s_getInstance_0) (ActualRotationAnimation__uget_jouter this))
         if ((deref jexc) != 0:i64)
             break;
-        (jsetf_animation (LazyImageRotationAnimation__uget_lazyImageRotationAnimation this) (jgetf_NULL_INDEX_ANIMATION (LazyImageRotationAnimation__uget_lazyImageRotationAnimation this)))
+        (jsetf_animation (ActualRotationAnimation__uget_lazyImageRotationAnimation this) (jgetf_NULL_INDEX_ANIMATION (ActualRotationAnimation__uget_lazyImageRotationAnimation this)))
         break;
     if (((deref jexc) != 0:i64) and (jr_catch (deref jcid_Exception)))
         local l_e : i64 = (deref jexc)
@@ -535,7 +544,7 @@ fn LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII (this p_graphics p_x p_
         local l_logUtil : i64 = (LogUtil__s_getInstance_0)
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_put_4__hSOSU (deref l_logUtil) (jgetf_EXCEPTION (LazyImageRotationAnimation__uget_commonStrings this)) this (jgetf_PROCESS (LazyImageRotationAnimation__uget_commonStrings this)) (deref l_e))
+        (jm_put_4__hSOSU (deref l_logUtil) (jgetf_EXCEPTION (ActualRotationAnimation__uget_commonStrings this)) this (jgetf_PROCESS (ActualRotationAnimation__uget_commonStrings this)) (deref l_e))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;

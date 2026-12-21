@@ -46,8 +46,8 @@ fn VelocityBehaviorBase__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig VelocityBehaviorBase__m_reduce_3__pOII i64 i64 i64 i64 -> i64
-fn VelocityBehaviorBase__m_reduce_3__pOII (this p_velocityProperties p_nominator p_denominator)
+# jsig VelocityBehaviorBase__m_reduce_3__pOII__xBasicVelocityProperties_int_int i64 i64 i64 i64 -> i64
+fn VelocityBehaviorBase__m_reduce_3__pOII__xBasicVelocityProperties_int_int (this p_velocityProperties p_nominator p_denominator)
     returning i64
     let this = (jI this)
     let p_velocityProperties = (jI p_velocityProperties)
@@ -57,8 +57,8 @@ fn VelocityBehaviorBase__m_reduce_3__pOII (this p_velocityProperties p_nominator
     local l_nominator : i64 = p_nominator
     local l_denominator : i64 = p_denominator
     return 0:i64
-# jsig VelocityBehaviorBase__m_reduceX_3__pOII i64 i64 i64 i64 -> i64
-fn VelocityBehaviorBase__m_reduceX_3__pOII (this p_velocityProperties p_nominator p_denominator)
+# jsig VelocityBehaviorBase__m_reduceX_3__pOII__xBasicVelocityProperties_int_int i64 i64 i64 i64 -> i64
+fn VelocityBehaviorBase__m_reduceX_3__pOII__xBasicVelocityProperties_int_int (this p_velocityProperties p_nominator p_denominator)
     returning i64
     let this = (jI this)
     let p_velocityProperties = (jI p_velocityProperties)
@@ -68,8 +68,8 @@ fn VelocityBehaviorBase__m_reduceX_3__pOII (this p_velocityProperties p_nominato
     local l_nominator : i64 = p_nominator
     local l_denominator : i64 = p_denominator
     return 0:i64
-# jsig VelocityBehaviorBase__m_reduceY_3__pOII i64 i64 i64 i64 -> i64
-fn VelocityBehaviorBase__m_reduceY_3__pOII (this p_velocityProperties p_nominator p_denominator)
+# jsig VelocityBehaviorBase__m_reduceY_3__pOII__xBasicVelocityProperties_int_int i64 i64 i64 i64 -> i64
+fn VelocityBehaviorBase__m_reduceY_3__pOII__xBasicVelocityProperties_int_int (this p_velocityProperties p_nominator p_denominator)
     returning i64
     let this = (jI this)
     let p_velocityProperties = (jI p_velocityProperties)

@@ -40,7 +40,7 @@ fn InputAutomationRobotInterfaceWrapper__init_1 (this p_inputRobotInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (InputAutomationRobotInterfaceWrapper__initFields this)
-    (jm_setInputRobotInterface_1__hO this (deref l_inputRobotInterface))
+    (jm_setInputRobotInterface_1__hO__xInputRobotInterface this (deref l_inputRobotInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -59,8 +59,8 @@ fn InputAutomationRobotInterfaceWrapper__m_getInputRobotInterface_0 (this)
     returning i64
     let this = (jI this)
     return (InputAutomationRobotInterfaceWrapper__uget_inputRobotInterface this)
-# jsig InputAutomationRobotInterfaceWrapper__m_setInputRobotInterface_1__pO i64 i64 -> i64
-fn InputAutomationRobotInterfaceWrapper__m_setInputRobotInterface_1__pO (this p_inputRobotInterface)
+# jsig InputAutomationRobotInterfaceWrapper__m_setInputRobotInterface_1__pO__xInputRobotInterface i64 i64 -> i64
+fn InputAutomationRobotInterfaceWrapper__m_setInputRobotInterface_1__pO__xInputRobotInterface (this p_inputRobotInterface)
     returning i64
     let this = (jI this)
     let p_inputRobotInterface = (jI p_inputRobotInterface)

@@ -117,7 +117,7 @@ fn ShippingMethodsFactory__init_2 (this p_abeClientInformation p_storeFrontInter
     local l_abPath : i64 = (AbPath__new_2 (jm_toString_0 (deref l_stringBuffer)) (ShippingMethodsFactory__uget_SHIPPINGMETHODSFILENAME this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_data : i64 = (jm_get_1__hO (CryptFileReader__new_2 (jgetf_UNCRYPTED_EXTENSION (TransformInfoObjectConfigData__s_getInstance_0)) (jgetf_ENCRYPTED_EXTENSION (TransformInfoObjectConfigData__s_getInstance_0))) (deref l_abPath))
+    local l_data : i64 = (jm_get_1__hO__xAbPath (CryptFileReader__new_2 (jgetf_UNCRYPTED_EXTENSION (TransformInfoObjectConfigData__s_getInstance_0)) (jgetf_ENCRYPTED_EXTENSION (TransformInfoObjectConfigData__s_getInstance_0))) (deref l_abPath))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (ShippingMethodsFactory__uset_document this (DomDocumentHelper__s_create_1__hS (deref l_data)))
@@ -130,12 +130,12 @@ fn ShippingMethodsFactory__init_2 (this p_abeClientInformation p_storeFrontInter
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N72554 : bool = true
+    local jfirst_N73852 : bool = true
     loop ()
-        if (not (deref jfirst_N72554))
+        if (not (deref jfirst_N73852))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N72554 = false
+        jfirst_N73852 = false
         if (not (jt (jb ((deref l_index) < (jm_getLength_0 (deref l_nodeList))))))
             break;
         local l_node : i64 = (jm_item_1__hI (deref l_nodeList) (deref l_index))
@@ -144,25 +144,25 @@ fn ShippingMethodsFactory__init_2 (this p_abeClientInformation p_storeFrontInter
         local l_shippingMethodNodeChildren : i64 = (jm_getChildNodes_0 (deref l_node))
         if ((deref jexc) != 0:i64)
             break;
-        local l_shippingMethodNameNode : i64 = (DomSearchHelper__s_getNode_2__hSO (ShippingMethodData__sget_NAME) (deref l_shippingMethodNodeChildren))
+        local l_shippingMethodNameNode : i64 = (DomSearchHelper__s_getNode_2__hSO__xString_NodeList (ShippingMethodData__sget_NAME) (deref l_shippingMethodNodeChildren))
         if ((deref jexc) != 0:i64)
             break;
         local l_classNameNode : i64 = (DomSearchHelper__s_getNode_2__hSU (DynamicObjectData__sget_NAME) (jm_getChildNodes_0 (deref l_shippingMethodNameNode)))
         if ((deref jexc) != 0:i64)
             break;
-        local l_shippingMethodClassName : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_classNameNode))
+        local l_shippingMethodClassName : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_classNameNode))
         if ((deref jexc) != 0:i64)
             break;
-        local l_shippingMethodInterface : i64 = (jm_getInstance_2__hOS (AbeFactory__s_getInstance_0) (deref l_abeClientInformation) (deref l_shippingMethodClassName))
+        local l_shippingMethodInterface : i64 = (jm_getInstance_2__hOS__xAbeClientInformationInterface_String (AbeFactory__s_getInstance_0) (deref l_abeClientInformation) (deref l_shippingMethodClassName))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (ShippingMethodsFactory__uget_shippingVector this) (deref l_shippingMethodInterface))
+        (jm_add_1__hO__xShippingInterface (ShippingMethodsFactory__uget_shippingVector this) (deref l_shippingMethodInterface))
         if ((deref jexc) != 0:i64)
             break;
         local l_defaultShippingMethodNameNode : i64 = (DomSearchHelper__s_getNode_2__hSU (ShippingMethodData__sget_DEFAULT) (jm_getChildNodes_0 (deref l_shippingMethodNameNode)))
         if ((deref jexc) != 0:i64)
             break;
-        local l_defaultShippingMethodNameNodeValue : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_defaultShippingMethodNameNode))
+        local l_defaultShippingMethodNameNodeValue : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_defaultShippingMethodNameNode))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((jt (jb ((deref l_defaultShippingMethodNameNodeValue) != 0:i64))) and (jt (jb ((jm_compareTo_1__hS (deref l_defaultShippingMethodNameNodeValue) (ShippingMethodData__sget_DEFAULT)) == 0:i64))))))
@@ -178,7 +178,7 @@ fn ShippingMethodsFactory__init_2 (this p_abeClientInformation p_storeFrontInter
         (jm_add_1__hO (ShippingMethodsFactory__uget_shippingVector this) (ShippingMethodsFactory__uget_defaultShippingMethodInterface this))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_add_1__hO (ShippingMethodsFactory__uget_shippingVector this) (NoShippingModuleView__new_0))
+        (jm_add_1__hO__xNoShippingModuleView (ShippingMethodsFactory__uget_shippingVector this) (NoShippingModuleView__new_0))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;

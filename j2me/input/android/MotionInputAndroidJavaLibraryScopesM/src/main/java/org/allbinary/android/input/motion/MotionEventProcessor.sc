@@ -47,8 +47,8 @@ fn MotionEventProcessor__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig MotionEventProcessor__m_process_1__pO i64 i64 -> i64
-fn MotionEventProcessor__m_process_1__pO (this p_motionEvent)
+# jsig MotionEventProcessor__m_process_1__pO__xMotionEvent i64 i64 -> i64
+fn MotionEventProcessor__m_process_1__pO__xMotionEvent (this p_motionEvent)
     returning i64
     let this = (jI this)
     let p_motionEvent = (jI p_motionEvent)

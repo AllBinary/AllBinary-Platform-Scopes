@@ -91,12 +91,12 @@ fn DisplaysUtil__m_getScreenSizesAsRectangleArray_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N67116 : bool = true
+    local jfirst_N67128 : bool = true
     loop ()
-        if (not (deref jfirst_N67116))
+        if (not (deref jfirst_N67128))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N67116 = false
+        jfirst_N67128 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_graphicsDevice = (jr_aget (deref l_graphicsDeviceArray) (deref l_index))

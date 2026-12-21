@@ -84,8 +84,8 @@ fn ShaderManager__new_2 (p_GL_VERTEX_SHADER p_GL_FRAGMENT_SHADER)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ShaderManager__m_load_4__pOSAI i64 i64 i64 i64 i64 -> i64
-fn ShaderManager__m_load_4__pOSAI (this p_gl p_resource p_shaderAsStringArray p_shaderType)
+# jsig ShaderManager__m_load_4__pOSAI__xGL10_String_StringA_int i64 i64 i64 i64 i64 -> i64
+fn ShaderManager__m_load_4__pOSAI__xGL10_String_StringA_int (this p_gl p_resource p_shaderAsStringArray p_shaderType)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -97,8 +97,8 @@ fn ShaderManager__m_load_4__pOSAI (this p_gl p_resource p_shaderAsStringArray p_
     local l_shaderAsStringArray : i64 = p_shaderAsStringArray
     local l_shaderType : i64 = p_shaderType
     return -1:i64
-# jsig ShaderManager__m_loadShader_4__pOSOI i64 i64 i64 i64 i64 -> i64
-fn ShaderManager__m_loadShader_4__pOSOI (this p_gl p_resource p_stringList p_shaderType)
+# jsig ShaderManager__m_loadShader_4__pOSOI__xGL10_String_BasicArrayList_int i64 i64 i64 i64 i64 -> i64
+fn ShaderManager__m_loadShader_4__pOSOI__xGL10_String_BasicArrayList_int (this p_gl p_resource p_stringList p_shaderType)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)

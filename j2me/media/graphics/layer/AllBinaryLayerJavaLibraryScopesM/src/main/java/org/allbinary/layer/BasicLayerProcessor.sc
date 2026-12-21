@@ -68,20 +68,20 @@ fn BasicLayerProcessor__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BasicLayerProcessor__m_add_1__pO i64 i64 -> i64
-fn BasicLayerProcessor__m_add_1__pO (this p_layerInterface)
+# jsig BasicLayerProcessor__m_add_1__pO__xAllBinaryLayer i64 i64 -> i64
+fn BasicLayerProcessor__m_add_1__pO__xAllBinaryLayer (this p_layerInterface)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)
     local l_layerInterface : i64 = p_layerInterface
-    if (jt (jnot (jm_contains_1__hO (BasicLayerProcessor__uget_list this) (deref l_layerInterface))))
-        (jm_add_1__hO (BasicLayerProcessor__uget_list this) (deref l_layerInterface))
+    if (jt (jnot (jm_contains_1__hO__xAllBinaryLayer (BasicLayerProcessor__uget_list this) (deref l_layerInterface))))
+        (jm_add_1__hO__xAllBinaryLayer (BasicLayerProcessor__uget_list this) (deref l_layerInterface))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     return 0:i64
-# jsig BasicLayerProcessor__m_process_1__pO i64 i64 -> i64
-fn BasicLayerProcessor__m_process_1__pO (this p_allBinaryLayerManager)
+# jsig BasicLayerProcessor__m_process_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn BasicLayerProcessor__m_process_1__pO__xAllBinaryLayerManager (this p_allBinaryLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)

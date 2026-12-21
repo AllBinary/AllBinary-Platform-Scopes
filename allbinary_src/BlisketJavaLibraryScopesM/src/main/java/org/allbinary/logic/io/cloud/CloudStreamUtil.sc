@@ -69,13 +69,13 @@ fn CloudStreamUtil__s_getInstance_0 ()
     returning i64
     (CloudStreamUtil__clinit)
     return (CloudStreamUtil__sget_instance)
-# jsig CloudStreamUtil__m_getFile_1__pO i64 i64 -> i64
-fn CloudStreamUtil__m_getFile_1__pO (this p_file)
+# jsig CloudStreamUtil__m_getFile_1__pO__xAbFile i64 i64 -> i64
+fn CloudStreamUtil__m_getFile_1__pO__xAbFile (this p_file)
     returning i64
     let this = (jI this)
     let p_file = (jI p_file)
     local l_file : i64 = p_file
-    local l_inputStream : i64 = (AbFileInputStream__s_createFromAbFile_1__hO (deref l_file))
+    local l_inputStream : i64 = (AbFileInputStream__s_createFromAbFile_1__hO__xAbFile (deref l_file))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_available : i64 = (jm_available_0 (deref l_inputStream))
@@ -89,8 +89,8 @@ fn CloudStreamUtil__m_getFile_1__pO (this p_file)
             _;
         _;
     return (deref l_inputStream)
-# jsig CloudStreamUtil__m_getFileAnyWhere_1__pO i64 i64 -> i64
-fn CloudStreamUtil__m_getFileAnyWhere_1__pO (this p_file)
+# jsig CloudStreamUtil__m_getFileAnyWhere_1__pO__xAbFile i64 i64 -> i64
+fn CloudStreamUtil__m_getFileAnyWhere_1__pO__xAbFile (this p_file)
     returning i64
     let this = (jI this)
     let p_file = (jI p_file)
@@ -109,7 +109,7 @@ fn CloudStreamUtil__m_getFileAnyWhere_1__pO (this p_file)
             _;
         _;
     else
-        l_inputStream = (AbFileInputStream__s_createFromAbFile_1__hO (deref l_file))
+        l_inputStream = (AbFileInputStream__s_createFromAbFile_1__hO__xAbFile (deref l_file))
         if ((deref jexc) != 0:i64)
             return 0:i64
         l_available = (jm_available_0 (deref l_inputStream))
@@ -124,8 +124,8 @@ fn CloudStreamUtil__m_getFileAnyWhere_1__pO (this p_file)
             _;
         _;
     return (deref l_inputStream)
-# jsig CloudStreamUtil__m_getFileLocal_1__pO i64 i64 -> i64
-fn CloudStreamUtil__m_getFileLocal_1__pO (this p_file)
+# jsig CloudStreamUtil__m_getFileLocal_1__pO__xAbFile i64 i64 -> i64
+fn CloudStreamUtil__m_getFileLocal_1__pO__xAbFile (this p_file)
     returning i64
     let this = (jI this)
     let p_file = (jI p_file)

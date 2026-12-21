@@ -93,8 +93,8 @@ fn BasicDirectionAIHelper__m_turnAI_1__pI (this p_frame)
             _;
         _;
     return (deref l_keyDirection)
-# jsig BasicDirectionAIHelper__m_getAIKeyPressed_1__pO i64 i64 -> i64
-fn BasicDirectionAIHelper__m_getAIKeyPressed_1__pO (this p_frame)
+# jsig BasicDirectionAIHelper__m_getAIKeyPressed_1__pO__xInteger i64 i64 -> i64
+fn BasicDirectionAIHelper__m_getAIKeyPressed_1__pO__xInteger (this p_frame)
     returning i64
     let this = (jI this)
     let p_frame = (jI p_frame)
@@ -106,8 +106,8 @@ fn BasicDirectionAIHelper__m_getAIKeyPressed_1__pO (this p_frame)
         return (jm_turnAI_1__hI this (jm_intValue_0 (deref l_frame)))
     else
         return (Canvas__sget_UP)
-# jsig BasicDirectionAIHelper__m_getAIKeyPressedFromDirection_1__pO i64 i64 -> i64
-fn BasicDirectionAIHelper__m_getAIKeyPressedFromDirection_1__pO (this p_geographicMapDirectionData)
+# jsig BasicDirectionAIHelper__m_getAIKeyPressedFromDirection_1__pO__xDirection i64 i64 -> i64
+fn BasicDirectionAIHelper__m_getAIKeyPressedFromDirection_1__pO__xDirection (this p_geographicMapDirectionData)
     returning i64
     let this = (jI this)
     let p_geographicMapDirectionData = (jI p_geographicMapDirectionData)

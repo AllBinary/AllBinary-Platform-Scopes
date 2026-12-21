@@ -45,7 +45,7 @@ fn InputAutomationModuleConfigurations__init_2 (this p_abeClientInformation p_fi
     if ((deref jexc) != 0:i64)
         return 0:i64
     (InputAutomationModuleConfigurations__initFields this)
-    (jm_setHashMap_1__hO this (HashMap__new_0))
+    (jm_setHashMap_1__hO__xHashMap this (HashMap__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_bytes : i64 = (jr_newArray 100000:i64)
@@ -54,7 +54,7 @@ fn InputAutomationModuleConfigurations__init_2 (this p_abeClientInformation p_fi
     local l_idFile : i64 = (FileInputStream__new_1 (deref l_file))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_length : i64 = (jm_read_1__hA (deref l_idFile) (deref l_bytes))
+    local l_length : i64 = (jm_read_1__hA__xbyteA (deref l_idFile) (deref l_bytes))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_data : i64 = (jr_newString1 (deref l_bytes))
@@ -77,18 +77,18 @@ fn InputAutomationModuleConfigurations__init_2 (this p_abeClientInformation p_fi
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_index : i64 = 0:i64
-        local jfirst_N78286 : bool = true
+        local jfirst_N78409 : bool = true
         loop ()
-            if (not (deref jfirst_N78286))
+            if (not (deref jfirst_N78409))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N78286 = false
+            jfirst_N78409 = false
             if (not (jt (jb ((deref l_index) < (jm_getLength_0 (deref l_nameNodeList))))))
                 break;
             local l_node : i64 = (jm_item_1__hI (deref l_nameNodeList) (deref l_index))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_add_1__hO this (InputAutomationModuleConfiguration__new_2 (deref l_abeClientInformation) (deref l_node)))
+            (jm_add_1__hO__xInputAutomationModuleConfiguration this (InputAutomationModuleConfiguration__new_2 (deref l_abeClientInformation) (deref l_node)))
             if ((deref jexc) != 0:i64)
                 break;
             repeat;
@@ -119,7 +119,7 @@ fn InputAutomationModuleConfigurations__init_b_2 (this p_abeClientInformation p_
     if ((deref jexc) != 0:i64)
         return 0:i64
     (InputAutomationModuleConfigurations__initFields this)
-    (jm_setHashMap_1__hO this (HashMap__new_0))
+    (jm_setHashMap_1__hO__xHashMap this (HashMap__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_nameNodeList : i64 = (jm_getElementsByTagName_1__hS (deref l_document) (InputAutomationModuleData__sget_NAME))
@@ -129,18 +129,18 @@ fn InputAutomationModuleConfigurations__init_b_2 (this p_abeClientInformation p_
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N78722 : bool = true
+    local jfirst_N78845 : bool = true
     loop ()
-        if (not (deref jfirst_N78722))
+        if (not (deref jfirst_N78845))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N78722 = false
+        jfirst_N78845 = false
         if (not (jt (jb ((deref l_index) < (jm_getLength_0 (deref l_nameNodeList))))))
             break;
         local l_node : i64 = (jm_item_1__hI (deref l_nameNodeList) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO this (InputAutomationModuleConfiguration__new_2 (deref l_abeClientInformation) (deref l_node)))
+        (jm_add_1__hO__xInputAutomationModuleConfiguration this (InputAutomationModuleConfiguration__new_2 (deref l_abeClientInformation) (deref l_node)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
@@ -168,7 +168,7 @@ fn InputAutomationModuleConfigurations__init_1 (this p_inputAutomationModuleConf
     if ((deref jexc) != 0:i64)
         return 0:i64
     (InputAutomationModuleConfigurations__initFields this)
-    (jm_setHashMap_1__hO this (HashMap__new_0))
+    (jm_setHashMap_1__hO__xHashMap this (HashMap__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_size : i64 = (jm_size_0 (deref l_inputAutomationModuleConfigurationList))
@@ -176,18 +176,18 @@ fn InputAutomationModuleConfigurations__init_1 (this p_inputAutomationModuleConf
         return 0:i64
     local l_inputAutomationModuleConfiguration : i64 = 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N79094 : bool = true
+    local jfirst_N79217 : bool = true
     loop ()
-        if (not (deref jfirst_N79094))
+        if (not (deref jfirst_N79217))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N79094 = false
+        jfirst_N79217 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_inputAutomationModuleConfiguration = (jm_get_1__hI (deref l_inputAutomationModuleConfigurationList) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO this (deref l_inputAutomationModuleConfiguration))
+        (jm_add_1__hO__xInputAutomationModuleConfiguration this (deref l_inputAutomationModuleConfiguration))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
@@ -212,7 +212,7 @@ fn InputAutomationModuleConfigurations__init_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (InputAutomationModuleConfigurations__initFields this)
-    (jm_setHashMap_1__hO this (HashMap__new_0))
+    (jm_setHashMap_1__hO__xHashMap this (HashMap__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -225,18 +225,18 @@ fn InputAutomationModuleConfigurations__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig InputAutomationModuleConfigurations__m_add_1__pO i64 i64 -> i64
-fn InputAutomationModuleConfigurations__m_add_1__pO (this p_inputAutomationModuleConfiguration)
+# jsig InputAutomationModuleConfigurations__m_add_1__pO__xInputAutomationModuleConfiguration i64 i64 -> i64
+fn InputAutomationModuleConfigurations__m_add_1__pO__xInputAutomationModuleConfiguration (this p_inputAutomationModuleConfiguration)
     returning i64
     let this = (jI this)
     let p_inputAutomationModuleConfiguration = (jI p_inputAutomationModuleConfiguration)
     local l_inputAutomationModuleConfiguration : i64 = p_inputAutomationModuleConfiguration
-    (jm_put_2__hSO (jm_getHashMap_0 this) (jm_getClassName_0 (deref l_inputAutomationModuleConfiguration)) (deref l_inputAutomationModuleConfiguration))
+    (jm_put_2__hSO__xString_InputAutomationModuleConfiguration (jm_getHashMap_0 this) (jm_getClassName_0 (deref l_inputAutomationModuleConfiguration)) (deref l_inputAutomationModuleConfiguration))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InputAutomationModuleConfigurations__m_remove_1__pO i64 i64 -> i64
-fn InputAutomationModuleConfigurations__m_remove_1__pO (this p_inputAutomationModuleConfiguration)
+# jsig InputAutomationModuleConfigurations__m_remove_1__pO__xInputAutomationModuleConfiguration i64 i64 -> i64
+fn InputAutomationModuleConfigurations__m_remove_1__pO__xInputAutomationModuleConfiguration (this p_inputAutomationModuleConfiguration)
     returning i64
     let this = (jI this)
     let p_inputAutomationModuleConfiguration = (jI p_inputAutomationModuleConfiguration)
@@ -250,8 +250,8 @@ fn InputAutomationModuleConfigurations__m_getHashMap_0 (this)
     returning i64
     let this = (jI this)
     return (InputAutomationModuleConfigurations__uget_hashMap this)
-# jsig InputAutomationModuleConfigurations__m_setHashMap_1__pO i64 i64 -> i64
-fn InputAutomationModuleConfigurations__m_setHashMap_1__pO (this p_hashMap)
+# jsig InputAutomationModuleConfigurations__m_setHashMap_1__pO__xHashMap i64 i64 -> i64
+fn InputAutomationModuleConfigurations__m_setHashMap_1__pO__xHashMap (this p_hashMap)
     returning i64
     let this = (jI this)
     let p_hashMap = (jI p_hashMap)

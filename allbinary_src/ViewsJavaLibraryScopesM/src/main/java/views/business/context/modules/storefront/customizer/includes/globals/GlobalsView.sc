@@ -61,18 +61,18 @@ fn GlobalsView__new_1 (p_transformInfoInterface)
 fn GlobalsView__m_addDomNodeInterfaces_0 (this)
     returning i64
     let this = (jI this)
-    (jm_addDomNodeInterface_1__hO this (GlobalsView__uget_globalsValidation this))
+    (jm_addDomNodeInterface_1__hO__xDomNodeInterface this (GlobalsView__uget_globalsValidation this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GlobalsView__m_toXmlNode_1__pO i64 i64 -> i64
-fn GlobalsView__m_toXmlNode_1__pO (this p_document)
+# jsig GlobalsView__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn GlobalsView__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
     local l_document : i64 = p_document
     loop ()
-        return (jm_toXmlNode_1__hO (GlobalsView__uget_globalsValidation this) (deref l_document))
+        return (jm_toXmlNode_1__hO__xDocument (GlobalsView__uget_globalsValidation this) (deref l_document))
 # jsig GlobalsView__m_view_0 i64 -> i64
 fn GlobalsView__m_view_0 (this)
     returning i64

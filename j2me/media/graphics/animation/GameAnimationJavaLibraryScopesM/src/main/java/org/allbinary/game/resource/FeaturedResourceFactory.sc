@@ -187,16 +187,16 @@ fn FeaturedResourceFactory__m_clear_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig FeaturedResourceFactory__m_add_1__pO i64 i64 -> i64
-fn FeaturedResourceFactory__m_add_1__pO (this p_featureInterface)
+# jsig FeaturedResourceFactory__m_add_1__pO__xGameFeatureControlledInterface i64 i64 -> i64
+fn FeaturedResourceFactory__m_add_1__pO__xGameFeatureControlledInterface (this p_featureInterface)
     returning i64
     let this = (jI this)
     let p_featureInterface = (jI p_featureInterface)
     local l_featureInterface : i64 = p_featureInterface
-    (jm_putF_3__hSOS (FeaturedResourceFactory__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_START_LABEL (CommonLabels__s_getInstance_0))) (jm_toString_1__hO (StringUtil__s_getInstance_0) (deref l_featureInterface)))) this (jgetf_ADD (FeaturedResourceFactory__uget_commonStrings this)))
+    (jm_putF_3__hSOS (FeaturedResourceFactory__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_START_LABEL (CommonLabels__s_getInstance_0))) (jm_toString_1__hO__xGameFeatureControlledInterface (StringUtil__s_getInstance_0) (deref l_featureInterface)))) this (jgetf_ADD (FeaturedResourceFactory__uget_commonStrings this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_1__hO (FeaturedResourceFactory__uget_list this) (deref l_featureInterface))
+    (jm_add_1__hO__xGameFeatureControlledInterface (FeaturedResourceFactory__uget_list this) (deref l_featureInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

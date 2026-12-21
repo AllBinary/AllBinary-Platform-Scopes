@@ -117,8 +117,8 @@ fn InputAutomationNewBundleRunnable__new_1 (p_inputAutomationBundleActivator)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig InputAutomationNewBundleRunnable__m_setThread_1__pO i64 i64 -> i64
-fn InputAutomationNewBundleRunnable__m_setThread_1__pO (this p_thread)
+# jsig InputAutomationNewBundleRunnable__m_setThread_1__pO__xThread i64 i64 -> i64
+fn InputAutomationNewBundleRunnable__m_setThread_1__pO__xThread (this p_thread)
     returning i64
     let this = (jI this)
     let p_thread = (jI p_thread)
@@ -160,7 +160,7 @@ fn InputAutomationNewBundleRunnable__m_updateModules_0 (this)
         jfirst_N73647 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
-        l_bundle = (jm_install_1__hO this (jm_get_1__hI (deref l_list) (deref l_index)))
+        l_bundle = (jm_install_1__hO__xURL this (jm_get_1__hI (deref l_list) (deref l_index)))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_bundle) != 0:i64)))
@@ -221,7 +221,7 @@ fn InputAutomationNewBundleRunnable__m_getAllJarSymbolicNameHashMap_0 (this)
                 if ((deref jexc) != 0:i64)
                     break;
                 if (jt (jb ((deref l_symbolicName) != 0:i64)))
-                    (jm_put_2__hSO (deref l_hashMap) (deref l_symbolicName) (URL__new_1 (jr_concat (InputAutomationNewBundleRunnable__sget_FILE) (jm_getAbsolutePath_0 (deref l_file)))))
+                    (jm_put_2__hSO__xString_URL (deref l_hashMap) (deref l_symbolicName) (URL__new_1 (jr_concat (InputAutomationNewBundleRunnable__sget_FILE) (jm_getAbsolutePath_0 (deref l_file)))))
                     if ((deref jexc) != 0:i64)
                         break;
                     _;
@@ -259,7 +259,7 @@ fn InputAutomationNewBundleRunnable__m_getJarModuleFileBasicArrayList_0 (this)
     (jm_putF_3__hSOS (InputAutomationNewBundleRunnable__uget_logUtil this) (jr_concat (jr_concat (jr_concat (jr_str "File: ") (jm_getAbsolutePath_0 (deref l_file))) (jr_str " isDirectory: ")) (jr_strOfBool (jm_isDirectory_0 (deref l_file)))) this (jr_str "getJarModuleFileBasicArrayList"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (jm_search_2__hOU (SubDirectory__s_getInstance_0) (deref l_jarFileFilter) (FileWrapperUtil__s_wrapFile_1__hO (deref l_file)))
+    return (jm_search_2__hOU (SubDirectory__s_getInstance_0) (deref l_jarFileFilter) (FileWrapperUtil__s_wrapFile_1__hO__xFile (deref l_file)))
 # jsig InputAutomationNewBundleRunnable__m_getInstalledJarSymbolicNameBasicArrayList_0 i64 -> i64
 fn InputAutomationNewBundleRunnable__m_getInstalledJarSymbolicNameBasicArrayList_0 (this)
     returning i64
@@ -378,8 +378,8 @@ fn InputAutomationNewBundleRunnable__m_findNewModules_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_vector)
-# jsig InputAutomationNewBundleRunnable__m_install_1__pO i64 i64 -> i64
-fn InputAutomationNewBundleRunnable__m_install_1__pO (this p_url)
+# jsig InputAutomationNewBundleRunnable__m_install_1__pO__xURL i64 i64 -> i64
+fn InputAutomationNewBundleRunnable__m_install_1__pO__xURL (this p_url)
     returning i64
     let this = (jI this)
     let p_url = (jI p_url)

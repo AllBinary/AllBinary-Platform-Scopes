@@ -80,8 +80,8 @@ fn ImageArrayAnimationFactory__m_getInstance_1__pI (this p_instanceId)
         return (AdjustedImageArrayAnimation__new_4 (ImageArrayAnimationFactory__uget_imageArray this) (ImageArrayAnimationFactory__uget_dx this) (ImageArrayAnimationFactory__uget_dy this) (jm_getOrCreateInstance_0 (ImageArrayAnimationFactory__uget_animationBehaviorFactory this)))
     else
         return (ImageArrayAnimation__new_2 (ImageArrayAnimationFactory__uget_imageArray this) (AnimationBehavior__s_getInstance_0))
-# jsig ImageArrayAnimationFactory__m_setInitialScale_1__pO i64 i64 -> i64
-fn ImageArrayAnimationFactory__m_setInitialScale_1__pO (this p_scaleProperties)
+# jsig ImageArrayAnimationFactory__m_setInitialScale_1__pO__xScaleProperties i64 i64 -> i64
+fn ImageArrayAnimationFactory__m_setInitialScale_1__pO__xScaleProperties (this p_scaleProperties)
     returning i64
     let this = (jI this)
     let p_scaleProperties = (jI p_scaleProperties)

@@ -65,15 +65,15 @@ fn TsUtil__s_getInstance_0 ()
     returning i64
     (TsUtil__clinit)
     return (TsUtil__sget_instance)
-# jsig TsUtil__m_hashCode_1__pO i64 i64 -> i64
-fn TsUtil__m_hashCode_1__pO (this p_anyType)
+# jsig TsUtil__m_hashCode_1__pO__xAny i64 i64 -> i64
+fn TsUtil__m_hashCode_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
     local l_anyType : i64 = p_anyType
     return (jm_hashCode_0 (deref l_anyType))
-# jsig TsUtil__m_waitFor_2__pOL i64 i64 i64 -> i64
-fn TsUtil__m_waitFor_2__pOL (this p_any p_timeoutMillis)
+# jsig TsUtil__m_waitFor_2__pOL__xAny_long i64 i64 i64 -> i64
+fn TsUtil__m_waitFor_2__pOL__xAny_long (this p_any p_timeoutMillis)
     returning i64
     let this = (jI this)
     let p_any = (jI p_any)
@@ -85,8 +85,8 @@ fn TsUtil__m_waitFor_2__pOL (this p_any p_timeoutMillis)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig TsUtil__m_getRecord_2__pOI i64 i64 i64 -> i64
-fn TsUtil__m_getRecord_2__pOI (this p_anyType p_recordId)
+# jsig TsUtil__m_getRecord_2__pOI__xAny_int i64 i64 i64 -> i64
+fn TsUtil__m_getRecord_2__pOI__xAny_int (this p_anyType p_recordId)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
@@ -112,15 +112,15 @@ fn TsUtil__m_equalIgnoreCase_2__pSS (this p_a p_b)
     local l_a : i64 = p_a
     local l_b : i64 = p_b
     return (jm_equalsIgnoreCase_1__hS (deref l_a) (deref l_b))
-# jsig TsUtil__m_equalsNotstring_2__pOO i64 i64 i64 -> i64
-fn TsUtil__m_equalsNotstring_2__pOO (this p_anyType p_object2)
+# jsig TsUtil__m_equalsNotstring_2__pOO__xAny_Any i64 i64 i64 -> i64
+fn TsUtil__m_equalsNotstring_2__pOO__xAny_Any (this p_anyType p_object2)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
     let p_object2 = (jI p_object2)
     local l_anyType : i64 = p_anyType
     local l_object2 : i64 = p_object2
-    return (jm_equals_1__hO (deref l_anyType) (deref l_object2))
+    return (jm_equals_1__hO__xAny (deref l_anyType) (deref l_object2))
 # jsig TsUtil__m_toNumberFromChar_1__pC i64 i64 -> i64
 fn TsUtil__m_toNumberFromChar_1__pC (this p_value)
     returning i64
@@ -142,15 +142,15 @@ fn TsUtil__m_getByteArray_1__pS (this p_string)
     let p_string = (jI p_string)
     local l_string : i64 = p_string
     return (jm_getBytes_0 (deref l_string))
-# jsig TsUtil__m_isItemListener_1__pO i64 i64 -> i64
-fn TsUtil__m_isItemListener_1__pO (this p_owner)
+# jsig TsUtil__m_isItemListener_1__pO__xAny i64 i64 -> i64
+fn TsUtil__m_isItemListener_1__pO__xAny (this p_owner)
     returning i64
     let this = (jI this)
     let p_owner = (jI p_owner)
     local l_owner : i64 = p_owner
     return 0:i64
-# jsig TsUtil__m_printAvailableMethods_1__pO i64 i64 -> i64
-fn TsUtil__m_printAvailableMethods_1__pO (this p_anyType)
+# jsig TsUtil__m_printAvailableMethods_1__pO__xAny i64 i64 -> i64
+fn TsUtil__m_printAvailableMethods_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)

@@ -65,8 +65,8 @@ fn AnalogInputBuilder__s_getInstance_0 ()
     returning i64
     (AnalogInputBuilder__clinit)
     return (AnalogInputBuilder__sget_instance)
-# jsig AnalogInputBuilder__m_disable_2__pAO i64 i64 i64 -> i64
-fn AnalogInputBuilder__m_disable_2__pAO (this p_inputProcessorArray p_collidableDestroyableDamageableLayer)
+# jsig AnalogInputBuilder__m_disable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer i64 i64 i64 -> i64
+fn AnalogInputBuilder__m_disable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer (this p_inputProcessorArray p_collidableDestroyableDamageableLayer)
     returning i64
     let this = (jI this)
     let p_inputProcessorArray = (jI p_inputProcessorArray)
@@ -92,8 +92,8 @@ fn AnalogInputBuilder__m_disable_2__pAO (this p_inputProcessorArray p_collidable
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AnalogInputBuilder__m_enable_2__pAO i64 i64 i64 -> i64
-fn AnalogInputBuilder__m_enable_2__pAO (this p_inputProcessorArray p_collidableDestroyableDamageableLayer)
+# jsig AnalogInputBuilder__m_enable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer i64 i64 i64 -> i64
+fn AnalogInputBuilder__m_enable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer (this p_inputProcessorArray p_collidableDestroyableDamageableLayer)
     returning i64
     let this = (jI this)
     let p_inputProcessorArray = (jI p_inputProcessorArray)

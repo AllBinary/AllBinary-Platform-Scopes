@@ -70,8 +70,8 @@ fn TransformTemplateFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TransformTemplateFactory__m_getInstance_4__pOSOO i64 i64 i64 i64 i64 -> i64
-fn TransformTemplateFactory__m_getInstance_4__pOSOO (this p_abeClientInformation p_templateName p_propertiesHashMap p_pageContext)
+# jsig TransformTemplateFactory__m_getInstance_4__pOSOO__xAbeClientInformationInterface_String_HashMap_PageContext i64 i64 i64 i64 i64 -> i64
+fn TransformTemplateFactory__m_getInstance_4__pOSOO__xAbeClientInformationInterface_String_HashMap_PageContext (this p_abeClientInformation p_templateName p_propertiesHashMap p_pageContext)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -86,10 +86,10 @@ fn TransformTemplateFactory__m_getInstance_4__pOSOO (this p_abeClientInformation
         local l_transformInfoEntity : i64 = (TransformInfoEntityBuilder__s_getInstance_0)
         if ((deref jexc) != 0:i64)
             break;
-        local l_transformInfoInterface : i64 = (jm_get_3__hSOO (deref l_transformInfoEntity) (deref l_templateName) (deref l_propertiesHashMap) (deref l_pageContext))
+        local l_transformInfoInterface : i64 = (jm_get_3__hSOO__xString_HashMap_PageContext (deref l_transformInfoEntity) (deref l_templateName) (deref l_propertiesHashMap) (deref l_pageContext))
         if ((deref jexc) != 0:i64)
             break;
-        return (jm_getInstance_2__hOO (TransformInfoObjectFactory__s_getInstance_0) (deref l_abeClientInformation) (deref l_transformInfoInterface))
+        return (jm_getInstance_2__hOO__xAbeClientInformationInterface_TransformInfoInterface (TransformInfoObjectFactory__s_getInstance_0) (deref l_abeClientInformation) (deref l_transformInfoInterface))
     if (((deref jexc) != 0:i64) and (jr_catch (deref jcid_Exception)))
         local l_e : i64 = (deref jexc)
         jexc = 0:i64

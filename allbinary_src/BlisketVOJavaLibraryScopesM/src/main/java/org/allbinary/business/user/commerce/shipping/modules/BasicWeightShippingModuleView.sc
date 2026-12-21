@@ -61,8 +61,8 @@ fn BasicWeightShippingModuleView__m_toValidationInfoDoc_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig BasicWeightShippingModuleView__m_toValidationInfoNode_1__pO i64 i64 -> i64
-fn BasicWeightShippingModuleView__m_toValidationInfoNode_1__pO (this p_document)
+# jsig BasicWeightShippingModuleView__m_toValidationInfoNode_1__pO__xDocument i64 i64 -> i64
+fn BasicWeightShippingModuleView__m_toValidationInfoNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -73,8 +73,8 @@ fn BasicWeightShippingModuleView__m_validationInfo_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig BasicWeightShippingModuleView__m_toXmlNode_1__pO i64 i64 -> i64
-fn BasicWeightShippingModuleView__m_toXmlNode_1__pO (this p_document)
+# jsig BasicWeightShippingModuleView__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn BasicWeightShippingModuleView__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -83,7 +83,7 @@ fn BasicWeightShippingModuleView__m_toXmlNode_1__pO (this p_document)
         local l_shippingMethodNode : i64 = (jm_createElement_1__hS (deref l_document) (ShippingMethodData__sget_NAME))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hU (deref l_shippingMethodNode) (ModDomHelper__s_createNameValueNodes_3__hOSS (deref l_document) (ShippingMethodData__sget_NAME) (jm_getName_0 this)))
+        (jm_appendChild_1__hU (deref l_shippingMethodNode) (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String (deref l_document) (ShippingMethodData__sget_NAME) (jm_getName_0 this)))
         if ((deref jexc) != 0:i64)
             break;
         (jm_appendChild_1__hU (deref l_shippingMethodNode) (ModDomHelper__s_createNameValueNodes_3__hOSU (deref l_document) (ShippingMethodData__sget_DESCRIPTION) (jm_getDescription_0 this)))

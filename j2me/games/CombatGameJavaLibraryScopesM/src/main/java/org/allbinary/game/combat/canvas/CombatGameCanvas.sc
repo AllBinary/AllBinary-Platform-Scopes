@@ -87,8 +87,8 @@ fn CombatGameCanvas__m_CombatGameCanvas_init_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CombatGameCanvas__m_initApp_1__pO i64 i64 -> i64
-fn CombatGameCanvas__m_initApp_1__pO (this p_abeClientInformation)
+# jsig CombatGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface i64 i64 -> i64
+fn CombatGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface (this p_abeClientInformation)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -96,7 +96,7 @@ fn CombatGameCanvas__m_initApp_1__pO (this p_abeClientInformation)
     (jm_CombatGameCanvas_init_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (AllBinaryGameCanvas__m_initApp_1__hO this (deref l_abeClientInformation))
+    (AllBinaryGameCanvas__m_initApp_1__hO__xAbeClientInformationInterface this (deref l_abeClientInformation))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -146,9 +146,9 @@ fn CombatGameCanvas__m_processPlayingGame_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (jr_alen (CombatGameCanvas__sget_basicLayerProcessor))
-    local jfirst_N84425 : bool = true
+    local jfirst_N84503 : bool = true
     loop ()
-        jfirst_N84425 = false
+        jfirst_N84503 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
         (jm_process_1__hU (jr_aget (CombatGameCanvas__sget_basicLayerProcessor) (deref l_index)) (CombatGameCanvas__uget_gameLayerManager this))
@@ -166,9 +166,9 @@ fn CombatGameCanvas__m_cleanupGame_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (jr_alen (CombatGameCanvas__sget_basicLayerProcessor))
-    local jfirst_N84620 : bool = true
+    local jfirst_N84698 : bool = true
     loop ()
-        jfirst_N84620 = false
+        jfirst_N84698 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
         (jm_clear_0 (jm_getList_0 (jr_aget (CombatGameCanvas__sget_basicLayerProcessor) (deref l_index))))

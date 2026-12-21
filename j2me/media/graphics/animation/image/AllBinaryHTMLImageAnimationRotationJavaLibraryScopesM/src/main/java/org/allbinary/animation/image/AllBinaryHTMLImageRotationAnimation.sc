@@ -68,7 +68,7 @@ fn AllBinaryHTMLImageRotationAnimation__init_5 (this p_originalImage p_image p_a
     (jr_aset (AllBinaryHTMLImageRotationAnimation__uget_twoImages this) 0:i64 (deref l_image))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jr_aset (AllBinaryHTMLImageRotationAnimation__uget_twoImages this) 1:i64 (jm_createImage_1__hO (ImageCopyUtil__s_getInstance_0) (deref l_image)))
+    (jr_aset (AllBinaryHTMLImageRotationAnimation__uget_twoImages this) 1:i64 (jm_createImage_1__hO__xImage (ImageCopyUtil__s_getInstance_0) (deref l_image)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jr_aset (AllBinaryHTMLImageRotationAnimation__uget_canvasSurfaceArray this) 0:i64 (jm_getCanvasSurface_1__hO this (jr_aget (AllBinaryHTMLImageRotationAnimation__uget_twoImages this) 0:i64)))
@@ -92,8 +92,8 @@ fn AllBinaryHTMLImageRotationAnimation__new_5 (p_originalImage p_image p_angleIn
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AllBinaryHTMLImageRotationAnimation__m_getCanvasSurface_1__pO i64 i64 -> i64
-fn AllBinaryHTMLImageRotationAnimation__m_getCanvasSurface_1__pO (this p_image)
+# jsig AllBinaryHTMLImageRotationAnimation__m_getCanvasSurface_1__pO__xImage i64 i64 -> i64
+fn AllBinaryHTMLImageRotationAnimation__m_getCanvasSurface_1__pO__xImage (this p_image)
     returning i64
     let this = (jI this)
     let p_image = (jI p_image)
@@ -102,15 +102,15 @@ fn AllBinaryHTMLImageRotationAnimation__m_getCanvasSurface_1__pO (this p_image)
     local l_canvasImage : i64 = (jm_getImage_0 (deref l_htmlImage))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_canvasSurface : i64 = (jm_getCanvasSurface_1__hO (deref l_htmlImage) (deref l_canvasImage))
+    local l_canvasSurface : i64 = (jm_getCanvasSurface_1__hO__xCanvasImage (deref l_htmlImage) (deref l_canvasImage))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_translate_2__hII (deref l_canvasSurface) (jidiv (jm_getWidth_0 (AllBinaryHTMLImageRotationAnimation__uget_originalImage this)) 2:i64) (jidiv (jm_getHeight_0 (AllBinaryHTMLImageRotationAnimation__uget_originalImage this)) 2:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_canvasSurface)
-# jsig AllBinaryHTMLImageRotationAnimation__m_setBasicColorP_1__pO i64 i64 -> i64
-fn AllBinaryHTMLImageRotationAnimation__m_setBasicColorP_1__pO (this p_basicColor)
+# jsig AllBinaryHTMLImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor i64 i64 -> i64
+fn AllBinaryHTMLImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor (this p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)
@@ -119,7 +119,7 @@ fn AllBinaryHTMLImageRotationAnimation__m_setBasicColorP_1__pO (this p_basicColo
     if (jt (jb ((jt (jb ((jm_getBasicColorP_0 this) == 0:i64))) or (jt (jb ((jm_intValue_0 (jm_getBasicColorP_0 this)) != (jm_intValue_0 (deref l_basicColor))))))))
         l_changed = 1:i64
         _;
-    (ImageBaseRotationAnimation__m_setBasicColorP_1__hO this (deref l_basicColor))
+    (ImageBaseRotationAnimation__m_setBasicColorP_1__hO__xBasicColor this (deref l_basicColor))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (deref l_changed))
@@ -225,8 +225,8 @@ fn AllBinaryHTMLImageRotationAnimation__m_swap_0 (this)
         (AllBinaryHTMLImageRotationAnimation__uset_bufferedImageIndex this 0:i64)
         _;
     return 0:i64
-# jsig AllBinaryHTMLImageRotationAnimation__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn AllBinaryHTMLImageRotationAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig AllBinaryHTMLImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn AllBinaryHTMLImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

@@ -57,19 +57,19 @@ fn QuoteRequest__init_2 (this p_userName p_request)
     (jm_setUserName_1__hS this (deref l_userName))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setProjectInfo_1__hO this (jm_getParameter_1__hS (deref l_request) (jgetf_PROJECT_INFO (deref l_quoteRequestData))))
+    (jm_setProjectInfo_1__hO__xString this (jm_getParameter_1__hS (deref l_request) (jgetf_PROJECT_INFO (deref l_quoteRequestData))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setUserComments_1__hO this (jm_getParameter_1__hS (deref l_request) (jgetf_CUSTOMER_COMMENTS (deref l_quoteRequestData))))
+    (jm_setUserComments_1__hO__xString this (jm_getParameter_1__hS (deref l_request) (jgetf_CUSTOMER_COMMENTS (deref l_quoteRequestData))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setBudget_1__hO this (jm_getParameter_1__hS (deref l_request) (jgetf_BUDGET (deref l_quoteRequestData))))
+    (jm_setBudget_1__hO__xString this (jm_getParameter_1__hS (deref l_request) (jgetf_BUDGET (deref l_quoteRequestData))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setTimeFrame_1__hO this (jm_getParameter_1__hS (deref l_request) (jgetf_TIMEFRAME (deref l_quoteRequestData))))
+    (jm_setTimeFrame_1__hO__xString this (jm_getParameter_1__hS (deref l_request) (jgetf_TIMEFRAME (deref l_quoteRequestData))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setComments_1__hO this (jm_getParameter_1__hS (deref l_request) (jgetf_COMMENTS (deref l_quoteRequestData))))
+    (jm_setComments_1__hO__xString this (jm_getParameter_1__hS (deref l_request) (jgetf_COMMENTS (deref l_quoteRequestData))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_TAGHELPER (LogConfigTypeFactory__s_getInstance_0))))
@@ -105,22 +105,22 @@ fn QuoteRequest__init_1 (this p_hashMap)
     (QuoteRequest__uset_id this (jm_get_1__hS (deref l_hashMap) (jgetf_ID (deref l_quoteRequestData))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setUserName_1__hO this (jm_get_1__hS (deref l_hashMap) (UserData__sget_USERNAME)))
+    (jm_setUserName_1__hO__xString this (jm_get_1__hS (deref l_hashMap) (UserData__sget_USERNAME)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setProjectInfo_1__hO this (jm_get_1__hS (deref l_hashMap) (jgetf_PROJECT_INFO (deref l_quoteRequestData))))
+    (jm_setProjectInfo_1__hO__xString this (jm_get_1__hS (deref l_hashMap) (jgetf_PROJECT_INFO (deref l_quoteRequestData))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setUserComments_1__hO this (jm_get_1__hS (deref l_hashMap) (jgetf_CUSTOMER_COMMENTS (deref l_quoteRequestData))))
+    (jm_setUserComments_1__hO__xString this (jm_get_1__hS (deref l_hashMap) (jgetf_CUSTOMER_COMMENTS (deref l_quoteRequestData))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setBudget_1__hO this (jm_get_1__hS (deref l_hashMap) (jgetf_BUDGET (deref l_quoteRequestData))))
+    (jm_setBudget_1__hO__xString this (jm_get_1__hS (deref l_hashMap) (jgetf_BUDGET (deref l_quoteRequestData))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setTimeFrame_1__hO this (jm_get_1__hS (deref l_hashMap) (jgetf_TIMEFRAME (deref l_quoteRequestData))))
+    (jm_setTimeFrame_1__hO__xString this (jm_get_1__hS (deref l_hashMap) (jgetf_TIMEFRAME (deref l_quoteRequestData))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setComments_1__hO this (jm_get_1__hS (deref l_hashMap) (jgetf_COMMENTS (deref l_quoteRequestData))))
+    (jm_setComments_1__hO__xString this (jm_get_1__hS (deref l_hashMap) (jgetf_COMMENTS (deref l_quoteRequestData))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_TAGHELPER (LogConfigTypeFactory__s_getInstance_0))))

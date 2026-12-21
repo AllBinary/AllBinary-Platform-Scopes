@@ -56,8 +56,8 @@ fn EmulatorCustomRenderer__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO i64 i64 i64 -> i64
-fn EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO (this p_gl p_eglConfig)
+# jsig EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig i64 i64 i64 -> i64
+fn EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig (this p_gl p_eglConfig)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)

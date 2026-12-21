@@ -63,8 +63,8 @@ fn MultipartRequestParamForwardTag__m_setCommand_1__pS (this p_command)
     local l_command : i64 = p_command
     (MultipartRequestParamForwardTag__uset_command this (deref l_command))
     return 0:i64
-# jsig MultipartRequestParamForwardTag__m_setParamVector_1__pO i64 i64 -> i64
-fn MultipartRequestParamForwardTag__m_setParamVector_1__pO (this p_paramVector)
+# jsig MultipartRequestParamForwardTag__m_setParamVector_1__pO__xBasicArrayList i64 i64 -> i64
+fn MultipartRequestParamForwardTag__m_setParamVector_1__pO__xBasicArrayList (this p_paramVector)
     returning i64
     let this = (jI this)
     let p_paramVector = (jI p_paramVector)
@@ -85,7 +85,7 @@ fn MultipartRequestParamForwardTag__m_doStartTag_0 (this)
         local l_hashMap : i64 = (jm_createHashMap_0 (StdUtil__s_getInstance_0))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_put_2__hSO (deref l_hashMap) (AbTagData__sget_PARENT) (deref l_parentTag))
+        (jm_put_2__hSO__xString_HelperTag (deref l_hashMap) (AbTagData__sget_PARENT) (deref l_parentTag))
         if ((deref jexc) != 0:i64)
             break;
         local l_multipartRequestParamForwardHelper : i64 = (MultipartRequestParamForwardHelper__new_5 (deref l_parentTag) (MultipartRequestParamForwardTag__uget_page this) (MultipartRequestParamForwardTag__uget_command this) (MultipartRequestParamForwardTag__uget_paramVector this) (MultipartRequestParamForwardTag__uget_pageContext this))

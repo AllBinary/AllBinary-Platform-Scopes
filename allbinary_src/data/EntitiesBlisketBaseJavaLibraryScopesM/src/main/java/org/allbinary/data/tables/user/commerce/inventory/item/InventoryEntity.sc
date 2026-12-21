@@ -60,14 +60,14 @@ fn InventoryEntity__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig InventoryEntity__m_insert_1__pO i64 i64 -> i64
-fn InventoryEntity__m_insert_1__pO (this p_values)
+# jsig InventoryEntity__m_insert_1__pO__xBasicArrayList i64 i64 -> i64
+fn InventoryEntity__m_insert_1__pO__xBasicArrayList (this p_values)
     returning i64
     let this = (jI this)
     let p_values = (jI p_values)
     local l_values : i64 = p_values
     loop ()
-        (AbSqlBean__m_insert_1__hO this (deref l_values))
+        (AbSqlBean__m_insert_1__hO__xBasicArrayList this (deref l_values))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLLOGGING (LogConfigTypeFactory__s_getInstance_0))))
@@ -116,8 +116,8 @@ fn InventoryEntity__m_delete_1__pS (this p_value)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InventoryEntity__m_getItems_1__pO i64 i64 -> i64
-fn InventoryEntity__m_getItems_1__pO (this p_storeFrontInterface)
+# jsig InventoryEntity__m_getItems_1__pO__xStoreFrontInterface i64 i64 -> i64
+fn InventoryEntity__m_getItems_1__pO__xStoreFrontInterface (this p_storeFrontInterface)
     returning i64
     let this = (jI this)
     let p_storeFrontInterface = (jI p_storeFrontInterface)
@@ -133,7 +133,7 @@ fn InventoryEntity__m_getItems_1__pO (this p_storeFrontInterface)
     local l_keysAndValues : i64 = (jm_createHashMap_0 (StdUtil__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_itemHashMapVector : i64 = (AbSqlBean__m_getRows_1__hO this (deref l_keysAndValues))
+    local l_itemHashMapVector : i64 = (AbSqlBean__m_getRows_1__hO__xHashMap this (deref l_keysAndValues))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_size : i64 = (jm_size_0 (deref l_itemHashMapVector))
@@ -156,7 +156,7 @@ fn InventoryEntity__m_getItems_1__pO (this p_storeFrontInterface)
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jb ((jt (jnot (jm_isEmpty_1__hS (StringValidationUtil__s_getInstance_0) (deref l_category)))) and (jt (jm_startsWith_1__hS (deref l_category) (jm_getCategoryPath_0 (deref l_storeFrontInterface)))))))
-                (jm_add_1__hO (deref l_itemVector) (BasicItem__new_1 (deref l_itemHashMap)))
+                (jm_add_1__hO__xBasicItem (deref l_itemVector) (BasicItem__new_1 (deref l_itemHashMap)))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
@@ -177,7 +177,7 @@ fn InventoryEntity__m_getItem_1__pS (this p_id)
     (jm_put_2__hSS (deref l_keysAndValues) (jgetf_ID (InventoryEntity__uget_basicItemData this)) (deref l_id))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_itemHashMap : i64 = (AbSqlBean__m_getRow_1__hO this (deref l_keysAndValues))
+    local l_itemHashMap : i64 = (AbSqlBean__m_getRow_1__hO__xHashMap this (deref l_keysAndValues))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_itemHashMap) != 0:i64)))
@@ -396,13 +396,13 @@ fn InventoryEntity__m_createTable_0 (this)
     returning i64
     let this = (jI this)
     return (AbSqlBean__m_createTable_1__hO this (jm_createTableStatement_0 this))
-# jsig InventoryEntity__m_update_1__pO i64 i64 -> i64
-fn InventoryEntity__m_update_1__pO (this p_updatedValues)
+# jsig InventoryEntity__m_update_1__pO__xHashMap i64 i64 -> i64
+fn InventoryEntity__m_update_1__pO__xHashMap (this p_updatedValues)
     returning i64
     let this = (jI this)
     let p_updatedValues = (jI p_updatedValues)
     local l_updatedValues : i64 = p_updatedValues
-    (AbSqlBean__m_updateWhere_3__hSOO this (jgetf_ID (InventoryEntity__uget_basicItemData this)) (jm_get_1__hS (deref l_updatedValues) (jgetf_ID (InventoryEntity__uget_basicItemData this))) (deref l_updatedValues))
+    (AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap this (jgetf_ID (InventoryEntity__uget_basicItemData this)) (jm_get_1__hS (deref l_updatedValues) (jgetf_ID (InventoryEntity__uget_basicItemData this))) (deref l_updatedValues))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

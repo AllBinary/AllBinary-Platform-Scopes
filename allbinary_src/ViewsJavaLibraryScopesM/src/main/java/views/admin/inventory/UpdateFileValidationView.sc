@@ -126,7 +126,7 @@ fn UpdateFileValidationView__m_isValid_0 (this)
         local l_anyType : i64 = (jm_get_1__hS (jm_getRequestHashMap_0 this) (jgetf_IMAGE (UpdateFileValidationView__uget_basicItemData this)))
         if ((deref jexc) != 0:i64)
             break;
-        if (jt (jm_isValid_1__hO (HttpFileUploadUtil__s_getInstance_0) (deref l_anyType)))
+        if (jt (jm_isValid_1__hO__xAny (HttpFileUploadUtil__s_getInstance_0) (deref l_anyType)))
             local l_fileItem : i64 = (deref l_anyType)
             local l_size : i64 = (jm_getSize_0 (deref l_fileItem))
             if ((deref jexc) != 0:i64)
@@ -134,7 +134,7 @@ fn UpdateFileValidationView__m_isValid_0 (this)
             local l_fileName : i64 = (jm_getName_0 (deref l_fileItem))
             if ((deref jexc) != 0:i64)
                 break;
-            (HttpFileUploadUtil__s_log_1__hO (deref l_fileItem))
+            (HttpFileUploadUtil__s_log_1__hO__xFileItem (deref l_fileItem))
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jb ((jm_isValid_2__hSL this (deref l_fileName) (deref l_size)) == 0:i64)))
@@ -158,8 +158,8 @@ fn UpdateFileValidationView__m_toValidationInfoDoc_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig UpdateFileValidationView__m_toValidationInfoNode_1__pO i64 i64 -> i64
-fn UpdateFileValidationView__m_toValidationInfoNode_1__pO (this p_document)
+# jsig UpdateFileValidationView__m_toValidationInfoNode_1__pO__xDocument i64 i64 -> i64
+fn UpdateFileValidationView__m_toValidationInfoNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -212,7 +212,7 @@ fn UpdateFileValidationView__m_validationInfo_0 (this)
     local l_anyType : i64 = (jm_get_1__hS (jm_getRequestHashMap_0 this) (jgetf_IMAGE (UpdateFileValidationView__uget_basicItemData this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    if (jt (jm_isValid_1__hO (HttpFileUploadUtil__s_getInstance_0) (deref l_anyType)))
+    if (jt (jm_isValid_1__hO__xAny (HttpFileUploadUtil__s_getInstance_0) (deref l_anyType)))
         local l_fileItem : i64 = (deref l_anyType)
         local l_size : i64 = (jm_getSize_0 (deref l_fileItem))
         if ((deref jexc) != 0:i64)
@@ -223,7 +223,7 @@ fn UpdateFileValidationView__m_validationInfo_0 (this)
         local l_fileItemFieldName : i64 = (jm_getFieldName_0 (deref l_fileItem))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_validationInfo_4__hOSSL this (deref l_stringBuffer) (deref l_fileName) (deref l_fileItemFieldName) (deref l_size))
+        (jm_validationInfo_4__hOSSL__xStringMaker_String_String_long this (deref l_stringBuffer) (deref l_fileName) (deref l_fileItemFieldName) (deref l_size))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -271,8 +271,8 @@ fn UpdateFileValidationView__m_isValid_2__pSL (this p_fileName p_size)
             return 0:i64
         _;
     return 1:i64
-# jsig UpdateFileValidationView__m_validationInfo_4__pOSSL i64 i64 i64 i64 i64 -> i64
-fn UpdateFileValidationView__m_validationInfo_4__pOSSL (this p_stringBuffer p_fileName p_fileItemFieldName p_size)
+# jsig UpdateFileValidationView__m_validationInfo_4__pOSSL__xStringMaker_String_String_long i64 i64 i64 i64 i64 -> i64
+fn UpdateFileValidationView__m_validationInfo_4__pOSSL__xStringMaker_String_String_long (this p_stringBuffer p_fileName p_fileItemFieldName p_size)
     returning i64
     let this = (jI this)
     let p_stringBuffer = (jI p_stringBuffer)

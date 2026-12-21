@@ -53,7 +53,7 @@ fn MotionEventCircularPool__init_1 (this p_id)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (MotionEventCircularPool__initFields this)
-    (jm_initAllBinaryEventCircularPool_1__hO (MotionEventCircularPool__uget_eventPool this) (MotionEventFactory__new_2 (MotionEventCircularPool__uget_eventPool this) (deref l_id)))
+    (jm_initAllBinaryEventCircularPool_1__hO__xMotionEventFactory (MotionEventCircularPool__uget_eventPool this) (MotionEventFactory__new_2 (MotionEventCircularPool__uget_eventPool this) (deref l_id)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -67,8 +67,8 @@ fn MotionEventCircularPool__new_1 (p_id)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig MotionEventCircularPool__m_getInstance_1__pO i64 i64 -> i64
-fn MotionEventCircularPool__m_getInstance_1__pO (this p_motionGestureInput)
+# jsig MotionEventCircularPool__m_getInstance_1__pO__xMotionGestureInput i64 i64 -> i64
+fn MotionEventCircularPool__m_getInstance_1__pO__xMotionGestureInput (this p_motionGestureInput)
     returning i64
     let this = (jI this)
     let p_motionGestureInput = (jI p_motionGestureInput)

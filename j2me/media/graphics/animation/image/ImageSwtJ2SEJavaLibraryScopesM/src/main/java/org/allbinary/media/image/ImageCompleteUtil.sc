@@ -65,8 +65,8 @@ fn ImageCompleteUtil__s_getInstance_0 ()
     returning i64
     (ImageCompleteUtil__clinit)
     return (ImageCompleteUtil__sget_instance)
-# jsig ImageCompleteUtil__m_waitForImage_2__pOS i64 i64 i64 -> i64
-fn ImageCompleteUtil__m_waitForImage_2__pOS (this p_image p_name)
+# jsig ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String i64 i64 i64 -> i64
+fn ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String (this p_image p_name)
     returning i64
     let this = (jI this)
     let p_image = (jI p_image)

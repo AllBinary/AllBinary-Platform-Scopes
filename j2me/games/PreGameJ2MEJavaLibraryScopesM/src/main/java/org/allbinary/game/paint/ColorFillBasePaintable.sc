@@ -43,7 +43,7 @@ fn ColorFillBasePaintable__init_1 (this p_basicColor)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (ColorFillBasePaintable__initFields this)
-    (jm_setBasicColorP_1__hO this (deref l_basicColor))
+    (jm_setBasicColorP_1__hO__xBasicColor this (deref l_basicColor))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -57,8 +57,8 @@ fn ColorFillBasePaintable__new_1 (p_basicColor)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ColorFillBasePaintable__m_setBasicColorP_1__pO i64 i64 -> i64
-fn ColorFillBasePaintable__m_setBasicColorP_1__pO (this p_basicColor)
+# jsig ColorFillBasePaintable__m_setBasicColorP_1__pO__xBasicColor i64 i64 -> i64
+fn ColorFillBasePaintable__m_setBasicColorP_1__pO__xBasicColor (this p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)
@@ -86,8 +86,8 @@ fn ColorFillBasePaintable__m_setColor_1__pI (this p_color)
     local l_color : i64 = p_color
     (ColorFillBasePaintable__uset_colorP this (deref l_color))
     return 0:i64
-# jsig ColorFillBasePaintable__m_paint_1__pO i64 i64 -> i64
-fn ColorFillBasePaintable__m_paint_1__pO (this p_graphics)
+# jsig ColorFillBasePaintable__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn ColorFillBasePaintable__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

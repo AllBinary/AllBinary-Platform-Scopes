@@ -82,8 +82,8 @@ fn PaintableForm__new_4 (p_title p_items p_backgroundBasicColor p_foregroundBasi
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PaintableForm__m_init_2__pOO i64 i64 i64 -> i64
-fn PaintableForm__m_init_2__pOO (this p_rectangle p_formType)
+# jsig PaintableForm__m_init_2__pOO__xRectangle_FormType i64 i64 i64 -> i64
+fn PaintableForm__m_init_2__pOO__xRectangle_FormType (this p_rectangle p_formType)
     returning i64
     let this = (jI this)
     let p_rectangle = (jI p_rectangle)

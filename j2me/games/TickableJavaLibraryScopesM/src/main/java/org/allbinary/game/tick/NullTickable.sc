@@ -69,8 +69,8 @@ fn NullTickable__s_getInstance_0 ()
     returning i64
     (NullTickable__clinit)
     return (NullTickable__sget_SINGLETON)
-# jsig NullTickable__m_processTick_1__pO i64 i64 -> i64
-fn NullTickable__m_processTick_1__pO (this p_allBinaryLayerManager)
+# jsig NullTickable__m_processTick_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn NullTickable__m_processTick_1__pO__xAllBinaryLayerManager (this p_allBinaryLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)

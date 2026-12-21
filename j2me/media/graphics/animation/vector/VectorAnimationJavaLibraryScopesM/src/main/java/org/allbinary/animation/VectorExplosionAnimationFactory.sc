@@ -49,7 +49,7 @@ fn VectorExplosionAnimationFactory__init_2 (this p_basicColor p_animationBehavio
         return 0:i64
     (VectorExplosionAnimationFactory__initFields this)
     (VectorExplosionAnimationFactory__uset_animationBehaviorFactory this (deref l_animationBehaviorFactory))
-    (jm_setBasicColorP_1__hO this (deref l_basicColor))
+    (jm_setBasicColorP_1__hO__xBasicColor this (deref l_basicColor))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -64,8 +64,8 @@ fn VectorExplosionAnimationFactory__new_2 (p_basicColor p_animationBehaviorFacto
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO i64 i64 -> i64
-fn VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO (this p_animationInterface)
+# jsig VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation i64 i64 -> i64
+fn VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation (this p_animationInterface)
     returning i64
     let this = (jI this)
     let p_animationInterface = (jI p_animationInterface)
@@ -81,8 +81,8 @@ fn VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO (this p_animati
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (VectorRotationAnimation__new_3 (deref l_points) (jm_getBasicColorP_0 this) (jm_getOrCreateInstance_0 (VectorExplosionAnimationFactory__uget_animationBehaviorFactory this)))
-# jsig VectorExplosionAnimationFactory__m_setBasicColorP_1__pO i64 i64 -> i64
-fn VectorExplosionAnimationFactory__m_setBasicColorP_1__pO (this p_basicColor)
+# jsig VectorExplosionAnimationFactory__m_setBasicColorP_1__pO__xBasicColor i64 i64 -> i64
+fn VectorExplosionAnimationFactory__m_setBasicColorP_1__pO__xBasicColor (this p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)

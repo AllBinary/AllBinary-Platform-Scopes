@@ -78,8 +78,8 @@ fn RTSLayerSelectedLogHelper__s_getInstance_0 ()
     returning i64
     (RTSLayerSelectedLogHelper__clinit)
     return (RTSLayerSelectedLogHelper__sget_instanceC)
-# jsig RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO i64 i64 i64 -> i64
-fn RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO (this p_associatedAdvancedRTSGameLayer p_pathsList)
+# jsig RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO__xPathFindingLayerInterface_BasicArrayList i64 i64 i64 -> i64
+fn RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO__xPathFindingLayerInterface_BasicArrayList (this p_associatedAdvancedRTSGameLayer p_pathsList)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -104,15 +104,15 @@ fn RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO (this 
     (jm_append_1__hS (deref l_stringBuffer) (jr_str " -> "))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_append_1__hS (deref l_stringBuffer) (jm_toString_1__hO (StringUtil__s_getInstance_0) (deref l_pathsList)))
+    (jm_append_1__hS (deref l_stringBuffer) (jm_toString_1__hO__xBasicArrayList (StringUtil__s_getInstance_0) (deref l_pathsList)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_putF_3__hSOS (RTSLayerSelectedLogHelper__uget_logUtil this) (jm_toString_0 (deref l_stringBuffer)) this (jr_str "selected: setClosestGeographicMapCellHistory"))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS i64 i64 i64 i64 i64 i64 -> i64
-fn RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS (this p_associatedAdvancedRTSGameLayer p_nextUnvisitedPathGeographicMapCellPosition p_dx p_dy p_reason)
+# jsig RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS__xPathFindingLayerInterface_GeographicMapCellPosition_int_int_String i64 i64 i64 i64 i64 i64 -> i64
+fn RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS__xPathFindingLayerInterface_GeographicMapCellPosition_int_int_String (this p_associatedAdvancedRTSGameLayer p_nextUnvisitedPathGeographicMapCellPosition p_dx p_dy p_reason)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -134,7 +134,7 @@ fn RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS (this p_associatedAdvancedRTSG
     (jm_append_1__hS (deref l_stringBuffer) (jgetf_SPACE (RTSLayerSelectedLogHelper__uget_commonSeps this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_append_1__hS (deref l_stringBuffer) (jm_toString_1__hO (StringUtil__s_getInstance_0) (deref l_nextUnvisitedPathGeographicMapCellPosition)))
+    (jm_append_1__hS (deref l_stringBuffer) (jm_toString_1__hO__xGeographicMapCellPosition (StringUtil__s_getInstance_0) (deref l_nextUnvisitedPathGeographicMapCellPosition)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_append_1__hS (deref l_stringBuffer) (jgetf_DX_LABEL (RTSLayerSelectedLogHelper__uget_positionStrings this)))
@@ -162,8 +162,8 @@ fn RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS (this p_associatedAdvancedRTSG
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI (this p_associatedAdvancedRTSGameLayer p_dx p_dy p_angleInfo p_angle p_movementAngle p_evading p_targetAngle)
+# jsig RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI__xPathFindingLayerInterface_int_int_AngleInfo_int_NamedAngle_boolean_int i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI__xPathFindingLayerInterface_int_int_AngleInfo_int_NamedAngle_boolean_int (this p_associatedAdvancedRTSGameLayer p_dx p_dy p_angleInfo p_angle p_movementAngle p_evading p_targetAngle)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -245,8 +245,8 @@ fn RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI (this p_associatedAdvancedRT
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RTSLayerSelectedLogHelper__m_doneMoving_1__pO i64 i64 -> i64
-fn RTSLayerSelectedLogHelper__m_doneMoving_1__pO (this p_associatedAdvancedRTSGameLayer)
+# jsig RTSLayerSelectedLogHelper__m_doneMoving_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn RTSLayerSelectedLogHelper__m_doneMoving_1__pO__xPathFindingLayerInterface (this p_associatedAdvancedRTSGameLayer)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -255,8 +255,8 @@ fn RTSLayerSelectedLogHelper__m_doneMoving_1__pO (this p_associatedAdvancedRTSGa
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RTSLayerSelectedLogHelper__m_closeEnough_1__pO i64 i64 -> i64
-fn RTSLayerSelectedLogHelper__m_closeEnough_1__pO (this p_associatedAdvancedRTSGameLayer)
+# jsig RTSLayerSelectedLogHelper__m_closeEnough_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn RTSLayerSelectedLogHelper__m_closeEnough_1__pO__xPathFindingLayerInterface (this p_associatedAdvancedRTSGameLayer)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -265,8 +265,8 @@ fn RTSLayerSelectedLogHelper__m_closeEnough_1__pO (this p_associatedAdvancedRTSG
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RTSLayerSelectedLogHelper__m_movingLeft_1__pO i64 i64 -> i64
-fn RTSLayerSelectedLogHelper__m_movingLeft_1__pO (this p_associatedAdvancedRTSGameLayer)
+# jsig RTSLayerSelectedLogHelper__m_movingLeft_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn RTSLayerSelectedLogHelper__m_movingLeft_1__pO__xPathFindingLayerInterface (this p_associatedAdvancedRTSGameLayer)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -275,8 +275,8 @@ fn RTSLayerSelectedLogHelper__m_movingLeft_1__pO (this p_associatedAdvancedRTSGa
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RTSLayerSelectedLogHelper__m_movingRight_1__pO i64 i64 -> i64
-fn RTSLayerSelectedLogHelper__m_movingRight_1__pO (this p_associatedAdvancedRTSGameLayer)
+# jsig RTSLayerSelectedLogHelper__m_movingRight_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn RTSLayerSelectedLogHelper__m_movingRight_1__pO__xPathFindingLayerInterface (this p_associatedAdvancedRTSGameLayer)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -285,8 +285,8 @@ fn RTSLayerSelectedLogHelper__m_movingRight_1__pO (this p_associatedAdvancedRTSG
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RTSLayerSelectedLogHelper__m_movingUp_1__pO i64 i64 -> i64
-fn RTSLayerSelectedLogHelper__m_movingUp_1__pO (this p_associatedAdvancedRTSGameLayer)
+# jsig RTSLayerSelectedLogHelper__m_movingUp_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn RTSLayerSelectedLogHelper__m_movingUp_1__pO__xPathFindingLayerInterface (this p_associatedAdvancedRTSGameLayer)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -295,8 +295,8 @@ fn RTSLayerSelectedLogHelper__m_movingUp_1__pO (this p_associatedAdvancedRTSGame
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RTSLayerSelectedLogHelper__m_movingDown_1__pO i64 i64 -> i64
-fn RTSLayerSelectedLogHelper__m_movingDown_1__pO (this p_associatedAdvancedRTSGameLayer)
+# jsig RTSLayerSelectedLogHelper__m_movingDown_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn RTSLayerSelectedLogHelper__m_movingDown_1__pO__xPathFindingLayerInterface (this p_associatedAdvancedRTSGameLayer)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -305,8 +305,8 @@ fn RTSLayerSelectedLogHelper__m_movingDown_1__pO (this p_associatedAdvancedRTSGa
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RTSLayerSelectedLogHelper__m_currentMoveEnded_1__pO i64 i64 -> i64
-fn RTSLayerSelectedLogHelper__m_currentMoveEnded_1__pO (this p_associatedAdvancedRTSGameLayer)
+# jsig RTSLayerSelectedLogHelper__m_currentMoveEnded_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn RTSLayerSelectedLogHelper__m_currentMoveEnded_1__pO__xPathFindingLayerInterface (this p_associatedAdvancedRTSGameLayer)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -315,8 +315,8 @@ fn RTSLayerSelectedLogHelper__m_currentMoveEnded_1__pO (this p_associatedAdvance
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RTSLayerSelectedLogHelper__m_evade_1__pO i64 i64 -> i64
-fn RTSLayerSelectedLogHelper__m_evade_1__pO (this p_associatedAdvancedRTSGameLayer)
+# jsig RTSLayerSelectedLogHelper__m_evade_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn RTSLayerSelectedLogHelper__m_evade_1__pO__xPathFindingLayerInterface (this p_associatedAdvancedRTSGameLayer)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -325,8 +325,8 @@ fn RTSLayerSelectedLogHelper__m_evade_1__pO (this p_associatedAdvancedRTSGameLay
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RTSLayerSelectedLogHelper__m_rotateLeft_1__pO i64 i64 -> i64
-fn RTSLayerSelectedLogHelper__m_rotateLeft_1__pO (this p_associatedAdvancedRTSGameLayer)
+# jsig RTSLayerSelectedLogHelper__m_rotateLeft_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn RTSLayerSelectedLogHelper__m_rotateLeft_1__pO__xPathFindingLayerInterface (this p_associatedAdvancedRTSGameLayer)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -335,8 +335,8 @@ fn RTSLayerSelectedLogHelper__m_rotateLeft_1__pO (this p_associatedAdvancedRTSGa
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RTSLayerSelectedLogHelper__m_rotateRight_1__pO i64 i64 -> i64
-fn RTSLayerSelectedLogHelper__m_rotateRight_1__pO (this p_associatedAdvancedRTSGameLayer)
+# jsig RTSLayerSelectedLogHelper__m_rotateRight_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn RTSLayerSelectedLogHelper__m_rotateRight_1__pO__xPathFindingLayerInterface (this p_associatedAdvancedRTSGameLayer)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -345,8 +345,8 @@ fn RTSLayerSelectedLogHelper__m_rotateRight_1__pO (this p_associatedAdvancedRTSG
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RTSLayerSelectedLogHelper__m_handle_2__pOO i64 i64 i64 -> i64
-fn RTSLayerSelectedLogHelper__m_handle_2__pOO (this p_associatedAdvancedRTSGameLayer p_movementAngle)
+# jsig RTSLayerSelectedLogHelper__m_handle_2__pOO__xPathFindingLayerInterface_NamedAngle i64 i64 i64 -> i64
+fn RTSLayerSelectedLogHelper__m_handle_2__pOO__xPathFindingLayerInterface_NamedAngle (this p_associatedAdvancedRTSGameLayer p_movementAngle)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -357,8 +357,8 @@ fn RTSLayerSelectedLogHelper__m_handle_2__pOO (this p_associatedAdvancedRTSGameL
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RTSLayerSelectedLogHelper__m_noRotation_1__pO i64 i64 -> i64
-fn RTSLayerSelectedLogHelper__m_noRotation_1__pO (this p_associatedAdvancedRTSGameLayer)
+# jsig RTSLayerSelectedLogHelper__m_noRotation_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn RTSLayerSelectedLogHelper__m_noRotation_1__pO__xPathFindingLayerInterface (this p_associatedAdvancedRTSGameLayer)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -367,8 +367,8 @@ fn RTSLayerSelectedLogHelper__m_noRotation_1__pO (this p_associatedAdvancedRTSGa
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO i64 i64 i64 i64 i64 -> i64
-fn RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO (this p_associatedAdvancedRTSGameLayer p_geographicMapCellHistory p_currentGeographicMapCellPosition p_pathList)
+# jsig RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO__xPathFindingLayerInterface_GeographicMapCellHistory_GeographicMapCellPosition_BasicArrayList i64 i64 i64 i64 i64 -> i64
+fn RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO__xPathFindingLayerInterface_GeographicMapCellHistory_GeographicMapCellPosition_BasicArrayList (this p_associatedAdvancedRTSGameLayer p_geographicMapCellHistory p_currentGeographicMapCellPosition p_pathList)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -382,7 +382,7 @@ fn RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO (this p_associatedAdvancedRTS
     local l_stringUtil : i64 = (StringUtil__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_putF_3__hSOS (RTSLayerSelectedLogHelper__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jm_getName_0 (deref l_associatedAdvancedRTSGameLayer))) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (jm_getTotalVisited_0 (deref l_geographicMapCellHistory))) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (jm_toString_1__hO (deref l_stringUtil) (deref l_currentGeographicMapCellPosition))) (jr_str " - trying to move but not on path: ")) (jm_toString_1__hO (deref l_stringUtil) (deref l_pathList)))) this (jr_str "turnTo"))
+    (jm_putF_3__hSOS (RTSLayerSelectedLogHelper__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jm_getName_0 (deref l_associatedAdvancedRTSGameLayer))) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (jm_getTotalVisited_0 (deref l_geographicMapCellHistory))) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (jm_toString_1__hO__xGeographicMapCellPosition (deref l_stringUtil) (deref l_currentGeographicMapCellPosition))) (jr_str " - trying to move but not on path: ")) (jm_toString_1__hO__xBasicArrayList (deref l_stringUtil) (deref l_pathList)))) this (jr_str "turnTo"))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

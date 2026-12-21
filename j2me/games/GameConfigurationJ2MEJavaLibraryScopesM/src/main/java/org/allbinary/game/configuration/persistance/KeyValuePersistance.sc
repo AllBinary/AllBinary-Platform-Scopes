@@ -54,18 +54,18 @@ fn KeyValuePersistance__new_1 (p_recordId)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig KeyValuePersistance__m_loadAll_1__pO i64 i64 -> i64
-fn KeyValuePersistance__m_loadAll_1__pO (this p_abeClientInformation)
+# jsig KeyValuePersistance__m_loadAll_1__pO__xAbeClientInformationInterface i64 i64 -> i64
+fn KeyValuePersistance__m_loadAll_1__pO__xAbeClientInformationInterface (this p_abeClientInformation)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
     local l_abeClientInformation : i64 = p_abeClientInformation
-    (jm_loadAllSize_2__hOI this (deref l_abeClientInformation) 1:i64)
+    (jm_loadAllSize_2__hOI__xAbeClientInformationInterface_int this (deref l_abeClientInformation) 1:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig KeyValuePersistance__m_loadAllSize_2__pOI i64 i64 i64 -> i64
-fn KeyValuePersistance__m_loadAllSize_2__pOI (this p_abeClientInformation p_size)
+# jsig KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterface_int i64 i64 i64 -> i64
+fn KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterface_int (this p_abeClientInformation p_size)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -74,7 +74,7 @@ fn KeyValuePersistance__m_loadAllSize_2__pOI (this p_abeClientInformation p_size
     local l_size : i64 = p_size
     local l_recordStore : i64 = (NullRecordStore__sget_NULL_RECORD_STORE)
     loop ()
-        l_recordStore = (RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO this (deref l_abeClientInformation)) 1:i64)
+        l_recordStore = (RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO__xAbeClientInformationInterface this (deref l_abeClientInformation)) 1:i64)
         if ((deref jexc) != 0:i64)
             break;
         local l_recordEnum : i64 = (jm_enumerateRecords_3__hUUZ (deref l_recordStore) (NullRecordFilter__sget_NULL_RECORD_FILTER) (NullRecordComparator__sget_NULL_RECORD_COMPARATOR) 1:i64)
@@ -103,7 +103,7 @@ fn KeyValuePersistance__m_loadAllSize_2__pOI (this p_abeClientInformation p_size
                 (jm_putF_3__hSOS (KeyValuePersistance__uget_logUtil this) (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (deref l_stringBuffer) (jgetf_LOADING_ID (KeyValuePersistance__uget_persistanceStrings this))) (deref l_id))) this (jgetf_LOAD_ALL (KeyValuePersistance__uget_persistanceStrings this)))
                 if ((deref jexc) != 0:i64)
                     break;
-                l_recordAsBytes = (jm_getRecord_2__hOI (KeyValuePersistance__uget_tsUtil this) (deref l_recordStore) (deref l_id))
+                l_recordAsBytes = (jm_getRecord_2__hOI__xRecordStore_int (KeyValuePersistance__uget_tsUtil this) (deref l_recordStore) (deref l_id))
                 if ((deref jexc) != 0:i64)
                     break;
                 if (jt (jb ((deref l_recordAsBytes) != 0:i64)))
@@ -117,12 +117,12 @@ fn KeyValuePersistance__m_loadAllSize_2__pOI (this p_abeClientInformation p_size
                     if ((deref jexc) != 0:i64)
                         break;
                     local l_index : i64 = 0:i64
-                    local jfirst_N72829 : bool = true
+                    local jfirst_N72872 : bool = true
                     loop ()
-                        if (not (deref jfirst_N72829))
+                        if (not (deref jfirst_N72872))
                             l_index = (ji ((deref l_index) + 1:i64))
                             _;
-                        jfirst_N72829 = false
+                        jfirst_N72872 = false
                         if (not (jt (jb ((deref l_index) < (deref l_size)))))
                             break;
                         l_name = (jm_readUTF_0 (deref l_inputStream))
@@ -140,7 +140,7 @@ fn KeyValuePersistance__m_loadAllSize_2__pOI (this p_abeClientInformation p_size
                         repeat;
                     if ((deref jexc) != 0:i64)
                         break;
-                    (jm_add_1__hO (KeyValuePersistance__uget_valueList this) (deref l_hashtable))
+                    (jm_add_1__hO__xABHashtable (KeyValuePersistance__uget_valueList this) (deref l_hashtable))
                     if ((deref jexc) != 0:i64)
                         break;
                     (jm_add_1__hU (KeyValuePersistance__uget_idList this) (jm_getAt_1__hI (deref l_smallIntegerSingletonFactory) (deref l_id)))
@@ -160,7 +160,7 @@ fn KeyValuePersistance__m_loadAllSize_2__pOI (this p_abeClientInformation p_size
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    local jsave_N71857 : i64 = (deref jexc)
+    local jsave_N71900 : i64 = (deref jexc)
     jexc = 0:i64
     if (jt (jb ((deref l_recordStore) != 0:i64)))
         (PreLogUtil__s_put_3__hSOS (jgetf_CLOSING_RECORDSTORE (KeyValuePersistance__uget_persistanceStrings this)) this (jgetf_LOAD_ALL (KeyValuePersistance__uget_persistanceStrings this)))
@@ -171,13 +171,13 @@ fn KeyValuePersistance__m_loadAllSize_2__pOI (this p_abeClientInformation p_size
             return 0:i64
         _;
     if ((deref jexc) == 0:i64)
-        jexc = (deref jsave_N71857)
+        jexc = (deref jsave_N71900)
         _;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig KeyValuePersistance__m_save_2__pOO i64 i64 i64 -> i64
-fn KeyValuePersistance__m_save_2__pOO (this p_abeClientInformation p_hashtable)
+# jsig KeyValuePersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable i64 i64 i64 -> i64
+fn KeyValuePersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable (this p_abeClientInformation p_hashtable)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -186,10 +186,10 @@ fn KeyValuePersistance__m_save_2__pOO (this p_abeClientInformation p_hashtable)
     local l_hashtable : i64 = p_hashtable
     local l_recordStore : i64 = (NullRecordStore__sget_NULL_RECORD_STORE)
     loop ()
-        (jm_putF_3__hSOS (KeyValuePersistance__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_SAVING (KeyValuePersistance__uget_persistanceStrings this))) (jm_toString_1__hO (StringUtil__s_getInstance_0) (deref l_hashtable)))) this (jgetf_SAVE (KeyValuePersistance__uget_commonStrings this)))
+        (jm_putF_3__hSOS (KeyValuePersistance__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_SAVING (KeyValuePersistance__uget_persistanceStrings this))) (jm_toString_1__hO__xABHashtable (StringUtil__s_getInstance_0) (deref l_hashtable)))) this (jgetf_SAVE (KeyValuePersistance__uget_commonStrings this)))
         if ((deref jexc) != 0:i64)
             break;
-        l_recordStore = (RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO this (deref l_abeClientInformation)) 1:i64)
+        l_recordStore = (RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO__xAbeClientInformationInterface this (deref l_abeClientInformation)) 1:i64)
         if ((deref jexc) != 0:i64)
             break;
         local l_byteArrayOutputStream : i64 = (ByteArrayOutputStream__new_0)
@@ -202,21 +202,21 @@ fn KeyValuePersistance__m_save_2__pOO (this p_abeClientInformation p_hashtable)
         local l_commonSeps : i64 = (CommonSeps__s_getInstance_0)
         if ((deref jexc) != 0:i64)
             break;
-        local l_objectArray : i64 = (jm_getKeysAsArray_1__hO (HashtableUtil__s_getInstance_0) (deref l_hashtable))
+        local l_objectArray : i64 = (jm_getKeysAsArray_1__hO__xABHashtable (HashtableUtil__s_getInstance_0) (deref l_hashtable))
         if ((deref jexc) != 0:i64)
             break;
         local l_anyType : i64 = 0:i64
         local l_size : i64 = (jr_alen (deref l_objectArray))
         local l_index : i64 = 0:i64
-        local jfirst_N73961 : bool = true
+        local jfirst_N74004 : bool = true
         loop ()
-            if (not (deref jfirst_N73961))
+            if (not (deref jfirst_N74004))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N73961 = false
+            jfirst_N74004 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
-            (jm_writeUTF_1__hO (deref l_outputStream) (jr_aget (deref l_objectArray) (deref l_index)))
+            (jm_writeUTF_1__hO__xString (deref l_outputStream) (jr_aget (deref l_objectArray) (deref l_index)))
             if ((deref jexc) != 0:i64)
                 break;
             (jm_writeUTF_1__hS (deref l_outputStream) (jgetf_EQUALS (deref l_commonSeps)))
@@ -225,7 +225,7 @@ fn KeyValuePersistance__m_save_2__pOO (this p_abeClientInformation p_hashtable)
             l_anyType = (jr_aget (deref l_objectArray) (deref l_index))
             if ((deref jexc) != 0:i64)
                 break;
-            l_value = (jm_get_1__hO (deref l_hashtable) (deref l_anyType))
+            l_value = (jm_get_1__hO__xAny (deref l_hashtable) (deref l_anyType))
             if ((deref jexc) != 0:i64)
                 break;
             (jm_writeUTF_1__hS (deref l_outputStream) (deref l_value))
@@ -240,7 +240,7 @@ fn KeyValuePersistance__m_save_2__pOO (this p_abeClientInformation p_hashtable)
         local l_savedGameBytes : i64 = (jm_getByteArray_1__hS (deref l_tsUtil) (jm_toString_0 (deref l_byteArrayOutputStream)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_addRecord_3__hAII (deref l_recordStore) (deref l_savedGameBytes) 0:i64 (jr_alen (deref l_savedGameBytes)))
+        (jm_addRecord_3__hAII__xbyteA_int_int (deref l_recordStore) (deref l_savedGameBytes) 0:i64 (jr_alen (deref l_savedGameBytes)))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -251,7 +251,7 @@ fn KeyValuePersistance__m_save_2__pOO (this p_abeClientInformation p_hashtable)
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    local jsave_N73302 : i64 = (deref jexc)
+    local jsave_N73345 : i64 = (deref jexc)
     jexc = 0:i64
     if (jt (jb ((deref l_recordStore) != 0:i64)))
         (PreLogUtil__s_put_3__hSOS (jgetf_CLOSING_RECORDSTORE (KeyValuePersistance__uget_persistanceStrings this)) this (jgetf_SAVE (KeyValuePersistance__uget_commonStrings this)))
@@ -262,7 +262,7 @@ fn KeyValuePersistance__m_save_2__pOO (this p_abeClientInformation p_hashtable)
             return 0:i64
         _;
     if ((deref jexc) == 0:i64)
-        jexc = (deref jsave_N73302)
+        jexc = (deref jsave_N73345)
         _;
     if ((deref jexc) != 0:i64)
         return 0:i64

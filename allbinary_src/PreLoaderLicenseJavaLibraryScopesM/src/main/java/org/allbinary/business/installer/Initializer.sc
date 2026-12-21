@@ -127,7 +127,7 @@ fn Initializer__init_1 (this p_map)
         local l_values : i64 = (jm_get_1__hS (deref l_map) (deref l_key))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_put_2__hOO (deref l_hashMap) (jr_newString1 (deref l_key)) (jr_newString1 (jr_aget (deref l_values) 0:i64)))
+        (jm_put_2__hOO__xString_String (deref l_hashMap) (jr_newString1 (deref l_key)) (jr_newString1 (jr_aget (deref l_values) 0:i64)))
         if ((deref jexc) != 0:i64)
             break;
         (jm_delete_2__hII (deref l_stringBuffer) 0:i64 (jm_length_0 (deref l_stringBuffer)))
@@ -151,7 +151,7 @@ fn Initializer__init_1 (this p_map)
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_getFormData_1__hO this (deref l_hashMap))
+    (jm_getFormData_1__hO__xHashMap this (deref l_hashMap))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -175,7 +175,7 @@ fn Initializer__init_b_1 (this p_initHashMap)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (Initializer__initFields this)
-    (jm_getFormData_1__hO this (deref l_initHashMap))
+    (jm_getFormData_1__hO__xHashMap this (deref l_initHashMap))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -189,8 +189,8 @@ fn Initializer__new_b_1 (p_initHashMap)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig Initializer__m_getFormData_1__pO i64 i64 -> i64
-fn Initializer__m_getFormData_1__pO (this p_hashMap)
+# jsig Initializer__m_getFormData_1__pO__xHashMap i64 i64 -> i64
+fn Initializer__m_getFormData_1__pO__xHashMap (this p_hashMap)
     returning i64
     let this = (jI this)
     let p_hashMap = (jI p_hashMap)

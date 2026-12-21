@@ -90,13 +90,13 @@ fn BasicGameDemoPaintable__m_setState_1__pI (this p_state)
             _;
         _;
     return 0:i64
-# jsig BasicGameDemoPaintable__m_paint_1__pO i64 i64 -> i64
-fn BasicGameDemoPaintable__m_paint_1__pO (this p_graphics)
+# jsig BasicGameDemoPaintable__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn BasicGameDemoPaintable__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_paint_1__hO (jm_getCurrentStatePaintable_0 this) (deref l_graphics))
+    (jm_paint_1__hO__xGraphics (jm_getCurrentStatePaintable_0 this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -105,8 +105,8 @@ fn BasicGameDemoPaintable__m_getHelpPaintableInterface_0 (this)
     returning i64
     let this = (jI this)
     return (BasicGameDemoPaintable__uget_helpPaintableInterface this)
-# jsig BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO i64 i64 -> i64
-fn BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO (this p_currentStatePaintable)
+# jsig BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO__xPaintable i64 i64 -> i64
+fn BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO__xPaintable (this p_currentStatePaintable)
     returning i64
     let this = (jI this)
     let p_currentStatePaintable = (jI p_currentStatePaintable)

@@ -64,8 +64,8 @@ fn WorkWaypoint__new_1 (p_ownerLayer)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig WorkWaypoint__m_visit_1__pO i64 i64 -> i64
-fn WorkWaypoint__m_visit_1__pO (this p_unitLayer)
+# jsig WorkWaypoint__m_visit_1__pO__xUnitLayer i64 i64 -> i64
+fn WorkWaypoint__m_visit_1__pO__xUnitLayer (this p_unitLayer)
     returning i64
     let this = (jI this)
     let p_unitLayer = (jI p_unitLayer)
@@ -83,9 +83,9 @@ fn WorkWaypoint__m_visit_1__pO (this p_unitLayer)
         local l_geologicalGeographicMapCellPosition : i64 = 0:i64
         local l_geologicalResource : i64 = 0:i64
         local l_index : i64 = (jm_size_0 (deref l_occupyList))
-        local jfirst_N79331 : bool = true
+        local jfirst_N79352 : bool = true
         loop ()
-            jfirst_N79331 = false
+            jfirst_N79352 = false
             if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
                 break;
             l_geologicalGeographicMapCellPosition = (jm_get_1__hI (deref l_occupyList) (deref l_index))
@@ -128,12 +128,12 @@ fn WorkWaypoint__m_visit_1__pO (this p_unitLayer)
                     if ((deref jexc) != 0:i64)
                         break;
                     if (jt (jm_isDestroyed_0 (deref l_rtsLayer)))
-                        (jm_remove_1__hO (jm_getConnectedWaypointList_0 this) (deref l_rtsLayer))
+                        (jm_remove_1__hO__xRTSLayer (jm_getConnectedWaypointList_0 this) (deref l_rtsLayer))
                         if ((deref jexc) != 0:i64)
                             break;
                         _;
                     else
-                        (jm_insertWaypoint_2__hIO (deref l_unitWaypointBehavior) 0:i64 (deref l_rtsLayer))
+                        (jm_insertWaypoint_2__hIO__xint_RTSLayer (deref l_unitWaypointBehavior) 0:i64 (deref l_rtsLayer))
                         if ((deref jexc) != 0:i64)
                             break;
                         break;

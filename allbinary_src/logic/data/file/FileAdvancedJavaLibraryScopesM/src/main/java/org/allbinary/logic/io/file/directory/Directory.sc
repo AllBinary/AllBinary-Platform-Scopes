@@ -66,15 +66,15 @@ fn Directory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig Directory__m_create_1__pO i64 i64 -> i64
-fn Directory__m_create_1__pO (this p_directoryAbPath)
+# jsig Directory__m_create_1__pO__xAbPath i64 i64 -> i64
+fn Directory__m_create_1__pO__xAbPath (this p_directoryAbPath)
     returning i64
     let this = (jI this)
     let p_directoryAbPath = (jI p_directoryAbPath)
     local l_directoryAbPath : i64 = p_directoryAbPath
     return (jm_create_1__hS this (jm_toFileSystemString_0 (deref l_directoryAbPath)))
-# jsig Directory__m_remove_1__pO i64 i64 -> i64
-fn Directory__m_remove_1__pO (this p_existingDirectoryAbPath)
+# jsig Directory__m_remove_1__pO__xAbPath i64 i64 -> i64
+fn Directory__m_remove_1__pO__xAbPath (this p_existingDirectoryAbPath)
     returning i64
     let this = (jI this)
     let p_existingDirectoryAbPath = (jI p_existingDirectoryAbPath)
@@ -140,17 +140,17 @@ fn Directory__m_remove_1__pS (this p_existingDirectory)
             return 0:i64
         _;
     return 0:i64
-# jsig Directory__m_search_2__pOO i64 i64 i64 -> i64
-fn Directory__m_search_2__pOO (this p_fileFilter p_file)
+# jsig Directory__m_search_2__pOO__xFileFilter_AbFile i64 i64 i64 -> i64
+fn Directory__m_search_2__pOO__xFileFilter_AbFile (this p_fileFilter p_file)
     returning i64
     let this = (jI this)
     let p_fileFilter = (jI p_fileFilter)
     let p_file = (jI p_file)
     local l_fileFilter : i64 = p_fileFilter
     local l_file : i64 = p_file
-    return (jm_search_3__hOOZ this (deref l_fileFilter) (deref l_file) 0:i64)
-# jsig Directory__m_search_3__pOOZ i64 i64 i64 i64 -> i64
-fn Directory__m_search_3__pOOZ (this p_fileFilter p_file p_isRecursiveSearch)
+    return (jm_search_3__hOOZ__xFileFilter_AbFile_boolean this (deref l_fileFilter) (deref l_file) 0:i64)
+# jsig Directory__m_search_3__pOOZ__xFileFilter_AbFile_boolean i64 i64 i64 i64 -> i64
+fn Directory__m_search_3__pOOZ__xFileFilter_AbFile_boolean (this p_fileFilter p_file p_isRecursiveSearch)
     returning i64
     let this = (jI this)
     let p_fileFilter = (jI p_fileFilter)
@@ -164,24 +164,24 @@ fn Directory__m_search_3__pOOZ (this p_fileFilter p_file p_isRecursiveSearch)
         return 0:i64
     local l_recursiveFileList : i64 = 0:i64
     if (jt (jm_isDirectory_0 (deref l_file)))
-        local l_fileArray : i64 = (jm_listFilesFileFilter_1__hO (deref l_file) (deref l_fileFilter))
+        local l_fileArray : i64 = (jm_listFilesFileFilter_1__hO__xFileFilter (deref l_file) (deref l_fileFilter))
         if ((deref jexc) != 0:i64)
             return 0:i64
         if (jt (jb ((deref l_fileArray) == 0:i64)))
             return (deref l_fileList)
-        local l_files : i64 = (FileWrapperUtil__s_wrapFiles_1__hA (deref l_fileArray))
+        local l_files : i64 = (FileWrapperUtil__s_wrapFiles_1__hA__xAnyA (deref l_fileArray))
         if ((deref jexc) != 0:i64)
             return 0:i64
         if (jt (jb ((deref l_files) == 0:i64)))
             return (deref l_fileList)
         local l_size : i64 = (jr_alen (deref l_files))
         local l_index : i64 = 0:i64
-        local jfirst_N69872 : bool = true
+        local jfirst_N69992 : bool = true
         loop ()
-            if (not (deref jfirst_N69872))
+            if (not (deref jfirst_N69992))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N69872 = false
+            jfirst_N69992 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             (jm_add_1__hO (deref l_fileList) (jr_aget (deref l_files) (deref l_index)))
@@ -191,7 +191,7 @@ fn Directory__m_search_3__pOOZ (this p_fileFilter p_file p_isRecursiveSearch)
                 l_recursiveFileList = (jm_search_3__hOOZ this (deref l_fileFilter) (jr_aget (deref l_files) (deref l_index)) (deref l_isRecursiveSearch))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_addAllList_1__hO (deref l_fileList) (deref l_recursiveFileList))
+                (jm_addAllList_1__hO__xBasicArrayList (deref l_fileList) (deref l_recursiveFileList))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
@@ -200,15 +200,15 @@ fn Directory__m_search_3__pOOZ (this p_fileFilter p_file p_isRecursiveSearch)
             return 0:i64
         _;
     return (deref l_fileList)
-# jsig Directory__m_search_1__pO i64 i64 -> i64
-fn Directory__m_search_1__pO (this p_file)
+# jsig Directory__m_search_1__pO__xAbFile i64 i64 -> i64
+fn Directory__m_search_1__pO__xAbFile (this p_file)
     returning i64
     let this = (jI this)
     let p_file = (jI p_file)
     local l_file : i64 = p_file
-    return (jm_search_2__hOZ this (deref l_file) 0:i64)
-# jsig Directory__m_search_2__pOZ i64 i64 i64 -> i64
-fn Directory__m_search_2__pOZ (this p_file p_isRecursiveSearch)
+    return (jm_search_2__hOZ__xAbFile_boolean this (deref l_file) 0:i64)
+# jsig Directory__m_search_2__pOZ__xAbFile_boolean i64 i64 i64 -> i64
+fn Directory__m_search_2__pOZ__xAbFile_boolean (this p_file p_isRecursiveSearch)
     returning i64
     let this = (jI this)
     let p_file = (jI p_file)
@@ -225,18 +225,18 @@ fn Directory__m_search_2__pOZ (this p_file p_isRecursiveSearch)
             return 0:i64
         if (jt (jb ((deref l_fileArray) == 0:i64)))
             return (deref l_fileList)
-        local l_files : i64 = (FileWrapperUtil__s_wrapFiles_1__hA (deref l_fileArray))
+        local l_files : i64 = (FileWrapperUtil__s_wrapFiles_1__hA__xAnyA (deref l_fileArray))
         if ((deref jexc) != 0:i64)
             return 0:i64
         if (jt (jb ((deref l_files) == 0:i64)))
             return (deref l_fileList)
         local l_index : i64 = 0:i64
-        local jfirst_N70609 : bool = true
+        local jfirst_N70729 : bool = true
         loop ()
-            if (not (deref jfirst_N70609))
+            if (not (deref jfirst_N70729))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N70609 = false
+            jfirst_N70729 = false
             if (not (jt (jb ((deref l_index) < (jr_alen (deref l_files))))))
                 break;
             (jm_add_1__hO (deref l_fileList) (jr_aget (deref l_files) (deref l_index)))
@@ -246,7 +246,7 @@ fn Directory__m_search_2__pOZ (this p_file p_isRecursiveSearch)
                 l_recursiveFileList = (jm_search_2__hOZ this (jr_aget (deref l_files) (deref l_index)) (deref l_isRecursiveSearch))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_addAllList_1__hO (deref l_fileList) (deref l_recursiveFileList))
+                (jm_addAllList_1__hO__xBasicArrayList (deref l_fileList) (deref l_recursiveFileList))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
@@ -255,17 +255,17 @@ fn Directory__m_search_2__pOZ (this p_file p_isRecursiveSearch)
             return 0:i64
         _;
     return (deref l_fileList)
-# jsig Directory__m_search_2__pSO i64 i64 i64 -> i64
-fn Directory__m_search_2__pSO (this p_searchValue p_file)
+# jsig Directory__m_search_2__pSO__xString_AbFile i64 i64 i64 -> i64
+fn Directory__m_search_2__pSO__xString_AbFile (this p_searchValue p_file)
     returning i64
     let this = (jI this)
     let p_searchValue = (jI p_searchValue)
     let p_file = (jI p_file)
     local l_searchValue : i64 = p_searchValue
     local l_file : i64 = p_file
-    return (jm_search_3__hSOZ this (deref l_searchValue) (deref l_file) 0:i64)
-# jsig Directory__m_search_3__pSOZ i64 i64 i64 i64 -> i64
-fn Directory__m_search_3__pSOZ (this p_searchValue p_file p_isRecursiveSearch)
+    return (jm_search_3__hSOZ__xString_AbFile_boolean this (deref l_searchValue) (deref l_file) 0:i64)
+# jsig Directory__m_search_3__pSOZ__xString_AbFile_boolean i64 i64 i64 i64 -> i64
+fn Directory__m_search_3__pSOZ__xString_AbFile_boolean (this p_searchValue p_file p_isRecursiveSearch)
     returning i64
     let this = (jI this)
     let p_searchValue = (jI p_searchValue)
@@ -284,18 +284,18 @@ fn Directory__m_search_3__pSOZ (this p_searchValue p_file p_isRecursiveSearch)
             return 0:i64
         if (jt (jb ((deref l_fileArray) == 0:i64)))
             return (deref l_fileList)
-        local l_files : i64 = (FileWrapperUtil__s_wrapFiles_1__hA (deref l_fileArray))
+        local l_files : i64 = (FileWrapperUtil__s_wrapFiles_1__hA__xAnyA (deref l_fileArray))
         if ((deref jexc) != 0:i64)
             return 0:i64
         if (jt (jb ((deref l_files) == 0:i64)))
             return (deref l_fileList)
         local l_index : i64 = 0:i64
-        local jfirst_N71354 : bool = true
+        local jfirst_N71474 : bool = true
         loop ()
-            if (not (deref jfirst_N71354))
+            if (not (deref jfirst_N71474))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N71354 = false
+            jfirst_N71474 = false
             if (not (jt (jb ((deref l_index) < (jr_alen (deref l_files))))))
                 break;
             if (jt (jb ((jm_indexOf_1__hS (jm_getPath_0 (jr_aget (deref l_files) (deref l_index))) (deref l_searchValue)) >= 0:i64)))
@@ -307,7 +307,7 @@ fn Directory__m_search_3__pSOZ (this p_searchValue p_file p_isRecursiveSearch)
                 l_recursiveFileList = (jm_search_3__hSOZ this (deref l_searchValue) (jr_aget (deref l_files) (deref l_index)) (deref l_isRecursiveSearch))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_addAllList_1__hO (deref l_fileList) (deref l_recursiveFileList))
+                (jm_addAllList_1__hO__xBasicArrayList (deref l_fileList) (deref l_recursiveFileList))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
@@ -316,17 +316,17 @@ fn Directory__m_search_3__pSOZ (this p_searchValue p_file p_isRecursiveSearch)
             return 0:i64
         _;
     return (deref l_fileList)
-# jsig Directory__m_search_2__pIO i64 i64 i64 -> i64
-fn Directory__m_search_2__pIO (this p_level p_file)
+# jsig Directory__m_search_2__pIO__xint_AbFile i64 i64 i64 -> i64
+fn Directory__m_search_2__pIO__xint_AbFile (this p_level p_file)
     returning i64
     let this = (jI this)
     let p_level = (jI p_level)
     let p_file = (jI p_file)
     local l_level : i64 = p_level
     local l_file : i64 = p_file
-    return (jm_search_3__hIOZ this (deref l_level) (deref l_file) 0:i64)
-# jsig Directory__m_search_3__pIOZ i64 i64 i64 i64 -> i64
-fn Directory__m_search_3__pIOZ (this p_level p_file p_isRecursiveSearch)
+    return (jm_search_3__hIOZ__xint_AbFile_boolean this (deref l_level) (deref l_file) 0:i64)
+# jsig Directory__m_search_3__pIOZ__xint_AbFile_boolean i64 i64 i64 i64 -> i64
+fn Directory__m_search_3__pIOZ__xint_AbFile_boolean (this p_level p_file p_isRecursiveSearch)
     returning i64
     let this = (jI this)
     let p_level = (jI p_level)
@@ -345,18 +345,18 @@ fn Directory__m_search_3__pIOZ (this p_level p_file p_isRecursiveSearch)
             return 0:i64
         if (jt (jb ((deref l_fileArray) == 0:i64)))
             return (deref l_fileList)
-        local l_files : i64 = (FileWrapperUtil__s_wrapFiles_1__hA (deref l_fileArray))
+        local l_files : i64 = (FileWrapperUtil__s_wrapFiles_1__hA__xAnyA (deref l_fileArray))
         if ((deref jexc) != 0:i64)
             return 0:i64
         if (jt (jb ((deref l_files) == 0:i64)))
             return (deref l_fileList)
         local l_index : i64 = 0:i64
-        local jfirst_N72194 : bool = true
+        local jfirst_N72314 : bool = true
         loop ()
-            if (not (deref jfirst_N72194))
+            if (not (deref jfirst_N72314))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N72194 = false
+            jfirst_N72314 = false
             if (not (jt (jb ((deref l_index) < (jr_alen (deref l_files))))))
                 break;
             (jm_add_1__hO (deref l_fileList) (jr_aget (deref l_files) (deref l_index)))
@@ -367,7 +367,7 @@ fn Directory__m_search_3__pIOZ (this p_level p_file p_isRecursiveSearch)
             l_recursiveFileList = (jm_search_3__hIOZ this (ji ((deref l_level) - 1:i64)) (jr_aget (deref l_files) (deref l_index)) (deref l_isRecursiveSearch))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_addAllList_1__hO (deref l_fileList) (deref l_recursiveFileList))
+            (jm_addAllList_1__hO__xBasicArrayList (deref l_fileList) (deref l_recursiveFileList))
             if ((deref jexc) != 0:i64)
                 break;
             repeat;

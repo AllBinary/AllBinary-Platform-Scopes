@@ -92,8 +92,8 @@ fn NullRaceTrackGeographicMap__m_getAllBinaryTiledLayer_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA i64 i64 i64 i64 -> i64
-fn NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA (this p_layer p_currentCellPositionArray p_cellPositionArray)
+# jsig NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA i64 i64 i64 i64 -> i64
+fn NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA (this p_layer p_currentCellPositionArray p_cellPositionArray)
     returning i64
     let this = (jI this)
     let p_layer = (jI p_layer)
@@ -152,8 +152,8 @@ fn NullRaceTrackGeographicMap__m_getCellTypeAtXY_2__pII (this p_x p_y)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO i64 i64 -> i64
-fn NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO (this p_geographicMapCellPosition)
+# jsig NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition (this p_geographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_geographicMapCellPosition = (jI p_geographicMapCellPosition)
@@ -202,8 +202,8 @@ fn NullRaceTrackGeographicMap__m_getRaceTrackInfo_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO i64 i64 -> i64
-fn NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO (this p_aRaceTrackInfo)
+# jsig NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo i64 i64 -> i64
+fn NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo (this p_aRaceTrackInfo)
     returning i64
     let this = (jI this)
     let p_aRaceTrackInfo = (jI p_aRaceTrackInfo)
@@ -220,8 +220,8 @@ fn NullRaceTrackGeographicMap__m_getRaceTrackData_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO i64 i64 -> i64
-fn NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO (this p_raceTrackData)
+# jsig NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData i64 i64 -> i64
+fn NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData (this p_raceTrackData)
     returning i64
     let this = (jI this)
     let p_raceTrackData = (jI p_raceTrackData)

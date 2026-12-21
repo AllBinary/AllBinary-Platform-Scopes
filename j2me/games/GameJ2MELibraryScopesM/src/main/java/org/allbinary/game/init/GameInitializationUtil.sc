@@ -64,8 +64,8 @@ fn GameInitializationUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig GameInitializationUtil__m_initDemo_3__pOOO i64 i64 i64 i64 -> i64
-fn GameInitializationUtil__m_initDemo_3__pOOO (this p_abeClientInformation p_canvas p_gameInitializationInterfaceFactoryInterface)
+# jsig GameInitializationUtil__m_initDemo_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory i64 i64 i64 i64 -> i64
+fn GameInitializationUtil__m_initDemo_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory (this p_abeClientInformation p_canvas p_gameInitializationInterfaceFactoryInterface)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -85,7 +85,7 @@ fn GameInitializationUtil__m_initDemo_3__pOOO (this p_abeClientInformation p_can
         if ((deref jexc) != 0:i64)
             return 0:i64
         if (jt (jm_isFeature_1__hU (deref l_features) (jgetf_LOAD_ALL (deref l_mainFeatureFactory))))
-            (jm_initGame_3__hOOO this (deref l_abeClientInformation) (deref l_canvas) (deref l_gameInitializationInterfaceFactoryInterface))
+            (jm_initGame_3__hOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory this (deref l_abeClientInformation) (deref l_canvas) (deref l_gameInitializationInterfaceFactoryInterface))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -112,8 +112,8 @@ fn GameInitializationUtil__m_initDemo_3__pOOO (this p_abeClientInformation p_can
             return 0:i64
         _;
     return 0:i64
-# jsig GameInitializationUtil__m_initGame_3__pOOO i64 i64 i64 i64 -> i64
-fn GameInitializationUtil__m_initGame_3__pOOO (this p_abeClientInformation p_canvas p_gameInitializationInterfaceFactoryInterface)
+# jsig GameInitializationUtil__m_initGame_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory i64 i64 i64 i64 -> i64
+fn GameInitializationUtil__m_initGame_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory (this p_abeClientInformation p_canvas p_gameInitializationInterfaceFactoryInterface)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)

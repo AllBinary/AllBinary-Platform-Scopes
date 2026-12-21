@@ -77,8 +77,8 @@ fn IndependentVectorExplosionRotationAnimationFactory__m_init_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO i64 i64 -> i64
-fn IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO (this p_animationInterface)
+# jsig IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation i64 i64 -> i64
+fn IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation (this p_animationInterface)
     returning i64
     let this = (jI this)
     let p_animationInterface = (jI p_animationInterface)

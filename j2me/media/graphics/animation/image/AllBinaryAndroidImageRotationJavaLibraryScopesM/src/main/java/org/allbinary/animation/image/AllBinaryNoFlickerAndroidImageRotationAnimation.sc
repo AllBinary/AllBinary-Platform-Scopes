@@ -74,7 +74,7 @@ fn AllBinaryNoFlickerAndroidImageRotationAnimation__init_5 (this p_originalImage
     (jr_aset (AllBinaryNoFlickerAndroidImageRotationAnimation__uget_twoImages this) 0:i64 (deref l_image))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jr_aset (AllBinaryNoFlickerAndroidImageRotationAnimation__uget_twoImages this) 1:i64 (jm_createImage_1__hO (ImageCopyUtil__s_getInstance_0) (deref l_image)))
+    (jr_aset (AllBinaryNoFlickerAndroidImageRotationAnimation__uget_twoImages this) 1:i64 (jm_createImage_1__hO__xImage (ImageCopyUtil__s_getInstance_0) (deref l_image)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -92,8 +92,8 @@ fn AllBinaryNoFlickerAndroidImageRotationAnimation__new_5 (p_originalImage p_ima
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AllBinaryNoFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO i64 i64 -> i64
-fn AllBinaryNoFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO (this p_basicColor)
+# jsig AllBinaryNoFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor i64 i64 -> i64
+fn AllBinaryNoFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor (this p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)
@@ -105,7 +105,7 @@ fn AllBinaryNoFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO (this
             return 0:i64
         l_changed = 1:i64
         _;
-    (ImageBaseRotationAnimation__m_setBasicColorP_1__hO this (deref l_basicColor))
+    (ImageBaseRotationAnimation__m_setBasicColorP_1__hO__xBasicColor this (deref l_basicColor))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (deref l_changed))
@@ -117,13 +117,13 @@ fn AllBinaryNoFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO (this
             return 0:i64
         _;
     return 0:i64
-# jsig AllBinaryNoFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO i64 i64 -> i64
-fn AllBinaryNoFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO (this p_basicColor)
+# jsig AllBinaryNoFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor i64 i64 -> i64
+fn AllBinaryNoFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor (this p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)
     local l_basicColor : i64 = p_basicColor
-    (jm_setBasicColorP_1__hO this (deref l_basicColor))
+    (jm_setBasicColorP_1__hO__xBasicColor this (deref l_basicColor))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -230,8 +230,8 @@ fn AllBinaryNoFlickerAndroidImageRotationAnimation__m_swap_0 (this)
         (AllBinaryNoFlickerAndroidImageRotationAnimation__uset_bufferedImageIndex this 0:i64)
         _;
     return 0:i64
-# jsig AllBinaryNoFlickerAndroidImageRotationAnimation__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn AllBinaryNoFlickerAndroidImageRotationAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig AllBinaryNoFlickerAndroidImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn AllBinaryNoFlickerAndroidImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

@@ -65,8 +65,8 @@ fn OpenGLESImageTranslate__s_getInstance_0 ()
     returning i64
     (OpenGLESImageTranslate__clinit)
     return (OpenGLESImageTranslate__sget_instance)
-# jsig OpenGLESImageTranslate__m_translate_4__pOODD i64 i64 i64 i64 i64 -> i64
-fn OpenGLESImageTranslate__m_translate_4__pOODD (this p_gl p_openGLESImage p_x p_y)
+# jsig OpenGLESImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float i64 i64 i64 i64 i64 -> i64
+fn OpenGLESImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float (this p_gl p_openGLESImage p_x p_y)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -78,8 +78,8 @@ fn OpenGLESImageTranslate__m_translate_4__pOODD (this p_gl p_openGLESImage p_x p
     local l_x : i64 = p_x
     local l_y : i64 = p_y
     return 0:i64
-# jsig OpenGLESImageTranslate__m_translate2_2__pOO i64 i64 i64 -> i64
-fn OpenGLESImageTranslate__m_translate2_2__pOO (this p_gl p_openGLESImage)
+# jsig OpenGLESImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage i64 i64 i64 -> i64
+fn OpenGLESImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage (this p_gl p_openGLESImage)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)

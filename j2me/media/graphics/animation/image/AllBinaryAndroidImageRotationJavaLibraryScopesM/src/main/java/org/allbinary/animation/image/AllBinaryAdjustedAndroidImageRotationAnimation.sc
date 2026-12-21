@@ -109,8 +109,8 @@ fn AllBinaryAdjustedAndroidImageRotationAnimation__m_getDy_0 (this)
     returning i64
     let this = (jI this)
     return (AllBinaryAdjustedAndroidImageRotationAnimation__uget_dy this)
-# jsig AllBinaryAdjustedAndroidImageRotationAnimation__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn AllBinaryAdjustedAndroidImageRotationAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig AllBinaryAdjustedAndroidImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn AllBinaryAdjustedAndroidImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -119,7 +119,7 @@ fn AllBinaryAdjustedAndroidImageRotationAnimation__m_paintXY_3__pOII (this p_gra
     local l_graphics : i64 = p_graphics
     local l_x : i64 = p_x
     local l_y : i64 = p_y
-    (AllBinaryFlickerAndroidImageRotationAnimation__m_paintXY_3__hOII this (deref l_graphics) (ji ((deref l_x) + (AllBinaryAdjustedAndroidImageRotationAnimation__uget_dx this))) (ji ((deref l_y) + (AllBinaryAdjustedAndroidImageRotationAnimation__uget_dy this))))
+    (AllBinaryFlickerAndroidImageRotationAnimation__m_paintXY_3__hOII__xGraphics_int_int this (deref l_graphics) (ji ((deref l_x) + (AllBinaryAdjustedAndroidImageRotationAnimation__uget_dx this))) (ji ((deref l_y) + (AllBinaryAdjustedAndroidImageRotationAnimation__uget_dy this))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

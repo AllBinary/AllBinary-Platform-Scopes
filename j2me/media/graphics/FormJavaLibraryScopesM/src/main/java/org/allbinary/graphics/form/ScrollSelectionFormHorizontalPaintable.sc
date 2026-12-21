@@ -52,8 +52,8 @@ fn ScrollSelectionFormHorizontalPaintable__new_1 (p_scrollSelectionForm)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ScrollSelectionFormHorizontalPaintable__m_paint_5__pOIOII i64 i64 i64 i64 i64 i64 -> i64
-fn ScrollSelectionFormHorizontalPaintable__m_paint_5__pOIOII (this p_graphics p_index p_item p_dx p_dy)
+# jsig ScrollSelectionFormHorizontalPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int i64 i64 i64 i64 i64 i64 -> i64
+fn ScrollSelectionFormHorizontalPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int (this p_graphics p_index p_item p_dx p_dy)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -66,5 +66,5 @@ fn ScrollSelectionFormHorizontalPaintable__m_paint_5__pOIOII (this p_graphics p_
     local l_item : i64 = p_item
     local l_dx : i64 = p_dx
     local l_dy : i64 = p_dy
-    return (jm_paintItemHorizontal_5__hOIOII (ScrollSelectionFormHorizontalPaintable__uget_scrollSelectionForm this) (deref l_graphics) (deref l_index) (deref l_item) (deref l_dx) (deref l_dy))
+    return (jm_paintItemHorizontal_5__hOIOII__xGraphics_int_ABCustomItem_int_int (ScrollSelectionFormHorizontalPaintable__uget_scrollSelectionForm this) (deref l_graphics) (deref l_index) (deref l_item) (deref l_dx) (deref l_dy))
 

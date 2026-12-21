@@ -75,8 +75,8 @@ fn OnDemandResources__m_init_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig OnDemandResources__m_initAt_5__pOOISI i64 i64 i64 i64 i64 i64 -> i64
-fn OnDemandResources__m_initAt_5__pOOISI (this p_imageCache p_resourceAnimationInterfaceFactoryInterfaceFactory p_portion p_loadingString p_index)
+# jsig OnDemandResources__m_initAt_5__pOOISI__xImageCache_BaseResourceAnimationInterfaceFactoryInterfaceFactory_int_String_int i64 i64 i64 i64 i64 i64 -> i64
+fn OnDemandResources__m_initAt_5__pOOISI__xImageCache_BaseResourceAnimationInterfaceFactoryInterfaceFactory_int_String_int (this p_imageCache p_resourceAnimationInterfaceFactoryInterfaceFactory p_portion p_loadingString p_index)
     returning i64
     let this = (jI this)
     let p_imageCache = (jI p_imageCache)

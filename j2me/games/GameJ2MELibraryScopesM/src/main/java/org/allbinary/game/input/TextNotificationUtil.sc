@@ -123,7 +123,7 @@ fn TextNotificationUtil__m_fire_1__pS (this p_message)
     local l_gameNotificationEvent : i64 = (GameNotificationEvent__new_5 this (deref l_message) (TextNotificationUtil__uget_TWO this) (jgetf_RED (BasicColorFactory__s_getInstance_0)) (TextNotificationUtil__uget_FALSE this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_fireEvent_1__hO (TextNotificationUtil__uget_gameNotificationEventHandler this) (deref l_gameNotificationEvent))
+    (jm_fireEvent_1__hO__xGameNotificationEvent (TextNotificationUtil__uget_gameNotificationEventHandler this) (deref l_gameNotificationEvent))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

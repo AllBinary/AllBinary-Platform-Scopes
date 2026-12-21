@@ -65,8 +65,8 @@ fn WaypointLogHelper__s_getInstance_0 ()
     returning i64
     (WaypointLogHelper__clinit)
     return (WaypointLogHelper__sget_instance)
-# jsig WaypointLogHelper__m_onWaypointEvent_2__pOO i64 i64 i64 -> i64
-fn WaypointLogHelper__m_onWaypointEvent_2__pOO (this p_associatedAdvancedRTSGameLayer p_advancedRTSGameLayer)
+# jsig WaypointLogHelper__m_onWaypointEvent_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface i64 i64 i64 -> i64
+fn WaypointLogHelper__m_onWaypointEvent_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface (this p_associatedAdvancedRTSGameLayer p_advancedRTSGameLayer)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -74,8 +74,8 @@ fn WaypointLogHelper__m_onWaypointEvent_2__pOO (this p_associatedAdvancedRTSGame
     local l_associatedAdvancedRTSGameLayer : i64 = p_associatedAdvancedRTSGameLayer
     local l_advancedRTSGameLayer : i64 = p_advancedRTSGameLayer
     return 0:i64
-# jsig WaypointLogHelper__m_addWaypointFromBuilding_2__pOO i64 i64 i64 -> i64
-fn WaypointLogHelper__m_addWaypointFromBuilding_2__pOO (this p_associatedAdvancedRTSGameLayer p_advancedRTSGameLayer)
+# jsig WaypointLogHelper__m_addWaypointFromBuilding_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface i64 i64 i64 -> i64
+fn WaypointLogHelper__m_addWaypointFromBuilding_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface (this p_associatedAdvancedRTSGameLayer p_advancedRTSGameLayer)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -83,8 +83,8 @@ fn WaypointLogHelper__m_addWaypointFromBuilding_2__pOO (this p_associatedAdvance
     local l_associatedAdvancedRTSGameLayer : i64 = p_associatedAdvancedRTSGameLayer
     local l_advancedRTSGameLayer : i64 = p_advancedRTSGameLayer
     return 0:i64
-# jsig WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO i64 i64 i64 i64 -> i64
-fn WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO (this p_associatedAdvancedRTSGameLayer p_advancedRTSGameLayer p_list)
+# jsig WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO__xPathFindingLayerInterface_PathFindingLayerInterface_BasicArrayList i64 i64 i64 i64 -> i64
+fn WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO__xPathFindingLayerInterface_PathFindingLayerInterface_BasicArrayList (this p_associatedAdvancedRTSGameLayer p_advancedRTSGameLayer p_list)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -94,8 +94,8 @@ fn WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO (this p_associatedAd
     local l_advancedRTSGameLayer : i64 = p_advancedRTSGameLayer
     local l_list : i64 = p_list
     return 0:i64
-# jsig WaypointLogHelper__m_insertWaypoint_4__pOIOS i64 i64 i64 i64 i64 -> i64
-fn WaypointLogHelper__m_insertWaypoint_4__pOIOS (this p_associatedAdvancedRTSGameLayer p_index p_rtsLayer p_waypointName)
+# jsig WaypointLogHelper__m_insertWaypoint_4__pOIOS__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String i64 i64 i64 i64 i64 -> i64
+fn WaypointLogHelper__m_insertWaypoint_4__pOIOS__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String (this p_associatedAdvancedRTSGameLayer p_index p_rtsLayer p_waypointName)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -107,8 +107,8 @@ fn WaypointLogHelper__m_insertWaypoint_4__pOIOS (this p_associatedAdvancedRTSGam
     local l_rtsLayer : i64 = p_rtsLayer
     local l_waypointName : i64 = p_waypointName
     return 0:i64
-# jsig WaypointLogHelper__m_insertWaypointList_5__pOIOSO i64 i64 i64 i64 i64 i64 -> i64
-fn WaypointLogHelper__m_insertWaypointList_5__pOIOSO (this p_associatedAdvancedRTSGameLayer p_index p_rtsLayer p_waypointName p_list)
+# jsig WaypointLogHelper__m_insertWaypointList_5__pOIOSO__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String_BasicArrayList i64 i64 i64 i64 i64 i64 -> i64
+fn WaypointLogHelper__m_insertWaypointList_5__pOIOSO__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String_BasicArrayList (this p_associatedAdvancedRTSGameLayer p_index p_rtsLayer p_waypointName p_list)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -122,8 +122,8 @@ fn WaypointLogHelper__m_insertWaypointList_5__pOIOSO (this p_associatedAdvancedR
     local l_waypointName : i64 = p_waypointName
     local l_list : i64 = p_list
     return 0:i64
-# jsig WaypointLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO i64 i64 i64 -> i64
-fn WaypointLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO (this p_associatedAdvancedRTSGameLayer p_pathsList)
+# jsig WaypointLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO__xPathFindingLayerInterface_BasicArrayList i64 i64 i64 -> i64
+fn WaypointLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO__xPathFindingLayerInterface_BasicArrayList (this p_associatedAdvancedRTSGameLayer p_pathsList)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -131,15 +131,15 @@ fn WaypointLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO (this p_ass
     local l_associatedAdvancedRTSGameLayer : i64 = p_associatedAdvancedRTSGameLayer
     local l_pathsList : i64 = p_pathsList
     return 0:i64
-# jsig WaypointLogHelper__m_moveAwayFromBuilding_1__pO i64 i64 -> i64
-fn WaypointLogHelper__m_moveAwayFromBuilding_1__pO (this p_associatedAdvancedRTSGameLayer)
+# jsig WaypointLogHelper__m_moveAwayFromBuilding_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn WaypointLogHelper__m_moveAwayFromBuilding_1__pO__xPathFindingLayerInterface (this p_associatedAdvancedRTSGameLayer)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
     local l_associatedAdvancedRTSGameLayer : i64 = p_associatedAdvancedRTSGameLayer
     return 0:i64
-# jsig WaypointLogHelper__m_needToMove_2__pOO i64 i64 i64 -> i64
-fn WaypointLogHelper__m_needToMove_2__pOO (this p_associatedAdvancedRTSGameLayer p_unitWaypointBehavior)
+# jsig WaypointLogHelper__m_needToMove_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase i64 i64 i64 -> i64
+fn WaypointLogHelper__m_needToMove_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase (this p_associatedAdvancedRTSGameLayer p_unitWaypointBehavior)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -147,15 +147,15 @@ fn WaypointLogHelper__m_needToMove_2__pOO (this p_associatedAdvancedRTSGameLayer
     local l_associatedAdvancedRTSGameLayer : i64 = p_associatedAdvancedRTSGameLayer
     local l_unitWaypointBehavior : i64 = p_unitWaypointBehavior
     return 0:i64
-# jsig WaypointLogHelper__m_setRandomGeographicMapCellHistory_1__pO i64 i64 -> i64
-fn WaypointLogHelper__m_setRandomGeographicMapCellHistory_1__pO (this p_associatedAdvancedRTSGameLayer)
+# jsig WaypointLogHelper__m_setRandomGeographicMapCellHistory_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn WaypointLogHelper__m_setRandomGeographicMapCellHistory_1__pO__xPathFindingLayerInterface (this p_associatedAdvancedRTSGameLayer)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
     local l_associatedAdvancedRTSGameLayer : i64 = p_associatedAdvancedRTSGameLayer
     return 0:i64
-# jsig WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO i64 i64 i64 i64 -> i64
-fn WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO (this p_associatedAdvancedRTSGameLayer p_existingCurrentPathGeographicMapCellPosition p_currentPathGeographicMapCellPosition)
+# jsig WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition i64 i64 i64 i64 -> i64
+fn WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition (this p_associatedAdvancedRTSGameLayer p_existingCurrentPathGeographicMapCellPosition p_currentPathGeographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -165,8 +165,8 @@ fn WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO (this p_
     local l_existingCurrentPathGeographicMapCellPosition : i64 = p_existingCurrentPathGeographicMapCellPosition
     local l_currentPathGeographicMapCellPosition : i64 = p_currentPathGeographicMapCellPosition
     return 0:i64
-# jsig WaypointLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO i64 i64 i64 i64 -> i64
-fn WaypointLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO (this p_associatedAdvancedRTSGameLayer p_existingNextUnvisitedPathGeographicMapCellPosition p_nextUnvisitedPathGeographicMapCellPosition)
+# jsig WaypointLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition i64 i64 i64 i64 -> i64
+fn WaypointLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition (this p_associatedAdvancedRTSGameLayer p_existingNextUnvisitedPathGeographicMapCellPosition p_nextUnvisitedPathGeographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)

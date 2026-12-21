@@ -65,7 +65,7 @@ fn SelectNewView__m_view_0 (this)
         local l_existingGateways : i64 = (jm_findPaymentTypeVectorByStore_1__hS (deref l_paymentGatewayEntityInterface) (jm_getStoreName_0 (jm_getPaymentGatewayPrimaryKey_0 this)))
         if ((deref jexc) != 0:i64)
             break;
-        local l_allGatewaysLessExisting : i64 = (jm_difference_1__hO (BasicPaymentTypeUtil__s_getInstance_0) (deref l_existingGateways))
+        local l_allGatewaysLessExisting : i64 = (jm_difference_1__hO__xBasicArrayList (BasicPaymentTypeUtil__s_getInstance_0) (deref l_existingGateways))
         if ((deref jexc) != 0:i64)
             break;
         return (jm_view_0 (PaymentGatewaysView__new_2 (jm_getTransformInfoInterface_0 this) (deref l_allGatewaysLessExisting)))

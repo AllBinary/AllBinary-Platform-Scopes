@@ -145,7 +145,7 @@ fn ChangedPixelsUtil__s_generateBufferedImageChacheables_1__pO (p_imageCompariso
         jfirst_N68472 = false
         if (not (jt (jb ((deref l_index) < (jr_alen (deref l_bufferedImageCacheables))))))
             break;
-        local l_bufferedImageCacheable : i64 = (jm_remove_1__hO (deref l_poolInterface) (deref l_bufferedImageInfo))
+        local l_bufferedImageCacheable : i64 = (jm_remove_1__hO__xBufferedImageInfo (deref l_poolInterface) (deref l_bufferedImageInfo))
         if ((deref jexc) != 0:i64)
             break;
         (jr_aset (deref l_bufferedImageCacheables) (deref l_index) (deref l_bufferedImageCacheable))

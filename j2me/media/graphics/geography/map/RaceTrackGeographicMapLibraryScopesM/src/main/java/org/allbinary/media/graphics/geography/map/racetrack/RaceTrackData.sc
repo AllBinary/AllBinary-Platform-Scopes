@@ -106,8 +106,8 @@ fn RaceTrackData__new_7 (p_id p_cellWidth p_cellHeight p_miniCellWidth p_miniCel
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig RaceTrackData__m_setMapArray_1__pA i64 i64 -> i64
-fn RaceTrackData__m_setMapArray_1__pA (this p_mapArray)
+# jsig RaceTrackData__m_setMapArray_1__pA__xintAA i64 i64 -> i64
+fn RaceTrackData__m_setMapArray_1__pA__xintAA (this p_mapArray)
     returning i64
     let this = (jI this)
     let p_mapArray = (jI p_mapArray)
@@ -119,8 +119,8 @@ fn RaceTrackData__m_getMapArray_0 (this)
     returning i64
     let this = (jI this)
     return (RaceTrackData__uget_mapArray this)
-# jsig RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA i64 i64 -> i64
-fn RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA (this p_cellTypeIdToGeographicMapCellTypeArray)
+# jsig RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA__xintA i64 i64 -> i64
+fn RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA__xintA (this p_cellTypeIdToGeographicMapCellTypeArray)
     returning i64
     let this = (jI this)
     let p_cellTypeIdToGeographicMapCellTypeArray = (jI p_cellTypeIdToGeographicMapCellTypeArray)
@@ -163,8 +163,8 @@ fn RaceTrackData__m_getOverPassGeographicMapCellPositionArray_0 (this)
     returning i64
     let this = (jI this)
     return (RaceTrackData__uget_overPassGeographicMapCellPositionArray this)
-# jsig RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA i64 i64 -> i64
-fn RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA (this p_overPassGeographicMapCellPositionArray)
+# jsig RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA__xCellPositionA i64 i64 -> i64
+fn RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA__xCellPositionA (this p_overPassGeographicMapCellPositionArray)
     returning i64
     let this = (jI this)
     let p_overPassGeographicMapCellPositionArray = (jI p_overPassGeographicMapCellPositionArray)
@@ -176,8 +176,8 @@ fn RaceTrackData__m_getTileSetImage_0 (this)
     returning i64
     let this = (jI this)
     return (RaceTrackData__uget_tileSetImage this)
-# jsig RaceTrackData__m_setTileSetImage_1__pO i64 i64 -> i64
-fn RaceTrackData__m_setTileSetImage_1__pO (this p_tileSetImage)
+# jsig RaceTrackData__m_setTileSetImage_1__pO__xImage i64 i64 -> i64
+fn RaceTrackData__m_setTileSetImage_1__pO__xImage (this p_tileSetImage)
     returning i64
     let this = (jI this)
     let p_tileSetImage = (jI p_tileSetImage)
@@ -189,8 +189,8 @@ fn RaceTrackData__m_getMiniTileSetImage_0 (this)
     returning i64
     let this = (jI this)
     return (RaceTrackData__uget_miniTileSetImage this)
-# jsig RaceTrackData__m_setMiniTileSetImage_1__pO i64 i64 -> i64
-fn RaceTrackData__m_setMiniTileSetImage_1__pO (this p_miniTileSetImage)
+# jsig RaceTrackData__m_setMiniTileSetImage_1__pO__xImage i64 i64 -> i64
+fn RaceTrackData__m_setMiniTileSetImage_1__pO__xImage (this p_miniTileSetImage)
     returning i64
     let this = (jI this)
     let p_miniTileSetImage = (jI p_miniTileSetImage)
@@ -223,8 +223,8 @@ fn RaceTrackData__m_setMiniCellHeight_1__pI (this p_miniCellHeight)
     local l_miniCellHeight : i64 = p_miniCellHeight
     (RaceTrackData__uset_miniCellHeight this (deref l_miniCellHeight))
     return 0:i64
-# jsig RaceTrackData__m_setId_1__pO i64 i64 -> i64
-fn RaceTrackData__m_setId_1__pO (this p_id)
+# jsig RaceTrackData__m_setId_1__pO__xInteger i64 i64 -> i64
+fn RaceTrackData__m_setId_1__pO__xInteger (this p_id)
     returning i64
     let this = (jI this)
     let p_id = (jI p_id)

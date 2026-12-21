@@ -69,22 +69,22 @@ fn ThreadFactoryUtil__s_getInstance_0 ()
     returning i64
     (ThreadFactoryUtil__clinit)
     return (ThreadFactoryUtil__sget_instance)
-# jsig ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO i64 i64 -> i64
-fn ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO (this p_runnable)
+# jsig ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO__xGameCanvasRunnableInterface i64 i64 -> i64
+fn ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO__xGameCanvasRunnableInterface (this p_runnable)
     returning i64
     let this = (jI this)
     let p_runnable = (jI p_runnable)
     local l_runnable : i64 = p_runnable
-    return (jm_getInstanceType_2__hOI this (deref l_runnable) (jm_getType_0 (deref l_runnable)))
-# jsig ThreadFactoryUtil__m_getInstanceForRunnable_1__pO i64 i64 -> i64
-fn ThreadFactoryUtil__m_getInstanceForRunnable_1__pO (this p_runnable)
+    return (jm_getInstanceType_2__hOI__xGameCanvasRunnableInterface_int this (deref l_runnable) (jm_getType_0 (deref l_runnable)))
+# jsig ThreadFactoryUtil__m_getInstanceForRunnable_1__pO__xABRunnable i64 i64 -> i64
+fn ThreadFactoryUtil__m_getInstanceForRunnable_1__pO__xABRunnable (this p_runnable)
     returning i64
     let this = (jI this)
     let p_runnable = (jI p_runnable)
     local l_runnable : i64 = p_runnable
-    return (jm_getInstanceType_2__hOI this (deref l_runnable) (jm_getType_0 (deref l_runnable)))
-# jsig ThreadFactoryUtil__m_getInstanceType_2__pOI i64 i64 i64 -> i64
-fn ThreadFactoryUtil__m_getInstanceType_2__pOI (this p_runnable p_type)
+    return (jm_getInstanceType_2__hOI__xABRunnable_int this (deref l_runnable) (jm_getType_0 (deref l_runnable)))
+# jsig ThreadFactoryUtil__m_getInstanceType_2__pOI__xRunnable_int i64 i64 i64 -> i64
+fn ThreadFactoryUtil__m_getInstanceType_2__pOI__xRunnable_int (this p_runnable p_type)
     returning i64
     let this = (jI this)
     let p_runnable = (jI p_runnable)
@@ -99,24 +99,24 @@ fn ThreadFactoryUtil__m_getInstanceType_2__pOI (this p_runnable p_type)
             local l_demoGameSingleThreadStartRunnable : i64 = (RunnableCanvasSingleThreadStartRunnable__new_1 (deref l_runnable))
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "Using Pseudo Thread for DemoCanvas/AllBinaryGameCanvas under PlayN/HTML5: ")) (jm_toString_1__hO (StringUtil__s_getInstance_0) (deref l_runnable)))) this (jgetf_CONSTRUCTOR (deref l_commonStrings)))
+            (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "Using Pseudo Thread for DemoCanvas/AllBinaryGameCanvas under PlayN/HTML5: ")) (jm_toString_1__hO__xRunnable (StringUtil__s_getInstance_0) (deref l_runnable)))) this (jgetf_CONSTRUCTOR (deref l_commonStrings)))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             local l_primaryThreadPool : i64 = (PrimaryThreadPool__s_getInstance_0)
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            (jm_runTask_1__hO (deref l_primaryThreadPool) (deref l_demoGameSingleThreadStartRunnable))
+            (jm_runTask_1__hO__xRunnableCanvasSingleThreadStartRunnable (deref l_primaryThreadPool) (deref l_demoGameSingleThreadStartRunnable))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
         else
-            (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "Using Pseudo Thread for Runnable under PlayN/HTML5: ")) (jm_toString_1__hO (StringUtil__s_getInstance_0) (deref l_runnable)))) this (jgetf_CONSTRUCTOR (deref l_commonStrings)))
+            (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "Using Pseudo Thread for Runnable under PlayN/HTML5: ")) (jm_toString_1__hO__xRunnable (StringUtil__s_getInstance_0) (deref l_runnable)))) this (jgetf_CONSTRUCTOR (deref l_commonStrings)))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             local l_primaryThreadPool : i64 = (PrimaryThreadPool__s_getInstance_0)
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            (jm_runTask_1__hO (deref l_primaryThreadPool) (deref l_runnable))
+            (jm_runTask_1__hO__xRunnable (deref l_primaryThreadPool) (deref l_runnable))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -128,8 +128,8 @@ fn ThreadFactoryUtil__m_getInstanceType_2__pOI (this p_runnable p_type)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_thread)
-# jsig ThreadFactoryUtil__m_start_1__pO i64 i64 -> i64
-fn ThreadFactoryUtil__m_start_1__pO (this p_thread)
+# jsig ThreadFactoryUtil__m_start_1__pO__xThread i64 i64 -> i64
+fn ThreadFactoryUtil__m_start_1__pO__xThread (this p_thread)
     returning i64
     let this = (jI this)
     let p_thread = (jI p_thread)

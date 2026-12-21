@@ -55,8 +55,8 @@ fn LayerProcessor__new_1 (p_layerManager)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig LayerProcessor__m_processAt_3__pOOI i64 i64 i64 i64 -> i64
-fn LayerProcessor__m_processAt_3__pOOI (this p_allBinaryLayerManager p_layerInterface p_index)
+# jsig LayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int i64 i64 i64 i64 -> i64
+fn LayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int (this p_allBinaryLayerManager p_layerInterface p_index)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)
@@ -69,8 +69,8 @@ fn LayerProcessor__m_processAt_3__pOOI (this p_allBinaryLayerManager p_layerInte
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig LayerProcessor__m_isProcessorLayer_1__pO i64 i64 -> i64
-fn LayerProcessor__m_isProcessorLayer_1__pO (this p_layerInterface)
+# jsig LayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer i64 i64 -> i64
+fn LayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer (this p_layerInterface)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)
@@ -84,8 +84,8 @@ fn LayerProcessor__m_getLayerManager_0 (this)
     returning i64
     let this = (jI this)
     return (LayerProcessor__uget_layerManager this)
-# jsig LayerProcessor__m_process_1__pO i64 i64 -> i64
-fn LayerProcessor__m_process_1__pO (this p_allBinaryLayerManager)
+# jsig LayerProcessor__m_process_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn LayerProcessor__m_process_1__pO__xAllBinaryLayerManager (this p_allBinaryLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)
@@ -97,15 +97,15 @@ fn LayerProcessor__m_process_1__pO (this p_allBinaryLayerManager)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N69925 : bool = true
+    local jfirst_N69946 : bool = true
     loop ()
-        if (not (deref jfirst_N69925))
+        if (not (deref jfirst_N69946))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N69925 = false
+        jfirst_N69946 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
-        (jm_processAt_3__hOOI this (deref l_allBinaryLayerManager) (jm_getLayerAt_1__hI (deref l_layerManager) (deref l_index)) (deref l_index))
+        (jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int this (deref l_allBinaryLayerManager) (jm_getLayerAt_1__hI (deref l_layerManager) (deref l_index)) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

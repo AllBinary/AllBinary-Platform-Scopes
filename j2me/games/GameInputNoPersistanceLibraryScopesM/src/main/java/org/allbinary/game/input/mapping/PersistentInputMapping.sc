@@ -111,8 +111,8 @@ fn PersistentInputMapping__m_getDefault_0 (this)
     returning i64
     let this = (jI this)
     return (InputToGameKeyMapping__s_getNullInstance_0)
-# jsig PersistentInputMapping__m_setDefault_1__pO i64 i64 -> i64
-fn PersistentInputMapping__m_setDefault_1__pO (this p_abeClientInformation)
+# jsig PersistentInputMapping__m_setDefault_1__pO__xAbeClientInformationInterface i64 i64 -> i64
+fn PersistentInputMapping__m_setDefault_1__pO__xAbeClientInformationInterface (this p_abeClientInformation)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -123,25 +123,25 @@ fn PersistentInputMapping__m_setDefault_1__pO (this p_abeClientInformation)
     (jm_addMapping_1__hO (jm_getInputMapping_0 this) (jm_getDefault_0 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_save_1__hO this (deref l_abeClientInformation))
+    (jm_save_1__hO__xAbeClientInformationInterface this (deref l_abeClientInformation))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PersistentInputMapping__m_update_1__pO i64 i64 -> i64
-fn PersistentInputMapping__m_update_1__pO (this p_abeClientInformation)
+# jsig PersistentInputMapping__m_update_1__pO__xAbeClientInformationInterface i64 i64 -> i64
+fn PersistentInputMapping__m_update_1__pO__xAbeClientInformationInterface (this p_abeClientInformation)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
     local l_abeClientInformation : i64 = p_abeClientInformation
-    (jm_deleteAll_1__hO (PersistentInputMapping__uget_inputPersistance this) (deref l_abeClientInformation))
+    (jm_deleteAll_1__hO__xAbeClientInformationInterface (PersistentInputMapping__uget_inputPersistance this) (deref l_abeClientInformation))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_save_1__hO this (deref l_abeClientInformation))
+    (jm_save_1__hO__xAbeClientInformationInterface this (deref l_abeClientInformation))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PersistentInputMapping__m_save_1__pO i64 i64 -> i64
-fn PersistentInputMapping__m_save_1__pO (this p_abeClientInformation)
+# jsig PersistentInputMapping__m_save_1__pO__xAbeClientInformationInterface i64 i64 -> i64
+fn PersistentInputMapping__m_save_1__pO__xAbeClientInformationInterface (this p_abeClientInformation)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -158,8 +158,8 @@ fn PersistentInputMapping__m_save_1__pO (this p_abeClientInformation)
             return 0:i64
         _;
     return 0:i64
-# jsig PersistentInputMapping__m_init_1__pO i64 i64 -> i64
-fn PersistentInputMapping__m_init_1__pO (this p_abeClientInformation)
+# jsig PersistentInputMapping__m_init_1__pO__xAbeClientInformationInterface i64 i64 -> i64
+fn PersistentInputMapping__m_init_1__pO__xAbeClientInformationInterface (this p_abeClientInformation)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -168,7 +168,7 @@ fn PersistentInputMapping__m_init_1__pO (this p_abeClientInformation)
     if ((deref jexc) != 0:i64)
         return 0:i64
     loop ()
-        (jm_loadAll_1__hO (PersistentInputMapping__uget_inputPersistance this) (deref l_abeClientInformation))
+        (jm_loadAll_1__hO__xAbeClientInformationInterface (PersistentInputMapping__uget_inputPersistance this) (deref l_abeClientInformation))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -178,13 +178,13 @@ fn PersistentInputMapping__m_init_1__pO (this p_abeClientInformation)
         (PreLogUtil__s_putOE_4__hSOSU (jgetf_EXCEPTION (PersistentInputMapping__uget_commonStrings this)) this (jgetf_INIT (PersistentInputMapping__uget_commonStrings this)) (deref l_e))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_deleteRecoreStore_1__hO (PersistentInputMapping__uget_inputPersistance this) (deref l_abeClientInformation))
+        (jm_deleteRecoreStore_1__hO__xAbeClientInformationInterface (PersistentInputMapping__uget_inputPersistance this) (deref l_abeClientInformation))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_setDefault_1__hO this (deref l_abeClientInformation))
+        (jm_setDefault_1__hO__xAbeClientInformationInterface this (deref l_abeClientInformation))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_loadAll_1__hO (PersistentInputMapping__uget_inputPersistance this) (deref l_abeClientInformation))
+        (jm_loadAll_1__hO__xAbeClientInformationInterface (PersistentInputMapping__uget_inputPersistance this) (deref l_abeClientInformation))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -202,12 +202,12 @@ fn PersistentInputMapping__m_init_1__pO (this p_abeClientInformation)
     local l_mappedToInput : i64 = 0:i64
     local l_gameActionInput : i64 = 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N72047 : bool = true
+    local jfirst_N72090 : bool = true
     loop ()
-        if (not (deref jfirst_N72047))
+        if (not (deref jfirst_N72090))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N72047 = false
+        jfirst_N72090 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_hashtable = (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index))
@@ -217,15 +217,15 @@ fn PersistentInputMapping__m_init_1__pO (this p_abeClientInformation)
         if ((deref jexc) != 0:i64)
             break;
         loop ()
-            if (jt (jm_hasMoreElements_1__hO (PersistentInputMapping__uget_enumerationUtil this) (deref l_enumeration)))
-                l_mappedToInput = (jm_nextElement_1__hO (PersistentInputMapping__uget_enumerationUtil this) (deref l_enumeration))
+            if (jt (jm_hasMoreElements_1__hO__xEnumeration (PersistentInputMapping__uget_enumerationUtil this) (deref l_enumeration)))
+                l_mappedToInput = (jm_nextElement_1__hO__xEnumeration (PersistentInputMapping__uget_enumerationUtil this) (deref l_enumeration))
                 if ((deref jexc) != 0:i64)
                     break;
-                l_gameActionInput = (jm_get_1__hO (deref l_hashtable) (deref l_mappedToInput))
+                l_gameActionInput = (jm_get_1__hO__xInput (deref l_hashtable) (deref l_mappedToInput))
                 if ((deref jexc) != 0:i64)
                     break;
                 l_totalMappedTo = (ji ((deref l_totalMappedTo) + 1:i64))
-                (jm_add_2__hOO (jm_getInputMapping_0 this) (deref l_gameActionInput) (deref l_mappedToInput))
+                (jm_add_2__hOO__xInput_Input (jm_getInputMapping_0 this) (deref l_gameActionInput) (deref l_mappedToInput))
                 if ((deref jexc) != 0:i64)
                     break;
                 repeat;
@@ -255,8 +255,8 @@ fn PersistentInputMapping__m_init_1__pO (this p_abeClientInformation)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO i64 i64 -> i64
-fn PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO (this p_inputMappingEventListenerInterface)
+# jsig PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO__xInputMappingEventListenerInterface i64 i64 -> i64
+fn PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO__xInputMappingEventListenerInterface (this p_inputMappingEventListenerInterface)
     returning i64
     let this = (jI this)
     let p_inputMappingEventListenerInterface = (jI p_inputMappingEventListenerInterface)
@@ -273,8 +273,8 @@ fn PersistentInputMapping__m_getInputMapping_0 (this)
     returning i64
     let this = (jI this)
     return (PersistentInputMapping__uget_inputMapping this)
-# jsig PersistentInputMapping__m_isDelete_1__pO i64 i64 -> i64
-fn PersistentInputMapping__m_isDelete_1__pO (this p_input)
+# jsig PersistentInputMapping__m_isDelete_1__pO__xInput i64 i64 -> i64
+fn PersistentInputMapping__m_isDelete_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
@@ -283,8 +283,8 @@ fn PersistentInputMapping__m_isDelete_1__pO (this p_input)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PersistentInputMapping__m_isSystemInput_1__pO i64 i64 -> i64
-fn PersistentInputMapping__m_isSystemInput_1__pO (this p_input)
+# jsig PersistentInputMapping__m_isSystemInput_1__pO__xInput i64 i64 -> i64
+fn PersistentInputMapping__m_isSystemInput_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)

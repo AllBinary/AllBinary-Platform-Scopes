@@ -58,22 +58,22 @@ fn FileItemUtil__s_getInstance_0 ()
     returning i64
     (FileItemUtil__clinit)
     return (FileItemUtil__sget_instance)
-# jsig FileItemUtil__m_getString_1__pA i64 i64 -> i64
-fn FileItemUtil__m_getString_1__pA (this p_byteArray)
+# jsig FileItemUtil__m_getString_1__pA__xbyteA i64 i64 -> i64
+fn FileItemUtil__m_getString_1__pA__xbyteA (this p_byteArray)
     returning i64
     let this = (jI this)
     let p_byteArray = (jI p_byteArray)
     local l_byteArray : i64 = p_byteArray
     return (jr_newString1 (deref l_byteArray))
-# jsig FileItemUtil__m_getString_1__pO i64 i64 -> i64
-fn FileItemUtil__m_getString_1__pO (this p_fileItem)
+# jsig FileItemUtil__m_getString_1__pO__xFileItemStream i64 i64 -> i64
+fn FileItemUtil__m_getString_1__pO__xFileItemStream (this p_fileItem)
     returning i64
     let this = (jI this)
     let p_fileItem = (jI p_fileItem)
     local l_fileItem : i64 = p_fileItem
-    return (jr_newString1 (jm_getBytes_1__hO this (deref l_fileItem)))
-# jsig FileItemUtil__m_getBytes_1__pO i64 i64 -> i64
-fn FileItemUtil__m_getBytes_1__pO (this p_fileItem)
+    return (jr_newString1 (jm_getBytes_1__hO__xFileItemStream this (deref l_fileItem)))
+# jsig FileItemUtil__m_getBytes_1__pO__xFileItemStream i64 i64 -> i64
+fn FileItemUtil__m_getBytes_1__pO__xFileItemStream (this p_fileItem)
     returning i64
     let this = (jI this)
     let p_fileItem = (jI p_fileItem)
@@ -115,16 +115,16 @@ fn FileItemUtil__m_getBytes_1__pO (this p_fileItem)
             if ((deref jexc) != 0:i64)
                 break;
             _;
-        l_outputStream = (jm_get_3__hOOA (deref l_streamUtil) (deref l_inputStream) (deref l_outputStream) (jr_newArray 16384:i64))
+        l_outputStream = (jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA (deref l_streamUtil) (deref l_inputStream) (deref l_outputStream) (jr_newArray 16384:i64))
         if ((deref jexc) != 0:i64)
             break;
         return (jm_toByteArray_0 (deref l_outputStream))
     local jsave_N70239 : i64 = (deref jexc)
     jexc = 0:i64
-    (jm_close_1__hO (deref l_streamUtil) (deref l_outputStream))
+    (jm_close_1__hO__xByteArrayOutputStream (deref l_streamUtil) (deref l_outputStream))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_close_1__hO (deref l_streamUtil) (deref l_inputStream))
+    (jm_close_1__hO__xInputStream (deref l_streamUtil) (deref l_inputStream))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if ((deref jexc) == 0:i64)
@@ -133,15 +133,15 @@ fn FileItemUtil__m_getBytes_1__pO (this p_fileItem)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig FileItemUtil__m_write_2__pOO i64 i64 i64 -> i64
-fn FileItemUtil__m_write_2__pOO (this p_fileItem p_file)
+# jsig FileItemUtil__m_write_2__pOO__xFileItem_AbFile i64 i64 i64 -> i64
+fn FileItemUtil__m_write_2__pOO__xFileItem_AbFile (this p_fileItem p_file)
     returning i64
     let this = (jI this)
     let p_fileItem = (jI p_fileItem)
     let p_file = (jI p_file)
     local l_fileItem : i64 = p_fileItem
     local l_file : i64 = p_file
-    (jm_write_1__hU (deref l_fileItem) (AbFileNativeUtil__s_get_1__hO (deref l_file)))
+    (jm_write_1__hU (deref l_fileItem) (AbFileNativeUtil__s_get_1__hO__xAbFile (deref l_file)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

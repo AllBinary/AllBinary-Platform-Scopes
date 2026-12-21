@@ -60,8 +60,8 @@ fn OrderItemsEntity__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig OrderItemsEntity__m_insert_2__pSO i64 i64 i64 -> i64
-fn OrderItemsEntity__m_insert_2__pSO (this p_userName p_order)
+# jsig OrderItemsEntity__m_insert_2__pSO__xString_OrderInterface i64 i64 i64 -> i64
+fn OrderItemsEntity__m_insert_2__pSO__xString_OrderInterface (this p_userName p_order)
     returning i64
     let this = (jI this)
     let p_userName = (jI p_userName)
@@ -92,12 +92,12 @@ fn OrderItemsEntity__m_insert_2__pSO (this p_userName p_order)
             break;
         local l_itemsSize : i64 = (jr_alen (deref l_itemsArray))
         local l_i : i64 = 0:i64
-        local jfirst_N79454 : bool = true
+        local jfirst_N79556 : bool = true
         loop ()
-            if (not (deref jfirst_N79454))
+            if (not (deref jfirst_N79556))
                 l_i = (ji ((deref l_i) + 1:i64))
                 _;
-            jfirst_N79454 = false
+            jfirst_N79556 = false
             if (not (jt (jb ((deref l_i) < (deref l_itemsSize)))))
                 break;
             local l_item : i64 = (jr_aget (deref l_itemsArray) (deref l_i))
@@ -238,7 +238,7 @@ fn OrderItemsEntity__m_insert_2__pSO (this p_userName p_order)
             (jm_add_1__hS (deref l_vector) (deref l_ZERO_STRING))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_insert_1__hO this (deref l_vector))
+            (jm_insert_1__hO__xBasicArrayList this (deref l_vector))
             if ((deref jexc) != 0:i64)
                 break;
             repeat;
@@ -288,7 +288,7 @@ fn OrderItemsEntity__m_setStatus_3__pSSS (this p_orderId p_groupId p_status)
         (jm_put_2__hSS (deref l_updateHashMap) (OrderHistoryData__sget_STATUS) (deref l_status))
         if ((deref jexc) != 0:i64)
             break;
-        (AbSqlBean__m_updateWhere_2__hOO this (deref l_whereHashMap) (deref l_updateHashMap))
+        (AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap this (deref l_whereHashMap) (deref l_updateHashMap))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -318,12 +318,12 @@ fn OrderItemsEntity__m_isEverythingShipped_1__pS (this p_orderId)
         if ((deref jexc) != 0:i64)
             break;
         local l_index : i64 = 0:i64
-        local jfirst_N82294 : bool = true
+        local jfirst_N82396 : bool = true
         loop ()
-            if (not (deref jfirst_N82294))
+            if (not (deref jfirst_N82396))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N82294 = false
+            jfirst_N82396 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             local l_status : i64 = (jm_get_1__hI (deref l_itemStatusVector) (deref l_index))
@@ -363,7 +363,7 @@ fn OrderItemsEntity__m_getBasketReview_1__pS (this p_orderId)
         (jm_put_2__hSS (deref l_keyValues) (OrderData__sget_ID) (deref l_orderId))
         if ((deref jexc) != 0:i64)
             break;
-        local l_items : i64 = (AbSqlBean__m_getRows_1__hO this (deref l_keyValues))
+        local l_items : i64 = (AbSqlBean__m_getRows_1__hO__xHashMap this (deref l_keyValues))
         if ((deref jexc) != 0:i64)
             break;
         local l_entryData : i64 = (EntryData__s_getInstance_0)
@@ -378,12 +378,12 @@ fn OrderItemsEntity__m_getBasketReview_1__pS (this p_orderId)
                 break;
             local l_itemsSize : i64 = (jr_alen (deref l_itemsArray))
             local l_i : i64 = 0:i64
-            local jfirst_N83165 : bool = true
+            local jfirst_N83267 : bool = true
             loop ()
-                if (not (deref jfirst_N83165))
+                if (not (deref jfirst_N83267))
                     l_i = (ji ((deref l_i) + 1:i64))
                     _;
-                jfirst_N83165 = false
+                jfirst_N83267 = false
                 if (not (jt (jb ((deref l_i) < (deref l_itemsSize)))))
                     break;
                 local l_itemHashMap : i64 = (jr_aget (deref l_itemsArray) (deref l_i))
@@ -416,7 +416,7 @@ fn OrderItemsEntity__m_getBasketReview_1__pS (this p_orderId)
                 local l_item : i64 = (Item__new_1 (deref l_itemHashMap))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_addItem_1__hO (deref l_basketReview) (deref l_item))
+                (jm_addItem_1__hO__xItem (deref l_basketReview) (deref l_item))
                 if ((deref jexc) != 0:i64)
                     break;
                 repeat;
@@ -734,13 +734,13 @@ fn OrderItemsEntity__m_dropTable_0 (this)
     returning i64
     let this = (jI this)
     return (AbSqlBean__m_dropTable_0 this)
-# jsig OrderItemsEntity__m_insert_1__pO i64 i64 -> i64
-fn OrderItemsEntity__m_insert_1__pO (this p_values)
+# jsig OrderItemsEntity__m_insert_1__pO__xBasicArrayList i64 i64 -> i64
+fn OrderItemsEntity__m_insert_1__pO__xBasicArrayList (this p_values)
     returning i64
     let this = (jI this)
     let p_values = (jI p_values)
     local l_values : i64 = p_values
-    (AbSqlBean__m_insert_1__hO this (deref l_values))
+    (AbSqlBean__m_insert_1__hO__xBasicArrayList this (deref l_values))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

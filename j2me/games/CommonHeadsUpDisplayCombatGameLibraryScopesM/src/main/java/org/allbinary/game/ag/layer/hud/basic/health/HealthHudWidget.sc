@@ -154,13 +154,13 @@ fn HealthHudWidget__m_onHealthChange_0 (this)
             _;
         _;
     return 0:i64
-# jsig HealthHudWidget__m_paint_1__pO i64 i64 -> i64
-fn HealthHudWidget__m_paint_1__pO (this p_graphics)
+# jsig HealthHudWidget__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn HealthHudWidget__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_process_1__hO (HealthHudWidget__uget_myFontProcessor this) (deref l_graphics))
+    (jm_process_1__hO__xGraphics (HealthHudWidget__uget_myFontProcessor this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
@@ -173,7 +173,7 @@ fn HealthHudWidget__m_paint_1__pO (this p_graphics)
         if (not (jt (jb ((deref l_index) < (HealthHudWidget__uget_max this)))))
             break;
         if (jt (jm_isTime_1__hL (HealthHudWidget__uget_timeDelayHelper this) (jgetf_startTime (HealthHudWidget__uget_gameTickTimeDelayHelper this))))
-            (jm_paintXY_3__hOII (HealthHudWidget__uget_animationInterface this) (deref l_graphics) (jr_aget (HealthHudWidget__uget_xArray this) (deref l_index)) (jm_getY_0 this))
+            (jm_paintXY_3__hOII__xGraphics_int_int (HealthHudWidget__uget_animationInterface this) (deref l_graphics) (jr_aget (HealthHudWidget__uget_xArray this) (deref l_index)) (jm_getY_0 this))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -181,8 +181,8 @@ fn HealthHudWidget__m_paint_1__pO (this p_graphics)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig HealthHudWidget__m_paintThreed_1__pO i64 i64 -> i64
-fn HealthHudWidget__m_paintThreed_1__pO (this p_graphics)
+# jsig HealthHudWidget__m_paintThreed_1__pO__xGraphics i64 i64 -> i64
+fn HealthHudWidget__m_paintThreed_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

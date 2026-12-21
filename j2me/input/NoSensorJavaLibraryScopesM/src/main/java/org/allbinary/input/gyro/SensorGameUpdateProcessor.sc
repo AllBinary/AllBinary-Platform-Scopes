@@ -50,8 +50,8 @@ fn SensorGameUpdateProcessor__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig SensorGameUpdateProcessor__m_setInputSensor_1__pO i64 i64 -> i64
-fn SensorGameUpdateProcessor__m_setInputSensor_1__pO (this p_inputSensor)
+# jsig SensorGameUpdateProcessor__m_setInputSensor_1__pO__xAllBinarySensor i64 i64 -> i64
+fn SensorGameUpdateProcessor__m_setInputSensor_1__pO__xAllBinarySensor (this p_inputSensor)
     returning i64
     let this = (jI this)
     let p_inputSensor = (jI p_inputSensor)
@@ -63,15 +63,15 @@ fn SensorGameUpdateProcessor__m_getInputSensor_0 (this)
     returning i64
     let this = (jI this)
     return (SensorGameUpdateProcessor__uget_inputSensor this)
-# jsig SensorGameUpdateProcessor__m_process_1__pO i64 i64 -> i64
-fn SensorGameUpdateProcessor__m_process_1__pO (this p_anyType)
+# jsig SensorGameUpdateProcessor__m_process_1__pO__xAny i64 i64 -> i64
+fn SensorGameUpdateProcessor__m_process_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
     local l_anyType : i64 = p_anyType
     return 0:i64
-# jsig SensorGameUpdateProcessor__m_sendNotifications_1__pO i64 i64 -> i64
-fn SensorGameUpdateProcessor__m_sendNotifications_1__pO (this p_anyType)
+# jsig SensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny i64 i64 -> i64
+fn SensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)

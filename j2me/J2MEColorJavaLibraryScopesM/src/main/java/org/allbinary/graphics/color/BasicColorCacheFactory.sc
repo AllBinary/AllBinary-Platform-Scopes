@@ -70,30 +70,30 @@ fn BasicColorCacheFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BasicColorCacheFactory__m_add_1__pO i64 i64 -> i64
-fn BasicColorCacheFactory__m_add_1__pO (this p_basicDefaultColor)
+# jsig BasicColorCacheFactory__m_add_1__pO__xBasicColor i64 i64 -> i64
+fn BasicColorCacheFactory__m_add_1__pO__xBasicColor (this p_basicDefaultColor)
     returning i64
     let this = (jI this)
     let p_basicDefaultColor = (jI p_basicDefaultColor)
     local l_basicDefaultColor : i64 = p_basicDefaultColor
-    (jm_put_2__hOO (BasicColorCacheFactory__uget_hashtable this) (Integer__new_1 (jm_intValue_0 (deref l_basicDefaultColor))) (deref l_basicDefaultColor))
+    (jm_put_2__hOO__xInteger_BasicColor (BasicColorCacheFactory__uget_hashtable this) (Integer__new_1 (jm_intValue_0 (deref l_basicDefaultColor))) (deref l_basicDefaultColor))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicColorCacheFactory__m_getAndOrCreate_1__pO i64 i64 -> i64
-fn BasicColorCacheFactory__m_getAndOrCreate_1__pO (this p_integer)
+# jsig BasicColorCacheFactory__m_getAndOrCreate_1__pO__xInteger i64 i64 -> i64
+fn BasicColorCacheFactory__m_getAndOrCreate_1__pO__xInteger (this p_integer)
     returning i64
     let this = (jI this)
     let p_integer = (jI p_integer)
     local l_integer : i64 = p_integer
-    local l_basicColor : i64 = (jm_get_1__hO (BasicColorCacheFactory__uget_hashtable this) (deref l_integer))
+    local l_basicColor : i64 = (jm_get_1__hO__xInteger (BasicColorCacheFactory__uget_hashtable this) (deref l_integer))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_basicColor) == 0:i64)))
         l_basicColor = (jm_createInstance_1__hI (BasicColorFactory__s_getInstance_0) (jm_intValue_0 (deref l_integer)))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_put_2__hOO (BasicColorCacheFactory__uget_hashtable this) (deref l_integer) (deref l_basicColor))
+        (jm_put_2__hOO__xInteger_BasicColor (BasicColorCacheFactory__uget_hashtable this) (deref l_integer) (deref l_basicColor))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;

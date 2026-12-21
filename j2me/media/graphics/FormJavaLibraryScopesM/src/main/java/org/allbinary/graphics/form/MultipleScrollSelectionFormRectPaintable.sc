@@ -52,13 +52,13 @@ fn MultipleScrollSelectionFormRectPaintable__new_1 (p_multipleScrollSelectionFor
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig MultipleScrollSelectionFormRectPaintable__m_paint_1__pO i64 i64 -> i64
-fn MultipleScrollSelectionFormRectPaintable__m_paint_1__pO (this p_graphics)
+# jsig MultipleScrollSelectionFormRectPaintable__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn MultipleScrollSelectionFormRectPaintable__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_fillRect_1__hO (MultipleScrollSelectionFormRectPaintable__uget_multipleScrollSelectionForm this) (deref l_graphics))
+    (jm_fillRect_1__hO__xGraphics (MultipleScrollSelectionFormRectPaintable__uget_multipleScrollSelectionForm this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

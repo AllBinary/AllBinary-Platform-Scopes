@@ -55,8 +55,8 @@ fn GameFeatureItemCommandListener__new_1 (p_gameOptionsForm)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig GameFeatureItemCommandListener__m_commandAction_2__pOO i64 i64 i64 -> i64
-fn GameFeatureItemCommandListener__m_commandAction_2__pOO (this p_command p_item)
+# jsig GameFeatureItemCommandListener__m_commandAction_2__pOO__xCommand_LcduiItem i64 i64 i64 -> i64
+fn GameFeatureItemCommandListener__m_commandAction_2__pOO__xCommand_LcduiItem (this p_command p_item)
     returning i64
     let this = (jI this)
     let p_command = (jI p_command)

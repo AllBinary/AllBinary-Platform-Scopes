@@ -284,7 +284,7 @@ fn AllBinaryGameCanvas__init_5 (this p_commandListener p_gameLayerManager p_high
     if ((deref jexc) != 0:i64)
         return 0:i64
     (AllBinaryGameCanvas__uset_gameInitializationInterfaceFactoryInterface this (deref l_gameInitializationInterfaceFactoryInterface))
-    (jm_init_2__hOZ this (deref l_gameLayerManager) (deref l_buffered))
+    (jm_init_2__hOZ__xAllBinaryGameLayerManager_boolean this (deref l_gameLayerManager) (deref l_buffered))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (AllBinaryGameCanvas__uset_highScoresFactoryInterface this (deref l_highScoresFactoryInterface))
@@ -331,8 +331,8 @@ fn AllBinaryGameCanvas__new_5 (p_commandListener p_gameLayerManager p_highScores
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AllBinaryGameCanvas__m_updateMeasurement_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_updateMeasurement_1__pO (this p_graphics)
+# jsig AllBinaryGameCanvas__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn AllBinaryGameCanvas__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -341,13 +341,13 @@ fn AllBinaryGameCanvas__m_updateMeasurement_1__pO (this p_graphics)
         local l_font : i64 = (jm_getFont_0 (deref l_graphics))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_putF_3__hSOS (AllBinaryGameCanvas__uget_logUtil this) (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_START (AllBinaryGameCanvas__uget_commonStrings this))) (jgetf_FD_WIDTH (AllBinaryGameCanvas__uget_canvasStrings this))) (MyFontProcessor__s_defaultCharWidth_1__hO (deref l_font))) (jgetf_FD_HEIGHT (AllBinaryGameCanvas__uget_canvasStrings this))) (jm_getHeight_0 (deref l_font)))) this (jgetf_UPDATE_MEASUREMENT (AllBinaryGameCanvas__uget_canvasStrings this)))
+        (jm_putF_3__hSOS (AllBinaryGameCanvas__uget_logUtil this) (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_START (AllBinaryGameCanvas__uget_commonStrings this))) (jgetf_FD_WIDTH (AllBinaryGameCanvas__uget_canvasStrings this))) (MyFontProcessor__s_defaultCharWidth_1__hO__xFont (deref l_font))) (jgetf_FD_HEIGHT (AllBinaryGameCanvas__uget_canvasStrings this))) (jm_getHeight_0 (deref l_font)))) this (jgetf_UPDATE_MEASUREMENT (AllBinaryGameCanvas__uget_canvasStrings this)))
         if ((deref jexc) != 0:i64)
             break;
         (AllBinaryGameCanvas__uset_fontHeightP this (jm_getHeight_0 (deref l_font)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_updateMeasurement_1__hO (AllBinaryGameCanvas__uget_myFormUtil this) (deref l_graphics))
+        (jm_updateMeasurement_1__hO__xGraphics (AllBinaryGameCanvas__uget_myFormUtil this) (deref l_graphics))
         if ((deref jexc) != 0:i64)
             break;
         local l_popupMenuRectangle : i64 = (jm_getPopupMenuRectangle_0 (AllBinaryGameCanvas__uget_myFormUtil this))
@@ -356,14 +356,14 @@ fn AllBinaryGameCanvas__m_updateMeasurement_1__pO (this p_graphics)
         local l_basicPopupMenuPaintable : i64 = (jm_getOpenMenuPaintable_0 this)
         if ((deref jexc) != 0:i64)
             break;
-        (jm_init_1__hO (deref l_basicPopupMenuPaintable) (deref l_popupMenuRectangle))
+        (jm_init_1__hO__xRectangle (deref l_basicPopupMenuPaintable) (deref l_popupMenuRectangle))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((jm_getPopupMenuInputProcessor_0 this) != (NoMenuInputProcessor__s_getInstance_0))))
             local l_popupMenuInputProcessor : i64 = (jm_getPopupMenuInputProcessor_0 this)
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_init_1__hO (deref l_popupMenuInputProcessor) (deref l_popupMenuRectangle))
+            (jm_init_1__hO__xRectangle (deref l_popupMenuInputProcessor) (deref l_popupMenuRectangle))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -401,8 +401,8 @@ fn AllBinaryGameCanvas__m_setCurrentThread_0 (this)
             return 0:i64
         _;
     return 0:i64
-# jsig AllBinaryGameCanvas__m_onEvent_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_onEvent_1__pO (this p_eventObject)
+# jsig AllBinaryGameCanvas__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn AllBinaryGameCanvas__m_onEvent_1__pO__xAllBinaryEventObject (this p_eventObject)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
@@ -411,8 +411,8 @@ fn AllBinaryGameCanvas__m_onEvent_1__pO (this p_eventObject)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO (this p_displayChangeEvent)
+# jsig AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent i64 i64 -> i64
+fn AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent (this p_displayChangeEvent)
     returning i64
     let this = (jI this)
     let p_displayChangeEvent = (jI p_displayChangeEvent)
@@ -436,8 +436,8 @@ fn AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO (this p_displayChangeEvent)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO (this p_displayChangeEvent)
+# jsig AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO__xDisplayChangeEvent i64 i64 -> i64
+fn AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO__xDisplayChangeEvent (this p_displayChangeEvent)
     returning i64
     let this = (jI this)
     let p_displayChangeEvent = (jI p_displayChangeEvent)
@@ -448,7 +448,7 @@ fn AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO (this p_displayChangeEvent)
     local l_rectangle : i64 = (jm_createFormRectangle_0 (AllBinaryGameCanvas__uget_formUtil this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_init_2__hOO (AllBinaryGameCanvas__uget_menuForm this) (deref l_rectangle) (deref l_formType))
+    (jm_init_2__hOO__xRectangle_FormType (AllBinaryGameCanvas__uget_menuForm this) (deref l_rectangle) (deref l_formType))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((AllBinaryGameCanvas__uget_currentTouchInputFactory this) != (NoButtonsTouchInputFactory__s_getInstance_0))))
@@ -490,10 +490,10 @@ fn AllBinaryGameCanvas__m_initPopupMenu_0 (this)
         if ((deref jexc) != 0:i64)
             return 0:i64
         if (jt (jm_isFeature_1__hU (deref l_features) (jgetf_TOUCH_ENABLED (AllBinaryGameCanvas__uget_touchFeatureFactory this))))
-            (jm_setOpenMenuPaintable_1__hO this (BasicPopupMenuPaintable__new_3 (deref l_popupMenuRectangle) (jm_getBackgroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager this)) (jm_getForegroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager this))))
+            (jm_setOpenMenuPaintable_1__hO__xBasicPopupMenuPaintable this (BasicPopupMenuPaintable__new_3 (deref l_popupMenuRectangle) (jm_getBackgroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager this)) (jm_getForegroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager this))))
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            (jm_setPopupMenuInputProcessor_1__hO this (PopupMenuInputProcessor__new_4 (BasicArrayListD__new_0) -1:i64 this (deref l_popupMenuRectangle)))
+            (jm_setPopupMenuInputProcessor_1__hO__xPopupMenuInputProcessor this (PopupMenuInputProcessor__new_4 (BasicArrayListD__new_0) -1:i64 this (deref l_popupMenuRectangle)))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -562,7 +562,7 @@ fn AllBinaryGameCanvas__m_initMenu2_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_scrollSelectionForm) != (ScrollSelectionFormNoneFactory__s_getInstance_0))))
-        (jm_setFormPaintable_1__hO this (FormPaintable__new_1 (deref l_scrollSelectionForm)))
+        (jm_setFormPaintable_1__hO__xFormPaintable this (FormPaintable__new_1 (deref l_scrollSelectionForm)))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -612,12 +612,12 @@ fn AllBinaryGameCanvas__m_updateMenu2_0 (this)
         return 0:i64
     local l_size : i64 = (jr_alen (deref l_items))
     local l_index : i64 = 0:i64
-    local jfirst_N112075 : bool = true
+    local jfirst_N112531 : bool = true
     loop ()
-        if (not (deref jfirst_N112075))
+        if (not (deref jfirst_N112531))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N112075 = false
+        jfirst_N112531 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         (jm_append_1 (deref l_scrollSelectionForm) (jr_strOf (jr_aget (deref l_items) (deref l_index))))
@@ -632,7 +632,7 @@ fn AllBinaryGameCanvas__m_updateMenu2_0 (this)
     local l_rectangle : i64 = (jm_createFormRectangle_0 (AllBinaryGameCanvas__uget_formUtil this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_init_2__hOO (deref l_scrollSelectionForm) (deref l_rectangle) (deref l_formType))
+    (jm_init_2__hOO__xRectangle_FormType (deref l_scrollSelectionForm) (deref l_rectangle) (deref l_formType))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -812,7 +812,7 @@ fn AllBinaryGameCanvas__m_processorInit_0 (this)
 fn AllBinaryGameCanvas__m_setProcessGameProcessorInit_0 (this)
     returning i64
     let this = (jI this)
-    (jm_setProcessGameProcessor_1__hO this (GameProcessor__new_1 this))
+    (jm_setProcessGameProcessor_1__hO__xGameProcessor this (GameProcessor__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -824,8 +824,8 @@ fn AllBinaryGameCanvas__m_initSpecialPaint_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AllBinaryGameCanvas__m_init_2__pOZ i64 i64 i64 -> i64
-fn AllBinaryGameCanvas__m_init_2__pOZ (this p_gameLayerManager p_buffered)
+# jsig AllBinaryGameCanvas__m_init_2__pOZ__xAllBinaryGameLayerManager_boolean i64 i64 i64 -> i64
+fn AllBinaryGameCanvas__m_init_2__pOZ__xAllBinaryGameLayerManager_boolean (this p_gameLayerManager p_buffered)
     returning i64
     let this = (jI this)
     let p_gameLayerManager = (jI p_gameLayerManager)
@@ -838,7 +838,7 @@ fn AllBinaryGameCanvas__m_init_2__pOZ (this p_gameLayerManager p_buffered)
     (jm_setHighScoreSubmitted_1__hZ this 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayerManager_1__hO this (deref l_gameLayerManager))
+    (jm_setLayerManager_1__hO__xAllBinaryGameLayerManager this (deref l_gameLayerManager))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jnot (deref l_buffered)))
@@ -885,7 +885,7 @@ fn AllBinaryGameCanvas__m_init_2__pOZ (this p_gameLayerManager p_buffered)
     (AllBinaryGameCanvas__uset_startIntermissionProcessor this (Processor__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setEndGameStatePaintable_1__hO this (EndGamePaintable__new_1 this))
+    (jm_setEndGameStatePaintable_1__hO__xEndGamePaintable this (EndGamePaintable__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setEndGamePaintable_1__hU this (NullPaintable__s_getInstance_0))
@@ -931,8 +931,8 @@ fn AllBinaryGameCanvas__m_mediaInit_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AllBinaryGameCanvas__m_initConfigurable_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_initConfigurable_1__pO (this p_abeClientInformation)
+# jsig AllBinaryGameCanvas__m_initConfigurable_1__pO__xAbeClientInformationInterface i64 i64 -> i64
+fn AllBinaryGameCanvas__m_initConfigurable_1__pO__xAbeClientInformationInterface (this p_abeClientInformation)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -987,13 +987,13 @@ fn AllBinaryGameCanvas__m_initConfigurable_1__pO (this p_abeClientInformation)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AllBinaryGameCanvas__m_initApp_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_initApp_1__pO (this p_abeClientInformation)
+# jsig AllBinaryGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface i64 i64 -> i64
+fn AllBinaryGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface (this p_abeClientInformation)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
     local l_abeClientInformation : i64 = p_abeClientInformation
-    (jm_initConfigurable_1__hO this (deref l_abeClientInformation))
+    (jm_initConfigurable_1__hO__xAbeClientInformationInterface this (deref l_abeClientInformation))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_processorInit_0 this)
@@ -1022,7 +1022,7 @@ fn AllBinaryGameCanvas__m_initTouch_0 (this)
     (jm_setResourceLoadingLevel_1__hU (deref l_gameInitializedEvent) (jgetf_LOAD_TOUCH (deref l_resourceLoadingLevelFactory)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_fireEvent_1__hO (GameInitializedEventHandler__s_getInstance_0) (deref l_gameInitializedEvent))
+    (jm_fireEvent_1__hO__xGameInitializedEvent (GameInitializedEventHandler__s_getInstance_0) (deref l_gameInitializedEvent))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_defaultList_0 (AllBinaryGameCanvas__uget_touchButtonFactory this))
@@ -1035,8 +1035,8 @@ fn AllBinaryGameCanvas__m_initTouch_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO (this p_nextTouchInput)
+# jsig AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO__xBaseTouchInput i64 i64 -> i64
+fn AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO__xBaseTouchInput (this p_nextTouchInput)
     returning i64
     let this = (jI this)
     let p_nextTouchInput = (jI p_nextTouchInput)
@@ -1085,8 +1085,8 @@ fn AllBinaryGameCanvas__m_postInitTouch_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AllBinaryGameCanvas__m_initCommands_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_initCommands_1__pO (this p_cmdListener)
+# jsig AllBinaryGameCanvas__m_initCommands_1__pO__xCommandListener i64 i64 -> i64
+fn AllBinaryGameCanvas__m_initCommands_1__pO__xCommandListener (this p_cmdListener)
     returning i64
     let this = (jI this)
     let p_cmdListener = (jI p_cmdListener)
@@ -1097,7 +1097,7 @@ fn AllBinaryGameCanvas__m_initCommands_1__pO (this p_cmdListener)
     (jm_addCommands_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setCommandListener_1__hO this (deref l_cmdListener))
+    (jm_setCommandListener_1__hO__xCommandListener this (deref l_cmdListener))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -1150,8 +1150,8 @@ fn AllBinaryGameCanvas__m_addCommands_0 (this)
             _;
         _;
     return 0:i64
-# jsig AllBinaryGameCanvas__m_itemStateChanged_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_itemStateChanged_1__pO (this p_item)
+# jsig AllBinaryGameCanvas__m_itemStateChanged_1__pO__xLcduiItem i64 i64 -> i64
+fn AllBinaryGameCanvas__m_itemStateChanged_1__pO__xLcduiItem (this p_item)
     returning i64
     let this = (jI this)
     let p_item = (jI p_item)
@@ -1168,12 +1168,12 @@ fn AllBinaryGameCanvas__m_itemStateChanged_1__pO (this p_item)
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jm_isExclusive_1__hS (deref l_gameFeatureUtil) (deref l_itemLabel)))
-                (jm_updateExclusiveForChoiceGroup_1__hO (deref l_gameFeatureUtil) (deref l_item))
+                (jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup (deref l_gameFeatureUtil) (deref l_item))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
             else
-                (jm_updateMultiple_1__hO (deref l_gameFeatureUtil) (deref l_item))
+                (jm_updateMultiple_1__hO__xChoiceGroup (deref l_gameFeatureUtil) (deref l_item))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
@@ -1249,8 +1249,8 @@ fn AllBinaryGameCanvas__m_getLayerManager_0 (this)
     returning i64
     let this = (jI this)
     return (AllBinaryGameCanvas__uget_gameLayerManager this)
-# jsig AllBinaryGameCanvas__m_setLayerManager_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_setLayerManager_1__pO (this p_layerManager)
+# jsig AllBinaryGameCanvas__m_setLayerManager_1__pO__xAllBinaryGameLayerManager i64 i64 -> i64
+fn AllBinaryGameCanvas__m_setLayerManager_1__pO__xAllBinaryGameLayerManager (this p_layerManager)
     returning i64
     let this = (jI this)
     let p_layerManager = (jI p_layerManager)
@@ -1316,13 +1316,13 @@ fn AllBinaryGameCanvas__m_getGameState_0 (this)
     returning i64
     let this = (jI this)
     return (AllBinaryGameCanvas__uget_gameState this)
-# jsig AllBinaryGameCanvas__m_setGameState_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_setGameState_1__pO (this p_gameState)
+# jsig AllBinaryGameCanvas__m_setGameState_1__pO__xGameState i64 i64 -> i64
+fn AllBinaryGameCanvas__m_setGameState_1__pO__xGameState (this p_gameState)
     returning i64
     let this = (jI this)
     let p_gameState = (jI p_gameState)
     local l_gameState : i64 = p_gameState
-    (jm_putF_3__hSOS (AllBinaryGameCanvas__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_GAME_STATE (AllBinaryGameCanvas__uget_gameStrings this))) (jm_toString_1__hO (AllBinaryGameCanvas__uget_stringUtil this) (deref l_gameState)))) this (jgetf_SET_GAME_STATE (AllBinaryGameCanvas__uget_gameStrings this)))
+    (jm_putF_3__hSOS (AllBinaryGameCanvas__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_GAME_STATE (AllBinaryGameCanvas__uget_gameStrings this))) (jm_toString_1__hO__xGameState (AllBinaryGameCanvas__uget_stringUtil this) (deref l_gameState)))) this (jgetf_SET_GAME_STATE (AllBinaryGameCanvas__uget_gameStrings this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (AllBinaryGameCanvas__uset_gameState this (deref l_gameState))
@@ -1388,18 +1388,18 @@ fn AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (ji ((jm_size_0 (AllBinaryGameCanvas__uget_localPlayerGameInputList this)) - 1:i64))
-    local jfirst_N120916 : bool = true
+    local jfirst_N121372 : bool = true
     loop ()
-        if (not (deref jfirst_N120916))
+        if (not (deref jfirst_N121372))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N120916 = false
+        jfirst_N121372 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         local l_playerGameInput : i64 = (jm_get_1__hI (AllBinaryGameCanvas__uget_localPlayerGameInputList this) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_removeKeyInputListener_1__hO this (deref l_playerGameInput))
+        (jm_removeKeyInputListener_1__hO__xPlayerGameInput this (deref l_playerGameInput))
         if ((deref jexc) != 0:i64)
             break;
         (jm_removeNonAIInputGameKeyEvents_0 (deref l_playerGameInput))
@@ -1409,13 +1409,13 @@ fn AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AllBinaryGameCanvas__m_removeKeyInputListener_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_removeKeyInputListener_1__pO (this p_playerGameInput)
+# jsig AllBinaryGameCanvas__m_removeKeyInputListener_1__pO__xPlayerGameInput i64 i64 -> i64
+fn AllBinaryGameCanvas__m_removeKeyInputListener_1__pO__xPlayerGameInput (this p_playerGameInput)
     returning i64
     let this = (jI this)
     let p_playerGameInput = (jI p_playerGameInput)
     local l_playerGameInput : i64 = p_playerGameInput
-    (jm_removeListener_1__hO (AllBinaryGameCanvas__uget_gameKeyEventHandler this) (deref l_playerGameInput))
+    (jm_removeListener_1__hO__xPlayerGameInput (AllBinaryGameCanvas__uget_gameKeyEventHandler this) (deref l_playerGameInput))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -1472,8 +1472,8 @@ fn AllBinaryGameCanvas__m_cleanupGame_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO (this p_resourceLoadingLevel)
+# jsig AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO__xResourceLoadingLevel i64 i64 -> i64
+fn AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO__xResourceLoadingLevel (this p_resourceLoadingLevel)
     returning i64
     let this = (jI this)
     let p_resourceLoadingLevel = (jI p_resourceLoadingLevel)
@@ -1481,10 +1481,10 @@ fn AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO (this p_resourceLoading
     local l_gameInitializedEvent : i64 = (jgetf_EVENT (GameInitializationUtil__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setResourceLoadingLevel_1__hO (deref l_gameInitializedEvent) (deref l_resourceLoadingLevel))
+    (jm_setResourceLoadingLevel_1__hO__xResourceLoadingLevel (deref l_gameInitializedEvent) (deref l_resourceLoadingLevel))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_fireEvent_1__hO (GameInitializedEventHandler__s_getInstance_0) (deref l_gameInitializedEvent))
+    (jm_fireEvent_1__hO__xGameInitializedEvent (GameInitializedEventHandler__s_getInstance_0) (deref l_gameInitializedEvent))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -1500,7 +1500,7 @@ fn AllBinaryGameCanvas__m_loadResources_1__pI (this p_level)
     (jm_setLevel_1__hI (deref l_gameInitializedEvent) (deref l_level))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_fireEvent_1__hO (GameInitializedEventHandler__s_getInstance_0) (deref l_gameInitializedEvent))
+    (jm_fireEvent_1__hO__xGameInitializedEvent (GameInitializedEventHandler__s_getInstance_0) (deref l_gameInitializedEvent))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -1617,12 +1617,12 @@ fn AllBinaryGameCanvas__m_buildGame2_0 (this)
         return 0:i64
     local l_playerGameInput : i64 = 0:i64
     local l_index : i64 = (ji ((jm_size_0 (AllBinaryGameCanvas__uget_localPlayerGameInputList this)) - 1:i64))
-    local jfirst_N123512 : bool = true
+    local jfirst_N123968 : bool = true
     loop ()
-        if (not (deref jfirst_N123512))
+        if (not (deref jfirst_N123968))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N123512 = false
+        jfirst_N123968 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         l_playerGameInput = (jm_get_1__hI (AllBinaryGameCanvas__uget_localPlayerGameInputList this) (deref l_index))
@@ -1634,25 +1634,25 @@ fn AllBinaryGameCanvas__m_buildGame2_0 (this)
         (jm_removeNonAIInputGameKeyEvents_0 (deref l_playerGameInput))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_addKeyInputListener_1__hO this (deref l_playerGameInput))
+        (jm_addKeyInputListener_1__hO__xPlayerGameInput this (deref l_playerGameInput))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AllBinaryGameCanvas__m_addKeyInputListener_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_addKeyInputListener_1__pO (this p_playerGameInput)
+# jsig AllBinaryGameCanvas__m_addKeyInputListener_1__pO__xPlayerGameInput i64 i64 -> i64
+fn AllBinaryGameCanvas__m_addKeyInputListener_1__pO__xPlayerGameInput (this p_playerGameInput)
     returning i64
     let this = (jI this)
     let p_playerGameInput = (jI p_playerGameInput)
     local l_playerGameInput : i64 = p_playerGameInput
-    (jm_addListenerForPlayer_2__hOI (GameKeyEventHandler__s_getInstance_0) (deref l_playerGameInput) (jm_getPlayerInputId_0 (deref l_playerGameInput)))
+    (jm_addListenerForPlayer_2__hOI__xPlayerGameInput_int (GameKeyEventHandler__s_getInstance_0) (deref l_playerGameInput) (jm_getPlayerInputId_0 (deref l_playerGameInput)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AllBinaryGameCanvas__m_setGameCanvasStartListener_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_setGameCanvasStartListener_1__pO (this p_gameCanvasStartListener)
+# jsig AllBinaryGameCanvas__m_setGameCanvasStartListener_1__pO__xDemoPaintableInterface i64 i64 -> i64
+fn AllBinaryGameCanvas__m_setGameCanvasStartListener_1__pO__xDemoPaintableInterface (this p_gameCanvasStartListener)
     returning i64
     let this = (jI this)
     let p_gameCanvasStartListener = (jI p_gameCanvasStartListener)
@@ -1670,7 +1670,7 @@ fn AllBinaryGameCanvas__m_loadState_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((jt (jb ((deref l_hashtable) != 0:i64))) and (jt (jb ((jm_size_0 (deref l_hashtable)) > 0:i64))))))
-        local l_levelAsString : i64 = (jm_get_1__hO (deref l_hashtable) (GameInfo__sget_LEVEL_NAME))
+        local l_levelAsString : i64 = (jm_get_1__hO__xAny (deref l_hashtable) (GameInfo__sget_LEVEL_NAME))
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_level : i64 = (jm_intValue_0 (Integer__s_valueOfString_1 (deref l_levelAsString)))
@@ -1692,13 +1692,13 @@ fn AllBinaryGameCanvas__m_getLoadStateHashtable_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (AllBinaryGameCanvas__uget_hashtable this)
-# jsig AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO (this p_hashtable)
+# jsig AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO__xABHashtable i64 i64 -> i64
+fn AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO__xABHashtable (this p_hashtable)
     returning i64
     let this = (jI this)
     let p_hashtable = (jI p_hashtable)
     local l_hashtable : i64 = p_hashtable
-    (jm_putF_3__hSOS (AllBinaryGameCanvas__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_START_LABEL (AllBinaryGameCanvas__uget_commonLabels this))) (jm_toString_1__hO (AllBinaryGameCanvas__uget_stringUtil this) (deref l_hashtable)))) this (jr_str "setLoadStateHashtable"))
+    (jm_putF_3__hSOS (AllBinaryGameCanvas__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_START_LABEL (AllBinaryGameCanvas__uget_commonLabels this))) (jm_toString_1__hO__xABHashtable (AllBinaryGameCanvas__uget_stringUtil this) (deref l_hashtable)))) this (jr_str "setLoadStateHashtable"))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (AllBinaryGameCanvas__uset_hashtable this (deref l_hashtable))
@@ -1716,12 +1716,12 @@ fn AllBinaryGameCanvas__m_getCurrentStateHashtable_0 (this)
     (jm_put_2__hSS (deref l_hashtable) (jm_toString_0 (GameInfo__sget_LEVEL_NAME)) (jr_strOfLong (deref l_level)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_putF_3__hSOS (AllBinaryGameCanvas__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "End: ")) (jm_toString_1__hO (AllBinaryGameCanvas__uget_stringUtil this) (deref l_hashtable)))) this (jr_str "getCurrentStateHashtable"))
+    (jm_putF_3__hSOS (AllBinaryGameCanvas__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "End: ")) (jm_toString_1__hO__xABHashtable (AllBinaryGameCanvas__uget_stringUtil this) (deref l_hashtable)))) this (jr_str "getCurrentStateHashtable"))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_hashtable)
-# jsig AllBinaryGameCanvas__m_paintGameOver_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_paintGameOver_1__pO (this p_graphics)
+# jsig AllBinaryGameCanvas__m_paintGameOver_1__pO__xGraphics i64 i64 -> i64
+fn AllBinaryGameCanvas__m_paintGameOver_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -1730,56 +1730,56 @@ fn AllBinaryGameCanvas__m_paintGameOver_1__pO (this p_graphics)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AllBinaryGameCanvas__m_draw_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_draw_1__pO (this p_graphics)
+# jsig AllBinaryGameCanvas__m_draw_1__pO__xGraphics i64 i64 -> i64
+fn AllBinaryGameCanvas__m_draw_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_paint_1__hO (AllBinaryGameCanvas__uget_colorFillPaintable this) (deref l_graphics))
+    (jm_paint_1__hO__xGraphics (AllBinaryGameCanvas__uget_colorFillPaintable this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setBasicColorP_2__hOU (AllBinaryGameCanvas__uget_basicSetColorUtil this) (deref l_graphics) (jm_getForegroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paint_1__hO (AllBinaryGameCanvas__uget_gameSpecificPaintable this) (deref l_graphics))
+    (jm_paint_1__hO__xGraphics (AllBinaryGameCanvas__uget_gameSpecificPaintable this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AllBinaryGameCanvas__m_clear_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_clear_1__pO (this p_graphics)
+# jsig AllBinaryGameCanvas__m_clear_1__pO__xGraphics i64 i64 -> i64
+fn AllBinaryGameCanvas__m_clear_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_paint_1__hO (AllBinaryGameCanvas__uget_colorFillPaintable this) (deref l_graphics))
+    (jm_paint_1__hO__xGraphics (AllBinaryGameCanvas__uget_colorFillPaintable this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AllBinaryGameCanvas__m_paint_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_paint_1__pO (this p_graphics)
+# jsig AllBinaryGameCanvas__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn AllBinaryGameCanvas__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_process_1__hO (AllBinaryGameCanvas__uget_myFontProcessor this) (deref l_graphics))
+    (jm_process_1__hO__xGraphics (AllBinaryGameCanvas__uget_myFontProcessor this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_nextRefresh_0 (AllBinaryGameCanvas__uget_baseGameStatistics this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_draw_1__hO this (deref l_graphics))
+    (jm_draw_1__hO__xGraphics this (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paint_1__hO (AllBinaryGameCanvas__uget_menuPaintable this) (deref l_graphics))
+    (jm_paint_1__hO__xGraphics (AllBinaryGameCanvas__uget_menuPaintable this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paint_1__hO (AllBinaryGameCanvas__uget_progressPaintable this) (deref l_graphics))
+    (jm_paint_1__hO__xGraphics (AllBinaryGameCanvas__uget_progressPaintable this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AllBinaryGameCanvas__m_paintThreed_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_paintThreed_1__pO (this p_graphics)
+# jsig AllBinaryGameCanvas__m_paintThreed_1__pO__xGraphics i64 i64 -> i64
+fn AllBinaryGameCanvas__m_paintThreed_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -1790,27 +1790,27 @@ fn AllBinaryGameCanvas__m_processEndLevelIntermissionGameState_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig AllBinaryGameCanvas__m_nonBotPaint_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_nonBotPaint_1__pO (this p_graphics)
+# jsig AllBinaryGameCanvas__m_nonBotPaint_1__pO__xGraphics i64 i64 -> i64
+fn AllBinaryGameCanvas__m_nonBotPaint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_paint_1__hO (AllBinaryGameCanvas__uget_endGamePaintable this) (deref l_graphics))
+    (jm_paint_1__hO__xGraphics (AllBinaryGameCanvas__uget_endGamePaintable this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paint_1__hO (AllBinaryGameCanvas__uget_intermissionPaintable this) (deref l_graphics))
+    (jm_paint_1__hO__xGraphics (AllBinaryGameCanvas__uget_intermissionPaintable this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paintIntermission_1__hO this (deref l_graphics))
+    (jm_paintIntermission_1__hO__xGraphics this (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paint_1__hO (AllBinaryGameCanvas__uget_touchPaintable this) (deref l_graphics))
+    (jm_paint_1__hO__xGraphics (AllBinaryGameCanvas__uget_touchPaintable this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AllBinaryGameCanvas__m_paintIntermission_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_paintIntermission_1__pO (this p_graphics)
+# jsig AllBinaryGameCanvas__m_paintIntermission_1__pO__xGraphics i64 i64 -> i64
+fn AllBinaryGameCanvas__m_paintIntermission_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -2258,8 +2258,8 @@ fn AllBinaryGameCanvas__m_createHighScore_1__pL (this p_score)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (HighScore__new_4 0:i64 (jr_str "NONE") (GameInfo__new_5 (jm_getGameType_0 (deref l_gameInfo)) (jm_getGameMode_0 (deref l_gameInfo)) (jgetf_PLAYER_TYPE_ONE (PlayerTypesFactory__s_getInstance_0)) 0:i64 0:i64) (deref l_score))
-# jsig AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ i64 i64 i64 i64 i64 i64 -> i64
-fn AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ (this p_abeClientInformation p_name p_score p_autoSubmit p_isLast)
+# jsig AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean i64 i64 i64 i64 i64 i64 -> i64
+fn AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean (this p_abeClientInformation p_name p_score p_autoSubmit p_isLast)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -2276,8 +2276,8 @@ fn AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ (this p_abeClientInformation p_
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ i64 i64 i64 i64 i64 i64 -> i64
-fn AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ (this p_abeClientInformation p_name p_score p_autoSubmit p_isLast)
+# jsig AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean i64 i64 i64 i64 i64 i64 -> i64
+fn AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean (this p_abeClientInformation p_name p_score p_autoSubmit p_isLast)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -2302,7 +2302,7 @@ fn AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ (this p_abeClientInformation p
             return 0:i64
         _;
     if (jt (deref l_autoSubmit))
-        (jm_runTask_1__hO (SecondaryThreadPool__s_getInstance_0) (SaveHighScoreRunnable__new_2 (deref l_isLast) (deref l_textBox)))
+        (jm_runTask_1__hO__xSaveHighScoreRunnable (SecondaryThreadPool__s_getInstance_0) (SaveHighScoreRunnable__new_2 (deref l_isLast) (deref l_textBox)))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -2330,8 +2330,8 @@ fn AllBinaryGameCanvas__m_getSourceId_0 (this)
     returning i64
     let this = (jI this)
     return (AllBinaryGameCanvas__sget_id)
-# jsig AllBinaryGameCanvas__m_setProgressPaintable_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_setProgressPaintable_1__pO (this p_paintable)
+# jsig AllBinaryGameCanvas__m_setProgressPaintable_1__pO__xPaintableInterface i64 i64 -> i64
+fn AllBinaryGameCanvas__m_setProgressPaintable_1__pO__xPaintableInterface (this p_paintable)
     returning i64
     let this = (jI this)
     let p_paintable = (jI p_paintable)
@@ -2348,8 +2348,8 @@ fn AllBinaryGameCanvas__m_getEndLevelIntermissionInterface_0 (this)
     returning i64
     let this = (jI this)
     return (AllBinaryGameCanvas__uget_endLevelIntermissionInterface this)
-# jsig AllBinaryGameCanvas__m_setTouchPaintableP_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_setTouchPaintableP_1__pO (this p_paintable)
+# jsig AllBinaryGameCanvas__m_setTouchPaintableP_1__pO__xPaintable i64 i64 -> i64
+fn AllBinaryGameCanvas__m_setTouchPaintableP_1__pO__xPaintable (this p_paintable)
     returning i64
     let this = (jI this)
     let p_paintable = (jI p_paintable)
@@ -2361,8 +2361,8 @@ fn AllBinaryGameCanvas__m_getTouchPaintableP_0 (this)
     returning i64
     let this = (jI this)
     return (AllBinaryGameCanvas__uget_touchPaintable this)
-# jsig AllBinaryGameCanvas__m_setEndGamePaintable_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_setEndGamePaintable_1__pO (this p_endGamePaintable)
+# jsig AllBinaryGameCanvas__m_setEndGamePaintable_1__pO__xPaintable i64 i64 -> i64
+fn AllBinaryGameCanvas__m_setEndGamePaintable_1__pO__xPaintable (this p_endGamePaintable)
     returning i64
     let this = (jI this)
     let p_endGamePaintable = (jI p_endGamePaintable)
@@ -2374,8 +2374,8 @@ fn AllBinaryGameCanvas__m_getEndGamePaintable_0 (this)
     returning i64
     let this = (jI this)
     return (AllBinaryGameCanvas__uget_endGamePaintable this)
-# jsig AllBinaryGameCanvas__m_setIntermissionPaintable_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_setIntermissionPaintable_1__pO (this p_intermissionPaintable)
+# jsig AllBinaryGameCanvas__m_setIntermissionPaintable_1__pO__xPaintable i64 i64 -> i64
+fn AllBinaryGameCanvas__m_setIntermissionPaintable_1__pO__xPaintable (this p_intermissionPaintable)
     returning i64
     let this = (jI this)
     let p_intermissionPaintable = (jI p_intermissionPaintable)
@@ -2392,8 +2392,8 @@ fn AllBinaryGameCanvas__m_getEndGameInfoP_0 (this)
     returning i64
     let this = (jI this)
     return (AllBinaryGameCanvas__uget_endGameInfo this)
-# jsig AllBinaryGameCanvas__m_setHighScoresPaintable_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_setHighScoresPaintable_1__pO (this p_highScoresPaintable)
+# jsig AllBinaryGameCanvas__m_setHighScoresPaintable_1__pO__xPaintable i64 i64 -> i64
+fn AllBinaryGameCanvas__m_setHighScoresPaintable_1__pO__xPaintable (this p_highScoresPaintable)
     returning i64
     let this = (jI this)
     let p_highScoresPaintable = (jI p_highScoresPaintable)
@@ -2416,18 +2416,18 @@ fn AllBinaryGameCanvas__m_clearPlayerGameInputList_0 (this)
     let this = (jI this)
     local l_playerGameInput : i64 = 0:i64
     local l_index : i64 = (ji ((jm_size_0 (AllBinaryGameCanvas__uget_localPlayerGameInputList this)) - 1:i64))
-    local jfirst_N132911 : bool = true
+    local jfirst_N133367 : bool = true
     loop ()
-        if (not (deref jfirst_N132911))
+        if (not (deref jfirst_N133367))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N132911 = false
+        jfirst_N133367 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         l_playerGameInput = (jm_get_1__hI (AllBinaryGameCanvas__uget_localPlayerGameInputList this) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_removeListener_1__hO (AllBinaryGameCanvas__uget_gameKeyEventHandler this) (deref l_playerGameInput))
+        (jm_removeListener_1__hO__xPlayerGameInput (AllBinaryGameCanvas__uget_gameKeyEventHandler this) (deref l_playerGameInput))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
@@ -2437,18 +2437,18 @@ fn AllBinaryGameCanvas__m_clearPlayerGameInputList_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AllBinaryGameCanvas__m_addPlayerGameInput_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_addPlayerGameInput_1__pO (this p_playerGameInput)
+# jsig AllBinaryGameCanvas__m_addPlayerGameInput_1__pO__xPlayerGameInput i64 i64 -> i64
+fn AllBinaryGameCanvas__m_addPlayerGameInput_1__pO__xPlayerGameInput (this p_playerGameInput)
     returning i64
     let this = (jI this)
     let p_playerGameInput = (jI p_playerGameInput)
     local l_playerGameInput : i64 = p_playerGameInput
-    (jm_add_1__hO (AllBinaryGameCanvas__uget_localPlayerGameInputList this) (deref l_playerGameInput))
+    (jm_add_1__hO__xPlayerGameInput (AllBinaryGameCanvas__uget_localPlayerGameInputList this) (deref l_playerGameInput))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AllBinaryGameCanvas__m_setMenuInputProcessor_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_setMenuInputProcessor_1__pO (this p_menuInputProcessor)
+# jsig AllBinaryGameCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor i64 i64 -> i64
+fn AllBinaryGameCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor (this p_menuInputProcessor)
     returning i64
     let this = (jI this)
     let p_menuInputProcessor = (jI p_menuInputProcessor)
@@ -2465,8 +2465,8 @@ fn AllBinaryGameCanvas__m_getMenuForm_0 (this)
     returning i64
     let this = (jI this)
     return (AllBinaryGameCanvas__uget_menuForm this)
-# jsig AllBinaryGameCanvas__m_setMenuForm_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_setMenuForm_1__pO (this p_menuForm)
+# jsig AllBinaryGameCanvas__m_setMenuForm_1__pO__xScrollSelectionForm i64 i64 -> i64
+fn AllBinaryGameCanvas__m_setMenuForm_1__pO__xScrollSelectionForm (this p_menuForm)
     returning i64
     let this = (jI this)
     let p_menuForm = (jI p_menuForm)
@@ -2486,8 +2486,8 @@ fn AllBinaryGameCanvas__m_setStartLevel_1__pI (this p_startLevel)
     local l_startLevel : i64 = p_startLevel
     (AllBinaryGameCanvas__uset_startLevel this (deref l_startLevel))
     return 0:i64
-# jsig AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO (this p_touchButtonsPaintable)
+# jsig AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO__xPaintable i64 i64 -> i64
+fn AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO__xPaintable (this p_touchButtonsPaintable)
     returning i64
     let this = (jI this)
     let p_touchButtonsPaintable = (jI p_touchButtonsPaintable)
@@ -2499,8 +2499,8 @@ fn AllBinaryGameCanvas__m_getTouchButtonsPaintable_0 (this)
     returning i64
     let this = (jI this)
     return (AllBinaryGameCanvas__uget_touchButtonsPaintable this)
-# jsig AllBinaryGameCanvas__m_setGameInputProcessor_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_setGameInputProcessor_1__pO (this p_gameInputProcessor)
+# jsig AllBinaryGameCanvas__m_setGameInputProcessor_1__pO__xProcessor i64 i64 -> i64
+fn AllBinaryGameCanvas__m_setGameInputProcessor_1__pO__xProcessor (this p_gameInputProcessor)
     returning i64
     let this = (jI this)
     let p_gameInputProcessor = (jI p_gameInputProcessor)
@@ -2512,8 +2512,8 @@ fn AllBinaryGameCanvas__m_getGameInputProcessor_0 (this)
     returning i64
     let this = (jI this)
     return (AllBinaryGameCanvas__uget_gameInputProcessor this)
-# jsig AllBinaryGameCanvas__m_setEndGameProcessor_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_setEndGameProcessor_1__pO (this p_endGameProcessor)
+# jsig AllBinaryGameCanvas__m_setEndGameProcessor_1__pO__xProcessor i64 i64 -> i64
+fn AllBinaryGameCanvas__m_setEndGameProcessor_1__pO__xProcessor (this p_endGameProcessor)
     returning i64
     let this = (jI this)
     let p_endGameProcessor = (jI p_endGameProcessor)
@@ -2525,8 +2525,8 @@ fn AllBinaryGameCanvas__m_getEndGameProcessor_0 (this)
     returning i64
     let this = (jI this)
     return (AllBinaryGameCanvas__uget_endGameProcessor this)
-# jsig AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO (this p_endGameStatePaintable)
+# jsig AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO__xPaintable i64 i64 -> i64
+fn AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO__xPaintable (this p_endGameStatePaintable)
     returning i64
     let this = (jI this)
     let p_endGameStatePaintable = (jI p_endGameStatePaintable)
@@ -2538,8 +2538,8 @@ fn AllBinaryGameCanvas__m_getEndGameStatePaintable_0 (this)
     returning i64
     let this = (jI this)
     return (AllBinaryGameCanvas__uget_endGameStatePaintable this)
-# jsig AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO (this p_nonBotPaintable)
+# jsig AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO__xPaintable i64 i64 -> i64
+fn AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO__xPaintable (this p_nonBotPaintable)
     returning i64
     let this = (jI this)
     let p_nonBotPaintable = (jI p_nonBotPaintable)
@@ -2551,8 +2551,8 @@ fn AllBinaryGameCanvas__m_getNonBotPaintableP_0 (this)
     returning i64
     let this = (jI this)
     return (AllBinaryGameCanvas__uget_nonBotPaintable this)
-# jsig AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO (this p_startIntermissionPaintable)
+# jsig AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO__xInitUpdatePaintable i64 i64 -> i64
+fn AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO__xInitUpdatePaintable (this p_startIntermissionPaintable)
     returning i64
     let this = (jI this)
     let p_startIntermissionPaintable = (jI p_startIntermissionPaintable)
@@ -2564,8 +2564,8 @@ fn AllBinaryGameCanvas__m_getStartIntermissionPaintable_0 (this)
     returning i64
     let this = (jI this)
     return (AllBinaryGameCanvas__uget_startIntermissionPaintable this)
-# jsig AllBinaryGameCanvas__m_setMainStateProcessor_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_setMainStateProcessor_1__pO (this p_mainStateProcessor)
+# jsig AllBinaryGameCanvas__m_setMainStateProcessor_1__pO__xProcessor i64 i64 -> i64
+fn AllBinaryGameCanvas__m_setMainStateProcessor_1__pO__xProcessor (this p_mainStateProcessor)
     returning i64
     let this = (jI this)
     let p_mainStateProcessor = (jI p_mainStateProcessor)
@@ -2577,8 +2577,8 @@ fn AllBinaryGameCanvas__m_getMainStateProcessor_0 (this)
     returning i64
     let this = (jI this)
     return (AllBinaryGameCanvas__uget_mainStateProcessor this)
-# jsig AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO (this p_processGameProcessor)
+# jsig AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO__xProcessor i64 i64 -> i64
+fn AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO__xProcessor (this p_processGameProcessor)
     returning i64
     let this = (jI this)
     let p_processGameProcessor = (jI p_processGameProcessor)
@@ -2590,8 +2590,8 @@ fn AllBinaryGameCanvas__m_getProcessGameProcessor_0 (this)
     returning i64
     let this = (jI this)
     return (AllBinaryGameCanvas__uget_processGameProcessor this)
-# jsig AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO (this p_openMenuPaintable)
+# jsig AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO__xPaintable i64 i64 -> i64
+fn AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO__xPaintable (this p_openMenuPaintable)
     returning i64
     let this = (jI this)
     let p_openMenuPaintable = (jI p_openMenuPaintable)
@@ -2603,8 +2603,8 @@ fn AllBinaryGameCanvas__m_getOpenMenuPaintable_0 (this)
     returning i64
     let this = (jI this)
     return (AllBinaryGameCanvas__uget_openMenuPaintable this)
-# jsig AllBinaryGameCanvas__m_setPopupMenuInputProcessor_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_setPopupMenuInputProcessor_1__pO (this p_popupMenuInputProcessor)
+# jsig AllBinaryGameCanvas__m_setPopupMenuInputProcessor_1__pO__xBasicMenuInputProcessor i64 i64 -> i64
+fn AllBinaryGameCanvas__m_setPopupMenuInputProcessor_1__pO__xBasicMenuInputProcessor (this p_popupMenuInputProcessor)
     returning i64
     let this = (jI this)
     let p_popupMenuInputProcessor = (jI p_popupMenuInputProcessor)
@@ -2631,8 +2631,8 @@ fn AllBinaryGameCanvas__m_getRawInputProcessor_0 (this)
     returning i64
     let this = (jI this)
     return (AllBinaryGameCanvas__uget_rawInputProcessor this)
-# jsig AllBinaryGameCanvas__m_setInputProcessor_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_setInputProcessor_1__pO (this p_inputProcessor)
+# jsig AllBinaryGameCanvas__m_setInputProcessor_1__pO__xInputProcessor i64 i64 -> i64
+fn AllBinaryGameCanvas__m_setInputProcessor_1__pO__xInputProcessor (this p_inputProcessor)
     returning i64
     let this = (jI this)
     let p_inputProcessor = (jI p_inputProcessor)
@@ -2644,8 +2644,8 @@ fn AllBinaryGameCanvas__m_getInputProcessor_0 (this)
     returning i64
     let this = (jI this)
     return (AllBinaryGameCanvas__uget_inputProcessor this)
-# jsig AllBinaryGameCanvas__m_setMenuPaintable_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_setMenuPaintable_1__pO (this p_menuPaintable)
+# jsig AllBinaryGameCanvas__m_setMenuPaintable_1__pO__xPaintable i64 i64 -> i64
+fn AllBinaryGameCanvas__m_setMenuPaintable_1__pO__xPaintable (this p_menuPaintable)
     returning i64
     let this = (jI this)
     let p_menuPaintable = (jI p_menuPaintable)
@@ -2657,8 +2657,8 @@ fn AllBinaryGameCanvas__m_getMenuPaintable_0 (this)
     returning i64
     let this = (jI this)
     return (AllBinaryGameCanvas__uget_menuPaintable this)
-# jsig AllBinaryGameCanvas__m_setFormPaintable_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_setFormPaintable_1__pO (this p_formPaintable)
+# jsig AllBinaryGameCanvas__m_setFormPaintable_1__pO__xPaintable i64 i64 -> i64
+fn AllBinaryGameCanvas__m_setFormPaintable_1__pO__xPaintable (this p_formPaintable)
     returning i64
     let this = (jI this)
     let p_formPaintable = (jI p_formPaintable)
@@ -2670,8 +2670,8 @@ fn AllBinaryGameCanvas__m_getFormPaintable_0 (this)
     returning i64
     let this = (jI this)
     return (AllBinaryGameCanvas__uget_formPaintable this)
-# jsig AllBinaryGameCanvas__m_setGameSpecificPaintableP_1__pO i64 i64 -> i64
-fn AllBinaryGameCanvas__m_setGameSpecificPaintableP_1__pO (this p_gameSpecificPaintable)
+# jsig AllBinaryGameCanvas__m_setGameSpecificPaintableP_1__pO__xPaintable i64 i64 -> i64
+fn AllBinaryGameCanvas__m_setGameSpecificPaintableP_1__pO__xPaintable (this p_gameSpecificPaintable)
     returning i64
     let this = (jI this)
     let p_gameSpecificPaintable = (jI p_gameSpecificPaintable)

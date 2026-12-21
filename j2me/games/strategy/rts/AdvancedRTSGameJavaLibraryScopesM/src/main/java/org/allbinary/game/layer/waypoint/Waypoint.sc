@@ -67,13 +67,13 @@ fn Waypoint__new_2 (p_ownerLayer p_sound)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig Waypoint__m_setAllBinaryGameLayerManager_1__pO i64 i64 -> i64
-fn Waypoint__m_setAllBinaryGameLayerManager_1__pO (this p_allBinaryGameLayerManager)
+# jsig Waypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager i64 i64 -> i64
+fn Waypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this p_allBinaryGameLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryGameLayerManager = (jI p_allBinaryGameLayerManager)
     local l_allBinaryGameLayerManager : i64 = p_allBinaryGameLayerManager
-    (WaypointBase__m_setAllBinaryGameLayerManager_1__hO this (deref l_allBinaryGameLayerManager))
+    (WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager this (deref l_allBinaryGameLayerManager))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_geographicMapCompositeInterface : i64 = (deref l_allBinaryGameLayerManager)
@@ -103,22 +103,22 @@ fn Waypoint__m_releaseCachedPaths_0 (this)
     returning i64
     let this = (jI this)
     local l_columnIndex : i64 = (jr_alen (Waypoint__uget_paths this))
-    local jfirst_N80662 : bool = true
+    local jfirst_N80683 : bool = true
     loop ()
-        jfirst_N80662 = false
+        jfirst_N80683 = false
         if (not (jt (jb ((do (l_columnIndex = (ji ((deref l_columnIndex) - 1:i64))) (deref l_columnIndex)) >= 0:i64))))
             break;
         local l_rowIndex : i64 = (jr_alen (Waypoint__uget_paths this))
-        local jfirst_N80670 : bool = true
+        local jfirst_N80691 : bool = true
         loop ()
-            jfirst_N80670 = false
+            jfirst_N80691 = false
             if (not (jt (jb ((do (l_rowIndex = (ji ((deref l_rowIndex) - 1:i64))) (deref l_rowIndex)) >= 0:i64))))
                 break;
             local l_pathsList : i64 = (jr_aget (jr_aget (Waypoint__uget_paths this) (deref l_columnIndex)) (deref l_rowIndex))
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jb ((deref l_pathsList) != (jm_getImmutableInstance_0 (Waypoint__uget_basicArrayListUtil this)))))
-                (jm_release_1__hO (BasicGeographicMapExtractedPathsCacheFactory__s_getInstance_0) (deref l_pathsList))
+                (jm_release_1__hO__xBasicArrayList (BasicGeographicMapExtractedPathsCacheFactory__s_getInstance_0) (deref l_pathsList))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
@@ -129,15 +129,15 @@ fn Waypoint__m_releaseCachedPaths_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig Waypoint__m_getPathsListFromCacheOnly_1__pO i64 i64 -> i64
-fn Waypoint__m_getPathsListFromCacheOnly_1__pO (this p_geographicMapCellPosition)
+# jsig Waypoint__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn Waypoint__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition (this p_geographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_geographicMapCellPosition = (jI p_geographicMapCellPosition)
     local l_geographicMapCellPosition : i64 = p_geographicMapCellPosition
     return (jr_aget (jr_aget (Waypoint__uget_paths this) (jm_getColumn_0 (deref l_geographicMapCellPosition))) (jm_getRow_0 (deref l_geographicMapCellPosition)))
-# jsig Waypoint__m_getPathsListRunnable_1__pO i64 i64 -> i64
-fn Waypoint__m_getPathsListRunnable_1__pO (this p_geographicMapCellPosition)
+# jsig Waypoint__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn Waypoint__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition (this p_geographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_geographicMapCellPosition = (jI p_geographicMapCellPosition)
@@ -146,7 +146,7 @@ fn Waypoint__m_getPathsListRunnable_1__pO (this p_geographicMapCellPosition)
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_pathsList) == (jm_getImmutableInstance_0 (Waypoint__uget_basicArrayListUtil this)))))
-        l_pathsList = (jm_createPaths_1__hO this (deref l_geographicMapCellPosition))
+        l_pathsList = (jm_createPaths_1__hO__xGeographicMapCellPosition this (deref l_geographicMapCellPosition))
         if ((deref jexc) != 0:i64)
             return 0:i64
         (jr_aset (jr_aget (Waypoint__uget_paths this) (jm_getColumn_0 (deref l_geographicMapCellPosition))) (jm_getRow_0 (deref l_geographicMapCellPosition)) (deref l_pathsList))
@@ -154,8 +154,8 @@ fn Waypoint__m_getPathsListRunnable_1__pO (this p_geographicMapCellPosition)
             return 0:i64
         _;
     return (deref l_pathsList)
-# jsig Waypoint__m_getEndGeographicMapCellPosition_1__pO i64 i64 -> i64
-fn Waypoint__m_getEndGeographicMapCellPosition_1__pO (this p_startGeographicMapCellPosition)
+# jsig Waypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn Waypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition (this p_startGeographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_startGeographicMapCellPosition = (jI p_startGeographicMapCellPosition)
@@ -165,12 +165,12 @@ fn Waypoint__m_getEndGeographicMapCellPosition_1__pO (this p_startGeographicMapC
         return 0:i64
     if (jt (jb ((deref l_startGeographicMapCellPosition) == (deref l_endGeographicMapCellPosition))))
         local l_index : i64 = (ji ((jm_size_0 (Waypoint__uget_endList this)) - 1:i64))
-        local jfirst_N81540 : bool = true
+        local jfirst_N81561 : bool = true
         loop ()
-            if (not (deref jfirst_N81540))
+            if (not (deref jfirst_N81561))
                 l_index = (ji ((deref l_index) - 1:i64))
                 _;
-            jfirst_N81540 = false
+            jfirst_N81561 = false
             if (not (jt (jb ((deref l_index) >= 0:i64))))
                 break;
             l_endGeographicMapCellPosition = (jm_get_1__hI (Waypoint__uget_endList this) (deref l_index))
@@ -183,15 +183,15 @@ fn Waypoint__m_getEndGeographicMapCellPosition_1__pO (this p_startGeographicMapC
             return 0:i64
         _;
     return (deref l_endGeographicMapCellPosition)
-# jsig Waypoint__m_createPaths_1__pO i64 i64 -> i64
-fn Waypoint__m_createPaths_1__pO (this p_startGeographicMapCellPosition)
+# jsig Waypoint__m_createPaths_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn Waypoint__m_createPaths_1__pO__xGeographicMapCellPosition (this p_startGeographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_startGeographicMapCellPosition = (jI p_startGeographicMapCellPosition)
     local l_startGeographicMapCellPosition : i64 = p_startGeographicMapCellPosition
     if (jt (jb ((jm_size_0 (Waypoint__uget_endList this)) == 0:i64)))
         return (jm_getImmutableInstance_0 (Waypoint__uget_basicArrayListUtil this))
-    local l_endGeographicMapCellPosition : i64 = (jm_getEndGeographicMapCellPosition_1__hO this (deref l_startGeographicMapCellPosition))
+    local l_endGeographicMapCellPosition : i64 = (jm_getEndGeographicMapCellPosition_1__hO__xGeographicMapCellPosition this (deref l_startGeographicMapCellPosition))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_endGeographicMapCellPosition) == 0:i64)))
@@ -228,10 +228,10 @@ fn Waypoint__m_createPaths_1__pO (this p_startGeographicMapCellPosition)
     (jr_aset (jr_aget (deref l_customMapArray) (jm_getRow_0 (deref l_endGeographicMapCellPosition))) (jm_getColumn_0 (deref l_endGeographicMapCellPosition)) (jm_getEndType_0 (deref l_raceTrackGeographicMapCellTypeFactory)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_pathFindingInfo : i64 = (jm_getInstancePathFindingInfo_2__hOA (PathFindingInfoFactory__s_getInstance_0) (deref l_raceTrackGeographicMap) (deref l_customMapArray))
+    local l_pathFindingInfo : i64 = (jm_getInstancePathFindingInfo_2__hOA__xRaceTrackGeographicMap_intAA (PathFindingInfoFactory__s_getInstance_0) (deref l_raceTrackGeographicMap) (deref l_customMapArray))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_list : i64 = (jm_getInstanceNoCache_3__hOOI (PathGenerator__s_getInstance_0) (deref l_geographicMapInterface) (deref l_pathFindingInfo) 2:i64)
+    local l_list : i64 = (jm_getInstanceNoCache_3__hOOI__xBasicGeographicMap_PathFindingInfo_int (PathGenerator__s_getInstance_0) (deref l_geographicMapInterface) (deref l_pathFindingInfo) 2:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((jm_size_0 (deref l_list)) < 1:i64)))
@@ -240,8 +240,8 @@ fn Waypoint__m_createPaths_1__pO (this p_startGeographicMapCellPosition)
             return 0:i64
         _;
     return (deref l_list)
-# jsig Waypoint__m_onEvent_1__pO i64 i64 -> i64
-fn Waypoint__m_onEvent_1__pO (this p_eventObject)
+# jsig Waypoint__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn Waypoint__m_onEvent_1__pO__xAllBinaryEventObject (this p_eventObject)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
@@ -250,8 +250,8 @@ fn Waypoint__m_onEvent_1__pO (this p_eventObject)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig Waypoint__m_onBuildingEvent_1__pO i64 i64 -> i64
-fn Waypoint__m_onBuildingEvent_1__pO (this p_event)
+# jsig Waypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent i64 i64 -> i64
+fn Waypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent (this p_event)
     returning i64
     let this = (jI this)
     let p_event = (jI p_event)
@@ -265,15 +265,15 @@ fn Waypoint__m_clearPaths_0 (this)
     returning i64
     let this = (jI this)
     local l_columnIndex : i64 = (jr_alen (Waypoint__uget_paths this))
-    local jfirst_N83161 : bool = true
+    local jfirst_N83182 : bool = true
     loop ()
-        jfirst_N83161 = false
+        jfirst_N83182 = false
         if (not (jt (jb ((do (l_columnIndex = (ji ((deref l_columnIndex) - 1:i64))) (deref l_columnIndex)) >= 0:i64))))
             break;
         local l_rowIndex : i64 = (jr_alen (Waypoint__uget_paths this))
-        local jfirst_N83169 : bool = true
+        local jfirst_N83190 : bool = true
         loop ()
-            jfirst_N83169 = false
+            jfirst_N83190 = false
             if (not (jt (jb ((do (l_rowIndex = (ji ((deref l_rowIndex) - 1:i64))) (deref l_rowIndex)) >= 0:i64))))
                 break;
             (jr_aset (jr_aget (Waypoint__uget_paths this) (deref l_columnIndex)) (deref l_rowIndex) (jm_getImmutableInstance_0 (Waypoint__uget_basicArrayListUtil this)))
@@ -297,8 +297,8 @@ fn Waypoint__m_reset_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig Waypoint__m_visit_1__pO i64 i64 -> i64
-fn Waypoint__m_visit_1__pO (this p_unitLayer)
+# jsig Waypoint__m_visit_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn Waypoint__m_visit_1__pO__xPathFindingLayerInterface (this p_unitLayer)
     returning i64
     let this = (jI this)
     let p_unitLayer = (jI p_unitLayer)
@@ -318,7 +318,7 @@ fn Waypoint__m_visit_1__pO (this p_unitLayer)
                 if ((deref jexc) != 0:i64)
                     break;
                 if (jt (jm_isDestroyed_0 (deref l_rtsLayer)))
-                    (jm_remove_1__hO (jm_getConnectedWaypointList_0 this) (deref l_rtsLayer))
+                    (jm_remove_1__hO__xCollidableDestroyableDamageableLayer (jm_getConnectedWaypointList_0 this) (deref l_rtsLayer))
                     if ((deref jexc) != 0:i64)
                         break;
                     _;
@@ -326,7 +326,7 @@ fn Waypoint__m_visit_1__pO (this p_unitLayer)
                     (jm_handleCost_1__hO (deref l_unitLayer) (Waypoint__uget_ownerLayer this))
                     if ((deref jexc) != 0:i64)
                         break;
-                    (jm_insertWaypoint_2__hIO (deref l_unitWaypointBehavior) 0:i64 (deref l_rtsLayer))
+                    (jm_insertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer (deref l_unitWaypointBehavior) 0:i64 (deref l_rtsLayer))
                     if ((deref jexc) != 0:i64)
                         break;
                     break;

@@ -46,8 +46,8 @@ fn DiveAndDirectionalTrackingAIFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO i64 i64 i64 i64 -> i64
-fn DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO (this p_hashtable p_ownerLayerInterface p_gameInput)
+# jsig DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput i64 i64 i64 i64 -> i64
+fn DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput (this p_hashtable p_ownerLayerInterface p_gameInput)
     returning i64
     let this = (jI this)
     let p_hashtable = (jI p_hashtable)
@@ -56,7 +56,7 @@ fn DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO (this p_hashtable 
     local l_hashtable : i64 = p_hashtable
     local l_ownerLayerInterface : i64 = p_ownerLayerInterface
     local l_gameInput : i64 = p_gameInput
-    local l_visitorCanBeNull : i64 = (jm_get_1__hO (deref l_hashtable) (BasicAI__sget_AI_VISITOR))
+    local l_visitorCanBeNull : i64 = (jm_get_1__hO__xAny (deref l_hashtable) (BasicAI__sget_AI_VISITOR))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_visitorCanBeNull) == 0:i64)))
@@ -70,7 +70,7 @@ fn DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO (this p_hashtable 
     (jm_put_2__hUU (deref l_hashtable2) (BasicAI__sget_AI_VISITOR) (LastKeyAIVisitorFactory__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_artificialIntelligenceInterface : i64 = (jm_getInstance_3__hOOO (BasicRandomAIFactory__new_0) (deref l_hashtable2) (deref l_ownerLayerInterface) (deref l_gameInput))
+    local l_artificialIntelligenceInterface : i64 = (jm_getInstance_3__hOOO__xABHashtable_AllBinaryLayer_GameInput (BasicRandomAIFactory__new_0) (deref l_hashtable2) (deref l_ownerLayerInterface) (deref l_gameInput))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (DiveAndDirectionalTrackingAI__new_4 (deref l_ownerLayerInterface) (deref l_artificialIntelligenceInterface) (deref l_gameInput) (deref l_visitorCanBeNull))

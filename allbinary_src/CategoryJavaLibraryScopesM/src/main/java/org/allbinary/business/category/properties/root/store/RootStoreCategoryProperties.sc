@@ -125,7 +125,7 @@ fn RootStoreCategoryProperties__init_b_2 (this p_transformInfoInterface p_node)
         return 0:i64
     (RootStoreCategoryProperties__initFields this)
     (RootStoreCategoryProperties__uset_transformInfoInterface this (deref l_transformInfoInterface))
-    local l_categoryPath : i64 = (CategoryUtil__s_getNameFromNode_1__hO (deref l_node))
+    local l_categoryPath : i64 = (CategoryUtil__s_getNameFromNode_1__hO__xNode (deref l_node))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (RootStoreCategoryProperties__uset_abPath this (AbPath__new_2 (deref l_categoryPath) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))))
@@ -221,7 +221,7 @@ fn RootStoreCategoryProperties__m_initPath_0 (this)
     (RootStoreCategoryProperties__uset_webAppAbPath this (AbPath__new_2 (jr_concat (jr_strOf (jm_getContextPath_0 (deref l_httpServletRequest))) (deref l_postPath)) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setRootFilePath_1__hO this (AbPath__new_2 (jr_concat (URLGLOBALS__s_getMainPath_0) (deref l_postPath)) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))))
+    (jm_setRootFilePath_1__hO__xAbPath this (AbPath__new_2 (jr_concat (URLGLOBALS__s_getMainPath_0) (deref l_postPath)) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -240,16 +240,16 @@ fn RootStoreCategoryProperties__m_getKey_0 (this)
     returning i64
     let this = (jI this)
     return (jm_getValue_0 this)
-# jsig RootStoreCategoryProperties__m_setPath_1__pO i64 i64 -> i64
-fn RootStoreCategoryProperties__m_setPath_1__pO (this p_path)
+# jsig RootStoreCategoryProperties__m_setPath_1__pO__xAbPath i64 i64 -> i64
+fn RootStoreCategoryProperties__m_setPath_1__pO__xAbPath (this p_path)
     returning i64
     let this = (jI this)
     let p_path = (jI p_path)
     local l_path : i64 = p_path
     (RootStoreCategoryProperties__uset_abPath this (deref l_path))
     return 0:i64
-# jsig RootStoreCategoryProperties__m_setRootFilePath_1__pO i64 i64 -> i64
-fn RootStoreCategoryProperties__m_setRootFilePath_1__pO (this p_value)
+# jsig RootStoreCategoryProperties__m_setRootFilePath_1__pO__xAbPath i64 i64 -> i64
+fn RootStoreCategoryProperties__m_setRootFilePath_1__pO__xAbPath (this p_value)
     returning i64
     let this = (jI this)
     let p_value = (jI p_value)
@@ -271,8 +271,8 @@ fn RootStoreCategoryProperties__m_getWebAppPath_0 (this)
     returning i64
     let this = (jI this)
     return (RootStoreCategoryProperties__uget_webAppAbPath this)
-# jsig RootStoreCategoryProperties__m_getPath_1__pO i64 i64 -> i64
-fn RootStoreCategoryProperties__m_getPath_1__pO (this p_categoryHierarchyInterface)
+# jsig RootStoreCategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface i64 i64 -> i64
+fn RootStoreCategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface (this p_categoryHierarchyInterface)
     returning i64
     let this = (jI this)
     let p_categoryHierarchyInterface = (jI p_categoryHierarchyInterface)
@@ -323,8 +323,8 @@ fn RootStoreCategoryProperties__m_toValidationInfoDoc_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig RootStoreCategoryProperties__m_toValidationInfoNode_1__pO i64 i64 -> i64
-fn RootStoreCategoryProperties__m_toValidationInfoNode_1__pO (this p_document)
+# jsig RootStoreCategoryProperties__m_toValidationInfoNode_1__pO__xDocument i64 i64 -> i64
+fn RootStoreCategoryProperties__m_toValidationInfoNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)

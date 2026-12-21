@@ -389,7 +389,7 @@ fn DisplayInfoSingleton__m_add_1__pS (this p_reason)
     (jm_delete_2__hII (deref l_stringMaker) 0:i64 (jm_length_0 (deref l_stringMaker)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_putF_3__hOOS (DisplayInfoSingleton__uget_logUtil this) (jm_toStringAppend_1__hO this (deref l_stringMaker)) this (DisplayInfoSingleton__uget_FIRE_METHOD_NAME this))
+    (jm_putF_3__hOOS (DisplayInfoSingleton__uget_logUtil this) (jm_toStringAppend_1__hO__xStringMaker this (deref l_stringMaker)) this (DisplayInfoSingleton__uget_FIRE_METHOD_NAME this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_add_1__hS (DisplayInfoSingleton__uget_list this) (deref l_reason))
@@ -451,8 +451,8 @@ fn DisplayInfoSingleton__m_processForced_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig DisplayInfoSingleton__m_update_2__pOS i64 i64 i64 -> i64
-fn DisplayInfoSingleton__m_update_2__pOS (this p_displayable p_reason)
+# jsig DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String i64 i64 i64 -> i64
+fn DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String (this p_displayable p_reason)
     returning i64
     let this = (jI this)
     let p_displayable = (jI p_displayable)
@@ -594,9 +594,9 @@ fn DisplayInfoSingleton__m_toString_0 (this)
     local l_stringBuffer : i64 = (StringMaker__new_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (jm_toStringAppend_1__hO this (deref l_stringBuffer))
-# jsig DisplayInfoSingleton__m_toStringAppend_1__pO i64 i64 -> i64
-fn DisplayInfoSingleton__m_toStringAppend_1__pO (this p_stringBuffer)
+    return (jm_toStringAppend_1__hO__xStringMaker this (deref l_stringBuffer))
+# jsig DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker i64 i64 -> i64
+fn DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker (this p_stringBuffer)
     returning i64
     let this = (jI this)
     let p_stringBuffer = (jI p_stringBuffer)
@@ -751,8 +751,8 @@ fn DisplayInfoSingleton__m_setCustom_2__pII (this p_width p_height)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig DisplayInfoSingleton__m_setScalableListener_1__pO i64 i64 -> i64
-fn DisplayInfoSingleton__m_setScalableListener_1__pO (this p_scalableListener)
+# jsig DisplayInfoSingleton__m_setScalableListener_1__pO__xBaseScalable i64 i64 -> i64
+fn DisplayInfoSingleton__m_setScalableListener_1__pO__xBaseScalable (this p_scalableListener)
     returning i64
     let this = (jI this)
     let p_scalableListener = (jI p_scalableListener)

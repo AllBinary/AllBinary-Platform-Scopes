@@ -51,7 +51,7 @@ fn GameInputMapping__init_2 (this p_name p_gameKey)
     (jm_setName_1__hS this (deref l_name))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setGameKey_1__hO this (deref l_gameKey))
+    (jm_setGameKey_1__hO__xGameKey this (deref l_gameKey))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -66,8 +66,8 @@ fn GameInputMapping__new_2 (p_name p_gameKey)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig GameInputMapping__m_setGameKey_1__pO i64 i64 -> i64
-fn GameInputMapping__m_setGameKey_1__pO (this p_gameKey)
+# jsig GameInputMapping__m_setGameKey_1__pO__xGameKey i64 i64 -> i64
+fn GameInputMapping__m_setGameKey_1__pO__xGameKey (this p_gameKey)
     returning i64
     let this = (jI this)
     let p_gameKey = (jI p_gameKey)

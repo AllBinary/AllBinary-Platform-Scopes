@@ -36,7 +36,7 @@ fn AbFileOutputStream__s_createFromAbFile_1__pO (p_file)
     let p_file = (jI p_file)
     (AbFileOutputStream__clinit)
     local l_file : i64 = p_file
-    return (AbFileOutputStream__new_1 (FileOutputStream__new_1 (AbFileNativeUtil__s_get_1__hO (deref l_file))))
+    return (AbFileOutputStream__new_1 (FileOutputStream__new_1 (AbFileNativeUtil__s_get_1__hO__xAbFile (deref l_file))))
 # jsig AbFileOutputStream__s_createFromAbFileAppend_2__pOZ i64 i64 -> i64
 fn AbFileOutputStream__s_createFromAbFileAppend_2__pOZ (p_file p_append)
     returning i64
@@ -97,18 +97,18 @@ fn AbFileOutputStream__m_getChannel_0 (this)
     returning i64
     let this = (jI this)
     return (jm_getChannel_0 (AbFileOutputStream__uget_fileOutputStream this))
-# jsig AbFileOutputStream__m_write_1__pA i64 i64 -> i64
-fn AbFileOutputStream__m_write_1__pA (this p_buffer)
+# jsig AbFileOutputStream__m_write_1__pA__xbyteA i64 i64 -> i64
+fn AbFileOutputStream__m_write_1__pA__xbyteA (this p_buffer)
     returning i64
     let this = (jI this)
     let p_buffer = (jI p_buffer)
     local l_buffer : i64 = p_buffer
-    (jm_write_1__hA (AbFileOutputStream__uget_fileOutputStream this) (deref l_buffer))
+    (jm_write_1__hA__xbyteA (AbFileOutputStream__uget_fileOutputStream this) (deref l_buffer))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AbFileOutputStream__m_write_3__pAII i64 i64 i64 i64 -> i64
-fn AbFileOutputStream__m_write_3__pAII (this p_buffer p_offset p_count)
+# jsig AbFileOutputStream__m_write_3__pAII__xbyteA_int_int i64 i64 i64 i64 -> i64
+fn AbFileOutputStream__m_write_3__pAII__xbyteA_int_int (this p_buffer p_offset p_count)
     returning i64
     let this = (jI this)
     let p_buffer = (jI p_buffer)
@@ -117,7 +117,7 @@ fn AbFileOutputStream__m_write_3__pAII (this p_buffer p_offset p_count)
     local l_buffer : i64 = p_buffer
     local l_offset : i64 = p_offset
     local l_count : i64 = p_count
-    (jm_write_3__hAII (AbFileOutputStream__uget_fileOutputStream this) (deref l_buffer) (deref l_offset) (deref l_count))
+    (jm_write_3__hAII__xbyteA_int_int (AbFileOutputStream__uget_fileOutputStream this) (deref l_buffer) (deref l_offset) (deref l_count))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

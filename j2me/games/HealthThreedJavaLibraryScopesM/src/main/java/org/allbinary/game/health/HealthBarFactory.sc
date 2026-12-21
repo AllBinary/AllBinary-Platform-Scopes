@@ -46,8 +46,8 @@ fn HealthBarFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig HealthBarFactory__m_getInstance_4__pOOII i64 i64 i64 i64 i64 -> i64
-fn HealthBarFactory__m_getInstance_4__pOOII (this p_layerInterface p_healthInterface p_location p_direction)
+# jsig HealthBarFactory__m_getInstance_4__pOOII__xAllBinaryLayer_Health_int_int i64 i64 i64 i64 i64 -> i64
+fn HealthBarFactory__m_getInstance_4__pOOII__xAllBinaryLayer_Health_int_int (this p_layerInterface p_healthInterface p_location p_direction)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)
@@ -65,7 +65,7 @@ fn HealthBarFactory__m_getInstance_4__pOOII (this p_layerInterface p_healthInter
         local l_healthBarAnimationInterfaceFactory : i64 = (jm_get_1__hS (deref l_featuredAnimationInterfaceFactoryInterfaceFactory) (Health__sget_NAME))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        return (HealthBar__new_4 (deref l_layerInterface) (deref l_healthInterface) (jm_getInstanceByLocation_2__hOI (deref l_healthBarAnimationInterfaceFactory) (deref l_layerInterface) (deref l_location)) (deref l_direction))
+        return (HealthBar__new_4 (deref l_layerInterface) (deref l_healthInterface) (jm_getInstanceByLocation_2__hOI__xAllBinaryLayer_int (deref l_healthBarAnimationInterfaceFactory) (deref l_layerInterface) (deref l_location)) (deref l_direction))
     else
         return (HealthBar__new_4 (deref l_layerInterface) (deref l_healthInterface) (HealthBarTwodAnimation__new_2 (deref l_layerInterface) (deref l_location)) (deref l_direction))
 

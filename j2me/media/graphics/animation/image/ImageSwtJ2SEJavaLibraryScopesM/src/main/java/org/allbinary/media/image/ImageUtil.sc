@@ -107,9 +107,9 @@ fn ImageUtil__m_create_2__pII (this p_width p_height)
     local l_display : i64 = (jm_getDisplay_0 (BareMain__sget_shell))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (Image__new_3 (deref l_display) (deref l_width) (deref l_height))
-# jsig ImageUtil__m_createBufferedImage_3__pAIZ i64 i64 i64 i64 -> i64
-fn ImageUtil__m_createBufferedImage_3__pAIZ (this p_bufferedImageArray p_percent p_scale)
+    return (SwtGraphicsImage__new_3 (deref l_display) (deref l_width) (deref l_height))
+# jsig ImageUtil__m_createBufferedImage_3__pAIZ__xSwtGraphicsImageA_int_boolean i64 i64 i64 i64 -> i64
+fn ImageUtil__m_createBufferedImage_3__pAIZ__xSwtGraphicsImageA_int_boolean (this p_bufferedImageArray p_percent p_scale)
     returning i64
     let this = (jI this)
     let p_bufferedImageArray = (jI p_bufferedImageArray)
@@ -125,12 +125,12 @@ fn ImageUtil__m_createBufferedImage_3__pAIZ (this p_bufferedImageArray p_percent
     local l_bufferedImage : i64 = 0:i64
     local l_imageData : i64 = 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N91094 : bool = true
+    local jfirst_N96644 : bool = true
     loop ()
-        if (not (deref jfirst_N91094))
+        if (not (deref jfirst_N96644))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N91094 = false
+        jfirst_N96644 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_bufferedImage = (jr_aget (deref l_bufferedImageArray) (deref l_index))
@@ -141,15 +141,15 @@ fn ImageUtil__m_createBufferedImage_3__pAIZ (this p_bufferedImageArray p_percent
             break;
         local l_newWidth : i64 = (jidiv (ji ((jgetf_width (deref l_imageData)) * (deref l_percent))) 100:i64)
         local l_newHeight : i64 = (jidiv (ji ((jgetf_height (deref l_imageData)) * (deref l_percent))) 100:i64)
-        (jr_aset (deref l_scaledBufferedImageArray) (deref l_index) (jm_createBufferedImage5_4__hOIIZ this (deref l_bufferedImage) (deref l_newWidth) (deref l_newHeight) (deref l_scale)))
+        (jr_aset (deref l_scaledBufferedImageArray) (deref l_index) (jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean this (deref l_bufferedImage) (deref l_newWidth) (deref l_newHeight) (deref l_scale)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_scaledBufferedImageArray)
-# jsig ImageUtil__m_createBufferedImage2_3__pADZ i64 i64 i64 i64 -> i64
-fn ImageUtil__m_createBufferedImage2_3__pADZ (this p_bufferedImageArray p_percent p_scale)
+# jsig ImageUtil__m_createBufferedImage2_3__pADZ__xSwtGraphicsImageA_float_boolean i64 i64 i64 i64 -> i64
+fn ImageUtil__m_createBufferedImage2_3__pADZ__xSwtGraphicsImageA_float_boolean (this p_bufferedImageArray p_percent p_scale)
     returning i64
     let this = (jI this)
     let p_bufferedImageArray = (jI p_bufferedImageArray)
@@ -165,12 +165,12 @@ fn ImageUtil__m_createBufferedImage2_3__pADZ (this p_bufferedImageArray p_percen
     local l_bufferedImage : i64 = 0:i64
     local l_imageData : i64 = 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N91769 : bool = true
+    local jfirst_N97319 : bool = true
     loop ()
-        if (not (deref jfirst_N91769))
+        if (not (deref jfirst_N97319))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N91769 = false
+        jfirst_N97319 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_bufferedImage = (jr_aget (deref l_bufferedImageArray) (deref l_index))
@@ -181,15 +181,15 @@ fn ImageUtil__m_createBufferedImage2_3__pADZ (this p_bufferedImageArray p_percen
             break;
         local l_newWidth : i64 = (jr_d2i (jd2f (jd ((jf (jd2f (jl2d (jgetf_width (deref l_imageData))))) * (jf (deref l_percent))))))
         local l_newHeight : i64 = (jr_d2i (jd2f (jd ((jf (jd2f (jl2d (jgetf_height (deref l_imageData))))) * (jf (deref l_percent))))))
-        (jr_aset (deref l_scaledBufferedImageArray) (deref l_index) (jm_createBufferedImage5_4__hOIIZ this (deref l_bufferedImage) (deref l_newWidth) (deref l_newHeight) (deref l_scale)))
+        (jr_aset (deref l_scaledBufferedImageArray) (deref l_index) (jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean this (deref l_bufferedImage) (deref l_newWidth) (deref l_newHeight) (deref l_scale)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_scaledBufferedImageArray)
-# jsig ImageUtil__m_createBufferedImage3_4__pAIIZ i64 i64 i64 i64 i64 -> i64
-fn ImageUtil__m_createBufferedImage3_4__pAIIZ (this p_bufferedImageArray p_width p_height p_scale)
+# jsig ImageUtil__m_createBufferedImage3_4__pAIIZ__xSwtGraphicsImageA_int_int_boolean i64 i64 i64 i64 i64 -> i64
+fn ImageUtil__m_createBufferedImage3_4__pAIIZ__xSwtGraphicsImageA_int_int_boolean (this p_bufferedImageArray p_width p_height p_scale)
     returning i64
     let this = (jI this)
     let p_bufferedImageArray = (jI p_bufferedImageArray)
@@ -205,12 +205,12 @@ fn ImageUtil__m_createBufferedImage3_4__pAIIZ (this p_bufferedImageArray p_width
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N92372 : bool = true
+    local jfirst_N97922 : bool = true
     loop ()
-        if (not (deref jfirst_N92372))
+        if (not (deref jfirst_N97922))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N92372 = false
+        jfirst_N97922 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         (jr_aset (deref l_scaledBufferedImageArray) (deref l_index) (jm_createBufferedImage5_4__hOIIZ this (jr_aget (deref l_bufferedImageArray) (deref l_index)) (deref l_width) (deref l_height) (deref l_scale)))
@@ -220,8 +220,8 @@ fn ImageUtil__m_createBufferedImage3_4__pAIIZ (this p_bufferedImageArray p_width
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_scaledBufferedImageArray)
-# jsig ImageUtil__m_createBufferedImage4_3__pOII i64 i64 i64 i64 -> i64
-fn ImageUtil__m_createBufferedImage4_3__pOII (this p_bufferedImage p_newWidth p_newHeight)
+# jsig ImageUtil__m_createBufferedImage4_3__pOII__xSwtGraphicsImage_int_int i64 i64 i64 i64 -> i64
+fn ImageUtil__m_createBufferedImage4_3__pOII__xSwtGraphicsImage_int_int (this p_bufferedImage p_newWidth p_newHeight)
     returning i64
     let this = (jI this)
     let p_bufferedImage = (jI p_bufferedImage)
@@ -230,9 +230,9 @@ fn ImageUtil__m_createBufferedImage4_3__pOII (this p_bufferedImage p_newWidth p_
     local l_bufferedImage : i64 = p_bufferedImage
     local l_newWidth : i64 = p_newWidth
     local l_newHeight : i64 = p_newHeight
-    return (jm_createBufferedImage5_4__hOIIZ this (deref l_bufferedImage) (deref l_newWidth) (deref l_newHeight) 1:i64)
-# jsig ImageUtil__m_createBufferedImage5_4__pOIIZ i64 i64 i64 i64 i64 -> i64
-fn ImageUtil__m_createBufferedImage5_4__pOIIZ (this p_bufferedImage p_newWidth p_newHeight p_scale)
+    return (jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean this (deref l_bufferedImage) (deref l_newWidth) (deref l_newHeight) 1:i64)
+# jsig ImageUtil__m_createBufferedImage5_4__pOIIZ__xSwtGraphicsImage_int_int_boolean i64 i64 i64 i64 i64 -> i64
+fn ImageUtil__m_createBufferedImage5_4__pOIIZ__xSwtGraphicsImage_int_int_boolean (this p_bufferedImage p_newWidth p_newHeight p_scale)
     returning i64
     let this = (jI this)
     let p_bufferedImage = (jI p_bufferedImage)
@@ -243,9 +243,9 @@ fn ImageUtil__m_createBufferedImage5_4__pOIIZ (this p_bufferedImage p_newWidth p
     local l_newWidth : i64 = p_newWidth
     local l_newHeight : i64 = p_newHeight
     local l_scale : i64 = p_scale
-    return (jm_createBufferedImage6_5__hOIIZZ this (deref l_bufferedImage) (deref l_newWidth) (deref l_newHeight) (deref l_scale) 0:i64)
-# jsig ImageUtil__m_createBufferedImage6_5__pOIIZZ i64 i64 i64 i64 i64 i64 -> i64
-fn ImageUtil__m_createBufferedImage6_5__pOIIZZ (this p_bufferedImage p_newWidth p_newHeight p_scale p_allowTranslate)
+    return (jm_createBufferedImage6_5__hOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean this (deref l_bufferedImage) (deref l_newWidth) (deref l_newHeight) (deref l_scale) 0:i64)
+# jsig ImageUtil__m_createBufferedImage6_5__pOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean i64 i64 i64 i64 i64 i64 -> i64
+fn ImageUtil__m_createBufferedImage6_5__pOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean (this p_bufferedImage p_newWidth p_newHeight p_scale p_allowTranslate)
     returning i64
     let this = (jI this)
     let p_bufferedImage = (jI p_bufferedImage)
@@ -285,7 +285,7 @@ fn ImageUtil__m_createBufferedImage6_5__pOIIZZ (this p_bufferedImage p_newWidth 
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    local l_newBufferedImage : i64 = (Image__new_3 (jm_getDisplay_0 (BareMain__sget_shell)) (deref l_newWidth) (deref l_newHeight))
+    local l_newBufferedImage : i64 = (SwtGraphicsImage__new_3 (jm_getDisplay_0 (BareMain__sget_shell)) (deref l_newWidth) (deref l_newHeight))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_gc : i64 = (GC__new_1 (deref l_newBufferedImage))
@@ -300,7 +300,7 @@ fn ImageUtil__m_createBufferedImage6_5__pOIIZZ (this p_bufferedImage p_newWidth 
     (jm_translate_2__hDD (deref l_affineTransform) (deref l_dx) (deref l_dy))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setTransform_1__hO (deref l_gc) (deref l_affineTransform))
+    (jm_setTransform_1__hO__xTransform (deref l_gc) (deref l_affineTransform))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setAntialias_1__hI (deref l_gc) (SWT__sget_ON))
@@ -309,15 +309,15 @@ fn ImageUtil__m_createBufferedImage6_5__pOIIZZ (this p_bufferedImage p_newWidth 
     (jm_setInterpolation_1__hI (deref l_gc) (SWT__sget_HIGH))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_drawImage_9__hOIIUIIIII (deref l_gc) (deref l_bufferedImage) 0:i64 0:i64 (jgetf_width (jm_getBounds_0 (deref l_bufferedImage))) (jgetf_height (jm_getBounds_0 (deref l_bufferedImage))) 0:i64 0:i64 (deref l_newWidth) (deref l_newHeight))
+    (jm_drawImage_9__hOIIUUIIII (deref l_gc) (deref l_bufferedImage) 0:i64 0:i64 (jgetf_width (jm_getBounds_0 (deref l_bufferedImage))) (jgetf_height (jm_getBounds_0 (deref l_bufferedImage))) 0:i64 0:i64 (deref l_newWidth) (deref l_newHeight))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_dispose_0 (deref l_gc))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_newBufferedImage)
-# jsig ImageUtil__m_drawTransformedImage_6__pOOIIII i64 i64 i64 i64 i64 i64 i64 -> i64
-fn ImageUtil__m_drawTransformedImage_6__pOOIIII (this p_image p_parent p_dx p_dy p_width p_height)
+# jsig ImageUtil__m_drawTransformedImage_6__pOOIIII__xSwtGraphicsImage_Composite_int_int_int_int i64 i64 i64 i64 i64 i64 i64 -> i64
+fn ImageUtil__m_drawTransformedImage_6__pOOIIII__xSwtGraphicsImage_Composite_int_int_int_int (this p_image p_parent p_dx p_dy p_width p_height)
     returning i64
     let this = (jI this)
     let p_image = (jI p_image)
@@ -332,15 +332,15 @@ fn ImageUtil__m_drawTransformedImage_6__pOOIIII (this p_image p_parent p_dx p_dy
     local l_dy : i64 = p_dy
     local l_width : i64 = p_width
     local l_height : i64 = p_height
-    local l_imageCanvas : i64 = (Canvas__new_2 (deref l_parent) (SWT__sget_NONE))
+    local l_imageCanvas : i64 = (SwtWidgetsCanvas__new_2 (deref l_parent) (SWT__sget_NONE))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addPaintListener_1__hO (deref l_imageCanvas) (ImageUtil_1__new_6 this (deref l_dx) (deref l_dy) (deref l_image) (deref l_width) (deref l_height)))
+    (jm_addPaintListener_1__hO__xPaintListener (deref l_imageCanvas) (ImageUtil_1__new_6 this (deref l_dx) (deref l_dy) (deref l_image) (deref l_width) (deref l_height)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_imageCanvas)
-# jsig ImageUtil__m_toString_1__pO i64 i64 -> i64
-fn ImageUtil__m_toString_1__pO (this p_bufferedImage)
+# jsig ImageUtil__m_toString_1__pO__xSwtGraphicsImage i64 i64 -> i64
+fn ImageUtil__m_toString_1__pO__xSwtGraphicsImage (this p_bufferedImage)
     returning i64
     let this = (jI this)
     let p_bufferedImage = (jI p_bufferedImage)
@@ -411,8 +411,8 @@ fn ImageUtil_1__new_6 (p_jouter p_c_dx p_c_dy p_c_image p_c_width p_c_height)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageUtil_1__m_paintControl_1__pO i64 i64 -> i64
-fn ImageUtil_1__m_paintControl_1__pO (this p_event)
+# jsig ImageUtil_1__m_paintControl_1__pO__xPaintEvent i64 i64 -> i64
+fn ImageUtil_1__m_paintControl_1__pO__xPaintEvent (this p_event)
     returning i64
     let this = (jI this)
     let p_event = (jI p_event)
@@ -430,7 +430,7 @@ fn ImageUtil_1__m_paintControl_1__pO (this p_event)
     (jm_setInterpolation_1__hI (deref l_gc) (SWT__sget_HIGH))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_drawImage_9__hOIIUIIIII (deref l_gc) (ImageUtil_1__uget_c_image this) 0:i64 0:i64 (jgetf_width (jm_getBounds_0 (ImageUtil_1__uget_c_image this))) (jgetf_height (jm_getBounds_0 (ImageUtil_1__uget_c_image this))) 0:i64 0:i64 (ImageUtil_1__uget_c_width this) (ImageUtil_1__uget_c_height this))
+    (jm_drawImage_9__hOIIUUIIII (deref l_gc) (ImageUtil_1__uget_c_image this) 0:i64 0:i64 (jgetf_width (jm_getBounds_0 (ImageUtil_1__uget_c_image this))) (jgetf_height (jm_getBounds_0 (ImageUtil_1__uget_c_image this))) 0:i64 0:i64 (ImageUtil_1__uget_c_width this) (ImageUtil_1__uget_c_height this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

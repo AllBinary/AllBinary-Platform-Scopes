@@ -78,21 +78,21 @@ fn ImageActionScriptOutputProcessor__s_process_2__pOO (p_imageActionScriptOutput
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N68658 : bool = true
+    local jfirst_N68760 : bool = true
     loop ()
-        if (not (deref jfirst_N68658))
+        if (not (deref jfirst_N68760))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N68658 = false
+        jfirst_N68760 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_imageType : i64 = (jm_get_1__hI (deref l_vector) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        local l_imageIOInterface : i64 = (InputImageIOInterfaceFactory__s_getInstance_1__hO (deref l_imageType))
+        local l_imageIOInterface : i64 = (InputImageIOInterfaceFactory__s_getInstance_1__hO__xInputImageType (deref l_imageType))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_save_1__hO (deref l_imageIOInterface) (deref l_frame))
+        (jm_save_1__hO__xLong (deref l_imageIOInterface) (deref l_frame))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

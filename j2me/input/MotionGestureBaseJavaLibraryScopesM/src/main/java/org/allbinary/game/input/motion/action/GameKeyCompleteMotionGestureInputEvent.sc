@@ -106,8 +106,8 @@ fn GameKeyCompleteMotionGestureInputEvent__m_update_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO i64 i64 -> i64
-fn GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO (this p_gameKeyEvent)
+# jsig GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO__xGameKeyEvent i64 i64 -> i64
+fn GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO__xGameKeyEvent (this p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_gameKeyEvent = (jI p_gameKeyEvent)
@@ -119,8 +119,8 @@ fn GameKeyCompleteMotionGestureInputEvent__m_getGameKeyEvent_0 (this)
     returning i64
     let this = (jI this)
     return (GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEvent this)
-# jsig GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO i64 i64 -> i64
-fn GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO (this p_gameKey)
+# jsig GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO__xGameKey i64 i64 -> i64
+fn GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO__xGameKey (this p_gameKey)
     returning i64
     let this = (jI this)
     let p_gameKey = (jI p_gameKey)

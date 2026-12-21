@@ -70,8 +70,8 @@ fn StreamUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig StreamUtil__m_get_3__pOOA i64 i64 i64 i64 -> i64
-fn StreamUtil__m_get_3__pOOA (this p_inputStream p_outputStream p_buffer)
+# jsig StreamUtil__m_get_3__pOOA__xInputStream_OutputStream_byteA i64 i64 i64 i64 -> i64
+fn StreamUtil__m_get_3__pOOA__xInputStream_OutputStream_byteA (this p_inputStream p_outputStream p_buffer)
     returning i64
     let this = (jI this)
     let p_inputStream = (jI p_inputStream)
@@ -83,14 +83,14 @@ fn StreamUtil__m_get_3__pOOA (this p_inputStream p_outputStream p_buffer)
     local l_len : i64 = 0:i64
     loop ()
         if (jt 1:i64)
-            l_len = (jm_read_3__hAII (deref l_inputStream) (deref l_buffer) 0:i64 (jr_alen (deref l_buffer)))
+            l_len = (jm_read_3__hAII__xbyteA_int_int (deref l_inputStream) (deref l_buffer) 0:i64 (jr_alen (deref l_buffer)))
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jb ((deref l_len) != -1:i64)))
                 _;
             else
                 break;
-            (jm_write_3__hAII (deref l_outputStream) (deref l_buffer) 0:i64 (deref l_len))
+            (jm_write_3__hAII__xbyteA_int_int (deref l_outputStream) (deref l_buffer) 0:i64 (deref l_len))
             if ((deref jexc) != 0:i64)
                 break;
             repeat;
@@ -99,8 +99,8 @@ fn StreamUtil__m_get_3__pOOA (this p_inputStream p_outputStream p_buffer)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_outputStream)
-# jsig StreamUtil__m_getByteArray_3__pOOA i64 i64 i64 i64 -> i64
-fn StreamUtil__m_getByteArray_3__pOOA (this p_inputStream p_outputStream2 p_byteArray)
+# jsig StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_byteA i64 i64 i64 i64 -> i64
+fn StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_byteA (this p_inputStream p_outputStream2 p_byteArray)
     returning i64
     let this = (jI this)
     let p_inputStream = (jI p_inputStream)
@@ -111,7 +111,7 @@ fn StreamUtil__m_getByteArray_3__pOOA (this p_inputStream p_outputStream2 p_byte
     local l_byteArray : i64 = p_byteArray
     local l_outputStream : i64 = (deref l_outputStream2)
     loop ()
-        (jm_get_3__hOOA this (deref l_inputStream) (deref l_outputStream) (deref l_byteArray))
+        (jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA this (deref l_inputStream) (deref l_outputStream) (deref l_byteArray))
         if ((deref jexc) != 0:i64)
             break;
         return (jm_toByteArray_0 (deref l_outputStream))
@@ -124,7 +124,7 @@ fn StreamUtil__m_getByteArray_3__pOOA (this p_inputStream p_outputStream2 p_byte
         _;
     local jsave_N69233 : i64 = (deref jexc)
     jexc = 0:i64
-    (jm_close_1__hO this (deref l_outputStream))
+    (jm_close_1__hO__xByteArrayOutputStream this (deref l_outputStream))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if ((deref jexc) == 0:i64)
@@ -133,8 +133,8 @@ fn StreamUtil__m_getByteArray_3__pOOA (this p_inputStream p_outputStream2 p_byte
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig StreamUtil__m_close_1__pO i64 i64 -> i64
-fn StreamUtil__m_close_1__pO (this p_closeable)
+# jsig StreamUtil__m_close_1__pO__xCloseable i64 i64 -> i64
+fn StreamUtil__m_close_1__pO__xCloseable (this p_closeable)
     returning i64
     let this = (jI this)
     let p_closeable = (jI p_closeable)

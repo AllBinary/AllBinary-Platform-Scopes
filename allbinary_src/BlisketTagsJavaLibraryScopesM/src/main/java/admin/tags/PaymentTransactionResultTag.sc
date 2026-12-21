@@ -37,10 +37,10 @@ fn PaymentTransactionResultTag__init_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (PaymentTransactionResultTag__initFields this)
-    (jm_setTagHelperFactory_1__hO this (PaymentTransactionResultHelperFactory__new_0))
+    (jm_setTagHelperFactory_1__hO__xPaymentTransactionResultHelperFactory this (PaymentTransactionResultHelperFactory__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setTagRequestHelperFactory_1__hO this (PaymentTransactionResultHelperFactory__new_0))
+    (jm_setTagRequestHelperFactory_1__hO__xPaymentTransactionResultHelperFactory this (PaymentTransactionResultHelperFactory__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

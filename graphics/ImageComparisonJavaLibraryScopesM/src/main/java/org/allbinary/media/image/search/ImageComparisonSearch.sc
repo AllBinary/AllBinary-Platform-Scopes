@@ -56,7 +56,7 @@ fn ImageComparisonSearch__init_3 (this p_bufferedImage p_bufferedImage2 p_tolera
     (ImageComparisonSearch__uset_nonMatchingPixelVector this (BasicArrayListD__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setBufferedImages_1__hA this (jr_newArray 2:i64))
+    (jm_setBufferedImages_1__hA__xBufferedImageA this (jr_newArray 2:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jr_aset (jm_getBufferedImages_0 this) 0:i64 (deref l_bufferedImage))
@@ -100,10 +100,10 @@ fn ImageComparisonSearch__init_3 (this p_bufferedImage p_bufferedImage2 p_tolera
         (jm_putF_3__hSOS (ImageComparisonSearch__uget_logUtil this) (jr_str "Images were not the same size? Most likely a resolution change.") this (jgetf_CONSTRUCTOR (ImageComparisonSearch__uget_commonStrings this)))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_putF_3__hSOS (ImageComparisonSearch__uget_logUtil this) (jr_concat (jr_str "1: ") (jm_toString_1__hO (deref l_imageUtil) (deref l_bufferedImage))) this (jgetf_CONSTRUCTOR (ImageComparisonSearch__uget_commonStrings this)))
+        (jm_putF_3__hSOS (ImageComparisonSearch__uget_logUtil this) (jr_concat (jr_str "1: ") (jm_toString_1__hO__xBufferedImage (deref l_imageUtil) (deref l_bufferedImage))) this (jgetf_CONSTRUCTOR (ImageComparisonSearch__uget_commonStrings this)))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_putF_3__hSOS (ImageComparisonSearch__uget_logUtil this) (jr_concat (jr_str "2: ") (jm_toString_1__hO (deref l_imageUtil) (deref l_bufferedImage2))) this (jgetf_CONSTRUCTOR (ImageComparisonSearch__uget_commonStrings this)))
+        (jm_putF_3__hSOS (ImageComparisonSearch__uget_logUtil this) (jr_concat (jr_str "2: ") (jm_toString_1__hO__xBufferedImage (deref l_imageUtil) (deref l_bufferedImage2))) this (jgetf_CONSTRUCTOR (ImageComparisonSearch__uget_commonStrings this)))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -128,13 +128,13 @@ fn ImageComparisonSearch__m_getMatchingPercent_0 (this)
         (ImageComparisonSearch__uset_matchingPercent this (jd2f (jd ((jf (jd2f (jl2d (ImageComparisonSearch__uget_pixelsThatMatch this)))) / (jf (jd2f (jl2d (ji ((ImageComparisonSearch__uget_imageWidth this) * (ImageComparisonSearch__uget_imageHeight this))))))))))
         _;
     return (ImageComparisonSearch__uget_matchingPercent this)
-# jsig ImageComparisonSearch__m_add_1__pO i64 i64 -> i64
-fn ImageComparisonSearch__m_add_1__pO (this p_pixel)
+# jsig ImageComparisonSearch__m_add_1__pO__xPixelDelta i64 i64 -> i64
+fn ImageComparisonSearch__m_add_1__pO__xPixelDelta (this p_pixel)
     returning i64
     let this = (jI this)
     let p_pixel = (jI p_pixel)
     local l_pixel : i64 = p_pixel
-    (jm_add_1__hO (ImageComparisonSearch__uget_nonMatchingPixelVector this) (deref l_pixel))
+    (jm_add_1__hO__xPixelDelta (ImageComparisonSearch__uget_nonMatchingPixelVector this) (deref l_pixel))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -153,8 +153,8 @@ fn ImageComparisonSearch__m_getBufferedImages_0 (this)
     returning i64
     let this = (jI this)
     return (ImageComparisonSearch__uget_bufferedImages this)
-# jsig ImageComparisonSearch__m_setBufferedImages_1__pA i64 i64 -> i64
-fn ImageComparisonSearch__m_setBufferedImages_1__pA (this p_bufferedImages)
+# jsig ImageComparisonSearch__m_setBufferedImages_1__pA__xBufferedImageA i64 i64 -> i64
+fn ImageComparisonSearch__m_setBufferedImages_1__pA__xBufferedImageA (this p_bufferedImages)
     returning i64
     let this = (jI this)
     let p_bufferedImages = (jI p_bufferedImages)

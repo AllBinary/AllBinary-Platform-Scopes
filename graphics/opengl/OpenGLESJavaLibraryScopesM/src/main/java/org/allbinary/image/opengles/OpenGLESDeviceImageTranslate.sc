@@ -59,8 +59,8 @@ fn OpenGLESDeviceImageTranslate__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig OpenGLESDeviceImageTranslate__m_translate_4__pOODD i64 i64 i64 i64 i64 -> i64
-fn OpenGLESDeviceImageTranslate__m_translate_4__pOODD (this p_gl p_openGLESImage p_x p_y)
+# jsig OpenGLESDeviceImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float i64 i64 i64 i64 i64 -> i64
+fn OpenGLESDeviceImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float (this p_gl p_openGLESImage p_x p_y)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -71,19 +71,19 @@ fn OpenGLESDeviceImageTranslate__m_translate_4__pOODD (this p_gl p_openGLESImage
     local l_openGLESImage : i64 = p_openGLESImage
     local l_x : i64 = p_x
     local l_y : i64 = p_y
-    (jm_translate_3__hODD (jgetf_imageProcessor (deref l_openGLESImage)) (deref l_gl) (jd2f (jd ((jf (OpenGLESDeviceImageTranslate__uget_translateX this)) + (jf (jd2f (jd ((jf (jgetf_scaleX (jgetf_openGLESImageProperties (deref l_openGLESImage)))) * (jf (deref l_x))))))))) (jd2f (jd ((jf (OpenGLESDeviceImageTranslate__uget_translateY this)) + (jf (jd2f (jd ((jf (jgetf_scaleY (jgetf_openGLESImageProperties (deref l_openGLESImage)))) * (jf (deref l_y))))))))))
+    (jm_translate_3__hODD__xGL10_float_float (jgetf_imageProcessor (deref l_openGLESImage)) (deref l_gl) (jd2f (jd ((jf (OpenGLESDeviceImageTranslate__uget_translateX this)) + (jf (jd2f (jd ((jf (jgetf_scaleX (jgetf_openGLESImageProperties (deref l_openGLESImage)))) * (jf (deref l_x))))))))) (jd2f (jd ((jf (OpenGLESDeviceImageTranslate__uget_translateY this)) + (jf (jd2f (jd ((jf (jgetf_scaleY (jgetf_openGLESImageProperties (deref l_openGLESImage)))) * (jf (deref l_y))))))))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OpenGLESDeviceImageTranslate__m_translate2_2__pOO i64 i64 i64 -> i64
-fn OpenGLESDeviceImageTranslate__m_translate2_2__pOO (this p_gl p_openGLESImage)
+# jsig OpenGLESDeviceImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage i64 i64 i64 -> i64
+fn OpenGLESDeviceImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage (this p_gl p_openGLESImage)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
     let p_openGLESImage = (jI p_openGLESImage)
     local l_gl : i64 = p_gl
     local l_openGLESImage : i64 = p_openGLESImage
-    (jm_translate_3__hODD (jgetf_imageProcessor (deref l_openGLESImage)) (deref l_gl) (OpenGLESDeviceImageTranslate__uget_translateX2 this) (OpenGLESDeviceImageTranslate__uget_translateY2 this))
+    (jm_translate_3__hODD__xGL10_float_float (jgetf_imageProcessor (deref l_openGLESImage)) (deref l_gl) (OpenGLESDeviceImageTranslate__uget_translateX2 this) (OpenGLESDeviceImageTranslate__uget_translateY2 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

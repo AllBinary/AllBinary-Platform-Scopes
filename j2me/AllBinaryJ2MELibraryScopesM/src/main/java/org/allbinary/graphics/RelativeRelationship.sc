@@ -98,8 +98,8 @@ fn RelativeRelationship__m_getTypesAllowedList_0 (this)
     returning i64
     let this = (jI this)
     return (RelativeRelationship__uget_typesAllowedList this)
-# jsig RelativeRelationship__m_setTypesAllowedList_1__pO i64 i64 -> i64
-fn RelativeRelationship__m_setTypesAllowedList_1__pO (this p_typesAllowedList)
+# jsig RelativeRelationship__m_setTypesAllowedList_1__pO__xBasicArrayList i64 i64 -> i64
+fn RelativeRelationship__m_setTypesAllowedList_1__pO__xBasicArrayList (this p_typesAllowedList)
     returning i64
     let this = (jI this)
     let p_typesAllowedList = (jI p_typesAllowedList)

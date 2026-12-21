@@ -71,8 +71,8 @@ fn AllBinaryEventObject__m_getSource_0 (this)
     returning i64
     let this = (jI this)
     return (AllBinaryEventObject__uget_source this)
-# jsig AllBinaryEventObject__m_setSource_1__pO i64 i64 -> i64
-fn AllBinaryEventObject__m_setSource_1__pO (this p_source)
+# jsig AllBinaryEventObject__m_setSource_1__pO__xAny i64 i64 -> i64
+fn AllBinaryEventObject__m_setSource_1__pO__xAny (this p_source)
     returning i64
     let this = (jI this)
     let p_source = (jI p_source)

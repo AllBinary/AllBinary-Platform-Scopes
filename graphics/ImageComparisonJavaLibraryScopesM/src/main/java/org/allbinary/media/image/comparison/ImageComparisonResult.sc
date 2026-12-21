@@ -114,10 +114,10 @@ fn ImageComparisonResult__init_6 (this p_name p_bufferedImage p_bufferedImage2 p
         (jm_putF_3__hSOS (ImageComparisonResult__uget_logUtil this) (jr_str "Images were not the same size? Most likely a resolution change.") this (jgetf_CONSTRUCTOR (ImageComparisonResult__uget_commonStrings this)))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_putF_3__hSOS (ImageComparisonResult__uget_logUtil this) (jr_concat (jr_str "1: ") (jm_toString_1__hO (deref l_imageUtil) (deref l_bufferedImage))) this (jgetf_CONSTRUCTOR (ImageComparisonResult__uget_commonStrings this)))
+        (jm_putF_3__hSOS (ImageComparisonResult__uget_logUtil this) (jr_concat (jr_str "1: ") (jm_toString_1__hO__xBufferedImage (deref l_imageUtil) (deref l_bufferedImage))) this (jgetf_CONSTRUCTOR (ImageComparisonResult__uget_commonStrings this)))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_putF_3__hSOS (ImageComparisonResult__uget_logUtil this) (jr_concat (jr_str "2: ") (jm_toString_1__hO (deref l_imageUtil) (deref l_bufferedImage2))) this (jgetf_CONSTRUCTOR (ImageComparisonResult__uget_commonStrings this)))
+        (jm_putF_3__hSOS (ImageComparisonResult__uget_logUtil this) (jr_concat (jr_str "2: ") (jm_toString_1__hO__xBufferedImage (deref l_imageUtil) (deref l_bufferedImage2))) this (jgetf_CONSTRUCTOR (ImageComparisonResult__uget_commonStrings this)))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -145,13 +145,13 @@ fn ImageComparisonResult__m_getMatchingPercent_0 (this)
         (ImageComparisonResult__uset_matchingPercent this (jd2f (jd ((jf (jd2f (jl2d (ImageComparisonResult__uget_pixelsThatMatch this)))) / (jf (jd2f (jl2d (ji ((ImageComparisonResult__uget_imageWidth this) * (ImageComparisonResult__uget_imageHeight this))))))))))
         _;
     return (ImageComparisonResult__uget_matchingPercent this)
-# jsig ImageComparisonResult__m_add_1__pO i64 i64 -> i64
-fn ImageComparisonResult__m_add_1__pO (this p_pixel)
+# jsig ImageComparisonResult__m_add_1__pO__xPixelDelta i64 i64 -> i64
+fn ImageComparisonResult__m_add_1__pO__xPixelDelta (this p_pixel)
     returning i64
     let this = (jI this)
     let p_pixel = (jI p_pixel)
     local l_pixel : i64 = p_pixel
-    (jm_add_1__hO (ImageComparisonResult__uget_nonMatchingPixelVector this) (deref l_pixel))
+    (jm_add_1__hO__xPixelDelta (ImageComparisonResult__uget_nonMatchingPixelVector this) (deref l_pixel))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

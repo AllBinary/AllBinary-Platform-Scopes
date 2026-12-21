@@ -55,19 +55,19 @@ fn HighScoreCommandsBaseFactory__new_1 (p_HIGH_SCORE_COMMANDS)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO i64 i64 -> i64
-fn HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO (this p_command)
+# jsig HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO__xCommand i64 i64 -> i64
+fn HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO__xCommand (this p_command)
     returning i64
     let this = (jI this)
     let p_command = (jI p_command)
     local l_command : i64 = p_command
     local l_index : i64 = (ji ((jr_alen (HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS this)) - 1:i64))
-    local jfirst_N69092 : bool = true
+    local jfirst_N69178 : bool = true
     loop ()
-        if (not (deref jfirst_N69092))
+        if (not (deref jfirst_N69178))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N69092 = false
+        jfirst_N69178 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         if (jt (jb ((deref l_command) == (jr_aget (HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS this) (deref l_index)))))
@@ -76,19 +76,19 @@ fn HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO (this p_command)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig HighScoreCommandsBaseFactory__m_getIndex_1__pO i64 i64 -> i64
-fn HighScoreCommandsBaseFactory__m_getIndex_1__pO (this p_command)
+# jsig HighScoreCommandsBaseFactory__m_getIndex_1__pO__xCommand i64 i64 -> i64
+fn HighScoreCommandsBaseFactory__m_getIndex_1__pO__xCommand (this p_command)
     returning i64
     let this = (jI this)
     let p_command = (jI p_command)
     local l_command : i64 = p_command
     local l_index : i64 = (ji ((jr_alen (HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS this)) - 1:i64))
-    local jfirst_N69295 : bool = true
+    local jfirst_N69381 : bool = true
     loop ()
-        if (not (deref jfirst_N69295))
+        if (not (deref jfirst_N69381))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N69295 = false
+        jfirst_N69381 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         if (jt (jb ((deref l_command) == (jr_aget (HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS this) (deref l_index)))))

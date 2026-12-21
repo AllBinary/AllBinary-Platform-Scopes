@@ -66,8 +66,8 @@ fn ImageJ2MEScaleUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageJ2MEScaleUtil__m_scaleArray_3__pAII i64 i64 i64 i64 -> i64
-fn ImageJ2MEScaleUtil__m_scaleArray_3__pAII (this p_images p_width p_height)
+# jsig ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int i64 i64 i64 i64 -> i64
+fn ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int (this p_images p_width p_height)
     returning i64
     let this = (jI this)
     let p_images = (jI p_images)
@@ -80,9 +80,9 @@ fn ImageJ2MEScaleUtil__m_scaleArray_3__pAII (this p_images p_width p_height)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (jr_alen (deref l_images))
-    local jfirst_N70315 : bool = true
+    local jfirst_N70342 : bool = true
     loop ()
-        jfirst_N70315 = false
+        jfirst_N70342 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
         (jr_aset (deref l_scaledImages) (deref l_index) (jm_scale_3__hOII this (jr_aget (deref l_images) (deref l_index)) (deref l_width) (deref l_height)))
@@ -92,8 +92,8 @@ fn ImageJ2MEScaleUtil__m_scaleArray_3__pAII (this p_images p_width p_height)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_scaledImages)
-# jsig ImageJ2MEScaleUtil__m_scale_3__pOII i64 i64 i64 i64 -> i64
-fn ImageJ2MEScaleUtil__m_scale_3__pOII (this p_image p_width p_height)
+# jsig ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int i64 i64 i64 i64 -> i64
+fn ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int (this p_image p_width p_height)
     returning i64
     let this = (jI this)
     let p_image = (jI p_image)
@@ -111,7 +111,7 @@ fn ImageJ2MEScaleUtil__m_scale_3__pOII (this p_image p_width p_height)
     local l_originalData : i64 = (jr_newArray (ji ((jm_getWidth_0 (deref l_image)) * (jm_getHeight_0 (deref l_image)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_getRGB_7__hAIIIIII (deref l_image) (deref l_originalData) 0:i64 (jm_getWidth_0 (deref l_image)) 0:i64 0:i64 (jm_getWidth_0 (deref l_image)) (jm_getHeight_0 (deref l_image)))
+    (jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int (deref l_image) (deref l_originalData) 0:i64 (jm_getWidth_0 (deref l_image)) 0:i64 0:i64 (jm_getWidth_0 (deref l_image)) (jm_getHeight_0 (deref l_image)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_scaledData : i64 = (jr_newArray (ji ((deref l_width) * (deref l_height))))
@@ -123,16 +123,16 @@ fn ImageJ2MEScaleUtil__m_scale_3__pOII (this p_image p_width p_height)
     local l_dx : i64 = 0:i64
     local l_dy : i64 = 0:i64
     local l_index : i64 = (deref l_height)
-    local jfirst_N71158 : bool = true
+    local jfirst_N71185 : bool = true
     loop ()
-        jfirst_N71158 = false
+        jfirst_N71185 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
         l_dy = (jishr (ji ((deref l_index) * (deref l_heightRatioFactor))) 3:i64)
         local l_index2 : i64 = (deref l_width)
-        local jfirst_N71217 : bool = true
+        local jfirst_N71244 : bool = true
         loop ()
-            jfirst_N71217 = false
+            jfirst_N71244 = false
             if (not (jt (jb ((do (l_index2 = (ji ((deref l_index2) - 1:i64))) (deref l_index2)) >= 0:i64))))
                 break;
             l_dx = (jishr (ji ((deref l_index2) * (deref l_widthRatioFactor))) 3:i64)
@@ -145,7 +145,7 @@ fn ImageJ2MEScaleUtil__m_scale_3__pOII (this p_image p_width p_height)
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_scaledImage : i64 = (Image__s_createRGBImage_4__hAIIZ (deref l_scaledData) (deref l_width) (deref l_height) 1:i64)
+    local l_scaledImage : i64 = (Image__s_createRGBImage_4__hAIIZ__xintA_int_int_boolean (deref l_scaledData) (deref l_width) (deref l_height) 1:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_scaledImage)

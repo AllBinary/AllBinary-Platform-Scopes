@@ -84,8 +84,8 @@ fn NotificationUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig NotificationUtil__m_notify_3__pOSS i64 i64 i64 i64 -> i64
-fn NotificationUtil__m_notify_3__pOSS (this p_command p_resource p_message)
+# jsig NotificationUtil__m_notify_3__pOSS__xCommand_String_String i64 i64 i64 i64 -> i64
+fn NotificationUtil__m_notify_3__pOSS__xCommand_String_String (this p_command p_resource p_message)
     returning i64
     let this = (jI this)
     let p_command = (jI p_command)
@@ -97,7 +97,7 @@ fn NotificationUtil__m_notify_3__pOSS (this p_command p_resource p_message)
     local l_context : i64 = (jm_getContext_0 (ResourceUtil__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_intent : i64 = (jm_getIntent_1__hO (CommandUriAction__s_getInstance_0) (deref l_command))
+    local l_intent : i64 = (jm_getIntent_1__hO__xCommand (CommandUriAction__s_getInstance_0) (deref l_command))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_integer : i64 = (jm_getResourceId_1__hS (ResourceUtil__s_getInstance_0) (deref l_resource))
@@ -107,7 +107,7 @@ fn NotificationUtil__m_notify_3__pOSS (this p_command p_resource p_message)
     local l_SDK_VERSION : i64 = (jm_getVersion_0 (AndroidInfoFactory__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_pendingIntent : i64 = (PendingIntent__s_getActivity_4__hOIOI (deref l_context) 0:i64 (deref l_intent) (do (if (jt (jb ((deref l_SDK_VERSION) > 22:i64))) (deref l_FLAG_IMMUTABLE)) (else 0:i64)))
+    local l_pendingIntent : i64 = (PendingIntent__s_getActivity_4__hOIOI__xContext_int_Intent_int (deref l_context) 0:i64 (deref l_intent) (do (if (jt (jb ((deref l_SDK_VERSION) > 22:i64))) (deref l_FLAG_IMMUTABLE)) (else 0:i64)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((NotificationUtil__uget_notificationBuilder this) == 0:i64)))
@@ -118,7 +118,7 @@ fn NotificationUtil__m_notify_3__pOSS (this p_command p_resource p_message)
         if ((deref jexc) != 0:i64)
             return 0:i64
         return 0:i64
-    (jm_build_5__hOOSOO (NotificationUtil__uget_notificationBuilder this) (deref l_context) (deref l_command) (deref l_message) (deref l_integer) (deref l_pendingIntent))
+    (jm_build_5__hOOSOO__xContext_Command_String_Integer_PendingIntent (NotificationUtil__uget_notificationBuilder this) (deref l_context) (deref l_command) (deref l_message) (deref l_integer) (deref l_pendingIntent))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

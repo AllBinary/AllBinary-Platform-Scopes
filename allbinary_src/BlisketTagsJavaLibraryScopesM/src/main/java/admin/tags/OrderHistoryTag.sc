@@ -41,10 +41,10 @@ fn OrderHistoryTag__init_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (OrderHistoryTag__initFields this)
-    (jm_setTagHelperFactory_1__hO this (OrderHistoryHelperFactory__new_0))
+    (jm_setTagHelperFactory_1__hO__xOrderHistoryHelperFactory this (OrderHistoryHelperFactory__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setTagRequestHelperFactory_1__hO this (OrderHistoryRequestHelperFactory__new_0))
+    (jm_setTagRequestHelperFactory_1__hO__xOrderHistoryRequestHelperFactory this (OrderHistoryRequestHelperFactory__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -94,11 +94,11 @@ fn OrderHistoryTag__m_setOrderStatus_0 (this)
             local l_methodParams : i64 = (do (let ja1 = (jr_newArray 1:i64)) (jr_aput ja1 0:i64 (jr_classNameOf (OrderHistoryTag__uget_status this))) ja1)
             if ((deref jexc) != 0:i64)
                 break;
-            local l_method : i64 = (jm_getMethod_2__hSA (deref l_helperClass) (jr_str "setOrderStatus") (deref l_methodParams))
+            local l_method : i64 = (jm_getMethod_2__hSA__xString_ClassA (deref l_helperClass) (jr_str "setOrderStatus") (deref l_methodParams))
             if ((deref jexc) != 0:i64)
                 break;
             local l_methodArgs : i64 = (do (let ja2 = (jr_newArray 1:i64)) (jr_aput ja2 0:i64 (OrderHistoryTag__uget_status this)) ja2)
-            local l_result : i64 = (jm_invoke_2__hOA (deref l_method) (deref l_anyType) (deref l_methodArgs))
+            local l_result : i64 = (jm_invoke_2__hOA__xAny_AnyA (deref l_method) (deref l_anyType) (deref l_methodArgs))
             if ((deref jexc) != 0:i64)
                 break;
             return (deref l_result)

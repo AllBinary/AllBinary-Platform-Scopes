@@ -76,8 +76,8 @@ fn ImageScaleUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageScaleUtil__m_createImage2_7__pOODDDDZ i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn ImageScaleUtil__m_createImage2_7__pOODDDDZ (this p_imageCache p_originalImage p_scaleNominatorX p_scaleDenominatorX p_scaleNominatorY p_scaleDenominatorY p_cached)
+# jsig ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean (this p_imageCache p_originalImage p_scaleNominatorX p_scaleDenominatorX p_scaleNominatorY p_scaleDenominatorY p_cached)
     returning i64
     let this = (jI this)
     let p_imageCache = (jI p_imageCache)
@@ -94,9 +94,9 @@ fn ImageScaleUtil__m_createImage2_7__pOODDDDZ (this p_imageCache p_originalImage
     local l_scaleNominatorY : i64 = p_scaleNominatorY
     local l_scaleDenominatorY : i64 = p_scaleDenominatorY
     local l_cached : i64 = p_cached
-    return (jm_createImage3_8__hOODDDDZZ this (deref l_imageCache) (deref l_originalImage) (deref l_scaleNominatorX) (deref l_scaleDenominatorX) (deref l_scaleNominatorY) (deref l_scaleDenominatorY) (deref l_cached) 1:i64)
-# jsig ImageScaleUtil__m_createImage3_8__pOODDDDZZ i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn ImageScaleUtil__m_createImage3_8__pOODDDDZZ (this p_imageCache p_originalImage p_scaleNominatorX p_scaleDenominatorX p_scaleNominatorY p_scaleDenominatorY p_cached p_mutable)
+    return (jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean this (deref l_imageCache) (deref l_originalImage) (deref l_scaleNominatorX) (deref l_scaleDenominatorX) (deref l_scaleNominatorY) (deref l_scaleDenominatorY) (deref l_cached) 1:i64)
+# jsig ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean (this p_imageCache p_originalImage p_scaleNominatorX p_scaleDenominatorX p_scaleNominatorY p_scaleDenominatorY p_cached p_mutable)
     returning i64
     let this = (jI this)
     let p_imageCache = (jI p_imageCache)
@@ -134,12 +134,12 @@ fn ImageScaleUtil__m_createImage3_8__pOODDDDZZ (this p_imageCache p_originalImag
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    (jm_scale_5__hOODDZ this (deref l_originalImage) (deref l_image) (deref l_scaleX) (deref l_scaleY) 1:i64)
+    (jm_scale_5__hOODDZ__xImage_Image_float_float_boolean this (deref l_originalImage) (deref l_image) (deref l_scaleX) (deref l_scaleY) 1:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_image)
-# jsig ImageScaleUtil__m_scale2_8__pOAAIDDDD i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn ImageScaleUtil__m_scale2_8__pOAAIDDDD (this p_originalImage p_originalImageArray p_ximageToShowArray p_unused p_scaleX p_scaleY p_maxScaleX p_maxScaleY)
+# jsig ImageScaleUtil__m_scale2_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn ImageScaleUtil__m_scale2_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float (this p_originalImage p_originalImageArray p_ximageToShowArray p_unused p_scaleX p_scaleY p_maxScaleX p_maxScaleY)
     returning i64
     let this = (jI this)
     let p_originalImage = (jI p_originalImage)
@@ -167,8 +167,8 @@ fn ImageScaleUtil__m_scale2_8__pOAAIDDDD (this p_originalImage p_originalImageAr
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImageScaleUtil__m_scale_5__pOODDZ i64 i64 i64 i64 i64 i64 -> i64
-fn ImageScaleUtil__m_scale_5__pOODDZ (this p_originalImage p_newMaxSizeImage p_scaleX p_scaleY p_clear)
+# jsig ImageScaleUtil__m_scale_5__pOODDZ__xImage_Image_float_float_boolean i64 i64 i64 i64 i64 i64 -> i64
+fn ImageScaleUtil__m_scale_5__pOODDZ__xImage_Image_float_float_boolean (this p_originalImage p_newMaxSizeImage p_scaleX p_scaleY p_clear)
     returning i64
     let this = (jI this)
     let p_originalImage = (jI p_originalImage)
@@ -181,10 +181,10 @@ fn ImageScaleUtil__m_scale_5__pOODDZ (this p_originalImage p_newMaxSizeImage p_s
     local l_scaleX : i64 = p_scaleX
     local l_scaleY : i64 = p_scaleY
     local l_clear : i64 = p_clear
-    local l_bufferedImage : i64 = (jm_getBufferedImage_1__hO (ImageScaleUtil__uget_imageUtil this) (deref l_originalImage))
+    local l_bufferedImage : i64 = (jm_getBufferedImage_1__hO__xImage (ImageScaleUtil__uget_imageUtil this) (deref l_originalImage))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_newBufferedImage : i64 = (jm_getBufferedImage_1__hO (ImageScaleUtil__uget_imageUtil this) (deref l_newMaxSizeImage))
+    local l_newBufferedImage : i64 = (jm_getBufferedImage_1__hO__xImage (ImageScaleUtil__uget_imageUtil this) (deref l_newMaxSizeImage))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_at : i64 = (AffineTransform__s_getScaleInstance_2__hDD (deref l_scaleX) (deref l_scaleY))
@@ -201,7 +201,7 @@ fn ImageScaleUtil__m_scale_5__pOODDZ (this p_originalImage p_newMaxSizeImage p_s
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    (jm_drawRenderedImage_2__hOO (deref l_g) (deref l_bufferedImage) (deref l_at))
+    (jm_drawRenderedImage_2__hOO__xBufferedImage_AffineTransform (deref l_g) (deref l_bufferedImage) (deref l_at))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_dispose_0 (deref l_g))

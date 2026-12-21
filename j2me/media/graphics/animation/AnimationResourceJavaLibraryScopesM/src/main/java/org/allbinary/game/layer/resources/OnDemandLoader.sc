@@ -60,8 +60,8 @@ fn OnDemandLoader__new_3 (p_onDemandResourcesFactory p_gameLayerPlacementInterfa
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig OnDemandLoader__m_init_3__pOIS i64 i64 i64 i64 -> i64
-fn OnDemandLoader__m_init_3__pOIS (this p_imageCache p_level p_loadingString)
+# jsig OnDemandLoader__m_init_3__pOIS__xImageCache_int_String i64 i64 i64 i64 -> i64
+fn OnDemandLoader__m_init_3__pOIS__xImageCache_int_String (this p_imageCache p_level p_loadingString)
     returning i64
     let this = (jI this)
     let p_imageCache = (jI p_imageCache)
@@ -76,7 +76,7 @@ fn OnDemandLoader__m_init_3__pOIS (this p_imageCache p_level p_loadingString)
     if (jt (jm_isFeature_1__hU (Features__s_getInstance_0) (jgetf_LOAD_ALL (MainFeatureFactory__s_getInstance_0))))
         if (jt (jm_isInitialized_0 (OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory this)))
             return 0:i64
-        (jm_initAll_2__hOS this (deref l_imageCache) (deref l_loadingString))
+        (jm_initAll_2__hOS__xImageCache_String this (deref l_imageCache) (deref l_loadingString))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -85,14 +85,14 @@ fn OnDemandLoader__m_init_3__pOIS (this p_imageCache p_level p_loadingString)
             local l_layerPlacementInterfaceBasicArrayListFactoryInterface : i64 = (jm_getInstance_1__hI (OnDemandLoader__uget_gameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory this) (deref l_level))
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            (jm_initLevel_4__hOOIS this (deref l_layerPlacementInterfaceBasicArrayListFactoryInterface) (deref l_imageCache) (deref l_level) (deref l_loadingString))
+            (jm_initLevel_4__hOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String this (deref l_layerPlacementInterfaceBasicArrayListFactoryInterface) (deref l_imageCache) (deref l_level) (deref l_loadingString))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
         _;
     return 0:i64
-# jsig OnDemandLoader__m_initAll_2__pOS i64 i64 i64 -> i64
-fn OnDemandLoader__m_initAll_2__pOS (this p_imageCache p_loadingString)
+# jsig OnDemandLoader__m_initAll_2__pOS__xImageCache_String i64 i64 i64 -> i64
+fn OnDemandLoader__m_initAll_2__pOS__xImageCache_String (this p_imageCache p_loadingString)
     returning i64
     let this = (jI this)
     let p_imageCache = (jI p_imageCache)
@@ -103,9 +103,9 @@ fn OnDemandLoader__m_initAll_2__pOS (this p_imageCache p_loadingString)
     local l_portion : i64 = 120:i64
     local l_onDemandResources : i64 = 0:i64
     local l_onDemandIndex : i64 = (jm_size_0 (OnDemandLoader__uget_onDemandResourcesFactory this))
-    local jfirst_N70714 : bool = true
+    local jfirst_N70819 : bool = true
     loop ()
-        jfirst_N70714 = false
+        jfirst_N70819 = false
         if (not (jt (jb ((do (l_onDemandIndex = (ji ((deref l_onDemandIndex) - 1:i64))) (deref l_onDemandIndex)) >= 0:i64))))
             break;
         l_onDemandResources = (jm_removeAt_1 (OnDemandLoader__uget_onDemandResourcesFactory this) (deref l_onDemandIndex))
@@ -120,8 +120,8 @@ fn OnDemandLoader__m_initAll_2__pOS (this p_imageCache p_loadingString)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OnDemandLoader__m_initLevel_4__pOOIS i64 i64 i64 i64 i64 -> i64
-fn OnDemandLoader__m_initLevel_4__pOOIS (this p_layerPlacementInterfaceBasicArrayListFactoryInterface p_imageCache p_level p_loadingString)
+# jsig OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String i64 i64 i64 i64 i64 -> i64
+fn OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String (this p_layerPlacementInterfaceBasicArrayListFactoryInterface p_imageCache p_level p_loadingString)
     returning i64
     let this = (jI this)
     let p_layerPlacementInterfaceBasicArrayListFactoryInterface = (jI p_layerPlacementInterfaceBasicArrayListFactoryInterface)
@@ -145,9 +145,9 @@ fn OnDemandLoader__m_initLevel_4__pOOIS (this p_layerPlacementInterfaceBasicArra
         return 0:i64
     local l_onDemandResources : i64 = 0:i64
     local l_onDemandIndex : i64 = (jr_alen (deref l_onDemandArray))
-    local jfirst_N71338 : bool = true
+    local jfirst_N71443 : bool = true
     loop ()
-        jfirst_N71338 = false
+        jfirst_N71443 = false
         if (not (jt (jb ((do (l_onDemandIndex = (ji ((deref l_onDemandIndex) - 1:i64))) (deref l_onDemandIndex)) >= 0:i64))))
             break;
         l_onDemandResources = (jm_removeAt_1 (OnDemandLoader__uget_onDemandResourcesFactory this) (jr_aget (deref l_onDemandArray) (deref l_onDemandIndex)))

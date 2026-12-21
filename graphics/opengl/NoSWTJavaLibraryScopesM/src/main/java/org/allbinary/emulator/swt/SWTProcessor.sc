@@ -69,8 +69,8 @@ fn SWTProcessor__s_getInstance_0 ()
     returning i64
     (SWTProcessor__clinit)
     return (SWTProcessor__sget_instance)
-# jsig SWTProcessor__m_process_1__pO i64 i64 -> i64
-fn SWTProcessor__m_process_1__pO (this p_display)
+# jsig SWTProcessor__m_process_1__pO__xEclipseDisplay i64 i64 -> i64
+fn SWTProcessor__m_process_1__pO__xEclipseDisplay (this p_display)
     returning i64
     let this = (jI this)
     let p_display = (jI p_display)

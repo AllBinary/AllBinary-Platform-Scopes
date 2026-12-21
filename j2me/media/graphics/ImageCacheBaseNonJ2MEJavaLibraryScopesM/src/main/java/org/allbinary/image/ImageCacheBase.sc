@@ -69,12 +69,12 @@ fn ImageCacheBase__init_0 (this)
         return 0:i64
     (ImageCacheBase__initFields this)
     local l_index : i64 = (ji ((jr_alen (ImageCacheBase__uget_listOfList this)) - 1:i64))
-    local jfirst_N74824 : bool = true
+    local jfirst_N74894 : bool = true
     loop ()
-        if (not (deref jfirst_N74824))
+        if (not (deref jfirst_N74894))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N74824 = false
+        jfirst_N74894 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         (jr_aset (ImageCacheBase__uget_listOfList this) (deref l_index) (BasicArrayListD__new_0))
@@ -84,12 +84,12 @@ fn ImageCacheBase__init_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (ji ((jr_alen (ImageCacheBase__uget_availableListOfList this)) - 1:i64))
-    local jfirst_N74966 : bool = true
+    local jfirst_N75036 : bool = true
     loop ()
-        if (not (deref jfirst_N74966))
+        if (not (deref jfirst_N75036))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N74966 = false
+        jfirst_N75036 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         (jr_aset (ImageCacheBase__uget_availableListOfList this) (deref l_index) (BasicArrayListD__new_0))
@@ -108,13 +108,13 @@ fn ImageCacheBase__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageCacheBase__m_getImage_1__pO i64 i64 -> i64
-fn ImageCacheBase__m_getImage_1__pO (this p_resourceId)
+# jsig ImageCacheBase__m_getImage_1__pO__xAny i64 i64 -> i64
+fn ImageCacheBase__m_getImage_1__pO__xAny (this p_resourceId)
     returning i64
     let this = (jI this)
     let p_resourceId = (jI p_resourceId)
     local l_resourceId : i64 = p_resourceId
-    local l_imageCanBeNull : i64 = (jm_get_1__hO (ImageCacheBase__uget_hashtable this) (deref l_resourceId))
+    local l_imageCanBeNull : i64 = (jm_get_1__hO__xAny (ImageCacheBase__uget_hashtable this) (deref l_resourceId))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_imageCanBeNull) == 0:i64)))
@@ -125,12 +125,12 @@ fn ImageCacheBase__m_releaseAll_0 (this)
     returning i64
     let this = (jI this)
     local l_index : i64 = (ji ((jr_alen (ImageCacheBase__uget_listOfList this)) - 1:i64))
-    local jfirst_N75322 : bool = true
+    local jfirst_N75392 : bool = true
     loop ()
-        if (not (deref jfirst_N75322))
+        if (not (deref jfirst_N75392))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N75322 = false
+        jfirst_N75392 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         (jm_clear_0 (jr_aget (ImageCacheBase__uget_availableListOfList this) (deref l_index)))
@@ -157,12 +157,12 @@ fn ImageCacheBase__m_getIndexWH_2__pII (this p_width p_height)
     local l_foundIndex : i64 = -1:i64
     local l_size : i64 = (jr_alen (ImageCacheBase__uget_widths this))
     local l_index : i64 = 0:i64
-    local jfirst_N75701 : bool = true
+    local jfirst_N75771 : bool = true
     loop ()
-        if (not (deref jfirst_N75701))
+        if (not (deref jfirst_N75771))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N75701 = false
+        jfirst_N75771 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         if (jt (jb ((jt (jb ((jr_aget (ImageCacheBase__uget_widths this) (deref l_index)) == (deref l_width)))) and (jt (jb ((jr_aget (ImageCacheBase__uget_heights this) (deref l_index)) == (deref l_height)))))))
@@ -204,8 +204,8 @@ fn ImageCacheBase__m_get_3__pSII (this p_caller p_width p_height)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImageCacheBase__m_getWithKey_1__pO i64 i64 -> i64
-fn ImageCacheBase__m_getWithKey_1__pO (this p_key)
+# jsig ImageCacheBase__m_getWithKey_1__pO__xAny i64 i64 -> i64
+fn ImageCacheBase__m_getWithKey_1__pO__xAny (this p_key)
     returning i64
     let this = (jI this)
     let p_key = (jI p_key)
@@ -225,15 +225,15 @@ fn ImageCacheBase__m_createImage_3__pSII (this p_caller p_width p_height)
     local l_width : i64 = p_width
     local l_height : i64 = p_height
     return (jm_createImage_3__hSII (ImageCacheBase__uget_imageFactory this) (deref l_caller) (deref l_width) (deref l_height))
-# jsig ImageCacheBase__m_createImageFromInputStream_2__pOO i64 i64 i64 -> i64
-fn ImageCacheBase__m_createImageFromInputStream_2__pOO (this p_key p_inputStream)
+# jsig ImageCacheBase__m_createImageFromInputStream_2__pOO__xAny_InputStream i64 i64 i64 -> i64
+fn ImageCacheBase__m_createImageFromInputStream_2__pOO__xAny_InputStream (this p_key p_inputStream)
     returning i64
     let this = (jI this)
     let p_key = (jI p_key)
     let p_inputStream = (jI p_inputStream)
     local l_key : i64 = p_key
     local l_inputStream : i64 = p_inputStream
-    return (jm_createImageFromInputStream_2__hOO (ImageCacheBase__uget_imageFactory this) (deref l_key) (deref l_inputStream))
+    return (jm_createImageFromInputStream_2__hOO__xAny_InputStream (ImageCacheBase__uget_imageFactory this) (deref l_key) (deref l_inputStream))
 # jsig ImageCacheBase__m_toString_0 i64 -> i64
 fn ImageCacheBase__m_toString_0 (this)
     returning i64
@@ -242,12 +242,12 @@ fn ImageCacheBase__m_toString_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (ji ((ImageCacheBase__uget_nextIndex this) - 1:i64))
-    local jfirst_N76842 : bool = true
+    local jfirst_N76912 : bool = true
     loop ()
-        if (not (deref jfirst_N76842))
+        if (not (deref jfirst_N76912))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N76842 = false
+        jfirst_N76912 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         local l_width : i64 = (jr_aget (ImageCacheBase__uget_widths this) (deref l_index))
@@ -298,8 +298,8 @@ fn ImageCacheBase__m_getHashtableP_0 (this)
     returning i64
     let this = (jI this)
     return (ImageCacheBase__uget_hashtable this)
-# jsig ImageCacheBase__m_init_1__pO i64 i64 -> i64
-fn ImageCacheBase__m_init_1__pO (this p_image)
+# jsig ImageCacheBase__m_init_1__pO__xImage i64 i64 -> i64
+fn ImageCacheBase__m_init_1__pO__xImage (this p_image)
     returning i64
     let this = (jI this)
     let p_image = (jI p_image)

@@ -111,7 +111,7 @@ fn AllBinaryHTMLImageRotationAnimationFactory__m_getInstance_1__pI (this p_insta
     local l_scaledImage : i64 = (jm_createImage_5__hUIIII (AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil this) (jm_getImage_0 this) (jgetf_width (AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor this)) (jgetf_height (AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor this)) (jgetf_scaleWidth (AllBinaryHTMLImageRotationAnimationFactory__uget_scaleProperties this)) (jgetf_scaleHeight (AllBinaryHTMLImageRotationAnimationFactory__uget_scaleProperties this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_copyOfScaledImage : i64 = (jm_createImage_1__hO (ImageCopyUtil__s_getInstance_0) (deref l_scaledImage))
+    local l_copyOfScaledImage : i64 = (jm_createImage_1__hO__xImage (ImageCopyUtil__s_getInstance_0) (deref l_scaledImage))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((jt (jb ((jgetf_dx (AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor this)) != 0:i64))) or (jt (jb ((jgetf_dy (AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor this)) != 0:i64))))))

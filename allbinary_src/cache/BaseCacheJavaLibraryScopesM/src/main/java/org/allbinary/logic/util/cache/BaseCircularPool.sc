@@ -64,8 +64,8 @@ fn BaseCircularPool__m_getNextInstance_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_anyType)
-# jsig BaseCircularPool__m_init_1__pO i64 i64 -> i64
-fn BaseCircularPool__m_init_1__pO (this p_allBinaryObjectFactoryInterface)
+# jsig BaseCircularPool__m_init_1__pO__xAllBinaryObjectFactoryInterface i64 i64 -> i64
+fn BaseCircularPool__m_init_1__pO__xAllBinaryObjectFactoryInterface (this p_allBinaryObjectFactoryInterface)
     returning i64
     let this = (jI this)
     let p_allBinaryObjectFactoryInterface = (jI p_allBinaryObjectFactoryInterface)

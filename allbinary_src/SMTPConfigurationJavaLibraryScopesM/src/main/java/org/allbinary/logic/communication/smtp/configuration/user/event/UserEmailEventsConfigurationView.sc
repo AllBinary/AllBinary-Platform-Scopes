@@ -52,19 +52,19 @@ fn UserEmailEventsConfigurationView__init_1 (this p_node)
     local l_childNodeList : i64 = (jm_getChildNodes_0 (deref l_node))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_emailEventConfigurationNodeVector : i64 = (DomSearchHelper__s_getAllNodesNoThrow_2__hSO (UserEmailEventConfigurationData__sget_NAME) (deref l_childNodeList))
+    local l_emailEventConfigurationNodeVector : i64 = (DomSearchHelper__s_getAllNodesNoThrow_2__hSO__xString_NodeList (UserEmailEventConfigurationData__sget_NAME) (deref l_childNodeList))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_size : i64 = (jm_size_0 (deref l_emailEventConfigurationNodeVector))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N69887 : bool = true
+    local jfirst_N71015 : bool = true
     loop ()
-        if (not (deref jfirst_N69887))
+        if (not (deref jfirst_N71015))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N69887 = false
+        jfirst_N71015 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_userEmailConfigurationNode : i64 = (jm_get_1__hI (deref l_emailEventConfigurationNodeVector) (deref l_index))
@@ -117,8 +117,8 @@ fn UserEmailEventsConfigurationView__m_getUserEmailEventsConfigurationInterface_
     returning i64
     let this = (jI this)
     return (UserEmailEventsConfigurationView__uget_userEmailEventsConfigurationInterface this)
-# jsig UserEmailEventsConfigurationView__m_toXmlNode_1__pO i64 i64 -> i64
-fn UserEmailEventsConfigurationView__m_toXmlNode_1__pO (this p_document)
+# jsig UserEmailEventsConfigurationView__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn UserEmailEventsConfigurationView__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -145,12 +145,12 @@ fn UserEmailEventsConfigurationView__m_toXmlNode_1__pO (this p_document)
         return 0:i64
     local l_size : i64 = (jr_alen (deref l_eventNameArray))
     local l_index : i64 = 0:i64
-    local jfirst_N70731 : bool = true
+    local jfirst_N71859 : bool = true
     loop ()
-        if (not (deref jfirst_N70731))
+        if (not (deref jfirst_N71859))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N70731 = false
+        jfirst_N71859 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_eventName : i64 = (jr_aget (deref l_eventNameArray) (deref l_index))
@@ -162,7 +162,7 @@ fn UserEmailEventsConfigurationView__m_toXmlNode_1__pO (this p_document)
         local l_userEmailEventConfigurationView : i64 = (UserEmailEventConfigurationView__new_1 (deref l_userEmailEventsConfigurationInterface))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO (deref l_userEmailEventConfigurationView) (deref l_document)))
+        (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO__xDocument (deref l_userEmailEventConfigurationView) (deref l_document)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

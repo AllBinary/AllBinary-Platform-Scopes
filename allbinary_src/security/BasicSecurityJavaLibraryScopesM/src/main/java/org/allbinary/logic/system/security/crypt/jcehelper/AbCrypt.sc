@@ -69,7 +69,7 @@ fn AbCrypt__m_init_1__pS (this p_keyAsString)
         return 0:i64
     loop ()
         loop ()
-            (Security__s_addProvider_1__hO (BouncyCastleProvider__new_0))
+            (Security__s_addProvider_1__hO__xBouncyCastleProvider (BouncyCastleProvider__new_0))
             if ((deref jexc) != 0:i64)
                 break;
             break;
@@ -85,13 +85,13 @@ fn AbCrypt__m_init_1__pS (this p_keyAsString)
         local l_key : i64 = (jm_getByteArray_1__hS (AbCrypt__uget_tsUtil this) (deref l_keyAsString))
         if ((deref jexc) != 0:i64)
             break;
-        local l_keySpec : i64 = (jm_getInstance_2__hSA (KeySpecFactory__s_getInstance_0) (AbCrypt__uget_algorithm this) (deref l_key))
+        local l_keySpec : i64 = (jm_getInstance_2__hSA__xString_byteA (KeySpecFactory__s_getInstance_0) (AbCrypt__uget_algorithm this) (deref l_key))
         if ((deref jexc) != 0:i64)
             break;
         local l_keyFactory : i64 = (SecretKeyFactory__s_getInstance_1__hS (AbCrypt__uget_algorithm this))
         if ((deref jexc) != 0:i64)
             break;
-        local l_secretKey : i64 = (jm_generateSecret_1__hO (deref l_keyFactory) (deref l_keySpec))
+        local l_secretKey : i64 = (jm_generateSecret_1__hO__xKeySpec (deref l_keyFactory) (deref l_keySpec))
         if ((deref jexc) != 0:i64)
             break;
         local l_cipher : i64 = (Cipher__s_getInstance_1__hS (AbCrypt__uget_algorithm this))
@@ -111,20 +111,20 @@ fn AbCrypt__m_init_1__pS (this p_keyAsString)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AbCrypt__m_encrypt_1__pA i64 i64 -> i64
-fn AbCrypt__m_encrypt_1__pA (this p_array)
+# jsig AbCrypt__m_encrypt_1__pA__xbyteA i64 i64 -> i64
+fn AbCrypt__m_encrypt_1__pA__xbyteA (this p_array)
     returning i64
     let this = (jI this)
     let p_array = (jI p_array)
     local l_array : i64 = p_array
     loop ()
-        return (jm_encrypt_1__hA (AbCrypt__uget_secretComposite this) (deref l_array))
-# jsig AbCrypt__m_decrypt_1__pA i64 i64 -> i64
-fn AbCrypt__m_decrypt_1__pA (this p_array)
+        return (jm_encrypt_1__hA__xbyteA (AbCrypt__uget_secretComposite this) (deref l_array))
+# jsig AbCrypt__m_decrypt_1__pA__xbyteA i64 i64 -> i64
+fn AbCrypt__m_decrypt_1__pA__xbyteA (this p_array)
     returning i64
     let this = (jI this)
     let p_array = (jI p_array)
     local l_array : i64 = p_array
     loop ()
-        return (jm_decrypt_1__hA (AbCrypt__uget_secretComposite this) (deref l_array))
+        return (jm_decrypt_1__hA__xbyteA (AbCrypt__uget_secretComposite this) (deref l_array))
 

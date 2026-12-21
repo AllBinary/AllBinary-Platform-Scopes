@@ -194,7 +194,7 @@ fn ImageToolJFrame__m_initComponents_0 (this)
     (ImageToolJFrame__uset_createIconImagesJMenuItem this (JMenuItem__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setMinimumSize_1__hO (ImageToolJFrame__uget_analysisActionJDialog this) (Dimension__new_2 350:i64 250:i64))
+    (jm_setMinimumSize_1__hO__xDimension (ImageToolJFrame__uget_analysisActionJDialog this) (Dimension__new_2 350:i64 250:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (ImageToolJFrame__uget_titleJLabel this) (jr_str "              Color At Action Options            "))
@@ -221,28 +221,28 @@ fn ImageToolJFrame__m_initComponents_0 (this)
     (jm_setText_1__hS (ImageToolJFrame__uget_okJButton this) (jr_str "OK"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (ImageToolJFrame__uget_okJButton this) (ImageToolJFrame_1__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (ImageToolJFrame__uget_okJButton this) (ImageToolJFrame_1__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_analysisActionJDialogLayout : i64 = (GroupLayout__new_1 (jm_getContentPane_0 (ImageToolJFrame__uget_analysisActionJDialog this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO (jm_getContentPane_0 (ImageToolJFrame__uget_analysisActionJDialog this)) (deref l_analysisActionJDialogLayout))
+    (jm_setLayout_1__hO__xGroupLayout (jm_getContentPane_0 (ImageToolJFrame__uget_analysisActionJDialog this)) (deref l_analysisActionJDialogLayout))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setHorizontalGroup_1__hU (deref l_analysisActionJDialogLayout) (jm_add_1__hU (jm_createParallelGroup_1__hU (deref l_analysisActionJDialogLayout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (jm_add_1__hU (jm_addContainerGap_0 (jm_createSequentialGroup_0 (deref l_analysisActionJDialogLayout))) (jm_add_2__hUU (jm_add_1__hU (jm_createParallelGroup_1__hU (deref l_analysisActionJDialogLayout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (jm_addContainerGap_0 (jm_add_1__hU (jm_addPreferredGap_1__hU (jm_add_1__hU (jm_add_3__hIII (jm_add_1__hU (jm_createSequentialGroup_0 (deref l_analysisActionJDialogLayout)) (jm_add_1__hO (jm_add_1__hO (jm_add_1__hO (jm_add_1__hO (jm_createParallelGroup_1__hU (deref l_analysisActionJDialogLayout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (ImageToolJFrame__uget_blueJLabel this)) (ImageToolJFrame__uget_greenJLabel this)) (ImageToolJFrame__uget_redJLabel this)) (ImageToolJFrame__uget_colorRangeJLabel this))) 29:i64 29:i64 29:i64) (jm_add_1__hU (jm_add_5__hUOUII (jm_createParallelGroup_1__hU (deref l_analysisActionJDialogLayout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (jgetf_TRAILING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (ImageToolJFrame__uget_minJLabel this) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) 58:i64 (Short__sget_MAX_VALUE)) (jm_add_2__hUO (jm_add_5__hUOUII (jm_add_2__hUO (jm_add_2__hUO (jm_createParallelGroup_2__hUZ (deref l_analysisActionJDialogLayout) (jgetf_TRAILING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) 0:i64) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (ImageToolJFrame__uget_minBlueJTextField this)) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (ImageToolJFrame__uget_minGreenJTextField this)) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (ImageToolJFrame__uget_minRedJTextField this) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) 42:i64 (Short__sget_MAX_VALUE)) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (ImageToolJFrame__uget_okJButton this)))) (jgetf_RELATED (jgetf_LayoutStyle (jgetf_layout (org__sget_jdesktop))))) (jm_add_5__hUOUII (jm_add_2__hUU (jm_createParallelGroup_1__hU (deref l_analysisActionJDialogLayout) (jgetf_TRAILING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jm_addPreferredGap_3__hUII (jm_add_1__hU (jm_createSequentialGroup_0 (deref l_analysisActionJDialogLayout)) (jm_add_2__hUU (jm_add_2__hUO (jm_createParallelGroup_2__hUZ (deref l_analysisActionJDialogLayout) (jgetf_TRAILING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) 0:i64) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (ImageToolJFrame__uget_maxRedJTextField this)) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jm_add_1__hU (jm_add_3__hIII (jm_createSequentialGroup_0 (deref l_analysisActionJDialogLayout)) 1:i64 1:i64 1:i64) (jm_add_4__hOUIU (jm_add_1__hO (jm_createParallelGroup_1__hU (deref l_analysisActionJDialogLayout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (ImageToolJFrame__uget_maxBlueJTextField this)) (ImageToolJFrame__uget_maxGreenJTextField this) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) 43:i64 (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))))))) (jgetf_RELATED (jgetf_LayoutStyle (jgetf_layout (org__sget_jdesktop)))) 17:i64 (Short__sget_MAX_VALUE))) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (ImageToolJFrame__uget_maxJLabel this) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) 61:i64 (Short__sget_MAX_VALUE))))) (jgetf_TRAILING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jm_add_3__hIII (jm_add_1__hO (jm_createSequentialGroup_0 (deref l_analysisActionJDialogLayout)) (ImageToolJFrame__uget_titleJLabel this)) 25:i64 25:i64 25:i64)))))
+    (jm_setHorizontalGroup_1__hU (deref l_analysisActionJDialogLayout) (jm_add_1__hU (jm_createParallelGroup_1__hU (deref l_analysisActionJDialogLayout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (jm_add_1__hU (jm_addContainerGap_0 (jm_createSequentialGroup_0 (deref l_analysisActionJDialogLayout))) (jm_add_2__hUU (jm_add_1__hU (jm_createParallelGroup_1__hU (deref l_analysisActionJDialogLayout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (jm_addContainerGap_0 (jm_add_1__hU (jm_addPreferredGap_1__hU (jm_add_1__hU (jm_add_3__hIII (jm_add_1__hU (jm_createSequentialGroup_0 (deref l_analysisActionJDialogLayout)) (jm_add_1__hO__xJLabel (jm_add_1__hO__xJLabel (jm_add_1__hO__xJLabel (jm_add_1__hO__xJLabel (jm_createParallelGroup_1__hU (deref l_analysisActionJDialogLayout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (ImageToolJFrame__uget_blueJLabel this)) (ImageToolJFrame__uget_greenJLabel this)) (ImageToolJFrame__uget_redJLabel this)) (ImageToolJFrame__uget_colorRangeJLabel this))) 29:i64 29:i64 29:i64) (jm_add_1__hU (jm_add_5__hUOUII (jm_createParallelGroup_1__hU (deref l_analysisActionJDialogLayout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (jgetf_TRAILING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (ImageToolJFrame__uget_minJLabel this) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) 58:i64 (Short__sget_MAX_VALUE)) (jm_add_2__hUO (jm_add_5__hUOUII (jm_add_2__hUO (jm_add_2__hUO (jm_createParallelGroup_2__hUZ (deref l_analysisActionJDialogLayout) (jgetf_TRAILING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) 0:i64) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (ImageToolJFrame__uget_minBlueJTextField this)) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (ImageToolJFrame__uget_minGreenJTextField this)) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (ImageToolJFrame__uget_minRedJTextField this) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) 42:i64 (Short__sget_MAX_VALUE)) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (ImageToolJFrame__uget_okJButton this)))) (jgetf_RELATED (jgetf_LayoutStyle (jgetf_layout (org__sget_jdesktop))))) (jm_add_5__hUOUII (jm_add_2__hUU (jm_createParallelGroup_1__hU (deref l_analysisActionJDialogLayout) (jgetf_TRAILING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jm_addPreferredGap_3__hUII (jm_add_1__hU (jm_createSequentialGroup_0 (deref l_analysisActionJDialogLayout)) (jm_add_2__hUU (jm_add_2__hUO (jm_createParallelGroup_2__hUZ (deref l_analysisActionJDialogLayout) (jgetf_TRAILING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) 0:i64) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (ImageToolJFrame__uget_maxRedJTextField this)) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jm_add_1__hU (jm_add_3__hIII (jm_createSequentialGroup_0 (deref l_analysisActionJDialogLayout)) 1:i64 1:i64 1:i64) (jm_add_4__hOUIU (jm_add_1__hO__xJTextField (jm_createParallelGroup_1__hU (deref l_analysisActionJDialogLayout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (ImageToolJFrame__uget_maxBlueJTextField this)) (ImageToolJFrame__uget_maxGreenJTextField this) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) 43:i64 (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))))))) (jgetf_RELATED (jgetf_LayoutStyle (jgetf_layout (org__sget_jdesktop)))) 17:i64 (Short__sget_MAX_VALUE))) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (ImageToolJFrame__uget_maxJLabel this) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) 61:i64 (Short__sget_MAX_VALUE))))) (jgetf_TRAILING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jm_add_3__hIII (jm_add_1__hO__xJLabel (jm_createSequentialGroup_0 (deref l_analysisActionJDialogLayout)) (ImageToolJFrame__uget_titleJLabel this)) 25:i64 25:i64 25:i64)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setVerticalGroup_1__hU (deref l_analysisActionJDialogLayout) (jm_add_1__hU (jm_createParallelGroup_1__hU (deref l_analysisActionJDialogLayout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (jm_addContainerGap_2__hUI (jm_add_1__hO (jm_add_3__hIII (jm_add_1__hU (jm_addPreferredGap_1__hU (jm_add_1__hU (jm_addPreferredGap_1__hU (jm_add_1__hU (jm_addPreferredGap_1__hU (jm_add_1__hU (jm_addPreferredGap_1__hU (jm_add_1__hO (jm_createSequentialGroup_0 (deref l_analysisActionJDialogLayout)) (ImageToolJFrame__uget_titleJLabel this)) (jgetf_RELATED (jgetf_LayoutStyle (jgetf_layout (org__sget_jdesktop))))) (jm_add_1__hO (jm_add_1__hO (jm_add_1__hO (jm_createParallelGroup_1__hU (deref l_analysisActionJDialogLayout) (jgetf_BASELINE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (ImageToolJFrame__uget_minJLabel this)) (ImageToolJFrame__uget_colorRangeJLabel this)) (ImageToolJFrame__uget_maxJLabel this))) (jgetf_RELATED (jgetf_LayoutStyle (jgetf_layout (org__sget_jdesktop))))) (jm_add_1__hU (jm_add_1__hO (jm_createParallelGroup_1__hU (deref l_analysisActionJDialogLayout) (jgetf_TRAILING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (ImageToolJFrame__uget_redJLabel this)) (jm_add_4__hOUUU (jm_add_4__hOUUU (jm_createParallelGroup_1__hU (deref l_analysisActionJDialogLayout) (jgetf_BASELINE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (ImageToolJFrame__uget_minRedJTextField this) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (ImageToolJFrame__uget_maxRedJTextField this) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))))) (jgetf_RELATED (jgetf_LayoutStyle (jgetf_layout (org__sget_jdesktop))))) (jm_add_1__hU (jm_add_1__hO (jm_createParallelGroup_1__hU (deref l_analysisActionJDialogLayout) (jgetf_TRAILING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (ImageToolJFrame__uget_greenJLabel this)) (jm_add_4__hOUUU (jm_add_4__hOUUU (jm_createParallelGroup_1__hU (deref l_analysisActionJDialogLayout) (jgetf_BASELINE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (ImageToolJFrame__uget_minGreenJTextField this) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (ImageToolJFrame__uget_maxGreenJTextField this) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))))) (jgetf_RELATED (jgetf_LayoutStyle (jgetf_layout (org__sget_jdesktop))))) (jm_add_1__hU (jm_add_1__hO (jm_createParallelGroup_1__hU (deref l_analysisActionJDialogLayout) (jgetf_TRAILING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (ImageToolJFrame__uget_blueJLabel this)) (jm_add_4__hOUUU (jm_add_4__hOUUU (jm_createParallelGroup_1__hU (deref l_analysisActionJDialogLayout) (jgetf_BASELINE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (ImageToolJFrame__uget_minBlueJTextField this) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (ImageToolJFrame__uget_maxBlueJTextField this) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))))) 16:i64 16:i64 16:i64) (ImageToolJFrame__uget_okJButton this)) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (Short__sget_MAX_VALUE))))
+    (jm_setVerticalGroup_1__hU (deref l_analysisActionJDialogLayout) (jm_add_1__hU (jm_createParallelGroup_1__hU (deref l_analysisActionJDialogLayout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (jm_addContainerGap_2__hUI (jm_add_1__hO__xJButton (jm_add_3__hIII (jm_add_1__hU (jm_addPreferredGap_1__hU (jm_add_1__hU (jm_addPreferredGap_1__hU (jm_add_1__hU (jm_addPreferredGap_1__hU (jm_add_1__hU (jm_addPreferredGap_1__hU (jm_add_1__hO__xJLabel (jm_createSequentialGroup_0 (deref l_analysisActionJDialogLayout)) (ImageToolJFrame__uget_titleJLabel this)) (jgetf_RELATED (jgetf_LayoutStyle (jgetf_layout (org__sget_jdesktop))))) (jm_add_1__hO__xJLabel (jm_add_1__hO__xJLabel (jm_add_1__hO__xJLabel (jm_createParallelGroup_1__hU (deref l_analysisActionJDialogLayout) (jgetf_BASELINE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (ImageToolJFrame__uget_minJLabel this)) (ImageToolJFrame__uget_colorRangeJLabel this)) (ImageToolJFrame__uget_maxJLabel this))) (jgetf_RELATED (jgetf_LayoutStyle (jgetf_layout (org__sget_jdesktop))))) (jm_add_1__hU (jm_add_1__hO__xJLabel (jm_createParallelGroup_1__hU (deref l_analysisActionJDialogLayout) (jgetf_TRAILING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (ImageToolJFrame__uget_redJLabel this)) (jm_add_4__hOUUU (jm_add_4__hOUUU (jm_createParallelGroup_1__hU (deref l_analysisActionJDialogLayout) (jgetf_BASELINE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (ImageToolJFrame__uget_minRedJTextField this) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (ImageToolJFrame__uget_maxRedJTextField this) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))))) (jgetf_RELATED (jgetf_LayoutStyle (jgetf_layout (org__sget_jdesktop))))) (jm_add_1__hU (jm_add_1__hO__xJLabel (jm_createParallelGroup_1__hU (deref l_analysisActionJDialogLayout) (jgetf_TRAILING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (ImageToolJFrame__uget_greenJLabel this)) (jm_add_4__hOUUU (jm_add_4__hOUUU (jm_createParallelGroup_1__hU (deref l_analysisActionJDialogLayout) (jgetf_BASELINE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (ImageToolJFrame__uget_minGreenJTextField this) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (ImageToolJFrame__uget_maxGreenJTextField this) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))))) (jgetf_RELATED (jgetf_LayoutStyle (jgetf_layout (org__sget_jdesktop))))) (jm_add_1__hU (jm_add_1__hO__xJLabel (jm_createParallelGroup_1__hU (deref l_analysisActionJDialogLayout) (jgetf_TRAILING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (ImageToolJFrame__uget_blueJLabel this)) (jm_add_4__hOUUU (jm_add_4__hOUUU (jm_createParallelGroup_1__hU (deref l_analysisActionJDialogLayout) (jgetf_BASELINE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (ImageToolJFrame__uget_minBlueJTextField this) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (ImageToolJFrame__uget_maxBlueJTextField this) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))))) 16:i64 16:i64 16:i64) (ImageToolJFrame__uget_okJButton this)) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (Short__sget_MAX_VALUE))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (ImageToolJFrame__u_setDefaultCloseOperation_1__hU this (WindowConstants__sget_EXIT_ON_CLOSE))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO (ImageToolJFrame__u_getContentPane_0 this) (GridLayout__new_2 1:i64 0:i64))
+    (jm_setLayout_1__hO__xGridLayout (ImageToolJFrame__u_getContentPane_0 this) (GridLayout__new_2 1:i64 0:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO (ImageToolJFrame__uget_jPanel1 this) (GridLayout__new_2 1:i64 0:i64))
+    (jm_setLayout_1__hO__xGridLayout (ImageToolJFrame__uget_jPanel1 this) (GridLayout__new_2 1:i64 0:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_add_1__hO (ImageToolJFrame__u_getContentPane_0 this) (ImageToolJFrame__uget_jPanel1 this))
@@ -251,13 +251,13 @@ fn ImageToolJFrame__m_initComponents_0 (this)
     (jm_setText_1__hS (ImageToolJFrame__uget_fileJMenu this) (jr_str "File"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (ImageToolJFrame__uget_fileJMenu this) (ImageToolJFrame_2__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (ImageToolJFrame__uget_fileJMenu this) (ImageToolJFrame_2__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (ImageToolJFrame__uget_openImageJMenuItem this) (jr_str "Open"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (ImageToolJFrame__uget_openImageJMenuItem this) (ImageToolJFrame_3__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (ImageToolJFrame__uget_openImageJMenuItem this) (ImageToolJFrame_3__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_add_1__hO (ImageToolJFrame__uget_fileJMenu this) (ImageToolJFrame__uget_openImageJMenuItem this))
@@ -269,13 +269,13 @@ fn ImageToolJFrame__m_initComponents_0 (this)
     (jm_setText_1__hS (ImageToolJFrame__uget_processingJMenu this) (jr_str "Processing"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (ImageToolJFrame__uget_processingJMenu this) (ImageToolJFrame_4__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (ImageToolJFrame__uget_processingJMenu this) (ImageToolJFrame_4__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (ImageToolJFrame__uget_analyzeJMenuItem this) (jr_str "Image Analyze"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (ImageToolJFrame__uget_analyzeJMenuItem this) (ImageToolJFrame_5__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (ImageToolJFrame__uget_analyzeJMenuItem this) (ImageToolJFrame_5__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_add_1__hO (ImageToolJFrame__uget_processingJMenu this) (ImageToolJFrame__uget_analyzeJMenuItem this))
@@ -284,7 +284,7 @@ fn ImageToolJFrame__m_initComponents_0 (this)
     (jm_setText_1__hS (ImageToolJFrame__uget_generateMirrorSpriteMenuItem this) (jr_str "Mirror Sprite Generator"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (ImageToolJFrame__uget_generateMirrorSpriteMenuItem this) (ImageToolJFrame_6__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (ImageToolJFrame__uget_generateMirrorSpriteMenuItem this) (ImageToolJFrame_6__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_add_1__hO (ImageToolJFrame__uget_processingJMenu this) (ImageToolJFrame__uget_generateMirrorSpriteMenuItem this))
@@ -293,7 +293,7 @@ fn ImageToolJFrame__m_initComponents_0 (this)
     (jm_setText_1__hS (ImageToolJFrame__uget_generateRotationSpriteJMenuItem this) (jr_str "Rotation Sprite Generator"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (ImageToolJFrame__uget_generateRotationSpriteJMenuItem this) (ImageToolJFrame_7__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (ImageToolJFrame__uget_generateRotationSpriteJMenuItem this) (ImageToolJFrame_7__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_add_1__hO (ImageToolJFrame__uget_processingJMenu this) (ImageToolJFrame__uget_generateRotationSpriteJMenuItem this))
@@ -302,7 +302,7 @@ fn ImageToolJFrame__m_initComponents_0 (this)
     (jm_setText_1__hS (ImageToolJFrame__uget_generateSpriteSplitterMenuItem this) (jr_str "Sprite Splitter Generator"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (ImageToolJFrame__uget_generateSpriteSplitterMenuItem this) (ImageToolJFrame_8__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (ImageToolJFrame__uget_generateSpriteSplitterMenuItem this) (ImageToolJFrame_8__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_add_1__hO (ImageToolJFrame__uget_processingJMenu this) (ImageToolJFrame__uget_generateSpriteSplitterMenuItem this))
@@ -311,7 +311,7 @@ fn ImageToolJFrame__m_initComponents_0 (this)
     (jm_setText_1__hS (ImageToolJFrame__uget_generateRotationMenuItem this) (jr_str "Rotate Image Generator"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (ImageToolJFrame__uget_generateRotationMenuItem this) (ImageToolJFrame_9__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (ImageToolJFrame__uget_generateRotationMenuItem this) (ImageToolJFrame_9__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_add_1__hO (ImageToolJFrame__uget_processingJMenu this) (ImageToolJFrame__uget_generateRotationMenuItem this))
@@ -320,7 +320,7 @@ fn ImageToolJFrame__m_initComponents_0 (this)
     (jm_setText_1__hS (ImageToolJFrame__uget_createStripImageJMenuItem this) (jr_str "Multi Image Unifier"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (ImageToolJFrame__uget_createStripImageJMenuItem this) (ImageToolJFrame_10__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (ImageToolJFrame__uget_createStripImageJMenuItem this) (ImageToolJFrame_10__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_add_1__hO (ImageToolJFrame__uget_processingJMenu this) (ImageToolJFrame__uget_createStripImageJMenuItem this))
@@ -329,7 +329,7 @@ fn ImageToolJFrame__m_initComponents_0 (this)
     (jm_setText_1__hS (ImageToolJFrame__uget_mirrorJMenuItem this) (jr_str "Mirror Image(s)"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (ImageToolJFrame__uget_mirrorJMenuItem this) (ImageToolJFrame_11__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (ImageToolJFrame__uget_mirrorJMenuItem this) (ImageToolJFrame_11__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_add_1__hO (ImageToolJFrame__uget_processingJMenu this) (ImageToolJFrame__uget_mirrorJMenuItem this))
@@ -338,7 +338,7 @@ fn ImageToolJFrame__m_initComponents_0 (this)
     (jm_setText_1__hS (ImageToolJFrame__uget_scaleImagesJMenuItem this) (jr_str "Scale Image(s)"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (ImageToolJFrame__uget_scaleImagesJMenuItem this) (ImageToolJFrame_12__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (ImageToolJFrame__uget_scaleImagesJMenuItem this) (ImageToolJFrame_12__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_add_1__hO (ImageToolJFrame__uget_processingJMenu this) (ImageToolJFrame__uget_scaleImagesJMenuItem this))
@@ -347,7 +347,7 @@ fn ImageToolJFrame__m_initComponents_0 (this)
     (jm_setText_1__hS (ImageToolJFrame__uget_canvasImagesJMenuItem this) (jr_str "Canvas Image(s)"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (ImageToolJFrame__uget_canvasImagesJMenuItem this) (ImageToolJFrame_13__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (ImageToolJFrame__uget_canvasImagesJMenuItem this) (ImageToolJFrame_13__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_add_1__hO (ImageToolJFrame__uget_processingJMenu this) (ImageToolJFrame__uget_canvasImagesJMenuItem this))
@@ -356,7 +356,7 @@ fn ImageToolJFrame__m_initComponents_0 (this)
     (jm_setText_1__hS (ImageToolJFrame__uget_createIconImagesJMenuItem this) (jr_str "Create Icon Image(s)"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (ImageToolJFrame__uget_createIconImagesJMenuItem this) (ImageToolJFrame_14__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (ImageToolJFrame__uget_createIconImagesJMenuItem this) (ImageToolJFrame_14__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_add_1__hO (ImageToolJFrame__uget_processingJMenu this) (ImageToolJFrame__uget_createIconImagesJMenuItem this))
@@ -372,8 +372,8 @@ fn ImageToolJFrame__m_initComponents_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO i64 i64 -> i64
-fn ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO (this p_evt)
+# jsig ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -385,7 +385,7 @@ fn ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO (this p_evt
         (jm_removeAll_0 (ImageToolJFrame__uget_jPanel1 this))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (ImageToolJFrame__uget_jPanel1 this) (deref l_imageUnifierJPanel))
+        (jm_add_1__hO__xImageUnifierJPanel (ImageToolJFrame__uget_jPanel1 this) (deref l_imageUnifierJPanel))
         if ((deref jexc) != 0:i64)
             break;
         (jm_updateUI_0 (ImageToolJFrame__uget_jPanel1 this))
@@ -403,8 +403,8 @@ fn ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO (this p_evt
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImageToolJFrame__m_okJButtonActionPerformed_1__pO i64 i64 -> i64
-fn ImageToolJFrame__m_okJButtonActionPerformed_1__pO (this p_evt)
+# jsig ImageToolJFrame__m_okJButtonActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn ImageToolJFrame__m_okJButtonActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -419,7 +419,7 @@ fn ImageToolJFrame__m_okJButtonActionPerformed_1__pO (this p_evt)
         (jm_removeAll_0 (ImageToolJFrame__uget_jPanel1 this))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (ImageToolJFrame__uget_jPanel1 this) (ImageAnalysisResultsJPanel__new_1 (deref l_imageAnalysisResultsArray)))
+        (jm_add_1__hO__xImageAnalysisResultsJPanel (ImageToolJFrame__uget_jPanel1 this) (ImageAnalysisResultsJPanel__new_1 (deref l_imageAnalysisResultsArray)))
         if ((deref jexc) != 0:i64)
             break;
         (jm_updateUI_0 (ImageToolJFrame__uget_jPanel1 this))
@@ -440,15 +440,15 @@ fn ImageToolJFrame__m_okJButtonActionPerformed_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImageToolJFrame__m_processingJMenuActionPerformed_1__pO i64 i64 -> i64
-fn ImageToolJFrame__m_processingJMenuActionPerformed_1__pO (this p_evt)
+# jsig ImageToolJFrame__m_processingJMenuActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn ImageToolJFrame__m_processingJMenuActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
     return 0:i64
-# jsig ImageToolJFrame__m_openImageJMenuItemActionPerformed_1__pO i64 i64 -> i64
-fn ImageToolJFrame__m_openImageJMenuItemActionPerformed_1__pO (this p_evt)
+# jsig ImageToolJFrame__m_openImageJMenuItemActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn ImageToolJFrame__m_openImageJMenuItemActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -471,8 +471,8 @@ fn ImageToolJFrame__m_openImageJMenuItemActionPerformed_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImageToolJFrame__m_onFiles_1__pA i64 i64 -> i64
-fn ImageToolJFrame__m_onFiles_1__pA (this p_files)
+# jsig ImageToolJFrame__m_onFiles_1__pA__xFileA i64 i64 -> i64
+fn ImageToolJFrame__m_onFiles_1__pA__xFileA (this p_files)
     returning i64
     let this = (jI this)
     let p_files = (jI p_files)
@@ -481,7 +481,7 @@ fn ImageToolJFrame__m_onFiles_1__pA (this p_files)
         (jm_putF_3__hSOS (ImageToolJFrame__uget_logUtil this) (jr_concat (jr_concat (jr_str "Reading ") (jr_strOfLong (jr_alen (deref l_files)))) (jr_str " files.")) this (jr_str "onFiles"))
         if ((deref jexc) != 0:i64)
             break;
-        (Arrays__s_sort_2__hAO (deref l_files) (ImageToolJFrame_15__new_1 this))
+        (Arrays__s_sort_2__hAO__xFileA_Comparator (deref l_files) (ImageToolJFrame_15__new_1 this))
         if ((deref jexc) != 0:i64)
             break;
         local l_bufferedImageArray : i64 = (jr_newArray (jr_alen (deref l_files)))
@@ -529,15 +529,15 @@ fn ImageToolJFrame__m_onFiles_1__pA (this p_files)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImageToolJFrame__m_fileJMenuActionPerformed_1__pO i64 i64 -> i64
-fn ImageToolJFrame__m_fileJMenuActionPerformed_1__pO (this p_evt)
+# jsig ImageToolJFrame__m_fileJMenuActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn ImageToolJFrame__m_fileJMenuActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
     return 0:i64
-# jsig ImageToolJFrame__m_analyzeJMenuItemActionPerformed_1__pO i64 i64 -> i64
-fn ImageToolJFrame__m_analyzeJMenuItemActionPerformed_1__pO (this p_evt)
+# jsig ImageToolJFrame__m_analyzeJMenuItemActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn ImageToolJFrame__m_analyzeJMenuItemActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -560,8 +560,8 @@ fn ImageToolJFrame__m_analyzeJMenuItemActionPerformed_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO i64 i64 -> i64
-fn ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO (this p_evt)
+# jsig ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -576,7 +576,7 @@ fn ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO (this
         (jm_removeAll_0 (ImageToolJFrame__uget_jPanel1 this))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (ImageToolJFrame__uget_jPanel1 this) (deref l_spriteImageJPanel))
+        (jm_add_1__hO__xRotationSpriteImageJPanel (ImageToolJFrame__uget_jPanel1 this) (deref l_spriteImageJPanel))
         if ((deref jexc) != 0:i64)
             break;
         (jm_updateUI_0 (ImageToolJFrame__uget_jPanel1 this))
@@ -594,8 +594,8 @@ fn ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO (this
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO i64 i64 -> i64
-fn ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO (this p_evt)
+# jsig ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -610,7 +610,7 @@ fn ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO (this 
         (jm_removeAll_0 (ImageToolJFrame__uget_jPanel1 this))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (ImageToolJFrame__uget_jPanel1 this) (deref l_imageJPanel))
+        (jm_add_1__hO__xSpriteSplitterImageJPanel (ImageToolJFrame__uget_jPanel1 this) (deref l_imageJPanel))
         if ((deref jexc) != 0:i64)
             break;
         (jm_updateUI_0 (ImageToolJFrame__uget_jPanel1 this))
@@ -628,8 +628,8 @@ fn ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO (this 
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO i64 i64 -> i64
-fn ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO (this p_evt)
+# jsig ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -644,7 +644,7 @@ fn ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO (this p_evt)
         (jm_removeAll_0 (ImageToolJFrame__uget_jPanel1 this))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (ImageToolJFrame__uget_jPanel1 this) (deref l_rotationImageJPanel))
+        (jm_add_1__hO__xRotationImageJPanel (ImageToolJFrame__uget_jPanel1 this) (deref l_rotationImageJPanel))
         if ((deref jexc) != 0:i64)
             break;
         (jm_updateUI_0 (ImageToolJFrame__uget_jPanel1 this))
@@ -662,8 +662,8 @@ fn ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO i64 i64 -> i64
-fn ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO (this p_evt)
+# jsig ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -678,7 +678,7 @@ fn ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO (this p_evt)
         (jm_removeAll_0 (ImageToolJFrame__uget_jPanel1 this))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (ImageToolJFrame__uget_jPanel1 this) (deref l_resizeImageJPanel))
+        (jm_add_1__hO__xResizeImageJPanel (ImageToolJFrame__uget_jPanel1 this) (deref l_resizeImageJPanel))
         if ((deref jexc) != 0:i64)
             break;
         (jm_updateUI_0 (ImageToolJFrame__uget_jPanel1 this))
@@ -696,8 +696,8 @@ fn ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO i64 i64 -> i64
-fn ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO (this p_evt)
+# jsig ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -712,7 +712,7 @@ fn ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO (this p_evt)
         (jm_removeAll_0 (ImageToolJFrame__uget_jPanel1 this))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (ImageToolJFrame__uget_jPanel1 this) (deref l_createIconImagesJPanel))
+        (jm_add_1__hO__xCreateIconImagesJPanel (ImageToolJFrame__uget_jPanel1 this) (deref l_createIconImagesJPanel))
         if ((deref jexc) != 0:i64)
             break;
         (jm_updateUI_0 (ImageToolJFrame__uget_jPanel1 this))
@@ -730,8 +730,8 @@ fn ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO i64 i64 -> i64
-fn ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO (this p_evt)
+# jsig ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -746,7 +746,7 @@ fn ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO (this p_evt)
         (jm_removeAll_0 (ImageToolJFrame__uget_jPanel1 this))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (ImageToolJFrame__uget_jPanel1 this) (deref l_resizeImageJPanel))
+        (jm_add_1__hO__xCanvasImageJPanel (ImageToolJFrame__uget_jPanel1 this) (deref l_resizeImageJPanel))
         if ((deref jexc) != 0:i64)
             break;
         (jm_updateUI_0 (ImageToolJFrame__uget_jPanel1 this))
@@ -764,8 +764,8 @@ fn ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO i64 i64 -> i64
-fn ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO (this p_evt)
+# jsig ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -780,7 +780,7 @@ fn ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO (this p_
         (jm_removeAll_0 (ImageToolJFrame__uget_jPanel1 this))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (ImageToolJFrame__uget_jPanel1 this) (deref l_spriteImageJPanel))
+        (jm_add_1__hO__xMirrorSpriteImageJPanel (ImageToolJFrame__uget_jPanel1 this) (deref l_spriteImageJPanel))
         if ((deref jexc) != 0:i64)
             break;
         (jm_updateUI_0 (ImageToolJFrame__uget_jPanel1 this))
@@ -798,8 +798,8 @@ fn ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO (this p_
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImageToolJFrame__m_mirrorJMenuItemActionPerformed_1__pO i64 i64 -> i64
-fn ImageToolJFrame__m_mirrorJMenuItemActionPerformed_1__pO (this p_evt)
+# jsig ImageToolJFrame__m_mirrorJMenuItemActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn ImageToolJFrame__m_mirrorJMenuItemActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -814,7 +814,7 @@ fn ImageToolJFrame__m_mirrorJMenuItemActionPerformed_1__pO (this p_evt)
         (jm_removeAll_0 (ImageToolJFrame__uget_jPanel1 this))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (ImageToolJFrame__uget_jPanel1 this) (deref l_mirrorImageJPanel))
+        (jm_add_1__hO__xMirrorImageJPanel (ImageToolJFrame__uget_jPanel1 this) (deref l_mirrorImageJPanel))
         if ((deref jexc) != 0:i64)
             break;
         (jm_updateUI_0 (ImageToolJFrame__uget_jPanel1 this))
@@ -863,8 +863,8 @@ fn ImageToolJFrame__m_getMaxBlueJTextField_0 (this)
     returning i64
     let this = (jI this)
     return (ImageToolJFrame__uget_maxBlueJTextField this)
-# jsig ImageToolJFrame__m_setMaxBlueJTextField_1__pO i64 i64 -> i64
-fn ImageToolJFrame__m_setMaxBlueJTextField_1__pO (this p_maxBlueJTextField)
+# jsig ImageToolJFrame__m_setMaxBlueJTextField_1__pO__xJTextField i64 i64 -> i64
+fn ImageToolJFrame__m_setMaxBlueJTextField_1__pO__xJTextField (this p_maxBlueJTextField)
     returning i64
     let this = (jI this)
     let p_maxBlueJTextField = (jI p_maxBlueJTextField)
@@ -876,8 +876,8 @@ fn ImageToolJFrame__m_getMaxGreenJTextField_0 (this)
     returning i64
     let this = (jI this)
     return (ImageToolJFrame__uget_maxGreenJTextField this)
-# jsig ImageToolJFrame__m_setMaxGreenJTextField_1__pO i64 i64 -> i64
-fn ImageToolJFrame__m_setMaxGreenJTextField_1__pO (this p_maxGreenJTextField)
+# jsig ImageToolJFrame__m_setMaxGreenJTextField_1__pO__xJTextField i64 i64 -> i64
+fn ImageToolJFrame__m_setMaxGreenJTextField_1__pO__xJTextField (this p_maxGreenJTextField)
     returning i64
     let this = (jI this)
     let p_maxGreenJTextField = (jI p_maxGreenJTextField)
@@ -889,8 +889,8 @@ fn ImageToolJFrame__m_getMaxRedJTextField_0 (this)
     returning i64
     let this = (jI this)
     return (ImageToolJFrame__uget_maxRedJTextField this)
-# jsig ImageToolJFrame__m_setMaxRedJTextField_1__pO i64 i64 -> i64
-fn ImageToolJFrame__m_setMaxRedJTextField_1__pO (this p_maxRedJTextField)
+# jsig ImageToolJFrame__m_setMaxRedJTextField_1__pO__xJTextField i64 i64 -> i64
+fn ImageToolJFrame__m_setMaxRedJTextField_1__pO__xJTextField (this p_maxRedJTextField)
     returning i64
     let this = (jI this)
     let p_maxRedJTextField = (jI p_maxRedJTextField)
@@ -902,8 +902,8 @@ fn ImageToolJFrame__m_getMinBlueJTextField_0 (this)
     returning i64
     let this = (jI this)
     return (ImageToolJFrame__uget_minBlueJTextField this)
-# jsig ImageToolJFrame__m_setMinBlueJTextField_1__pO i64 i64 -> i64
-fn ImageToolJFrame__m_setMinBlueJTextField_1__pO (this p_minBlueJTextField)
+# jsig ImageToolJFrame__m_setMinBlueJTextField_1__pO__xJTextField i64 i64 -> i64
+fn ImageToolJFrame__m_setMinBlueJTextField_1__pO__xJTextField (this p_minBlueJTextField)
     returning i64
     let this = (jI this)
     let p_minBlueJTextField = (jI p_minBlueJTextField)
@@ -915,8 +915,8 @@ fn ImageToolJFrame__m_getMinGreenJTextField_0 (this)
     returning i64
     let this = (jI this)
     return (ImageToolJFrame__uget_minGreenJTextField this)
-# jsig ImageToolJFrame__m_setMinGreenJTextField_1__pO i64 i64 -> i64
-fn ImageToolJFrame__m_setMinGreenJTextField_1__pO (this p_minGreenJTextField)
+# jsig ImageToolJFrame__m_setMinGreenJTextField_1__pO__xJTextField i64 i64 -> i64
+fn ImageToolJFrame__m_setMinGreenJTextField_1__pO__xJTextField (this p_minGreenJTextField)
     returning i64
     let this = (jI this)
     let p_minGreenJTextField = (jI p_minGreenJTextField)
@@ -928,8 +928,8 @@ fn ImageToolJFrame__m_getMinRedJTextField_0 (this)
     returning i64
     let this = (jI this)
     return (ImageToolJFrame__uget_minRedJTextField this)
-# jsig ImageToolJFrame__m_setMinRedJTextField_1__pO i64 i64 -> i64
-fn ImageToolJFrame__m_setMinRedJTextField_1__pO (this p_minRedJTextField)
+# jsig ImageToolJFrame__m_setMinRedJTextField_1__pO__xJTextField i64 i64 -> i64
+fn ImageToolJFrame__m_setMinRedJTextField_1__pO__xJTextField (this p_minRedJTextField)
     returning i64
     let this = (jI this)
     let p_minRedJTextField = (jI p_minRedJTextField)
@@ -961,13 +961,13 @@ fn ImageToolJFrame_1__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageToolJFrame_1__m_actionPerformed_1__pO i64 i64 -> i64
-fn ImageToolJFrame_1__m_actionPerformed_1__pO (this p_evt)
+# jsig ImageToolJFrame_1__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn ImageToolJFrame_1__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (ImageToolJFrame_1__u_okJButtonActionPerformed_1__hU this (deref l_evt))
+    (ImageToolJFrame_1__u_okJButtonActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -996,13 +996,13 @@ fn ImageToolJFrame_2__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageToolJFrame_2__m_actionPerformed_1__pO i64 i64 -> i64
-fn ImageToolJFrame_2__m_actionPerformed_1__pO (this p_evt)
+# jsig ImageToolJFrame_2__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn ImageToolJFrame_2__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (ImageToolJFrame_2__u_fileJMenuActionPerformed_1__hU this (deref l_evt))
+    (ImageToolJFrame_2__u_fileJMenuActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -1031,13 +1031,13 @@ fn ImageToolJFrame_3__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageToolJFrame_3__m_actionPerformed_1__pO i64 i64 -> i64
-fn ImageToolJFrame_3__m_actionPerformed_1__pO (this p_evt)
+# jsig ImageToolJFrame_3__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn ImageToolJFrame_3__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (ImageToolJFrame_3__u_openImageJMenuItemActionPerformed_1__hU this (deref l_evt))
+    (ImageToolJFrame_3__u_openImageJMenuItemActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -1066,13 +1066,13 @@ fn ImageToolJFrame_4__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageToolJFrame_4__m_actionPerformed_1__pO i64 i64 -> i64
-fn ImageToolJFrame_4__m_actionPerformed_1__pO (this p_evt)
+# jsig ImageToolJFrame_4__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn ImageToolJFrame_4__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (ImageToolJFrame_4__u_processingJMenuActionPerformed_1__hU this (deref l_evt))
+    (ImageToolJFrame_4__u_processingJMenuActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -1101,13 +1101,13 @@ fn ImageToolJFrame_5__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageToolJFrame_5__m_actionPerformed_1__pO i64 i64 -> i64
-fn ImageToolJFrame_5__m_actionPerformed_1__pO (this p_evt)
+# jsig ImageToolJFrame_5__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn ImageToolJFrame_5__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (ImageToolJFrame_5__u_analyzeJMenuItemActionPerformed_1__hU this (deref l_evt))
+    (ImageToolJFrame_5__u_analyzeJMenuItemActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -1136,13 +1136,13 @@ fn ImageToolJFrame_6__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageToolJFrame_6__m_actionPerformed_1__pO i64 i64 -> i64
-fn ImageToolJFrame_6__m_actionPerformed_1__pO (this p_evt)
+# jsig ImageToolJFrame_6__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn ImageToolJFrame_6__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (ImageToolJFrame_6__u_generateMirrorSpriteMenuItemActionPerformed_1__hU this (deref l_evt))
+    (ImageToolJFrame_6__u_generateMirrorSpriteMenuItemActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -1171,13 +1171,13 @@ fn ImageToolJFrame_7__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageToolJFrame_7__m_actionPerformed_1__pO i64 i64 -> i64
-fn ImageToolJFrame_7__m_actionPerformed_1__pO (this p_evt)
+# jsig ImageToolJFrame_7__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn ImageToolJFrame_7__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (ImageToolJFrame_7__u_generateRotationSpriteJMenuItemActionPerformed_1__hU this (deref l_evt))
+    (ImageToolJFrame_7__u_generateRotationSpriteJMenuItemActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -1206,13 +1206,13 @@ fn ImageToolJFrame_8__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageToolJFrame_8__m_actionPerformed_1__pO i64 i64 -> i64
-fn ImageToolJFrame_8__m_actionPerformed_1__pO (this p_evt)
+# jsig ImageToolJFrame_8__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn ImageToolJFrame_8__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (ImageToolJFrame_8__u_generateSpriteSplitterMenuItemActionPerformed_1__hU this (deref l_evt))
+    (ImageToolJFrame_8__u_generateSpriteSplitterMenuItemActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -1241,13 +1241,13 @@ fn ImageToolJFrame_9__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageToolJFrame_9__m_actionPerformed_1__pO i64 i64 -> i64
-fn ImageToolJFrame_9__m_actionPerformed_1__pO (this p_evt)
+# jsig ImageToolJFrame_9__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn ImageToolJFrame_9__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (ImageToolJFrame_9__u_generateRotationMenuItemActionPerformed_1__hU this (deref l_evt))
+    (ImageToolJFrame_9__u_generateRotationMenuItemActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -1276,13 +1276,13 @@ fn ImageToolJFrame_10__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageToolJFrame_10__m_actionPerformed_1__pO i64 i64 -> i64
-fn ImageToolJFrame_10__m_actionPerformed_1__pO (this p_evt)
+# jsig ImageToolJFrame_10__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn ImageToolJFrame_10__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (ImageToolJFrame_10__u_createStripImageJMenuItemActionPerformed_1__hU this (deref l_evt))
+    (ImageToolJFrame_10__u_createStripImageJMenuItemActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -1311,13 +1311,13 @@ fn ImageToolJFrame_11__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageToolJFrame_11__m_actionPerformed_1__pO i64 i64 -> i64
-fn ImageToolJFrame_11__m_actionPerformed_1__pO (this p_evt)
+# jsig ImageToolJFrame_11__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn ImageToolJFrame_11__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (ImageToolJFrame_11__u_mirrorJMenuItemActionPerformed_1__hU this (deref l_evt))
+    (ImageToolJFrame_11__u_mirrorJMenuItemActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -1346,13 +1346,13 @@ fn ImageToolJFrame_12__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageToolJFrame_12__m_actionPerformed_1__pO i64 i64 -> i64
-fn ImageToolJFrame_12__m_actionPerformed_1__pO (this p_evt)
+# jsig ImageToolJFrame_12__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn ImageToolJFrame_12__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (ImageToolJFrame_12__u_scaleImagesJMenuItemActionPerformed_1__hU this (deref l_evt))
+    (ImageToolJFrame_12__u_scaleImagesJMenuItemActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -1381,13 +1381,13 @@ fn ImageToolJFrame_13__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageToolJFrame_13__m_actionPerformed_1__pO i64 i64 -> i64
-fn ImageToolJFrame_13__m_actionPerformed_1__pO (this p_evt)
+# jsig ImageToolJFrame_13__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn ImageToolJFrame_13__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (ImageToolJFrame_13__u_canvasImagesJMenuItemActionPerformed_1__hU this (deref l_evt))
+    (ImageToolJFrame_13__u_canvasImagesJMenuItemActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -1416,13 +1416,13 @@ fn ImageToolJFrame_14__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageToolJFrame_14__m_actionPerformed_1__pO i64 i64 -> i64
-fn ImageToolJFrame_14__m_actionPerformed_1__pO (this p_evt)
+# jsig ImageToolJFrame_14__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn ImageToolJFrame_14__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (ImageToolJFrame_14__u_createIconsJMenuItemActionPerformed_1__hU this (deref l_evt))
+    (ImageToolJFrame_14__u_createIconsJMenuItemActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -1451,8 +1451,8 @@ fn ImageToolJFrame_15__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageToolJFrame_15__m_compare_2__pOO i64 i64 i64 -> i64
-fn ImageToolJFrame_15__m_compare_2__pOO (this p_file1 p_file2)
+# jsig ImageToolJFrame_15__m_compare_2__pOO__xFile_File i64 i64 i64 -> i64
+fn ImageToolJFrame_15__m_compare_2__pOO__xFile_File (this p_file1 p_file2)
     returning i64
     let this = (jI this)
     let p_file1 = (jI p_file1)

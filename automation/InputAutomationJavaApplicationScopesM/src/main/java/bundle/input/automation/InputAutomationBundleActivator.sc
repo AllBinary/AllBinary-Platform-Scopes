@@ -84,8 +84,8 @@ fn InputAutomationBundleActivator__s_getBundleContext_0 ()
     returning i64
     (InputAutomationBundleActivator__clinit)
     return (InputAutomationBundleActivator__sget_bundleContext)
-# jsig InputAutomationBundleActivator__m_start_1__pO i64 i64 -> i64
-fn InputAutomationBundleActivator__m_start_1__pO (this p_bundleContext)
+# jsig InputAutomationBundleActivator__m_start_1__pO__xBundleContext i64 i64 -> i64
+fn InputAutomationBundleActivator__m_start_1__pO__xBundleContext (this p_bundleContext)
     returning i64
     let this = (jI this)
     let p_bundleContext = (jI p_bundleContext)
@@ -140,8 +140,8 @@ fn InputAutomationBundleActivator__m_useServices_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InputAutomationBundleActivator__m_stop_1__pO i64 i64 -> i64
-fn InputAutomationBundleActivator__m_stop_1__pO (this p_context)
+# jsig InputAutomationBundleActivator__m_stop_1__pO__xBundleContext i64 i64 -> i64
+fn InputAutomationBundleActivator__m_stop_1__pO__xBundleContext (this p_context)
     returning i64
     let this = (jI this)
     let p_context = (jI p_context)

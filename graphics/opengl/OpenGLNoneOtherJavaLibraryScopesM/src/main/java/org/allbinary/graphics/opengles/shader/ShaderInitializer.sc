@@ -69,8 +69,8 @@ fn ShaderInitializer__s_getInstance_0 ()
     returning i64
     (ShaderInitializer__clinit)
     return (ShaderInitializer__sget_instance)
-# jsig ShaderInitializer__m_init_3__pOAA i64 i64 i64 i64 -> i64
-fn ShaderInitializer__m_init_3__pOAA (this p_gl p_shader p_attributeArray)
+# jsig ShaderInitializer__m_init_3__pOAA__xGL10_ShaderA_StringA i64 i64 i64 i64 -> i64
+fn ShaderInitializer__m_init_3__pOAA__xGL10_ShaderA_StringA (this p_gl p_shader p_attributeArray)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)

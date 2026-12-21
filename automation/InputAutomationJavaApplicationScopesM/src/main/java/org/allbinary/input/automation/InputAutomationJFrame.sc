@@ -72,7 +72,7 @@ fn InputAutomationJFrame__init_0 (this)
     (jm_putF_3__hSOS (InputAutomationJFrame__uget_logUtil this) (jr_concat (jr_str "URL: ") (jr_strOf (deref l_url))) this (jgetf_CONSTRUCTOR (InputAutomationJFrame__uget_commonStrings this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (InputAutomationJFrame__uset_helpSet this (jm_getHelpSet_1__hO (JavaHelpUtil__s_getInstance_0) (deref l_url)))
+    (InputAutomationJFrame__uset_helpSet this (jm_getHelpSet_1__hO__xURL (JavaHelpUtil__s_getInstance_0) (deref l_url)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     l_url = (jm_getResource_1__hS (jr_classNameOf this) (jr_str "/resources/allbinaryicon8bit.jpg"))
@@ -97,8 +97,8 @@ fn InputAutomationJFrame__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig InputAutomationJFrame__m_helpSetAdded_1__pO i64 i64 -> i64
-fn InputAutomationJFrame__m_helpSetAdded_1__pO (this p_helpSetEvent)
+# jsig InputAutomationJFrame__m_helpSetAdded_1__pO__xHelpSetEvent i64 i64 -> i64
+fn InputAutomationJFrame__m_helpSetAdded_1__pO__xHelpSetEvent (this p_helpSetEvent)
     returning i64
     let this = (jI this)
     let p_helpSetEvent = (jI p_helpSetEvent)
@@ -107,8 +107,8 @@ fn InputAutomationJFrame__m_helpSetAdded_1__pO (this p_helpSetEvent)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InputAutomationJFrame__m_helpSetRemoved_1__pO i64 i64 -> i64
-fn InputAutomationJFrame__m_helpSetRemoved_1__pO (this p_helpSetEvent)
+# jsig InputAutomationJFrame__m_helpSetRemoved_1__pO__xHelpSetEvent i64 i64 -> i64
+fn InputAutomationJFrame__m_helpSetRemoved_1__pO__xHelpSetEvent (this p_helpSetEvent)
     returning i64
     let this = (jI this)
     let p_helpSetEvent = (jI p_helpSetEvent)
@@ -211,7 +211,7 @@ fn InputAutomationJFrame__m_initComponents_0 (this)
     (InputAutomationJFrame__uset_aboutJMenuItem this (JMenuItem__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setMinimumSize_1__hO (InputAutomationJFrame__uget_noModuleSelectedJDialog this) (Dimension__new_2 200:i64 100:i64))
+    (jm_setMinimumSize_1__hO__xDimension (InputAutomationJFrame__uget_noModuleSelectedJDialog this) (Dimension__new_2 200:i64 100:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (InputAutomationJFrame__uget_noModuleSelectedJLabel this) (jr_str "Please Select A Module"))
@@ -220,10 +220,10 @@ fn InputAutomationJFrame__m_initComponents_0 (this)
     local l_noModuleSelectedJDialogLayout : i64 = (GroupLayout__new_1 (jm_getContentPane_0 (InputAutomationJFrame__uget_noModuleSelectedJDialog this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO (jm_getContentPane_0 (InputAutomationJFrame__uget_noModuleSelectedJDialog this)) (deref l_noModuleSelectedJDialogLayout))
+    (jm_setLayout_1__hO__xGroupLayout (jm_getContentPane_0 (InputAutomationJFrame__uget_noModuleSelectedJDialog this)) (deref l_noModuleSelectedJDialogLayout))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setHorizontalGroup_1__hU (deref l_noModuleSelectedJDialogLayout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_noModuleSelectedJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addContainerGap_2__hUI (jm_addComponent_1__hO (jm_addContainerGap_0 (jm_createSequentialGroup_0 (deref l_noModuleSelectedJDialogLayout))) (InputAutomationJFrame__uget_noModuleSelectedJLabel this)) (GroupLayout__sget_DEFAULT_SIZE) (Short__sget_MAX_VALUE))))
+    (jm_setHorizontalGroup_1__hU (deref l_noModuleSelectedJDialogLayout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_noModuleSelectedJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addContainerGap_2__hUI (jm_addComponent_1__hO__xJLabel (jm_addContainerGap_0 (jm_createSequentialGroup_0 (deref l_noModuleSelectedJDialogLayout))) (InputAutomationJFrame__uget_noModuleSelectedJLabel this)) (GroupLayout__sget_DEFAULT_SIZE) (Short__sget_MAX_VALUE))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setVerticalGroup_1__hU (deref l_noModuleSelectedJDialogLayout) (jm_addComponent_5__hOUUII (jm_createParallelGroup_1__hU (deref l_noModuleSelectedJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (InputAutomationJFrame__uget_noModuleSelectedJLabel this) (jgetf_TRAILING (GroupLayout__sget_Alignment)) (GroupLayout__sget_DEFAULT_SIZE) 48:i64 (Short__sget_MAX_VALUE)))
@@ -232,25 +232,25 @@ fn InputAutomationJFrame__m_initComponents_0 (this)
     (InputAutomationJFrame__u_setDefaultCloseOperation_1__hU this (WindowConstants__sget_EXIT_ON_CLOSE))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setMinimumSize_1__hO this (Dimension__new_2 325:i64 215:i64))
+    (jm_setMinimumSize_1__hO__xDimension this (Dimension__new_2 325:i64 215:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (InputAutomationJFrame__u_setResizable_1__hZ this 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (InputAutomationJFrame__u_addWindowFocusListener_1__hO this (InputAutomationJFrame_1__new_1 this))
+    (InputAutomationJFrame__u_addWindowFocusListener_1__hO__xWindowFocusListener this (InputAutomationJFrame_1__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (InputAutomationJFrame__u_addFocusListener_1__hO this (InputAutomationJFrame_2__new_1 this))
+    (InputAutomationJFrame__u_addFocusListener_1__hO__xFocusAdapter this (InputAutomationJFrame_2__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setMinimumSize_1__hO (InputAutomationJFrame__uget_gameRobotJTabbedPane this) (Dimension__new_2 320:i64 200:i64))
+    (jm_setMinimumSize_1__hO__xDimension (InputAutomationJFrame__uget_gameRobotJTabbedPane this) (Dimension__new_2 320:i64 200:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setMinimumSize_1__hO (InputAutomationJFrame__uget_inputAutomationModuleJList this) (Dimension__new_2 200:i64 0:i64))
+    (jm_setMinimumSize_1__hO__xDimension (InputAutomationJFrame__uget_inputAutomationModuleJList this) (Dimension__new_2 200:i64 0:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addListSelectionListener_1__hO (InputAutomationJFrame__uget_inputAutomationModuleJList this) (InputAutomationJFrame_3__new_1 this))
+    (jm_addListSelectionListener_1__hO__xListSelectionListener (InputAutomationJFrame__uget_inputAutomationModuleJList this) (InputAutomationJFrame_3__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setViewportView_1__hO (InputAutomationJFrame__uget_jScrollPane1 this) (InputAutomationJFrame__uget_inputAutomationModuleJList this))
@@ -259,7 +259,7 @@ fn InputAutomationJFrame__m_initComponents_0 (this)
     local l_inputAutomationModuleJPanelLayout : i64 = (GroupLayout__new_1 (InputAutomationJFrame__uget_inputAutomationModuleJPanel this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO (InputAutomationJFrame__uget_inputAutomationModuleJPanel this) (deref l_inputAutomationModuleJPanelLayout))
+    (jm_setLayout_1__hO__xGroupLayout (InputAutomationJFrame__uget_inputAutomationModuleJPanel this) (deref l_inputAutomationModuleJPanelLayout))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setHorizontalGroup_1__hU (deref l_inputAutomationModuleJPanelLayout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_inputAutomationModuleJPanelLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addContainerGap_2__hII (jm_addComponent_4__hOUIU (jm_createSequentialGroup_0 (deref l_inputAutomationModuleJPanelLayout)) (InputAutomationJFrame__uget_jScrollPane1 this) (GroupLayout__sget_PREFERRED_SIZE) 199:i64 (GroupLayout__sget_PREFERRED_SIZE)) 367:i64 (Short__sget_MAX_VALUE))))
@@ -268,13 +268,13 @@ fn InputAutomationJFrame__m_initComponents_0 (this)
     (jm_setVerticalGroup_1__hU (deref l_inputAutomationModuleJPanelLayout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_inputAutomationModuleJPanelLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addContainerGap_2__hUI (jm_addComponent_4__hOUIU (jm_createSequentialGroup_0 (deref l_inputAutomationModuleJPanelLayout)) (InputAutomationJFrame__uget_jScrollPane1 this) (GroupLayout__sget_PREFERRED_SIZE) 330:i64 (GroupLayout__sget_PREFERRED_SIZE)) (GroupLayout__sget_DEFAULT_SIZE) (Short__sget_MAX_VALUE))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addTab_2__hSO (InputAutomationJFrame__uget_gameRobotJTabbedPane this) (jr_str "Modules") (InputAutomationJFrame__uget_inputAutomationModuleJPanel this))
+    (jm_addTab_2__hSO__xString_JPanel (InputAutomationJFrame__uget_gameRobotJTabbedPane this) (jr_str "Modules") (InputAutomationJFrame__uget_inputAutomationModuleJPanel this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_automationModuleConfigurationJPanelLayout : i64 = (GroupLayout__new_1 (InputAutomationJFrame__uget_automationModuleConfigurationJPanel this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO (InputAutomationJFrame__uget_automationModuleConfigurationJPanel this) (deref l_automationModuleConfigurationJPanelLayout))
+    (jm_setLayout_1__hO__xGroupLayout (InputAutomationJFrame__uget_automationModuleConfigurationJPanel this) (deref l_automationModuleConfigurationJPanelLayout))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setHorizontalGroup_1__hU (deref l_automationModuleConfigurationJPanelLayout) (jm_addGap_3__hIII (jm_createParallelGroup_1__hU (deref l_automationModuleConfigurationJPanelLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) 0:i64 566:i64 (Short__sget_MAX_VALUE)))
@@ -283,7 +283,7 @@ fn InputAutomationJFrame__m_initComponents_0 (this)
     (jm_setVerticalGroup_1__hU (deref l_automationModuleConfigurationJPanelLayout) (jm_addGap_3__hIII (jm_createParallelGroup_1__hU (deref l_automationModuleConfigurationJPanelLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) 0:i64 334:i64 (Short__sget_MAX_VALUE)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addTab_2__hSO (InputAutomationJFrame__uget_gameRobotJTabbedPane this) (jr_str "Configuration") (InputAutomationJFrame__uget_automationModuleConfigurationJPanel this))
+    (jm_addTab_2__hSO__xString_JPanel (InputAutomationJFrame__uget_gameRobotJTabbedPane this) (jr_str "Configuration") (InputAutomationJFrame__uget_automationModuleConfigurationJPanel this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (InputAutomationJFrame__uget_processingJMenu this) (jr_str "Processing"))
@@ -295,7 +295,7 @@ fn InputAutomationJFrame__m_initComponents_0 (this)
     (jm_setText_1__hS (InputAutomationJFrame__uget_startJMenuItem this) (jgetf_START (InputAutomationJFrame__uget_commonStrings this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (InputAutomationJFrame__uget_startJMenuItem this) (InputAutomationJFrame_4__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (InputAutomationJFrame__uget_startJMenuItem this) (InputAutomationJFrame_4__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_add_1__hO (InputAutomationJFrame__uget_processingJMenu this) (InputAutomationJFrame__uget_startJMenuItem this))
@@ -304,7 +304,7 @@ fn InputAutomationJFrame__m_initComponents_0 (this)
     (jm_setText_1__hS (InputAutomationJFrame__uget_stopJMenuItem this) (jr_str "Stop"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (InputAutomationJFrame__uget_stopJMenuItem this) (InputAutomationJFrame_5__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (InputAutomationJFrame__uget_stopJMenuItem this) (InputAutomationJFrame_5__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_add_1__hO (InputAutomationJFrame__uget_processingJMenu this) (InputAutomationJFrame__uget_stopJMenuItem this))
@@ -316,7 +316,7 @@ fn InputAutomationJFrame__m_initComponents_0 (this)
     (jm_setText_1__hS (InputAutomationJFrame__uget_optionsJMenu this) (jr_str "Options"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (InputAutomationJFrame__uget_optionsJMenu this) (InputAutomationJFrame_6__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (InputAutomationJFrame__uget_optionsJMenu this) (InputAutomationJFrame_6__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setSelected_1__hZ (InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem this) 1:i64)
@@ -328,7 +328,7 @@ fn InputAutomationJFrame__m_initComponents_0 (this)
     (jm_setLabel_1__hS (InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem this) (jr_str "Stop Module On Focus"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem this) (InputAutomationJFrame_7__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem this) (InputAutomationJFrame_7__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_add_1__hO (InputAutomationJFrame__uget_optionsJMenu this) (InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem this))
@@ -343,7 +343,7 @@ fn InputAutomationJFrame__m_initComponents_0 (this)
     (jm_setText_1__hS (InputAutomationJFrame__uget_helpJMenuItem this) (jr_str "Help"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (InputAutomationJFrame__uget_helpJMenuItem this) (InputAutomationJFrame_8__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (InputAutomationJFrame__uget_helpJMenuItem this) (InputAutomationJFrame_8__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_add_1__hO (InputAutomationJFrame__uget_toolsJMenu this) (InputAutomationJFrame__uget_helpJMenuItem this))
@@ -352,7 +352,7 @@ fn InputAutomationJFrame__m_initComponents_0 (this)
     (jm_setText_1__hS (InputAutomationJFrame__uget_updatesJMenuItem this) (jr_str "Updates"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (InputAutomationJFrame__uget_updatesJMenuItem this) (InputAutomationJFrame_9__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (InputAutomationJFrame__uget_updatesJMenuItem this) (InputAutomationJFrame_9__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_add_1__hO (InputAutomationJFrame__uget_toolsJMenu this) (InputAutomationJFrame__uget_updatesJMenuItem this))
@@ -361,7 +361,7 @@ fn InputAutomationJFrame__m_initComponents_0 (this)
     (jm_setText_1__hS (InputAutomationJFrame__uget_subscriptionJMenuItem this) (jr_str "Subscription"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (InputAutomationJFrame__uget_subscriptionJMenuItem this) (InputAutomationJFrame_10__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (InputAutomationJFrame__uget_subscriptionJMenuItem this) (InputAutomationJFrame_10__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_add_1__hO (InputAutomationJFrame__uget_toolsJMenu this) (InputAutomationJFrame__uget_subscriptionJMenuItem this))
@@ -370,7 +370,7 @@ fn InputAutomationJFrame__m_initComponents_0 (this)
     (jm_setText_1__hS (InputAutomationJFrame__uget_modulesJMenuItem this) (jr_str "Module Manager"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (InputAutomationJFrame__uget_modulesJMenuItem this) (InputAutomationJFrame_11__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (InputAutomationJFrame__uget_modulesJMenuItem this) (InputAutomationJFrame_11__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_add_1__hO (InputAutomationJFrame__uget_toolsJMenu this) (InputAutomationJFrame__uget_modulesJMenuItem this))
@@ -379,7 +379,7 @@ fn InputAutomationJFrame__m_initComponents_0 (this)
     (jm_setText_1__hS (InputAutomationJFrame__uget_aboutJMenuItem this) (jr_str "About"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (InputAutomationJFrame__uget_aboutJMenuItem this) (InputAutomationJFrame_12__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (InputAutomationJFrame__uget_aboutJMenuItem this) (InputAutomationJFrame_12__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_add_1__hO (InputAutomationJFrame__uget_toolsJMenu this) (InputAutomationJFrame__uget_aboutJMenuItem this))
@@ -394,7 +394,7 @@ fn InputAutomationJFrame__m_initComponents_0 (this)
     local l_layout : i64 = (GroupLayout__new_1 (InputAutomationJFrame__u_getContentPane_0 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO (InputAutomationJFrame__u_getContentPane_0 this) (deref l_layout))
+    (jm_setLayout_1__hO__xGroupLayout (InputAutomationJFrame__u_getContentPane_0 this) (deref l_layout))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setHorizontalGroup_1__hU (deref l_layout) (jm_addComponent_5__hOUUII (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (InputAutomationJFrame__uget_gameRobotJTabbedPane this) (jgetf_TRAILING (GroupLayout__sget_Alignment)) (GroupLayout__sget_DEFAULT_SIZE) 571:i64 (Short__sget_MAX_VALUE)))
@@ -407,8 +407,8 @@ fn InputAutomationJFrame__m_initComponents_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InputAutomationJFrame__m_subscriptionJMenuItemActionPerformed_1__pO i64 i64 -> i64
-fn InputAutomationJFrame__m_subscriptionJMenuItemActionPerformed_1__pO (this p_evt)
+# jsig InputAutomationJFrame__m_subscriptionJMenuItemActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn InputAutomationJFrame__m_subscriptionJMenuItemActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -428,8 +428,8 @@ fn InputAutomationJFrame__m_subscriptionJMenuItemActionPerformed_1__pO (this p_e
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InputAutomationJFrame__m_updatesJMenuItemActionPerformed_1__pO i64 i64 -> i64
-fn InputAutomationJFrame__m_updatesJMenuItemActionPerformed_1__pO (this p_evt)
+# jsig InputAutomationJFrame__m_updatesJMenuItemActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn InputAutomationJFrame__m_updatesJMenuItemActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -449,8 +449,8 @@ fn InputAutomationJFrame__m_updatesJMenuItemActionPerformed_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InputAutomationJFrame__m_aboutJMenuItemActionPerformed_1__pO i64 i64 -> i64
-fn InputAutomationJFrame__m_aboutJMenuItemActionPerformed_1__pO (this p_evt)
+# jsig InputAutomationJFrame__m_aboutJMenuItemActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn InputAutomationJFrame__m_aboutJMenuItemActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -465,8 +465,8 @@ fn InputAutomationJFrame__m_aboutJMenuItemActionPerformed_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InputAutomationJFrame__m_modulesJMenuItemActionPerformed_1__pO i64 i64 -> i64
-fn InputAutomationJFrame__m_modulesJMenuItemActionPerformed_1__pO (this p_evt)
+# jsig InputAutomationJFrame__m_modulesJMenuItemActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn InputAutomationJFrame__m_modulesJMenuItemActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -486,8 +486,8 @@ fn InputAutomationJFrame__m_modulesJMenuItemActionPerformed_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InputAutomationJFrame__m_helpJMenuItemActionPerformed_1__pO i64 i64 -> i64
-fn InputAutomationJFrame__m_helpJMenuItemActionPerformed_1__pO (this p_evt)
+# jsig InputAutomationJFrame__m_helpJMenuItemActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn InputAutomationJFrame__m_helpJMenuItemActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -496,22 +496,22 @@ fn InputAutomationJFrame__m_helpJMenuItemActionPerformed_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InputAutomationJFrame__m_stopOnFocusJCheckBoxMenuItemActionPerformed_1__pO i64 i64 -> i64
-fn InputAutomationJFrame__m_stopOnFocusJCheckBoxMenuItemActionPerformed_1__pO (this p_evt)
+# jsig InputAutomationJFrame__m_stopOnFocusJCheckBoxMenuItemActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn InputAutomationJFrame__m_stopOnFocusJCheckBoxMenuItemActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
     return 0:i64
-# jsig InputAutomationJFrame__m_optionsJMenuActionPerformed_1__pO i64 i64 -> i64
-fn InputAutomationJFrame__m_optionsJMenuActionPerformed_1__pO (this p_evt)
+# jsig InputAutomationJFrame__m_optionsJMenuActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn InputAutomationJFrame__m_optionsJMenuActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
     return 0:i64
-# jsig InputAutomationJFrame__m_formWindowLostFocus_1__pO i64 i64 -> i64
-fn InputAutomationJFrame__m_formWindowLostFocus_1__pO (this p_evt)
+# jsig InputAutomationJFrame__m_formWindowLostFocus_1__pO__xAwtWindowEvent i64 i64 -> i64
+fn InputAutomationJFrame__m_formWindowLostFocus_1__pO__xAwtWindowEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -520,8 +520,8 @@ fn InputAutomationJFrame__m_formWindowLostFocus_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InputAutomationJFrame__m_formWindowGainedFocus_1__pO i64 i64 -> i64
-fn InputAutomationJFrame__m_formWindowGainedFocus_1__pO (this p_evt)
+# jsig InputAutomationJFrame__m_formWindowGainedFocus_1__pO__xAwtWindowEvent i64 i64 -> i64
+fn InputAutomationJFrame__m_formWindowGainedFocus_1__pO__xAwtWindowEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -537,22 +537,22 @@ fn InputAutomationJFrame__m_formWindowGainedFocus_1__pO (this p_evt)
             _;
         _;
     return 0:i64
-# jsig InputAutomationJFrame__m_formFocusLost_1__pO i64 i64 -> i64
-fn InputAutomationJFrame__m_formFocusLost_1__pO (this p_evt)
+# jsig InputAutomationJFrame__m_formFocusLost_1__pO__xAwtFocusEvent i64 i64 -> i64
+fn InputAutomationJFrame__m_formFocusLost_1__pO__xAwtFocusEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
     return 0:i64
-# jsig InputAutomationJFrame__m_formFocusGained_1__pO i64 i64 -> i64
-fn InputAutomationJFrame__m_formFocusGained_1__pO (this p_evt)
+# jsig InputAutomationJFrame__m_formFocusGained_1__pO__xAwtFocusEvent i64 i64 -> i64
+fn InputAutomationJFrame__m_formFocusGained_1__pO__xAwtFocusEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
     return 0:i64
-# jsig InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO i64 i64 -> i64
-fn InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO (this p_evt)
+# jsig InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO__xListSelectionEvent i64 i64 -> i64
+fn InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO__xListSelectionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -603,8 +603,8 @@ fn InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO (this p
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InputAutomationJFrame__m_stopJMenuItemActionPerformed_1__pO i64 i64 -> i64
-fn InputAutomationJFrame__m_stopJMenuItemActionPerformed_1__pO (this p_evt)
+# jsig InputAutomationJFrame__m_stopJMenuItemActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn InputAutomationJFrame__m_stopJMenuItemActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -623,8 +623,8 @@ fn InputAutomationJFrame__m_stopJMenuItemActionPerformed_1__pO (this p_evt)
             return 0:i64
         _;
     return 0:i64
-# jsig InputAutomationJFrame__m_startJMenuItemActionPerformed_1__pO i64 i64 -> i64
-fn InputAutomationJFrame__m_startJMenuItemActionPerformed_1__pO (this p_evt)
+# jsig InputAutomationJFrame__m_startJMenuItemActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn InputAutomationJFrame__m_startJMenuItemActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -710,13 +710,13 @@ fn InputAutomationJFrame__s_create_1__pO (p_inputAutomationBundleActivatorListen
     (jm_setWebappPath_1__hS (deref l_appUrlGlobals) (jr_str "G:/mnt/bc/mydev/work_automation/automation/run/"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (URLGLOBALS__s_init_1__hO (deref l_appUrlGlobals))
+    (URLGLOBALS__s_init_1__hO__xAppUrlGlobals (deref l_appUrlGlobals))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (WebappClassLoaderInfo__s_setLoader_1__hU (jm_getClassLoader_0 (jr_classNameOf (deref l_appUrlGlobals))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (EventQueue__s_invokeLater_1__hO (InputAutomationJFrame_13__new_2 0:i64 (deref l_inputAutomationBundleActivatorListenerInterface)))
+    (EventQueue__s_invokeLater_1__hO__xARunnable (InputAutomationJFrame_13__new_2 0:i64 (deref l_inputAutomationBundleActivatorListenerInterface)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -735,16 +735,16 @@ fn InputAutomationJFrame__m_getAutomationModuleConfigurationJPanel_0 (this)
     returning i64
     let this = (jI this)
     return (InputAutomationJFrame__uget_automationModuleConfigurationJPanel this)
-# jsig InputAutomationJFrame__m_setAutomationModuleConfigurationJPanel_1__pO i64 i64 -> i64
-fn InputAutomationJFrame__m_setAutomationModuleConfigurationJPanel_1__pO (this p_automationModuleConfigurationJPanel)
+# jsig InputAutomationJFrame__m_setAutomationModuleConfigurationJPanel_1__pO__xJPanel i64 i64 -> i64
+fn InputAutomationJFrame__m_setAutomationModuleConfigurationJPanel_1__pO__xJPanel (this p_automationModuleConfigurationJPanel)
     returning i64
     let this = (jI this)
     let p_automationModuleConfigurationJPanel = (jI p_automationModuleConfigurationJPanel)
     local l_automationModuleConfigurationJPanel : i64 = p_automationModuleConfigurationJPanel
     (InputAutomationJFrame__uset_automationModuleConfigurationJPanel this (deref l_automationModuleConfigurationJPanel))
     return 0:i64
-# jsig InputAutomationJFrame__m_onAdd_1__pO i64 i64 -> i64
-fn InputAutomationJFrame__m_onAdd_1__pO (this p_inputAutomationRobotChangeEvent)
+# jsig InputAutomationJFrame__m_onAdd_1__pO__xInputAutomationRobotChangeEvent i64 i64 -> i64
+fn InputAutomationJFrame__m_onAdd_1__pO__xInputAutomationRobotChangeEvent (this p_inputAutomationRobotChangeEvent)
     returning i64
     let this = (jI this)
     let p_inputAutomationRobotChangeEvent = (jI p_inputAutomationRobotChangeEvent)
@@ -767,8 +767,8 @@ fn InputAutomationJFrame__m_onAdd_1__pO (this p_inputAutomationRobotChangeEvent)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InputAutomationJFrame__m_onRemove_1__pO i64 i64 -> i64
-fn InputAutomationJFrame__m_onRemove_1__pO (this p_inputAutomationRobotChangeEvent)
+# jsig InputAutomationJFrame__m_onRemove_1__pO__xInputAutomationRobotChangeEvent i64 i64 -> i64
+fn InputAutomationJFrame__m_onRemove_1__pO__xInputAutomationRobotChangeEvent (this p_inputAutomationRobotChangeEvent)
     returning i64
     let this = (jI this)
     let p_inputAutomationRobotChangeEvent = (jI p_inputAutomationRobotChangeEvent)
@@ -791,8 +791,8 @@ fn InputAutomationJFrame__m_onRemove_1__pO (this p_inputAutomationRobotChangeEve
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InputAutomationJFrame__m_onAdd_1__pO i64 i64 -> i64
-fn InputAutomationJFrame__m_onAdd_1__pO (this p_inputAutomationConfigurationChangeEvent)
+# jsig InputAutomationJFrame__m_onAdd_1__pO__xInputAutomationConfigurationModuleChangeEvent i64 i64 -> i64
+fn InputAutomationJFrame__m_onAdd_1__pO__xInputAutomationConfigurationModuleChangeEvent (this p_inputAutomationConfigurationChangeEvent)
     returning i64
     let this = (jI this)
     let p_inputAutomationConfigurationChangeEvent = (jI p_inputAutomationConfigurationChangeEvent)
@@ -818,8 +818,8 @@ fn InputAutomationJFrame__m_onAdd_1__pO (this p_inputAutomationConfigurationChan
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InputAutomationJFrame__m_onRemove_1__pO i64 i64 -> i64
-fn InputAutomationJFrame__m_onRemove_1__pO (this p_inputAutomationConfigurationChangeEvent)
+# jsig InputAutomationJFrame__m_onRemove_1__pO__xInputAutomationConfigurationModuleChangeEvent i64 i64 -> i64
+fn InputAutomationJFrame__m_onRemove_1__pO__xInputAutomationConfigurationModuleChangeEvent (this p_inputAutomationConfigurationChangeEvent)
     returning i64
     let this = (jI this)
     let p_inputAutomationConfigurationChangeEvent = (jI p_inputAutomationConfigurationChangeEvent)
@@ -893,23 +893,23 @@ fn InputAutomationJFrame_1__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig InputAutomationJFrame_1__m_windowGainedFocus_1__pO i64 i64 -> i64
-fn InputAutomationJFrame_1__m_windowGainedFocus_1__pO (this p_evt)
+# jsig InputAutomationJFrame_1__m_windowGainedFocus_1__pO__xAwtWindowEvent i64 i64 -> i64
+fn InputAutomationJFrame_1__m_windowGainedFocus_1__pO__xAwtWindowEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (InputAutomationJFrame_1__u_formWindowGainedFocus_1__hU this (deref l_evt))
+    (InputAutomationJFrame_1__u_formWindowGainedFocus_1__hU__xAwtWindowEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InputAutomationJFrame_1__m_windowLostFocus_1__pO i64 i64 -> i64
-fn InputAutomationJFrame_1__m_windowLostFocus_1__pO (this p_evt)
+# jsig InputAutomationJFrame_1__m_windowLostFocus_1__pO__xAwtWindowEvent i64 i64 -> i64
+fn InputAutomationJFrame_1__m_windowLostFocus_1__pO__xAwtWindowEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (InputAutomationJFrame_1__u_formWindowLostFocus_1__hU this (deref l_evt))
+    (InputAutomationJFrame_1__u_formWindowLostFocus_1__hU__xAwtWindowEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -938,23 +938,23 @@ fn InputAutomationJFrame_2__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig InputAutomationJFrame_2__m_focusGained_1__pO i64 i64 -> i64
-fn InputAutomationJFrame_2__m_focusGained_1__pO (this p_evt)
+# jsig InputAutomationJFrame_2__m_focusGained_1__pO__xAwtFocusEvent i64 i64 -> i64
+fn InputAutomationJFrame_2__m_focusGained_1__pO__xAwtFocusEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (InputAutomationJFrame_2__u_formFocusGained_1__hU this (deref l_evt))
+    (InputAutomationJFrame_2__u_formFocusGained_1__hU__xAwtWindowEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InputAutomationJFrame_2__m_focusLost_1__pO i64 i64 -> i64
-fn InputAutomationJFrame_2__m_focusLost_1__pO (this p_evt)
+# jsig InputAutomationJFrame_2__m_focusLost_1__pO__xAwtFocusEvent i64 i64 -> i64
+fn InputAutomationJFrame_2__m_focusLost_1__pO__xAwtFocusEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (InputAutomationJFrame_2__u_formFocusLost_1__hU this (deref l_evt))
+    (InputAutomationJFrame_2__u_formFocusLost_1__hU__xAwtWindowEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -983,13 +983,13 @@ fn InputAutomationJFrame_3__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig InputAutomationJFrame_3__m_valueChanged_1__pO i64 i64 -> i64
-fn InputAutomationJFrame_3__m_valueChanged_1__pO (this p_evt)
+# jsig InputAutomationJFrame_3__m_valueChanged_1__pO__xListSelectionEvent i64 i64 -> i64
+fn InputAutomationJFrame_3__m_valueChanged_1__pO__xListSelectionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (InputAutomationJFrame_3__u_inputAutomationModuleJListValueChanged_1__hU this (deref l_evt))
+    (InputAutomationJFrame_3__u_inputAutomationModuleJListValueChanged_1__hU__xAwtWindowEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -1018,13 +1018,13 @@ fn InputAutomationJFrame_4__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig InputAutomationJFrame_4__m_actionPerformed_1__pO i64 i64 -> i64
-fn InputAutomationJFrame_4__m_actionPerformed_1__pO (this p_evt)
+# jsig InputAutomationJFrame_4__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn InputAutomationJFrame_4__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (InputAutomationJFrame_4__u_startJMenuItemActionPerformed_1__hU this (deref l_evt))
+    (InputAutomationJFrame_4__u_startJMenuItemActionPerformed_1__hU__xAwtWindowEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -1053,13 +1053,13 @@ fn InputAutomationJFrame_5__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig InputAutomationJFrame_5__m_actionPerformed_1__pO i64 i64 -> i64
-fn InputAutomationJFrame_5__m_actionPerformed_1__pO (this p_evt)
+# jsig InputAutomationJFrame_5__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn InputAutomationJFrame_5__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (InputAutomationJFrame_5__u_stopJMenuItemActionPerformed_1__hU this (deref l_evt))
+    (InputAutomationJFrame_5__u_stopJMenuItemActionPerformed_1__hU__xAwtWindowEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -1088,13 +1088,13 @@ fn InputAutomationJFrame_6__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig InputAutomationJFrame_6__m_actionPerformed_1__pO i64 i64 -> i64
-fn InputAutomationJFrame_6__m_actionPerformed_1__pO (this p_evt)
+# jsig InputAutomationJFrame_6__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn InputAutomationJFrame_6__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (InputAutomationJFrame_6__u_optionsJMenuActionPerformed_1__hU this (deref l_evt))
+    (InputAutomationJFrame_6__u_optionsJMenuActionPerformed_1__hU__xAwtWindowEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -1123,13 +1123,13 @@ fn InputAutomationJFrame_7__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig InputAutomationJFrame_7__m_actionPerformed_1__pO i64 i64 -> i64
-fn InputAutomationJFrame_7__m_actionPerformed_1__pO (this p_evt)
+# jsig InputAutomationJFrame_7__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn InputAutomationJFrame_7__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (InputAutomationJFrame_7__u_stopOnFocusJCheckBoxMenuItemActionPerformed_1__hU this (deref l_evt))
+    (InputAutomationJFrame_7__u_stopOnFocusJCheckBoxMenuItemActionPerformed_1__hU__xAwtWindowEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -1158,13 +1158,13 @@ fn InputAutomationJFrame_8__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig InputAutomationJFrame_8__m_actionPerformed_1__pO i64 i64 -> i64
-fn InputAutomationJFrame_8__m_actionPerformed_1__pO (this p_evt)
+# jsig InputAutomationJFrame_8__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn InputAutomationJFrame_8__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (InputAutomationJFrame_8__u_helpJMenuItemActionPerformed_1__hU this (deref l_evt))
+    (InputAutomationJFrame_8__u_helpJMenuItemActionPerformed_1__hU__xAwtWindowEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -1193,13 +1193,13 @@ fn InputAutomationJFrame_9__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig InputAutomationJFrame_9__m_actionPerformed_1__pO i64 i64 -> i64
-fn InputAutomationJFrame_9__m_actionPerformed_1__pO (this p_evt)
+# jsig InputAutomationJFrame_9__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn InputAutomationJFrame_9__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (InputAutomationJFrame_9__u_updatesJMenuItemActionPerformed_1__hU this (deref l_evt))
+    (InputAutomationJFrame_9__u_updatesJMenuItemActionPerformed_1__hU__xAwtWindowEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -1228,13 +1228,13 @@ fn InputAutomationJFrame_10__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig InputAutomationJFrame_10__m_actionPerformed_1__pO i64 i64 -> i64
-fn InputAutomationJFrame_10__m_actionPerformed_1__pO (this p_evt)
+# jsig InputAutomationJFrame_10__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn InputAutomationJFrame_10__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (InputAutomationJFrame_10__u_subscriptionJMenuItemActionPerformed_1__hU this (deref l_evt))
+    (InputAutomationJFrame_10__u_subscriptionJMenuItemActionPerformed_1__hU__xAwtWindowEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -1263,13 +1263,13 @@ fn InputAutomationJFrame_11__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig InputAutomationJFrame_11__m_actionPerformed_1__pO i64 i64 -> i64
-fn InputAutomationJFrame_11__m_actionPerformed_1__pO (this p_evt)
+# jsig InputAutomationJFrame_11__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn InputAutomationJFrame_11__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (InputAutomationJFrame_11__u_modulesJMenuItemActionPerformed_1__hU this (deref l_evt))
+    (InputAutomationJFrame_11__u_modulesJMenuItemActionPerformed_1__hU__xAwtWindowEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -1298,13 +1298,13 @@ fn InputAutomationJFrame_12__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig InputAutomationJFrame_12__m_actionPerformed_1__pO i64 i64 -> i64
-fn InputAutomationJFrame_12__m_actionPerformed_1__pO (this p_evt)
+# jsig InputAutomationJFrame_12__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn InputAutomationJFrame_12__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (InputAutomationJFrame_12__u_aboutJMenuItemActionPerformed_1__hU this (deref l_evt))
+    (InputAutomationJFrame_12__u_aboutJMenuItemActionPerformed_1__hU__xAwtWindowEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

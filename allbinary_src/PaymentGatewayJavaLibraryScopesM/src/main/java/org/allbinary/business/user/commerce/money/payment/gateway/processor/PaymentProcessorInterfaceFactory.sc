@@ -70,14 +70,14 @@ fn PaymentProcessorInterfaceFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PaymentProcessorInterfaceFactory__m_getInstance_1__pO i64 i64 -> i64
-fn PaymentProcessorInterfaceFactory__m_getInstance_1__pO (this p_transformInfoInterface)
+# jsig PaymentProcessorInterfaceFactory__m_getInstance_1__pO__xTransformInfoInterface i64 i64 -> i64
+fn PaymentProcessorInterfaceFactory__m_getInstance_1__pO__xTransformInfoInterface (this p_transformInfoInterface)
     returning i64
     let this = (jI this)
     let p_transformInfoInterface = (jI p_transformInfoInterface)
     local l_transformInfoInterface : i64 = p_transformInfoInterface
     loop ()
-        local l_paymentTransactionInterface : i64 = (jm_getInstance_1__hO (PaymentTransactionInterfaceRequestFactory__s_getInstance_0) (deref l_transformInfoInterface))
+        local l_paymentTransactionInterface : i64 = (jm_getInstance_1__hO__xTransformInfoInterface (PaymentTransactionInterfaceRequestFactory__s_getInstance_0) (deref l_transformInfoInterface))
         if ((deref jexc) != 0:i64)
             break;
         local l_gatewayName : i64 = (jm_getPaymentMethod_0 (jm_getOrderHistory_0 (deref l_paymentTransactionInterface)))
@@ -90,7 +90,7 @@ fn PaymentProcessorInterfaceFactory__m_getInstance_1__pO (this p_transformInfoIn
             local l_paymentProcessorInterfaceFactoryInterface : i64 = (jm_getPaymentProcessorInterfaceFactoryInterface_0 (deref l_paymentType))
             if ((deref jexc) != 0:i64)
                 break;
-            return (jm_getInstance_2__hOO (deref l_paymentProcessorInterfaceFactoryInterface) (deref l_transformInfoInterface) (deref l_paymentTransactionInterface))
+            return (jm_getInstance_2__hOO__xTransformInfoInterface_PaymentTransactionInterface (deref l_paymentProcessorInterfaceFactoryInterface) (deref l_transformInfoInterface) (deref l_paymentTransactionInterface))
         (jthrow (Exception__new_1 (jr_str "Error Getting PaymentProcessorInterface")))
         if ((deref jexc) != 0:i64)
             break;

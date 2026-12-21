@@ -93,8 +93,8 @@ fn FileListFetcher__m_getFiles_1__pS (this p_path)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig FileListFetcher__m_getFiles_2__pSA i64 i64 i64 -> i64
-fn FileListFetcher__m_getFiles_2__pSA (this p_path p_includeExtensions)
+# jsig FileListFetcher__m_getFiles_2__pSA__xString_StringA i64 i64 i64 -> i64
+fn FileListFetcher__m_getFiles_2__pSA__xString_StringA (this p_path p_includeExtensions)
     returning i64
     let this = (jI this)
     let p_path = (jI p_path)
@@ -213,8 +213,8 @@ fn FileListFetcher__m_getFiles_3__pSSS (this p_path p_pathIncludes p_includeExte
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig FileListFetcher__m_getTrackedFiles_2__pSA i64 i64 i64 -> i64
-fn FileListFetcher__m_getTrackedFiles_2__pSA (this p_path p_includeExtensions)
+# jsig FileListFetcher__m_getTrackedFiles_2__pSA__xString_StringA i64 i64 i64 -> i64
+fn FileListFetcher__m_getTrackedFiles_2__pSA__xString_StringA (this p_path p_includeExtensions)
     returning i64
     let this = (jI this)
     let p_path = (jI p_path)

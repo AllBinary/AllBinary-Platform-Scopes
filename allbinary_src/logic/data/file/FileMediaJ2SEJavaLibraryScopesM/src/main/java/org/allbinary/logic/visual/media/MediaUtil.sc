@@ -56,8 +56,8 @@ fn MediaUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig MediaUtil__m_saveImageFile_6__pOSSOII i64 i64 i64 i64 i64 i64 i64 -> i64
-fn MediaUtil__m_saveImageFile_6__pOSSOII (this p_originalImageFile p_newImageFileName p_category p_mediaData p_newWidth p_newHeight)
+# jsig MediaUtil__m_saveImageFile_6__pOSSOII__xAbFile_String_String_MediaData_int_int i64 i64 i64 i64 i64 i64 i64 -> i64
+fn MediaUtil__m_saveImageFile_6__pOSSOII__xAbFile_String_String_MediaData_int_int (this p_originalImageFile p_newImageFileName p_category p_mediaData p_newWidth p_newHeight)
     returning i64
     let this = (jI this)
     let p_originalImageFile = (jI p_originalImageFile)
@@ -77,7 +77,7 @@ fn MediaUtil__m_saveImageFile_6__pOSSOII (this p_originalImageFile p_newImageFil
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    local l_bufferedImage : i64 = (ImageIOUtil__s_read_1__hO (deref l_originalImageFile))
+    local l_bufferedImage : i64 = (ImageIOUtil__s_read_1__hO__xAbFile (deref l_originalImageFile))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_bufferedImage) == 0:i64)))
@@ -86,7 +86,7 @@ fn MediaUtil__m_saveImageFile_6__pOSSOII (this p_originalImageFile p_newImageFil
             return 0:i64
         _;
     if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_VIEW (LogConfigTypeFactory__s_getInstance_0))))
-        local l_hashMap : i64 = (jm_getImageBufferPropertyHashMap_1__hO this (deref l_bufferedImage))
+        local l_hashMap : i64 = (jm_getImageBufferPropertyHashMap_1__hO__xBufferedImage this (deref l_bufferedImage))
         if ((deref jexc) != 0:i64)
             return 0:i64
         (jm_putF_3__hSOS (MediaUtil__uget_logUtil this) (jr_concat (jr_str "Image Properties: ") (jm_toString_0 (deref l_hashMap))) this (jr_str "saveImageFile()"))
@@ -102,10 +102,10 @@ fn MediaUtil__m_saveImageFile_6__pOSSOII (this p_originalImageFile p_newImageFil
     local l_imageUtil : i64 = (ImageUtil__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_newBufferedImage : i64 = (jm_createBufferedImageForSave_3__hOII (deref l_imageUtil) (deref l_bufferedImage) (deref l_newWidth) (deref l_newHeight))
+    local l_newBufferedImage : i64 = (jm_createBufferedImageForSave_3__hOII__xBufferedImage_int_int (deref l_imageUtil) (deref l_bufferedImage) (deref l_newWidth) (deref l_newHeight))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_isWritten : i64 = (ImageIOUtil__s_write_3__hOSO (deref l_newBufferedImage) (jm_getName_0 (deref l_mediaData)) (deref l_imageFile))
+    local l_isWritten : i64 = (ImageIOUtil__s_write_3__hOSO__xRenderedImage_String_AbFile (deref l_newBufferedImage) (jm_getName_0 (deref l_mediaData)) (deref l_imageFile))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jnot (deref l_isWritten)))

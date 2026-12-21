@@ -76,7 +76,7 @@ fn CategoryUtil__s_getNameFromNode_1__pO (p_node)
         if ((deref jexc) != 0:i64)
             return 0:i64
         if (jt (jb ((deref l_labelNode) != 0:i64)))
-            return (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_labelNode))
+            return (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_labelNode))
         _;
     return (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))
 

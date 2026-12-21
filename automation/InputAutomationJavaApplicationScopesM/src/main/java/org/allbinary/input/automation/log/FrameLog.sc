@@ -110,8 +110,8 @@ fn FrameLog__m_addInfo_1__pS (this p_infoString)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig FrameLog__m_addActions_1__pO i64 i64 -> i64
-fn FrameLog__m_addActions_1__pO (this p_vectorOfStrings)
+# jsig FrameLog__m_addActions_1__pO__xBasicArrayList i64 i64 -> i64
+fn FrameLog__m_addActions_1__pO__xBasicArrayList (this p_vectorOfStrings)
     returning i64
     let this = (jI this)
     let p_vectorOfStrings = (jI p_vectorOfStrings)
@@ -128,7 +128,7 @@ fn FrameLog__m_addActions_1__pO (this p_vectorOfStrings)
         jfirst_N67990 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
-        (jm_addAction_1__hO this (jm_get_1__hI (deref l_vectorOfStrings) (deref l_index)))
+        (jm_addAction_1__hO__xString this (jm_get_1__hI (deref l_vectorOfStrings) (deref l_index)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

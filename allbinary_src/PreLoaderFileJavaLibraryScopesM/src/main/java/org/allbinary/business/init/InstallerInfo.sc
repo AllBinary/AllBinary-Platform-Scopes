@@ -143,13 +143,13 @@ fn InstallerInfo__m_write_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     loop ()
-        local l_newFile : i64 = (AbFile__s_createAbFileFromAbPath_1__hO (deref l_FILEABPATH))
+        local l_newFile : i64 = (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath (deref l_FILEABPATH))
         if ((deref jexc) != 0:i64)
             break;
         (jm_createNewFile_0 (deref l_newFile))
         if ((deref jexc) != 0:i64)
             break;
-        local l_dataOutputStream : i64 = (jm_getInstanceForAbFile_1__hO (DataOutputStreamFactory__s_getInstance_0) (deref l_newFile))
+        local l_dataOutputStream : i64 = (jm_getInstanceForAbFile_1__hO__xAbFile (DataOutputStreamFactory__s_getInstance_0) (deref l_newFile))
         if ((deref jexc) != 0:i64)
             break;
         local l_cryptedUserName : i64 = (jm_getBytes_0 (jm_encrypt_1__hO (WeakCrypt__new_1 1:i64) (jm_getUserName_0 this)))
@@ -158,10 +158,10 @@ fn InstallerInfo__m_write_0 (this)
         local l_cryptedPassword : i64 = (jm_getBytes_0 (jm_encrypt_1__hO (WeakCrypt__new_1 2:i64) (jm_getPassword_0 this)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_writeUTF_1__hS (deref l_dataOutputStream) (DatabaseEncoder__s_encode_1__hA (deref l_cryptedUserName)))
+        (jm_writeUTF_1__hS (deref l_dataOutputStream) (DatabaseEncoder__s_encode_1__hA__xbyteA (deref l_cryptedUserName)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_writeUTF_1__hS (deref l_dataOutputStream) (DatabaseEncoder__s_encode_1__hA (deref l_cryptedPassword)))
+        (jm_writeUTF_1__hS (deref l_dataOutputStream) (DatabaseEncoder__s_encode_1__hA__xbyteA (deref l_cryptedPassword)))
         if ((deref jexc) != 0:i64)
             break;
         (InstallerInfo__sset_hasRead 0:i64)
@@ -189,7 +189,7 @@ fn InstallerInfo__m_read_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     loop ()
-        local l_file : i64 = (AbFile__s_createAbFileFromAbPath_1__hO (deref l_FILEABPATH))
+        local l_file : i64 = (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath (deref l_FILEABPATH))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_isFile_0 (deref l_file)))

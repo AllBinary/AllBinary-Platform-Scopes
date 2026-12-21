@@ -45,7 +45,7 @@ fn GameScrollMenuPaintable__init_4 (this p_mainDemoStatePaintable p_ownershipPai
     if ((deref jexc) != 0:i64)
         return 0:i64
     (GameScrollMenuPaintable__initFields this)
-    (jm_setColor_1__hO this (deref l_basicColor))
+    (jm_setColor_1__hO__xBasicColor this (deref l_basicColor))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_addListenerInterface_1__hO (ColorChangeEventHandler__s_getInstance_0) this)
@@ -75,15 +75,15 @@ fn GameScrollMenuPaintable__m_setState_1__pI (this p_state)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GameScrollMenuPaintable__m_onEvent_1__pO i64 i64 -> i64
-fn GameScrollMenuPaintable__m_onEvent_1__pO (this p_eventObject)
+# jsig GameScrollMenuPaintable__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn GameScrollMenuPaintable__m_onEvent_1__pO__xAllBinaryEventObject (this p_eventObject)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
     local l_eventObject : i64 = p_eventObject
     return 0:i64
-# jsig GameScrollMenuPaintable__m_setColor_1__pO i64 i64 -> i64
-fn GameScrollMenuPaintable__m_setColor_1__pO (this p_basicColor)
+# jsig GameScrollMenuPaintable__m_setColor_1__pO__xBasicColor i64 i64 -> i64
+fn GameScrollMenuPaintable__m_setColor_1__pO__xBasicColor (this p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)
@@ -97,21 +97,21 @@ fn GameScrollMenuPaintable__m_setColor_1__pO (this p_basicColor)
     local l_scrollSelectionForm : i64 = (jm_getForm_0 (deref l_formPaintable))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setBasicColorP_1__hO (jm_getOwnershipPaintableInterface_0 (deref l_mainGameDemoStatePaintable)) (deref l_basicColor))
+    (jm_setBasicColorP_1__hO__xBasicColor (jm_getOwnershipPaintableInterface_0 (deref l_mainGameDemoStatePaintable)) (deref l_basicColor))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setButtonBasicColor_1__hO (deref l_scrollSelectionForm) (deref l_basicColor))
+    (jm_setButtonBasicColor_1__hO__xBasicColor (deref l_scrollSelectionForm) (deref l_basicColor))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_item : i64 = 0:i64
     local l_stringComponent : i64 = 0:i64
     local l_index : i64 = (ji ((jm_size_0 (deref l_scrollSelectionForm)) - 1:i64))
-    local jfirst_N74560 : bool = true
+    local jfirst_N74595 : bool = true
     loop ()
-        if (not (deref jfirst_N74560))
+        if (not (deref jfirst_N74595))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N74560 = false
+        jfirst_N74595 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         l_item = (jm_get_1__hI (deref l_scrollSelectionForm) (deref l_index))
@@ -121,7 +121,7 @@ fn GameScrollMenuPaintable__m_setColor_1__pO (this p_basicColor)
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_stringComponent) != 0:i64)))
-            (jm_setForegroundBasicColor_1__hO (deref l_stringComponent) (deref l_basicColor))
+            (jm_setForegroundBasicColor_1__hO__xBasicColor (deref l_stringComponent) (deref l_basicColor))
             if ((deref jexc) != 0:i64)
                 break;
             _;

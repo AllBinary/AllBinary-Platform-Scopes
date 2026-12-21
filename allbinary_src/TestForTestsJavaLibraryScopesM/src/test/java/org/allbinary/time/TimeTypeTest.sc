@@ -269,11 +269,11 @@ fn TimeTypeTest__m_getInstance_returns_same_singleton_0 (this)
     local l_b : i64 = (TimeTypeUtil__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (Assertions__s_assertSame_2__hOO (deref l_a) (deref l_b))
+    (Assertions__s_assertSame_2__hOO__xTimeTypeUtil_TimeTypeUtil (deref l_a) (deref l_b))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jclass TestableTimeTypeUtil extends Object
+# jclass TestableTimeTypeUtil extends TimeTypeUtil
 # jfield TestableTimeTypeUtil hour
 # jouter TestableTimeTypeUtil TimeTypeTest
 global TestableTimeTypeUtil__sinit = 0:i64
@@ -283,38 +283,38 @@ fn TestableTimeTypeUtil__clinit ()
     if ((deref TestableTimeTypeUtil__sinit) != 0:i64)
         return 0:i64
     TestableTimeTypeUtil__sinit = 1:i64
-    (Object__clinit)
+    (TimeTypeUtil__clinit)
     return 0:i64
 # jsig TestableTimeTypeUtil__initFields i64 -> i64
 fn TestableTimeTypeUtil__initFields (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig TimeTypeTest__init_1 i64 i64 -> i64
-fn TimeTypeTest__init_1 (this p_hour)
+# jsig TestableTimeTypeUtil__init_1 i64 i64 -> i64
+fn TestableTimeTypeUtil__init_1 (this p_hour)
     returning i64
     let this = (jI this)
     let p_hour = (jI p_hour)
     local l_hour : i64 = p_hour
-    (Object__init_0 this)
+    (TimeTypeUtil__init_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (TimeTypeTest__initFields this)
-    (TimeTypeTest__uset_hour this (deref l_hour))
+    (TestableTimeTypeUtil__initFields this)
+    (TestableTimeTypeUtil__uset_hour this (deref l_hour))
     return 0:i64
-# jsig TimeTypeTest__new_1 i64 -> i64
-fn TimeTypeTest__new_1 (p_hour)
+# jsig TestableTimeTypeUtil__new_1 i64 -> i64
+fn TestableTimeTypeUtil__new_1 (p_hour)
     returning i64
     let p_hour = (jI p_hour)
-    (TimeTypeTest__clinit)
-    local this : i64 = (jnew (deref jcid_TimeTypeTest) (deref jsize_TimeTypeTest))
-    (TimeTypeTest__init_1 (deref this) p_hour)
+    (TestableTimeTypeUtil__clinit)
+    local this : i64 = (jnew (deref jcid_TestableTimeTypeUtil) (deref jsize_TestableTimeTypeUtil))
+    (TestableTimeTypeUtil__init_1 (deref this) p_hour)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TimeTypeTest__m_getHourOfDay_0 i64 -> i64
-fn TimeTypeTest__m_getHourOfDay_0 (this)
+# jsig TestableTimeTypeUtil__m_getHourOfDay_0 i64 -> i64
+fn TestableTimeTypeUtil__m_getHourOfDay_0 (this)
     returning i64
     let this = (jI this)
-    return (TimeTypeTest__uget_hour this)
+    return (TestableTimeTypeUtil__uget_hour this)
 

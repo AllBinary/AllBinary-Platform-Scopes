@@ -53,12 +53,12 @@ fn ImageHealthGraphic__init_4 (this p_animationInterface p_healthInterface p_loc
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_numOfHealth : i64 = 0:i64
-    local jfirst_N71179 : bool = true
+    local jfirst_N71206 : bool = true
     loop ()
-        if (not (deref jfirst_N71179))
+        if (not (deref jfirst_N71206))
             l_numOfHealth = (ji ((deref l_numOfHealth) + 1:i64))
             _;
-        jfirst_N71179 = false
+        jfirst_N71206 = false
         if (not (jt (jb ((deref l_numOfHealth) <= (ImageHealthGraphic__uget_max this)))))
             break;
         (jr_aset (ImageHealthGraphic__uget_image this) (deref l_numOfHealth) (jm_get_3__hOII (deref l_imageCacheFactory) this (ji ((deref l_numOfHealth) + (ji (1:i64 * 10:i64)))) 10:i64))
@@ -68,21 +68,21 @@ fn ImageHealthGraphic__init_4 (this p_animationInterface p_healthInterface p_loc
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_numOfHealth : i64 = 0:i64
-    local jfirst_N71337 : bool = true
+    local jfirst_N71364 : bool = true
     loop ()
-        if (not (deref jfirst_N71337))
+        if (not (deref jfirst_N71364))
             l_numOfHealth = (ji ((deref l_numOfHealth) + 1:i64))
             _;
-        jfirst_N71337 = false
+        jfirst_N71364 = false
         if (not (jt (jb ((deref l_numOfHealth) <= (ImageHealthGraphic__uget_max this)))))
             break;
         local l_index : i64 = 0:i64
-        local jfirst_N71345 : bool = true
+        local jfirst_N71372 : bool = true
         loop ()
-            if (not (deref jfirst_N71345))
+            if (not (deref jfirst_N71372))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N71345 = false
+            jfirst_N71372 = false
             if (not (jt (jb ((deref l_index) < (deref l_numOfHealth)))))
                 break;
             (jm_paint_3__hUII (ImageHealthGraphic__uget_animationInterface this) (jm_getGraphics_0 (jr_aget (ImageHealthGraphic__uget_image this) (deref l_numOfHealth))) (ji ((deref l_numOfHealth) * 10:i64)) 0:i64)
@@ -108,8 +108,8 @@ fn ImageHealthGraphic__new_4 (p_animationInterface p_healthInterface p_location 
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageHealthGraphic__m_paint_1__pO i64 i64 -> i64
-fn ImageHealthGraphic__m_paint_1__pO (this p_graphics)
+# jsig ImageHealthGraphic__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn ImageHealthGraphic__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

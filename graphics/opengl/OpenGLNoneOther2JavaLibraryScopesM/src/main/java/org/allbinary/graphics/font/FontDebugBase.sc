@@ -55,8 +55,8 @@ fn FontDebugBase__s_getInstance_0 ()
     returning i64
     (FontDebugBase__clinit)
     return (FontDebugBase__sget_instanceBase)
-# jsig FontDebugBase__m_debugMetrics_4__pODOO i64 i64 i64 i64 i64 -> i64
-fn FontDebugBase__m_debugMetrics_4__pODOO (this p_currentFont p_convertedTextSize p_displayMetrics p_stringBuffer)
+# jsig FontDebugBase__m_debugMetrics_4__pODOO__xFont_float_Any_StringMaker i64 i64 i64 i64 i64 -> i64
+fn FontDebugBase__m_debugMetrics_4__pODOO__xFont_float_Any_StringMaker (this p_currentFont p_convertedTextSize p_displayMetrics p_stringBuffer)
     returning i64
     let this = (jI this)
     let p_currentFont = (jI p_currentFont)
@@ -68,8 +68,8 @@ fn FontDebugBase__m_debugMetrics_4__pODOO (this p_currentFont p_convertedTextSiz
     local l_displayMetrics : i64 = p_displayMetrics
     local l_stringBuffer : i64 = p_stringBuffer
     return 0:i64
-# jsig FontDebugBase__m_debugDpi_2__pIO i64 i64 i64 -> i64
-fn FontDebugBase__m_debugDpi_2__pIO (this p_densityDpi p_stringBuffer)
+# jsig FontDebugBase__m_debugDpi_2__pIO__xint_StringMaker i64 i64 i64 -> i64
+fn FontDebugBase__m_debugDpi_2__pIO__xint_StringMaker (this p_densityDpi p_stringBuffer)
     returning i64
     let this = (jI this)
     let p_densityDpi = (jI p_densityDpi)
@@ -77,8 +77,8 @@ fn FontDebugBase__m_debugDpi_2__pIO (this p_densityDpi p_stringBuffer)
     local l_densityDpi : i64 = p_densityDpi
     local l_stringBuffer : i64 = p_stringBuffer
     return 0:i64
-# jsig FontDebugBase__m_debugDimension_4__pODIO i64 i64 i64 i64 i64 -> i64
-fn FontDebugBase__m_debugDimension_4__pODIO (this p_currentFont p_convertedTextSize p_longestDimensionTotalPixels p_stringBuffer)
+# jsig FontDebugBase__m_debugDimension_4__pODIO__xFont_float_int_StringMaker i64 i64 i64 i64 i64 -> i64
+fn FontDebugBase__m_debugDimension_4__pODIO__xFont_float_int_StringMaker (this p_currentFont p_convertedTextSize p_longestDimensionTotalPixels p_stringBuffer)
     returning i64
     let this = (jI this)
     let p_currentFont = (jI p_currentFont)

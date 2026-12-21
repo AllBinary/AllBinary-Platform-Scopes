@@ -41,7 +41,7 @@ fn StoreTransformer__init_2 (this p_abeClientInformation p_transformInfoInterfac
     if ((deref jexc) != 0:i64)
         return 0:i64
     (StoreTransformer__initFields this)
-    (jm_setURIResolver_1__hO this (StoreUriResolver__new_2 (jm_getTransformInfoInterface_0 this) (jm_getURIResolver_0 this)))
+    (jm_setURIResolver_1__hO__xURIResolver this (StoreUriResolver__new_2 (jm_getTransformInfoInterface_0 this) (jm_getURIResolver_0 this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

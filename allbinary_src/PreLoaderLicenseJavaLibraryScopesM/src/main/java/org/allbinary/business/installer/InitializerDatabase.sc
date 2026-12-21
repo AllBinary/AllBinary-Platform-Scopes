@@ -129,7 +129,7 @@ fn InitializerDatabase__init_2 (this p_abeClientInformation p_map)
         local l_values : i64 = (jm_get_1__hS (deref l_map) (deref l_key))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_put_2__hOO (deref l_hashMap) (jr_newString1 (deref l_key)) (jr_newString1 (jr_aget (deref l_values) 0:i64)))
+        (jm_put_2__hOO__xString_String (deref l_hashMap) (jr_newString1 (deref l_key)) (jr_newString1 (jr_aget (deref l_values) 0:i64)))
         if ((deref jexc) != 0:i64)
             break;
         (jm_delete_2__hII (deref l_stringBuffer) 0:i64 (jm_length_0 (deref l_stringBuffer)))
@@ -153,7 +153,7 @@ fn InitializerDatabase__init_2 (this p_abeClientInformation p_map)
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_getFormData_2__hOO this (deref l_abeClientInformation) (deref l_hashMap))
+    (jm_getFormData_2__hOO__xAbeClientInformationInterface_HashMap this (deref l_abeClientInformation) (deref l_hashMap))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -180,7 +180,7 @@ fn InitializerDatabase__init_b_2 (this p_abeClientInformation p_initHashMap)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (InitializerDatabase__initFields this)
-    (jm_getFormData_2__hOO this (deref l_abeClientInformation) (deref l_initHashMap))
+    (jm_getFormData_2__hOO__xAbeClientInformationInterface_HashMap this (deref l_abeClientInformation) (deref l_initHashMap))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -195,8 +195,8 @@ fn InitializerDatabase__new_b_2 (p_abeClientInformation p_initHashMap)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig InitializerDatabase__m_getFormData_2__pOO i64 i64 i64 -> i64
-fn InitializerDatabase__m_getFormData_2__pOO (this p_abeClientInformation p_hashMap)
+# jsig InitializerDatabase__m_getFormData_2__pOO__xAbeClientInformationInterface_HashMap i64 i64 i64 -> i64
+fn InitializerDatabase__m_getFormData_2__pOO__xAbeClientInformationInterface_HashMap (this p_abeClientInformation p_hashMap)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -207,22 +207,22 @@ fn InitializerDatabase__m_getFormData_2__pOO (this p_abeClientInformation p_hash
         local l_initializerData : i64 = (InitializerData__s_getInstance_0)
         if ((deref jexc) != 0:i64)
             break;
-        (jm_setAdminDbUserName_1__hO this (jm_get_1__hS (deref l_hashMap) (jgetf_DBUSER (deref l_initializerData))))
+        (jm_setAdminDbUserName_1__hO__xString this (jm_get_1__hS (deref l_hashMap) (jgetf_DBUSER (deref l_initializerData))))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_setAdminDbPassword_1__hO this (jm_get_1__hS (deref l_hashMap) (jgetf_DBPASSWORD (deref l_initializerData))))
+        (jm_setAdminDbPassword_1__hO__xString this (jm_get_1__hS (deref l_hashMap) (jgetf_DBPASSWORD (deref l_initializerData))))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_setAdminJdbcDriver_1__hO this (jm_get_1__hS (deref l_hashMap) (jgetf_ADMINJDBCDRIVER (deref l_initializerData))))
+        (jm_setAdminJdbcDriver_1__hO__xString this (jm_get_1__hS (deref l_hashMap) (jgetf_ADMINJDBCDRIVER (deref l_initializerData))))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_setAdminSchema_1__hO this (jm_get_1__hS (deref l_hashMap) (jgetf_ADMINSCHEMA (deref l_initializerData))))
+        (jm_setAdminSchema_1__hO__xString this (jm_get_1__hS (deref l_hashMap) (jgetf_ADMINSCHEMA (deref l_initializerData))))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_setAdminServer_1__hO this (jm_get_1__hS (deref l_hashMap) (jgetf_ADMINSERVER (deref l_initializerData))))
+        (jm_setAdminServer_1__hO__xString this (jm_get_1__hS (deref l_hashMap) (jgetf_ADMINSERVER (deref l_initializerData))))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_setAdminPort_1__hO this (jm_get_1__hS (deref l_hashMap) (jgetf_ADMINPORT (deref l_initializerData))))
+        (jm_setAdminPort_1__hO__xString this (jm_get_1__hS (deref l_hashMap) (jgetf_ADMINPORT (deref l_initializerData))))
         if ((deref jexc) != 0:i64)
             break;
         local l_dbConnectionInfo : i64 = (DbConnectionInfo__new_0)

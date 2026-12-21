@@ -71,7 +71,7 @@ fn PaymentGatewayComponent__m_addDomNodeInterfaces_0 (this)
     local l_domNodeInterface : i64 = (jm_getInstance_1__hO (deref l_paymentGatewayDomNodeFactoryInterface) (PaymentGatewayComponent__uget_paymentGatewayInterface this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addDomNodeInterface_1__hO this (deref l_domNodeInterface))
+    (jm_addDomNodeInterface_1__hO__xDomNodeInterface this (deref l_domNodeInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

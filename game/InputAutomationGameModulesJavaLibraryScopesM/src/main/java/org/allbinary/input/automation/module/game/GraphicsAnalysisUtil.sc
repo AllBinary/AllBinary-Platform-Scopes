@@ -88,7 +88,7 @@ fn GraphicsAnalysisUtil__s_getNominator_4__pOOOO (p_bufferedImage p_min_x p_max_
         local l_automaticCacheInterface : i64 = (ColorCacheFactory__s_getInstance_0)
         if ((deref jexc) != 0:i64)
             break;
-        local l_colorCacheable : i64 = (jm_get_1__hO (deref l_automaticCacheInterface) (deref l_colorInteger))
+        local l_colorCacheable : i64 = (jm_get_1__hO__xInteger (deref l_automaticCacheInterface) (deref l_colorInteger))
         if ((deref jexc) != 0:i64)
             break;
         local l_color : i64 = (jm_getColor_0 (deref l_colorCacheable))

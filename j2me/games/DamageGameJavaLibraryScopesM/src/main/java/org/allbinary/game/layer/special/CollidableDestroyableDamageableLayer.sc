@@ -145,13 +145,13 @@ fn CollidableDestroyableDamageableLayer__m_initPositionXYZ_3__pIII (this p_x p_y
     (CollidableDestroyableDamageableLayer__uset_initY this (deref l_y))
     (CollidableDestroyableDamageableLayer__uset_initZ this (deref l_z))
     return 0:i64
-# jsig CollidableDestroyableDamageableLayer__m_paint_1__pO i64 i64 -> i64
-fn CollidableDestroyableDamageableLayer__m_paint_1__pO (this p_graphics)
+# jsig CollidableDestroyableDamageableLayer__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn CollidableDestroyableDamageableLayer__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (CollidableCompositeLayer__m_paint_1__hO this (deref l_graphics))
+    (CollidableCompositeLayer__m_paint_1__hO__xGraphics this (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -190,16 +190,16 @@ fn CollidableDestroyableDamageableLayer__m_getGroupInterface_0 (this)
     returning i64
     let this = (jI this)
     return (CollidableDestroyableDamageableLayer__uget_groupInterface this)
-# jsig CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA i64 i64 -> i64
-fn CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA (this p_teamInterface)
+# jsig CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA__xGroupA i64 i64 -> i64
+fn CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA__xGroupA (this p_teamInterface)
     returning i64
     let this = (jI this)
     let p_teamInterface = (jI p_teamInterface)
     local l_teamInterface : i64 = p_teamInterface
     (CollidableDestroyableDamageableLayer__uset_groupInterface this (deref l_teamInterface))
     return 0:i64
-# jsig CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO i64 i64 -> i64
-fn CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO (this p_allBinaryGameLayerManager)
+# jsig CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager i64 i64 -> i64
+fn CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this p_allBinaryGameLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryGameLayerManager = (jI p_allBinaryGameLayerManager)
@@ -274,8 +274,8 @@ fn CollidableDestroyableDamageableLayer__m_strafeRight_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig CollidableDestroyableDamageableLayer__m_fire_2__pOO i64 i64 i64 -> i64
-fn CollidableDestroyableDamageableLayer__m_fire_2__pOO (this p_layerManager p_gameKeyEvent)
+# jsig CollidableDestroyableDamageableLayer__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent i64 i64 i64 -> i64
+fn CollidableDestroyableDamageableLayer__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this p_layerManager p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_layerManager = (jI p_layerManager)
@@ -283,8 +283,8 @@ fn CollidableDestroyableDamageableLayer__m_fire_2__pOO (this p_layerManager p_ga
     local l_layerManager : i64 = p_layerManager
     local l_gameKeyEvent : i64 = p_gameKeyEvent
     return 0:i64
-# jsig CollidableDestroyableDamageableLayer__m_special1_2__pOO i64 i64 i64 -> i64
-fn CollidableDestroyableDamageableLayer__m_special1_2__pOO (this p_layerManager p_gameKeyEvent)
+# jsig CollidableDestroyableDamageableLayer__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent i64 i64 i64 -> i64
+fn CollidableDestroyableDamageableLayer__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this p_layerManager p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_layerManager = (jI p_layerManager)
@@ -292,8 +292,8 @@ fn CollidableDestroyableDamageableLayer__m_special1_2__pOO (this p_layerManager 
     local l_layerManager : i64 = p_layerManager
     local l_gameKeyEvent : i64 = p_gameKeyEvent
     return 0:i64
-# jsig CollidableDestroyableDamageableLayer__m_special2_2__pOO i64 i64 i64 -> i64
-fn CollidableDestroyableDamageableLayer__m_special2_2__pOO (this p_layerManager p_gameKeyEvent)
+# jsig CollidableDestroyableDamageableLayer__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent i64 i64 i64 -> i64
+fn CollidableDestroyableDamageableLayer__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this p_layerManager p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_layerManager = (jI p_layerManager)
@@ -301,8 +301,8 @@ fn CollidableDestroyableDamageableLayer__m_special2_2__pOO (this p_layerManager 
     local l_layerManager : i64 = p_layerManager
     local l_gameKeyEvent : i64 = p_gameKeyEvent
     return 0:i64
-# jsig CollidableDestroyableDamageableLayer__m_special3_2__pOO i64 i64 i64 -> i64
-fn CollidableDestroyableDamageableLayer__m_special3_2__pOO (this p_layerManager p_gameKeyEvent)
+# jsig CollidableDestroyableDamageableLayer__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent i64 i64 i64 -> i64
+fn CollidableDestroyableDamageableLayer__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this p_layerManager p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_layerManager = (jI p_layerManager)
@@ -310,8 +310,8 @@ fn CollidableDestroyableDamageableLayer__m_special3_2__pOO (this p_layerManager 
     local l_layerManager : i64 = p_layerManager
     local l_gameKeyEvent : i64 = p_gameKeyEvent
     return 0:i64
-# jsig CollidableDestroyableDamageableLayer__m_special4_2__pOO i64 i64 i64 -> i64
-fn CollidableDestroyableDamageableLayer__m_special4_2__pOO (this p_layerManager p_gameKeyEvent)
+# jsig CollidableDestroyableDamageableLayer__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent i64 i64 i64 -> i64
+fn CollidableDestroyableDamageableLayer__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this p_layerManager p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_layerManager = (jI p_layerManager)
@@ -319,8 +319,8 @@ fn CollidableDestroyableDamageableLayer__m_special4_2__pOO (this p_layerManager 
     local l_layerManager : i64 = p_layerManager
     local l_gameKeyEvent : i64 = p_gameKeyEvent
     return 0:i64
-# jsig CollidableDestroyableDamageableLayer__m_special5_2__pOO i64 i64 i64 -> i64
-fn CollidableDestroyableDamageableLayer__m_special5_2__pOO (this p_layerManager p_gameKeyEvent)
+# jsig CollidableDestroyableDamageableLayer__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent i64 i64 i64 -> i64
+fn CollidableDestroyableDamageableLayer__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this p_layerManager p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_layerManager = (jI p_layerManager)
@@ -356,8 +356,8 @@ fn CollidableDestroyableDamageableLayer__m_leftAnalog_1__pI (this p_xAnalogValue
     let p_xAnalogValue = (jI p_xAnalogValue)
     local l_xAnalogValue : i64 = p_xAnalogValue
     return 0:i64
-# jsig CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI i64 i64 i64 i64 -> i64
-fn CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI (this p_layerManager p_gameKeyEvent p_xAnalogValue)
+# jsig CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int i64 i64 i64 i64 -> i64
+fn CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int (this p_layerManager p_gameKeyEvent p_xAnalogValue)
     returning i64
     let this = (jI this)
     let p_layerManager = (jI p_layerManager)
@@ -367,8 +367,8 @@ fn CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI (this p_layerMan
     local l_gameKeyEvent : i64 = p_gameKeyEvent
     local l_xAnalogValue : i64 = p_xAnalogValue
     return 0:i64
-# jsig CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI i64 i64 i64 i64 -> i64
-fn CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI (this p_layerManager p_gameKeyEvent p_xAnalogValue)
+# jsig CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int i64 i64 i64 i64 -> i64
+fn CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int (this p_layerManager p_gameKeyEvent p_xAnalogValue)
     returning i64
     let this = (jI this)
     let p_layerManager = (jI p_layerManager)
@@ -378,8 +378,8 @@ fn CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI (this p_layerMana
     local l_gameKeyEvent : i64 = p_gameKeyEvent
     local l_xAnalogValue : i64 = p_xAnalogValue
     return 0:i64
-# jsig CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO i64 i64 -> i64
-fn CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO (this p_destroyedEvent)
+# jsig CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO__xDestroyedEvent i64 i64 -> i64
+fn CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO__xDestroyedEvent (this p_destroyedEvent)
     returning i64
     let this = (jI this)
     let p_destroyedEvent = (jI p_destroyedEvent)
@@ -390,23 +390,23 @@ fn CollidableDestroyableDamageableLayer__m_getPickupBehavior_0 (this)
     returning i64
     let this = (jI this)
     return (CollidableDestroyableDamageableLayer__uget_pickupBehavior this)
-# jsig CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO i64 i64 -> i64
-fn CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO (this p_pickupBehavior)
+# jsig CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO__xPickupBehavior i64 i64 -> i64
+fn CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO__xPickupBehavior (this p_pickupBehavior)
     returning i64
     let this = (jI this)
     let p_pickupBehavior = (jI p_pickupBehavior)
     local l_pickupBehavior : i64 = p_pickupBehavior
     (CollidableDestroyableDamageableLayer__uset_pickupBehavior this (deref l_pickupBehavior))
     return 0:i64
-# jsig CollidableDestroyableDamageableLayer__m_addPart_1__pO i64 i64 -> i64
-fn CollidableDestroyableDamageableLayer__m_addPart_1__pO (this p_pickedUpLayerInterfaceFactoryInterface)
+# jsig CollidableDestroyableDamageableLayer__m_addPart_1__pO__xPickedUpLayerInterfaceFactoryInterface i64 i64 -> i64
+fn CollidableDestroyableDamageableLayer__m_addPart_1__pO__xPickedUpLayerInterfaceFactoryInterface (this p_pickedUpLayerInterfaceFactoryInterface)
     returning i64
     let this = (jI this)
     let p_pickedUpLayerInterfaceFactoryInterface = (jI p_pickedUpLayerInterfaceFactoryInterface)
     local l_pickedUpLayerInterfaceFactoryInterface : i64 = p_pickedUpLayerInterfaceFactoryInterface
     return 0:i64
-# jsig CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA i64 i64 -> i64
-fn CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA (this p_partInterfaceArray)
+# jsig CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA__xPartInterfaceA i64 i64 -> i64
+fn CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA__xPartInterfaceA (this p_partInterfaceArray)
     returning i64
     let this = (jI this)
     let p_partInterfaceArray = (jI p_partInterfaceArray)
@@ -418,8 +418,8 @@ fn CollidableDestroyableDamageableLayer__m_getPartInterfaceArray_0 (this)
     returning i64
     let this = (jI this)
     return (CollidableDestroyableDamageableLayer__uget_partInterfaceArrayP this)
-# jsig CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO i64 i64 -> i64
-fn CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO (this p_stringBuffer)
+# jsig CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMaker i64 i64 -> i64
+fn CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMaker (this p_stringBuffer)
     returning i64
     let this = (jI this)
     let p_stringBuffer = (jI p_stringBuffer)
@@ -430,7 +430,7 @@ fn CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO (this p_stringBu
     local l_positionStrings : i64 = (PositionStrings__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (CollidableCompositeLayer__m_toStringAppend_1__hO this (deref l_stringBuffer))
+    (CollidableCompositeLayer__m_toStringAppend_1__hO__xStringMaker this (deref l_stringBuffer))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_append_1__hS (deref l_stringBuffer) (jgetf_NEW_LINE (deref l_commonSeps)))
@@ -441,12 +441,12 @@ fn CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO (this p_stringBu
         return 0:i64
     local l_size : i64 = (jr_alen (deref l_groupInterfaceArray))
     local l_index : i64 = 0:i64
-    local jfirst_N81261 : bool = true
+    local jfirst_N82088 : bool = true
     loop ()
-        if (not (deref jfirst_N81261))
+        if (not (deref jfirst_N82088))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N81261 = false
+        jfirst_N82088 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         (jm_append_1__hS (deref l_stringBuffer) (jm_toString_0 (jr_aget (deref l_groupInterfaceArray) (deref l_index))))
@@ -513,7 +513,7 @@ fn CollidableDestroyableDamageableLayer__m_toString_0 (this)
     local l_stringBuffer : i64 = (StringMaker__new_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_toStringAppend_1__hO this (deref l_stringBuffer))
+    (jm_toStringAppend_1__hO__xStringMaker this (deref l_stringBuffer))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jm_toString_0 (deref l_stringBuffer))

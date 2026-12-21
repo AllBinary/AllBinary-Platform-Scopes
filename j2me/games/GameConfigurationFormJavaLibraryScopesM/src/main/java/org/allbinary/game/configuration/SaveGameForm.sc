@@ -93,7 +93,7 @@ fn SaveGameForm__init_4 (this p_commandListener p_title p_backgrounBasicColor p_
     (jm_appendItem_2__hOO (SaveGameForm__uget_meUtil this) this (TextField__new_4 (jr_str "Name: ") (deref l_timeString) 30:i64 (TextField__sget_ANY)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_initCommands_1__hO this (deref l_commandListener))
+    (jm_initCommands_1__hO__xCommandListener this (deref l_commandListener))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -110,8 +110,8 @@ fn SaveGameForm__new_4 (p_commandListener p_title p_backgrounBasicColor p_foregr
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig SaveGameForm__m_initCommands_1__pO i64 i64 -> i64
-fn SaveGameForm__m_initCommands_1__pO (this p_cmdListener)
+# jsig SaveGameForm__m_initCommands_1__pO__xCommandListener i64 i64 -> i64
+fn SaveGameForm__m_initCommands_1__pO__xCommandListener (this p_cmdListener)
     returning i64
     let this = (jI this)
     let p_cmdListener = (jI p_cmdListener)
@@ -128,7 +128,7 @@ fn SaveGameForm__m_initCommands_1__pO (this p_cmdListener)
     (jm_addCommand_1__hU this (jgetf_CLOSE_AND_SHOW_GAME_CANVAS (deref l_gameCommandsFactory)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setCommandListener_1__hO this (deref l_cmdListener))
+    (jm_setCommandListener_1__hO__xCommandListener this (deref l_cmdListener))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

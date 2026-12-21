@@ -94,15 +94,15 @@ fn NullAnimationFactory__m_getInstance_1__pI (this p_instanceId)
     let p_instanceId = (jI p_instanceId)
     local l_instanceId : i64 = p_instanceId
     return (NullAnimationFactory__uget_NULL_ANIMATION this)
-# jsig NullAnimationFactory__m_getInstanceAnimation_1__pO i64 i64 -> i64
-fn NullAnimationFactory__m_getInstanceAnimation_1__pO (this p_animationInterface)
+# jsig NullAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation i64 i64 -> i64
+fn NullAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation (this p_animationInterface)
     returning i64
     let this = (jI this)
     let p_animationInterface = (jI p_animationInterface)
     local l_animationInterface : i64 = p_animationInterface
     return (NullAnimationFactory__uget_NULL_ANIMATION this)
-# jsig NullAnimationFactory__m_setInitialScale_1__pO i64 i64 -> i64
-fn NullAnimationFactory__m_setInitialScale_1__pO (this p_scaleProperties)
+# jsig NullAnimationFactory__m_setInitialScale_1__pO__xScaleProperties i64 i64 -> i64
+fn NullAnimationFactory__m_setInitialScale_1__pO__xScaleProperties (this p_scaleProperties)
     returning i64
     let this = (jI this)
     let p_scaleProperties = (jI p_scaleProperties)
@@ -133,8 +133,8 @@ fn NullAnimationFactory_1__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig NullAnimationFactory_1__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn NullAnimationFactory_1__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig NullAnimationFactory_1__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn NullAnimationFactory_1__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

@@ -65,8 +65,8 @@ fn ScaleBaseProcessor__s_getInstance_0 ()
     returning i64
     (ScaleBaseProcessor__clinit)
     return (ScaleBaseProcessor__sget_instance)
-# jsig ScaleBaseProcessor__m_update_8__pOAAIDDDD i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn ScaleBaseProcessor__m_update_8__pOAAIDDDD (this p_originalImage p_originalImageArray p_imageToShowArray p_index p_scaleX p_scaleY p_maxScaleX p_maxScaleY)
+# jsig ScaleBaseProcessor__m_update_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn ScaleBaseProcessor__m_update_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float (this p_originalImage p_originalImageArray p_imageToShowArray p_index p_scaleX p_scaleY p_maxScaleX p_maxScaleY)
     returning i64
     let this = (jI this)
     let p_originalImage = (jI p_originalImage)

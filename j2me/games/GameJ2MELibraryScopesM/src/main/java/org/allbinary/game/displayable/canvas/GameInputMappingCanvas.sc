@@ -149,8 +149,8 @@ fn GameInputMappingCanvas__m_close_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GameInputMappingCanvas__m_initCommands_1__pO i64 i64 -> i64
-fn GameInputMappingCanvas__m_initCommands_1__pO (this p_cmdListener)
+# jsig GameInputMappingCanvas__m_initCommands_1__pO__xCommandListener i64 i64 -> i64
+fn GameInputMappingCanvas__m_initCommands_1__pO__xCommandListener (this p_cmdListener)
     returning i64
     let this = (jI this)
     let p_cmdListener = (jI p_cmdListener)
@@ -167,7 +167,7 @@ fn GameInputMappingCanvas__m_initCommands_1__pO (this p_cmdListener)
     (jm_addCommand_1__hU this (GameInputMappingInstructionsCanvas__sget_DISPLAY))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setCommandListener_1__hO this (deref l_cmdListener))
+    (jm_setCommandListener_1__hO__xCommandListener this (deref l_cmdListener))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -234,7 +234,7 @@ fn GameInputMappingCanvas__m_addGameKey_2__pIZ (this p_keyCode p_repeated)
         local l_input : i64 = (jm_getInstanceById_1__hI (GameInputMappingCanvas__uget_inputFactory this) (deref l_keyCode))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_processInputMapping_2__hOO this (deref l_gameKey) (deref l_input))
+        (jm_processInputMapping_2__hOO__xGameKey_Input this (deref l_gameKey) (deref l_input))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -248,8 +248,8 @@ fn GameInputMappingCanvas__m_addGameKey_2__pIZ (this p_keyCode p_repeated)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GameInputMappingCanvas__m_processInputMapping_2__pOO i64 i64 i64 -> i64
-fn GameInputMappingCanvas__m_processInputMapping_2__pOO (this p_gameKey p_input)
+# jsig GameInputMappingCanvas__m_processInputMapping_2__pOO__xGameKey_Input i64 i64 i64 -> i64
+fn GameInputMappingCanvas__m_processInputMapping_2__pOO__xGameKey_Input (this p_gameKey p_input)
     returning i64
     let this = (jI this)
     let p_gameKey = (jI p_gameKey)
@@ -262,36 +262,36 @@ fn GameInputMappingCanvas__m_processInputMapping_2__pOO (this p_gameKey p_input)
     (jm_append_1__hS (deref l_stringBuffer) (jr_str "Start Passed GameKey: "))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_append_1__hS (deref l_stringBuffer) (jm_toString_1__hO (GameInputMappingCanvas__uget_stringUtil this) (deref l_gameKey)))
+    (jm_append_1__hS (deref l_stringBuffer) (jm_toString_1__hO__xGameKey (GameInputMappingCanvas__uget_stringUtil this) (deref l_gameKey)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_append_1__hS (deref l_stringBuffer) (jr_str " Input: "))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_append_1__hS (deref l_stringBuffer) (jm_toString_1__hO (GameInputMappingCanvas__uget_stringUtil this) (deref l_input)))
+    (jm_append_1__hS (deref l_stringBuffer) (jm_toString_1__hO__xInput (GameInputMappingCanvas__uget_stringUtil this) (deref l_input)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_putF_3__hSOS (GameInputMappingCanvas__uget_logUtil this) (jm_toString_0 (deref l_stringBuffer)) this (jgetf_PROCESS (GameInputMappingCanvas__uget_commonStrings this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((GameInputMappingCanvas__uget_selectedGameKey this) != (GameInputMappingCanvas__uget_NONE this))))
-        (jm_gameActionCrud_2__hOO this (deref l_gameKey) (deref l_input))
+        (jm_gameActionCrud_2__hOO__xGameKey_Input this (deref l_gameKey) (deref l_input))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     else
-        (jm_setSelectedAction_1__hO this (deref l_gameKey))
+        (jm_setSelectedAction_1__hO__xGameKey this (deref l_gameKey))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     return 0:i64
-# jsig GameInputMappingCanvas__m_setSelectedAction_1__pO i64 i64 -> i64
-fn GameInputMappingCanvas__m_setSelectedAction_1__pO (this p_gameKey)
+# jsig GameInputMappingCanvas__m_setSelectedAction_1__pO__xGameKey i64 i64 -> i64
+fn GameInputMappingCanvas__m_setSelectedAction_1__pO__xGameKey (this p_gameKey)
     returning i64
     let this = (jI this)
     let p_gameKey = (jI p_gameKey)
     local l_gameKey : i64 = p_gameKey
-    (jm_putF_3__hSOS (GameInputMappingCanvas__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "Selected GameKey: ")) (jm_toString_1__hO (GameInputMappingCanvas__uget_stringUtil this) (deref l_gameKey)))) this (jr_str "setSelectedAction"))
+    (jm_putF_3__hSOS (GameInputMappingCanvas__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "Selected GameKey: ")) (jm_toString_1__hO__xGameKey (GameInputMappingCanvas__uget_stringUtil this) (deref l_gameKey)))) this (jr_str "setSelectedAction"))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (GameInputMappingCanvas__uset_selectedGameKey this (deref l_gameKey))
@@ -303,8 +303,8 @@ fn GameInputMappingCanvas__m_setSelectedAction_1__pO (this p_gameKey)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GameInputMappingCanvas__m_gameActionCrud_2__pOO i64 i64 i64 -> i64
-fn GameInputMappingCanvas__m_gameActionCrud_2__pOO (this p_gameKey p_input)
+# jsig GameInputMappingCanvas__m_gameActionCrud_2__pOO__xGameKey_Input i64 i64 i64 -> i64
+fn GameInputMappingCanvas__m_gameActionCrud_2__pOO__xGameKey_Input (this p_gameKey p_input)
     returning i64
     let this = (jI this)
     let p_gameKey = (jI p_gameKey)
@@ -333,11 +333,11 @@ fn GameInputMappingCanvas__m_gameActionCrud_2__pOO (this p_gameKey p_input)
         local l_list : i64 = (jm_getMappedInput_1__hO (jm_getInputMapping_0 (GameInputMappingCanvas__uget_inputMapping this)) (GameInputMappingCanvas__uget_selectedGameKey this))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        local l_isInputAlreadyMappedToSelectedAction : i64 = (jm_contains_1__hO (deref l_list) (deref l_input))
+        local l_isInputAlreadyMappedToSelectedAction : i64 = (jm_contains_1__hO__xInput (deref l_list) (deref l_input))
         if ((deref jexc) != 0:i64)
             return 0:i64
         if (jt (deref l_isInputAlreadyMappedToSelectedAction))
-            (jm_putF_3__hSOS (GameInputMappingCanvas__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "Already Mapped Input: ")) (jm_toString_1__hO (GameInputMappingCanvas__uget_stringUtil this) (deref l_input)))) this (jr_str "gameActionCrud"))
+            (jm_putF_3__hSOS (GameInputMappingCanvas__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "Already Mapped Input: ")) (jm_toString_1__hO__xInput (GameInputMappingCanvas__uget_stringUtil this) (deref l_input)))) this (jr_str "gameActionCrud"))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             (GameInputMappingCanvas__uset_selectedInput this (deref l_input))
@@ -349,26 +349,26 @@ fn GameInputMappingCanvas__m_gameActionCrud_2__pOO (this p_gameKey p_input)
                 return 0:i64
             _;
         else
-            (jm_addNewMapping_2__hOO this (deref l_gameKey) (deref l_input))
+            (jm_addNewMapping_2__hOO__xGameKey_Input this (deref l_gameKey) (deref l_input))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
         _;
     else
-        if (jt (jm_isDelete_1__hO (GameInputMappingCanvas__uget_inputMapping this) (deref l_input)))
+        if (jt (jm_isDelete_1__hO__xInput (GameInputMappingCanvas__uget_inputMapping this) (deref l_input)))
             (jm_deleteCurrentMapping_0 this)
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
         else
-            (jm_setSelectedAction_1__hO this (deref l_gameKey))
+            (jm_setSelectedAction_1__hO__xGameKey this (deref l_gameKey))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
         _;
     return 0:i64
-# jsig GameInputMappingCanvas__m_addNewMapping_2__pOO i64 i64 i64 -> i64
-fn GameInputMappingCanvas__m_addNewMapping_2__pOO (this p_gameKey p_input)
+# jsig GameInputMappingCanvas__m_addNewMapping_2__pOO__xGameKey_Input i64 i64 i64 -> i64
+fn GameInputMappingCanvas__m_addNewMapping_2__pOO__xGameKey_Input (this p_gameKey p_input)
     returning i64
     let this = (jI this)
     let p_gameKey = (jI p_gameKey)
@@ -379,10 +379,10 @@ fn GameInputMappingCanvas__m_addNewMapping_2__pOO (this p_gameKey p_input)
     (jm_putF_3__hSOS (GameInputMappingCanvas__uget_logUtil this) (jgetf_START (GameInputMappingCanvas__uget_commonStrings this)) this (deref l_METHOD_NAME))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_isInputAlreadyMapped : i64 = (jm_isMapped_1__hO (jm_getInputMapping_0 (GameInputMappingCanvas__uget_inputMapping this)) (deref l_input))
+    local l_isInputAlreadyMapped : i64 = (jm_isMapped_1__hO__xInput (jm_getInputMapping_0 (GameInputMappingCanvas__uget_inputMapping this)) (deref l_input))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    if (jt (jb ((jt (jnot (deref l_isInputAlreadyMapped))) and (jt (jnot (jm_isSystemInput_1__hO (GameInputMappingCanvas__uget_inputMapping this) (deref l_input)))))))
+    if (jt (jb ((jt (jnot (deref l_isInputAlreadyMapped))) and (jt (jnot (jm_isSystemInput_1__hO__xInput (GameInputMappingCanvas__uget_inputMapping this) (deref l_input)))))))
         local l_stringBuffer : i64 = (StringMaker__new_0)
         if ((deref jexc) != 0:i64)
             return 0:i64
@@ -413,7 +413,7 @@ fn GameInputMappingCanvas__m_addNewMapping_2__pOO (this p_gameKey p_input)
         (jm_putF_3__hSOS (GameInputMappingCanvas__uget_logUtil this) (jr_str "Unable to add Mapping since one already exists or is MENU, HOME, or BACK key and setting selected action to what it is already mapped to") this (deref l_METHOD_NAME))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_setSelectedAction_1__hO this (deref l_gameKey))
+        (jm_setSelectedAction_1__hO__xGameKey this (deref l_gameKey))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -490,22 +490,22 @@ fn GameInputMappingCanvas__m_update_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GameInputMappingCanvas__m_paint_1__pO i64 i64 -> i64
-fn GameInputMappingCanvas__m_paint_1__pO (this p_graphics)
+# jsig GameInputMappingCanvas__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn GameInputMappingCanvas__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_paint_1__hO (GameInputMappingCanvas__uget_colorFillPaintable this) (deref l_graphics))
+    (jm_paint_1__hO__xGraphics (GameInputMappingCanvas__uget_colorFillPaintable this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paint_1__hO (GameInputMappingCanvas__uget_helpPaintable this) (deref l_graphics))
+    (jm_paint_1__hO__xGraphics (GameInputMappingCanvas__uget_helpPaintable this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paint_1__hO (GameInputMappingCanvas__uget_paintable this) (deref l_graphics))
+    (jm_paint_1__hO__xGraphics (GameInputMappingCanvas__uget_paintable this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (GameCommandCanvas__m_paint_1__hO this (deref l_graphics))
+    (GameCommandCanvas__m_paint_1__hO__xGraphics this (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

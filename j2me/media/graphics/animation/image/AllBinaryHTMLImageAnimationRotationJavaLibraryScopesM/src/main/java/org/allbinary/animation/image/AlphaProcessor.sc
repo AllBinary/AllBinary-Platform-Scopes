@@ -65,8 +65,8 @@ fn AlphaProcessor__s_getInstance_0 ()
     returning i64
     (AlphaProcessor__clinit)
     return (AlphaProcessor__sget_instanceC)
-# jsig AlphaProcessor__m_setAlpha_4__pOOOI i64 i64 i64 i64 i64 -> i64
-fn AlphaProcessor__m_setAlpha_4__pOOOI (this p_imageModifierUtil p_originalImage p_imageToShow p_alpha)
+# jsig AlphaProcessor__m_setAlpha_4__pOOOI__xImageModifierUtil_Image_Image_int i64 i64 i64 i64 i64 -> i64
+fn AlphaProcessor__m_setAlpha_4__pOOOI__xImageModifierUtil_Image_Image_int (this p_imageModifierUtil p_originalImage p_imageToShow p_alpha)
     returning i64
     let this = (jI this)
     let p_imageModifierUtil = (jI p_imageModifierUtil)
@@ -77,7 +77,7 @@ fn AlphaProcessor__m_setAlpha_4__pOOOI (this p_imageModifierUtil p_originalImage
     local l_originalImage : i64 = p_originalImage
     local l_imageToShow : i64 = p_imageToShow
     local l_alpha : i64 = p_alpha
-    (jm_setAlpha3_2__hOI (deref l_imageModifierUtil) (deref l_imageToShow) (deref l_alpha))
+    (jm_setAlpha3_2__hOI__xImage_int (deref l_imageModifierUtil) (deref l_imageToShow) (deref l_alpha))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

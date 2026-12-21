@@ -118,8 +118,8 @@ fn BasicGeographicMapCellPositionFactory__m_init_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicGeographicMapCellPositionFactory__m_visit_1__pO i64 i64 -> i64
-fn BasicGeographicMapCellPositionFactory__m_visit_1__pO (this p_geographicMapCelPositionFactoryInitVisitorInterface)
+# jsig BasicGeographicMapCellPositionFactory__m_visit_1__pO__xGeographicMapCellPositionFactoryInitVisitorInterface i64 i64 -> i64
+fn BasicGeographicMapCellPositionFactory__m_visit_1__pO__xGeographicMapCellPositionFactoryInitVisitorInterface (this p_geographicMapCelPositionFactoryInitVisitorInterface)
     returning i64
     let this = (jI this)
     let p_geographicMapCelPositionFactoryInitVisitorInterface = (jI p_geographicMapCelPositionFactoryInitVisitorInterface)
@@ -154,7 +154,7 @@ fn BasicGeographicMapCellPositionFactory__m_visit_1__pO (this p_geographicMapCel
                 l_cellPosition = (jm_getAt_2__hII this (deref l_column) (deref l_row))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_visit_2__hOO (deref l_geographicMapCelPositionFactoryInitVisitorInterface) (deref l_tiledLayer) (deref l_cellPosition))
+                (jm_visit_2__hOO__xAllBinaryTiledLayer_GeographicMapCellPosition (deref l_geographicMapCelPositionFactoryInitVisitorInterface) (deref l_tiledLayer) (deref l_cellPosition))
                 if ((deref jexc) != 0:i64)
                     break;
                 repeat;
@@ -189,8 +189,8 @@ fn BasicGeographicMapCellPositionFactory__m_getAt_2__pII (this p_i_column p_i_ro
     local l_i_column : i64 = p_i_column
     local l_i_row : i64 = p_i_row
     return (jr_aget (jr_aget (BasicGeographicMapCellPositionFactory__uget_geographicMapCellPositionArray this) (deref l_i_row)) (deref l_i_column))
-# jsig BasicGeographicMapCellPositionFactory__m_getInstance_1__pO i64 i64 -> i64
-fn BasicGeographicMapCellPositionFactory__m_getInstance_1__pO (this p_anotherMapGeographicMapCellPosition)
+# jsig BasicGeographicMapCellPositionFactory__m_getInstance_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn BasicGeographicMapCellPositionFactory__m_getInstance_1__pO__xGeographicMapCellPosition (this p_anotherMapGeographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_anotherMapGeographicMapCellPosition = (jI p_anotherMapGeographicMapCellPosition)

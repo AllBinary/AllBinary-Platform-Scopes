@@ -41,10 +41,10 @@ fn StaticPagesTag__init_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (StaticPagesTag__initFields this)
-    (jm_setTagHelperFactory_1__hO this (StaticPagesHelperFactory__new_0))
+    (jm_setTagHelperFactory_1__hO__xStaticPagesHelperFactory this (StaticPagesHelperFactory__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setTagRequestHelperFactory_1__hO this (StaticPagesRequestHelperFactory__new_0))
+    (jm_setTagRequestHelperFactory_1__hO__xStaticPagesRequestHelperFactory this (StaticPagesRequestHelperFactory__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

@@ -69,8 +69,8 @@ fn SpriteFactory__s_getInstance_0 ()
     returning i64
     (SpriteFactory__clinit)
     return (SpriteFactory__sget_instance)
-# jsig SpriteFactory__m_createSprite_3__pOII i64 i64 i64 i64 -> i64
-fn SpriteFactory__m_createSprite_3__pOII (this p_image p_frameWidth p_frameHeight)
+# jsig SpriteFactory__m_createSprite_3__pOII__xImage_int_int i64 i64 i64 i64 -> i64
+fn SpriteFactory__m_createSprite_3__pOII__xImage_int_int (this p_image p_frameWidth p_frameHeight)
     returning i64
     let this = (jI this)
     let p_image = (jI p_image)

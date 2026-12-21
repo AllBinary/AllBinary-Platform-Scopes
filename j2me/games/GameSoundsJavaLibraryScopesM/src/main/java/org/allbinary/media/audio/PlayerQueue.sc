@@ -72,15 +72,15 @@ fn PlayerQueue__new_1 (p_max)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PlayerQueue__m_add_1__pO i64 i64 -> i64
-fn PlayerQueue__m_add_1__pO (this p_sound)
+# jsig PlayerQueue__m_add_1__pO__xSound i64 i64 -> i64
+fn PlayerQueue__m_add_1__pO__xSound (this p_sound)
     returning i64
     let this = (jI this)
     let p_sound = (jI p_sound)
     local l_sound : i64 = p_sound
     loop ()
-        if (jt (jnot (jm_contains_1__hO (PlayerQueue__uget_list this) (deref l_sound))))
-            (jm_add_1__hO (PlayerQueue__uget_list this) (deref l_sound))
+        if (jt (jnot (jm_contains_1__hO__xSound (PlayerQueue__uget_list this) (deref l_sound))))
+            (jm_add_1__hO__xSound (PlayerQueue__uget_list this) (deref l_sound))
             if ((deref jexc) != 0:i64)
                 break;
             _;

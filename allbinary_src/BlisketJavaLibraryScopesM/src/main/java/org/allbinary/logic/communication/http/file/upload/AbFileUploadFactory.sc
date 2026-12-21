@@ -70,8 +70,8 @@ fn AbFileUploadFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AbFileUploadFactory__m_getFileItemStreamList_1__pO i64 i64 -> i64
-fn AbFileUploadFactory__m_getFileItemStreamList_1__pO (this p_httpServletRequest)
+# jsig AbFileUploadFactory__m_getFileItemStreamList_1__pO__xHttpServletRequest i64 i64 -> i64
+fn AbFileUploadFactory__m_getFileItemStreamList_1__pO__xHttpServletRequest (this p_httpServletRequest)
     returning i64
     let this = (jI this)
     let p_httpServletRequest = (jI p_httpServletRequest)
@@ -80,7 +80,7 @@ fn AbFileUploadFactory__m_getFileItemStreamList_1__pO (this p_httpServletRequest
         local l_fileUpload : i64 = (AbFileUpload__new_1 (AbFileItemFactory__new_0))
         if ((deref jexc) != 0:i64)
             break;
-        local l_iterator : i64 = (jm_getItemIterator_1__hO (deref l_fileUpload) (deref l_httpServletRequest))
+        local l_iterator : i64 = (jm_getItemIterator_1__hO__xHttpServletRequest (deref l_fileUpload) (deref l_httpServletRequest))
         if ((deref jexc) != 0:i64)
             break;
         local l_items : i64 = (ArrayList__new_0)
@@ -91,13 +91,13 @@ fn AbFileUploadFactory__m_getFileItemStreamList_1__pO (this p_httpServletRequest
                 local l_fileItemStream : i64 = (jm_next_0 (deref l_iterator))
                 if ((deref jexc) != 0:i64)
                     break;
-                (HttpFileUploadUtil__s_log_1__hO (deref l_fileItemStream))
+                (HttpFileUploadUtil__s_log_1__hO__xFileItemStream (deref l_fileItemStream))
                 if ((deref jexc) != 0:i64)
                     break;
-                local l_fileItem : i64 = (AbFileItem__new_3 (jm_getName_0 (deref l_fileItemStream)) (jm_getFieldName_0 (deref l_fileItemStream)) (jm_getBytes_1__hO (FileItemUtil__s_getInstance_0) (deref l_fileItemStream)))
+                local l_fileItem : i64 = (AbFileItem__new_3 (jm_getName_0 (deref l_fileItemStream)) (jm_getFieldName_0 (deref l_fileItemStream)) (jm_getBytes_1__hO__xFileItemStream (FileItemUtil__s_getInstance_0) (deref l_fileItemStream)))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_add_1__hO (deref l_items) (deref l_fileItem))
+                (jm_add_1__hO__xAbFileItem (deref l_items) (deref l_fileItem))
                 if ((deref jexc) != 0:i64)
                     break;
                 repeat;
@@ -124,8 +124,8 @@ fn AbFileUploadFactory__m_getFileItemStreamList_1__pO (this p_httpServletRequest
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AbFileUploadFactory__m_getFileItemList_1__pO i64 i64 -> i64
-fn AbFileUploadFactory__m_getFileItemList_1__pO (this p_httpServletRequest)
+# jsig AbFileUploadFactory__m_getFileItemList_1__pO__xHttpServletRequest i64 i64 -> i64
+fn AbFileUploadFactory__m_getFileItemList_1__pO__xHttpServletRequest (this p_httpServletRequest)
     returning i64
     let this = (jI this)
     let p_httpServletRequest = (jI p_httpServletRequest)
@@ -134,7 +134,7 @@ fn AbFileUploadFactory__m_getFileItemList_1__pO (this p_httpServletRequest)
         local l_abFileUpload : i64 = (AbFileUpload__new_1 (AbFileItemFactory__new_0))
         if ((deref jexc) != 0:i64)
             break;
-        return (jm_parseRequest_1__hO (deref l_abFileUpload) (deref l_httpServletRequest))
+        return (jm_parseRequest_1__hO__xHttpServletRequest (deref l_abFileUpload) (deref l_httpServletRequest))
     if (((deref jexc) != 0:i64) and (jr_catch (deref jcid_Exception)))
         local l_e : i64 = (deref jexc)
         jexc = 0:i64

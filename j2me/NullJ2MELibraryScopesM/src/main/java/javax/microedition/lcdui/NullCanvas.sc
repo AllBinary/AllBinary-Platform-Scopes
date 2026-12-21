@@ -71,8 +71,8 @@ fn NullCanvas__m_getCommandStack_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NullCanvas__m_isCommand_1__pO i64 i64 -> i64
-fn NullCanvas__m_isCommand_1__pO (this p_command)
+# jsig NullCanvas__m_isCommand_1__pO__xCommand i64 i64 -> i64
+fn NullCanvas__m_isCommand_1__pO__xCommand (this p_command)
     returning i64
     let this = (jI this)
     let p_command = (jI p_command)
@@ -81,15 +81,15 @@ fn NullCanvas__m_isCommand_1__pO (this p_command)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NullCanvas__m_addCommand_1__pO i64 i64 -> i64
-fn NullCanvas__m_addCommand_1__pO (this p_command)
+# jsig NullCanvas__m_addCommand_1__pO__xCommand i64 i64 -> i64
+fn NullCanvas__m_addCommand_1__pO__xCommand (this p_command)
     returning i64
     let this = (jI this)
     let p_command = (jI p_command)
     local l_command : i64 = p_command
     return 0:i64
-# jsig NullCanvas__m_removeCommand_1__pO i64 i64 -> i64
-fn NullCanvas__m_removeCommand_1__pO (this p_command)
+# jsig NullCanvas__m_removeCommand_1__pO__xCommand i64 i64 -> i64
+fn NullCanvas__m_removeCommand_1__pO__xCommand (this p_command)
     returning i64
     let this = (jI this)
     let p_command = (jI p_command)
@@ -100,8 +100,8 @@ fn NullCanvas__m_removeAllCommands_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig NullCanvas__m_setCommandListener_1__pO i64 i64 -> i64
-fn NullCanvas__m_setCommandListener_1__pO (this p_l)
+# jsig NullCanvas__m_setCommandListener_1__pO__xCommandListener i64 i64 -> i64
+fn NullCanvas__m_setCommandListener_1__pO__xCommandListener (this p_l)
     returning i64
     let this = (jI this)
     let p_l = (jI p_l)
@@ -143,8 +143,8 @@ fn NullCanvas__m_process_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig NullCanvas__m_paint_1__pO i64 i64 -> i64
-fn NullCanvas__m_paint_1__pO (this p_graphics)
+# jsig NullCanvas__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn NullCanvas__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

@@ -62,8 +62,8 @@ fn GamePerformanceInitUpdatePaintable__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO i64 i64 -> i64
-fn GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO (this p_graphics)
+# jsig GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -71,7 +71,7 @@ fn GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO (this p_graphic
     local l_font : i64 = (jm_getFont_0 (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (GamePerformanceInitUpdatePaintable__uset_defaultStringWidth this (MyFontProcessor__s_defaultStringWidth_2__hOI (deref l_font) 2:i64))
+    (GamePerformanceInitUpdatePaintable__uset_defaultStringWidth this (MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int (deref l_font) 2:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (GamePerformanceInitUpdatePaintable__uset_myFontProcessor this (MyFontProcessor__s_getInstance_0))
@@ -91,13 +91,13 @@ fn GamePerformanceInitUpdatePaintable__m_update_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GamePerformanceInitUpdatePaintable__m_paint_1__pO i64 i64 -> i64
-fn GamePerformanceInitUpdatePaintable__m_paint_1__pO (this p_graphics)
+# jsig GamePerformanceInitUpdatePaintable__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn GamePerformanceInitUpdatePaintable__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_process_1__hO (GamePerformanceInitUpdatePaintable__uget_myFontProcessor this) (deref l_graphics))
+    (jm_process_1__hO__xGraphics (GamePerformanceInitUpdatePaintable__uget_myFontProcessor this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setColor_1__hI (deref l_graphics) (GamePerformanceInitUpdatePaintable__uget_RED this))
@@ -125,10 +125,10 @@ fn GamePerformanceInitUpdatePaintable__m_paint_1__pO (this p_graphics)
             break;
         l_size2 = (jr_alen (deref l_charArray))
         l_size3 = (jr_alen (deref l_charArray2))
-        (jm_drawChars_6__hAIIIII (deref l_graphics) (deref l_charArray) 0:i64 (deref l_size2) 0:i64 (jr_aget (GamePerformanceInitUpdatePaintable__uget_yArray this) (deref l_index)) 0:i64)
+        (jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int (deref l_graphics) (deref l_charArray) 0:i64 (deref l_size2) 0:i64 (jr_aget (GamePerformanceInitUpdatePaintable__uget_yArray this) (deref l_index)) 0:i64)
         if ((deref jexc) != 0:i64)
             break;
-        (jm_drawChars_6__hAIIIII (deref l_graphics) (deref l_charArray2) 0:i64 (deref l_size3) (ji ((deref l_size2) * (GamePerformanceInitUpdatePaintable__uget_defaultStringWidth this))) (jr_aget (GamePerformanceInitUpdatePaintable__uget_yArray this) (ji ((deref l_index) + 1:i64))) 0:i64)
+        (jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int (deref l_graphics) (deref l_charArray2) 0:i64 (deref l_size3) (ji ((deref l_size2) * (GamePerformanceInitUpdatePaintable__uget_defaultStringWidth this))) (jr_aget (GamePerformanceInitUpdatePaintable__uget_yArray this) (ji ((deref l_index) + 1:i64))) 0:i64)
         if ((deref jexc) != 0:i64)
             break;
         repeat;

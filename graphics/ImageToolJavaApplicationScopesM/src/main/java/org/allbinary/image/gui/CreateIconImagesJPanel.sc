@@ -108,8 +108,8 @@ fn CreateIconImagesJPanel__m_getImageProcessorInput_0 (this)
     returning i64
     let this = (jI this)
     return (CreateIconImagesJPanel__uget_imageProcessorInput this)
-# jsig CreateIconImagesJPanel__m_setImageProcessorInput_1__pO i64 i64 -> i64
-fn CreateIconImagesJPanel__m_setImageProcessorInput_1__pO (this p_imageProcessorInput)
+# jsig CreateIconImagesJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput i64 i64 -> i64
+fn CreateIconImagesJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput (this p_imageProcessorInput)
     returning i64
     let this = (jI this)
     let p_imageProcessorInput = (jI p_imageProcessorInput)
@@ -126,24 +126,24 @@ fn CreateIconImagesJPanel__m_initComponents_0 (this)
     (jm_setText_1__hS (CreateIconImagesJPanel__uget_aboveJButton this) (jr_str "Process"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (CreateIconImagesJPanel__uget_aboveJButton this) (CreateIconImagesJPanel_2__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (CreateIconImagesJPanel__uget_aboveJButton this) (CreateIconImagesJPanel_2__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_layout : i64 = (GroupLayout__new_1 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO this (deref l_layout))
+    (jm_setLayout_1__hO__xGroupLayout this (deref l_layout))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setHorizontalGroup_1__hU (deref l_layout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addGap_3__hIII (jm_addComponent_1__hO (jm_createSequentialGroup_0 (deref l_layout)) (CreateIconImagesJPanel__uget_aboveJButton this)) 0:i64 335:i64 (Short__sget_MAX_VALUE))))
+    (jm_setHorizontalGroup_1__hU (deref l_layout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addGap_3__hIII (jm_addComponent_1__hO__xJButton (jm_createSequentialGroup_0 (deref l_layout)) (CreateIconImagesJPanel__uget_aboveJButton this)) 0:i64 335:i64 (Short__sget_MAX_VALUE))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setVerticalGroup_1__hU (deref l_layout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addContainerGap_2__hII (jm_addComponent_1__hO (jm_addContainerGap_0 (jm_createSequentialGroup_0 (deref l_layout))) (CreateIconImagesJPanel__uget_aboveJButton this)) 286:i64 (Short__sget_MAX_VALUE))))
+    (jm_setVerticalGroup_1__hU (deref l_layout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addContainerGap_2__hII (jm_addComponent_1__hO__xJButton (jm_addContainerGap_0 (jm_createSequentialGroup_0 (deref l_layout))) (CreateIconImagesJPanel__uget_aboveJButton this)) 286:i64 (Short__sget_MAX_VALUE))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CreateIconImagesJPanel__m_aboveJButtonActionPerformed_1__pO i64 i64 -> i64
-fn CreateIconImagesJPanel__m_aboveJButtonActionPerformed_1__pO (this p_evt)
+# jsig CreateIconImagesJPanel__m_aboveJButtonActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn CreateIconImagesJPanel__m_aboveJButtonActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -324,13 +324,13 @@ fn CreateIconImagesJPanel_2__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CreateIconImagesJPanel_2__m_actionPerformed_1__pO i64 i64 -> i64
-fn CreateIconImagesJPanel_2__m_actionPerformed_1__pO (this p_evt)
+# jsig CreateIconImagesJPanel_2__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn CreateIconImagesJPanel_2__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (CreateIconImagesJPanel_2__u_aboveJButtonActionPerformed_1__hU this (deref l_evt))
+    (CreateIconImagesJPanel_2__u_aboveJButtonActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

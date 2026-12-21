@@ -47,8 +47,8 @@ fn IIOImageCacheableFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig IIOImageCacheableFactory__m_getInstance_1__pO i64 i64 -> i64
-fn IIOImageCacheableFactory__m_getInstance_1__pO (this p_key)
+# jsig IIOImageCacheableFactory__m_getInstance_1__pO__xAny i64 i64 -> i64
+fn IIOImageCacheableFactory__m_getInstance_1__pO__xAny (this p_key)
     returning i64
     let this = (jI this)
     let p_key = (jI p_key)

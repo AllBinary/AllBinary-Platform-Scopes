@@ -63,10 +63,10 @@ fn SimpleTransform__m_transform_0 (this)
     local l_inputStream : i64 = (AbFileLocalInputStream__new_1 (AbFile__s_createAbFileFromAbPath_1__hO (SimpleTransform__uget_xsltFilePath this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_document : i64 = (DomDocumentHelper__s_create_1__hO (AbFileLocalInputStream__new_1 (AbFile__s_createAbFileFromAbPath_1__hO (SimpleTransform__uget_dataFilePath this))))
+    local l_document : i64 = (DomDocumentHelper__s_create_1__hO__xAbFileLocalInputStream (AbFileLocalInputStream__new_1 (AbFile__s_createAbFileFromAbPath_1__hO (SimpleTransform__uget_dataFilePath this))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_result : i64 = (jm_translate_2__hOO (XslHelper__s_getInstance_0) (StreamSource__new_1 (deref l_inputStream)) (StreamSource__new_1 (StringBufferInputStream__new_1 (XmlDocumentHelper__s_toString_1__hO (deref l_document)))))
+    local l_result : i64 = (jm_translate_2__hOO__xStreamSource_StreamSource (XslHelper__s_getInstance_0) (StreamSource__new_1 (deref l_inputStream)) (StreamSource__new_1 (StringBufferInputStream__new_1 (XmlDocumentHelper__s_toString_1__hO__xDocument (deref l_document)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_result)

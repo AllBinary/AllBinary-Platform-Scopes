@@ -49,7 +49,7 @@ fn PathFindingNode__init_2 (this p_parent p_geographicMapCellPosition)
         return 0:i64
     (PathFindingNode__initFields this)
     (PathFindingNode__uset_parent this (deref l_parent))
-    (jm_setGeographicMapCellPositionP_1__hO this (deref l_geographicMapCellPosition))
+    (jm_setGeographicMapCellPositionP_1__hO__xGeographicMapCellPosition this (deref l_geographicMapCellPosition))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((PathFindingNode__uget_geographicMapCellPosition this) == (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION))))
@@ -74,8 +74,8 @@ fn PathFindingNode__m_getParentP_0 (this)
     returning i64
     let this = (jI this)
     return (PathFindingNode__uget_parent this)
-# jsig PathFindingNode__m_setGeographicMapCellPositionP_1__pO i64 i64 -> i64
-fn PathFindingNode__m_setGeographicMapCellPositionP_1__pO (this p_geographicMapCellPosition)
+# jsig PathFindingNode__m_setGeographicMapCellPositionP_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn PathFindingNode__m_setGeographicMapCellPositionP_1__pO__xGeographicMapCellPosition (this p_geographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_geographicMapCellPosition = (jI p_geographicMapCellPosition)

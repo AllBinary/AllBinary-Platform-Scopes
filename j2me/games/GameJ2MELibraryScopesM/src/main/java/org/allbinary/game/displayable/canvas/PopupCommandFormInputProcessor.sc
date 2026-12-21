@@ -69,13 +69,13 @@ fn PopupCommandFormInputProcessor__m_processInput_1__pI (this p_key)
     let p_key = (jI p_key)
     local l_key : i64 = p_key
     return (CommandFormInputProcessor__m_processInput_1__hI this (deref l_key))
-# jsig PopupCommandFormInputProcessor__m_processMotionInput_1__pO i64 i64 -> i64
-fn PopupCommandFormInputProcessor__m_processMotionInput_1__pO (this p_motionGestureEvent)
+# jsig PopupCommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent i64 i64 -> i64
+fn PopupCommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent (this p_motionGestureEvent)
     returning i64
     let this = (jI this)
     let p_motionGestureEvent = (jI p_motionGestureEvent)
     local l_motionGestureEvent : i64 = p_motionGestureEvent
-    (CommandFormInputProcessor__m_processMotionInput_1__hO this (deref l_motionGestureEvent))
+    (CommandFormInputProcessor__m_processMotionInput_1__hO__xMotionGestureEvent this (deref l_motionGestureEvent))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

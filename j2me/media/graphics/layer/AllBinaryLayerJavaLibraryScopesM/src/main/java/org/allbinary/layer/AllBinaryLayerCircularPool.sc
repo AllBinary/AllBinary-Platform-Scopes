@@ -47,8 +47,8 @@ fn AllBinaryLayerCircularPool__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI i64 i64 i64 -> i64
-fn AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI (this p_allbinaryLayerFactoryInterface p_total)
+# jsig AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI__xAllBinaryLayerFactoryInterface_int i64 i64 i64 -> i64
+fn AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI__xAllBinaryLayerFactoryInterface_int (this p_allbinaryLayerFactoryInterface p_total)
     returning i64
     let this = (jI this)
     let p_allbinaryLayerFactoryInterface = (jI p_allbinaryLayerFactoryInterface)
@@ -62,12 +62,12 @@ fn AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI (this p_a
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_localIndex : i64 = 0:i64
-    local jfirst_N66933 : bool = true
+    local jfirst_N66939 : bool = true
     loop ()
-        if (not (deref jfirst_N66933))
+        if (not (deref jfirst_N66939))
             l_localIndex = (ji ((deref l_localIndex) + 1:i64))
             _;
-        jfirst_N66933 = false
+        jfirst_N66939 = false
         if (not (jt (jb ((deref l_localIndex) < (deref l_total)))))
             break;
         (jr_aset (AllBinaryLayerCircularPool__uget_OBJECT_ARRAY this) (deref l_localIndex) (jm_getInstance_0 (deref l_allbinaryLayerFactoryInterface)))

@@ -66,8 +66,8 @@ fn GameInputProcessor__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig GameInputProcessor__m_processEvent_2__pOO i64 i64 i64 -> i64
-fn GameInputProcessor__m_processEvent_2__pOO (this p_allbinaryLayerManager p_gameKeyEvent)
+# jsig GameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent i64 i64 i64 -> i64
+fn GameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this p_allbinaryLayerManager p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_allbinaryLayerManager = (jI p_allbinaryLayerManager)
@@ -75,8 +75,8 @@ fn GameInputProcessor__m_processEvent_2__pOO (this p_allbinaryLayerManager p_gam
     local l_allbinaryLayerManager : i64 = p_allbinaryLayerManager
     local l_gameKeyEvent : i64 = p_gameKeyEvent
     return 0:i64
-# jsig GameInputProcessor__m_processReleasedEvent_2__pOO i64 i64 i64 -> i64
-fn GameInputProcessor__m_processReleasedEvent_2__pOO (this p_allbinaryLayerManager p_gameKeyEvent)
+# jsig GameInputProcessor__m_processReleasedEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent i64 i64 i64 -> i64
+fn GameInputProcessor__m_processReleasedEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this p_allbinaryLayerManager p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_allbinaryLayerManager = (jI p_allbinaryLayerManager)
@@ -84,8 +84,8 @@ fn GameInputProcessor__m_processReleasedEvent_2__pOO (this p_allbinaryLayerManag
     local l_allbinaryLayerManager : i64 = p_allbinaryLayerManager
     local l_gameKeyEvent : i64 = p_gameKeyEvent
     return 0:i64
-# jsig GameInputProcessor__m_processAnalog_3__pOOI i64 i64 i64 i64 -> i64
-fn GameInputProcessor__m_processAnalog_3__pOOI (this p_allbinaryLayerManager p_gameKeyEvent p_analogValue)
+# jsig GameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int i64 i64 i64 i64 -> i64
+fn GameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int (this p_allbinaryLayerManager p_gameKeyEvent p_analogValue)
     returning i64
     let this = (jI this)
     let p_allbinaryLayerManager = (jI p_allbinaryLayerManager)
@@ -95,8 +95,8 @@ fn GameInputProcessor__m_processAnalog_3__pOOI (this p_allbinaryLayerManager p_g
     local l_gameKeyEvent : i64 = p_gameKeyEvent
     local l_analogValue : i64 = p_analogValue
     return 0:i64
-# jsig GameInputProcessor__m_process_2__pOO i64 i64 i64 -> i64
-fn GameInputProcessor__m_process_2__pOO (this p_allbinaryLayerManager p_keyAsInteger)
+# jsig GameInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_Integer i64 i64 i64 -> i64
+fn GameInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_Integer (this p_allbinaryLayerManager p_keyAsInteger)
     returning i64
     let this = (jI this)
     let p_allbinaryLayerManager = (jI p_allbinaryLayerManager)
@@ -104,8 +104,8 @@ fn GameInputProcessor__m_process_2__pOO (this p_allbinaryLayerManager p_keyAsInt
     local l_allbinaryLayerManager : i64 = p_allbinaryLayerManager
     local l_keyAsInteger : i64 = p_keyAsInteger
     return 0:i64
-# jsig GameInputProcessor__m_processReleased_2__pOO i64 i64 i64 -> i64
-fn GameInputProcessor__m_processReleased_2__pOO (this p_allbinaryLayerManager p_keyAsInteger)
+# jsig GameInputProcessor__m_processReleased_2__pOO__xAllBinaryLayerManager_Integer i64 i64 i64 -> i64
+fn GameInputProcessor__m_processReleased_2__pOO__xAllBinaryLayerManager_Integer (this p_allbinaryLayerManager p_keyAsInteger)
     returning i64
     let this = (jI this)
     let p_allbinaryLayerManager = (jI p_allbinaryLayerManager)

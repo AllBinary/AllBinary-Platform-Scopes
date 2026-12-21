@@ -57,8 +57,8 @@ fn AdvertisementAreaView__new_1 (p_transformInfoInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AdvertisementAreaView__m_toXmlNode_1__pO i64 i64 -> i64
-fn AdvertisementAreaView__m_toXmlNode_1__pO (this p_document)
+# jsig AdvertisementAreaView__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn AdvertisementAreaView__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -90,7 +90,7 @@ fn AdvertisementAreaView__m_toXmlNode_1__pO (this p_document)
 fn AdvertisementAreaView__m_addDomNodeInterfaces_0 (this)
     returning i64
     let this = (jI this)
-    (jm_addDomNodeInterface_1__hO this this)
+    (jm_addDomNodeInterface_1__hO__xDomNodeInterface this this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

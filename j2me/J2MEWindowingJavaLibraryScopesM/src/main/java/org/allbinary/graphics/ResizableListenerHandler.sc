@@ -65,8 +65,8 @@ fn ResizableListenerHandler__s_getInstance_0 ()
     returning i64
     (ResizableListenerHandler__clinit)
     return (ResizableListenerHandler__sget_instance)
-# jsig ResizableListenerHandler__m_setListener_1__pO i64 i64 -> i64
-fn ResizableListenerHandler__m_setListener_1__pO (this p_resizableListenerInterface)
+# jsig ResizableListenerHandler__m_setListener_1__pO__xResizableListenerInterface i64 i64 -> i64
+fn ResizableListenerHandler__m_setListener_1__pO__xResizableListenerInterface (this p_resizableListenerInterface)
     returning i64
     let this = (jI this)
     let p_resizableListenerInterface = (jI p_resizableListenerInterface)

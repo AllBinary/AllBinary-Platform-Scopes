@@ -40,10 +40,10 @@ fn MotionRectangle__init_1 (this p_rectangle)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (MotionRectangle__initFields this)
-    (jm_setRectangle_1__hO this (deref l_rectangle))
+    (jm_setRectangle_1__hO__xRectangle this (deref l_rectangle))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setPixelDeltaVector_1__hO this (BasicArrayListD__new_0))
+    (jm_setPixelDeltaVector_1__hO__xBasicArrayListD this (BasicArrayListD__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -62,8 +62,8 @@ fn MotionRectangle__m_getRectangle_0 (this)
     returning i64
     let this = (jI this)
     return (MotionRectangle__uget_rectangle this)
-# jsig MotionRectangle__m_setRectangle_1__pO i64 i64 -> i64
-fn MotionRectangle__m_setRectangle_1__pO (this p_rectangle)
+# jsig MotionRectangle__m_setRectangle_1__pO__xRectangle i64 i64 -> i64
+fn MotionRectangle__m_setRectangle_1__pO__xRectangle (this p_rectangle)
     returning i64
     let this = (jI this)
     let p_rectangle = (jI p_rectangle)
@@ -75,8 +75,8 @@ fn MotionRectangle__m_getPixelDeltaVector_0 (this)
     returning i64
     let this = (jI this)
     return (MotionRectangle__uget_pixelDeltaVector this)
-# jsig MotionRectangle__m_setPixelDeltaVector_1__pO i64 i64 -> i64
-fn MotionRectangle__m_setPixelDeltaVector_1__pO (this p_pixelDeltaVector)
+# jsig MotionRectangle__m_setPixelDeltaVector_1__pO__xBasicArrayList i64 i64 -> i64
+fn MotionRectangle__m_setPixelDeltaVector_1__pO__xBasicArrayList (this p_pixelDeltaVector)
     returning i64
     let this = (jI this)
     let p_pixelDeltaVector = (jI p_pixelDeltaVector)
@@ -90,7 +90,7 @@ fn MotionRectangle__m_clone_0 (this)
     local l_motionRectangle : i64 = (MotionRectangle__new_1 (jm_clone_0 (jm_getRectangle_0 this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setPixelDeltaVector_1__hO (deref l_motionRectangle) (jm_clone_0 (jm_getPixelDeltaVector_0 this)))
+    (jm_setPixelDeltaVector_1__hO__xBasicArrayList (deref l_motionRectangle) (jm_clone_0 (jm_getPixelDeltaVector_0 this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_motionRectangle)

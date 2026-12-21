@@ -63,7 +63,7 @@ fn GenericProfileActionScript__init_2 (this p_genericProfileActionJPanel p_node)
         return 0:i64
     (GenericProfileActionScript__initFields this)
     (GenericProfileActionScript__uset_genericProfileActionJPanel this (deref l_genericProfileActionJPanel))
-    (jm_setProfileActionConditionInterfaceVector_1__hO this (BasicArrayListD__new_0))
+    (jm_setProfileActionConditionInterfaceVector_1__hO__xBasicArrayListD this (BasicArrayListD__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_actionScriptNode : i64 = (DomSearchHelper__s_getNode_2__hSU (GenericProfileActionData__sget_SCRIPT) (jm_getChildNodes_0 (deref l_node)))
@@ -74,19 +74,19 @@ fn GenericProfileActionScript__init_2 (this p_genericProfileActionJPanel p_node)
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_index : i64 = 0:i64
-        local jfirst_N70421 : bool = true
+        local jfirst_N71719 : bool = true
         loop ()
-            if (not (deref jfirst_N70421))
+            if (not (deref jfirst_N71719))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N70421 = false
+            jfirst_N71719 = false
             if (not (jt (jb ((deref l_index) < (jm_getLength_0 (deref l_nodeList))))))
                 break;
             local l_actionConditionNode : i64 = (jm_item_1__hI (deref l_nodeList) (deref l_index))
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jb ((jm_getNodeType_0 (deref l_actionConditionNode)) == (Node__sget_ELEMENT_NODE))))
-                (jm_addCondition_1__hU this (ProfileActionScriptConditionFactory__s_getInstance_1__hO (deref l_actionConditionNode)))
+                (jm_addCondition_1__hU this (ProfileActionScriptConditionFactory__s_getInstance_1__hO__xNode (deref l_actionConditionNode)))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
@@ -122,7 +122,7 @@ fn GenericProfileActionScript__init_1 (this p_genericProfileActionJPanel)
         return 0:i64
     (GenericProfileActionScript__initFields this)
     (GenericProfileActionScript__uset_genericProfileActionJPanel this (deref l_genericProfileActionJPanel))
-    (jm_setProfileActionConditionInterfaceVector_1__hO this (BasicArrayListD__new_0))
+    (jm_setProfileActionConditionInterfaceVector_1__hO__xBasicArrayListD this (BasicArrayListD__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -136,8 +136,8 @@ fn GenericProfileActionScript__new_1 (p_genericProfileActionJPanel)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig GenericProfileActionScript__m_addCondition_1__pO i64 i64 -> i64
-fn GenericProfileActionScript__m_addCondition_1__pO (this p_profileActionScriptNodeInterface)
+# jsig GenericProfileActionScript__m_addCondition_1__pO__xProfileActionScriptNodeInterface i64 i64 -> i64
+fn GenericProfileActionScript__m_addCondition_1__pO__xProfileActionScriptNodeInterface (this p_profileActionScriptNodeInterface)
     returning i64
     let this = (jI this)
     let p_profileActionScriptNodeInterface = (jI p_profileActionScriptNodeInterface)
@@ -145,15 +145,15 @@ fn GenericProfileActionScript__m_addCondition_1__pO (this p_profileActionScriptN
     (jm_putF_3__hSOS (GenericProfileActionScript__uget_logUtil this) (jgetf_START (GenericProfileActionScript__uget_commonStrings this)) this (jr_str "addCondition"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_1__hO (jm_getProfileActionConditionInterfaceVector_0 this) (deref l_profileActionScriptNodeInterface))
+    (jm_add_1__hO__xProfileActionScriptNodeInterface (jm_getProfileActionConditionInterfaceVector_0 this) (deref l_profileActionScriptNodeInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_1__hO this (deref l_profileActionScriptNodeInterface))
+    (jm_add_1__hO__xProfileActionScriptNodeInterface this (deref l_profileActionScriptNodeInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GenericProfileActionScript__m_removeCondition_1__pO i64 i64 -> i64
-fn GenericProfileActionScript__m_removeCondition_1__pO (this p_profileActionScriptNodeInterface)
+# jsig GenericProfileActionScript__m_removeCondition_1__pO__xProfileActionScriptNodeInterface i64 i64 -> i64
+fn GenericProfileActionScript__m_removeCondition_1__pO__xProfileActionScriptNodeInterface (this p_profileActionScriptNodeInterface)
     returning i64
     let this = (jI this)
     let p_profileActionScriptNodeInterface = (jI p_profileActionScriptNodeInterface)
@@ -161,10 +161,10 @@ fn GenericProfileActionScript__m_removeCondition_1__pO (this p_profileActionScri
     (jm_putF_3__hSOS (GenericProfileActionScript__uget_logUtil this) (jgetf_START (GenericProfileActionScript__uget_commonStrings this)) this (jr_str "removeCondition"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_remove_1__hO (jm_getProfileActionConditionInterfaceVector_0 this) (deref l_profileActionScriptNodeInterface))
+    (jm_remove_1__hO__xProfileActionScriptNodeInterface (jm_getProfileActionConditionInterfaceVector_0 this) (deref l_profileActionScriptNodeInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_remove_1__hO this (deref l_profileActionScriptNodeInterface))
+    (jm_remove_1__hO__xProfileActionScriptNodeInterface this (deref l_profileActionScriptNodeInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -184,16 +184,16 @@ fn GenericProfileActionScript__m_getProfileActionConditionInterfaceVector_0 (thi
     returning i64
     let this = (jI this)
     return (GenericProfileActionScript__uget_profileActionConditionInterfaceVector this)
-# jsig GenericProfileActionScript__m_setProfileActionConditionInterfaceVector_1__pO i64 i64 -> i64
-fn GenericProfileActionScript__m_setProfileActionConditionInterfaceVector_1__pO (this p_profileActionConditionInterfaceVector)
+# jsig GenericProfileActionScript__m_setProfileActionConditionInterfaceVector_1__pO__xBasicArrayList i64 i64 -> i64
+fn GenericProfileActionScript__m_setProfileActionConditionInterfaceVector_1__pO__xBasicArrayList (this p_profileActionConditionInterfaceVector)
     returning i64
     let this = (jI this)
     let p_profileActionConditionInterfaceVector = (jI p_profileActionConditionInterfaceVector)
     local l_profileActionConditionInterfaceVector : i64 = p_profileActionConditionInterfaceVector
     (GenericProfileActionScript__uset_profileActionConditionInterfaceVector this (deref l_profileActionConditionInterfaceVector))
     return 0:i64
-# jsig GenericProfileActionScript__m_toXmlNode_1__pO i64 i64 -> i64
-fn GenericProfileActionScript__m_toXmlNode_1__pO (this p_document)
+# jsig GenericProfileActionScript__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn GenericProfileActionScript__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -208,18 +208,18 @@ fn GenericProfileActionScript__m_toXmlNode_1__pO (this p_document)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N71570 : bool = true
+    local jfirst_N72868 : bool = true
     loop ()
-        if (not (deref jfirst_N71570))
+        if (not (deref jfirst_N72868))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N71570 = false
+        jfirst_N72868 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_profileActionConditionInterface : i64 = (jm_get_1__hI (deref l_vector) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO (deref l_profileActionConditionInterface) (deref l_document)))
+        (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO__xDocument (deref l_profileActionConditionInterface) (deref l_document)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

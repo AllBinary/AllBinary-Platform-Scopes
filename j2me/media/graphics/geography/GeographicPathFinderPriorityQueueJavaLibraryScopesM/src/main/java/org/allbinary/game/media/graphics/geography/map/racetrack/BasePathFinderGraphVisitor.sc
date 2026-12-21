@@ -64,8 +64,8 @@ fn BasePathFinderGraphVisitor__new_4 (p_geographicMapInterface p_edgeMinimum p_m
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BasePathFinderGraphVisitor__m_visit_3__pOOO i64 i64 i64 i64 -> i64
-fn BasePathFinderGraphVisitor__m_visit_3__pOOO (this p_graph p_startPathFindingNodeList p_endPathFindingNodeList)
+# jsig BasePathFinderGraphVisitor__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList i64 i64 i64 i64 -> i64
+fn BasePathFinderGraphVisitor__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList (this p_graph p_startPathFindingNodeList p_endPathFindingNodeList)
     returning i64
     let this = (jI this)
     let p_graph = (jI p_graph)
@@ -75,8 +75,8 @@ fn BasePathFinderGraphVisitor__m_visit_3__pOOO (this p_graph p_startPathFindingN
     local l_startPathFindingNodeList : i64 = p_startPathFindingNodeList
     local l_endPathFindingNodeList : i64 = p_endPathFindingNodeList
     return 0:i64
-# jsig BasePathFinderGraphVisitor__m_fixPath_3__pOOO i64 i64 i64 i64 -> i64
-fn BasePathFinderGraphVisitor__m_fixPath_3__pOOO (this p_startPathFindingNodeList p_endPathFindingNodeList p_pathList)
+# jsig BasePathFinderGraphVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList i64 i64 i64 i64 -> i64
+fn BasePathFinderGraphVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList (this p_startPathFindingNodeList p_endPathFindingNodeList p_pathList)
     returning i64
     let this = (jI this)
     let p_startPathFindingNodeList = (jI p_startPathFindingNodeList)
@@ -108,15 +108,15 @@ fn BasePathFinderGraphVisitor__m_fixPath_3__pOOO (this p_startPathFindingNodeLis
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasePathFinderGraphVisitor__m_isValid_1__pO i64 i64 -> i64
-fn BasePathFinderGraphVisitor__m_isValid_1__pO (this p_graphPath)
+# jsig BasePathFinderGraphVisitor__m_isValid_1__pO__xAny i64 i64 -> i64
+fn BasePathFinderGraphVisitor__m_isValid_1__pO__xAny (this p_graphPath)
     returning i64
     let this = (jI this)
     let p_graphPath = (jI p_graphPath)
     local l_graphPath : i64 = p_graphPath
     return 0:i64
-# jsig BasePathFinderGraphVisitor__m_getInvalidReason_1__pO i64 i64 -> i64
-fn BasePathFinderGraphVisitor__m_getInvalidReason_1__pO (this p_graphPath)
+# jsig BasePathFinderGraphVisitor__m_getInvalidReason_1__pO__xAny i64 i64 -> i64
+fn BasePathFinderGraphVisitor__m_getInvalidReason_1__pO__xAny (this p_graphPath)
     returning i64
     let this = (jI this)
     let p_graphPath = (jI p_graphPath)

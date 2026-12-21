@@ -282,8 +282,8 @@ fn NullVehicleLayer__m_getRotationAnimationInterface_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NullVehicleLayer__m_setRotationAnimationInterface_1__pO i64 i64 -> i64
-fn NullVehicleLayer__m_setRotationAnimationInterface_1__pO (this p_animationInterface)
+# jsig NullVehicleLayer__m_setRotationAnimationInterface_1__pO__xRotationAnimation i64 i64 -> i64
+fn NullVehicleLayer__m_setRotationAnimationInterface_1__pO__xRotationAnimation (this p_animationInterface)
     returning i64
     let this = (jI this)
     let p_animationInterface = (jI p_animationInterface)
@@ -340,8 +340,8 @@ fn NullVehicleLayer__m_getGeographicMapCellHistoryArray_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA i64 i64 -> i64
-fn NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA (this p_geographicMapCellHistory)
+# jsig NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA__xGeographicMapCellHistoryA i64 i64 -> i64
+fn NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA__xGeographicMapCellHistoryA (this p_geographicMapCellHistory)
     returning i64
     let this = (jI this)
     let p_geographicMapCellHistory = (jI p_geographicMapCellHistory)
@@ -350,15 +350,15 @@ fn NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA (this p_geographic
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NullVehicleLayer__m_paint_1__pO i64 i64 -> i64
-fn NullVehicleLayer__m_paint_1__pO (this p_graphics)
+# jsig NullVehicleLayer__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn NullVehicleLayer__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
     return 0:i64
-# jsig NullVehicleLayer__m_paintThreed_1__pO i64 i64 -> i64
-fn NullVehicleLayer__m_paintThreed_1__pO (this p_graphics)
+# jsig NullVehicleLayer__m_paintThreed_1__pO__xGraphics i64 i64 -> i64
+fn NullVehicleLayer__m_paintThreed_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

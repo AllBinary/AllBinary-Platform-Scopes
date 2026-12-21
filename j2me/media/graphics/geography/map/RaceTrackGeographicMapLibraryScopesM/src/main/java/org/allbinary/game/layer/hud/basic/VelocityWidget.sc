@@ -85,8 +85,8 @@ fn VelocityWidget__new_4 (p_powerOfTenVelocity p_location p_direction p_basicCol
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig VelocityWidget__m_updateMeasurement_1__pO i64 i64 -> i64
-fn VelocityWidget__m_updateMeasurement_1__pO (this p_graphics)
+# jsig VelocityWidget__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn VelocityWidget__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -97,13 +97,13 @@ fn VelocityWidget__m_updateMeasurement_1__pO (this p_graphics)
     (VelocityWidget__uset_updateMaxWidth this (ji ((jm_getSize_0 (deref l_font)) * (ji ((ji (5:i64 + (jm_getTotalDigits_1__hI (MathUtil__s_getInstance_0) (VelocityWidget__uget_powerOfTenVelocity this)))) + 1:i64)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (BasicHud__m_updateMeasurement_1__hO this (deref l_graphics))
+    (BasicHud__m_updateMeasurement_1__hO__xGraphics this (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (VelocityWidget__uset_offset this (ji ((MyFontProcessor__s_defaultStringWidth_2__hOI (deref l_font) (jm_getMaxDigits_0 (VelocityWidget__uget_primitiveLongUtil this))) + (MyFontProcessor__s_defaultStringWidth_2__hOI (deref l_font) 2:i64))))
+    (VelocityWidget__uset_offset this (ji ((MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int (deref l_font) (jm_getMaxDigits_0 (VelocityWidget__uget_primitiveLongUtil this))) + (MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int (deref l_font) 2:i64))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (VelocityWidget__uset_offset2 this (ji ((ji ((VelocityWidget__uget_offset this) - (MyFontProcessor__s_defaultStringWidth_2__hOI (deref l_font) (VelocityWidget__uget_totalDigits this)))) - (MyFontProcessor__s_defaultStringWidth_2__hOI (deref l_font) 2:i64))))
+    (VelocityWidget__uset_offset2 this (ji ((ji ((VelocityWidget__uget_offset this) - (MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int (deref l_font) (VelocityWidget__uget_totalDigits this)))) - (MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int (deref l_font) 2:i64))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -160,8 +160,8 @@ fn VelocityWidget__m_reduce_1__pI (this p_value)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig VelocityWidget__m_paint_1__pO i64 i64 -> i64
-fn VelocityWidget__m_paint_1__pO (this p_graphics)
+# jsig VelocityWidget__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn VelocityWidget__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

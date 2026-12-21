@@ -38,7 +38,7 @@ fn ImageColorResults__init_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (ImageColorResults__initFields this)
-    (jm_setColorRange_1__hO this (ColorRange__new_0))
+    (jm_setColorRange_1__hO__xColorRange this (ColorRange__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setMaxRed_1__hI (jm_getColorRange_0 this) -1:i64)
@@ -59,7 +59,7 @@ fn ImageColorResults__init_0 (this)
     (jm_setMinBlue_1__hI (jm_getColorRange_0 this) 256:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setColorAverage_1__hO this (ColorAverage__new_0))
+    (jm_setColorAverage_1__hO__xColorAverage this (ColorAverage__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -77,8 +77,8 @@ fn ImageColorResults__m_getColorRange_0 (this)
     returning i64
     let this = (jI this)
     return (ImageColorResults__uget_colorRange this)
-# jsig ImageColorResults__m_setColorRange_1__pO i64 i64 -> i64
-fn ImageColorResults__m_setColorRange_1__pO (this p_colorRange)
+# jsig ImageColorResults__m_setColorRange_1__pO__xColorRange i64 i64 -> i64
+fn ImageColorResults__m_setColorRange_1__pO__xColorRange (this p_colorRange)
     returning i64
     let this = (jI this)
     let p_colorRange = (jI p_colorRange)
@@ -90,8 +90,8 @@ fn ImageColorResults__m_getColorAverage_0 (this)
     returning i64
     let this = (jI this)
     return (ImageColorResults__uget_colorAverage this)
-# jsig ImageColorResults__m_setColorAverage_1__pO i64 i64 -> i64
-fn ImageColorResults__m_setColorAverage_1__pO (this p_colorAverage)
+# jsig ImageColorResults__m_setColorAverage_1__pO__xColorAverage i64 i64 -> i64
+fn ImageColorResults__m_setColorAverage_1__pO__xColorAverage (this p_colorAverage)
     returning i64
     let this = (jI this)
     let p_colorAverage = (jI p_colorAverage)

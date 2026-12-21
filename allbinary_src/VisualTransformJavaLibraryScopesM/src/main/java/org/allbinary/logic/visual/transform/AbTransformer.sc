@@ -63,16 +63,16 @@ fn AbTransformer__m_getTransformInfoInterface_0 (this)
     returning i64
     let this = (jI this)
     return (AbTransformer__uget_transformInfoInterface this)
-# jsig AbTransformer__m_setInputStream_1__pO i64 i64 -> i64
-fn AbTransformer__m_setInputStream_1__pO (this p_inputStream)
+# jsig AbTransformer__m_setInputStream_1__pO__xInputStream i64 i64 -> i64
+fn AbTransformer__m_setInputStream_1__pO__xInputStream (this p_inputStream)
     returning i64
     let this = (jI this)
     let p_inputStream = (jI p_inputStream)
     local l_inputStream : i64 = p_inputStream
     (AbTransformer__uset_inputStream this (deref l_inputStream))
     return 0:i64
-# jsig AbTransformer__m_setURIResolver_1__pO i64 i64 -> i64
-fn AbTransformer__m_setURIResolver_1__pO (this p_uriResolver)
+# jsig AbTransformer__m_setURIResolver_1__pO__xURIResolver i64 i64 -> i64
+fn AbTransformer__m_setURIResolver_1__pO__xURIResolver (this p_uriResolver)
     returning i64
     let this = (jI this)
     let p_uriResolver = (jI p_uriResolver)

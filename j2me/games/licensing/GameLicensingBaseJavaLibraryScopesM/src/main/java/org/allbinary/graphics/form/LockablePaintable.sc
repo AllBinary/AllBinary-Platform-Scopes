@@ -55,8 +55,8 @@ fn LockablePaintable__new_1 (p_lockedIndex)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig LockablePaintable__m_paint_4__pOIII i64 i64 i64 i64 i64 -> i64
-fn LockablePaintable__m_paint_4__pOIII (this p_graphics p_currentIndex p_x p_y)
+# jsig LockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int i64 i64 i64 i64 i64 -> i64
+fn LockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int (this p_graphics p_currentIndex p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -68,7 +68,7 @@ fn LockablePaintable__m_paint_4__pOIII (this p_graphics p_currentIndex p_x p_y)
     local l_x : i64 = p_x
     local l_y : i64 = p_y
     if (jt (jb ((jt (jm_isLocked_0 (LockedUtil__s_getInstance_0))) and (jt (jb ((deref l_currentIndex) >= (jm_getLockedIndex_0 this)))))))
-        (jm_paintXY_3__hOII (jm_getAnimation_0 this) (deref l_graphics) (deref l_x) (deref l_y))
+        (jm_paintXY_3__hOII__xGraphics_int_int (jm_getAnimation_0 this) (deref l_graphics) (deref l_x) (deref l_y))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;

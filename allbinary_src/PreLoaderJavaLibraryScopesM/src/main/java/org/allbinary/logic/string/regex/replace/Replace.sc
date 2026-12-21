@@ -60,7 +60,7 @@ fn Replace__init_2 (this p_key p_value)
     (Replace__uset_hashMap this (jm_createHashMap_0 (StdUtil__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_put_2__hAA (Replace__uget_hashMap this) (do (let ja1 = (jr_newArray 1:i64)) (jr_aput ja1 0:i64 (deref l_key)) ja1) (do (let ja2 = (jr_newArray 1:i64)) (jr_aput ja2 0:i64 (deref l_value)) ja2))
+    (jm_put_2__hAA__xStringA_StringA (Replace__uget_hashMap this) (do (let ja1 = (jr_newArray 1:i64)) (jr_aput ja1 0:i64 (deref l_key)) ja1) (do (let ja2 = (jr_newArray 1:i64)) (jr_aput ja2 0:i64 (deref l_value)) ja2))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -90,7 +90,7 @@ fn Replace__init_b_2 (this p_keys p_values)
     (Replace__uset_hashMap this (jm_createHashMap_0 (StdUtil__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_put_2__hAA (Replace__uget_hashMap this) (deref l_keys) (deref l_values))
+    (jm_put_2__hAA__xStringA_StringA (Replace__uget_hashMap this) (deref l_keys) (deref l_values))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -164,7 +164,7 @@ fn Replace__m_upTo_2__pSI (this p_replace p_total)
         l_keys = (jr_aget (deref l_keyArray) (deref l_index2))
         if ((deref jexc) != 0:i64)
             break;
-        l_values = (jm_get_1__hA (Replace__uget_hashMap this) (deref l_keys))
+        l_values = (jm_get_1__hA__xStringA (Replace__uget_hashMap this) (deref l_keys))
         if ((deref jexc) != 0:i64)
             break;
         local l_foundTotal : i64 = 0:i64
@@ -357,7 +357,7 @@ fn Replace__s_main_1__pA (p_args)
         (jm_setWebappPath_1__hS (deref l_appUrlGlobals) (jr_str "G:/mnt/bc/mydev/work/allbinary_src/ToolsJavaLibrary/tools"))
         if ((deref jexc) != 0:i64)
             break;
-        (URLGLOBALS__s_init_1__hO (deref l_appUrlGlobals))
+        (URLGLOBALS__s_init_1__hO__xAppUrlGlobals (deref l_appUrlGlobals))
         if ((deref jexc) != 0:i64)
             break;
         local l_testString : i64 = (jr_str "\"super gun\" big tank \"goodgunriflegun")

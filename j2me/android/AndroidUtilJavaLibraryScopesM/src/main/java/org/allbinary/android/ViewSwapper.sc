@@ -65,16 +65,16 @@ fn ViewSwapper__new_2 (p_activity p_rootViewId)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ViewSwapper__m_setMainViews_1__pA i64 i64 -> i64
-fn ViewSwapper__m_setMainViews_1__pA (this p_viewArray)
+# jsig ViewSwapper__m_setMainViews_1__pA__xViewA i64 i64 -> i64
+fn ViewSwapper__m_setMainViews_1__pA__xViewA (this p_viewArray)
     returning i64
     let this = (jI this)
     let p_viewArray = (jI p_viewArray)
     local l_viewArray : i64 = p_viewArray
     (ViewSwapper__uset_mainViewArray this (deref l_viewArray))
     return 0:i64
-# jsig ViewSwapper__m_setTopViewArray_1__pA i64 i64 -> i64
-fn ViewSwapper__m_setTopViewArray_1__pA (this p_topViewArray)
+# jsig ViewSwapper__m_setTopViewArray_1__pA__xViewA i64 i64 -> i64
+fn ViewSwapper__m_setTopViewArray_1__pA__xViewA (this p_topViewArray)
     returning i64
     let this = (jI this)
     let p_topViewArray = (jI p_topViewArray)

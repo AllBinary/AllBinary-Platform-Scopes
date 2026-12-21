@@ -70,7 +70,7 @@ fn InputAutomationTypeDefaultComboBoxModelFactory__s_getInstance_0 ()
         jfirst_N67200 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
-        (jm_addElement_1__hO (deref l_defaultComboBoxModel) (jr_aget (deref l_nameArray) (deref l_index)))
+        (jm_addElement_1__hO__xString (deref l_defaultComboBoxModel) (jr_aget (deref l_nameArray) (deref l_index)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

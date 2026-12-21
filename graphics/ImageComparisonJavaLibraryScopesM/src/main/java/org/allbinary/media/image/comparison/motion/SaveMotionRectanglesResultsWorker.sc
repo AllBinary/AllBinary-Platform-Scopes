@@ -62,26 +62,26 @@ fn SaveMotionRectanglesResultsWorker__m_getMotionRectanglesVector_0 (this)
     returning i64
     let this = (jI this)
     return (SaveMotionRectanglesResultsWorker__uget_motionRectanglesVector this)
-# jsig SaveMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO i64 i64 -> i64
-fn SaveMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO (this p_motionRectanglesResultsEvent)
+# jsig SaveMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO__xMotionRectanglesResultsEvent i64 i64 -> i64
+fn SaveMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO__xMotionRectanglesResultsEvent (this p_motionRectanglesResultsEvent)
     returning i64
     let this = (jI this)
     let p_motionRectanglesResultsEvent = (jI p_motionRectanglesResultsEvent)
     local l_motionRectanglesResultsEvent : i64 = p_motionRectanglesResultsEvent
-    (jm_add_1__hO (jm_getMotionRectanglesVector_0 this) (deref l_motionRectanglesResultsEvent))
+    (jm_add_1__hO__xMotionRectanglesResultsEvent (jm_getMotionRectanglesVector_0 this) (deref l_motionRectanglesResultsEvent))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_run_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig SaveMotionRectanglesResultsWorker__m_onEvent_1__pO i64 i64 -> i64
-fn SaveMotionRectanglesResultsWorker__m_onEvent_1__pO (this p_allBinaryEventObject)
+# jsig SaveMotionRectanglesResultsWorker__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn SaveMotionRectanglesResultsWorker__m_onEvent_1__pO__xAllBinaryEventObject (this p_allBinaryEventObject)
     returning i64
     let this = (jI this)
     let p_allBinaryEventObject = (jI p_allBinaryEventObject)
     local l_allBinaryEventObject : i64 = p_allBinaryEventObject
-    (jm_onMotionRectanglesImageComparisonResultsEvent_1__hO this (deref l_allBinaryEventObject))
+    (jm_onMotionRectanglesImageComparisonResultsEvent_1__hO__xMotionRectanglesResultsEvent this (deref l_allBinaryEventObject))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -124,7 +124,7 @@ fn SaveMotionRectanglesResultsWorker__m_run_0 (this)
         (jm_save_2__hOU (MotionRectanglesImageInputOutput__new_0) (deref l_motionRectangles) (jm_getFrame_0 (deref l_motionRectanglesResultsEvent)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_remove_1__hO (jm_getMotionRectanglesVector_0 this) (deref l_motionRectangles))
+        (jm_remove_1__hO__xMotionRectangles (jm_getMotionRectanglesVector_0 this) (deref l_motionRectangles))
         if ((deref jexc) != 0:i64)
             break;
         (jm_putF_3__hSOS (SaveMotionRectanglesResultsWorker__uget_logUtil this) (jr_concat (jgetf_ELAPSED (CommonLabels__s_getInstance_0)) (jr_strOfLong (jm_getElapsedTNT_0 (deref l_timeHelper)))) this (jgetf_RUN (SaveMotionRectanglesResultsWorker__uget_commonStrings this)))

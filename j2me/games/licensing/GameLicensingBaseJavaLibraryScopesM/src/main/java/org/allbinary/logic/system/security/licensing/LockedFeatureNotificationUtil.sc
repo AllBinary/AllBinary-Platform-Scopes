@@ -80,8 +80,8 @@ fn LockedFeatureNotificationUtil__m_fire_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig LockedFeatureNotificationUtil__m_fireWithColor_1__pO i64 i64 -> i64
-fn LockedFeatureNotificationUtil__m_fireWithColor_1__pO (this p_basicColor)
+# jsig LockedFeatureNotificationUtil__m_fireWithColor_1__pO__xBasicColor i64 i64 -> i64
+fn LockedFeatureNotificationUtil__m_fireWithColor_1__pO__xBasicColor (this p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)
@@ -89,7 +89,7 @@ fn LockedFeatureNotificationUtil__m_fireWithColor_1__pO (this p_basicColor)
     (jm_add_1__hU (PrimaryPlayerQueueFactory__s_getInstance_0) (ErrorSound__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setBasicColorP_1__hO (LockedFeatureNotificationUtil__uget_gameNotificationEvent this) (deref l_basicColor))
+    (jm_setBasicColorP_1__hO__xBasicColor (LockedFeatureNotificationUtil__uget_gameNotificationEvent this) (deref l_basicColor))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_fireEvent_1__hO (GameNotificationEventHandler__s_getInstance_0) (LockedFeatureNotificationUtil__uget_gameNotificationEvent this))

@@ -84,12 +84,12 @@ fn AddTaxValidationView__m_isValid_0 (this)
         if ((deref jexc) != 0:i64)
             break;
         local l_index : i64 = 0:i64
-        local jfirst_N75681 : bool = true
+        local jfirst_N76809 : bool = true
         loop ()
-            if (not (deref jfirst_N75681))
+            if (not (deref jfirst_N76809))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N75681 = false
+            jfirst_N76809 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             local l_aStreetAddress : i64 = (jm_get_1__hI (deref l_streetAddressList) (deref l_index))
@@ -149,12 +149,12 @@ fn AddTaxValidationView__m_validationInfo_0 (this)
         if ((deref jexc) != 0:i64)
             break;
         local l_index : i64 = 0:i64
-        local jfirst_N76638 : bool = true
+        local jfirst_N77766 : bool = true
         loop ()
-            if (not (deref jfirst_N76638))
+            if (not (deref jfirst_N77766))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N76638 = false
+            jfirst_N77766 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             local l_aStreetAddress : i64 = (jm_get_1__hI (deref l_streetAddressList) (deref l_index))
@@ -186,8 +186,8 @@ fn AddTaxValidationView__m_toValidationInfoDoc_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig AddTaxValidationView__m_toValidationInfoNode_1__pO i64 i64 -> i64
-fn AddTaxValidationView__m_toValidationInfoNode_1__pO (this p_document)
+# jsig AddTaxValidationView__m_toValidationInfoNode_1__pO__xDocument i64 i64 -> i64
+fn AddTaxValidationView__m_toValidationInfoNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)

@@ -62,7 +62,7 @@ fn HudGraphicsPosition__init_2 (this p_point p_anchor)
     (jm_setAnchor_1__hI this (deref l_anchor))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setPoint_1__hO this (deref l_point))
+    (jm_setPoint_1__hO__xGPoint this (deref l_point))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -95,8 +95,8 @@ fn HudGraphicsPosition__m_getPoint_0 (this)
     returning i64
     let this = (jI this)
     return (HudGraphicsPosition__uget_point this)
-# jsig HudGraphicsPosition__m_setPoint_1__pO i64 i64 -> i64
-fn HudGraphicsPosition__m_setPoint_1__pO (this p_point)
+# jsig HudGraphicsPosition__m_setPoint_1__pO__xGPoint i64 i64 -> i64
+fn HudGraphicsPosition__m_setPoint_1__pO__xGPoint (this p_point)
     returning i64
     let this = (jI this)
     let p_point = (jI p_point)

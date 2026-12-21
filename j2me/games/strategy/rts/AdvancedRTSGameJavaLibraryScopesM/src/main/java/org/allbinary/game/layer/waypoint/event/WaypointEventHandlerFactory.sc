@@ -75,12 +75,12 @@ fn WaypointEventHandlerFactory__s_removeAll_0 ()
     returning i64
     (WaypointEventHandlerFactory__clinit)
     local l_index : i64 = (ji ((jr_alen (WaypointEventHandlerFactory__sget_eventHandlerArray)) - 1:i64))
-    local jfirst_N67895 : bool = true
+    local jfirst_N69105 : bool = true
     loop ()
-        if (not (deref jfirst_N67895))
+        if (not (deref jfirst_N69105))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N67895 = false
+        jfirst_N69105 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         (jm_removeAllListeners_0 (jr_aget (WaypointEventHandlerFactory__sget_eventHandlerArray) (deref l_index)))

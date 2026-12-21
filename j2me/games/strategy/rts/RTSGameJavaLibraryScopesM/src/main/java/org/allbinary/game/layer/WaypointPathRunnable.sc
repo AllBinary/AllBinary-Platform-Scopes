@@ -70,7 +70,7 @@ fn WaypointPathRunnable__m_run_0 (this)
             if ((deref jexc) != 0:i64)
                 break;
             _;
-        (jm_setWaypointPathsList_1__hU (deref l_waypointBehavior) (jm_getPathsListRunnable_1__hO (jm_getWaypoint_0 (jm_getWaypointBehavior_0 (WaypointPathRunnable__uget_targetPathFindingLayer this))) (deref l_geographicMapCellPosition)))
+        (jm_setWaypointPathsList_1__hU (deref l_waypointBehavior) (jm_getPathsListRunnable_1__hO__xGeographicMapCellPosition (jm_getWaypoint_0 (jm_getWaypointBehavior_0 (WaypointPathRunnable__uget_targetPathFindingLayer this))) (deref l_geographicMapCellPosition)))
         if ((deref jexc) != 0:i64)
             break;
         (jm_end_1__hU (jm_getWaypointRunnableLogHelper_0 (WaypointPathRunnable__uget_pathFindingLayer this)) (WaypointPathRunnable__uget_pathFindingLayer this))

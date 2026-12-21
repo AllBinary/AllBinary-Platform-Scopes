@@ -46,8 +46,8 @@ fn NotificationBuilderAPI23__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig NotificationBuilderAPI23__m_build_5__pOOSOO i64 i64 i64 i64 i64 i64 -> i64
-fn NotificationBuilderAPI23__m_build_5__pOOSOO (this p_context p_command p_message p_integer p_pendingIntent)
+# jsig NotificationBuilderAPI23__m_build_5__pOOSOO__xContext_Command_String_Integer_PendingIntent i64 i64 i64 i64 i64 i64 -> i64
+fn NotificationBuilderAPI23__m_build_5__pOOSOO__xContext_Command_String_Integer_PendingIntent (this p_context p_command p_message p_integer p_pendingIntent)
     returning i64
     let this = (jI this)
     let p_context = (jI p_context)
@@ -60,7 +60,7 @@ fn NotificationBuilderAPI23__m_build_5__pOOSOO (this p_context p_command p_messa
     local l_message : i64 = p_message
     local l_integer : i64 = p_integer
     local l_pendingIntent : i64 = p_pendingIntent
-    local l_notification : i64 = (jm_build_0 (jm_setContentIntent_1__hO (jm_setContentText_1__hS (jm_setContentTitle_1__hS (jm_setWhen_1__hL (jm_setTicker_1__hS (jm_setSmallIcon_1__hI (Builder__new_1 (deref l_context)) (jm_intValue_0 (deref l_integer))) (deref l_message)) (System__s_currentTimeMillis_0)) (jm_getLabel_0 (deref l_command))) (deref l_message)) (deref l_pendingIntent)))
+    local l_notification : i64 = (jm_build_0 (jm_setContentIntent_1__hO__xPendingIntent (jm_setContentText_1__hS (jm_setContentTitle_1__hS (jm_setWhen_1__hL (jm_setTicker_1__hS (jm_setSmallIcon_1__hI (Builder__new_1 (deref l_context)) (jm_intValue_0 (deref l_integer))) (deref l_message)) (System__s_currentTimeMillis_0)) (jm_getLabel_0 (deref l_command))) (deref l_message)) (deref l_pendingIntent)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_notification)

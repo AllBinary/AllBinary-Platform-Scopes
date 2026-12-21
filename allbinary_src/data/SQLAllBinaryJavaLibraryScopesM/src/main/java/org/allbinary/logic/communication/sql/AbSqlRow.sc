@@ -106,8 +106,8 @@ fn AbSqlRow__m_getValue_1__pS (this p_value)
         return (jgetf_EMPTY_STRING (AbSqlRow__uget_stringUtil this))
     else
         return (deref l_value)
-# jsig AbSqlRow__m_updateWhere_3__pSSO i64 i64 i64 i64 -> i64
-fn AbSqlRow__m_updateWhere_3__pSSO (this p_key p_value p_updatedKeyValuePairs)
+# jsig AbSqlRow__m_updateWhere_3__pSSO__xString_String_HashMap i64 i64 i64 i64 -> i64
+fn AbSqlRow__m_updateWhere_3__pSSO__xString_String_HashMap (this p_key p_value p_updatedKeyValuePairs)
     returning i64
     let this = (jI this)
     let p_key = (jI p_key)
@@ -218,8 +218,8 @@ fn AbSqlRow__m_updateWhere_3__pSSO (this p_key p_value p_updatedKeyValuePairs)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AbSqlRow__m_updateWhere_2__pOO i64 i64 i64 -> i64
-fn AbSqlRow__m_updateWhere_2__pOO (this p_whereKeyValuePairs p_updatedKeyValuePairs)
+# jsig AbSqlRow__m_updateWhere_2__pOO__xHashMap_HashMap i64 i64 i64 -> i64
+fn AbSqlRow__m_updateWhere_2__pOO__xHashMap_HashMap (this p_whereKeyValuePairs p_updatedKeyValuePairs)
     returning i64
     let this = (jI this)
     let p_whereKeyValuePairs = (jI p_whereKeyValuePairs)
@@ -426,8 +426,8 @@ fn AbSqlRow__m_deleteWhere_2__pSS (this p_key p_value)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AbSqlRow__m_deleteWhere_1__pO i64 i64 -> i64
-fn AbSqlRow__m_deleteWhere_1__pO (this p_keysAndValues)
+# jsig AbSqlRow__m_deleteWhere_1__pO__xHashMap i64 i64 -> i64
+fn AbSqlRow__m_deleteWhere_1__pO__xHashMap (this p_keysAndValues)
     returning i64
     let this = (jI this)
     let p_keysAndValues = (jI p_keysAndValues)
@@ -514,8 +514,8 @@ fn AbSqlRow__m_deleteWhere_1__pO (this p_keysAndValues)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AbSqlRow__m_insert_1__pO i64 i64 -> i64
-fn AbSqlRow__m_insert_1__pO (this p_values)
+# jsig AbSqlRow__m_insert_1__pO__xBasicArrayList i64 i64 -> i64
+fn AbSqlRow__m_insert_1__pO__xBasicArrayList (this p_values)
     returning i64
     let this = (jI this)
     let p_values = (jI p_values)
@@ -542,7 +542,7 @@ fn AbSqlRow__m_insert_1__pO (this p_values)
             jfirst_N78403 = false
             if (not (jt (jb ((deref l_i) < (ji ((jm_size_0 (deref l_values)) - 1:i64))))))
                 break;
-            local l_value : i64 = (jm_getValue_1__hO this (jm_get_1__hI (deref l_values) (deref l_i)))
+            local l_value : i64 = (jm_getValue_1__hO__xString this (jm_get_1__hI (deref l_values) (deref l_i)))
             if ((deref jexc) != 0:i64)
                 break;
             l_value = (jm_all_1__hS (Replace__new_2 (jgetf_ESCAPE (AbSqlRow__uget_sqlStrings this)) (jgetf_DOUBLE_ESCAPE (AbSqlRow__uget_sqlStrings this))) (deref l_value))
@@ -557,7 +557,7 @@ fn AbSqlRow__m_insert_1__pO (this p_values)
             repeat;
         if ((deref jexc) != 0:i64)
             break;
-        local l_value : i64 = (jm_getValue_1__hO this (jm_get_1__hI (deref l_values) (ji ((jm_size_0 (deref l_values)) - 1:i64))))
+        local l_value : i64 = (jm_getValue_1__hO__xString this (jm_get_1__hI (deref l_values) (ji ((jm_size_0 (deref l_values)) - 1:i64))))
         if ((deref jexc) != 0:i64)
             break;
         l_value = (jm_all_1__hS (Replace__new_2 (jgetf_ESCAPE (AbSqlRow__uget_sqlStrings this)) (jgetf_DOUBLE_ESCAPE (AbSqlRow__uget_sqlStrings this))) (deref l_value))
@@ -593,8 +593,8 @@ fn AbSqlRow__m_insert_1__pO (this p_values)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AbSqlRow__m_getRow_1__pO i64 i64 -> i64
-fn AbSqlRow__m_getRow_1__pO (this p_keysAndValues)
+# jsig AbSqlRow__m_getRow_1__pO__xHashMap i64 i64 -> i64
+fn AbSqlRow__m_getRow_1__pO__xHashMap (this p_keysAndValues)
     returning i64
     let this = (jI this)
     let p_keysAndValues = (jI p_keysAndValues)
@@ -726,15 +726,15 @@ fn AbSqlRow__m_getRow_1__pO (this p_keysAndValues)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AbSqlRow__m_getRows_1__pO i64 i64 -> i64
-fn AbSqlRow__m_getRows_1__pO (this p_keysAndValues)
+# jsig AbSqlRow__m_getRows_1__pO__xHashMap i64 i64 -> i64
+fn AbSqlRow__m_getRows_1__pO__xHashMap (this p_keysAndValues)
     returning i64
     let this = (jI this)
     let p_keysAndValues = (jI p_keysAndValues)
     local l_keysAndValues : i64 = p_keysAndValues
-    return (jm_getRows_2__hOS this (deref l_keysAndValues) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)))
-# jsig AbSqlRow__m_getRows_2__pOS i64 i64 i64 -> i64
-fn AbSqlRow__m_getRows_2__pOS (this p_keysAndValues p_more)
+    return (jm_getRows_2__hOS__xHashMap_String this (deref l_keysAndValues) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)))
+# jsig AbSqlRow__m_getRows_2__pOS__xHashMap_String i64 i64 i64 -> i64
+fn AbSqlRow__m_getRows_2__pOS__xHashMap_String (this p_keysAndValues p_more)
     returning i64
     let this = (jI this)
     let p_keysAndValues = (jI p_keysAndValues)
@@ -853,7 +853,7 @@ fn AbSqlRow__m_getRows_2__pOS (this p_keysAndValues p_more)
                     if ((deref jexc) != 0:i64)
                         break;
                     _;
-                (jm_add_1__hO (deref l_rows) (deref l_result))
+                (jm_add_1__hO__xHashMap (deref l_rows) (deref l_result))
                 if ((deref jexc) != 0:i64)
                     break;
                 repeat;
@@ -939,7 +939,7 @@ fn AbSqlRow__m_getAllRows_0 (this)
                     if ((deref jexc) != 0:i64)
                         break;
                     _;
-                (jm_add_1__hO (deref l_rows) (deref l_result))
+                (jm_add_1__hO__xHashMap (deref l_rows) (deref l_result))
                 if ((deref jexc) != 0:i64)
                     break;
                 repeat;
@@ -960,8 +960,8 @@ fn AbSqlRow__m_getAllRows_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AbSqlRow__m_getRowsWhereBetween_4__pOSSS i64 i64 i64 i64 i64 -> i64
-fn AbSqlRow__m_getRowsWhereBetween_4__pOSSS (this p_whereKeyValuePairs p_betweenColumn p_smallest p_largest)
+# jsig AbSqlRow__m_getRowsWhereBetween_4__pOSSS__xHashMap_String_String_String i64 i64 i64 i64 i64 -> i64
+fn AbSqlRow__m_getRowsWhereBetween_4__pOSSS__xHashMap_String_String_String (this p_whereKeyValuePairs p_betweenColumn p_smallest p_largest)
     returning i64
     let this = (jI this)
     let p_whereKeyValuePairs = (jI p_whereKeyValuePairs)
@@ -1113,7 +1113,7 @@ fn AbSqlRow__m_getRowsWhereBetween_4__pOSSS (this p_whereKeyValuePairs p_between
                     if ((deref jexc) != 0:i64)
                         break;
                     _;
-                (jm_add_1__hO (deref l_rows) (deref l_result))
+                (jm_add_1__hO__xHashMap (deref l_rows) (deref l_result))
                 if ((deref jexc) != 0:i64)
                     break;
                 repeat;
@@ -1243,7 +1243,7 @@ fn AbSqlRow__m_getRowsWhereBetween_3__pSSS (this p_betweenColumn p_smallest p_la
                     if ((deref jexc) != 0:i64)
                         break;
                     _;
-                (jm_add_1__hO (deref l_rows) (deref l_result))
+                (jm_add_1__hO__xHashMap (deref l_rows) (deref l_result))
                 if ((deref jexc) != 0:i64)
                     break;
                 repeat;

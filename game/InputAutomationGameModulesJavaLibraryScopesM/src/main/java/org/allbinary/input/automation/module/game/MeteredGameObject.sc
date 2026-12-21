@@ -61,16 +61,16 @@ fn MeteredGameObject__init_4 (this p_bufferedImage p_minX p_maxX p_y)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (MeteredGameObject__initFields this)
-    (jm_setRatios_1__hA this (jr_newArray (jr_alen (deref l_bufferedImage))))
+    (jm_setRatios_1__hA__xDoubleA this (jr_newArray (jr_alen (deref l_bufferedImage))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setMinX_1__hO this (deref l_minX))
+    (jm_setMinX_1__hO__xInteger this (deref l_minX))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setMaxX_1__hO this (deref l_maxX))
+    (jm_setMaxX_1__hO__xInteger this (deref l_maxX))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setY_1__hO this (deref l_y))
+    (jm_setY_1__hO__xInteger this (deref l_y))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setSize_1__hU this (jlsub (deref l_maxX) (deref l_minX)))
@@ -214,8 +214,8 @@ fn MeteredGameObject__m_toString_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jm_toString_0 (deref l_stringBuffer))
-# jsig MeteredGameObject__m_setRatios_1__pA i64 i64 -> i64
-fn MeteredGameObject__m_setRatios_1__pA (this p_ratios)
+# jsig MeteredGameObject__m_setRatios_1__pA__xDoubleA i64 i64 -> i64
+fn MeteredGameObject__m_setRatios_1__pA__xDoubleA (this p_ratios)
     returning i64
     let this = (jI this)
     let p_ratios = (jI p_ratios)
@@ -227,8 +227,8 @@ fn MeteredGameObject__m_getMinX_0 (this)
     returning i64
     let this = (jI this)
     return (MeteredGameObject__uget_minX this)
-# jsig MeteredGameObject__m_setMinX_1__pO i64 i64 -> i64
-fn MeteredGameObject__m_setMinX_1__pO (this p_minX)
+# jsig MeteredGameObject__m_setMinX_1__pO__xInteger i64 i64 -> i64
+fn MeteredGameObject__m_setMinX_1__pO__xInteger (this p_minX)
     returning i64
     let this = (jI this)
     let p_minX = (jI p_minX)
@@ -240,8 +240,8 @@ fn MeteredGameObject__m_getMaxX_0 (this)
     returning i64
     let this = (jI this)
     return (MeteredGameObject__uget_maxX this)
-# jsig MeteredGameObject__m_setMaxX_1__pO i64 i64 -> i64
-fn MeteredGameObject__m_setMaxX_1__pO (this p_maxX)
+# jsig MeteredGameObject__m_setMaxX_1__pO__xInteger i64 i64 -> i64
+fn MeteredGameObject__m_setMaxX_1__pO__xInteger (this p_maxX)
     returning i64
     let this = (jI this)
     let p_maxX = (jI p_maxX)
@@ -253,8 +253,8 @@ fn MeteredGameObject__m_getY_0 (this)
     returning i64
     let this = (jI this)
     return (MeteredGameObject__uget_y this)
-# jsig MeteredGameObject__m_setY_1__pO i64 i64 -> i64
-fn MeteredGameObject__m_setY_1__pO (this p_y)
+# jsig MeteredGameObject__m_setY_1__pO__xInteger i64 i64 -> i64
+fn MeteredGameObject__m_setY_1__pO__xInteger (this p_y)
     returning i64
     let this = (jI this)
     let p_y = (jI p_y)
@@ -266,8 +266,8 @@ fn MeteredGameObject__m_getSize_0 (this)
     returning i64
     let this = (jI this)
     return (MeteredGameObject__uget_size this)
-# jsig MeteredGameObject__m_setSize_1__pO i64 i64 -> i64
-fn MeteredGameObject__m_setSize_1__pO (this p_size)
+# jsig MeteredGameObject__m_setSize_1__pO__xInteger i64 i64 -> i64
+fn MeteredGameObject__m_setSize_1__pO__xInteger (this p_size)
     returning i64
     let this = (jI this)
     let p_size = (jI p_size)

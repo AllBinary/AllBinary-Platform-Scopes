@@ -70,12 +70,12 @@ fn KeyboardInputAutomationProcessor__s_process_1__pO (p_keyActionScriptInputInte
         return 0:i64
     if (jt (jb ((jm_getDelayBetweenKeys_0 (deref l_keyActionScriptInputInterface)) == 0:i64)))
         local l_index : i64 = 0:i64
-        local jfirst_N70549 : bool = true
+        local jfirst_N70651 : bool = true
         loop ()
-            if (not (deref jfirst_N70549))
+            if (not (deref jfirst_N70651))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N70549 = false
+            jfirst_N70651 = false
             if (not (jt (jb ((deref l_index) < (jr_alen (jm_getKeyArray_0 (deref l_keyActionScriptInputInterface)))))))
                 break;
             if (jt (jm_isPress_0 (deref l_keyActionScriptInputInterface)))
@@ -90,12 +90,12 @@ fn KeyboardInputAutomationProcessor__s_process_1__pO (p_keyActionScriptInputInte
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_index : i64 = (ji ((jr_alen (jm_getKeyArray_0 (deref l_keyActionScriptInputInterface))) - 1:i64))
-        local jfirst_N70748 : bool = true
+        local jfirst_N70850 : bool = true
         loop ()
-            if (not (deref jfirst_N70748))
+            if (not (deref jfirst_N70850))
                 l_index = (ji ((deref l_index) - 1:i64))
                 _;
-            jfirst_N70748 = false
+            jfirst_N70850 = false
             if (not (jt (jb ((deref l_index) >= 0:i64))))
                 break;
             if (jt (jm_isRelease_0 (deref l_keyActionScriptInputInterface)))
@@ -109,12 +109,12 @@ fn KeyboardInputAutomationProcessor__s_process_1__pO (p_keyActionScriptInputInte
         _;
     else
         local l_index : i64 = 0:i64
-        local jfirst_N70090 : bool = true
+        local jfirst_N70192 : bool = true
         loop ()
-            if (not (deref jfirst_N70090))
+            if (not (deref jfirst_N70192))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N70090 = false
+            jfirst_N70192 = false
             if (not (jt (jb ((deref l_index) < (jr_alen (jm_getKeyArray_0 (deref l_keyActionScriptInputInterface)))))))
                 break;
             if (jt (jm_isPress_0 (deref l_keyActionScriptInputInterface)))

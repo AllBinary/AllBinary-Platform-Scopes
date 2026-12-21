@@ -61,8 +61,8 @@ fn BouncyCastleProvider__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BouncyCastleProvider__m_setParameter_2__pSO i64 i64 i64 -> i64
-fn BouncyCastleProvider__m_setParameter_2__pSO (this p_parameterName p_parameter)
+# jsig BouncyCastleProvider__m_setParameter_2__pSO__xString_Any i64 i64 i64 -> i64
+fn BouncyCastleProvider__m_setParameter_2__pSO__xString_Any (this p_parameterName p_parameter)
     returning i64
     let this = (jI this)
     let p_parameterName = (jI p_parameterName)

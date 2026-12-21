@@ -67,8 +67,8 @@ fn NullWriter__m_write_1__pI (this p_c)
     let p_c = (jI p_c)
     local l_c : i64 = p_c
     return 0:i64
-# jsig NullWriter__m_write_3__pAII i64 i64 i64 i64 -> i64
-fn NullWriter__m_write_3__pAII (this p_cbuf p_off p_len)
+# jsig NullWriter__m_write_3__pAII__xcharA_int_int i64 i64 i64 i64 -> i64
+fn NullWriter__m_write_3__pAII__xcharA_int_int (this p_cbuf p_off p_len)
     returning i64
     let this = (jI this)
     let p_cbuf = (jI p_cbuf)

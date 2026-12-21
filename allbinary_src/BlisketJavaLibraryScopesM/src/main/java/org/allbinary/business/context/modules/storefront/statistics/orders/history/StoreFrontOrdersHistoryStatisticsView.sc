@@ -52,8 +52,8 @@ fn StoreFrontOrdersHistoryStatisticsView__new_1 (p_storeFrontOrdersHistoryStatis
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig StoreFrontOrdersHistoryStatisticsView__m_toXmlNode_1__pO i64 i64 -> i64
-fn StoreFrontOrdersHistoryStatisticsView__m_toXmlNode_1__pO (this p_document)
+# jsig StoreFrontOrdersHistoryStatisticsView__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn StoreFrontOrdersHistoryStatisticsView__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -61,7 +61,7 @@ fn StoreFrontOrdersHistoryStatisticsView__m_toXmlNode_1__pO (this p_document)
     local l_hashMap : i64 = (jm_toHashMap_0 (StoreFrontOrdersHistoryStatisticsView__uget_storeFrontOrdersHistoryStatisticsInterface this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_node : i64 = (ModDomHelper__s_createNameValueNodes_3__hOSO (deref l_document) (jgetf_NAME (StoreFrontOrdersHistoryStatisticsData__s_getInstance_0)) (deref l_hashMap))
+    local l_node : i64 = (ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap (deref l_document) (jgetf_NAME (StoreFrontOrdersHistoryStatisticsData__s_getInstance_0)) (deref l_hashMap))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_node)

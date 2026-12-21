@@ -50,8 +50,8 @@ fn TopULayerBounds__new_1 (p_rectangle)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TopULayerBounds__m_visit_1__pO i64 i64 -> i64
-fn TopULayerBounds__m_visit_1__pO (this p_boundsVisitorInterface)
+# jsig TopULayerBounds__m_visit_1__pO__xBoundsVisitorInterface i64 i64 -> i64
+fn TopULayerBounds__m_visit_1__pO__xBoundsVisitorInterface (this p_boundsVisitorInterface)
     returning i64
     let this = (jI this)
     let p_boundsVisitorInterface = (jI p_boundsVisitorInterface)

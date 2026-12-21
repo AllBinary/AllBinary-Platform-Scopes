@@ -63,13 +63,13 @@ fn EditThemeValidationView__m_isValid_0 (this)
         local l_categoryFactoryInterface : i64 = (StoreThemeCategoryFactory__new_1 (jm_getTransformInfoInterface_0 this))
         if ((deref jexc) != 0:i64)
             break;
-        local l_categoryLoaderInterface : i64 = (CategoryLoaderFactory__s_getInstance_1__hO (deref l_categoryFactoryInterface))
+        local l_categoryLoaderInterface : i64 = (CategoryLoaderFactory__s_getInstance_1__hO__xCategoryFactoryInterface (deref l_categoryFactoryInterface))
         if ((deref jexc) != 0:i64)
             break;
         local l_rootStoreThemeCategoryInterface : i64 = (jm_getRootInstance_0 (deref l_categoryFactoryInterface))
         if ((deref jexc) != 0:i64)
             break;
-        local l_storeThemeCategoryInterface : i64 = (jm_getAll_1__hO (deref l_categoryLoaderInterface) (deref l_rootStoreThemeCategoryInterface))
+        local l_storeThemeCategoryInterface : i64 = (jm_getAll_1__hO__xCategoryInterface (deref l_categoryLoaderInterface) (deref l_rootStoreThemeCategoryInterface))
         if ((deref jexc) != 0:i64)
             break;
         (EditThemeValidationView__uset_validationInterface this (StoreThemeCategoryPathValidationView__new_1 (deref l_storeThemeCategoryInterface)))
@@ -82,10 +82,10 @@ fn EditThemeValidationView__m_isValid_0 (this)
         local l_document : i64 = (DomDocumentHelper__s_create_0)
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hU (deref l_document) (jm_toXmlNode_1__hO (deref l_domNodeInterface) (deref l_document)))
+        (jm_appendChild_1__hU (deref l_document) (jm_toXmlNode_1__hO__xDocument (deref l_domNodeInterface) (deref l_document)))
         if ((deref jexc) != 0:i64)
             break;
-        local l_documentString : i64 = (XmlDocumentHelper__s_toString_1__hO (deref l_document))
+        local l_documentString : i64 = (XmlDocumentHelper__s_toString_1__hO__xDocument (deref l_document))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_VIEWERROR (LogConfigTypeFactory__s_getInstance_0))))
@@ -138,8 +138,8 @@ fn EditThemeValidationView__m_toValidationInfoDoc_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig EditThemeValidationView__m_toValidationInfoNode_1__pO i64 i64 -> i64
-fn EditThemeValidationView__m_toValidationInfoNode_1__pO (this p_document)
+# jsig EditThemeValidationView__m_toValidationInfoNode_1__pO__xDocument i64 i64 -> i64
+fn EditThemeValidationView__m_toValidationInfoNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)

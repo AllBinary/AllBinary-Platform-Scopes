@@ -72,15 +72,15 @@ fn FileFactory__m_getInstance_1__pS (this p_filePath)
     let p_filePath = (jI p_filePath)
     local l_filePath : i64 = p_filePath
     return (AbFile__s_createAbFileFromRawPath_1__hS (deref l_filePath))
-# jsig FileFactory__m_getInstance_2__pOS i64 i64 i64 -> i64
-fn FileFactory__m_getInstance_2__pOS (this p_file p_childFilePath)
+# jsig FileFactory__m_getInstance_2__pOS__xAbFile_String i64 i64 i64 -> i64
+fn FileFactory__m_getInstance_2__pOS__xAbFile_String (this p_file p_childFilePath)
     returning i64
     let this = (jI this)
     let p_file = (jI p_file)
     let p_childFilePath = (jI p_childFilePath)
     local l_file : i64 = p_file
     local l_childFilePath : i64 = p_childFilePath
-    return (AbFile__s_createAbFileWithChild_2__hOS (deref l_file) (deref l_childFilePath))
+    return (AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String (deref l_file) (deref l_childFilePath))
 # jsig FileFactory__m_isFile_1__pS i64 i64 -> i64
 fn FileFactory__m_isFile_1__pS (this p_path)
     returning i64

@@ -91,23 +91,23 @@ fn FileUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig FileUtil__m_write_2__pOO i64 i64 i64 -> i64
-fn FileUtil__m_write_2__pOO (this p_inputStream p_file)
+# jsig FileUtil__m_write_2__pOO__xInputStream_AbFile i64 i64 i64 -> i64
+fn FileUtil__m_write_2__pOO__xInputStream_AbFile (this p_inputStream p_file)
     returning i64
     let this = (jI this)
     let p_inputStream = (jI p_inputStream)
     let p_file = (jI p_file)
     local l_inputStream : i64 = p_inputStream
     local l_file : i64 = p_file
-    local l_dataOutputStream : i64 = (jm_getInstanceForAbFile_1__hO (DataOutputStreamFactory__s_getInstance_0) (deref l_file))
+    local l_dataOutputStream : i64 = (jm_getInstanceForAbFile_1__hO__xAbFile (DataOutputStreamFactory__s_getInstance_0) (deref l_file))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_write_2__hOO this (deref l_inputStream) (deref l_dataOutputStream))
+    (jm_write_2__hOO__xInputStream_AbDataOutputStream this (deref l_inputStream) (deref l_dataOutputStream))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig FileUtil__m_write_2__pOO i64 i64 i64 -> i64
-fn FileUtil__m_write_2__pOO (this p_inputStream p_dataOutputStream)
+# jsig FileUtil__m_write_2__pOO__xInputStream_AbDataOutputStream i64 i64 i64 -> i64
+fn FileUtil__m_write_2__pOO__xInputStream_AbDataOutputStream (this p_inputStream p_dataOutputStream)
     returning i64
     let this = (jI this)
     let p_inputStream = (jI p_inputStream)
@@ -115,26 +115,26 @@ fn FileUtil__m_write_2__pOO (this p_inputStream p_dataOutputStream)
     local l_inputStream : i64 = p_inputStream
     local l_dataOutputStream : i64 = p_dataOutputStream
     loop ()
-        l_dataOutputStream = (jm_get_3__hOOA (StreamUtil__s_getInstance_0) (deref l_inputStream) (deref l_dataOutputStream) (jr_newArray 16384:i64))
+        l_dataOutputStream = (jm_get_3__hOOA__xInputStream_AbDataOutputStream_byteA (StreamUtil__s_getInstance_0) (deref l_inputStream) (deref l_dataOutputStream) (jr_newArray 16384:i64))
         if ((deref jexc) != 0:i64)
             break;
         (jm_flush_0 (deref l_dataOutputStream))
         if ((deref jexc) != 0:i64)
             break;
         break;
-    local jsave_N73292 : i64 = (deref jexc)
+    local jsave_N73412 : i64 = (deref jexc)
     jexc = 0:i64
-    (jm_close_1__hO (StreamUtil__s_getInstance_0) (deref l_dataOutputStream))
+    (jm_close_1__hO__xAbDataOutputStream (StreamUtil__s_getInstance_0) (deref l_dataOutputStream))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if ((deref jexc) == 0:i64)
-        jexc = (deref jsave_N73292)
+        jexc = (deref jsave_N73412)
         _;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig FileUtil__m_write_3__pOOA i64 i64 i64 i64 -> i64
-fn FileUtil__m_write_3__pOOA (this p_inputStream p_dataOutputStream p_buffer)
+# jsig FileUtil__m_write_3__pOOA__xInputStream_AbDataOutputStream_byteA i64 i64 i64 i64 -> i64
+fn FileUtil__m_write_3__pOOA__xInputStream_AbDataOutputStream_byteA (this p_inputStream p_dataOutputStream p_buffer)
     returning i64
     let this = (jI this)
     let p_inputStream = (jI p_inputStream)
@@ -144,26 +144,26 @@ fn FileUtil__m_write_3__pOOA (this p_inputStream p_dataOutputStream p_buffer)
     local l_dataOutputStream : i64 = p_dataOutputStream
     local l_buffer : i64 = p_buffer
     loop ()
-        l_dataOutputStream = (jm_get_3__hOOA (StreamUtil__s_getInstance_0) (deref l_inputStream) (deref l_dataOutputStream) (deref l_buffer))
+        l_dataOutputStream = (jm_get_3__hOOA__xInputStream_AbDataOutputStream_byteA (StreamUtil__s_getInstance_0) (deref l_inputStream) (deref l_dataOutputStream) (deref l_buffer))
         if ((deref jexc) != 0:i64)
             break;
         (jm_flush_0 (deref l_dataOutputStream))
         if ((deref jexc) != 0:i64)
             break;
         break;
-    local jsave_N73533 : i64 = (deref jexc)
+    local jsave_N73653 : i64 = (deref jexc)
     jexc = 0:i64
-    (jm_close_1__hO (StreamUtil__s_getInstance_0) (deref l_dataOutputStream))
+    (jm_close_1__hO__xAbDataOutputStream (StreamUtil__s_getInstance_0) (deref l_dataOutputStream))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if ((deref jexc) == 0:i64)
-        jexc = (deref jsave_N73533)
+        jexc = (deref jsave_N73653)
         _;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig FileUtil__m_copy_2__pOO i64 i64 i64 -> i64
-fn FileUtil__m_copy_2__pOO (this p_dataInputStream p_dataOutputStream)
+# jsig FileUtil__m_copy_2__pOO__xAbFileInputStream_AbDataOutputStream i64 i64 i64 -> i64
+fn FileUtil__m_copy_2__pOO__xAbFileInputStream_AbDataOutputStream (this p_dataInputStream p_dataOutputStream)
     returning i64
     let this = (jI this)
     let p_dataInputStream = (jI p_dataInputStream)
@@ -171,29 +171,29 @@ fn FileUtil__m_copy_2__pOO (this p_dataInputStream p_dataOutputStream)
     local l_dataInputStream : i64 = p_dataInputStream
     local l_dataOutputStream : i64 = p_dataOutputStream
     loop ()
-        l_dataOutputStream = (jm_get_3__hOOA (StreamUtil__s_getInstance_0) (deref l_dataInputStream) (deref l_dataOutputStream) (jr_newArray 16384:i64))
+        l_dataOutputStream = (jm_get_3__hOOA__xAbFileInputStream_AbDataOutputStream_byteA (StreamUtil__s_getInstance_0) (deref l_dataInputStream) (deref l_dataOutputStream) (jr_newArray 16384:i64))
         if ((deref jexc) != 0:i64)
             break;
         (jm_flush_0 (deref l_dataOutputStream))
         if ((deref jexc) != 0:i64)
             break;
         break;
-    local jsave_N73781 : i64 = (deref jexc)
+    local jsave_N73901 : i64 = (deref jexc)
     jexc = 0:i64
-    (jm_close_1__hO (StreamUtil__s_getInstance_0) (deref l_dataOutputStream))
+    (jm_close_1__hO__xAbDataOutputStream (StreamUtil__s_getInstance_0) (deref l_dataOutputStream))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_close_1__hO (StreamUtil__s_getInstance_0) (deref l_dataInputStream))
+    (jm_close_1__hO__xAbFileInputStream (StreamUtil__s_getInstance_0) (deref l_dataInputStream))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if ((deref jexc) == 0:i64)
-        jexc = (deref jsave_N73781)
+        jexc = (deref jsave_N73901)
         _;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig FileUtil__m_fixPath_4__pOOOS i64 i64 i64 i64 i64 -> i64
-fn FileUtil__m_fixPath_4__pOOOS (this p_file p_path p_realPath p_cloud)
+# jsig FileUtil__m_fixPath_4__pOOOS__xAbFile_AbPath_AbPath_String i64 i64 i64 i64 i64 -> i64
+fn FileUtil__m_fixPath_4__pOOOS__xAbFile_AbPath_AbPath_String (this p_file p_path p_realPath p_cloud)
     returning i64
     let this = (jI this)
     let p_file = (jI p_file)
@@ -216,7 +216,7 @@ fn FileUtil__m_fixPath_4__pOOOS (this p_file p_path p_realPath p_cloud)
     local l_fixedPath : i64 = (AbPath__new_2 (deref l_fixedPathString) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_create_1__hO (FileUtil__uget_directory this) (deref l_fixedPath))
+    (jm_create_1__hO__xAbPath (FileUtil__uget_directory this) (deref l_fixedPath))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_string : i64 = (jm_toFileSystemString_0 (deref l_fixedPath))
@@ -231,8 +231,8 @@ fn FileUtil__m_fixPath_4__pOOOS (this p_file p_path p_realPath p_cloud)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_outPath)
-# jsig FileUtil__m_copyToCloud_4__pOOOS i64 i64 i64 i64 i64 -> i64
-fn FileUtil__m_copyToCloud_4__pOOOS (this p_file p_path p_realPath p_cloud)
+# jsig FileUtil__m_copyToCloud_4__pOOOS__xAbFile_AbPath_AbPath_String i64 i64 i64 i64 i64 -> i64
+fn FileUtil__m_copyToCloud_4__pOOOS__xAbFile_AbPath_AbPath_String (this p_file p_path p_realPath p_cloud)
     returning i64
     let this = (jI this)
     let p_file = (jI p_file)
@@ -243,12 +243,12 @@ fn FileUtil__m_copyToCloud_4__pOOOS (this p_file p_path p_realPath p_cloud)
     local l_path : i64 = p_path
     local l_realPath : i64 = p_realPath
     local l_cloud : i64 = p_cloud
-    (jm_copyToCloud_6__hOOOSZZ this (deref l_file) (deref l_path) (deref l_realPath) (deref l_cloud) 0:i64 0:i64)
+    (jm_copyToCloud_6__hOOOSZZ__xAbFile_AbPath_AbPath_String_boolean_boolean this (deref l_file) (deref l_path) (deref l_realPath) (deref l_cloud) 0:i64 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig FileUtil__m_copyToCloud_6__pOOOSZZ i64 i64 i64 i64 i64 i64 i64 -> i64
-fn FileUtil__m_copyToCloud_6__pOOOSZZ (this p_file p_path p_realPath p_cloud p_overwriteNewer p_overwriteAll)
+# jsig FileUtil__m_copyToCloud_6__pOOOSZZ__xAbFile_AbPath_AbPath_String_boolean_boolean i64 i64 i64 i64 i64 i64 i64 -> i64
+fn FileUtil__m_copyToCloud_6__pOOOSZZ__xAbFile_AbPath_AbPath_String_boolean_boolean (this p_file p_path p_realPath p_cloud p_overwriteNewer p_overwriteAll)
     returning i64
     let this = (jI this)
     let p_file = (jI p_file)
@@ -264,13 +264,13 @@ fn FileUtil__m_copyToCloud_6__pOOOSZZ (this p_file p_path p_realPath p_cloud p_o
     local l_overwriteNewer : i64 = p_overwriteNewer
     local l_overwriteAll : i64 = p_overwriteAll
     loop ()
-        local l_outPath : i64 = (jm_fixPath_4__hOOOS this (deref l_file) (deref l_path) (deref l_realPath) (deref l_cloud))
+        local l_outPath : i64 = (jm_fixPath_4__hOOOS__xAbFile_AbPath_AbPath_String this (deref l_file) (deref l_path) (deref l_realPath) (deref l_cloud))
         if ((deref jexc) != 0:i64)
             break;
-        local l_outFile : i64 = (AbFile__s_createAbFileFromAbPath_1__hO (deref l_outPath))
+        local l_outFile : i64 = (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath (deref l_outPath))
         if ((deref jexc) != 0:i64)
             break;
-        if (jt (jnot (jm_copyPrepare_4__hOOZZ this (deref l_file) (deref l_outFile) (deref l_overwriteNewer) (deref l_overwriteAll))))
+        if (jt (jnot (jm_copyPrepare_4__hOOZZ__xAbFile_AbFile_boolean_boolean this (deref l_file) (deref l_outFile) (deref l_overwriteNewer) (deref l_overwriteAll))))
             return 0:i64
         else
             if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_FILE (FileUtil__uget_logConfigTypeFactory this))))
@@ -297,13 +297,13 @@ fn FileUtil__m_copyToCloud_6__pOOOSZZ (this p_file p_path p_realPath p_cloud p_o
                     break;
                 _;
             _;
-        local l_dataOutputStream : i64 = (jm_getInstanceForAbFile_1__hO (DataOutputStreamFactory__s_getInstance_0) (deref l_outFile))
+        local l_dataOutputStream : i64 = (jm_getInstanceForAbFile_1__hO__xAbFile (DataOutputStreamFactory__s_getInstance_0) (deref l_outFile))
         if ((deref jexc) != 0:i64)
             break;
         local l_fileInputStream : i64 = (AbFileLocalInputStream__new_1 (deref l_file))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_copy_2__hOO this (deref l_fileInputStream) (deref l_dataOutputStream))
+        (jm_copy_2__hOO__xAbFileInputStream_AbDataOutputStream this (deref l_fileInputStream) (deref l_dataOutputStream))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -334,20 +334,20 @@ fn FileUtil__m_copyToCloud_6__pOOOSZZ (this p_file p_path p_realPath p_cloud p_o
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig FileUtil__m_copyToCloud_2__pOO i64 i64 i64 -> i64
-fn FileUtil__m_copyToCloud_2__pOO (this p_file p_outFile)
+# jsig FileUtil__m_copyToCloud_2__pOO__xAbFile_AbFile i64 i64 i64 -> i64
+fn FileUtil__m_copyToCloud_2__pOO__xAbFile_AbFile (this p_file p_outFile)
     returning i64
     let this = (jI this)
     let p_file = (jI p_file)
     let p_outFile = (jI p_outFile)
     local l_file : i64 = p_file
     local l_outFile : i64 = p_outFile
-    (jm_copyToCloud_4__hOOZZ this (deref l_file) (deref l_outFile) 0:i64 0:i64)
+    (jm_copyToCloud_4__hOOZZ__xAbFile_AbFile_boolean_boolean this (deref l_file) (deref l_outFile) 0:i64 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig FileUtil__m_copyToCloud_4__pOOZZ i64 i64 i64 i64 i64 -> i64
-fn FileUtil__m_copyToCloud_4__pOOZZ (this p_file p_outFile p_overwriteNewer p_overwriteAll)
+# jsig FileUtil__m_copyToCloud_4__pOOZZ__xAbFile_AbFile_boolean_boolean i64 i64 i64 i64 i64 -> i64
+fn FileUtil__m_copyToCloud_4__pOOZZ__xAbFile_AbFile_boolean_boolean (this p_file p_outFile p_overwriteNewer p_overwriteAll)
     returning i64
     let this = (jI this)
     let p_file = (jI p_file)
@@ -362,7 +362,7 @@ fn FileUtil__m_copyToCloud_4__pOOZZ (this p_file p_outFile p_overwriteNewer p_ov
         local l_stringBuffer : i64 = (StringMaker__new_0)
         if ((deref jexc) != 0:i64)
             break;
-        if (jt (jnot (jm_copyPrepare_4__hOOZZ this (deref l_file) (deref l_outFile) (deref l_overwriteNewer) (deref l_overwriteAll))))
+        if (jt (jnot (jm_copyPrepare_4__hOOZZ__xAbFile_AbFile_boolean_boolean this (deref l_file) (deref l_outFile) (deref l_overwriteNewer) (deref l_overwriteAll))))
             return 0:i64
         else
             if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_FILE (FileUtil__uget_logConfigTypeFactory this))))
@@ -389,13 +389,13 @@ fn FileUtil__m_copyToCloud_4__pOOZZ (this p_file p_outFile p_overwriteNewer p_ov
                     break;
                 _;
             _;
-        local l_dataOutputStream : i64 = (jm_getInstanceForAbFile_1__hO (DataOutputStreamFactory__s_getInstance_0) (deref l_outFile))
+        local l_dataOutputStream : i64 = (jm_getInstanceForAbFile_1__hO__xAbFile (DataOutputStreamFactory__s_getInstance_0) (deref l_outFile))
         if ((deref jexc) != 0:i64)
             break;
         local l_fileInputStream : i64 = (AbFileLocalInputStream__new_1 (deref l_file))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_copy_2__hOO this (deref l_fileInputStream) (deref l_dataOutputStream))
+        (jm_copy_2__hOO__xAbFileInputStream_AbDataOutputStream this (deref l_fileInputStream) (deref l_dataOutputStream))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -426,8 +426,8 @@ fn FileUtil__m_copyToCloud_4__pOOZZ (this p_file p_outFile p_overwriteNewer p_ov
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig FileUtil__m_copyPrepare_4__pOOZZ i64 i64 i64 i64 i64 -> i64
-fn FileUtil__m_copyPrepare_4__pOOZZ (this p_fromFile p_toFile p_overwriteNewer p_overwriteAll)
+# jsig FileUtil__m_copyPrepare_4__pOOZZ__xAbFile_AbFile_boolean_boolean i64 i64 i64 i64 i64 -> i64
+fn FileUtil__m_copyPrepare_4__pOOZZ__xAbFile_AbFile_boolean_boolean (this p_fromFile p_toFile p_overwriteNewer p_overwriteAll)
     returning i64
     let this = (jI this)
     let p_fromFile = (jI p_fromFile)
@@ -533,20 +533,20 @@ fn FileUtil__m_copyPrepare_4__pOOZZ (this p_fromFile p_toFile p_overwriteNewer p
             return 0:i64
         _;
     return 1:i64
-# jsig FileUtil__m_copyFile_2__pOO i64 i64 i64 -> i64
-fn FileUtil__m_copyFile_2__pOO (this p_fromFile p_toFile)
+# jsig FileUtil__m_copyFile_2__pOO__xAbFile_AbFile i64 i64 i64 -> i64
+fn FileUtil__m_copyFile_2__pOO__xAbFile_AbFile (this p_fromFile p_toFile)
     returning i64
     let this = (jI this)
     let p_fromFile = (jI p_fromFile)
     let p_toFile = (jI p_toFile)
     local l_fromFile : i64 = p_fromFile
     local l_toFile : i64 = p_toFile
-    (jm_copyFile_4__hOOZZ this (deref l_fromFile) (deref l_toFile) 0:i64 0:i64)
+    (jm_copyFile_4__hOOZZ__xAbFile_AbFile_boolean_boolean this (deref l_fromFile) (deref l_toFile) 0:i64 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig FileUtil__m_copyFile_4__pOOZZ i64 i64 i64 i64 i64 -> i64
-fn FileUtil__m_copyFile_4__pOOZZ (this p_fromFile p_toFile p_overwriteNewer p_overwriteAll)
+# jsig FileUtil__m_copyFile_4__pOOZZ__xAbFile_AbFile_boolean_boolean i64 i64 i64 i64 i64 -> i64
+fn FileUtil__m_copyFile_4__pOOZZ__xAbFile_AbFile_boolean_boolean (this p_fromFile p_toFile p_overwriteNewer p_overwriteAll)
     returning i64
     let this = (jI this)
     let p_fromFile = (jI p_fromFile)
@@ -584,15 +584,15 @@ fn FileUtil__m_copyFile_4__pOOZZ (this p_fromFile p_toFile p_overwriteNewer p_ov
             if ((deref jexc) != 0:i64)
                 break;
             _;
-        if (jt (jnot (jm_copyPrepare_4__hOOZZ this (deref l_fromFile) (deref l_toFile) (deref l_overwriteNewer) (deref l_overwriteAll))))
+        if (jt (jnot (jm_copyPrepare_4__hOOZZ__xAbFile_AbFile_boolean_boolean this (deref l_fromFile) (deref l_toFile) (deref l_overwriteNewer) (deref l_overwriteAll))))
             return 0:i64
-        local l_dataOutputStream : i64 = (jm_getInstanceForAbFile_1__hO (DataOutputStreamFactory__s_getInstance_0) (deref l_toFile))
+        local l_dataOutputStream : i64 = (jm_getInstanceForAbFile_1__hO__xAbFile (DataOutputStreamFactory__s_getInstance_0) (deref l_toFile))
         if ((deref jexc) != 0:i64)
             break;
-        local l_fileInputStream : i64 = (AbFileInputStream__s_createFromAbFile_1__hO (deref l_fromFile))
+        local l_fileInputStream : i64 = (AbFileInputStream__s_createFromAbFile_1__hO__xAbFile (deref l_fromFile))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_copy_2__hOO this (deref l_fileInputStream) (deref l_dataOutputStream))
+        (jm_copy_2__hOO__xAbFileInputStream_AbDataOutputStream this (deref l_fileInputStream) (deref l_dataOutputStream))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -655,8 +655,8 @@ fn FileUtil__s_getNewDirectory_1__pO (p_fromFile)
             return 0:i64
         _;
     return (jm_substring_2__hII (deref l_newDirectory) (deref l_lastIndex) (jm_length_0 (deref l_newDirectory)))
-# jsig FileUtil__m_copyDirectoryPortion_6__pOOZZII i64 i64 i64 i64 i64 i64 i64 -> i64
-fn FileUtil__m_copyDirectoryPortion_6__pOOZZII (this p_fromDirectoryAbPath p_toDirectoryAbPath p_overwriteNewer p_overwriteAll p_current p_total)
+# jsig FileUtil__m_copyDirectoryPortion_6__pOOZZII__xAbPath_AbPath_boolean_boolean_int_int i64 i64 i64 i64 i64 i64 i64 -> i64
+fn FileUtil__m_copyDirectoryPortion_6__pOOZZII__xAbPath_AbPath_boolean_boolean_int_int (this p_fromDirectoryAbPath p_toDirectoryAbPath p_overwriteNewer p_overwriteAll p_current p_total)
     returning i64
     let this = (jI this)
     let p_fromDirectoryAbPath = (jI p_fromDirectoryAbPath)
@@ -671,7 +671,7 @@ fn FileUtil__m_copyDirectoryPortion_6__pOOZZII (this p_fromDirectoryAbPath p_toD
     local l_overwriteAll : i64 = p_overwriteAll
     local l_current : i64 = p_current
     local l_total : i64 = p_total
-    local l_file : i64 = (AbFile__s_createAbFileFromAbPath_1__hO (deref l_fromDirectoryAbPath))
+    local l_file : i64 = (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath (deref l_fromDirectoryAbPath))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jnot (jm_isDirectory_0 (deref l_file))))
@@ -679,7 +679,7 @@ fn FileUtil__m_copyDirectoryPortion_6__pOOZZII (this p_fromDirectoryAbPath p_toD
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    local l_fileList : i64 = (jm_search_2__hOZ (FileUtil__uget_directory this) (deref l_file) 1:i64)
+    local l_fileList : i64 = (jm_search_2__hOZ__xAbFile_boolean (FileUtil__uget_directory this) (deref l_file) 1:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_size : i64 = (jm_size_0 (deref l_fileList))
@@ -725,12 +725,12 @@ fn FileUtil__m_copyDirectoryPortion_6__pOOZZII (this p_fromDirectoryAbPath p_toD
         _;
     local l_nextFile : i64 = 0:i64
     local l_index : i64 = (deref l_start)
-    local jfirst_N80906 : bool = true
+    local jfirst_N81026 : bool = true
     loop ()
-        if (not (deref jfirst_N80906))
+        if (not (deref jfirst_N81026))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N80906 = false
+        jfirst_N81026 = false
         if (not (jt (jb ((deref l_index) < (deref l_end)))))
             break;
         l_nextFile = (jm_get_1__hI (deref l_fileList) (deref l_index))
@@ -753,10 +753,10 @@ fn FileUtil__m_copyDirectoryPortion_6__pOOZZII (this p_fromDirectoryAbPath p_toD
             local l_newPath : i64 = (jr_concat (jm_toFileSystemString_0 (deref l_toDirectoryAbPath)) (jm_substring_1__hI (deref l_path) (deref l_beginIndex)))
             if ((deref jexc) != 0:i64)
                 break;
-            local l_toFile : i64 = (AbFile__s_createAbFileFromAbPath_1__hO (AbPath__new_2 (deref l_newPath) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))))
+            local l_toFile : i64 = (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath (AbPath__new_2 (deref l_newPath) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_copyFile_4__hOOZZ this (deref l_nextFile) (deref l_toFile) (deref l_overwriteNewer) (deref l_overwriteAll))
+            (jm_copyFile_4__hOOZZ__xAbFile_AbFile_boolean_boolean this (deref l_nextFile) (deref l_toFile) (deref l_overwriteNewer) (deref l_overwriteAll))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -764,8 +764,8 @@ fn FileUtil__m_copyDirectoryPortion_6__pOOZZII (this p_fromDirectoryAbPath p_toD
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig FileUtil__m_copyDirectory_2__pOO i64 i64 i64 -> i64
-fn FileUtil__m_copyDirectory_2__pOO (this p_fromFile p_to)
+# jsig FileUtil__m_copyDirectory_2__pOO__xAbFile_AbFile i64 i64 i64 -> i64
+fn FileUtil__m_copyDirectory_2__pOO__xAbFile_AbFile (this p_fromFile p_to)
     returning i64
     let this = (jI this)
     let p_fromFile = (jI p_fromFile)
@@ -793,13 +793,13 @@ fn FileUtil__m_copyDirectory_2__pOO (this p_fromFile p_to)
             if ((deref jexc) != 0:i64)
                 break;
             _;
-        local l_newDirectory : i64 = (FileUtil__s_getNewDirectory_1__hO (deref l_fromFile))
+        local l_newDirectory : i64 = (FileUtil__s_getNewDirectory_1__hO__xAbFile (deref l_fromFile))
         if ((deref jexc) != 0:i64)
             break;
         local l_newDirectoryAbPath : i64 = (AbPath__new_2 (jr_concat (jr_concat (jm_getPath_0 (deref l_to)) (jgetf_SEPARATOR (AbPathData__s_getInstance_0))) (deref l_newDirectory)) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)))
         if ((deref jexc) != 0:i64)
             break;
-        if (jt (jnot (jm_create_1__hO (FileUtil__uget_directory this) (deref l_newDirectoryAbPath))))
+        if (jt (jnot (jm_create_1__hO__xAbPath (FileUtil__uget_directory this) (deref l_newDirectoryAbPath))))
             (jthrow (Exception__new_1 (jr_concat (jr_str "Failed to create directory: ") (jr_strOf (deref l_newDirectoryAbPath)))))
             if ((deref jexc) != 0:i64)
                 break;
@@ -836,12 +836,12 @@ fn FileUtil__m_copyDirectory_2__pOO (this p_fromFile p_to)
             _;
         local l_file : i64 = 0:i64
         local l_index : i64 = 0:i64
-        local jfirst_N82824 : bool = true
+        local jfirst_N82944 : bool = true
         loop ()
-            if (not (deref jfirst_N82824))
+            if (not (deref jfirst_N82944))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N82824 = false
+            jfirst_N82944 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             l_file = (jr_aget (deref l_fileArray) (deref l_index))
@@ -854,7 +854,7 @@ fn FileUtil__m_copyDirectory_2__pOO (this p_fromFile p_to)
                 _;
             else
                 if (jt (jm_isDirectory_0 (deref l_file)))
-                    (jm_copyDirectory_2__hOU this (deref l_file) (AbFile__s_createAbFileFromAbPath_1__hO (deref l_newDirectoryAbPath)))
+                    (jm_copyDirectory_2__hOU this (deref l_file) (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath (deref l_newDirectoryAbPath)))
                     if ((deref jexc) != 0:i64)
                         break;
                     _;
@@ -898,8 +898,8 @@ fn FileUtil__m_copyDirectory_2__pOO (this p_fromFile p_to)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig FileUtil__m_copy_2__pOO i64 i64 i64 -> i64
-fn FileUtil__m_copy_2__pOO (this p_fromAbPath p_to)
+# jsig FileUtil__m_copy_2__pOO__xAbPath_AbPath i64 i64 i64 -> i64
+fn FileUtil__m_copy_2__pOO__xAbPath_AbPath (this p_fromAbPath p_to)
     returning i64
     let this = (jI this)
     let p_fromAbPath = (jI p_fromAbPath)
@@ -938,18 +938,18 @@ fn FileUtil__m_copy_2__pOO (this p_fromAbPath p_to)
             if ((deref jexc) != 0:i64)
                 break;
             _;
-        local l_fromLocationFile : i64 = (AbFile__s_createAbFileFromAbPath_1__hO (deref l_fromAbPath))
+        local l_fromLocationFile : i64 = (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath (deref l_fromAbPath))
         if ((deref jexc) != 0:i64)
             break;
-        local l_toLocationFile : i64 = (AbFile__s_createAbFileFromAbPath_1__hO (deref l_to))
+        local l_toLocationFile : i64 = (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath (deref l_to))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_isFile_0 (deref l_fromLocationFile)))
             if (jt (jm_isDirectory_0 (deref l_toLocationFile)))
-                local l_file : i64 = (AbFile__s_createAbFileWithChild_2__hOS (deref l_toLocationFile) (jm_getName_0 (deref l_fromLocationFile)))
+                local l_file : i64 = (AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String (deref l_toLocationFile) (jm_getName_0 (deref l_fromLocationFile)))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_copyFile_2__hOO this (deref l_fromLocationFile) (deref l_file))
+                (jm_copyFile_2__hOO__xAbFile_AbFile this (deref l_fromLocationFile) (deref l_file))
                 if ((deref jexc) != 0:i64)
                     break;
                 if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_FILE (FileUtil__uget_logConfigTypeFactory this))))
@@ -980,7 +980,7 @@ fn FileUtil__m_copy_2__pOO (this p_fromAbPath p_to)
                     _;
                 _;
             else
-                (jm_copyFile_2__hOO this (deref l_fromLocationFile) (deref l_toLocationFile))
+                (jm_copyFile_2__hOO__xAbFile_AbFile this (deref l_fromLocationFile) (deref l_toLocationFile))
                 if ((deref jexc) != 0:i64)
                     break;
                 if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_FILE (FileUtil__uget_logConfigTypeFactory this))))
@@ -1020,28 +1020,28 @@ fn FileUtil__m_copy_2__pOO (this p_fromAbPath p_to)
                     if ((deref jexc) != 0:i64)
                         break;
                     local l_index : i64 = 0:i64
-                    local jfirst_N84714 : bool = true
+                    local jfirst_N84834 : bool = true
                     loop ()
-                        if (not (deref jfirst_N84714))
+                        if (not (deref jfirst_N84834))
                             l_index = (ji ((deref l_index) + 1:i64))
                             _;
-                        jfirst_N84714 = false
+                        jfirst_N84834 = false
                         if (not (jt (jb ((deref l_index) < (jr_alen (deref l_fileArray))))))
                             break;
                         local l_file : i64 = (jr_aget (deref l_fileArray) (deref l_index))
                         if ((deref jexc) != 0:i64)
                             break;
                         if (jt (jm_isFile_0 (deref l_file)))
-                            local l_aFile : i64 = (AbFile__s_createAbFileWithChild_2__hOS (deref l_toLocationFile) (jm_getName_0 (deref l_file)))
+                            local l_aFile : i64 = (AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String (deref l_toLocationFile) (jm_getName_0 (deref l_file)))
                             if ((deref jexc) != 0:i64)
                                 break;
-                            (jm_copyFile_2__hOO this (deref l_file) (deref l_aFile))
+                            (jm_copyFile_2__hOO__xAbFile_AbFile this (deref l_file) (deref l_aFile))
                             if ((deref jexc) != 0:i64)
                                 break;
                             _;
                         else
                             if (jt (jm_isDirectory_0 (deref l_file)))
-                                (jm_copyDirectory_2__hOO this (deref l_file) (deref l_toLocationFile))
+                                (jm_copyDirectory_2__hOO__xAbFile_AbFile this (deref l_file) (deref l_toLocationFile))
                                 if ((deref jexc) != 0:i64)
                                     break;
                                 _;
@@ -1066,7 +1066,7 @@ fn FileUtil__m_copy_2__pOO (this p_fromAbPath p_to)
                         if ((deref jexc) != 0:i64)
                             break;
                         _;
-                    (jm_copyDirectory_2__hOO this (deref l_fromLocationFile) (deref l_toLocationFile))
+                    (jm_copyDirectory_2__hOO__xAbFile_AbFile this (deref l_fromLocationFile) (deref l_toLocationFile))
                     if ((deref jexc) != 0:i64)
                         break;
                     if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_FILE (FileUtil__uget_logConfigTypeFactory this))))
@@ -1108,8 +1108,8 @@ fn FileUtil__m_copy_2__pOO (this p_fromAbPath p_to)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig FileUtil__m_shouldSkip_2__pOA i64 i64 i64 -> i64
-fn FileUtil__m_shouldSkip_2__pOA (this p_file p_skipFiles)
+# jsig FileUtil__m_shouldSkip_2__pOA__xAbFile_StringA i64 i64 i64 -> i64
+fn FileUtil__m_shouldSkip_2__pOA__xAbFile_StringA (this p_file p_skipFiles)
     returning i64
     let this = (jI this)
     let p_file = (jI p_file)
@@ -1119,12 +1119,12 @@ fn FileUtil__m_shouldSkip_2__pOA (this p_file p_skipFiles)
     local l_size : i64 = (jr_alen (deref l_skipFiles))
     local l_skipFile : i64 = 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N86563 : bool = true
+    local jfirst_N86683 : bool = true
     loop ()
-        if (not (deref jfirst_N86563))
+        if (not (deref jfirst_N86683))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N86563 = false
+        jfirst_N86683 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_skipFile = (jr_aget (deref l_skipFiles) (deref l_index))
@@ -1165,19 +1165,19 @@ fn FileUtil__m_write_2__pSS (this p_filePath p_string)
         if ((deref jexc) != 0:i64)
             break;
         break;
-    local jsave_N86975 : i64 = (deref jexc)
+    local jsave_N87095 : i64 = (deref jexc)
     jexc = 0:i64
-    (jm_close_1__hO (StreamUtil__s_getInstance_0) (deref l_dataOutputStream))
+    (jm_close_1__hO__xAbDataOutputStream (StreamUtil__s_getInstance_0) (deref l_dataOutputStream))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if ((deref jexc) == 0:i64)
-        jexc = (deref jsave_N86975)
+        jexc = (deref jsave_N87095)
         _;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig FileUtil__m_loadFileAsList_3__pOIA i64 i64 i64 i64 -> i64
-fn FileUtil__m_loadFileAsList_3__pOIA (this p_file p_max p_byteArray1)
+# jsig FileUtil__m_loadFileAsList_3__pOIA__xAbFile_int_byteA i64 i64 i64 i64 -> i64
+fn FileUtil__m_loadFileAsList_3__pOIA__xAbFile_int_byteA (this p_file p_max p_byteArray1)
     returning i64
     let this = (jI this)
     let p_file = (jI p_file)
@@ -1186,5 +1186,5 @@ fn FileUtil__m_loadFileAsList_3__pOIA (this p_file p_max p_byteArray1)
     local l_file : i64 = p_file
     local l_max : i64 = p_max
     local l_byteArray1 : i64 = p_byteArray1
-    return (jm_loadFileAsList_3__hOIA (FileUtil2__s_getInstance_0) (deref l_file) (deref l_max) (deref l_byteArray1))
+    return (jm_loadFileAsList_3__hOIA__xAbFile_int_byteA (FileUtil2__s_getInstance_0) (deref l_file) (deref l_max) (deref l_byteArray1))
 

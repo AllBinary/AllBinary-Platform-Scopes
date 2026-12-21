@@ -50,8 +50,8 @@ fn SourceCollisionHelper__new_1 (p_layerInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig SourceCollisionHelper__m_isCollidable_1__pO i64 i64 -> i64
-fn SourceCollisionHelper__m_isCollidable_1__pO (this p_layerInterface)
+# jsig SourceCollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer i64 i64 -> i64
+fn SourceCollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer (this p_layerInterface)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)

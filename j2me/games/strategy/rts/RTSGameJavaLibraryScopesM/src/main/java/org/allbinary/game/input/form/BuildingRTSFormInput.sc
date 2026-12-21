@@ -91,13 +91,13 @@ fn BuildingRTSFormInput__new_2 (p_groupInterface p_isUnitProducer)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO i64 i64 -> i64
-fn BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO (this p_allBinaryGameLayerManager)
+# jsig BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager i64 i64 -> i64
+fn BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this p_allBinaryGameLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryGameLayerManager = (jI p_allBinaryGameLayerManager)
     local l_allBinaryGameLayerManager : i64 = p_allBinaryGameLayerManager
-    (RTSFormInput__m_setAllBinaryGameLayerManager_1__hO this (deref l_allBinaryGameLayerManager))
+    (RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager this (deref l_allBinaryGameLayerManager))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_geographicMapCompositeInterface : i64 = (deref l_allBinaryGameLayerManager)
@@ -132,8 +132,8 @@ fn BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO (this p_allBinaryG
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BuildingRTSFormInput__m_processGameSpecific_5__pOOOOI i64 i64 i64 i64 i64 i64 -> i64
-fn BuildingRTSFormInput__m_processGameSpecific_5__pOOOOI (this p_associatedRtsLayer p_rtsPlayerLayerInterface p_layerManager p_item p_itemIndex)
+# jsig BuildingRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int i64 i64 i64 i64 i64 i64 -> i64
+fn BuildingRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int (this p_associatedRtsLayer p_rtsPlayerLayerInterface p_layerManager p_item p_itemIndex)
     returning i64
     let this = (jI this)
     let p_associatedRtsLayer = (jI p_associatedRtsLayer)
@@ -146,10 +146,10 @@ fn BuildingRTSFormInput__m_processGameSpecific_5__pOOOOI (this p_associatedRtsLa
     local l_layerManager : i64 = p_layerManager
     local l_item : i64 = p_item
     local l_itemIndex : i64 = p_itemIndex
-    (RTSFormInput__m_process_1__hO this (deref l_layerManager))
+    (RTSFormInput__m_process_1__hO__xAllBinaryLayerManager this (deref l_layerManager))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_buildFromMotionInput_4__hOOOI this (deref l_rtsPlayerLayerInterface) (deref l_layerManager) (deref l_item) (deref l_itemIndex))
+    (jm_buildFromMotionInput_4__hOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int this (deref l_rtsPlayerLayerInterface) (deref l_layerManager) (deref l_item) (deref l_itemIndex))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -158,8 +158,8 @@ fn BuildingRTSFormInput__m_isPositionBlocked_0 (this)
     returning i64
     let this = (jI this)
     return (jm_isCellPositionWithDrop_1__hU (BuildingRTSFormInput__uget_dropCellPositionHistory this) (jm_getSelectedGeographicCellPosition_0 this))
-# jsig BuildingRTSFormInput__m_isDemoLocked_1__pO i64 i64 -> i64
-fn BuildingRTSFormInput__m_isDemoLocked_1__pO (this p_item)
+# jsig BuildingRTSFormInput__m_isDemoLocked_1__pO__xABCustomItem i64 i64 -> i64
+fn BuildingRTSFormInput__m_isDemoLocked_1__pO__xABCustomItem (this p_item)
     returning i64
     let this = (jI this)
     let p_item = (jI p_item)
@@ -172,8 +172,8 @@ fn BuildingRTSFormInput__m_isDemoLocked_1__pO (this p_item)
         return 1:i64
     else
         return 0:i64
-# jsig BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI i64 i64 i64 i64 i64 -> i64
-fn BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI (this p_rtsPlayerLayerInterface p_layerManager p_item p_itemIndex)
+# jsig BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int i64 i64 i64 i64 i64 -> i64
+fn BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int (this p_rtsPlayerLayerInterface p_layerManager p_item p_itemIndex)
     returning i64
     let this = (jI this)
     let p_rtsPlayerLayerInterface = (jI p_rtsPlayerLayerInterface)
@@ -199,7 +199,7 @@ fn BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI (this p_rtsPlayerLayerI
     local l_geographicMapInterface : i64 = (jr_aget (jm_getGeographicMapInterface_0 (deref l_geographicMapCompositeInterface)) 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    if (jt (jm_isDemoLocked_1__hO this (deref l_item)))
+    if (jt (jm_isDemoLocked_1__hO__xABCustomItem this (deref l_item)))
         (jm_add_1__hU (deref l_rtsPlayerLayerInterface) (ErrorSound__s_getInstance_0))
         if ((deref jexc) != 0:i64)
             return 0:i64
@@ -212,15 +212,15 @@ fn BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI (this p_rtsPlayerLayerI
         return 0:i64
     if (jt (jb ((deref l_geographicMapCellPosition) != (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION))))
         if (jt (jnot (jm_isPositionBlocked_0 this)))
-            local l_geographicMapCellType : i64 = (jm_getCellTypeAt_1__hO (deref l_geographicMapInterface) (deref l_geographicMapCellPosition))
+            local l_geographicMapCellType : i64 = (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition (deref l_geographicMapInterface) (deref l_geographicMapCellPosition))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             local l_raceTrackGeographicMapCellTypeFactory : i64 = (jm_getGeographicMapCellTypeFactory_0 (deref l_geographicMapInterface))
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            if (jt (jnot (jm_isPath_1__hO (deref l_raceTrackGeographicMapCellTypeFactory) (deref l_geographicMapCellType))))
+            if (jt (jnot (jm_isPath_1__hO__xGeographicMapCellType (deref l_raceTrackGeographicMapCellTypeFactory) (deref l_geographicMapCellType))))
                 if (jt (jb ((jr_aget (BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray this) (deref l_itemIndex)) == (CollidableDestroyableDamageableLayer__s_getNullInstance_0))))
-                    (jr_aset (BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray this) (deref l_itemIndex) (jm_getInstance_3__hOOO this (deref l_layerManager) (deref l_item) (deref l_geographicMapCellPosition)))
+                    (jr_aset (BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray this) (deref l_itemIndex) (jm_getInstance_3__hOOO__xAllBinaryLayerManager_ABCustomItem_GeographicMapCellPosition this (deref l_layerManager) (deref l_item) (deref l_geographicMapCellPosition)))
                     if ((deref jexc) != 0:i64)
                         return 0:i64
                     _;
@@ -234,14 +234,14 @@ fn BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI (this p_rtsPlayerLayerI
                     (jm_setPosition_3__hIII (deref l_positionedLayer) (jm_getX_0 (deref l_cellPoint)) (jm_getY_0 (deref l_cellPoint)) (jm_getZ_0 (deref l_cellPoint)))
                     if ((deref jexc) != 0:i64)
                         return 0:i64
-                    (jm_update_1__hO (jgetf_geographicMapCellPositionAreaBase (deref l_positionedLayer)) (deref l_geographicMapInterface))
+                    (jm_update_1__hO__xBasicGeographicMap (jgetf_geographicMapCellPositionAreaBase (deref l_positionedLayer)) (deref l_geographicMapInterface))
                     if ((deref jexc) != 0:i64)
                         return 0:i64
                     _;
                 local l_rtsLayer : i64 = (jr_aget (BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray this) (deref l_itemIndex))
                 if ((deref jexc) != 0:i64)
                     return 0:i64
-                (jm_attemptBuild_4__hOOOI this (deref l_rtsPlayerLayerInterface) (deref l_layerManager) (deref l_rtsLayer) (deref l_itemIndex))
+                (jm_attemptBuild_4__hOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int this (deref l_rtsPlayerLayerInterface) (deref l_layerManager) (deref l_rtsLayer) (deref l_itemIndex))
                 if ((deref jexc) != 0:i64)
                     return 0:i64
                 _;
@@ -278,8 +278,8 @@ fn BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI (this p_rtsPlayerLayerI
             _;
         _;
     return 0:i64
-# jsig BuildingRTSFormInput__m_attemptBuild_4__pOOOI i64 i64 i64 i64 i64 -> i64
-fn BuildingRTSFormInput__m_attemptBuild_4__pOOOI (this p_rtsPlayerLayerInterface p_layerManager p_layerInterface p_itemIndex)
+# jsig BuildingRTSFormInput__m_attemptBuild_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int i64 i64 i64 i64 i64 -> i64
+fn BuildingRTSFormInput__m_attemptBuild_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int (this p_rtsPlayerLayerInterface p_layerManager p_layerInterface p_itemIndex)
     returning i64
     let this = (jI this)
     let p_rtsPlayerLayerInterface = (jI p_rtsPlayerLayerInterface)
@@ -290,36 +290,36 @@ fn BuildingRTSFormInput__m_attemptBuild_4__pOOOI (this p_rtsPlayerLayerInterface
     local l_layerManager : i64 = p_layerManager
     local l_layerInterface : i64 = p_layerInterface
     local l_itemIndex : i64 = p_itemIndex
-    (jm_putF_3__hSOS (BuildingRTSFormInput__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "Layer: ")) (jm_toString_1__hO (StringUtil__s_getInstance_0) (deref l_layerInterface)))) this (jr_str "attemptBuild"))
+    (jm_putF_3__hSOS (BuildingRTSFormInput__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "Layer: ")) (jm_toString_1__hO__xRTSLayer (StringUtil__s_getInstance_0) (deref l_layerInterface)))) this (jr_str "attemptBuild"))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_geographicMapCellPositionArea : i64 = (jgetf_geographicMapCellPositionAreaBase (deref l_layerInterface))
     local l_occupyList : i64 = (jm_getOccupyingGeographicMapCellPositionList_0 (deref l_geographicMapCellPositionArea))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    if (jt (jnot (jm_isBuildAttemptValid_2__hOO this (deref l_rtsPlayerLayerInterface) (deref l_layerInterface))))
+    if (jt (jnot (jm_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer this (deref l_rtsPlayerLayerInterface) (deref l_layerInterface))))
         return 0:i64
     local l_geographicMapCellType : i64 = 0:i64
     local l_index : i64 = (ji ((jm_size_0 (deref l_occupyList)) - 1:i64))
-    local jfirst_N92558 : bool = true
+    local jfirst_N93328 : bool = true
     loop ()
-        if (not (deref jfirst_N92558))
+        if (not (deref jfirst_N93328))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N92558 = false
+        jfirst_N93328 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         local l_geographicMapCompositeInterface : i64 = (deref l_layerManager)
         local l_geographicMapInterface : i64 = (jr_aget (jm_getGeographicMapInterface_0 (deref l_geographicMapCompositeInterface)) 0:i64)
         if ((deref jexc) != 0:i64)
             break;
-        l_geographicMapCellType = (jm_getCellTypeAt_1__hO (deref l_geographicMapInterface) (jm_get_1__hI (deref l_occupyList) (deref l_index)))
+        l_geographicMapCellType = (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition (deref l_geographicMapInterface) (jm_get_1__hI (deref l_occupyList) (deref l_index)))
         if ((deref jexc) != 0:i64)
             break;
         local l_raceTrackGeographicMapCellTypeFactory : i64 = (jm_getGeographicMapCellTypeFactory_0 (deref l_geographicMapInterface))
         if ((deref jexc) != 0:i64)
             break;
-        if (jt (jm_isPath_1__hO (deref l_raceTrackGeographicMapCellTypeFactory) (deref l_geographicMapCellType)))
+        if (jt (jm_isPath_1__hO__xGeographicMapCellType (deref l_raceTrackGeographicMapCellTypeFactory) (deref l_geographicMapCellType)))
             (jm_add_1__hU (deref l_rtsPlayerLayerInterface) (ErrorSound__s_getInstance_0))
             if ((deref jexc) != 0:i64)
                 break;
@@ -363,7 +363,7 @@ fn BuildingRTSFormInput__m_attemptBuild_4__pOOOI (this p_rtsPlayerLayerInterface
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_cost) <= (jm_getTotalMoney_0 (deref l_capital)))))
-        (jm_construct_1__hO (deref l_layerInterface) (deref l_rtsPlayerLayerInterface))
+        (jm_construct_1__hO__xRTSPlayerLayerInterface (deref l_layerInterface) (deref l_rtsPlayerLayerInterface))
         if ((deref jexc) != 0:i64)
             return 0:i64
         (jr_aset (BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray this) (deref l_itemIndex) (CollidableDestroyableDamageableLayer__s_getNullInstance_0))
@@ -372,7 +372,7 @@ fn BuildingRTSFormInput__m_attemptBuild_4__pOOOI (this p_rtsPlayerLayerInterface
         (jm_removeMoney_1__hI (deref l_capital) (deref l_cost))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_add_3__hOOO this (deref l_rtsPlayerLayerInterface) (deref l_layerManager) (deref l_layerInterface))
+        (jm_add_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer this (deref l_rtsPlayerLayerInterface) (deref l_layerManager) (deref l_layerInterface))
         if ((deref jexc) != 0:i64)
             return 0:i64
         return 1:i64
@@ -386,8 +386,8 @@ fn BuildingRTSFormInput__m_attemptBuild_4__pOOOI (this p_rtsPlayerLayerInterface
                 return 0:i64
             _;
         return 0:i64
-# jsig BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO i64 i64 i64 -> i64
-fn BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO (this p_rtsPlayerLayerInterface p_layerInterface)
+# jsig BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO__xRTSPlayerLayerInterface_RTSLayer i64 i64 i64 -> i64
+fn BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO__xRTSPlayerLayerInterface_RTSLayer (this p_rtsPlayerLayerInterface p_layerInterface)
     returning i64
     let this = (jI this)
     let p_rtsPlayerLayerInterface = (jI p_rtsPlayerLayerInterface)
@@ -398,7 +398,7 @@ fn BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO (this p_rtsPlayerLayerInte
     local l_occupyList : i64 = (jm_getOccupyingGeographicMapCellPositionList_0 (deref l_geographicMapCellPositionArea))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    if (jt (jm_anyCellPositionWithDrop_1__hO (BuildingRTSFormInput__uget_dropCellPositionHistory this) (deref l_occupyList)))
+    if (jt (jm_anyCellPositionWithDrop_1__hO__xBasicArrayList (BuildingRTSFormInput__uget_dropCellPositionHistory this) (deref l_occupyList)))
         (jm_add_1__hU (deref l_rtsPlayerLayerInterface) (ErrorSound__s_getInstance_0))
         if ((deref jexc) != 0:i64)
             return 0:i64
@@ -419,7 +419,7 @@ fn BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO (this p_rtsPlayerLayerInte
             _;
         return 0:i64
     else
-        if (jt (jm_isSurroundingCellsOffMap_1__hO this (deref l_layerInterface)))
+        if (jt (jm_isSurroundingCellsOffMap_1__hO__xRTSLayer this (deref l_layerInterface)))
             (jm_add_1__hU (deref l_rtsPlayerLayerInterface) (ErrorSound__s_getInstance_0))
             if ((deref jexc) != 0:i64)
                 return 0:i64
@@ -431,8 +431,8 @@ fn BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO (this p_rtsPlayerLayerInte
             return 0:i64
         _;
     return 1:i64
-# jsig BuildingRTSFormInput__m_add_3__pOOO i64 i64 i64 i64 -> i64
-fn BuildingRTSFormInput__m_add_3__pOOO (this p_rtsPlayerLayerInterface p_layerManager p_layerInterface)
+# jsig BuildingRTSFormInput__m_add_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer i64 i64 i64 i64 -> i64
+fn BuildingRTSFormInput__m_add_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer (this p_rtsPlayerLayerInterface p_layerManager p_layerInterface)
     returning i64
     let this = (jI this)
     let p_rtsPlayerLayerInterface = (jI p_rtsPlayerLayerInterface)
@@ -445,7 +445,7 @@ fn BuildingRTSFormInput__m_add_3__pOOO (this p_rtsPlayerLayerInterface p_layerMa
     local l_occupyList : i64 = (jm_getOccupyingGeographicMapCellPositionList_0 (deref l_geographicMapCellPositionArea))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addAll_2__hOO (BuildingRTSFormInput__uget_dropCellPositionHistory this) (deref l_occupyList) (deref l_layerInterface))
+    (jm_addAll_2__hOO__xBasicArrayList_RTSLayer (BuildingRTSFormInput__uget_dropCellPositionHistory this) (deref l_occupyList) (deref l_layerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_rtsPlayerGameInput : i64 = (jm_getPlayerGameInput_0 (deref l_rtsPlayerLayerInterface))
@@ -466,8 +466,8 @@ fn BuildingRTSFormInput__m_add_3__pOOO (this p_rtsPlayerLayerInterface p_layerMa
             return 0:i64
         _;
     return 0:i64
-# jsig BuildingRTSFormInput__m_isSurroundingCellsOffMap_1__pO i64 i64 -> i64
-fn BuildingRTSFormInput__m_isSurroundingCellsOffMap_1__pO (this p_layerInterface)
+# jsig BuildingRTSFormInput__m_isSurroundingCellsOffMap_1__pO__xRTSLayer i64 i64 -> i64
+fn BuildingRTSFormInput__m_isSurroundingCellsOffMap_1__pO__xRTSLayer (this p_layerInterface)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)
@@ -503,7 +503,7 @@ fn BuildingRTSFormInput__m_isSurroundingCellsOffMap_1__pO (this p_layerInterface
     (jm_append_1__hS (deref l_stringBuffer) (jr_str " surroundList: "))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_append_1__hS (deref l_stringBuffer) (jm_toString_1__hO (StringUtil__s_getInstance_0) (deref l_surroundList)))
+    (jm_append_1__hS (deref l_stringBuffer) (jm_toString_1__hO__xBasicArrayList (StringUtil__s_getInstance_0) (deref l_surroundList)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_putF_3__hSOS (BuildingRTSFormInput__uget_logUtil this) (jm_toString_0 (deref l_stringBuffer)) this (jr_str "isSurroundingCellsOffMap"))

@@ -59,8 +59,8 @@ fn TempExplosionWeaponLayer__new_6 (p_name p_movement p_animationInterface p_rec
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TempExplosionWeaponLayer__m_processTick_1__pO i64 i64 -> i64
-fn TempExplosionWeaponLayer__m_processTick_1__pO (this p_allBinaryLayerManager)
+# jsig TempExplosionWeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn TempExplosionWeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager (this p_allBinaryLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)
@@ -73,7 +73,7 @@ fn TempExplosionWeaponLayer__m_processTick_1__pO (this p_allBinaryLayerManager)
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    (SimpleWeaponLayer__m_processTick_1__hO this (deref l_allBinaryLayerManager))
+    (SimpleWeaponLayer__m_processTick_1__hO__xAllBinaryLayerManager this (deref l_allBinaryLayerManager))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

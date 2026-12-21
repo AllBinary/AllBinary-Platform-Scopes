@@ -85,18 +85,18 @@ fn AbeLicenseInterfaceFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AbeLicenseInterfaceFactory__m_getLicenseInstance_1__pO i64 i64 -> i64
-fn AbeLicenseInterfaceFactory__m_getLicenseInstance_1__pO (this p_abeClientInformation)
+# jsig AbeLicenseInterfaceFactory__m_getLicenseInstance_1__pO__xAbeClientInformationInterface i64 i64 -> i64
+fn AbeLicenseInterfaceFactory__m_getLicenseInstance_1__pO__xAbeClientInformationInterface (this p_abeClientInformation)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
     local l_abeClientInformation : i64 = p_abeClientInformation
     if (jt (AbeLicenseInterfaceFactory__u_isTimeToGetKey_0 this))
-        return (jm_get_1__hO this (deref l_abeClientInformation))
+        return (jm_get_1__hO__xAbeClientInformationInterface this (deref l_abeClientInformation))
     else
         return (AbeLicenseInterfaceFactory__uget_abeLicenseInterface this)
-# jsig AbeLicenseInterfaceFactory__m_get_1__pO i64 i64 -> i64
-fn AbeLicenseInterfaceFactory__m_get_1__pO (this p_abeClientInformation)
+# jsig AbeLicenseInterfaceFactory__m_get_1__pO__xAbeClientInformationInterface i64 i64 -> i64
+fn AbeLicenseInterfaceFactory__m_get_1__pO__xAbeClientInformationInterface (this p_abeClientInformation)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -111,7 +111,7 @@ fn AbeLicenseInterfaceFactory__m_get_1__pO (this p_abeClientInformation)
         local l_licenseClient : i64 = (AbeLicenseClient__new_0)
         if ((deref jexc) != 0:i64)
             break;
-        (AbeLicenseInterfaceFactory__uset_abeLicenseInterface this (jm_get_1__hO (deref l_licenseClient) (deref l_abeClientInformation)))
+        (AbeLicenseInterfaceFactory__uset_abeLicenseInterface this (jm_get_1__hO__xAbeClientInformationInterface (deref l_licenseClient) (deref l_abeClientInformation)))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((AbeLicenseInterfaceFactory__uget_abeLicenseInterface this) != 0:i64)))

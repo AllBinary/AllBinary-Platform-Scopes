@@ -68,23 +68,23 @@ fn PlayerComposite__new_2 (p_player p_repeatTime)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PlayerComposite__m_addPlayerListener_1__pO i64 i64 -> i64
-fn PlayerComposite__m_addPlayerListener_1__pO (this p_playerListener)
+# jsig PlayerComposite__m_addPlayerListener_1__pO__xPlayerListener i64 i64 -> i64
+fn PlayerComposite__m_addPlayerListener_1__pO__xPlayerListener (this p_playerListener)
     returning i64
     let this = (jI this)
     let p_playerListener = (jI p_playerListener)
     local l_playerListener : i64 = p_playerListener
-    (jm_addPlayerListener_1__hO (PlayerComposite__uget_player this) (deref l_playerListener))
+    (jm_addPlayerListener_1__hO__xPlayerListener (PlayerComposite__uget_player this) (deref l_playerListener))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PlayerComposite__m_removePlayerListener_1__pO i64 i64 -> i64
-fn PlayerComposite__m_removePlayerListener_1__pO (this p_playerListener)
+# jsig PlayerComposite__m_removePlayerListener_1__pO__xPlayerListener i64 i64 -> i64
+fn PlayerComposite__m_removePlayerListener_1__pO__xPlayerListener (this p_playerListener)
     returning i64
     let this = (jI this)
     let p_playerListener = (jI p_playerListener)
     local l_playerListener : i64 = p_playerListener
-    (jm_removePlayerListener_1__hO (PlayerComposite__uget_player this) (deref l_playerListener))
+    (jm_removePlayerListener_1__hO__xPlayerListener (PlayerComposite__uget_player this) (deref l_playerListener))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

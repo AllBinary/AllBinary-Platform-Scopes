@@ -209,7 +209,7 @@ fn DemoCanvas__init_7 (this p_abeClientInformation p_commandListener p_highScore
         return 0:i64
     (DemoCanvas__uset_overlayPaintable this (deref l_overlayPaintable))
     (DemoCanvas__uset_highScoresFactoryInterface this (deref l_highScoresFactoryInterface))
-    (jm_setDefaultPaintableInterface_1__hO this (deref l_paintable))
+    (jm_setDefaultPaintableInterface_1__hO__xPaintable this (deref l_paintable))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setPaintableInterface_1__hO this (jm_getDefaultPaintableInterface_0 this))
@@ -248,8 +248,8 @@ fn DemoCanvas__new_7 (p_abeClientInformation p_commandListener p_highScoresFacto
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig DemoCanvas__m_onEvent_1__pO i64 i64 -> i64
-fn DemoCanvas__m_onEvent_1__pO (this p_eventObject)
+# jsig DemoCanvas__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn DemoCanvas__m_onEvent_1__pO__xAllBinaryEventObject (this p_eventObject)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
@@ -258,8 +258,8 @@ fn DemoCanvas__m_onEvent_1__pO (this p_eventObject)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig DemoCanvas__m_onDisplayChangeEvent_1__pO i64 i64 -> i64
-fn DemoCanvas__m_onDisplayChangeEvent_1__pO (this p_displayChangeEvent)
+# jsig DemoCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent i64 i64 -> i64
+fn DemoCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent (this p_displayChangeEvent)
     returning i64
     let this = (jI this)
     let p_displayChangeEvent = (jI p_displayChangeEvent)
@@ -278,7 +278,7 @@ fn DemoCanvas__m_onDisplayChangeEvent_1__pO (this p_displayChangeEvent)
             local l_rectangle : i64 = (jm_createFormRectangle_0 (DemoCanvas__uget_formUtil this))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_init_2__hOO (deref l_scrollSelectionForm) (deref l_rectangle) (deref l_formType))
+            (jm_init_2__hOO__xRectangle_FormType (deref l_scrollSelectionForm) (deref l_rectangle) (deref l_formType))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -322,7 +322,7 @@ fn DemoCanvas__m_getCustomCommands_0 (this)
             local l_list : i64 = (jm_getList_0 (LockableFeatureFactory__s_getInstance_0))
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            if (jt (jb ((jt (jb ((jm_size_0 (deref l_list)) > 0:i64))) and (jt (jnot (jm_isPurchased_1__hO (deref l_inApplicationPurchaseFactory) (jm_get_1__hI (deref l_list) 0:i64)))))))
+            if (jt (jb ((jt (jb ((jm_size_0 (deref l_list)) > 0:i64))) and (jt (jnot (jm_isPurchased_1__hO__xLockableFeature (deref l_inApplicationPurchaseFactory) (jm_get_1__hI (deref l_list) 0:i64)))))))
                 (jm_add_1__hU (deref l_commandList) (jgetf_BUY_COMMAND (deref l_gameCommandsFactory)))
                 if ((deref jexc) != 0:i64)
                     return 0:i64
@@ -367,8 +367,8 @@ fn DemoCanvas__m_getCustomCommands_0 (this)
         if ((deref jexc) != 0:i64)
             return 0:i64
         return (deref l_commandArray)
-# jsig DemoCanvas__m_initCommands_1__pO i64 i64 -> i64
-fn DemoCanvas__m_initCommands_1__pO (this p_cmdListener)
+# jsig DemoCanvas__m_initCommands_1__pO__xCommandListener i64 i64 -> i64
+fn DemoCanvas__m_initCommands_1__pO__xCommandListener (this p_cmdListener)
     returning i64
     let this = (jI this)
     let p_cmdListener = (jI p_cmdListener)
@@ -381,15 +381,15 @@ fn DemoCanvas__m_initCommands_1__pO (this p_cmdListener)
         return 0:i64
     local l_size : i64 = (jr_alen (deref l_commandArray))
     local l_index : i64 = 0:i64
-    local jfirst_N106225 : bool = true
+    local jfirst_N106765 : bool = true
     loop ()
-        if (not (deref jfirst_N106225))
+        if (not (deref jfirst_N106765))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N106225 = false
+        jfirst_N106765 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
-        (jm_addCommand_1__hO this (jr_aget (deref l_commandArray) (deref l_index)))
+        (jm_addCommand_1__hO__xCommand this (jr_aget (deref l_commandArray) (deref l_index)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
@@ -398,7 +398,7 @@ fn DemoCanvas__m_initCommands_1__pO (this p_cmdListener)
     (CustomGameMenuUtil__s_add_1__hO this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setCommandListener_1__hO this (deref l_cmdListener))
+    (jm_setCommandListener_1__hO__xCommandListener this (deref l_cmdListener))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -415,8 +415,8 @@ fn DemoCanvas__m_mediaInit_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig DemoCanvas__m_itemStateChanged_1__pO i64 i64 -> i64
-fn DemoCanvas__m_itemStateChanged_1__pO (this p_item)
+# jsig DemoCanvas__m_itemStateChanged_1__pO__xLcduiItem i64 i64 -> i64
+fn DemoCanvas__m_itemStateChanged_1__pO__xLcduiItem (this p_item)
     returning i64
     let this = (jI this)
     let p_item = (jI p_item)
@@ -450,7 +450,7 @@ fn DemoCanvas__m_initMenu_0 (this)
     local l_scrollSelectionForm : i64 = (CommandCurrentSelectionFormFactory__s_getInstance_8__hSAOOIZUU (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)) (deref l_items) (deref l_rectangle) (deref l_formType) 15:i64 1:i64 (jgetf_BLACK (DemoCanvas__uget_basicColorFactory this)) (jgetf_WHITE (DemoCanvas__uget_basicColorFactory this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setMenuForm_1__hO this (deref l_scrollSelectionForm))
+    (jm_setMenuForm_1__hO__xScrollSelectionForm this (deref l_scrollSelectionForm))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_formType2 : i64 = (jm_getFormType_0 (FormTypeFactory__s_getInstance_0))
@@ -459,11 +459,11 @@ fn DemoCanvas__m_initMenu_0 (this)
     local l_rectangle2 : i64 = (jm_createFormRectangle_0 (DemoCanvas__uget_formUtil this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_init_2__hOO (deref l_scrollSelectionForm) (deref l_rectangle2) (deref l_formType2))
+    (jm_init_2__hOO__xRectangle_FormType (deref l_scrollSelectionForm) (deref l_rectangle2) (deref l_formType2))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((jm_getMenuForm_0 this) != (ScrollSelectionFormNoneFactory__s_getInstance_0))))
-        (jm_setMenuInputProcessor_1__hO this (CommandFormInputProcessor__new_4 (BasicArrayListD__new_0) -1:i64 this (jm_getMenuForm_0 this)))
+        (jm_setMenuInputProcessor_1__hO__xCommandFormInputProcessor this (CommandFormInputProcessor__new_4 (BasicArrayListD__new_0) -1:i64 this (jm_getMenuForm_0 this)))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -582,7 +582,7 @@ fn DemoCanvas__m_addGameKeyEvent_2__pIZ (this p_keyCode p_repeated)
             local l_gameKeyEvent : i64 = (jm_getInstanceForInput_2__hOO (DemoCanvas__uget_gameKeyEventFactory this) this (deref l_gameKey))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_fireEvent_1__hO (DownGameKeyEventHandler__s_getInstance_0) (deref l_gameKeyEvent))
+            (jm_fireEvent_1__hO__xGameKeyEvent (DownGameKeyEventHandler__s_getInstance_0) (deref l_gameKeyEvent))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -621,7 +621,7 @@ fn DemoCanvas__m_removeGameKeyEvent_2__pIZ (this p_keyCode p_repeated)
             local l_gameKeyEvent : i64 = (jm_getInstanceForInput_2__hOO (DemoCanvas__uget_gameKeyEventFactory this) this (deref l_gameKey))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_fireEvent_1__hO (UpGameKeyEventHandler__s_getInstance_0) (deref l_gameKeyEvent))
+            (jm_fireEvent_1__hO__xGameKeyEvent (UpGameKeyEventHandler__s_getInstance_0) (deref l_gameKeyEvent))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -689,8 +689,8 @@ fn DemoCanvas__m_isGameOver_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig DemoCanvas__m_setLoadStateHashtable_1__pO i64 i64 -> i64
-fn DemoCanvas__m_setLoadStateHashtable_1__pO (this p_hashtable)
+# jsig DemoCanvas__m_setLoadStateHashtable_1__pO__xABHashtable i64 i64 -> i64
+fn DemoCanvas__m_setLoadStateHashtable_1__pO__xABHashtable (this p_hashtable)
     returning i64
     let this = (jI this)
     let p_hashtable = (jI p_hashtable)
@@ -722,44 +722,44 @@ fn DemoCanvas__m_setHighScoreSubmitted_1__pZ (this p_isNotUsed)
     let p_isNotUsed = (jI p_isNotUsed)
     local l_isNotUsed : i64 = p_isNotUsed
     return 0:i64
-# jsig DemoCanvas__m_paint_1__pO i64 i64 -> i64
-fn DemoCanvas__m_paint_1__pO (this p_graphics)
+# jsig DemoCanvas__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn DemoCanvas__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_paint_1__hO (DemoCanvas__uget_paintableInterface this) (deref l_graphics))
+    (jm_paint_1__hO__xGraphics (DemoCanvas__uget_paintableInterface this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paintXY_3__hOII (DemoCanvas__uget_paintedSpecialAnimationInterface this) (deref l_graphics) 0:i64 0:i64)
+    (jm_paintXY_3__hOII__xGraphics_int_int (DemoCanvas__uget_paintedSpecialAnimationInterface this) (deref l_graphics) 0:i64 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paint_1__hO (DemoCanvas__uget_highScoresPaintable this) (deref l_graphics))
+    (jm_paint_1__hO__xGraphics (DemoCanvas__uget_highScoresPaintable this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paint_1__hO (jm_getBasicGameDemoPaintable_0 this) (deref l_graphics))
+    (jm_paint_1__hO__xGraphics (jm_getBasicGameDemoPaintable_0 this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paint_1__hO (DemoCanvas__uget_overlayPaintable this) (deref l_graphics))
+    (jm_paint_1__hO__xGraphics (DemoCanvas__uget_overlayPaintable this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paint_1__hO (DemoCanvas__uget_fullscreenPaintable this) (deref l_graphics))
+    (jm_paint_1__hO__xGraphics (DemoCanvas__uget_fullscreenPaintable this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paint_1__hO (DemoCanvas__uget_progressPaintable this) (deref l_graphics))
+    (jm_paint_1__hO__xGraphics (DemoCanvas__uget_progressPaintable this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig DemoCanvas__m_paintThreed_1__pO i64 i64 -> i64
-fn DemoCanvas__m_paintThreed_1__pO (this p_graphics)
+# jsig DemoCanvas__m_paintThreed_1__pO__xGraphics i64 i64 -> i64
+fn DemoCanvas__m_paintThreed_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_paintThreed_1__hO (DemoCanvas__uget_paintableInterface this) (deref l_graphics))
+    (jm_paintThreed_1__hO__xGraphics (DemoCanvas__uget_paintableInterface this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paintThreedXYZ_4__hOIII (DemoCanvas__uget_paintedSpecialAnimationInterface this) (deref l_graphics) 0:i64 0:i64 0:i64)
+    (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (DemoCanvas__uget_paintedSpecialAnimationInterface this) (deref l_graphics) 0:i64 0:i64 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -792,7 +792,7 @@ fn DemoCanvas__m_demoStateChange_0 (this)
                     l_newState = 0:i64
                     _;
                 else
-                    (jm_setHighScores_1__hO (jm_getRealHighScoresPaintable_0 this) (deref l_highScores))
+                    (jm_setHighScores_1__hO__xHighScores (jm_getRealHighScoresPaintable_0 this) (deref l_highScores))
                     if ((deref jexc) != 0:i64)
                         return 0:i64
                     _;
@@ -915,10 +915,10 @@ fn DemoCanvas__m_start_0 (this)
     returning i64
     let this = (jI this)
     local l_gameCanvas : i64 = (DemoCanvas__uget_gameCanvas this)
-    (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "Game Thread in DemoCanvas: ")) (jm_toString_1__hO (DemoCanvas__uget_stringUtil this) (deref l_gameCanvas)))) this (jgetf_START (DemoCanvas__uget_commonStrings this)))
+    (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "Game Thread in DemoCanvas: ")) (jm_toString_1__hO__xAllBinaryGameCanvas (DemoCanvas__uget_stringUtil this) (deref l_gameCanvas)))) this (jgetf_START (DemoCanvas__uget_commonStrings this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (DemoCanvas__uset_canvasThread this (jm_getInstanceGameCanvasRunnable_1__hO (DemoCanvas__uget_threadFactoryUtil this) (deref l_gameCanvas)))
+    (DemoCanvas__uset_canvasThread this (jm_getInstanceGameCanvasRunnable_1__hO__xAllBinaryGameCanvas (DemoCanvas__uget_threadFactoryUtil this) (deref l_gameCanvas)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setThread_1__hO (DemoCanvas__uget_gameCanvas this) (DemoCanvas__uget_canvasThread this))
@@ -1007,10 +1007,10 @@ fn DemoCanvas__m_process_0 (this)
                     local l_thread : i64 = (jm_getInstanceForRunnable_1__hO (DemoCanvas__uget_threadFactoryUtil this) (DemoCanvas__uget_demoGameRunnable this))
                     if ((deref jexc) != 0:i64)
                         return 0:i64
-                    (jm_setThread_1__hO (DemoCanvas__uget_demoGameRunnable this) (deref l_thread))
+                    (jm_setThread_1__hO__xThread (DemoCanvas__uget_demoGameRunnable this) (deref l_thread))
                     if ((deref jexc) != 0:i64)
                         return 0:i64
-                    (jm_start_1__hO (DemoCanvas__uget_threadFactoryUtil this) (deref l_thread))
+                    (jm_start_1__hO__xThread (DemoCanvas__uget_threadFactoryUtil this) (deref l_thread))
                     if ((deref jexc) != 0:i64)
                         return 0:i64
                     _;
@@ -1173,7 +1173,7 @@ fn DemoCanvas__m_run_0 (this)
             local l_currentDisplayableFactory : i64 = (CurrentDisplayableFactory__s_getInstance_0)
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_setRunnable_1__hO (deref l_currentDisplayableFactory) (deref l_demoGameRunnable))
+            (jm_setRunnable_1__hO__xDemoGameRunnable (deref l_currentDisplayableFactory) (deref l_demoGameRunnable))
             if ((deref jexc) != 0:i64)
                 break;
             (jm_setMyCanvas_1__hO (deref l_currentDisplayableFactory) this)
@@ -1190,7 +1190,7 @@ fn DemoCanvas__m_run_0 (this)
             local l_currentDisplayableFactory : i64 = (CurrentDisplayableFactory__s_getInstance_0)
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_setRunnable_1__hO (deref l_currentDisplayableFactory) (deref l_demoGameRunnable))
+            (jm_setRunnable_1__hO__xDemoGameRunnable (deref l_currentDisplayableFactory) (deref l_demoGameRunnable))
             if ((deref jexc) != 0:i64)
                 break;
             (jm_setMyCanvas_1__hO (deref l_currentDisplayableFactory) this)
@@ -1198,17 +1198,7 @@ fn DemoCanvas__m_run_0 (this)
                 break;
             _;
         else
-            loop ()
-                if (jt (jm_isRunning_0 this))
-                    (jm_run3_0 this)
-                    if ((deref jexc) != 0:i64)
-                        break;
-                    repeat;
-                else
-                    break;
-            if ((deref jexc) != 0:i64)
-                break;
-            (jm_end_0 this)
+            (jm_runCanvasLoop_0 this)
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -1223,6 +1213,24 @@ fn DemoCanvas__m_run_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_putF_3__hSOS (DemoCanvas__uget_logUtil this) (jgetf_END_RUNNABLE (DemoCanvas__uget_commonStrings this)) this (jgetf_RUN (DemoCanvas__uget_commonStrings this)))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return 0:i64
+# jsig DemoCanvas__m_runCanvasLoop_0 i64 -> i64
+fn DemoCanvas__m_runCanvasLoop_0 (this)
+    returning i64
+    let this = (jI this)
+    loop ()
+        if (jt (jm_isRunning_0 this))
+            (jm_run3_0 this)
+            if ((deref jexc) != 0:i64)
+                break;
+            repeat;
+        else
+            break;
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    (jm_end_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -1316,8 +1324,8 @@ fn DemoCanvas__m_end_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig DemoCanvas__m_setGameState_1__pO i64 i64 -> i64
-fn DemoCanvas__m_setGameState_1__pO (this p_gameState)
+# jsig DemoCanvas__m_setGameState_1__pO__xGameState i64 i64 -> i64
+fn DemoCanvas__m_setGameState_1__pO__xGameState (this p_gameState)
     returning i64
     let this = (jI this)
     let p_gameState = (jI p_gameState)
@@ -1371,8 +1379,8 @@ fn DemoCanvas__m_getRealHighScoresPaintable_0 (this)
     returning i64
     let this = (jI this)
     return (DemoCanvas__uget_realHighScoresPaintable this)
-# jsig DemoCanvas__m_setSpecialAnimationInterface_1__pO i64 i64 -> i64
-fn DemoCanvas__m_setSpecialAnimationInterface_1__pO (this p_specialAnimationInterface)
+# jsig DemoCanvas__m_setSpecialAnimationInterface_1__pO__xSpecialAnimation i64 i64 -> i64
+fn DemoCanvas__m_setSpecialAnimationInterface_1__pO__xSpecialAnimation (this p_specialAnimationInterface)
     returning i64
     let this = (jI this)
     let p_specialAnimationInterface = (jI p_specialAnimationInterface)
@@ -1387,8 +1395,8 @@ fn DemoCanvas__m_getSpecialAnimationInterface_0 (this)
     returning i64
     let this = (jI this)
     return (DemoCanvas__uget_specialAnimationInterface this)
-# jsig DemoCanvas__m_setPaintableInterface_1__pO i64 i64 -> i64
-fn DemoCanvas__m_setPaintableInterface_1__pO (this p_paintableInterface)
+# jsig DemoCanvas__m_setPaintableInterface_1__pO__xPaintableInterface i64 i64 -> i64
+fn DemoCanvas__m_setPaintableInterface_1__pO__xPaintableInterface (this p_paintableInterface)
     returning i64
     let this = (jI this)
     let p_paintableInterface = (jI p_paintableInterface)
@@ -1400,8 +1408,8 @@ fn DemoCanvas__m_getPaintableInterface_0 (this)
     returning i64
     let this = (jI this)
     return (DemoCanvas__uget_paintableInterface this)
-# jsig DemoCanvas__m_setDefaultPaintableInterface_1__pO i64 i64 -> i64
-fn DemoCanvas__m_setDefaultPaintableInterface_1__pO (this p_defaultPaintableInterface)
+# jsig DemoCanvas__m_setDefaultPaintableInterface_1__pO__xPaintable i64 i64 -> i64
+fn DemoCanvas__m_setDefaultPaintableInterface_1__pO__xPaintable (this p_defaultPaintableInterface)
     returning i64
     let this = (jI this)
     let p_defaultPaintableInterface = (jI p_defaultPaintableInterface)
@@ -1418,8 +1426,8 @@ fn DemoCanvas__m_getHighScoresFactoryInterface_0 (this)
     returning i64
     let this = (jI this)
     return (DemoCanvas__uget_highScoresFactoryInterface this)
-# jsig DemoCanvas__m_setMenuInputProcessor_1__pO i64 i64 -> i64
-fn DemoCanvas__m_setMenuInputProcessor_1__pO (this p_menuInputProcessor)
+# jsig DemoCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor i64 i64 -> i64
+fn DemoCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor (this p_menuInputProcessor)
     returning i64
     let this = (jI this)
     let p_menuInputProcessor = (jI p_menuInputProcessor)
@@ -1436,8 +1444,8 @@ fn DemoCanvas__m_getMenuForm_0 (this)
     returning i64
     let this = (jI this)
     return (DemoCanvas__uget_menuForm this)
-# jsig DemoCanvas__m_setMenuForm_1__pO i64 i64 -> i64
-fn DemoCanvas__m_setMenuForm_1__pO (this p_menuForm)
+# jsig DemoCanvas__m_setMenuForm_1__pO__xScrollSelectionForm i64 i64 -> i64
+fn DemoCanvas__m_setMenuForm_1__pO__xScrollSelectionForm (this p_menuForm)
     returning i64
     let this = (jI this)
     let p_menuForm = (jI p_menuForm)
@@ -1454,8 +1462,8 @@ fn DemoCanvas__m_getOverlayPaintable_0 (this)
     returning i64
     let this = (jI this)
     return (DemoCanvas__uget_overlayPaintable this)
-# jsig DemoCanvas__m_setBasicGameDemoPaintable_1__pO i64 i64 -> i64
-fn DemoCanvas__m_setBasicGameDemoPaintable_1__pO (this p_basicGameDemoPaintable)
+# jsig DemoCanvas__m_setBasicGameDemoPaintable_1__pO__xStatePaintable i64 i64 -> i64
+fn DemoCanvas__m_setBasicGameDemoPaintable_1__pO__xStatePaintable (this p_basicGameDemoPaintable)
     returning i64
     let this = (jI this)
     let p_basicGameDemoPaintable = (jI p_basicGameDemoPaintable)

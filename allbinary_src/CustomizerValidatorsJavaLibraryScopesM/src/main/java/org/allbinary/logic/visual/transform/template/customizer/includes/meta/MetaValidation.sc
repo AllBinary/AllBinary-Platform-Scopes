@@ -130,8 +130,8 @@ fn MetaValidation__m_toValidationInfoDoc_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig MetaValidation__m_toValidationInfoNode_1__pO i64 i64 -> i64
-fn MetaValidation__m_toValidationInfoNode_1__pO (this p_document)
+# jsig MetaValidation__m_toValidationInfoNode_1__pO__xDocument i64 i64 -> i64
+fn MetaValidation__m_toValidationInfoNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -160,8 +160,8 @@ fn MetaValidation__m_toHashMap_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_hashMap)
-# jsig MetaValidation__m_toXmlNode_1__pO i64 i64 -> i64
-fn MetaValidation__m_toXmlNode_1__pO (this p_document)
+# jsig MetaValidation__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn MetaValidation__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)

@@ -53,8 +53,8 @@ fn NonPlayerTopViewCharacterBehavior__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO (this p_layer p_direction p_x p_y p_geographicMapInterfaceArray p_geographicMapCellTypeArray p_geographicMapCellPosition)
+# jsig NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition (this p_layer p_direction p_x p_y p_geographicMapInterfaceArray p_geographicMapCellTypeArray p_geographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_layer = (jI p_layer)
@@ -91,24 +91,24 @@ fn NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO (this p_layer p
                     return 0:i64
                 _;
             _;
-        (jm_getCellTypeAt_3__hAAO (NonPlayerTopViewCharacterBehavior__uget_geographicMapBehavior this) (deref l_geographicMapInterfaceArray) (deref l_geographicMapCellTypeArray) (deref l_nextTerrainGeographicMapCellPosition))
+        (jm_getCellTypeAt_3__hAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition (NonPlayerTopViewCharacterBehavior__uget_geographicMapBehavior this) (deref l_geographicMapInterfaceArray) (deref l_geographicMapCellTypeArray) (deref l_nextTerrainGeographicMapCellPosition))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        local l_hasSolidBlock : i64 = (jm_hasSolidBlock_2__hAA this (deref l_geographicMapInterfaceArray) (deref l_geographicMapCellTypeArray))
+        local l_hasSolidBlock : i64 = (jm_hasSolidBlock_2__hAA__xBasicGeographicMapA_GeographicMapCellTypeA this (deref l_geographicMapInterfaceArray) (deref l_geographicMapCellTypeArray))
         if ((deref jexc) != 0:i64)
             return 0:i64
         if (jt (jnot (deref l_hasSolidBlock)))
             local l_terrainEvent : i64 = (jm_getNext_1__hO (TerrainEventCircularStaticPool__s_getInstance_0) (NonPlayerTopViewCharacterBehavior__uget_CLIFF this))
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            (jm_fireEvent_1__hO (TerrainEventHandler__s_getInstance_1__hO (deref l_layer)) (deref l_terrainEvent))
+            (jm_fireEvent_1__hO__xTerrainEvent (TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer (deref l_layer)) (deref l_terrainEvent))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
         _;
     return 0:i64
-# jsig NonPlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII i64 i64 i64 i64 i64 -> i64
-fn NonPlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII (this p_layer p_geographicMapInterfaceArray p_x p_y)
+# jsig NonPlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int i64 i64 i64 i64 i64 -> i64
+fn NonPlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int (this p_layer p_geographicMapInterfaceArray p_x p_y)
     returning i64
     let this = (jI this)
     let p_layer = (jI p_layer)

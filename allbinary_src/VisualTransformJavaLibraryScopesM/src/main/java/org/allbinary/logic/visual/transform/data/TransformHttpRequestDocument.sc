@@ -77,7 +77,7 @@ fn TransformHttpRequestDocument__init_2 (this p_pageContext p_weblisketSession)
         return 0:i64
     (TransformHttpRequestDocument__initFields this)
     loop ()
-        local l_contentType : i64 = (jm_get_1__hO (AcceptableResponseGenerator__s_getInstance_0) (jm_getRequest_0 (deref l_pageContext)))
+        local l_contentType : i64 = (jm_get_1__hO__xHttpServletRequest (AcceptableResponseGenerator__s_getInstance_0) (jm_getRequest_0 (deref l_pageContext)))
         if ((deref jexc) != 0:i64)
             break;
         (TransformHttpRequestDocument__uset_document this (DomDocumentHelper__s_create_0))
@@ -93,13 +93,13 @@ fn TransformHttpRequestDocument__init_2 (this p_pageContext p_weblisketSession)
         if ((deref jexc) != 0:i64)
             break;
         (TransformHttpRequestDocument__uset_baseNode this (deref l_localTypeNode))
-        (jm_appendChild_1__hO (deref l_languageTypeNode) (deref l_localTypeNode))
+        (jm_appendChild_1__hO__xNode (deref l_languageTypeNode) (deref l_localTypeNode))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hO (deref l_contentTypeNode) (deref l_languageTypeNode))
+        (jm_appendChild_1__hO__xNode (deref l_contentTypeNode) (deref l_languageTypeNode))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hO (TransformHttpRequestDocument__uget_document this) (deref l_contentTypeNode))
+        (jm_appendChild_1__hO__xNode (TransformHttpRequestDocument__uget_document this) (deref l_contentTypeNode))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLTAGSERROR (LogConfigTypeFactory__s_getInstance_0))))
@@ -161,13 +161,13 @@ fn TransformHttpRequestDocument__init_1 (this p_searchRequest)
         if ((deref jexc) != 0:i64)
             break;
         (TransformHttpRequestDocument__uset_baseNode this (deref l_localTypeNode))
-        (jm_appendChild_1__hO (deref l_languageTypeNode) (deref l_localTypeNode))
+        (jm_appendChild_1__hO__xNode (deref l_languageTypeNode) (deref l_localTypeNode))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hO (deref l_contentTypeNode) (deref l_languageTypeNode))
+        (jm_appendChild_1__hO__xNode (deref l_contentTypeNode) (deref l_languageTypeNode))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hO (TransformHttpRequestDocument__uget_document this) (deref l_contentTypeNode))
+        (jm_appendChild_1__hO__xNode (TransformHttpRequestDocument__uget_document this) (deref l_contentTypeNode))
         if ((deref jexc) != 0:i64)
             break;
         break;

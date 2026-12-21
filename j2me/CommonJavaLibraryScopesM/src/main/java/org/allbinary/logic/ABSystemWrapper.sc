@@ -65,8 +65,8 @@ fn ABSystemWrapper__s_getInstance_0 ()
     returning i64
     (ABSystemWrapper__clinit)
     return (ABSystemWrapper__sget_instance)
-# jsig ABSystemWrapper__m_arraycopy_5__pOIOII i64 i64 i64 i64 i64 i64 -> i64
-fn ABSystemWrapper__m_arraycopy_5__pOIOII (this p_src p_srcPos p_dest p_destPos p_length)
+# jsig ABSystemWrapper__m_arraycopy_5__pOIOII__xAny_int_Any_int_int i64 i64 i64 i64 i64 i64 -> i64
+fn ABSystemWrapper__m_arraycopy_5__pOIOII__xAny_int_Any_int_int (this p_src p_srcPos p_dest p_destPos p_length)
     returning i64
     let this = (jI this)
     let p_src = (jI p_src)

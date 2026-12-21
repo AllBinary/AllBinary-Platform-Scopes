@@ -70,7 +70,7 @@ fn CommandCurrentSelectionFormFactory__s_getInstance_8__pSAOOIZOO (p_title p_ite
         local l_scrollSelectionForm : i64 = (CommandCurrentSelectionForm__new_6 (deref l_title) (deref l_items) (deref l_border) (deref l_moveForSmallScreen) (deref l_backgroundBasicColor) (deref l_foregroundBasicColor))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_init_2__hOO (deref l_scrollSelectionForm) (deref l_rectangle) (deref l_formType))
+        (jm_init_2__hOO__xRectangle_FormType (deref l_scrollSelectionForm) (deref l_rectangle) (deref l_formType))
         if ((deref jexc) != 0:i64)
             return 0:i64
         return (deref l_scrollSelectionForm)

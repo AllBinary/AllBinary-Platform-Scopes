@@ -71,8 +71,8 @@ fn PaymentGatewayView__m_toHashMap_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_hashMap)
-# jsig PaymentGatewayView__m_toXmlNode_1__pO i64 i64 -> i64
-fn PaymentGatewayView__m_toXmlNode_1__pO (this p_document)
+# jsig PaymentGatewayView__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn PaymentGatewayView__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -89,7 +89,7 @@ fn PaymentGatewayView__m_toXmlNode_1__pO (this p_document)
         (jm_putAll_1__hO (deref l_hashMap) (jm_toHashMap_0 this))
         if ((deref jexc) != 0:i64)
             break;
-        local l_paymentGatewayNode : i64 = (ModDomHelper__s_createNodeWithValueNodes_3__hOSO (deref l_document) (jm_toString_0 (PaymentGatewayData__sget_NAME)) (deref l_hashMap))
+        local l_paymentGatewayNode : i64 = (ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap (deref l_document) (jm_toString_0 (PaymentGatewayData__sget_NAME)) (deref l_hashMap))
         if ((deref jexc) != 0:i64)
             break;
         return (deref l_paymentGatewayNode)

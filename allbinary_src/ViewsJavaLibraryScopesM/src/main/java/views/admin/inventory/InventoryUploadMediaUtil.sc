@@ -89,8 +89,8 @@ fn InventoryUploadMediaUtil__new_2 (p_storeFrontInterface p_itemInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig InventoryUploadMediaUtil__m_saveFiles_3__pASO i64 i64 i64 i64 -> i64
-fn InventoryUploadMediaUtil__m_saveFiles_3__pASO (this p_byteArray p_fileName p_mediaData)
+# jsig InventoryUploadMediaUtil__m_saveFiles_3__pASO__xbyteA_String_MediaData i64 i64 i64 i64 -> i64
+fn InventoryUploadMediaUtil__m_saveFiles_3__pASO__xbyteA_String_MediaData (this p_byteArray p_fileName p_mediaData)
     returning i64
     let this = (jI this)
     let p_byteArray = (jI p_byteArray)
@@ -161,7 +161,7 @@ fn InventoryUploadMediaUtil__m_saveFiles_3__pASO (this p_byteArray p_fileName p_
     (jm_createNewFile_0 (deref l_originalImageFile))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_write_2__hOO (deref l_fileUtil) (ByteArrayInputStream__new_1 (deref l_byteArray)) (deref l_originalImageFile))
+    (jm_write_2__hOO__xByteArrayInputStream_AbFile (deref l_fileUtil) (ByteArrayInputStream__new_1 (deref l_byteArray)) (deref l_originalImageFile))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_uploadMedia : i64 = (UploadMediaSingleton__s_getInstance_0)
@@ -232,18 +232,18 @@ fn InventoryUploadMediaUtil__m_saveFiles_3__pASO (this p_byteArray p_fileName p_
                 if ((deref jexc) != 0:i64)
                     return 0:i64
                 _;
-            (jm_saveImageFile_6__hOSSOII (InventoryUploadMediaUtil__uget_mediaUtil this) (deref l_originalImageFile) (jm_getSmallImage_0 (InventoryUploadMediaUtil__uget_itemInterface this)) (deref l_fullPath) (deref l_mediaData) (InventoryUploadMediaUtil__uget_SMALLWIDTH this) (InventoryUploadMediaUtil__uget_SMALLHEIGHT this))
+            (jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int (InventoryUploadMediaUtil__uget_mediaUtil this) (deref l_originalImageFile) (jm_getSmallImage_0 (InventoryUploadMediaUtil__uget_itemInterface this)) (deref l_fullPath) (deref l_mediaData) (InventoryUploadMediaUtil__uget_SMALLWIDTH this) (InventoryUploadMediaUtil__uget_SMALLHEIGHT this))
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            (jm_saveImageFile_6__hOSSOII (InventoryUploadMediaUtil__uget_mediaUtil this) (deref l_originalImageFile) (jm_getMediumImage_0 (InventoryUploadMediaUtil__uget_itemInterface this)) (deref l_fullPath) (deref l_mediaData) (InventoryUploadMediaUtil__uget_MEDIUMWIDTH this) (InventoryUploadMediaUtil__uget_MEDIUMHEIGHT this))
+            (jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int (InventoryUploadMediaUtil__uget_mediaUtil this) (deref l_originalImageFile) (jm_getMediumImage_0 (InventoryUploadMediaUtil__uget_itemInterface this)) (deref l_fullPath) (deref l_mediaData) (InventoryUploadMediaUtil__uget_MEDIUMWIDTH this) (InventoryUploadMediaUtil__uget_MEDIUMHEIGHT this))
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            (jm_saveImageFile_6__hOSSOII (InventoryUploadMediaUtil__uget_mediaUtil this) (deref l_originalImageFile) (jm_getLargeImage_0 (InventoryUploadMediaUtil__uget_itemInterface this)) (deref l_fullPath) (deref l_mediaData) (InventoryUploadMediaUtil__uget_LARGEWIDTH this) (InventoryUploadMediaUtil__uget_LARGEHEIGHT this))
+            (jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int (InventoryUploadMediaUtil__uget_mediaUtil this) (deref l_originalImageFile) (jm_getLargeImage_0 (InventoryUploadMediaUtil__uget_itemInterface this)) (deref l_fullPath) (deref l_mediaData) (InventoryUploadMediaUtil__uget_LARGEWIDTH this) (InventoryUploadMediaUtil__uget_LARGEHEIGHT this))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
         else
-            local l_isConvertable : i64 = (jm_isConvertableTo_1__hO (deref l_mediaData) (deref l_defaultMediaData))
+            local l_isConvertable : i64 = (jm_isConvertableTo_1__hO__xMediaData (deref l_mediaData) (deref l_defaultMediaData))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_CATEGORY (LogConfigTypeFactory__s_getInstance_0))))
@@ -278,13 +278,13 @@ fn InventoryUploadMediaUtil__m_saveFiles_3__pASO (this p_byteArray p_fileName p_
                     if ((deref jexc) != 0:i64)
                         return 0:i64
                     _;
-                (jm_saveImageFile_6__hOSSOII (InventoryUploadMediaUtil__uget_mediaUtil this) (deref l_originalImageFile) (jm_getSmallImage_0 (InventoryUploadMediaUtil__uget_itemInterface this)) (deref l_fullPath) (deref l_defaultMediaData) (InventoryUploadMediaUtil__uget_SMALLWIDTH this) (InventoryUploadMediaUtil__uget_SMALLHEIGHT this))
+                (jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int (InventoryUploadMediaUtil__uget_mediaUtil this) (deref l_originalImageFile) (jm_getSmallImage_0 (InventoryUploadMediaUtil__uget_itemInterface this)) (deref l_fullPath) (deref l_defaultMediaData) (InventoryUploadMediaUtil__uget_SMALLWIDTH this) (InventoryUploadMediaUtil__uget_SMALLHEIGHT this))
                 if ((deref jexc) != 0:i64)
                     return 0:i64
-                (jm_saveImageFile_6__hOSSOII (InventoryUploadMediaUtil__uget_mediaUtil this) (deref l_originalImageFile) (jm_getMediumImage_0 (InventoryUploadMediaUtil__uget_itemInterface this)) (deref l_fullPath) (deref l_defaultMediaData) (InventoryUploadMediaUtil__uget_MEDIUMWIDTH this) (InventoryUploadMediaUtil__uget_MEDIUMHEIGHT this))
+                (jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int (InventoryUploadMediaUtil__uget_mediaUtil this) (deref l_originalImageFile) (jm_getMediumImage_0 (InventoryUploadMediaUtil__uget_itemInterface this)) (deref l_fullPath) (deref l_defaultMediaData) (InventoryUploadMediaUtil__uget_MEDIUMWIDTH this) (InventoryUploadMediaUtil__uget_MEDIUMHEIGHT this))
                 if ((deref jexc) != 0:i64)
                     return 0:i64
-                (jm_saveImageFile_6__hOSSOII (InventoryUploadMediaUtil__uget_mediaUtil this) (deref l_originalImageFile) (jm_getLargeImage_0 (InventoryUploadMediaUtil__uget_itemInterface this)) (deref l_fullPath) (deref l_defaultMediaData) (InventoryUploadMediaUtil__uget_LARGEWIDTH this) (InventoryUploadMediaUtil__uget_LARGEHEIGHT this))
+                (jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int (InventoryUploadMediaUtil__uget_mediaUtil this) (deref l_originalImageFile) (jm_getLargeImage_0 (InventoryUploadMediaUtil__uget_itemInterface this)) (deref l_fullPath) (deref l_defaultMediaData) (InventoryUploadMediaUtil__uget_LARGEWIDTH this) (InventoryUploadMediaUtil__uget_LARGEHEIGHT this))
                 if ((deref jexc) != 0:i64)
                     return 0:i64
                 _;
@@ -295,7 +295,7 @@ fn InventoryUploadMediaUtil__m_saveFiles_3__pASO (this p_byteArray p_fileName p_
                 (jm_createNewFile_0 (deref l_smallImageFile))
                 if ((deref jexc) != 0:i64)
                     return 0:i64
-                (jm_write_2__hOO (deref l_fileUtil) (ByteArrayInputStream__new_1 (deref l_byteArray)) (deref l_smallImageFile))
+                (jm_write_2__hOO__xByteArrayInputStream_AbFile (deref l_fileUtil) (ByteArrayInputStream__new_1 (deref l_byteArray)) (deref l_smallImageFile))
                 if ((deref jexc) != 0:i64)
                     return 0:i64
                 local l_mediumImageFile : i64 = (AbFile__s_createAbFile_1__hS (jm_getMediumImage_0 (InventoryUploadMediaUtil__uget_itemInterface this)))
@@ -304,7 +304,7 @@ fn InventoryUploadMediaUtil__m_saveFiles_3__pASO (this p_byteArray p_fileName p_
                 (jm_createNewFile_0 (deref l_smallImageFile))
                 if ((deref jexc) != 0:i64)
                     return 0:i64
-                (jm_write_2__hOO (deref l_fileUtil) (ByteArrayInputStream__new_1 (deref l_byteArray)) (deref l_mediumImageFile))
+                (jm_write_2__hOO__xByteArrayInputStream_AbFile (deref l_fileUtil) (ByteArrayInputStream__new_1 (deref l_byteArray)) (deref l_mediumImageFile))
                 if ((deref jexc) != 0:i64)
                     return 0:i64
                 local l_largeImageFile : i64 = (AbFile__s_createAbFile_1__hS (jm_getSmallImage_0 (InventoryUploadMediaUtil__uget_itemInterface this)))
@@ -313,7 +313,7 @@ fn InventoryUploadMediaUtil__m_saveFiles_3__pASO (this p_byteArray p_fileName p_
                 (jm_createNewFile_0 (deref l_largeImageFile))
                 if ((deref jexc) != 0:i64)
                     return 0:i64
-                (jm_write_2__hOO (deref l_fileUtil) (ByteArrayInputStream__new_1 (deref l_byteArray)) (deref l_largeImageFile))
+                (jm_write_2__hOO__xByteArrayInputStream_AbFile (deref l_fileUtil) (ByteArrayInputStream__new_1 (deref l_byteArray)) (deref l_largeImageFile))
                 if ((deref jexc) != 0:i64)
                     return 0:i64
                 _;

@@ -64,7 +64,7 @@ fn AboutPaintableFactory__init_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_DEVELOPERS : i64 = (do (let ja2 = (jr_newArray 2:i64)) (jr_aput ja2 0:i64 (jr_str "Developed By:")) (jr_aput ja2 1:i64 (jr_str "Travis Berthelot")) ja2)
-    (AboutPaintableFactory__uset_paintableArray this (jm_getPaintableArrayInstance_0 (AboutPaintable__s_getInstance_2__hAA (deref l_INFO) (deref l_DEVELOPERS))))
+    (AboutPaintableFactory__uset_paintableArray this (jm_getPaintableArrayInstance_0 (AboutPaintable__s_getInstance_2__hAA__xStringA_StringA (deref l_INFO) (deref l_DEVELOPERS))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

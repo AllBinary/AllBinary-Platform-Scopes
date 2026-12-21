@@ -85,7 +85,7 @@ fn BasicHud__init_4 (this p_location p_direction p_bufferZone p_basicColor)
     (jm_onDisplayChangeEvent_1__hU this (jgetf_displayChangeEvent (DisplayInfoSingleton__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setBasicColorP_1__hO this (deref l_basicColor))
+    (jm_setBasicColorP_1__hO__xBasicColor this (deref l_basicColor))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (BasicHud__uset_color this (jm_intValue_0 (deref l_basicColor)))
@@ -105,8 +105,8 @@ fn BasicHud__new_4 (p_location p_direction p_bufferZone p_basicColor)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BasicHud__m_updateMeasurement_1__pO i64 i64 -> i64
-fn BasicHud__m_updateMeasurement_1__pO (this p_graphics)
+# jsig BasicHud__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn BasicHud__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -214,8 +214,8 @@ fn BasicHud__m_getHudGraphicsPositionWH_4__pIIII (this p_width p_height p_maxWid
             _;
         _;
     return (HudGraphicsPosition__new_2 (jm_getPoint_2__hII this (deref l_x) (deref l_y)) (deref l_anchor))
-# jsig BasicHud__m_onEvent_1__pO i64 i64 -> i64
-fn BasicHud__m_onEvent_1__pO (this p_eventObject)
+# jsig BasicHud__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn BasicHud__m_onEvent_1__pO__xAllBinaryEventObject (this p_eventObject)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
@@ -224,8 +224,8 @@ fn BasicHud__m_onEvent_1__pO (this p_eventObject)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicHud__m_onDisplayChangeEvent_1__pO i64 i64 -> i64
-fn BasicHud__m_onDisplayChangeEvent_1__pO (this p_displayChangeEvent)
+# jsig BasicHud__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent i64 i64 -> i64
+fn BasicHud__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent (this p_displayChangeEvent)
     returning i64
     let this = (jI this)
     let p_displayChangeEvent = (jI p_displayChangeEvent)
@@ -299,8 +299,8 @@ fn BasicHud__m_setX_1__pI (this p_x)
     local l_x : i64 = p_x
     (BasicHud__uset_x this (deref l_x))
     return 0:i64
-# jsig BasicHud__m_setBasicColorP_1__pO i64 i64 -> i64
-fn BasicHud__m_setBasicColorP_1__pO (this p_basicColor)
+# jsig BasicHud__m_setBasicColorP_1__pO__xBasicColor i64 i64 -> i64
+fn BasicHud__m_setBasicColorP_1__pO__xBasicColor (this p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)
@@ -325,8 +325,8 @@ fn BasicHud__m_getY_0 (this)
     returning i64
     let this = (jI this)
     return (BasicHud__uget_y this)
-# jsig BasicHud__m_paintSSO_4__pOSSI i64 i64 i64 i64 i64 -> i64
-fn BasicHud__m_paintSSO_4__pOSSI (this p_graphics p_string p_string2 p_offset)
+# jsig BasicHud__m_paintSSO_4__pOSSI__xGraphics_String_String_int i64 i64 i64 i64 i64 -> i64
+fn BasicHud__m_paintSSO_4__pOSSI__xGraphics_String_String_int (this p_graphics p_string p_string2 p_offset)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -337,7 +337,7 @@ fn BasicHud__m_paintSSO_4__pOSSI (this p_graphics p_string p_string2 p_offset)
     local l_string : i64 = p_string
     local l_string2 : i64 = p_string2
     local l_offset : i64 = p_offset
-    (jm_process_1__hO (BasicHud__uget_myFontProcessor this) (deref l_graphics))
+    (jm_process_1__hO__xGraphics (BasicHud__uget_myFontProcessor this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setBasicColorP_2__hOO (BasicHud__uget_basicSetColorUtil this) (deref l_graphics) (jm_getBasicColorP_0 this))
@@ -350,8 +350,8 @@ fn BasicHud__m_paintSSO_4__pOSSI (this p_graphics p_string p_string2 p_offset)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicHud__m_paintSSOO_5__pOSSII i64 i64 i64 i64 i64 i64 -> i64
-fn BasicHud__m_paintSSOO_5__pOSSII (this p_graphics p_string p_string2 p_offset p_offset2)
+# jsig BasicHud__m_paintSSOO_5__pOSSII__xGraphics_String_String_int_int i64 i64 i64 i64 i64 i64 -> i64
+fn BasicHud__m_paintSSOO_5__pOSSII__xGraphics_String_String_int_int (this p_graphics p_string p_string2 p_offset p_offset2)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -364,7 +364,7 @@ fn BasicHud__m_paintSSOO_5__pOSSII (this p_graphics p_string p_string2 p_offset 
     local l_string2 : i64 = p_string2
     local l_offset : i64 = p_offset
     local l_offset2 : i64 = p_offset2
-    (jm_process_1__hO (BasicHud__uget_myFontProcessor this) (deref l_graphics))
+    (jm_process_1__hO__xGraphics (BasicHud__uget_myFontProcessor this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setColor_1__hI (deref l_graphics) (jm_getColor_0 this))
@@ -377,8 +377,8 @@ fn BasicHud__m_paintSSOO_5__pOSSII (this p_graphics p_string p_string2 p_offset 
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicHud__m_paintDXY_9__pOAIIAIIII i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn BasicHud__m_paintDXY_9__pOAIIAIIII (this p_graphics p_charArray p_offset p_len p_charArray2 p_offset2 p_len2 p_xOffset p_xOffset2)
+# jsig BasicHud__m_paintDXY_9__pOAIIAIIII__xGraphics_charA_int_int_charA_int_int_int_int i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn BasicHud__m_paintDXY_9__pOAIIAIIII__xGraphics_charA_int_int_charA_int_int_int_int (this p_graphics p_charArray p_offset p_len p_charArray2 p_offset2 p_len2 p_xOffset p_xOffset2)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -399,7 +399,7 @@ fn BasicHud__m_paintDXY_9__pOAIIAIIII (this p_graphics p_charArray p_offset p_le
     local l_len2 : i64 = p_len2
     local l_xOffset : i64 = p_xOffset
     local l_xOffset2 : i64 = p_xOffset2
-    (jm_process_1__hO (BasicHud__uget_myFontProcessor this) (deref l_graphics))
+    (jm_process_1__hO__xGraphics (BasicHud__uget_myFontProcessor this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setBasicColorP_2__hOO (BasicHud__uget_basicSetColorUtil this) (deref l_graphics) (jm_getBasicColorP_0 this))
@@ -408,15 +408,15 @@ fn BasicHud__m_paintDXY_9__pOAIIAIIII (this p_graphics p_charArray p_offset p_le
     local l_y : i64 = (jm_getY_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_drawChars_6__hAIIIII (deref l_graphics) (deref l_charArray) (deref l_offset) (deref l_len) (ji ((BasicHud__uget_x this) + (deref l_xOffset))) (deref l_y) (jm_getAnchor_0 (BasicHud__uget_hudGraphicsPosition this)))
+    (jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int (deref l_graphics) (deref l_charArray) (deref l_offset) (deref l_len) (ji ((BasicHud__uget_x this) + (deref l_xOffset))) (deref l_y) (jm_getAnchor_0 (BasicHud__uget_hudGraphicsPosition this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_drawChars_6__hAIIIII (deref l_graphics) (deref l_charArray2) (deref l_offset2) (deref l_len2) (ji ((BasicHud__uget_x this) + (deref l_xOffset2))) (deref l_y) (jm_getAnchor_0 (BasicHud__uget_hudGraphicsPosition this)))
+    (jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int (deref l_graphics) (deref l_charArray2) (deref l_offset2) (deref l_len2) (ji ((BasicHud__uget_x this) + (deref l_xOffset2))) (deref l_y) (jm_getAnchor_0 (BasicHud__uget_hudGraphicsPosition this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicHud__m_paintDX_8__pOAIIAIII i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn BasicHud__m_paintDX_8__pOAIIAIII (this p_graphics p_charArray p_offset p_len p_charArray2 p_offset2 p_len2 p_xOffset)
+# jsig BasicHud__m_paintDX_8__pOAIIAIII__xGraphics_charA_int_int_charA_int_int_int i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn BasicHud__m_paintDX_8__pOAIIAIII__xGraphics_charA_int_int_charA_int_int_int (this p_graphics p_charArray p_offset p_len p_charArray2 p_offset2 p_len2 p_xOffset)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -435,7 +435,7 @@ fn BasicHud__m_paintDX_8__pOAIIAIII (this p_graphics p_charArray p_offset p_len 
     local l_offset2 : i64 = p_offset2
     local l_len2 : i64 = p_len2
     local l_xOffset : i64 = p_xOffset
-    (jm_process_1__hO (BasicHud__uget_myFontProcessor this) (deref l_graphics))
+    (jm_process_1__hO__xGraphics (BasicHud__uget_myFontProcessor this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setBasicColorP_2__hOO (BasicHud__uget_basicSetColorUtil this) (deref l_graphics) (jm_getBasicColorP_0 this))
@@ -444,15 +444,15 @@ fn BasicHud__m_paintDX_8__pOAIIAIII (this p_graphics p_charArray p_offset p_len 
     local l_y : i64 = (jm_getY_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_drawChars_6__hAIIIII (deref l_graphics) (deref l_charArray) (deref l_offset) (deref l_len) (BasicHud__uget_x this) (deref l_y) (jm_getAnchor_0 (BasicHud__uget_hudGraphicsPosition this)))
+    (jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int (deref l_graphics) (deref l_charArray) (deref l_offset) (deref l_len) (BasicHud__uget_x this) (deref l_y) (jm_getAnchor_0 (BasicHud__uget_hudGraphicsPosition this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_drawChars_6__hAIIIII (deref l_graphics) (deref l_charArray2) (deref l_offset2) (deref l_len2) (ji ((BasicHud__uget_x this) + (deref l_xOffset))) (deref l_y) (jm_getAnchor_0 (BasicHud__uget_hudGraphicsPosition this)))
+    (jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int (deref l_graphics) (deref l_charArray2) (deref l_offset2) (deref l_len2) (ji ((BasicHud__uget_x this) + (deref l_xOffset))) (deref l_y) (jm_getAnchor_0 (BasicHud__uget_hudGraphicsPosition this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicHud__m_paintOffsetAndLength_4__pOAII i64 i64 i64 i64 i64 -> i64
-fn BasicHud__m_paintOffsetAndLength_4__pOAII (this p_graphics p_charArray p_offset p_len)
+# jsig BasicHud__m_paintOffsetAndLength_4__pOAII__xGraphics_charA_int_int i64 i64 i64 i64 i64 -> i64
+fn BasicHud__m_paintOffsetAndLength_4__pOAII__xGraphics_charA_int_int (this p_graphics p_charArray p_offset p_len)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -463,7 +463,7 @@ fn BasicHud__m_paintOffsetAndLength_4__pOAII (this p_graphics p_charArray p_offs
     local l_charArray : i64 = p_charArray
     local l_offset : i64 = p_offset
     local l_len : i64 = p_len
-    (jm_process_1__hO (BasicHud__uget_myFontProcessor this) (deref l_graphics))
+    (jm_process_1__hO__xGraphics (BasicHud__uget_myFontProcessor this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setBasicColorP_2__hOO (BasicHud__uget_basicSetColorUtil this) (deref l_graphics) (jm_getBasicColorP_0 this))
@@ -472,19 +472,19 @@ fn BasicHud__m_paintOffsetAndLength_4__pOAII (this p_graphics p_charArray p_offs
     local l_y : i64 = (jm_getY_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_drawChars_6__hAIIIII (deref l_graphics) (deref l_charArray) (deref l_offset) (deref l_len) (BasicHud__uget_x this) (deref l_y) (jm_getAnchor_0 (BasicHud__uget_hudGraphicsPosition this)))
+    (jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int (deref l_graphics) (deref l_charArray) (deref l_offset) (deref l_len) (BasicHud__uget_x this) (deref l_y) (jm_getAnchor_0 (BasicHud__uget_hudGraphicsPosition this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicHud__m_paintString_2__pOS i64 i64 i64 -> i64
-fn BasicHud__m_paintString_2__pOS (this p_graphics p_string)
+# jsig BasicHud__m_paintString_2__pOS__xGraphics_String i64 i64 i64 -> i64
+fn BasicHud__m_paintString_2__pOS__xGraphics_String (this p_graphics p_string)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     let p_string = (jI p_string)
     local l_graphics : i64 = p_graphics
     local l_string : i64 = p_string
-    (jm_process_1__hO (BasicHud__uget_myFontProcessor this) (deref l_graphics))
+    (jm_process_1__hO__xGraphics (BasicHud__uget_myFontProcessor this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setBasicColorP_2__hOO (BasicHud__uget_basicSetColorUtil this) (deref l_graphics) (jm_getBasicColorP_0 this))

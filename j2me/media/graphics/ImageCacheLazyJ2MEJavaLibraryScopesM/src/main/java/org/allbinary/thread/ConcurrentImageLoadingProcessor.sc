@@ -67,7 +67,7 @@ fn ConcurrentImageLoadingProcessor__m_runTask_0 (this)
             return 0:i64
         _;
     return 0:i64
-# jclass ImageCacheRunnable extends BaseImageLoadingProcessor
+# jclass ImageCacheRunnable extends ABRunnable
 # jfield ImageCacheRunnable jouter imageCache
 # jouter ImageCacheRunnable ConcurrentImageLoadingProcessor
 global ImageCacheRunnable__sinit = 0:i64
@@ -77,37 +77,40 @@ fn ImageCacheRunnable__clinit ()
     if ((deref ImageCacheRunnable__sinit) != 0:i64)
         return 0:i64
     ImageCacheRunnable__sinit = 1:i64
-    (BaseImageLoadingProcessor__clinit)
+    (ABRunnable__clinit)
     return 0:i64
 # jsig ImageCacheRunnable__initFields i64 -> i64
 fn ImageCacheRunnable__initFields (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig ConcurrentImageLoadingProcessor__init_1 i64 i64 -> i64
-fn ConcurrentImageLoadingProcessor__init_1 (this p_imageCache)
+# jsig ImageCacheRunnable__init_2 i64 i64 i64 -> i64
+fn ImageCacheRunnable__init_2 (this p_jouter p_imageCache)
     returning i64
     let this = (jI this)
+    let p_jouter = (jI p_jouter)
     let p_imageCache = (jI p_imageCache)
+    (ImageCacheRunnable__uset_jouter this p_jouter)
     local l_imageCache : i64 = p_imageCache
-    (BaseImageLoadingProcessor__init_0 this)
+    (ABRunnable__init_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (ConcurrentImageLoadingProcessor__initFields this)
-    (ConcurrentImageLoadingProcessor__uset_imageCache this (deref l_imageCache))
+    (ImageCacheRunnable__initFields this)
+    (ImageCacheRunnable__uset_imageCache this (deref l_imageCache))
     return 0:i64
-# jsig ConcurrentImageLoadingProcessor__new_1 i64 -> i64
-fn ConcurrentImageLoadingProcessor__new_1 (p_imageCache)
+# jsig ImageCacheRunnable__new_2 i64 i64 -> i64
+fn ImageCacheRunnable__new_2 (p_jouter p_imageCache)
     returning i64
+    let p_jouter = (jI p_jouter)
     let p_imageCache = (jI p_imageCache)
-    (ConcurrentImageLoadingProcessor__clinit)
-    local this : i64 = (jnew (deref jcid_ConcurrentImageLoadingProcessor) (deref jsize_ConcurrentImageLoadingProcessor))
-    (ConcurrentImageLoadingProcessor__init_1 (deref this) p_imageCache)
+    (ImageCacheRunnable__clinit)
+    local this : i64 = (jnew (deref jcid_ImageCacheRunnable) (deref jsize_ImageCacheRunnable))
+    (ImageCacheRunnable__init_2 (deref this) p_jouter p_imageCache)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ConcurrentImageLoadingProcessor__m_run_0 i64 -> i64
-fn ConcurrentImageLoadingProcessor__m_run_0 (this)
+# jsig ImageCacheRunnable__m_run_0 i64 -> i64
+fn ImageCacheRunnable__m_run_0 (this)
     returning i64
     let this = (jI this)
     local l_logUtil : i64 = (LogUtil__s_getInstance_0)
@@ -117,13 +120,13 @@ fn ConcurrentImageLoadingProcessor__m_run_0 (this)
         (jm_setRunning_1__hZ this 1:i64)
         if ((deref jexc) != 0:i64)
             break;
-        (jm_waitForLoadNow_0 (ConcurrentImageLoadingProcessor__uget_imageCache this))
+        (jm_waitForLoadNow_0 (ImageCacheRunnable__uget_imageCache this))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_loadImages_0 (ConcurrentImageLoadingProcessor__uget_imageCache this))
+        (jm_loadImages_0 (ImageCacheRunnable__uget_imageCache this))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_loadRemainingAnimations_0 (ConcurrentImageLoadingProcessor__uget_imageCache this))
+        (jm_loadRemainingAnimations_0 (ImageCacheRunnable__uget_imageCache this))
         if ((deref jexc) != 0:i64)
             break;
         (jm_setRunning_1__hZ this 0:i64)

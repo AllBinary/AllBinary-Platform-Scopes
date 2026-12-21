@@ -47,8 +47,8 @@ fn AllCommandsVisitor__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AllCommandsVisitor__m_visit_1__pO i64 i64 -> i64
-fn AllCommandsVisitor__m_visit_1__pO (this p_anyType)
+# jsig AllCommandsVisitor__m_visit_1__pO__xAny i64 i64 -> i64
+fn AllCommandsVisitor__m_visit_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)

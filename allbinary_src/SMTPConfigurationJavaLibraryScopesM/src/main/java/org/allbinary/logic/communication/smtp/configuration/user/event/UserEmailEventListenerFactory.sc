@@ -69,5 +69,5 @@ fn UserEmailEventListenerFactory__s_getInstance_3__pOOO (p_abeClientInformation 
     (jr_aset (deref l_params) 0:i64 (deref l_userInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (jm_getInstance_4__hOSAA (AbeFactory__s_getInstance_0) (deref l_abeClientInformation) (jm_getEventListenerClassPath_0 (deref l_userEmailEventConfigurationInterface)) (deref l_classes) (deref l_params))
+    return (jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA (AbeFactory__s_getInstance_0) (deref l_abeClientInformation) (jm_getEventListenerClassPath_0 (deref l_userEmailEventConfigurationInterface)) (deref l_classes) (deref l_params))
 

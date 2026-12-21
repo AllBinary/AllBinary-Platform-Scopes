@@ -152,8 +152,8 @@ fn ColorAtActionScriptConditionJPanel__m_getColorAtXJTextField_0 (this)
     returning i64
     let this = (jI this)
     return (ColorAtActionScriptConditionJPanel__uget_colorAtXJTextField this)
-# jsig ColorAtActionScriptConditionJPanel__m_setColorAtXJTextField_1__pO i64 i64 -> i64
-fn ColorAtActionScriptConditionJPanel__m_setColorAtXJTextField_1__pO (this p_colorAtXJTextField)
+# jsig ColorAtActionScriptConditionJPanel__m_setColorAtXJTextField_1__pO__xJTextField i64 i64 -> i64
+fn ColorAtActionScriptConditionJPanel__m_setColorAtXJTextField_1__pO__xJTextField (this p_colorAtXJTextField)
     returning i64
     let this = (jI this)
     let p_colorAtXJTextField = (jI p_colorAtXJTextField)
@@ -165,8 +165,8 @@ fn ColorAtActionScriptConditionJPanel__m_getColorAtYJTextField_0 (this)
     returning i64
     let this = (jI this)
     return (ColorAtActionScriptConditionJPanel__uget_colorAtYJTextField this)
-# jsig ColorAtActionScriptConditionJPanel__m_setColorAtYJTextField_1__pO i64 i64 -> i64
-fn ColorAtActionScriptConditionJPanel__m_setColorAtYJTextField_1__pO (this p_colorAtYJTextField)
+# jsig ColorAtActionScriptConditionJPanel__m_setColorAtYJTextField_1__pO__xJTextField i64 i64 -> i64
+fn ColorAtActionScriptConditionJPanel__m_setColorAtYJTextField_1__pO__xJTextField (this p_colorAtYJTextField)
     returning i64
     let this = (jI this)
     let p_colorAtYJTextField = (jI p_colorAtYJTextField)
@@ -178,8 +178,8 @@ fn ColorAtActionScriptConditionJPanel__m_getMaxBlueJTextField_0 (this)
     returning i64
     let this = (jI this)
     return (ColorAtActionScriptConditionJPanel__uget_maxBlueJTextField this)
-# jsig ColorAtActionScriptConditionJPanel__m_setMaxBlueJTextField_1__pO i64 i64 -> i64
-fn ColorAtActionScriptConditionJPanel__m_setMaxBlueJTextField_1__pO (this p_maxBlueJTextField)
+# jsig ColorAtActionScriptConditionJPanel__m_setMaxBlueJTextField_1__pO__xJTextField i64 i64 -> i64
+fn ColorAtActionScriptConditionJPanel__m_setMaxBlueJTextField_1__pO__xJTextField (this p_maxBlueJTextField)
     returning i64
     let this = (jI this)
     let p_maxBlueJTextField = (jI p_maxBlueJTextField)
@@ -191,8 +191,8 @@ fn ColorAtActionScriptConditionJPanel__m_getMaxGreenJTextField_0 (this)
     returning i64
     let this = (jI this)
     return (ColorAtActionScriptConditionJPanel__uget_maxGreenJTextField this)
-# jsig ColorAtActionScriptConditionJPanel__m_setMaxGreenJTextField_1__pO i64 i64 -> i64
-fn ColorAtActionScriptConditionJPanel__m_setMaxGreenJTextField_1__pO (this p_maxGreenJTextField)
+# jsig ColorAtActionScriptConditionJPanel__m_setMaxGreenJTextField_1__pO__xJTextField i64 i64 -> i64
+fn ColorAtActionScriptConditionJPanel__m_setMaxGreenJTextField_1__pO__xJTextField (this p_maxGreenJTextField)
     returning i64
     let this = (jI this)
     let p_maxGreenJTextField = (jI p_maxGreenJTextField)
@@ -204,8 +204,8 @@ fn ColorAtActionScriptConditionJPanel__m_getMaxRedJTextField_0 (this)
     returning i64
     let this = (jI this)
     return (ColorAtActionScriptConditionJPanel__uget_maxRedJTextField this)
-# jsig ColorAtActionScriptConditionJPanel__m_setMaxRedJTextField_1__pO i64 i64 -> i64
-fn ColorAtActionScriptConditionJPanel__m_setMaxRedJTextField_1__pO (this p_maxRedJTextField)
+# jsig ColorAtActionScriptConditionJPanel__m_setMaxRedJTextField_1__pO__xJTextField i64 i64 -> i64
+fn ColorAtActionScriptConditionJPanel__m_setMaxRedJTextField_1__pO__xJTextField (this p_maxRedJTextField)
     returning i64
     let this = (jI this)
     let p_maxRedJTextField = (jI p_maxRedJTextField)
@@ -217,8 +217,8 @@ fn ColorAtActionScriptConditionJPanel__m_getMinBlueJTextField_0 (this)
     returning i64
     let this = (jI this)
     return (ColorAtActionScriptConditionJPanel__uget_minBlueJTextField this)
-# jsig ColorAtActionScriptConditionJPanel__m_setMinBlueJTextField_1__pO i64 i64 -> i64
-fn ColorAtActionScriptConditionJPanel__m_setMinBlueJTextField_1__pO (this p_minBlueJTextField)
+# jsig ColorAtActionScriptConditionJPanel__m_setMinBlueJTextField_1__pO__xJTextField i64 i64 -> i64
+fn ColorAtActionScriptConditionJPanel__m_setMinBlueJTextField_1__pO__xJTextField (this p_minBlueJTextField)
     returning i64
     let this = (jI this)
     let p_minBlueJTextField = (jI p_minBlueJTextField)
@@ -230,8 +230,8 @@ fn ColorAtActionScriptConditionJPanel__m_getMinGreenJTextField_0 (this)
     returning i64
     let this = (jI this)
     return (ColorAtActionScriptConditionJPanel__uget_minGreenJTextField this)
-# jsig ColorAtActionScriptConditionJPanel__m_setMinGreenJTextField_1__pO i64 i64 -> i64
-fn ColorAtActionScriptConditionJPanel__m_setMinGreenJTextField_1__pO (this p_minGreenJTextField)
+# jsig ColorAtActionScriptConditionJPanel__m_setMinGreenJTextField_1__pO__xJTextField i64 i64 -> i64
+fn ColorAtActionScriptConditionJPanel__m_setMinGreenJTextField_1__pO__xJTextField (this p_minGreenJTextField)
     returning i64
     let this = (jI this)
     let p_minGreenJTextField = (jI p_minGreenJTextField)
@@ -243,8 +243,8 @@ fn ColorAtActionScriptConditionJPanel__m_getMinRedJTextField_0 (this)
     returning i64
     let this = (jI this)
     return (ColorAtActionScriptConditionJPanel__uget_minRedJTextField this)
-# jsig ColorAtActionScriptConditionJPanel__m_setMinRedJTextField_1__pO i64 i64 -> i64
-fn ColorAtActionScriptConditionJPanel__m_setMinRedJTextField_1__pO (this p_minRedJTextField)
+# jsig ColorAtActionScriptConditionJPanel__m_setMinRedJTextField_1__pO__xJTextField i64 i64 -> i64
+fn ColorAtActionScriptConditionJPanel__m_setMinRedJTextField_1__pO__xJTextField (this p_minRedJTextField)
     returning i64
     let this = (jI this)
     let p_minRedJTextField = (jI p_minRedJTextField)
@@ -256,8 +256,8 @@ fn ColorAtActionScriptConditionJPanel__m_getYJLabel_0 (this)
     returning i64
     let this = (jI this)
     return (ColorAtActionScriptConditionJPanel__uget_yJLabel this)
-# jsig ColorAtActionScriptConditionJPanel__m_setYJLabel_1__pO i64 i64 -> i64
-fn ColorAtActionScriptConditionJPanel__m_setYJLabel_1__pO (this p_yJLabel)
+# jsig ColorAtActionScriptConditionJPanel__m_setYJLabel_1__pO__xJLabel i64 i64 -> i64
+fn ColorAtActionScriptConditionJPanel__m_setYJLabel_1__pO__xJLabel (this p_yJLabel)
     returning i64
     let this = (jI this)
     let p_yJLabel = (jI p_yJLabel)
@@ -269,8 +269,8 @@ fn ColorAtActionScriptConditionJPanel__m_getColorAtActionJDialog_0 (this)
     returning i64
     let this = (jI this)
     return (ColorAtActionScriptConditionJPanel__uget_colorAtActionJDialog this)
-# jsig ColorAtActionScriptConditionJPanel__m_setColorAtActionJDialog_1__pO i64 i64 -> i64
-fn ColorAtActionScriptConditionJPanel__m_setColorAtActionJDialog_1__pO (this p_colorAtActionJDialog)
+# jsig ColorAtActionScriptConditionJPanel__m_setColorAtActionJDialog_1__pO__xJDialog i64 i64 -> i64
+fn ColorAtActionScriptConditionJPanel__m_setColorAtActionJDialog_1__pO__xJDialog (this p_colorAtActionJDialog)
     returning i64
     let this = (jI this)
     let p_colorAtActionJDialog = (jI p_colorAtActionJDialog)
@@ -347,7 +347,7 @@ fn ColorAtActionScriptConditionJPanel__m_initComponents_0 (this)
     (ColorAtActionScriptConditionJPanel__uset_jLabel1 this (JLabel__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setMinimumSize_1__hO (ColorAtActionScriptConditionJPanel__uget_colorAtActionJDialog this) (Dimension__new_2 350:i64 250:i64))
+    (jm_setMinimumSize_1__hO__xDimension (ColorAtActionScriptConditionJPanel__uget_colorAtActionJDialog this) (Dimension__new_2 350:i64 250:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (ColorAtActionScriptConditionJPanel__uget_titleJLabel this) (jr_str "              Color At Action Options            "))
@@ -383,28 +383,28 @@ fn ColorAtActionScriptConditionJPanel__m_initComponents_0 (this)
     (jm_setText_1__hS (ColorAtActionScriptConditionJPanel__uget_okJButton this) (jr_str "OK"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (ColorAtActionScriptConditionJPanel__uget_okJButton this) (ColorAtActionScriptConditionJPanel_1__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (ColorAtActionScriptConditionJPanel__uget_okJButton this) (ColorAtActionScriptConditionJPanel_1__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_colorAtActionJDialogLayout : i64 = (GroupLayout__new_1 (jm_getContentPane_0 (ColorAtActionScriptConditionJPanel__uget_colorAtActionJDialog this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO (jm_getContentPane_0 (ColorAtActionScriptConditionJPanel__uget_colorAtActionJDialog this)) (deref l_colorAtActionJDialogLayout))
+    (jm_setLayout_1__hO__xGroupLayout (jm_getContentPane_0 (ColorAtActionScriptConditionJPanel__uget_colorAtActionJDialog this)) (deref l_colorAtActionJDialogLayout))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setHorizontalGroup_1__hU (deref l_colorAtActionJDialogLayout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_colorAtActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addGroup_1__hU (jm_addContainerGap_0 (jm_createSequentialGroup_0 (deref l_colorAtActionJDialogLayout))) (jm_addGroup_2__hUU (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_colorAtActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addGap_3__hIII (jm_addGroup_1__hU (jm_addGap_3__hIII (jm_addComponent_1__hO (jm_addGap_3__hIII (jm_addGroup_1__hU (jm_createSequentialGroup_0 (deref l_colorAtActionJDialogLayout)) (jm_addGroup_1__hU (jm_addComponent_1__hO (jm_createParallelGroup_1__hU (deref l_colorAtActionJDialogLayout) (jgetf_TRAILING (GroupLayout__sget_Alignment))) (ColorAtActionScriptConditionJPanel__uget_okJButton this)) (jm_addGap_3__hIII (jm_addGroup_1__hU (jm_addGroup_1__hU (jm_createSequentialGroup_0 (deref l_colorAtActionJDialogLayout)) (jm_addGroup_2__hUU (jm_addGroup_1__hU (jm_createParallelGroup_2__hUZ (deref l_colorAtActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment)) 0:i64) (jm_addGap_3__hIII (jm_addGroup_1__hU (jm_createSequentialGroup_0 (deref l_colorAtActionJDialogLayout)) (jm_addComponent_1__hO (jm_addComponent_1__hO (jm_addComponent_1__hO (jm_addComponent_1__hO (jm_createParallelGroup_1__hU (deref l_colorAtActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (ColorAtActionScriptConditionJPanel__uget_blueJLabel this)) (ColorAtActionScriptConditionJPanel__uget_greenJLabel this)) (ColorAtActionScriptConditionJPanel__uget_redJLabel this)) (ColorAtActionScriptConditionJPanel__uget_colorRangeJLabel this))) 29:i64 29:i64 29:i64)) (jgetf_TRAILING (GroupLayout__sget_Alignment)) (jm_addGap_3__hIII (jm_addComponent_1__hO (jm_addPreferredGap_3__hUUI (jm_addComponent_1__hO (jm_createSequentialGroup_0 (deref l_colorAtActionJDialogLayout)) (ColorAtActionScriptConditionJPanel__uget_locationJLabel this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement)) (GroupLayout__sget_DEFAULT_SIZE) (Short__sget_MAX_VALUE)) (ColorAtActionScriptConditionJPanel__uget_xJLabel this)) 18:i64 18:i64 18:i64))) (jm_addComponent_4__hOUII (jm_addComponent_4__hOUII (jm_addComponent_5__hOUUUI (jm_addComponent_4__hOUII (jm_addComponent_4__hOUII (jm_createParallelGroup_1__hU (deref l_colorAtActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (ColorAtActionScriptConditionJPanel__uget_minBlueJTextField this) (GroupLayout__sget_DEFAULT_SIZE) 40:i64 (Short__sget_MAX_VALUE)) (ColorAtActionScriptConditionJPanel__uget_minGreenJTextField this) (GroupLayout__sget_DEFAULT_SIZE) 40:i64 (Short__sget_MAX_VALUE)) (ColorAtActionScriptConditionJPanel__uget_minJLabel this) (jgetf_TRAILING (GroupLayout__sget_Alignment)) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (Short__sget_MAX_VALUE)) (ColorAtActionScriptConditionJPanel__uget_minRedJTextField this) (GroupLayout__sget_DEFAULT_SIZE) 40:i64 (Short__sget_MAX_VALUE)) (ColorAtActionScriptConditionJPanel__uget_colorAtXJTextField this) (GroupLayout__sget_DEFAULT_SIZE) 40:i64 (Short__sget_MAX_VALUE))) 16:i64 16:i64 16:i64))) 6:i64 6:i64 6:i64) (ColorAtActionScriptConditionJPanel__uget_yJLabel this)) 24:i64 24:i64 24:i64) (jm_addComponent_5__hOUUII (jm_addGroup_2__hUU (jm_addComponent_5__hOUUUI (jm_createParallelGroup_1__hU (deref l_colorAtActionJDialogLayout) (jgetf_TRAILING (GroupLayout__sget_Alignment))) (ColorAtActionScriptConditionJPanel__uget_maxJLabel this) (jgetf_LEADING (GroupLayout__sget_Alignment)) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (Short__sget_MAX_VALUE)) (jgetf_LEADING (GroupLayout__sget_Alignment)) (jm_addGroup_1__hU (jm_addGap_3__hIII (jm_createSequentialGroup_0 (deref l_colorAtActionJDialogLayout)) 1:i64 1:i64 1:i64) (jm_addComponent_5__hOUUIU (jm_addComponent_5__hOUUII (jm_addComponent_2__hOU (jm_createParallelGroup_2__hUZ (deref l_colorAtActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment)) 0:i64) (ColorAtActionScriptConditionJPanel__uget_maxBlueJTextField this) (jgetf_TRAILING (GroupLayout__sget_Alignment))) (ColorAtActionScriptConditionJPanel__uget_maxRedJTextField this) (jgetf_TRAILING (GroupLayout__sget_Alignment)) (GroupLayout__sget_DEFAULT_SIZE) 43:i64 (Short__sget_MAX_VALUE)) (ColorAtActionScriptConditionJPanel__uget_maxGreenJTextField this) (jgetf_TRAILING (GroupLayout__sget_Alignment)) (GroupLayout__sget_PREFERRED_SIZE) 43:i64 (GroupLayout__sget_PREFERRED_SIZE)))) (ColorAtActionScriptConditionJPanel__uget_colorAtYJTextField this) (jgetf_LEADING (GroupLayout__sget_Alignment)) (GroupLayout__sget_DEFAULT_SIZE) 44:i64 (Short__sget_MAX_VALUE))) 22:i64 22:i64 22:i64)) (jgetf_TRAILING (GroupLayout__sget_Alignment)) (jm_addGap_3__hIII (jm_addComponent_1__hO (jm_createSequentialGroup_0 (deref l_colorAtActionJDialogLayout)) (ColorAtActionScriptConditionJPanel__uget_titleJLabel this)) 33:i64 33:i64 33:i64)))))
+    (jm_setHorizontalGroup_1__hU (deref l_colorAtActionJDialogLayout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_colorAtActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addGroup_1__hU (jm_addContainerGap_0 (jm_createSequentialGroup_0 (deref l_colorAtActionJDialogLayout))) (jm_addGroup_2__hUU (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_colorAtActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addGap_3__hIII (jm_addGroup_1__hU (jm_addGap_3__hIII (jm_addComponent_1__hO__xJLabel (jm_addGap_3__hIII (jm_addGroup_1__hU (jm_createSequentialGroup_0 (deref l_colorAtActionJDialogLayout)) (jm_addGroup_1__hU (jm_addComponent_1__hO__xJButton (jm_createParallelGroup_1__hU (deref l_colorAtActionJDialogLayout) (jgetf_TRAILING (GroupLayout__sget_Alignment))) (ColorAtActionScriptConditionJPanel__uget_okJButton this)) (jm_addGap_3__hIII (jm_addGroup_1__hU (jm_addGroup_1__hU (jm_createSequentialGroup_0 (deref l_colorAtActionJDialogLayout)) (jm_addGroup_2__hUU (jm_addGroup_1__hU (jm_createParallelGroup_2__hUZ (deref l_colorAtActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment)) 0:i64) (jm_addGap_3__hIII (jm_addGroup_1__hU (jm_createSequentialGroup_0 (deref l_colorAtActionJDialogLayout)) (jm_addComponent_1__hO__xJLabel (jm_addComponent_1__hO__xJLabel (jm_addComponent_1__hO__xJLabel (jm_addComponent_1__hO__xJLabel (jm_createParallelGroup_1__hU (deref l_colorAtActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (ColorAtActionScriptConditionJPanel__uget_blueJLabel this)) (ColorAtActionScriptConditionJPanel__uget_greenJLabel this)) (ColorAtActionScriptConditionJPanel__uget_redJLabel this)) (ColorAtActionScriptConditionJPanel__uget_colorRangeJLabel this))) 29:i64 29:i64 29:i64)) (jgetf_TRAILING (GroupLayout__sget_Alignment)) (jm_addGap_3__hIII (jm_addComponent_1__hO__xJLabel (jm_addPreferredGap_3__hUUI (jm_addComponent_1__hO__xJLabel (jm_createSequentialGroup_0 (deref l_colorAtActionJDialogLayout)) (ColorAtActionScriptConditionJPanel__uget_locationJLabel this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement)) (GroupLayout__sget_DEFAULT_SIZE) (Short__sget_MAX_VALUE)) (ColorAtActionScriptConditionJPanel__uget_xJLabel this)) 18:i64 18:i64 18:i64))) (jm_addComponent_4__hOUII (jm_addComponent_4__hOUII (jm_addComponent_5__hOUUUI (jm_addComponent_4__hOUII (jm_addComponent_4__hOUII (jm_createParallelGroup_1__hU (deref l_colorAtActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (ColorAtActionScriptConditionJPanel__uget_minBlueJTextField this) (GroupLayout__sget_DEFAULT_SIZE) 40:i64 (Short__sget_MAX_VALUE)) (ColorAtActionScriptConditionJPanel__uget_minGreenJTextField this) (GroupLayout__sget_DEFAULT_SIZE) 40:i64 (Short__sget_MAX_VALUE)) (ColorAtActionScriptConditionJPanel__uget_minJLabel this) (jgetf_TRAILING (GroupLayout__sget_Alignment)) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (Short__sget_MAX_VALUE)) (ColorAtActionScriptConditionJPanel__uget_minRedJTextField this) (GroupLayout__sget_DEFAULT_SIZE) 40:i64 (Short__sget_MAX_VALUE)) (ColorAtActionScriptConditionJPanel__uget_colorAtXJTextField this) (GroupLayout__sget_DEFAULT_SIZE) 40:i64 (Short__sget_MAX_VALUE))) 16:i64 16:i64 16:i64))) 6:i64 6:i64 6:i64) (ColorAtActionScriptConditionJPanel__uget_yJLabel this)) 24:i64 24:i64 24:i64) (jm_addComponent_5__hOUUII (jm_addGroup_2__hUU (jm_addComponent_5__hOUUUI (jm_createParallelGroup_1__hU (deref l_colorAtActionJDialogLayout) (jgetf_TRAILING (GroupLayout__sget_Alignment))) (ColorAtActionScriptConditionJPanel__uget_maxJLabel this) (jgetf_LEADING (GroupLayout__sget_Alignment)) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (Short__sget_MAX_VALUE)) (jgetf_LEADING (GroupLayout__sget_Alignment)) (jm_addGroup_1__hU (jm_addGap_3__hIII (jm_createSequentialGroup_0 (deref l_colorAtActionJDialogLayout)) 1:i64 1:i64 1:i64) (jm_addComponent_5__hOUUIU (jm_addComponent_5__hOUUII (jm_addComponent_2__hOU (jm_createParallelGroup_2__hUZ (deref l_colorAtActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment)) 0:i64) (ColorAtActionScriptConditionJPanel__uget_maxBlueJTextField this) (jgetf_TRAILING (GroupLayout__sget_Alignment))) (ColorAtActionScriptConditionJPanel__uget_maxRedJTextField this) (jgetf_TRAILING (GroupLayout__sget_Alignment)) (GroupLayout__sget_DEFAULT_SIZE) 43:i64 (Short__sget_MAX_VALUE)) (ColorAtActionScriptConditionJPanel__uget_maxGreenJTextField this) (jgetf_TRAILING (GroupLayout__sget_Alignment)) (GroupLayout__sget_PREFERRED_SIZE) 43:i64 (GroupLayout__sget_PREFERRED_SIZE)))) (ColorAtActionScriptConditionJPanel__uget_colorAtYJTextField this) (jgetf_LEADING (GroupLayout__sget_Alignment)) (GroupLayout__sget_DEFAULT_SIZE) 44:i64 (Short__sget_MAX_VALUE))) 22:i64 22:i64 22:i64)) (jgetf_TRAILING (GroupLayout__sget_Alignment)) (jm_addGap_3__hIII (jm_addComponent_1__hO__xJLabel (jm_createSequentialGroup_0 (deref l_colorAtActionJDialogLayout)) (ColorAtActionScriptConditionJPanel__uget_titleJLabel this)) 33:i64 33:i64 33:i64)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setVerticalGroup_1__hU (deref l_colorAtActionJDialogLayout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_colorAtActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addContainerGap_0 (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addComponent_1__hO (jm_addContainerGap_0 (jm_createSequentialGroup_0 (deref l_colorAtActionJDialogLayout))) (ColorAtActionScriptConditionJPanel__uget_titleJLabel this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addGroup_1__hU (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_colorAtActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addComponent_1__hO (jm_addPreferredGap_3__hUII (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_addGap_3__hIII (jm_createSequentialGroup_0 (deref l_colorAtActionJDialogLayout)) 15:i64 15:i64 15:i64) (jm_addComponent_1__hO (jm_addComponent_4__hOUUU (jm_addComponent_1__hO (jm_addComponent_1__hO (jm_createParallelGroup_1__hU (deref l_colorAtActionJDialogLayout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (ColorAtActionScriptConditionJPanel__uget_xJLabel this)) (ColorAtActionScriptConditionJPanel__uget_locationJLabel this)) (ColorAtActionScriptConditionJPanel__uget_colorAtXJTextField this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE)) (ColorAtActionScriptConditionJPanel__uget_yJLabel this))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addComponent_1__hO (jm_addComponent_1__hO (jm_createParallelGroup_1__hU (deref l_colorAtActionJDialogLayout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (ColorAtActionScriptConditionJPanel__uget_minJLabel this)) (ColorAtActionScriptConditionJPanel__uget_colorRangeJLabel this))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addComponent_1__hO (jm_addComponent_4__hOUUU (jm_createParallelGroup_1__hU (deref l_colorAtActionJDialogLayout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (ColorAtActionScriptConditionJPanel__uget_minRedJTextField this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE)) (ColorAtActionScriptConditionJPanel__uget_redJLabel this))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addComponent_4__hOUUU (jm_addComponent_1__hO (jm_createParallelGroup_1__hU (deref l_colorAtActionJDialogLayout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (ColorAtActionScriptConditionJPanel__uget_greenJLabel this)) (ColorAtActionScriptConditionJPanel__uget_minGreenJTextField this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addComponent_4__hOUUU (jm_addComponent_1__hO (jm_createParallelGroup_1__hU (deref l_colorAtActionJDialogLayout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (ColorAtActionScriptConditionJPanel__uget_blueJLabel this)) (ColorAtActionScriptConditionJPanel__uget_minBlueJTextField this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement)) 17:i64 (Short__sget_MAX_VALUE)) (ColorAtActionScriptConditionJPanel__uget_okJButton this))) (jm_addComponent_4__hOUUU (jm_addPreferredGap_1__hU (jm_addComponent_4__hOUUU (jm_addPreferredGap_1__hU (jm_addComponent_4__hOUUU (jm_addPreferredGap_1__hU (jm_addComponent_1__hO (jm_addPreferredGap_1__hU (jm_addComponent_4__hOUUU (jm_addGap_3__hIII (jm_createSequentialGroup_0 (deref l_colorAtActionJDialogLayout)) 14:i64 14:i64 14:i64) (ColorAtActionScriptConditionJPanel__uget_colorAtYJTextField this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (ColorAtActionScriptConditionJPanel__uget_maxJLabel this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (ColorAtActionScriptConditionJPanel__uget_maxRedJTextField this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (ColorAtActionScriptConditionJPanel__uget_maxGreenJTextField this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (ColorAtActionScriptConditionJPanel__uget_maxBlueJTextField this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE)))))))
+    (jm_setVerticalGroup_1__hU (deref l_colorAtActionJDialogLayout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_colorAtActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addContainerGap_0 (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addComponent_1__hO__xJLabel (jm_addContainerGap_0 (jm_createSequentialGroup_0 (deref l_colorAtActionJDialogLayout))) (ColorAtActionScriptConditionJPanel__uget_titleJLabel this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addGroup_1__hU (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_colorAtActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addComponent_1__hO__xJButton (jm_addPreferredGap_3__hUII (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_addGap_3__hIII (jm_createSequentialGroup_0 (deref l_colorAtActionJDialogLayout)) 15:i64 15:i64 15:i64) (jm_addComponent_1__hO__xJLabel (jm_addComponent_4__hOUUU (jm_addComponent_1__hO__xJLabel (jm_addComponent_1__hO__xJLabel (jm_createParallelGroup_1__hU (deref l_colorAtActionJDialogLayout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (ColorAtActionScriptConditionJPanel__uget_xJLabel this)) (ColorAtActionScriptConditionJPanel__uget_locationJLabel this)) (ColorAtActionScriptConditionJPanel__uget_colorAtXJTextField this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE)) (ColorAtActionScriptConditionJPanel__uget_yJLabel this))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addComponent_1__hO__xJLabel (jm_addComponent_1__hO__xJLabel (jm_createParallelGroup_1__hU (deref l_colorAtActionJDialogLayout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (ColorAtActionScriptConditionJPanel__uget_minJLabel this)) (ColorAtActionScriptConditionJPanel__uget_colorRangeJLabel this))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addComponent_1__hO__xJLabel (jm_addComponent_4__hOUUU (jm_createParallelGroup_1__hU (deref l_colorAtActionJDialogLayout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (ColorAtActionScriptConditionJPanel__uget_minRedJTextField this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE)) (ColorAtActionScriptConditionJPanel__uget_redJLabel this))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addComponent_4__hOUUU (jm_addComponent_1__hO__xJLabel (jm_createParallelGroup_1__hU (deref l_colorAtActionJDialogLayout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (ColorAtActionScriptConditionJPanel__uget_greenJLabel this)) (ColorAtActionScriptConditionJPanel__uget_minGreenJTextField this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addComponent_4__hOUUU (jm_addComponent_1__hO__xJLabel (jm_createParallelGroup_1__hU (deref l_colorAtActionJDialogLayout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (ColorAtActionScriptConditionJPanel__uget_blueJLabel this)) (ColorAtActionScriptConditionJPanel__uget_minBlueJTextField this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement)) 17:i64 (Short__sget_MAX_VALUE)) (ColorAtActionScriptConditionJPanel__uget_okJButton this))) (jm_addComponent_4__hOUUU (jm_addPreferredGap_1__hU (jm_addComponent_4__hOUUU (jm_addPreferredGap_1__hU (jm_addComponent_4__hOUUU (jm_addPreferredGap_1__hU (jm_addComponent_1__hO__xJLabel (jm_addPreferredGap_1__hU (jm_addComponent_4__hOUUU (jm_addGap_3__hIII (jm_createSequentialGroup_0 (deref l_colorAtActionJDialogLayout)) 14:i64 14:i64 14:i64) (ColorAtActionScriptConditionJPanel__uget_colorAtYJTextField this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (ColorAtActionScriptConditionJPanel__uget_maxJLabel this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (ColorAtActionScriptConditionJPanel__uget_maxRedJTextField this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (ColorAtActionScriptConditionJPanel__uget_maxGreenJTextField this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (ColorAtActionScriptConditionJPanel__uget_maxBlueJTextField this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE)))))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (ColorAtActionScriptConditionJPanel__u_setPreferredSize_1__hO this (Dimension__new_2 100:i64 0:i64))
+    (ColorAtActionScriptConditionJPanel__u_setPreferredSize_1__hO__xDimension this (Dimension__new_2 100:i64 0:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (ColorAtActionScriptConditionJPanel__uget_colorAtActionJButton this) (jr_str "Edit"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (ColorAtActionScriptConditionJPanel__uget_colorAtActionJButton this) (ColorAtActionScriptConditionJPanel_2__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (ColorAtActionScriptConditionJPanel__uget_colorAtActionJButton this) (ColorAtActionScriptConditionJPanel_2__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (ColorAtActionScriptConditionJPanel__uget_jLabel1 this) (jr_str "Color At:"))
@@ -413,18 +413,18 @@ fn ColorAtActionScriptConditionJPanel__m_initComponents_0 (this)
     local l_layout : i64 = (GroupLayout__new_1 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO this (deref l_layout))
+    (jm_setLayout_1__hO__xGroupLayout this (deref l_layout))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setHorizontalGroup_1__hU (deref l_layout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addComponent_1__hO (jm_addPreferredGap_3__hUII (jm_addComponent_1__hO (jm_createSequentialGroup_0 (deref l_layout)) (ColorAtActionScriptConditionJPanel__uget_jLabel1 this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement)) 15:i64 (Short__sget_MAX_VALUE)) (ColorAtActionScriptConditionJPanel__uget_colorAtActionJButton this))))
+    (jm_setHorizontalGroup_1__hU (deref l_layout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addComponent_1__hO__xJButton (jm_addPreferredGap_3__hUII (jm_addComponent_1__hO__xJLabel (jm_createSequentialGroup_0 (deref l_layout)) (ColorAtActionScriptConditionJPanel__uget_jLabel1 this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement)) 15:i64 (Short__sget_MAX_VALUE)) (ColorAtActionScriptConditionJPanel__uget_colorAtActionJButton this))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setVerticalGroup_1__hU (deref l_layout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addComponent_1__hO (jm_addComponent_1__hO (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (ColorAtActionScriptConditionJPanel__uget_jLabel1 this)) (ColorAtActionScriptConditionJPanel__uget_colorAtActionJButton this))))
+    (jm_setVerticalGroup_1__hU (deref l_layout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addComponent_1__hO__xJButton (jm_addComponent_1__hO__xJLabel (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (ColorAtActionScriptConditionJPanel__uget_jLabel1 this)) (ColorAtActionScriptConditionJPanel__uget_colorAtActionJButton this))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ColorAtActionScriptConditionJPanel__m_okJButtonActionPerformed_1__pO i64 i64 -> i64
-fn ColorAtActionScriptConditionJPanel__m_okJButtonActionPerformed_1__pO (this p_evt)
+# jsig ColorAtActionScriptConditionJPanel__m_okJButtonActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn ColorAtActionScriptConditionJPanel__m_okJButtonActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -436,8 +436,8 @@ fn ColorAtActionScriptConditionJPanel__m_okJButtonActionPerformed_1__pO (this p_
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ColorAtActionScriptConditionJPanel__m_colorAtActionJButtonActionPerformed_1__pO i64 i64 -> i64
-fn ColorAtActionScriptConditionJPanel__m_colorAtActionJButtonActionPerformed_1__pO (this p_evt)
+# jsig ColorAtActionScriptConditionJPanel__m_colorAtActionJButtonActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn ColorAtActionScriptConditionJPanel__m_colorAtActionJButtonActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -471,13 +471,13 @@ fn ColorAtActionScriptConditionJPanel_1__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ColorAtActionScriptConditionJPanel_1__m_actionPerformed_1__pO i64 i64 -> i64
-fn ColorAtActionScriptConditionJPanel_1__m_actionPerformed_1__pO (this p_evt)
+# jsig ColorAtActionScriptConditionJPanel_1__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn ColorAtActionScriptConditionJPanel_1__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (ColorAtActionScriptConditionJPanel_1__u_okJButtonActionPerformed_1__hU this (deref l_evt))
+    (ColorAtActionScriptConditionJPanel_1__u_okJButtonActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -506,13 +506,13 @@ fn ColorAtActionScriptConditionJPanel_2__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ColorAtActionScriptConditionJPanel_2__m_actionPerformed_1__pO i64 i64 -> i64
-fn ColorAtActionScriptConditionJPanel_2__m_actionPerformed_1__pO (this p_evt)
+# jsig ColorAtActionScriptConditionJPanel_2__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn ColorAtActionScriptConditionJPanel_2__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (ColorAtActionScriptConditionJPanel_2__u_colorAtActionJButtonActionPerformed_1__hU this (deref l_evt))
+    (ColorAtActionScriptConditionJPanel_2__u_colorAtActionJButtonActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

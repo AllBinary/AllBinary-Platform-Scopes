@@ -75,8 +75,8 @@ fn WebCommandProcessor__s_getInstance_0 ()
     returning i64
     (WebCommandProcessor__clinit)
     return (WebCommandProcessor__sget_instance)
-# jsig WebCommandProcessor__m_process_3__pOOO i64 i64 i64 i64 -> i64
-fn WebCommandProcessor__m_process_3__pOOO (this p_midletCommandListener p_command p_canvas)
+# jsig WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas i64 i64 i64 i64 -> i64
+fn WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas (this p_midletCommandListener p_command p_canvas)
     returning i64
     let this = (jI this)
     let p_midletCommandListener = (jI p_midletCommandListener)
@@ -87,7 +87,7 @@ fn WebCommandProcessor__m_process_3__pOOO (this p_midletCommandListener p_comman
     local l_canvas : i64 = p_canvas
     loop ()
         if (jt (jb ((jt (Desktop__s_isDesktopSupported_0)) and (jt (jm_isSupported_1__hU (Desktop__s_getDesktop_0) (jgetf_BROWSE (Desktop__sget_Action)))))))
-            (jm_browse_1__hO (Desktop__s_getDesktop_0) (URI__new_1 (jm_removeAt_1__hI (WebCommandProcessor__uget_list this) 0:i64)))
+            (jm_browse_1__hO__xURI (Desktop__s_getDesktop_0) (URI__new_1 (jm_removeAt_1__hI (WebCommandProcessor__uget_list this) 0:i64)))
             if ((deref jexc) != 0:i64)
                 break;
             _;

@@ -87,28 +87,28 @@ fn TransformInfoDomNode__init_1 (this p_node)
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
-        local l_objectFileNameNode : i64 = (DomSearchHelper__s_getNode_2__hSO (jgetf_OBJECTFILENAME (deref l_transformInfoData)) (deref l_nodeList))
+        local l_objectFileNameNode : i64 = (DomSearchHelper__s_getNode_2__hSO__xString_NodeList (jgetf_OBJECTFILENAME (deref l_transformInfoData)) (deref l_nodeList))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        local l_objectFileName : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_objectFileNameNode))
+        local l_objectFileName : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_objectFileNameNode))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        local l_objectConfigFileNameNode : i64 = (DomSearchHelper__s_getNode_2__hSO (jgetf_OBJECTCONFIGFILENAME (deref l_transformInfoData)) (deref l_nodeList))
+        local l_objectConfigFileNameNode : i64 = (DomSearchHelper__s_getNode_2__hSO__xString_NodeList (jgetf_OBJECTCONFIGFILENAME (deref l_transformInfoData)) (deref l_nodeList))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        local l_objectConfigFileName : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_objectConfigFileNameNode))
+        local l_objectConfigFileName : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_objectConfigFileNameNode))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        local l_templateFileNameNode : i64 = (DomSearchHelper__s_getNode_2__hSO (jgetf_TEMPLATEFILENAME (deref l_transformInfoData)) (deref l_nodeList))
+        local l_templateFileNameNode : i64 = (DomSearchHelper__s_getNode_2__hSO__xString_NodeList (jgetf_TEMPLATEFILENAME (deref l_transformInfoData)) (deref l_nodeList))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        local l_templateFileName : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_templateFileNameNode))
+        local l_templateFileName : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_templateFileNameNode))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        local l_dataFileNameNode : i64 = (DomSearchHelper__s_getNode_2__hSO (jgetf_DATAFILENAME (deref l_transformInfoData)) (deref l_nodeList))
+        local l_dataFileNameNode : i64 = (DomSearchHelper__s_getNode_2__hSO__xString_NodeList (jgetf_DATAFILENAME (deref l_transformInfoData)) (deref l_nodeList))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        local l_dataFileName : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_dataFileNameNode))
+        local l_dataFileName : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_dataFileNameNode))
         if ((deref jexc) != 0:i64)
             return 0:i64
         (TransformInfoDomNode__uset_transformInfoInterface this (TransformInfo__new_5 (deref l_name) (deref l_objectFileName) (deref l_objectConfigFileName) (deref l_templateFileName) (deref l_dataFileName)))

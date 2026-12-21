@@ -58,19 +58,19 @@ fn GenericInputAutomationWorker__init_4 (this p_inputAutomationActionInterface p
     (jm_putF_3__hSOS (GenericInputAutomationWorker__uget_logUtil this) (jgetf_START (GenericInputAutomationWorker__uget_commonStrings this)) this (jgetf_CONSTRUCTOR (GenericInputAutomationWorker__uget_commonStrings this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setCaptureWorker_1__hU this (GenericProfileCaptureWorkerFactory__s_getInstance_1__hO (deref l_genericProfile)))
+    (jm_setCaptureWorker_1__hU this (GenericProfileCaptureWorkerFactory__s_getInstance_1__hO__xGenericProfile (deref l_genericProfile)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setInputAutomationActionInterface_1__hO this (deref l_inputAutomationActionInterface))
+    (jm_setInputAutomationActionInterface_1__hO__xInputAutomationActionInterface this (deref l_inputAutomationActionInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setImageComparisonWorker_1__hO this (ImageComparisonWorker__new_1 (deref l_imageComparatorConstraintsInterface)))
+    (jm_setImageComparisonWorker_1__hO__xImageComparisonWorker this (ImageComparisonWorker__new_1 (deref l_imageComparatorConstraintsInterface)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setMotionRectanglesWorker_1__hO this (MotionRectanglesWorker__new_1 (deref l_motionRectangleConstraintsInterface)))
+    (jm_setMotionRectanglesWorker_1__hO__xMotionRectanglesWorker this (MotionRectanglesWorker__new_1 (deref l_motionRectangleConstraintsInterface)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setGenericProfile_1__hO this (deref l_genericProfile))
+    (jm_setGenericProfile_1__hO__xGenericProfile this (deref l_genericProfile))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_vector : i64 = (jm_getGenericProfileDataWorkerTypeVector_0 (jm_getGenericProfile_0 this))
@@ -80,12 +80,12 @@ fn GenericInputAutomationWorker__init_4 (this p_inputAutomationActionInterface p
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N70828 : bool = true
+    local jfirst_N70930 : bool = true
     loop ()
-        if (not (deref jfirst_N70828))
+        if (not (deref jfirst_N70930))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N70828 = false
+        jfirst_N70930 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_genericProfileDataWorkerType : i64 = (jm_get_1__hI (deref l_vector) (deref l_index))
@@ -143,7 +143,7 @@ fn GenericInputAutomationWorker__m_processDataWorkerResults_0 (this)
         (jm_putF_3__hSOS (GenericInputAutomationWorker__uget_logUtil this) (jr_str "Image Available") this (GenericInputAutomationWorker__uget_PROCESS_DATA_WORKER_RESULTS this))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_setFrame_1__hO this (jr_aget (deref l_keyArray) (ji ((jr_alen (deref l_keyArray)) - 1:i64))))
+        (jm_setFrame_1__hO__xLong this (jr_aget (deref l_keyArray) (ji ((jr_alen (deref l_keyArray)) - 1:i64))))
         if ((deref jexc) != 0:i64)
             return 0:i64
         if (jt (jb ((GenericInputAutomationWorker__u_getFrame_0 this) > (GenericInputAutomationWorker__uget_lastFrame this))))
@@ -164,12 +164,12 @@ fn GenericInputAutomationWorker__m_processDataWorkerResults_0 (this)
                 return 0:i64
             local l_size : i64 = (jr_alen (deref l_actionNameArray))
             local l_index : i64 = 0:i64
-            local jfirst_N72095 : bool = true
+            local jfirst_N72197 : bool = true
             loop ()
-                if (not (deref jfirst_N72095))
+                if (not (deref jfirst_N72197))
                     l_index = (ji ((deref l_index) + 1:i64))
                     _;
-                jfirst_N72095 = false
+                jfirst_N72197 = false
                 if (not (jt (jb ((deref l_index) < (deref l_size)))))
                     break;
                 local l_actionNameString : i64 = (jr_aget (deref l_actionNameArray) (deref l_index))
@@ -223,8 +223,8 @@ fn GenericInputAutomationWorker__m_getGenericProfile_0 (this)
     returning i64
     let this = (jI this)
     return (GenericInputAutomationWorker__uget_genericProfile this)
-# jsig GenericInputAutomationWorker__m_setGenericProfile_1__pO i64 i64 -> i64
-fn GenericInputAutomationWorker__m_setGenericProfile_1__pO (this p_genericProfile)
+# jsig GenericInputAutomationWorker__m_setGenericProfile_1__pO__xGenericProfile i64 i64 -> i64
+fn GenericInputAutomationWorker__m_setGenericProfile_1__pO__xGenericProfile (this p_genericProfile)
     returning i64
     let this = (jI this)
     let p_genericProfile = (jI p_genericProfile)
@@ -236,8 +236,8 @@ fn GenericInputAutomationWorker__m_getFrame_0 (this)
     returning i64
     let this = (jI this)
     return (GenericInputAutomationWorker__uget_frame this)
-# jsig GenericInputAutomationWorker__m_setFrame_1__pO i64 i64 -> i64
-fn GenericInputAutomationWorker__m_setFrame_1__pO (this p_frame)
+# jsig GenericInputAutomationWorker__m_setFrame_1__pO__xLong i64 i64 -> i64
+fn GenericInputAutomationWorker__m_setFrame_1__pO__xLong (this p_frame)
     returning i64
     let this = (jI this)
     let p_frame = (jI p_frame)

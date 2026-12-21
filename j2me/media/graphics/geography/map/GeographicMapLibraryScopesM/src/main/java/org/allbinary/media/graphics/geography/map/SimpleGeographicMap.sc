@@ -66,10 +66,10 @@ fn SimpleGeographicMap__init_6 (this p_id p_name p_cellTypeIdToGeographicMapCell
     (SimpleGeographicMap__uset_name this (deref l_name))
     (SimpleGeographicMap__uset_cellTypeIdToGeographicMapCellType this (deref l_cellTypeIdToGeographicMapCellType))
     (SimpleGeographicMap__uset_tiledLayer this (deref l_tiledLayer))
-    (jm_setBackgroundBasicColor_1__hO this (deref l_backgroundBasicColor))
+    (jm_setBackgroundBasicColor_1__hO__xBasicColor this (deref l_backgroundBasicColor))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setForegroundBasicColor_1__hO this (deref l_foregroundBasicColor))
+    (jm_setForegroundBasicColor_1__hO__xBasicColor this (deref l_foregroundBasicColor))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -108,8 +108,8 @@ fn SimpleGeographicMap__m_getAllBinaryTiledLayer_0 (this)
     returning i64
     let this = (jI this)
     return (SimpleGeographicMap__uget_tiledLayer this)
-# jsig SimpleGeographicMap__m_getCellTypeAt_1__pO i64 i64 -> i64
-fn SimpleGeographicMap__m_getCellTypeAt_1__pO (this p_cellPosition)
+# jsig SimpleGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn SimpleGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition (this p_cellPosition)
     returning i64
     let this = (jI this)
     let p_cellPosition = (jI p_cellPosition)
@@ -141,8 +141,8 @@ fn SimpleGeographicMap__m_getForegroundBasicColor_0 (this)
     returning i64
     let this = (jI this)
     return (SimpleGeographicMap__uget_foregroundBasicColor this)
-# jsig SimpleGeographicMap__m_setForegroundBasicColor_1__pO i64 i64 -> i64
-fn SimpleGeographicMap__m_setForegroundBasicColor_1__pO (this p_foregroundBasicColor)
+# jsig SimpleGeographicMap__m_setForegroundBasicColor_1__pO__xBasicColor i64 i64 -> i64
+fn SimpleGeographicMap__m_setForegroundBasicColor_1__pO__xBasicColor (this p_foregroundBasicColor)
     returning i64
     let this = (jI this)
     let p_foregroundBasicColor = (jI p_foregroundBasicColor)
@@ -154,8 +154,8 @@ fn SimpleGeographicMap__m_getBackgroundBasicColor_0 (this)
     returning i64
     let this = (jI this)
     return (SimpleGeographicMap__uget_backgroundBasicColor this)
-# jsig SimpleGeographicMap__m_setBackgroundBasicColor_1__pO i64 i64 -> i64
-fn SimpleGeographicMap__m_setBackgroundBasicColor_1__pO (this p_backgroundBasicColor)
+# jsig SimpleGeographicMap__m_setBackgroundBasicColor_1__pO__xBasicColor i64 i64 -> i64
+fn SimpleGeographicMap__m_setBackgroundBasicColor_1__pO__xBasicColor (this p_backgroundBasicColor)
     returning i64
     let this = (jI this)
     let p_backgroundBasicColor = (jI p_backgroundBasicColor)

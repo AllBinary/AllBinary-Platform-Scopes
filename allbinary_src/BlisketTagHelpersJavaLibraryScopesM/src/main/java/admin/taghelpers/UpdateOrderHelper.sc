@@ -299,7 +299,7 @@ fn UpdateOrderHelper__m_update_0 (this)
         (jm_put_2__hSS (deref l_whereHashMap) (OrderData__sget_ID) (UpdateOrderHelper__uget_orderId this))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_update_2__hOO (OrderHistoryEntityFactory__s_getInstance_0) (deref l_whereHashMap) (deref l_orderHashMap))
+        (jm_update_2__hOO__xHashMap_HashMap (OrderHistoryEntityFactory__s_getInstance_0) (deref l_whereHashMap) (deref l_orderHashMap))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLTAGS (LogConfigTypeFactory__s_getInstance_0))))

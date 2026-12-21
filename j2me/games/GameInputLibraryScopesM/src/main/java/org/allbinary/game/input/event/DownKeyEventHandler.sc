@@ -124,13 +124,13 @@ fn DownKeyEventHandler__m_removeAllListeners_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO i64 i64 -> i64
-fn DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO (this p_eventListenerInterface)
+# jsig DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface i64 i64 -> i64
+fn DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface (this p_eventListenerInterface)
     returning i64
     let this = (jI this)
     let p_eventListenerInterface = (jI p_eventListenerInterface)
     local l_eventListenerInterface : i64 = p_eventListenerInterface
-    (DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO this (deref l_eventListenerInterface))
+    (DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface this (deref l_eventListenerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (ji ((jr_alen (DownKeyEventHandler__sget_instanceArray)) - 1:i64))
@@ -142,20 +142,20 @@ fn DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO (this p_eventListen
         jfirst_N67652 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
-        (jm_removeListenerSingleThreaded_1__hO (jr_aget (DownKeyEventHandler__sget_instanceArray) (deref l_index)) (deref l_eventListenerInterface))
+        (jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface (jr_aget (DownKeyEventHandler__sget_instanceArray) (deref l_index)) (deref l_eventListenerInterface))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig DownKeyEventHandler__m_removeListener_1__pO i64 i64 -> i64
-fn DownKeyEventHandler__m_removeListener_1__pO (this p_eventListenerInterface)
+# jsig DownKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface i64 i64 -> i64
+fn DownKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface (this p_eventListenerInterface)
     returning i64
     let this = (jI this)
     let p_eventListenerInterface = (jI p_eventListenerInterface)
     local l_eventListenerInterface : i64 = p_eventListenerInterface
-    (DownKeyEventHandlerBase__m_removeListener_1__hO this (deref l_eventListenerInterface))
+    (DownKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface this (deref l_eventListenerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (ji ((jr_alen (DownKeyEventHandler__sget_instanceArray)) - 1:i64))
@@ -167,7 +167,7 @@ fn DownKeyEventHandler__m_removeListener_1__pO (this p_eventListenerInterface)
         jfirst_N67884 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
-        (jm_removeListener_1__hO (jr_aget (DownKeyEventHandler__sget_instanceArray) (deref l_index)) (deref l_eventListenerInterface))
+        (jm_removeListener_1__hO__xEventListenerInterface (jr_aget (DownKeyEventHandler__sget_instanceArray) (deref l_index)) (deref l_eventListenerInterface))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

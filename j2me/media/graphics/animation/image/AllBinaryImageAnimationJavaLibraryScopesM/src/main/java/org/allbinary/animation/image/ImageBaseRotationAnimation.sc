@@ -69,8 +69,8 @@ fn ImageBaseRotationAnimation__m_getAnimationSize_0 (this)
     returning i64
     let this = (jI this)
     return (jm_getSize_0 this)
-# jsig ImageBaseRotationAnimation__m_setSequence_1__pA i64 i64 -> i64
-fn ImageBaseRotationAnimation__m_setSequence_1__pA (this p_sequence)
+# jsig ImageBaseRotationAnimation__m_setSequence_1__pA__xintA i64 i64 -> i64
+fn ImageBaseRotationAnimation__m_setSequence_1__pA__xintA (this p_sequence)
     returning i64
     let this = (jI this)
     let p_sequence = (jI p_sequence)
@@ -81,8 +81,8 @@ fn ImageBaseRotationAnimation__m_getSequence_0 (this)
     returning i64
     let this = (jI this)
     return (PrimitiveIntUtil__s_getArrayInstance_0)
-# jsig ImageBaseRotationAnimation__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn ImageBaseRotationAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig ImageBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn ImageBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

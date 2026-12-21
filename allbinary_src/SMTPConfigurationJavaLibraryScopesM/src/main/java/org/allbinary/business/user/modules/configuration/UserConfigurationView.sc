@@ -46,7 +46,7 @@ fn UserConfigurationView__init_1 (this p_node)
     local l_childNodeList : i64 = (jm_getChildNodes_0 (deref l_node))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_emailConfigurationNode : i64 = (DomSearchHelper__s_getNode_2__hSO (UserEmailConfigurationData__sget_NAME) (deref l_childNodeList))
+    local l_emailConfigurationNode : i64 = (DomSearchHelper__s_getNode_2__hSO__xString_NodeList (UserEmailConfigurationData__sget_NAME) (deref l_childNodeList))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_userEmailConfigurationView : i64 = (UserEmailConfigurationView__new_1 (deref l_emailConfigurationNode))
@@ -55,10 +55,10 @@ fn UserConfigurationView__init_1 (this p_node)
     local l_userEmailConfigurationInterface : i64 = (jm_getEmailConfigurationInterface_0 (deref l_userEmailConfigurationView))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setUserEmailConfigurationInterface_1__hO (UserConfigurationView__uget_userConfigurationInterface this) (deref l_userEmailConfigurationInterface))
+    (jm_setUserEmailConfigurationInterface_1__hO__xUserEmailConfigurationInterface (UserConfigurationView__uget_userConfigurationInterface this) (deref l_userEmailConfigurationInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_timeCreatedNode : i64 = (DomSearchHelper__s_getNode_2__hSO (jgetf_TIMECREATED (EntryData__s_getInstance_0)) (deref l_childNodeList))
+    local l_timeCreatedNode : i64 = (DomSearchHelper__s_getNode_2__hSO__xString_NodeList (jgetf_TIMECREATED (EntryData__s_getInstance_0)) (deref l_childNodeList))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_timeCreatedView : i64 = (TimeCreatedView__new_1 (deref l_timeCreatedNode))
@@ -67,7 +67,7 @@ fn UserConfigurationView__init_1 (this p_node)
     (jm_setTimeCreated_1__hU (UserConfigurationView__uget_userConfigurationInterface this) (jm_getTimeCreated_0 (deref l_timeCreatedView)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_timeLastModifiedNode : i64 = (DomSearchHelper__s_getNode_2__hSO (jgetf_LASTMODIFIED (EntryData__s_getInstance_0)) (deref l_childNodeList))
+    local l_timeLastModifiedNode : i64 = (DomSearchHelper__s_getNode_2__hSO__xString_NodeList (jgetf_LASTMODIFIED (EntryData__s_getInstance_0)) (deref l_childNodeList))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_timeLastModifiedView : i64 = (TimeLastModifiedView__new_1 (deref l_timeLastModifiedNode))
@@ -114,8 +114,8 @@ fn UserConfigurationView__m_getUserConfigurationInterface_0 (this)
     returning i64
     let this = (jI this)
     return (UserConfigurationView__uget_userConfigurationInterface this)
-# jsig UserConfigurationView__m_toXmlNode_1__pO i64 i64 -> i64
-fn UserConfigurationView__m_toXmlNode_1__pO (this p_document)
+# jsig UserConfigurationView__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn UserConfigurationView__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -126,19 +126,19 @@ fn UserConfigurationView__m_toXmlNode_1__pO (this p_document)
     local l_userEmailConfigurationView : i64 = (UserEmailConfigurationView__new_1 (jm_getUserEmailConfigurationInterface_0 (UserConfigurationView__uget_userConfigurationInterface this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO (deref l_userEmailConfigurationView) (deref l_document)))
+    (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO__xDocument (deref l_userEmailConfigurationView) (deref l_document)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_timeCreatedView : i64 = (TimeCreatedView__new_1 (jm_getTimeCreated_0 (UserConfigurationView__uget_userConfigurationInterface this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO (deref l_timeCreatedView) (deref l_document)))
+    (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO__xDocument (deref l_timeCreatedView) (deref l_document)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_timeLastModifiedView : i64 = (TimeLastModifiedView__new_1 (jm_getTimeLastModified_0 (UserConfigurationView__uget_userConfigurationInterface this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO (deref l_timeLastModifiedView) (deref l_document)))
+    (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO__xDocument (deref l_timeLastModifiedView) (deref l_document)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_node)

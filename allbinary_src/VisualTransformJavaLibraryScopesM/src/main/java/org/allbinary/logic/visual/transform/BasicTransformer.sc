@@ -64,8 +64,8 @@ fn BasicTransformer__new_2 (p_abeClientInformation p_transformInfoInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO i64 i64 -> i64
-fn BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO (this p_file)
+# jsig BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO__xAbFile i64 i64 -> i64
+fn BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO__xAbFile (this p_file)
     returning i64
     let this = (jI this)
     let p_file = (jI p_file)
@@ -76,10 +76,10 @@ fn BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO (this p_file)
         l_outputStream = (ByteArrayOutputStream__new_0)
         if ((deref jexc) != 0:i64)
             break;
-        l_inputStream = (AbFileInputStream__s_createFromAbFile_1__hO (deref l_file))
+        l_inputStream = (AbFileInputStream__s_createFromAbFile_1__hO__xAbFile (deref l_file))
         if ((deref jexc) != 0:i64)
             break;
-        l_outputStream = (jm_get_3__hOOA (BasicTransformer__uget_streamUtil this) (deref l_inputStream) (deref l_outputStream) (jr_newArray 16384:i64))
+        l_outputStream = (jm_get_3__hOOA__xAbFileInputStream_ByteArrayOutputStream_byteA (BasicTransformer__uget_streamUtil this) (deref l_inputStream) (deref l_outputStream) (jr_newArray 16384:i64))
         if ((deref jexc) != 0:i64)
             break;
         local l_abCrypt : i64 = (AbCrypt__new_2 (KeySpecFactory__sget_DESEDE) (jm_getKey_2__hOS (AbKeys__s_getInstance_0) (BasicTransformer__uget_abeClientInformation this) (jm_getAbsolutePath_0 (deref l_file))))
@@ -93,10 +93,10 @@ fn BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO (this p_file)
             if ((deref jexc) != 0:i64)
                 break;
             _;
-        (jm_setInputStream_1__hO this (ByteArrayInputStream__new_1 (deref l_decrypted)))
+        (jm_setInputStream_1__hO__xInputStream this (ByteArrayInputStream__new_1 (deref l_decrypted)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_setURIResolver_1__hO this (BasicUriResolver__new_1 (jgetf_ENCRYPTED_EXTENSION (TransformInfoTemplateData__s_getInstance_0))))
+        (jm_setURIResolver_1__hO__xURIResolver this (BasicUriResolver__new_1 (jgetf_ENCRYPTED_EXTENSION (TransformInfoTemplateData__s_getInstance_0))))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -127,16 +127,16 @@ fn BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO (this p_file)
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    local jsave_N73428 : i64 = (deref jexc)
+    local jsave_N73565 : i64 = (deref jexc)
     jexc = 0:i64
-    (jm_close_1__hO (BasicTransformer__uget_streamUtil this) (deref l_outputStream))
+    (jm_close_1__hO__xByteArrayOutputStream (BasicTransformer__uget_streamUtil this) (deref l_outputStream))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_close_1__hO (BasicTransformer__uget_streamUtil this) (deref l_inputStream))
+    (jm_close_1__hO__xAbFileInputStream (BasicTransformer__uget_streamUtil this) (deref l_inputStream))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if ((deref jexc) == 0:i64)
-        jexc = (deref jsave_N73428)
+        jexc = (deref jsave_N73565)
         _;
     if ((deref jexc) != 0:i64)
         return 0:i64
@@ -154,7 +154,7 @@ fn BasicTransformer__m_setEncryptedTemplateAsInputStream_0 (this)
         l_inputStream = (ByteArrayInputStream__new_1 (jm_getBytes_0 (jm_getTemplate_0 (jm_getTransformInfoInterface_0 this))))
         if ((deref jexc) != 0:i64)
             break;
-        l_outputStream = (jm_get_3__hOOA (BasicTransformer__uget_streamUtil this) (deref l_inputStream) (deref l_outputStream) (jr_newArray 16384:i64))
+        l_outputStream = (jm_get_3__hOOA__xByteArrayInputStream_ByteArrayOutputStream_byteA (BasicTransformer__uget_streamUtil this) (deref l_inputStream) (deref l_outputStream) (jr_newArray 16384:i64))
         if ((deref jexc) != 0:i64)
             break;
         local l_abCrypt : i64 = (AbCrypt__new_2 (KeySpecFactory__sget_DESEDE) (jm_getKey_2__hOS (AbKeys__s_getInstance_0) (BasicTransformer__uget_abeClientInformation this) (jm_getName_0 (jm_getTransformInfoInterface_0 this))))
@@ -168,10 +168,10 @@ fn BasicTransformer__m_setEncryptedTemplateAsInputStream_0 (this)
             if ((deref jexc) != 0:i64)
                 break;
             _;
-        (jm_setInputStream_1__hO this (ByteArrayInputStream__new_1 (deref l_decrypted)))
+        (jm_setInputStream_1__hO__xInputStream this (ByteArrayInputStream__new_1 (deref l_decrypted)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_setURIResolver_1__hO this (BasicUriResolver__new_1 (jgetf_ENCRYPTED_EXTENSION (TransformInfoTemplateData__s_getInstance_0))))
+        (jm_setURIResolver_1__hO__xURIResolver this (BasicUriResolver__new_1 (jgetf_ENCRYPTED_EXTENSION (TransformInfoTemplateData__s_getInstance_0))))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -187,16 +187,16 @@ fn BasicTransformer__m_setEncryptedTemplateAsInputStream_0 (this)
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    local jsave_N74571 : i64 = (deref jexc)
+    local jsave_N74708 : i64 = (deref jexc)
     jexc = 0:i64
-    (jm_close_1__hO (BasicTransformer__uget_streamUtil this) (deref l_outputStream))
+    (jm_close_1__hO__xByteArrayOutputStream (BasicTransformer__uget_streamUtil this) (deref l_outputStream))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_close_1__hO (BasicTransformer__uget_streamUtil this) (deref l_inputStream))
+    (jm_close_1__hO__xByteArrayInputStream (BasicTransformer__uget_streamUtil this) (deref l_inputStream))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if ((deref jexc) == 0:i64)
-        jexc = (deref jsave_N74571)
+        jexc = (deref jsave_N74708)
         _;
     if ((deref jexc) != 0:i64)
         return 0:i64
@@ -273,7 +273,7 @@ fn BasicTransformer__m_setTemplateAsInputStream_0 (this)
                         break;
                     _;
                 if (jt (jm_isFile_0 (deref l_encFile)))
-                    (jm_setEncryptedTemplateFileAsInputStream_1__hO this (deref l_encFile))
+                    (jm_setEncryptedTemplateFileAsInputStream_1__hO__xAbFile this (deref l_encFile))
                     if ((deref jexc) != 0:i64)
                         break;
                     return 0:i64
@@ -292,13 +292,13 @@ fn BasicTransformer__m_setTemplateAsInputStream_0 (this)
                             break;
                         _;
                     if (jt (jm_isFile_0 (deref l_file)))
-                        l_inputStream = (AbFileInputStream__s_createFromAbFile_1__hO (deref l_file))
+                        l_inputStream = (AbFileInputStream__s_createFromAbFile_1__hO__xAbFile (deref l_file))
                         if ((deref jexc) != 0:i64)
                             break;
                         l_outputStream = (ByteArrayOutputStream__new_0)
                         if ((deref jexc) != 0:i64)
                             break;
-                        l_outputStream = (jm_get_3__hOOA (BasicTransformer__uget_streamUtil this) (deref l_inputStream) (deref l_outputStream) (jr_newArray 16384:i64))
+                        l_outputStream = (jm_get_3__hOOA__xAbFileInputStream_ByteArrayOutputStream_byteA (BasicTransformer__uget_streamUtil this) (deref l_inputStream) (deref l_outputStream) (jr_newArray 16384:i64))
                         if ((deref jexc) != 0:i64)
                             break;
                         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_TAGHELPERFACTORY (LogConfigTypeFactory__s_getInstance_0))))
@@ -306,10 +306,10 @@ fn BasicTransformer__m_setTemplateAsInputStream_0 (this)
                             if ((deref jexc) != 0:i64)
                                 break;
                             _;
-                        (jm_setInputStream_1__hO this (ByteArrayInputStream__new_1 (jm_toByteArray_0 (deref l_outputStream))))
+                        (jm_setInputStream_1__hO__xInputStream this (ByteArrayInputStream__new_1 (jm_toByteArray_0 (deref l_outputStream))))
                         if ((deref jexc) != 0:i64)
                             break;
-                        (jm_setURIResolver_1__hO this (BasicUriResolver__new_1 (jgetf_UNCRYPTED_EXTENSION (deref l_transformInfoTemplateData))))
+                        (jm_setURIResolver_1__hO__xURIResolver this (BasicUriResolver__new_1 (jgetf_UNCRYPTED_EXTENSION (deref l_transformInfoTemplateData))))
                         if ((deref jexc) != 0:i64)
                             break;
                         return 0:i64
@@ -333,7 +333,7 @@ fn BasicTransformer__m_setTemplateAsInputStream_0 (this)
                     if ((deref jexc) != 0:i64)
                         break;
                     if (jt (jm_isFile_0 (deref l_file)))
-                        (jm_setEncryptedTemplateFileAsInputStream_1__hO this (deref l_file))
+                        (jm_setEncryptedTemplateFileAsInputStream_1__hO__xAbFile this (deref l_file))
                         if ((deref jexc) != 0:i64)
                             break;
                         _;
@@ -363,16 +363,16 @@ fn BasicTransformer__m_setTemplateAsInputStream_0 (this)
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    local jsave_N75535 : i64 = (deref jexc)
+    local jsave_N75672 : i64 = (deref jexc)
     jexc = 0:i64
-    (jm_close_1__hO (BasicTransformer__uget_streamUtil this) (deref l_outputStream))
+    (jm_close_1__hO__xByteArrayOutputStream (BasicTransformer__uget_streamUtil this) (deref l_outputStream))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_close_1__hO (BasicTransformer__uget_streamUtil this) (deref l_inputStream))
+    (jm_close_1__hO__xAbFileInputStream (BasicTransformer__uget_streamUtil this) (deref l_inputStream))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if ((deref jexc) == 0:i64)
-        jexc = (deref jsave_N75535)
+        jexc = (deref jsave_N75672)
         _;
     if ((deref jexc) != 0:i64)
         return 0:i64

@@ -82,8 +82,8 @@ fn CompositeShaderUpdater__new_4 (p_uniformBlockArray p_uniformArray p_attribute
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI i64 i64 i64 i64 -> i64
-fn CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI (this p_gl p_eglConfig p_programHandle)
+# jsig CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI__xGL10_EGLConfig_int i64 i64 i64 i64 -> i64
+fn CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI__xGL10_EGLConfig_int (this p_gl p_eglConfig p_programHandle)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -93,8 +93,8 @@ fn CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI (this p_gl p_eglConfig p_p
     local l_eglConfig : i64 = p_eglConfig
     local l_programHandle : i64 = p_programHandle
     return 0:i64
-# jsig CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO i64 i64 -> i64
-fn CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO (this p_gl)
+# jsig CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO__xGL10 i64 i64 -> i64
+fn CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO__xGL10 (this p_gl)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)

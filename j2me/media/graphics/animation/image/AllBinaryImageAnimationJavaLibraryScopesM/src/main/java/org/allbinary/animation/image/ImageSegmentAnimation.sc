@@ -105,8 +105,8 @@ fn ImageSegmentAnimation__m_getSize_0 (this)
     returning i64
     let this = (jI this)
     return (jm_getSize_0 (ImageSegmentAnimation__uget_circularIndexUtil this))
-# jsig ImageSegmentAnimation__m_setSequence_1__pA i64 i64 -> i64
-fn ImageSegmentAnimation__m_setSequence_1__pA (this p_sequenceArray)
+# jsig ImageSegmentAnimation__m_setSequence_1__pA__xintA i64 i64 -> i64
+fn ImageSegmentAnimation__m_setSequence_1__pA__xintA (this p_sequenceArray)
     returning i64
     let this = (jI this)
     let p_sequenceArray = (jI p_sequenceArray)
@@ -118,8 +118,8 @@ fn ImageSegmentAnimation__m_getSequence_0 (this)
     returning i64
     let this = (jI this)
     return (ImageSegmentAnimation__uget_sequenceArray this)
-# jsig ImageSegmentAnimation__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn ImageSegmentAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig ImageSegmentAnimation__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn ImageSegmentAnimation__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

@@ -55,7 +55,7 @@ fn NoLicense__s_init_2__pOS (p_classLoader p_pathString)
     (NoLicense__clinit)
     local l_classLoader : i64 = p_classLoader
     local l_pathString : i64 = p_pathString
-    (Globals__s_init_2__hOS (deref l_classLoader) (deref l_pathString))
+    (Globals__s_init_2__hOS__xClassLoader_String (deref l_classLoader) (deref l_pathString))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

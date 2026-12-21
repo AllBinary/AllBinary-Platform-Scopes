@@ -55,7 +55,7 @@ fn MultipleScrollSelectionHorizontalForm__s_createForm_7__pSAOOIOO (p_title p_it
     local l_scrollSelectionForm : i64 = (MultipleScrollSelectionHorizontalForm__new_6 (deref l_title) (deref l_items) (ItemPaintableFactory__s_getInstance_0) (deref l_border) (deref l_backgroundBasicColor) (deref l_foregroundBasicColor))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_init_2__hOO (deref l_scrollSelectionForm) (deref l_rectangle) (deref l_formType))
+    (jm_init_2__hOO__xRectangle_FormType (deref l_scrollSelectionForm) (deref l_rectangle) (deref l_formType))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_scrollSelectionForm)
@@ -102,8 +102,8 @@ fn MultipleScrollSelectionHorizontalForm__new_6 (p_title p_items p_formPaintable
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO i64 i64 -> i64
-fn MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO (this p_graphics)
+# jsig MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO__xGraphics i64 i64 -> i64
+fn MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -115,15 +115,15 @@ fn MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO (this p_graphics)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig MultipleScrollSelectionHorizontalForm__m_init_2__pOO i64 i64 i64 -> i64
-fn MultipleScrollSelectionHorizontalForm__m_init_2__pOO (this p_rectangle p_formType)
+# jsig MultipleScrollSelectionHorizontalForm__m_init_2__pOO__xRectangle_FormType i64 i64 i64 -> i64
+fn MultipleScrollSelectionHorizontalForm__m_init_2__pOO__xRectangle_FormType (this p_rectangle p_formType)
     returning i64
     let this = (jI this)
     let p_rectangle = (jI p_rectangle)
     let p_formType = (jI p_formType)
     local l_rectangle : i64 = p_rectangle
     local l_formType : i64 = p_formType
-    (ScrollSelectionForm__m_init_2__hOO this (deref l_rectangle) (deref l_formType))
+    (ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType this (deref l_rectangle) (deref l_formType))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_formTypeFactory : i64 = (FormTypeFactory__s_getInstance_0)
@@ -151,8 +151,8 @@ fn MultipleScrollSelectionHorizontalForm__m_init_2__pOO (this p_rectangle p_form
             _;
         _;
     return 0:i64
-# jsig MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO i64 i64 -> i64
-fn MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO (this p_graphics)
+# jsig MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -167,8 +167,8 @@ fn MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO (this p_grap
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII i64 i64 i64 i64 i64 i64 -> i64
-fn MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII (this p_graphics p_index p_item p_dx p_dy)
+# jsig MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int i64 i64 i64 i64 i64 i64 -> i64
+fn MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int (this p_graphics p_index p_item p_dx p_dy)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -181,16 +181,16 @@ fn MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII (this p_gr
     local l_item : i64 = p_item
     local l_dx : i64 = p_dx
     local l_dy : i64 = p_dy
-    local l_dx2 : i64 = (ji ((jm_paintItem_5__hOIOII this (deref l_graphics) (deref l_index) (deref l_item) (deref l_dx) (deref l_dy)) + (MultipleScrollSelectionHorizontalForm__uget_border this)))
+    local l_dx2 : i64 = (ji ((jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int this (deref l_graphics) (deref l_index) (deref l_item) (deref l_dx) (deref l_dy)) + (MultipleScrollSelectionHorizontalForm__uget_border this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paint_4__hOIII (MultipleScrollSelectionHorizontalForm__uget_paintable this) (deref l_graphics) (deref l_index) (deref l_dx) (deref l_dy))
+    (jm_paint_4__hOIII__xGraphics_int_int_int (MultipleScrollSelectionHorizontalForm__uget_paintable this) (deref l_graphics) (deref l_index) (deref l_dx) (deref l_dy))
     if ((deref jexc) != 0:i64)
         return 0:i64
     l_dx = (deref l_dx2)
     return (deref l_dx)
-# jsig MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII i64 i64 i64 i64 i64 i64 -> i64
-fn MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII (this p_graphics p_index p_item p_dx p_dy)
+# jsig MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int i64 i64 i64 i64 i64 i64 -> i64
+fn MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int (this p_graphics p_index p_item p_dx p_dy)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -203,10 +203,10 @@ fn MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII (this p_grap
     local l_item : i64 = p_item
     local l_dx : i64 = p_dx
     local l_dy : i64 = p_dy
-    (jm_paintItem_5__hOIOII this (deref l_graphics) (deref l_index) (deref l_item) (deref l_dx) (deref l_dy))
+    (jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int this (deref l_graphics) (deref l_index) (deref l_item) (deref l_dx) (deref l_dy))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paint_4__hOIII (MultipleScrollSelectionHorizontalForm__uget_paintable this) (deref l_graphics) (deref l_index) (deref l_dx) (deref l_dy))
+    (jm_paint_4__hOIII__xGraphics_int_int_int (MultipleScrollSelectionHorizontalForm__uget_paintable this) (deref l_graphics) (deref l_index) (deref l_dx) (deref l_dy))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_dx)
@@ -215,14 +215,14 @@ fn MultipleScrollSelectionHorizontalForm__m_getStartIndex_0 (this)
     returning i64
     let this = (jI this)
     return (jm_getSelectedIndex_0 this)
-# jsig MultipleScrollSelectionHorizontalForm__m_paint_1__pO i64 i64 -> i64
-fn MultipleScrollSelectionHorizontalForm__m_paint_1__pO (this p_graphics)
+# jsig MultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn MultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
     loop ()
-        (jm_process_1__hO (MultipleScrollSelectionHorizontalForm__uget_myFontProcessor this) (deref l_graphics))
+        (jm_process_1__hO__xGraphics (MultipleScrollSelectionHorizontalForm__uget_myFontProcessor this) (deref l_graphics))
         if ((deref jexc) != 0:i64)
             break;
         local l_start : i64 = (jm_getStartIndex_0 this)
@@ -233,7 +233,7 @@ fn MultipleScrollSelectionHorizontalForm__m_paint_1__pO (this p_graphics)
             break;
         local l_dx : i64 = (MultipleScrollSelectionHorizontalForm__uget_x this)
         local l_dy : i64 = (MultipleScrollSelectionHorizontalForm__uget_y this)
-        (jm_paint_1__hO (MultipleScrollSelectionHorizontalForm__uget_rectPaintable this) (deref l_graphics))
+        (jm_paint_1__hO__xGraphics (MultipleScrollSelectionHorizontalForm__uget_rectPaintable this) (deref l_graphics))
         if ((deref jexc) != 0:i64)
             break;
         (jm_drawString_4__hUUUI (deref l_graphics) (jm_getTitle_0 this) (MultipleScrollSelectionHorizontalForm__uget_x this) (ji ((MultipleScrollSelectionHorizontalForm__uget_y this) - (MultipleScrollSelectionHorizontalForm__uget_fontHeight this))) 0:i64)
@@ -241,12 +241,12 @@ fn MultipleScrollSelectionHorizontalForm__m_paint_1__pO (this p_graphics)
             break;
         local l_item : i64 = 0:i64
         local l_index : i64 = (deref l_start)
-        local jfirst_N77537 : bool = true
+        local jfirst_N77557 : bool = true
         loop ()
-            if (not (deref jfirst_N77537))
+            if (not (deref jfirst_N77557))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N77537 = false
+            jfirst_N77557 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             l_item = (jm_get_1__hI this (deref l_index))
@@ -262,7 +262,7 @@ fn MultipleScrollSelectionHorizontalForm__m_paint_1__pO (this p_graphics)
                         break;
                     _;
                 _;
-            l_dx = (jm_paint_5__hOIOII (MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable this) (deref l_graphics) (deref l_index) (deref l_item) (deref l_dx) (deref l_dy))
+            l_dx = (jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int (MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable this) (deref l_graphics) (deref l_index) (deref l_item) (deref l_dx) (deref l_dy))
             if ((deref jexc) != 0:i64)
                 break;
             repeat;

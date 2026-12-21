@@ -73,8 +73,8 @@ fn NoHighScoresFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig NoHighScoresFactory__m_fetchHighScores_2__pOO i64 i64 i64 -> i64
-fn NoHighScoresFactory__m_fetchHighScores_2__pOO (this p_gameInfo p_highScoresResultsListener)
+# jsig NoHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener i64 i64 i64 -> i64
+fn NoHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener (this p_gameInfo p_highScoresResultsListener)
     returning i64
     let this = (jI this)
     let p_gameInfo = (jI p_gameInfo)

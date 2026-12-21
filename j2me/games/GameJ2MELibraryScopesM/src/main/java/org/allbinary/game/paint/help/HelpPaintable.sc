@@ -77,8 +77,8 @@ fn HelpPaintable__new_3 (p_title p_backgroundBasicColor p_basicColor)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig HelpPaintable__m_updateMeasurement_1__pO i64 i64 -> i64
-fn HelpPaintable__m_updateMeasurement_1__pO (this p_graphics)
+# jsig HelpPaintable__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn HelpPaintable__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -112,8 +112,8 @@ fn HelpPaintable__m_updateMeasurement_1__pO (this p_graphics)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig HelpPaintable__m_setInputInfoP_1__pA i64 i64 -> i64
-fn HelpPaintable__m_setInputInfoP_1__pA (this p_inputInfo)
+# jsig HelpPaintable__m_setInputInfoP_1__pA__xStringA i64 i64 -> i64
+fn HelpPaintable__m_setInputInfoP_1__pA__xStringA (this p_inputInfo)
     returning i64
     let this = (jI this)
     let p_inputInfo = (jI p_inputInfo)
@@ -124,13 +124,13 @@ fn HelpPaintable__m_setInputInfoP_1__pA (this p_inputInfo)
         return 0:i64
     (HelpPaintable__uset_myFontProcessor this (HelpPaintable__uget_updateMyFontProcessor this))
     return 0:i64
-# jsig HelpPaintable__m_paint_1__pO i64 i64 -> i64
-fn HelpPaintable__m_paint_1__pO (this p_graphics)
+# jsig HelpPaintable__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn HelpPaintable__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_process_1__hO (HelpPaintable__uget_myFontProcessor this) (deref l_graphics))
+    (jm_process_1__hO__xGraphics (HelpPaintable__uget_myFontProcessor this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_halfWidth : i64 = (jm_getLastHalfWidth_0 (HelpPaintable__uget_displayInfo this))

@@ -55,8 +55,8 @@ fn ABTextItem__m_keyPressed_1__pI (this p_keyCode)
     let p_keyCode = (jI p_keyCode)
     local l_keyCode : i64 = p_keyCode
     return 0:i64
-# jsig ABTextItem__m_paintUnselected_3__pOII i64 i64 i64 i64 -> i64
-fn ABTextItem__m_paintUnselected_3__pOII (this p_graphics p_x p_y)
+# jsig ABTextItem__m_paintUnselected_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn ABTextItem__m_paintUnselected_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -86,8 +86,8 @@ fn ABTextItem__m_getLabel_0 (this)
     returning i64
     let this = (jI this)
     return (CustomCustomItem__m_getLabel_0 this)
-# jsig ABTextItem__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn ABTextItem__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig ABTextItem__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn ABTextItem__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -96,7 +96,7 @@ fn ABTextItem__m_paintXY_3__pOII (this p_graphics p_x p_y)
     local l_graphics : i64 = p_graphics
     local l_x : i64 = p_x
     local l_y : i64 = p_y
-    (CustomCustomItem__m_paintXY_3__hOII this (deref l_graphics) (deref l_x) (deref l_y))
+    (CustomCustomItem__m_paintXY_3__hOII__xGraphics_int_int this (deref l_graphics) (deref l_x) (deref l_y))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

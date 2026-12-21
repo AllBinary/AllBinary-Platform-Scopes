@@ -70,8 +70,8 @@ fn TransformInfoObjectConfigAndManipulatorFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO i64 i64 i64 i64 -> i64
-fn TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO (this p_abeClientInformation p_transformInfoInterface p_objectConfigFileAbPath)
+# jsig TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_AbPath i64 i64 i64 i64 -> i64
+fn TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_AbPath (this p_abeClientInformation p_transformInfoInterface p_objectConfigFileAbPath)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -81,7 +81,7 @@ fn TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO (this p
     local l_transformInfoInterface : i64 = p_transformInfoInterface
     local l_objectConfigFileAbPath : i64 = p_objectConfigFileAbPath
     loop ()
-        local l_data : i64 = (jm_get_1__hO (CryptFileReader__new_2 (jgetf_UNCRYPTED_EXTENSION (TransformInfoObjectConfigData__s_getInstance_0)) (jgetf_ENCRYPTED_EXTENSION (TransformInfoObjectConfigData__s_getInstance_0))) (deref l_objectConfigFileAbPath))
+        local l_data : i64 = (jm_get_1__hO__xAbPath (CryptFileReader__new_2 (jgetf_UNCRYPTED_EXTENSION (TransformInfoObjectConfigData__s_getInstance_0)) (jgetf_ENCRYPTED_EXTENSION (TransformInfoObjectConfigData__s_getInstance_0))) (deref l_objectConfigFileAbPath))
         if ((deref jexc) != 0:i64)
             break;
         return (jm_getInstance_3__hOOU this (deref l_abeClientInformation) (deref l_transformInfoInterface) (DomDocumentHelper__s_create_1__hS (deref l_data)))
@@ -100,8 +100,8 @@ fn TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO (this p
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO i64 i64 i64 -> i64
-fn TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO (this p_abeClientInformation p_transformInfoInterface)
+# jsig TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface i64 i64 i64 -> i64
+fn TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface (this p_abeClientInformation p_transformInfoInterface)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -137,8 +137,8 @@ fn TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO (this p_
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO i64 i64 i64 i64 -> i64
-fn TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO (this p_abeClientInformation p_transformInfoInterface p_document)
+# jsig TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_Document i64 i64 i64 i64 -> i64
+fn TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_Document (this p_abeClientInformation p_transformInfoInterface p_document)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)

@@ -70,8 +70,8 @@ fn ImageRotationUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageRotationUtil__m_rotateImage_3__pOOI i64 i64 i64 i64 -> i64
-fn ImageRotationUtil__m_rotateImage_3__pOOI (this p_originalImage p_image p_totalAngle)
+# jsig ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int i64 i64 i64 i64 -> i64
+fn ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int (this p_originalImage p_image p_totalAngle)
     returning i64
     let this = (jI this)
     let p_originalImage = (jI p_originalImage)
@@ -98,7 +98,7 @@ fn ImageRotationUtil__m_rotateImage_3__pOOI (this p_originalImage p_image p_tota
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
-        (jm_rotateImage_3__hOOI (ImageRotationUtil__uget_imageJ2SERotationUtil this) (deref l_originalAwtImage) (deref l_newBufferedImage) (deref l_totalAngle))
+        (jm_rotateImage_3__hOOI__xImage_BufferedImage_int (ImageRotationUtil__uget_imageJ2SERotationUtil this) (deref l_originalAwtImage) (deref l_newBufferedImage) (deref l_totalAngle))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -108,8 +108,8 @@ fn ImageRotationUtil__m_rotateImage_3__pOOI (this p_originalImage p_image p_tota
             return 0:i64
         _;
     return 0:i64
-# jsig ImageRotationUtil__m_createRotatedImage_2__pOI i64 i64 i64 -> i64
-fn ImageRotationUtil__m_createRotatedImage_2__pOI (this p_originalImage p_rotationInDegrees)
+# jsig ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int i64 i64 i64 -> i64
+fn ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int (this p_originalImage p_rotationInDegrees)
     returning i64
     let this = (jI this)
     let p_originalImage = (jI p_originalImage)
@@ -137,7 +137,7 @@ fn ImageRotationUtil__m_createRotatedImage_2__pOI (this p_originalImage p_rotati
         local l_newBufferedImage : i64 = (jm_getImage_0 (deref l_j2seImage))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        local l_bufferedImage : i64 = (jm_createRotatedImage_3__hOOI (ImageRotationUtil__uget_imageJ2SERotationUtil this) (deref l_originalAwtImage) (deref l_newBufferedImage) (deref l_rotationInDegrees))
+        local l_bufferedImage : i64 = (jm_createRotatedImage_3__hOOI__xImage_BufferedImage_int (ImageRotationUtil__uget_imageJ2SERotationUtil this) (deref l_originalAwtImage) (deref l_newBufferedImage) (deref l_rotationInDegrees))
         if ((deref jexc) != 0:i64)
             return 0:i64
         return (deref l_image)

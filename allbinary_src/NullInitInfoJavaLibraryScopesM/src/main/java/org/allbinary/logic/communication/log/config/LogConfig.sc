@@ -78,7 +78,7 @@ fn LogConfig__init_1 (this p_node)
     local l_enabledValueNode : i64 = (DomSearchHelper__s_getNode_2__hSU (jgetf_ENABLE (EntryData__s_getInstance_0)) (jm_getChildNodes_0 (deref l_node)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_isEnabledString : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_enabledValueNode))
+    local l_isEnabledString : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_enabledValueNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (LogConfig__uset_isEnabled this (jm_getFromString_1__hS (BooleanUtil__s_getInstance_0) (deref l_isEnabledString)))
@@ -90,19 +90,19 @@ fn LogConfig__init_1 (this p_node)
     local l_nameValueNode : i64 = (DomSearchHelper__s_getNode_2__hSU (jgetf_NAME (deref l_logConfigData)) (jm_getChildNodes_0 (deref l_node)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (LogConfig__uset_name this (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_nameValueNode)))
+    (LogConfig__uset_name this (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_nameValueNode)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_descriptionValueNode : i64 = (DomSearchHelper__s_getNode_2__hSU (jgetf_DESCRIPTION (deref l_logConfigData)) (jm_getChildNodes_0 (deref l_node)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (LogConfig__uset_description this (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_descriptionValueNode)))
+    (LogConfig__uset_description this (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_descriptionValueNode)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_fileValueNode : i64 = (DomSearchHelper__s_getNode_2__hSU (jgetf_FILE (deref l_logConfigData)) (jm_getChildNodes_0 (deref l_node)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (LogConfig__uset_fileName this (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_fileValueNode)))
+    (LogConfig__uset_fileName this (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_fileValueNode)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

@@ -70,14 +70,14 @@ fn AnalogControllerConfigurationEventHandler__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AnalogControllerConfigurationEventHandler__m_addListener_1__pO i64 i64 -> i64
-fn AnalogControllerConfigurationEventHandler__m_addListener_1__pO (this p_analogControllerConfigurationEventListenerInterface)
+# jsig AnalogControllerConfigurationEventHandler__m_addListener_1__pO__xAnalogControllerConfigurationEventListenerInterface i64 i64 -> i64
+fn AnalogControllerConfigurationEventHandler__m_addListener_1__pO__xAnalogControllerConfigurationEventListenerInterface (this p_analogControllerConfigurationEventListenerInterface)
     returning i64
     let this = (jI this)
     let p_analogControllerConfigurationEventListenerInterface = (jI p_analogControllerConfigurationEventListenerInterface)
     local l_analogControllerConfigurationEventListenerInterface : i64 = p_analogControllerConfigurationEventListenerInterface
-    if (jt (jnot (jm_contains_1__hO (AnalogControllerConfigurationEventHandler__uget_list this) (deref l_analogControllerConfigurationEventListenerInterface))))
-        (jm_add_1__hO (AnalogControllerConfigurationEventHandler__uget_list this) (deref l_analogControllerConfigurationEventListenerInterface))
+    if (jt (jnot (jm_contains_1__hO__xAnalogControllerConfigurationEventListenerInterface (AnalogControllerConfigurationEventHandler__uget_list this) (deref l_analogControllerConfigurationEventListenerInterface))))
+        (jm_add_1__hO__xAnalogControllerConfigurationEventListenerInterface (AnalogControllerConfigurationEventHandler__uget_list this) (deref l_analogControllerConfigurationEventListenerInterface))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -93,21 +93,21 @@ fn AnalogControllerConfigurationEventHandler__m_removeAllListeners_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AnalogControllerConfigurationEventHandler__m_removeListener_1__pO i64 i64 -> i64
-fn AnalogControllerConfigurationEventHandler__m_removeListener_1__pO (this p_eventListenerInterface)
+# jsig AnalogControllerConfigurationEventHandler__m_removeListener_1__pO__xEventListenerInterface i64 i64 -> i64
+fn AnalogControllerConfigurationEventHandler__m_removeListener_1__pO__xEventListenerInterface (this p_eventListenerInterface)
     returning i64
     let this = (jI this)
     let p_eventListenerInterface = (jI p_eventListenerInterface)
     local l_eventListenerInterface : i64 = p_eventListenerInterface
-    (jm_remove_1__hO (AnalogControllerConfigurationEventHandler__uget_list this) (deref l_eventListenerInterface))
+    (jm_remove_1__hO__xEventListenerInterface (AnalogControllerConfigurationEventHandler__uget_list this) (deref l_eventListenerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (BasicEventHandler__m_removeListener_1__hO this (deref l_eventListenerInterface))
+    (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface this (deref l_eventListenerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO i64 i64 -> i64
-fn AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO (this p_eventObject)
+# jsig AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject (this p_eventObject)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
@@ -122,7 +122,7 @@ fn AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO (this p_eventObj
             local l_playerGameInput : i64 = (jr_aget (jgetf_objectArray (AnalogControllerConfigurationEventHandler__uget_list this)) (deref l_index))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_onAnalogControllerConfigurationEvent_1__hO (deref l_playerGameInput) (deref l_eventObject))
+            (jm_onAnalogControllerConfigurationEvent_1__hO__xAnalogControllerConfigurationEvent (deref l_playerGameInput) (deref l_eventObject))
             if ((deref jexc) != 0:i64)
                 break;
             break;
@@ -138,12 +138,12 @@ fn AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO (this p_eventObj
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (BasicEventHandler__m_fireEvent_1__hO this (deref l_eventObject))
+    (BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject this (deref l_eventObject))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AnalogControllerConfigurationEventHandler__m_process_2__pOO i64 i64 i64 -> i64
-fn AnalogControllerConfigurationEventHandler__m_process_2__pOO (this p_eventObject p_eventListenerInterface)
+# jsig AnalogControllerConfigurationEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface i64 i64 i64 -> i64
+fn AnalogControllerConfigurationEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (this p_eventObject p_eventListenerInterface)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
@@ -151,7 +151,7 @@ fn AnalogControllerConfigurationEventHandler__m_process_2__pOO (this p_eventObje
     local l_eventObject : i64 = p_eventObject
     local l_eventListenerInterface : i64 = p_eventListenerInterface
     local l_analogControllerConfigurationEventListenerInterface : i64 = (deref l_eventListenerInterface)
-    (jm_onAnalogControllerConfigurationEvent_1__hO (deref l_analogControllerConfigurationEventListenerInterface) (deref l_eventObject))
+    (jm_onAnalogControllerConfigurationEvent_1__hO__xAnalogControllerConfigurationEvent (deref l_analogControllerConfigurationEventListenerInterface) (deref l_eventObject))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

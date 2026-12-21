@@ -91,23 +91,23 @@ fn HtmlForm__m_setGet_0 (this)
     let this = (jI this)
     (HtmlForm__uset_method this (HtmlForm__uget_GET this))
     return 0:i64
-# jsig HtmlForm__m_addInput_1__pO i64 i64 -> i64
-fn HtmlForm__m_addInput_1__pO (this p_htmlInput)
+# jsig HtmlForm__m_addInput_1__pO__xHtmlInput i64 i64 -> i64
+fn HtmlForm__m_addInput_1__pO__xHtmlInput (this p_htmlInput)
     returning i64
     let this = (jI this)
     let p_htmlInput = (jI p_htmlInput)
     local l_htmlInput : i64 = p_htmlInput
-    (jm_add_1__hO (HtmlForm__uget_inputs this) (deref l_htmlInput))
+    (jm_add_1__hO__xHtmlInput (HtmlForm__uget_inputs this) (deref l_htmlInput))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig HtmlForm__m_addTable_1__pO i64 i64 -> i64
-fn HtmlForm__m_addTable_1__pO (this p_htmlTable)
+# jsig HtmlForm__m_addTable_1__pO__xHtmlTable i64 i64 -> i64
+fn HtmlForm__m_addTable_1__pO__xHtmlTable (this p_htmlTable)
     returning i64
     let this = (jI this)
     let p_htmlTable = (jI p_htmlTable)
     local l_htmlTable : i64 = p_htmlTable
-    (jm_add_1__hO (HtmlForm__uget_inputs this) (deref l_htmlTable))
+    (jm_add_1__hO__xHtmlTable (HtmlForm__uget_inputs this) (deref l_htmlTable))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

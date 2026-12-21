@@ -60,8 +60,8 @@ fn NullClip__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig NullClip__m_open_4__pOAII i64 i64 i64 i64 i64 -> i64
-fn NullClip__m_open_4__pOAII (this p_format p_data p_offset p_bufferSize)
+# jsig NullClip__m_open_4__pOAII__xAudioFormat_byteA_int_int i64 i64 i64 i64 i64 -> i64
+fn NullClip__m_open_4__pOAII__xAudioFormat_byteA_int_int (this p_format p_data p_offset p_bufferSize)
     returning i64
     let this = (jI this)
     let p_format = (jI p_format)
@@ -73,8 +73,8 @@ fn NullClip__m_open_4__pOAII (this p_format p_data p_offset p_bufferSize)
     local l_offset : i64 = p_offset
     local l_bufferSize : i64 = p_bufferSize
     return 0:i64
-# jsig NullClip__m_open_1__pO i64 i64 -> i64
-fn NullClip__m_open_1__pO (this p_stream)
+# jsig NullClip__m_open_1__pO__xAudioInputStream i64 i64 -> i64
+fn NullClip__m_open_1__pO__xAudioInputStream (this p_stream)
     returning i64
     let this = (jI this)
     let p_stream = (jI p_stream)
@@ -210,29 +210,29 @@ fn NullClip__m_getControls_0 (this)
     returning i64
     let this = (jI this)
     return (jr_newArray 0:i64)
-# jsig NullClip__m_isControlSupported_1__pO i64 i64 -> i64
-fn NullClip__m_isControlSupported_1__pO (this p_control)
+# jsig NullClip__m_isControlSupported_1__pO__xType i64 i64 -> i64
+fn NullClip__m_isControlSupported_1__pO__xType (this p_control)
     returning i64
     let this = (jI this)
     let p_control = (jI p_control)
     local l_control : i64 = p_control
     return 0:i64
-# jsig NullClip__m_getControl_1__pO i64 i64 -> i64
-fn NullClip__m_getControl_1__pO (this p_control)
+# jsig NullClip__m_getControl_1__pO__xType i64 i64 -> i64
+fn NullClip__m_getControl_1__pO__xType (this p_control)
     returning i64
     let this = (jI this)
     let p_control = (jI p_control)
     local l_control : i64 = p_control
     return (NullClip__sget_NULL_CONTROL)
-# jsig NullClip__m_addLineListener_1__pO i64 i64 -> i64
-fn NullClip__m_addLineListener_1__pO (this p_listener)
+# jsig NullClip__m_addLineListener_1__pO__xLineListener i64 i64 -> i64
+fn NullClip__m_addLineListener_1__pO__xLineListener (this p_listener)
     returning i64
     let this = (jI this)
     let p_listener = (jI p_listener)
     local l_listener : i64 = p_listener
     return 0:i64
-# jsig NullClip__m_removeLineListener_1__pO i64 i64 -> i64
-fn NullClip__m_removeLineListener_1__pO (this p_listener)
+# jsig NullClip__m_removeLineListener_1__pO__xLineListener i64 i64 -> i64
+fn NullClip__m_removeLineListener_1__pO__xLineListener (this p_listener)
     returning i64
     let this = (jI this)
     let p_listener = (jI p_listener)

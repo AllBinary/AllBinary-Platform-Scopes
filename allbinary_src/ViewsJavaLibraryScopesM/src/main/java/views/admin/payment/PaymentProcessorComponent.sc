@@ -70,7 +70,7 @@ fn PaymentProcessorComponent__m_addDomNodeInterfaces_0 (this)
     (jm_removeBasket_0 (jm_getWeblisketSession_0 (deref l_httpTransformInfoInterface)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addDomNodeInterface_1__hO this (deref l_paymentProcessorInterface))
+    (jm_addDomNodeInterface_1__hO__xDomNodeInterface this (deref l_paymentProcessorInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

@@ -65,18 +65,18 @@ fn DemoCanvasBasicStartInputProcessor__m_processInputList_0 (this)
         return 0:i64
     local l_gameKeyEvent : i64 = 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N76742 : bool = true
+    local jfirst_N76820 : bool = true
     loop ()
-        if (not (deref jfirst_N76742))
+        if (not (deref jfirst_N76820))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N76742 = false
+        jfirst_N76820 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_gameKeyEvent = (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_putF_3__hSOS (DemoCanvasBasicStartInputProcessor__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "Start GameKey: ")) (jm_toString_1__hO (StringUtil__s_getInstance_0) (deref l_gameKeyEvent)))) this (jgetf_PROCESS_INPUT (GameInputStrings__s_getInstance_0)))
+        (jm_putF_3__hSOS (DemoCanvasBasicStartInputProcessor__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jr_str "Start GameKey: ")) (jm_toString_1__hO__xGameKeyEvent (StringUtil__s_getInstance_0) (deref l_gameKeyEvent)))) this (jgetf_PROCESS_INPUT (GameInputStrings__s_getInstance_0)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

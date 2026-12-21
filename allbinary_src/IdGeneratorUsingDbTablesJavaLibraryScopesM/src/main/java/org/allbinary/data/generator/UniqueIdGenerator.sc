@@ -84,7 +84,7 @@ fn UniqueIdGenerator__m_initialize_1__pI (this p_value)
         (jm_add_1__hS (deref l_vector) (jm_toString_0 (Long__s_valueOf_1__hI (deref l_value))))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_insert_1__hO (UniqueIdGenerator__uget_idGeneratorEntity this) (deref l_vector))
+        (jm_insert_1__hO__xBasicArrayList (UniqueIdGenerator__uget_idGeneratorEntity this) (deref l_vector))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -124,7 +124,7 @@ fn UniqueIdGenerator__m_getNext_0 (this)
         local l_newValue : i64 = (Long__s_valueOf_1__hL (jladd (jm_longValue_0 (deref l_idLong)) 1:i64))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_update_2__hSO (UniqueIdGenerator__uget_idGeneratorEntity this) (UniqueIdGenerator__uget_name this) (deref l_newValue))
+        (jm_update_2__hSO__xString_Long (UniqueIdGenerator__uget_idGeneratorEntity this) (UniqueIdGenerator__uget_name this) (deref l_newValue))
         if ((deref jexc) != 0:i64)
             break;
         return (jm_toString_0 (deref l_idLong))

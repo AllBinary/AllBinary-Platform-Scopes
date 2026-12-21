@@ -66,35 +66,35 @@ fn OpenGLImageCache__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig OpenGLImageCache__m_addListener_1__pO i64 i64 -> i64
-fn OpenGLImageCache__m_addListener_1__pO (this p_renderer)
+# jsig OpenGLImageCache__m_addListener_1__pO__xAny i64 i64 -> i64
+fn OpenGLImageCache__m_addListener_1__pO__xAny (this p_renderer)
     returning i64
     let this = (jI this)
     let p_renderer = (jI p_renderer)
     local l_renderer : i64 = p_renderer
     (OpenGLImageCache__uset_renderer this (deref l_renderer))
     return 0:i64
-# jsig OpenGLImageCache__m_update_1__pO i64 i64 -> i64
-fn OpenGLImageCache__m_update_1__pO (this p_gl)
+# jsig OpenGLImageCache__m_update_1__pO__xGL10 i64 i64 -> i64
+fn OpenGLImageCache__m_update_1__pO__xGL10 (this p_gl)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
     local l_gl : i64 = p_gl
     (OpenGLImageCache__uset_gl this (deref l_gl))
     local l_index : i64 = (ji ((jm_size_0 (OpenGLImageCache__uget_list this)) - 1:i64))
-    local jfirst_N77471 : bool = true
+    local jfirst_N77576 : bool = true
     loop ()
-        if (not (deref jfirst_N77471))
+        if (not (deref jfirst_N77576))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N77471 = false
+        jfirst_N77576 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         local l_openGLESImage : i64 = (jr_aget (jgetf_objectArray (OpenGLImageCache__uget_list this)) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_openGLESImage) != (OpenGLESImage__sget_NULL_OPENGL_IMAGE))))
-            (jm_set_1__hO (deref l_openGLESImage) (deref l_gl))
+            (jm_set_1__hO__xGL10 (deref l_openGLESImage) (deref l_gl))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -127,31 +127,31 @@ fn OpenGLImageCache__m_createImage_3__pSII (this p_caller p_width p_height)
     local l_image2 : i64 = (jm_get_3__hSII (OpenGLImageCache__uget_imageCache this) (deref l_caller) (deref l_width) (deref l_height))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_image : i64 = (jm_encapsulate_1__hO (OpenGLImageCache__uget_preResourceImageUtil this) (deref l_image2))
+    local l_image : i64 = (jm_encapsulate_1__hO__xImage (OpenGLImageCache__uget_preResourceImageUtil this) (deref l_image2))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_image) != (NullImage__sget_NULL_IMAGE))))
-        (jm_add_1__hO (OpenGLImageCache__uget_list this) (deref l_image))
+        (jm_add_1__hO__xImage (OpenGLImageCache__uget_list this) (deref l_image))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     return (deref l_image)
-# jsig OpenGLImageCache__m_createImageFromInputStream_2__pOO i64 i64 i64 -> i64
-fn OpenGLImageCache__m_createImageFromInputStream_2__pOO (this p_key p_inputStream)
+# jsig OpenGLImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream i64 i64 i64 -> i64
+fn OpenGLImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream (this p_key p_inputStream)
     returning i64
     let this = (jI this)
     let p_key = (jI p_key)
     let p_inputStream = (jI p_inputStream)
     local l_key : i64 = p_key
     local l_inputStream : i64 = p_inputStream
-    local l_cachedImage : i64 = (jm_getWithKey_1__hO (OpenGLImageCache__uget_imageCache this) (deref l_key))
+    local l_cachedImage : i64 = (jm_getWithKey_1__hO__xAny (OpenGLImageCache__uget_imageCache this) (deref l_key))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_image : i64 = (jm_encapsulate_1__hO (OpenGLImageCache__uget_preResourceImageUtil this) (deref l_cachedImage))
+    local l_image : i64 = (jm_encapsulate_1__hO__xImage (OpenGLImageCache__uget_preResourceImageUtil this) (deref l_cachedImage))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_image) != (NullImage__sget_NULL_IMAGE))))
-        (jm_add_1__hO (OpenGLImageCache__uget_list this) (deref l_image))
+        (jm_add_1__hO__xImage (OpenGLImageCache__uget_list this) (deref l_image))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -161,22 +161,22 @@ fn OpenGLImageCache__m_getGlP_0 (this)
     returning i64
     let this = (jI this)
     return (OpenGLImageCache__uget_gl this)
-# jsig OpenGLImageCache__m_init_1__pO i64 i64 -> i64
-fn OpenGLImageCache__m_init_1__pO (this p_image)
+# jsig OpenGLImageCache__m_init_1__pO__xImage i64 i64 -> i64
+fn OpenGLImageCache__m_init_1__pO__xImage (this p_image)
     returning i64
     let this = (jI this)
     let p_image = (jI p_image)
     local l_image : i64 = p_image
     loop ()
-        if (jt (jm_contains_1__hO (OpenGLImageCache__uget_list this) (deref l_image)))
+        if (jt (jm_contains_1__hO__xImage (OpenGLImageCache__uget_list this) (deref l_image)))
             (jthrow (RuntimeException__new_0))
             if ((deref jexc) != 0:i64)
                 break;
             _;
-        (jm_add_1__hO (OpenGLImageCache__uget_list this) (deref l_image))
+        (jm_add_1__hO__xImage (OpenGLImageCache__uget_list this) (deref l_image))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (OpenGLImageCache__uget_renderer this) (deref l_image))
+        (jm_add_1__hO__xImage (OpenGLImageCache__uget_renderer this) (deref l_image))
         if ((deref jexc) != 0:i64)
             break;
         break;

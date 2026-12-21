@@ -75,13 +75,13 @@ fn UserHelperFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig UserHelperFactory__m_getInstance_2__pOO i64 i64 i64 -> i64
-fn UserHelperFactory__m_getInstance_2__pOO (this p_hashMap p_pageContext)
+# jsig UserHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext i64 i64 i64 -> i64
+fn UserHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext (this p_hashMap p_pageContext)
     returning i64
     let this = (jI this)
     let p_hashMap = (jI p_hashMap)
     let p_pageContext = (jI p_pageContext)
     local l_hashMap : i64 = p_hashMap
     local l_pageContext : i64 = p_pageContext
-    return (HelperFactory__s_getInstance_4__hSSOO (UserHelperFactory__uget_FACTORYNAME this) (UserHelperFactory__uget_CLASSNAME this) (deref l_hashMap) (deref l_pageContext))
+    return (HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext (UserHelperFactory__uget_FACTORYNAME this) (UserHelperFactory__uget_CLASSNAME this) (deref l_hashMap) (deref l_pageContext))
 

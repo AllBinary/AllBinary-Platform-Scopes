@@ -72,15 +72,15 @@ fn MotionGestureConfiguration__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig MotionGestureConfiguration__m_addMotionGestureAction_2__pOO i64 i64 i64 -> i64
-fn MotionGestureConfiguration__m_addMotionGestureAction_2__pOO (this p_list p_commandAction)
+# jsig MotionGestureConfiguration__m_addMotionGestureAction_2__pOO__xBasicArrayList_CompleteMotionGestureInputEvent i64 i64 i64 -> i64
+fn MotionGestureConfiguration__m_addMotionGestureAction_2__pOO__xBasicArrayList_CompleteMotionGestureInputEvent (this p_list p_commandAction)
     returning i64
     let this = (jI this)
     let p_list = (jI p_list)
     let p_commandAction = (jI p_commandAction)
     local l_list : i64 = p_list
     local l_commandAction : i64 = p_commandAction
-    (jm_add_1__hO (MotionGestureConfiguration__uget_activeCommands this) (MotionGestureToMotionGestureActionAssociation__new_2 (deref l_list) (deref l_commandAction)))
+    (jm_add_1__hO__xMotionGestureToMotionGestureActionAssociation (MotionGestureConfiguration__uget_activeCommands this) (MotionGestureToMotionGestureActionAssociation__new_2 (deref l_list) (deref l_commandAction)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -167,8 +167,8 @@ fn MotionGestureConfiguration__m_getColor_0 (this)
     returning i64
     let this = (jI this)
     return (MotionGestureConfiguration__uget_color this)
-# jsig MotionGestureConfiguration__m_setColor_1__pO i64 i64 -> i64
-fn MotionGestureConfiguration__m_setColor_1__pO (this p_color)
+# jsig MotionGestureConfiguration__m_setColor_1__pO__xBasicColor i64 i64 -> i64
+fn MotionGestureConfiguration__m_setColor_1__pO__xBasicColor (this p_color)
     returning i64
     let this = (jI this)
     let p_color = (jI p_color)

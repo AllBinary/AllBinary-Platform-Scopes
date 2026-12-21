@@ -102,16 +102,16 @@ fn OrderHistory__init_2 (this p_basketInterface p_orderHistory)
     (OrderHistory__uset_total this (jm_getTotal_0 (deref l_orderHistory)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (Order__m_setUserComments_1__hO this (jm_getUserComments_0 (deref l_orderHistory)))
+    (Order__m_setUserComments_1__hO__xString this (jm_getUserComments_0 (deref l_orderHistory)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (Order__m_setUserCancelComments_1__hO this (jm_getUserCancelComments_0 (deref l_orderHistory)))
+    (Order__m_setUserCancelComments_1__hO__xString this (jm_getUserCancelComments_0 (deref l_orderHistory)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (Order__m_setStoreComments_1__hO this (jm_getStoreComments_0 (deref l_orderHistory)))
+    (Order__m_setStoreComments_1__hO__xString this (jm_getStoreComments_0 (deref l_orderHistory)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (Order__m_setStoreCancelComments_1__hO this (jm_getStoreCancelComments_0 (deref l_orderHistory)))
+    (Order__m_setStoreCancelComments_1__hO__xString this (jm_getStoreCancelComments_0 (deref l_orderHistory)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -177,16 +177,16 @@ fn OrderHistory__init_b_2 (this p_basketInterface p_orderHistoryHashMap)
     (OrderHistory__uset_taxes this (Money__new_1 (jm_get_1__hS (deref l_orderHistoryHashMap) (OrderHistoryData__sget_TAX))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (Order__m_setUserComments_1__hO this (jm_get_1__hS (deref l_orderHistoryHashMap) (OrderData__sget_CUSTOMERCOMMENT)))
+    (Order__m_setUserComments_1__hO__xString this (jm_get_1__hS (deref l_orderHistoryHashMap) (OrderData__sget_CUSTOMERCOMMENT)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (Order__m_setUserCancelComments_1__hO this (jm_get_1__hS (deref l_orderHistoryHashMap) (OrderData__sget_CUSTOMERCANCELCOMMENT)))
+    (Order__m_setUserCancelComments_1__hO__xString this (jm_get_1__hS (deref l_orderHistoryHashMap) (OrderData__sget_CUSTOMERCANCELCOMMENT)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (Order__m_setStoreComments_1__hO this (jm_get_1__hS (deref l_orderHistoryHashMap) (OrderData__sget_STORECOMMENT)))
+    (Order__m_setStoreComments_1__hO__xString this (jm_get_1__hS (deref l_orderHistoryHashMap) (OrderData__sget_STORECOMMENT)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (Order__m_setStoreCancelComments_1__hO this (jm_get_1__hS (deref l_orderHistoryHashMap) (OrderData__sget_STORECANCELCOMMENT)))
+    (Order__m_setStoreCancelComments_1__hO__xString this (jm_get_1__hS (deref l_orderHistoryHashMap) (OrderData__sget_STORECANCELCOMMENT)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -209,24 +209,24 @@ fn OrderHistory__m_setUserName_1__pS (this p_value)
     local l_value : i64 = p_value
     (OrderHistory__uset_userName this (deref l_value))
     return 0:i64
-# jsig OrderHistory__m_setDefaultShippingAddress_1__pO i64 i64 -> i64
-fn OrderHistory__m_setDefaultShippingAddress_1__pO (this p_shippingAddress)
+# jsig OrderHistory__m_setDefaultShippingAddress_1__pO__xStreetAddress i64 i64 -> i64
+fn OrderHistory__m_setDefaultShippingAddress_1__pO__xStreetAddress (this p_shippingAddress)
     returning i64
     let this = (jI this)
     let p_shippingAddress = (jI p_shippingAddress)
     local l_shippingAddress : i64 = p_shippingAddress
     (OrderHistory__uset_shippingAddress this (deref l_shippingAddress))
     return 0:i64
-# jsig OrderHistory__m_setBillingAddress_1__pO i64 i64 -> i64
-fn OrderHistory__m_setBillingAddress_1__pO (this p_billingAddress)
+# jsig OrderHistory__m_setBillingAddress_1__pO__xStreetAddress i64 i64 -> i64
+fn OrderHistory__m_setBillingAddress_1__pO__xStreetAddress (this p_billingAddress)
     returning i64
     let this = (jI this)
     let p_billingAddress = (jI p_billingAddress)
     local l_billingAddress : i64 = p_billingAddress
     (OrderHistory__uset_billingAddress this (deref l_billingAddress))
     return 0:i64
-# jsig OrderHistory__m_setPaymentInfo_1__pO i64 i64 -> i64
-fn OrderHistory__m_setPaymentInfo_1__pO (this p_payment)
+# jsig OrderHistory__m_setPaymentInfo_1__pO__xPayment i64 i64 -> i64
+fn OrderHistory__m_setPaymentInfo_1__pO__xPayment (this p_payment)
     returning i64
     let this = (jI this)
     let p_payment = (jI p_payment)
@@ -273,32 +273,32 @@ fn OrderHistory__m_setStatus_1__pS (this p_value)
     local l_value : i64 = p_value
     (OrderHistory__uset_status this (deref l_value))
     return 0:i64
-# jsig OrderHistory__m_setSubTotal_1__pO i64 i64 -> i64
-fn OrderHistory__m_setSubTotal_1__pO (this p_value)
+# jsig OrderHistory__m_setSubTotal_1__pO__xMoney i64 i64 -> i64
+fn OrderHistory__m_setSubTotal_1__pO__xMoney (this p_value)
     returning i64
     let this = (jI this)
     let p_value = (jI p_value)
     local l_value : i64 = p_value
     (OrderHistory__uset_subTotal this (deref l_value))
     return 0:i64
-# jsig OrderHistory__m_setShippingCost_1__pO i64 i64 -> i64
-fn OrderHistory__m_setShippingCost_1__pO (this p_value)
+# jsig OrderHistory__m_setShippingCost_1__pO__xMoney i64 i64 -> i64
+fn OrderHistory__m_setShippingCost_1__pO__xMoney (this p_value)
     returning i64
     let this = (jI this)
     let p_value = (jI p_value)
     local l_value : i64 = p_value
     (OrderHistory__uset_shippingCost this (deref l_value))
     return 0:i64
-# jsig OrderHistory__m_setTaxes_1__pO i64 i64 -> i64
-fn OrderHistory__m_setTaxes_1__pO (this p_value)
+# jsig OrderHistory__m_setTaxes_1__pO__xMoney i64 i64 -> i64
+fn OrderHistory__m_setTaxes_1__pO__xMoney (this p_value)
     returning i64
     let this = (jI this)
     let p_value = (jI p_value)
     local l_value : i64 = p_value
     (OrderHistory__uset_taxes this (deref l_value))
     return 0:i64
-# jsig OrderHistory__m_setTotal_1__pO i64 i64 -> i64
-fn OrderHistory__m_setTotal_1__pO (this p_value)
+# jsig OrderHistory__m_setTotal_1__pO__xMoney i64 i64 -> i64
+fn OrderHistory__m_setTotal_1__pO__xMoney (this p_value)
     returning i64
     let this = (jI this)
     let p_value = (jI p_value)
@@ -420,8 +420,8 @@ fn OrderHistory__m_toHashMap_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_hashMap)
-# jsig OrderHistory__m_toXmlNode_1__pO i64 i64 -> i64
-fn OrderHistory__m_toXmlNode_1__pO (this p_document)
+# jsig OrderHistory__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn OrderHistory__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -439,37 +439,37 @@ fn OrderHistory__m_toXmlNode_1__pO (this p_document)
     local l_node : i64 = (jm_createElement_1__hS (deref l_document) (OrderHistoryData__sget_ORDERHISTORY))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hU (deref l_node) (Order__m_toXmlNode_1__hO this (deref l_document)))
+    (jm_appendChild_1__hU (deref l_node) (Order__m_toXmlNode_1__hO__xDocument this (deref l_document)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_billingAddressNode : i64 = (jm_createElement_1__hS (deref l_document) (BillingAddressData__sget_BILLINGADDRESS))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hU (deref l_billingAddressNode) (jm_toXmlNode_1__hO (OrderHistory__uget_billingAddress this) (deref l_document)))
+    (jm_appendChild_1__hU (deref l_billingAddressNode) (jm_toXmlNode_1__hO__xDocument (OrderHistory__uget_billingAddress this) (deref l_document)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_shippingAddressNode : i64 = (jm_createElement_1__hS (deref l_document) (ShippingAddressData__sget_SHIPPINGADDRESS))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hU (deref l_shippingAddressNode) (jm_toXmlNode_1__hO (OrderHistory__uget_shippingAddress this) (deref l_document)))
+    (jm_appendChild_1__hU (deref l_shippingAddressNode) (jm_toXmlNode_1__hO__xDocument (OrderHistory__uget_shippingAddress this) (deref l_document)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_node) (deref l_billingAddressNode))
+    (jm_appendChild_1__hO__xNode (deref l_node) (deref l_billingAddressNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_node) (deref l_shippingAddressNode))
+    (jm_appendChild_1__hO__xNode (deref l_node) (deref l_shippingAddressNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO (OrderHistory__uget_payment this) (deref l_document)))
+    (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO__xDocument (OrderHistory__uget_payment this) (deref l_document)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_i : i64 = 0:i64
-    local jfirst_N77759 : bool = true
+    local jfirst_N79057 : bool = true
     loop ()
-        if (not (deref jfirst_N77759))
+        if (not (deref jfirst_N79057))
             l_i = (ji ((deref l_i) + 1:i64))
             _;
-        jfirst_N77759 = false
+        jfirst_N79057 = false
         if (not (jt (jb ((deref l_i) < (deref l_size)))))
             break;
         local l_name : i64 = (jr_aget (deref l_keyArray) (deref l_i))
@@ -481,7 +481,7 @@ fn OrderHistory__m_toXmlNode_1__pO (this p_document)
         l_value = (jm_getNonNull_1__hS (StringUtil__s_getInstance_0) (deref l_value))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSS (deref l_document) (deref l_name) (deref l_value)))
+        (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String (deref l_document) (deref l_name) (deref l_value)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

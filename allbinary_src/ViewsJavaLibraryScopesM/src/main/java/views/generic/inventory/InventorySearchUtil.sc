@@ -78,8 +78,8 @@ fn InventorySearchUtil__s_getInstance_0 ()
     returning i64
     (InventorySearchUtil__clinit)
     return (InventorySearchUtil__sget_instance)
-# jsig InventorySearchUtil__m_getBasicItemIdColumn_1__pO i64 i64 -> i64
-fn InventorySearchUtil__m_getBasicItemIdColumn_1__pO (this p_searchRequest)
+# jsig InventorySearchUtil__m_getBasicItemIdColumn_1__pO__xSearchRequest i64 i64 -> i64
+fn InventorySearchUtil__m_getBasicItemIdColumn_1__pO__xSearchRequest (this p_searchRequest)
     returning i64
     let this = (jI this)
     let p_searchRequest = (jI p_searchRequest)
@@ -93,7 +93,7 @@ fn InventorySearchUtil__m_getBasicItemIdColumn_1__pO (this p_searchRequest)
     local l_inventorySearchUtil : i64 = (InventoryColumnUtil__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_column : i64 = (jm_getColumnWhereLike_3__hOSS (deref l_inventorySearchUtil) (deref l_inventoryEntityInterface) (jm_getCategoryPath_0 (deref l_storeFrontInterface)) (jgetf_ID (InventorySearchUtil__uget_basicItemData this)))
+    local l_column : i64 = (jm_getColumnWhereLike_3__hOSS__xInventoryEntity_String_String (deref l_inventorySearchUtil) (deref l_inventoryEntityInterface) (jm_getCategoryPath_0 (deref l_storeFrontInterface)) (jgetf_ID (InventorySearchUtil__uget_basicItemData this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_PRODUCTSEARCHLOGGING (LogConfigTypeFactory__s_getInstance_0))))
@@ -108,21 +108,21 @@ fn InventorySearchUtil__m_getBasicItemIdColumn_1__pO (this p_searchRequest)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N78050 : bool = true
+    local jfirst_N79178 : bool = true
     loop ()
-        if (not (deref jfirst_N78050))
+        if (not (deref jfirst_N79178))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N78050 = false
+        jfirst_N79178 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_subStore : i64 = (jm_get_1__hI (deref l_subStoreVector) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        local l_substoreIdColumn : i64 = (jm_getColumnWhereLike_3__hOSS (deref l_inventorySearchUtil) (deref l_inventoryEntityInterface) (deref l_subStore) (jgetf_ID (InventorySearchUtil__uget_basicItemData this)))
+        local l_substoreIdColumn : i64 = (jm_getColumnWhereLike_3__hOSS__xInventoryEntity_String_String (deref l_inventorySearchUtil) (deref l_inventoryEntityInterface) (deref l_subStore) (jgetf_ID (InventorySearchUtil__uget_basicItemData this)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_addAllList_1__hO (deref l_column) (deref l_substoreIdColumn))
+        (jm_addAllList_1__hO__xBasicArrayList (deref l_column) (deref l_substoreIdColumn))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
@@ -134,8 +134,8 @@ fn InventorySearchUtil__m_getBasicItemIdColumn_1__pO (this p_searchRequest)
             return 0:i64
         _;
     return (deref l_column)
-# jsig InventorySearchUtil__m_getNoResults_2__pOO i64 i64 i64 -> i64
-fn InventorySearchUtil__m_getNoResults_2__pOO (this p_viewDocumentInterface p_inventoryNode)
+# jsig InventorySearchUtil__m_getNoResults_2__pOO__xTransformDocumentInterface_Node i64 i64 i64 -> i64
+fn InventorySearchUtil__m_getNoResults_2__pOO__xTransformDocumentInterface_Node (this p_viewDocumentInterface p_inventoryNode)
     returning i64
     let this = (jI this)
     let p_viewDocumentInterface = (jI p_viewDocumentInterface)
@@ -157,8 +157,8 @@ fn InventorySearchUtil__m_getNoResults_2__pOO (this p_viewDocumentInterface p_in
             return 0:i64
         _;
     return (deref l_success)
-# jsig InventorySearchUtil__m_search_3__pOOO i64 i64 i64 i64 -> i64
-fn InventorySearchUtil__m_search_3__pOOO (this p_abeClientInformation p_searchRequest p_column)
+# jsig InventorySearchUtil__m_search_3__pOOO__xAbeClientInformationInterface_SearchRequest_BasicArrayList i64 i64 i64 i64 -> i64
+fn InventorySearchUtil__m_search_3__pOOO__xAbeClientInformationInterface_SearchRequest_BasicArrayList (this p_abeClientInformation p_searchRequest p_column)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -187,7 +187,7 @@ fn InventorySearchUtil__m_search_3__pOOO (this p_abeClientInformation p_searchRe
         local l_columnValueHashMap : i64 = (jm_get_0 (deref l_searchParams))
         if ((deref jexc) != 0:i64)
             break;
-        local l_keyword : i64 = (jm_all_1__hO (Replace__new_2 (jr_str "-") (jgetf_SPACE (CommonSeps__s_getInstance_0))) (jm_get_1__hS (deref l_columnValueHashMap) (jgetf_KEYWORDS (InventorySearchUtil__uget_basicItemData this))))
+        local l_keyword : i64 = (jm_all_1__hO__xString (Replace__new_2 (jr_str "-") (jgetf_SPACE (CommonSeps__s_getInstance_0))) (jm_get_1__hS (deref l_columnValueHashMap) (jgetf_KEYWORDS (InventorySearchUtil__uget_basicItemData this))))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_isEmpty_1__hS (StringValidationUtil__s_getInstance_0) (deref l_keyword)))
@@ -215,13 +215,13 @@ fn InventorySearchUtil__m_search_3__pOOO (this p_abeClientInformation p_searchRe
             local l_lastPage : i64 = -1:i64
             local l_numberOfResultsOnCurrentPage : i64 = 0:i64
             local l_numberOfResults : i64 = 0:i64
-            local l_viewDocumentInterface : i64 = (TransformStoreDocumentFactory__s_getInstance_1__hO (deref l_searchRequest))
+            local l_viewDocumentInterface : i64 = (TransformStoreDocumentFactory__s_getInstance_1__hO__xSearchRequest (deref l_searchRequest))
             if ((deref jexc) != 0:i64)
                 break;
             local l_inventoryNode : i64 = (jm_createElement_1__hS (jm_getDoc_0 (deref l_viewDocumentInterface)) (InventoryData__sget_INVENTORY))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_appendChild_1__hO (jm_getBaseNode_0 (deref l_viewDocumentInterface)) (deref l_inventoryNode))
+            (jm_appendChild_1__hO__xNode (jm_getBaseNode_0 (deref l_viewDocumentInterface)) (deref l_inventoryNode))
             if ((deref jexc) != 0:i64)
                 break;
             (jm_appendChild_1__hU (deref l_inventoryNode) (ModDomHelper__s_createNameValueNodes_3__hUSS (jm_getDoc_0 (deref l_viewDocumentInterface)) (SearchData__sget_PAGE) (jm_toString_0 (Integer__new_1 (deref l_startPage)))))
@@ -237,12 +237,12 @@ fn InventorySearchUtil__m_search_3__pOOO (this p_abeClientInformation p_searchRe
             if ((deref jexc) != 0:i64)
                 break;
             local l_index : i64 = 0:i64
-            local jfirst_N80381 : bool = true
+            local jfirst_N81509 : bool = true
             loop ()
-                if (not (deref jfirst_N80381))
+                if (not (deref jfirst_N81509))
                     l_index = (ji ((deref l_index) + 1:i64))
                     _;
-                jfirst_N80381 = false
+                jfirst_N81509 = false
                 if (not (jt (jb ((deref l_index) < (deref l_size)))))
                     break;
                 local l_product : i64 = (jr_newString1 (jm_get_1__hI (deref l_column) (deref l_index)))
@@ -283,13 +283,13 @@ fn InventorySearchUtil__m_search_3__pOOO (this p_abeClientInformation p_searchRe
                             if ((deref jexc) != 0:i64)
                                 break;
                             l_savedPagesInRange = (ji ((deref l_savedPagesInRange) + 1:i64))
-                            l_viewDocumentInterface = (TransformStoreDocumentFactory__s_getInstance_1__hO (deref l_searchRequest))
+                            l_viewDocumentInterface = (TransformStoreDocumentFactory__s_getInstance_1__hO__xSearchRequest (deref l_searchRequest))
                             if ((deref jexc) != 0:i64)
                                 break;
                             l_inventoryNode = (jm_createElement_1__hS (jm_getDoc_0 (deref l_viewDocumentInterface)) (InventoryData__sget_INVENTORY))
                             if ((deref jexc) != 0:i64)
                                 break;
-                            (jm_appendChild_1__hO (jm_getBaseNode_0 (deref l_viewDocumentInterface)) (deref l_inventoryNode))
+                            (jm_appendChild_1__hO__xNode (jm_getBaseNode_0 (deref l_viewDocumentInterface)) (deref l_inventoryNode))
                             if ((deref jexc) != 0:i64)
                                 break;
                             (jm_appendChild_1__hU (deref l_inventoryNode) (ModDomHelper__s_createNameValueNodes_3__hUSS (jm_getDoc_0 (deref l_viewDocumentInterface)) (SearchData__sget_PAGE) (jm_toString_0 (Integer__new_1 (ji ((deref l_currentPage) + 1:i64))))))
@@ -330,31 +330,31 @@ fn InventorySearchUtil__m_search_3__pOOO (this p_abeClientInformation p_searchRe
                 l_endPage = (ji ((deref l_MAXPAGES) - 1:i64))
                 _;
             local l_index : i64 = (deref l_startPage)
-            local jfirst_N82343 : bool = true
+            local jfirst_N83471 : bool = true
             loop ()
-                if (not (deref jfirst_N82343))
+                if (not (deref jfirst_N83471))
                     l_index = (ji ((deref l_index) + 1:i64))
                     _;
-                jfirst_N82343 = false
+                jfirst_N83471 = false
                 if (not (jt (jb ((deref l_index) <= (deref l_endPage)))))
                     break;
                 if (jt (jb ((deref l_index) <= (deref l_lastPage))))
                     local l_tempDocument : i64 = (jr_aget (deref l_documents) (deref l_index))
                     if ((deref jexc) != 0:i64)
                         break;
-                    (jm_appendChild_1__hU (jr_aget (deref l_inventoryNodes) (deref l_index)) (ModDomHelper__s_createNameValueNodes_3__hOSS (deref l_tempDocument) (SearchData__sget_TOTAL_NUMBER_PAGES) (jm_toString_0 (Integer__new_1 (ji ((deref l_lastPage) + 1:i64))))))
+                    (jm_appendChild_1__hU (jr_aget (deref l_inventoryNodes) (deref l_index)) (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String (deref l_tempDocument) (SearchData__sget_TOTAL_NUMBER_PAGES) (jm_toString_0 (Integer__new_1 (ji ((deref l_lastPage) + 1:i64))))))
                     if ((deref jexc) != 0:i64)
                         break;
-                    (jm_appendChild_1__hU (jr_aget (deref l_inventoryNodes) (deref l_index)) (ModDomHelper__s_createNameValueNodes_3__hOSS (deref l_tempDocument) (SearchData__sget_TOTAL_NUMBER_ITEMS) (jm_toString_0 (Integer__new_1 (deref l_numberOfResults)))))
+                    (jm_appendChild_1__hU (jr_aget (deref l_inventoryNodes) (deref l_index)) (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String (deref l_tempDocument) (SearchData__sget_TOTAL_NUMBER_ITEMS) (jm_toString_0 (Integer__new_1 (deref l_numberOfResults)))))
                     if ((deref jexc) != 0:i64)
                         break;
                     local l_pageIndex : i64 = 0:i64
-                    local jfirst_N82658 : bool = true
+                    local jfirst_N83786 : bool = true
                     loop ()
-                        if (not (deref jfirst_N82658))
+                        if (not (deref jfirst_N83786))
                             l_pageIndex = (ji ((deref l_pageIndex) + 1:i64))
                             _;
-                        jfirst_N82658 = false
+                        jfirst_N83786 = false
                         if (not (jt (jb ((deref l_pageIndex) <= (deref l_lastPage)))))
                             break;
                         (jm_delete_2__hII (deref l_stringBuffer) 0:i64 (jm_length_0 (deref l_stringBuffer)))
@@ -369,19 +369,19 @@ fn InventorySearchUtil__m_search_3__pOOO (this p_abeClientInformation p_searchRe
                                 if ((deref jexc) != 0:i64)
                                     break;
                                 _;
-                            (jm_appendChild_1__hU (jr_aget (deref l_inventoryNodes) (deref l_index)) (ModDomHelper__s_createNameValueNodes_4__hOSSS (deref l_tempDocument) (SearchData__sget_PAGE_INFO) (jr_strOfLong (deref l_pageIndex)) (jm_toString_0 (deref l_stringBuffer))))
+                            (jm_appendChild_1__hU (jr_aget (deref l_inventoryNodes) (deref l_index)) (ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String (deref l_tempDocument) (SearchData__sget_PAGE_INFO) (jr_strOfLong (deref l_pageIndex)) (jm_toString_0 (deref l_stringBuffer))))
                             if ((deref jexc) != 0:i64)
                                 break;
                             _;
                         else
-                            (jm_appendChild_1__hU (jr_aget (deref l_inventoryNodes) (deref l_index)) (ModDomHelper__s_createNameValueNodes_4__hOSSS (deref l_tempDocument) (SearchData__sget_PAGE_INFO) (jr_strOfLong (deref l_pageIndex)) (SearchData__sget_SEARCH)))
+                            (jm_appendChild_1__hU (jr_aget (deref l_inventoryNodes) (deref l_index)) (ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String (deref l_tempDocument) (SearchData__sget_PAGE_INFO) (jr_strOfLong (deref l_pageIndex)) (SearchData__sget_SEARCH)))
                             if ((deref jexc) != 0:i64)
                                 break;
                             _;
                         repeat;
                     if ((deref jexc) != 0:i64)
                         break;
-                    local l_success : i64 = (XmlDocumentHelper__s_toString_1__hO (deref l_tempDocument))
+                    local l_success : i64 = (XmlDocumentHelper__s_toString_1__hO__xDocument (deref l_tempDocument))
                     if ((deref jexc) != 0:i64)
                         break;
                     (jr_aset (deref l_productListingPages) (deref l_index) (jm_translate_1__hS (StoreTransformer__new_2 (deref l_abeClientInformation) (TransformInfoHttpSearch__new_1 (deref l_searchRequest))) (deref l_success)))
@@ -392,7 +392,7 @@ fn InventorySearchUtil__m_search_3__pOOO (this p_abeClientInformation p_searchRe
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jb ((deref l_savedPagesInRange) == 0:i64)))
-                local l_result : i64 = (jm_getNoResults_2__hOO this (deref l_viewDocumentInterface) (deref l_inventoryNode))
+                local l_result : i64 = (jm_getNoResults_2__hOO__xTransformDocumentInterface_Node this (deref l_viewDocumentInterface) (deref l_inventoryNode))
                 if ((deref jexc) != 0:i64)
                     break;
                 (jr_aset (deref l_productListingPages) 0:i64 (jm_translate_1__hS (StoreTransformer__new_2 (deref l_abeClientInformation) (TransformInfoHttpSearch__new_1 (deref l_searchRequest))) (deref l_result)))

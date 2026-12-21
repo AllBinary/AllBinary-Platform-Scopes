@@ -89,8 +89,8 @@ fn MineCountedPickedUpLayerInterfaceFactory__m_getTotal_0 (this)
     returning i64
     let this = (jI this)
     return 3:i64
-# jsig MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII i64 i64 i64 i64 i64 -> i64
-fn MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII (this p_hashtable p_x p_y p_z)
+# jsig MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int i64 i64 i64 i64 i64 -> i64
+fn MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int (this p_hashtable p_x p_y p_z)
     returning i64
     let this = (jI this)
     let p_hashtable = (jI p_hashtable)
@@ -101,10 +101,10 @@ fn MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII (this p_
     local l_x : i64 = p_x
     local l_y : i64 = p_y
     local l_z : i64 = p_z
-    local l_sourceLayerInterface : i64 = (jm_get_1__hO (deref l_hashtable) (jm_getAt_1__hI (MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory this) 0:i64))
+    local l_sourceLayerInterface : i64 = (jm_get_1__hO__xAny (deref l_hashtable) (jm_getAt_1__hI (MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory this) 0:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_angle : i64 = (jm_get_1__hO (deref l_hashtable) (jm_getAt_1__hI (MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory this) 1:i64))
+    local l_angle : i64 = (jm_get_1__hO__xAny (deref l_hashtable) (jm_getAt_1__hI (MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory this) 1:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_scoreableInterface : i64 = (deref l_sourceLayerInterface)

@@ -49,8 +49,8 @@ fn CustomCustomItem__new_3 (p_label p_backgroundBasicColor p_foregroundBasicColo
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CustomCustomItem__m_updateMeasurement_1__pO i64 i64 -> i64
-fn CustomCustomItem__m_updateMeasurement_1__pO (this p_graphics)
+# jsig CustomCustomItem__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn CustomCustomItem__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

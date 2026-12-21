@@ -106,7 +106,7 @@ fn RotationImageJPanel__m_initComponents_0 (this)
     local l_jPanel1Layout : i64 = (GroupLayout__new_1 (RotationImageJPanel__uget_jPanel1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO (RotationImageJPanel__uget_jPanel1 this) (deref l_jPanel1Layout))
+    (jm_setLayout_1__hO__xGroupLayout (RotationImageJPanel__uget_jPanel1 this) (deref l_jPanel1Layout))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setHorizontalGroup_1__hU (deref l_jPanel1Layout) (jm_add_3__hIII (jm_createParallelGroup_1__hU (deref l_jPanel1Layout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) 0:i64 436:i64 (Short__sget_MAX_VALUE)))
@@ -118,13 +118,13 @@ fn RotationImageJPanel__m_initComponents_0 (this)
     (jm_setText_1__hS (RotationImageJPanel__uget_generateJButton this) (jr_str "Generate"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (RotationImageJPanel__uget_generateJButton this) (RotationImageJPanel_3__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (RotationImageJPanel__uget_generateJButton this) (RotationImageJPanel_3__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setModel_1__hO (RotationImageJPanel__uget_totalAngleJComboBox this) (DefaultComboBoxModel__new_1 (do (let ja1 = (jr_newArray 4:i64)) (jr_aput ja1 0:i64 (jgetf_UP (RotationImageJPanel__uget_commonStrings this))) (jr_aput ja1 1:i64 (jgetf_DOWN (RotationImageJPanel__uget_commonStrings this))) (jr_aput ja1 2:i64 (jr_str "-90")) (jr_aput ja1 3:i64 (jr_str "90")) ja1)))
+    (jm_setModel_1__hO__xDefaultComboBoxModel (RotationImageJPanel__uget_totalAngleJComboBox this) (DefaultComboBoxModel__new_1 (do (let ja1 = (jr_newArray 4:i64)) (jr_aput ja1 0:i64 (jgetf_UP (RotationImageJPanel__uget_commonStrings this))) (jr_aput ja1 1:i64 (jgetf_DOWN (RotationImageJPanel__uget_commonStrings this))) (jr_aput ja1 2:i64 (jr_str "-90")) (jr_aput ja1 3:i64 (jr_str "90")) ja1)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (RotationImageJPanel__uget_totalAngleJComboBox this) (RotationImageJPanel_4__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (RotationImageJPanel__uget_totalAngleJComboBox this) (RotationImageJPanel_4__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (RotationImageJPanel__uget_jLabel3 this) (jr_str "Total Angle:"))
@@ -136,13 +136,13 @@ fn RotationImageJPanel__m_initComponents_0 (this)
     local l_jPanel2Layout : i64 = (GroupLayout__new_1 (RotationImageJPanel__uget_jPanel2 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO (RotationImageJPanel__uget_jPanel2 this) (deref l_jPanel2Layout))
+    (jm_setLayout_1__hO__xGroupLayout (RotationImageJPanel__uget_jPanel2 this) (deref l_jPanel2Layout))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setHorizontalGroup_1__hU (deref l_jPanel2Layout) (jm_add_1__hU (jm_createParallelGroup_1__hU (deref l_jPanel2Layout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (jm_addContainerGap_2__hUI (jm_add_1__hO (jm_addPreferredGap_1__hU (jm_add_1__hO (jm_addPreferredGap_1__hU (jm_add_4__hOUUU (jm_addPreferredGap_1__hU (jm_add_1__hO (jm_addPreferredGap_1__hU (jm_add_1__hO (jm_add_3__hIII (jm_createSequentialGroup_0 (deref l_jPanel2Layout)) 8:i64 8:i64 8:i64) (RotationImageJPanel__uget_jLabel1 this)) (jgetf_RELATED (jgetf_LayoutStyle (jgetf_layout (org__sget_jdesktop))))) (RotationImageJPanel__uget_jLabel3 this)) (jgetf_RELATED (jgetf_LayoutStyle (jgetf_layout (org__sget_jdesktop))))) (RotationImageJPanel__uget_totalAngleJComboBox this) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (jgetf_RELATED (jgetf_LayoutStyle (jgetf_layout (org__sget_jdesktop))))) (RotationImageJPanel__uget_writeOverOriginalJCheckBox this)) (jgetf_RELATED (jgetf_LayoutStyle (jgetf_layout (org__sget_jdesktop))))) (RotationImageJPanel__uget_generateJButton this)) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (Short__sget_MAX_VALUE))))
+    (jm_setHorizontalGroup_1__hU (deref l_jPanel2Layout) (jm_add_1__hU (jm_createParallelGroup_1__hU (deref l_jPanel2Layout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (jm_addContainerGap_2__hUI (jm_add_1__hO__xJButton (jm_addPreferredGap_1__hU (jm_add_1__hO__xJCheckBox (jm_addPreferredGap_1__hU (jm_add_4__hOUUU (jm_addPreferredGap_1__hU (jm_add_1__hO__xJLabel (jm_addPreferredGap_1__hU (jm_add_1__hO__xJLabel (jm_add_3__hIII (jm_createSequentialGroup_0 (deref l_jPanel2Layout)) 8:i64 8:i64 8:i64) (RotationImageJPanel__uget_jLabel1 this)) (jgetf_RELATED (jgetf_LayoutStyle (jgetf_layout (org__sget_jdesktop))))) (RotationImageJPanel__uget_jLabel3 this)) (jgetf_RELATED (jgetf_LayoutStyle (jgetf_layout (org__sget_jdesktop))))) (RotationImageJPanel__uget_totalAngleJComboBox this) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (jgetf_RELATED (jgetf_LayoutStyle (jgetf_layout (org__sget_jdesktop))))) (RotationImageJPanel__uget_writeOverOriginalJCheckBox this)) (jgetf_RELATED (jgetf_LayoutStyle (jgetf_layout (org__sget_jdesktop))))) (RotationImageJPanel__uget_generateJButton this)) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (Short__sget_MAX_VALUE))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setVerticalGroup_1__hU (deref l_jPanel2Layout) (jm_add_1__hU (jm_createParallelGroup_1__hU (deref l_jPanel2Layout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (jm_add_1__hO (jm_add_1__hO (jm_add_4__hOUUU (jm_add_1__hO (jm_add_1__hO (jm_createParallelGroup_1__hI (deref l_jPanel2Layout) (jgetf_BASELINE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (RotationImageJPanel__uget_jLabel1 this)) (RotationImageJPanel__uget_generateJButton this)) (RotationImageJPanel__uget_totalAngleJComboBox this) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (RotationImageJPanel__uget_jLabel3 this)) (RotationImageJPanel__uget_writeOverOriginalJCheckBox this))))
+    (jm_setVerticalGroup_1__hU (deref l_jPanel2Layout) (jm_add_1__hU (jm_createParallelGroup_1__hU (deref l_jPanel2Layout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (jm_add_1__hO__xJCheckBox (jm_add_1__hO__xJLabel (jm_add_4__hOUUU (jm_add_1__hO__xJButton (jm_add_1__hO__xJLabel (jm_createParallelGroup_1__hI (deref l_jPanel2Layout) (jgetf_BASELINE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (RotationImageJPanel__uget_jLabel1 this)) (RotationImageJPanel__uget_generateJButton this)) (RotationImageJPanel__uget_totalAngleJComboBox this) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_PREFERRED_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (RotationImageJPanel__uget_jLabel3 this)) (RotationImageJPanel__uget_writeOverOriginalJCheckBox this))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (RotationImageJPanel__uget_jLabel2 this) (jr_str "Results:"))
@@ -151,19 +151,19 @@ fn RotationImageJPanel__m_initComponents_0 (this)
     local l_jPanel3Layout : i64 = (GroupLayout__new_1 (RotationImageJPanel__uget_jPanel3 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO (RotationImageJPanel__uget_jPanel3 this) (deref l_jPanel3Layout))
+    (jm_setLayout_1__hO__xGroupLayout (RotationImageJPanel__uget_jPanel3 this) (deref l_jPanel3Layout))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setHorizontalGroup_1__hU (deref l_jPanel3Layout) (jm_add_1__hU (jm_createParallelGroup_1__hU (deref l_jPanel3Layout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (jm_addContainerGap_2__hII (jm_add_1__hO (jm_createSequentialGroup_0 (deref l_jPanel3Layout)) (RotationImageJPanel__uget_jLabel2 this)) 377:i64 (Short__sget_MAX_VALUE))))
+    (jm_setHorizontalGroup_1__hU (deref l_jPanel3Layout) (jm_add_1__hU (jm_createParallelGroup_1__hU (deref l_jPanel3Layout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (jm_addContainerGap_2__hII (jm_add_1__hO__xJLabel (jm_createSequentialGroup_0 (deref l_jPanel3Layout)) (RotationImageJPanel__uget_jLabel2 this)) 377:i64 (Short__sget_MAX_VALUE))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setVerticalGroup_1__hU (deref l_jPanel3Layout) (jm_add_1__hO (jm_createParallelGroup_1__hU (deref l_jPanel3Layout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (RotationImageJPanel__uget_jLabel2 this)))
+    (jm_setVerticalGroup_1__hU (deref l_jPanel3Layout) (jm_add_1__hO__xJLabel (jm_createParallelGroup_1__hU (deref l_jPanel3Layout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (RotationImageJPanel__uget_jLabel2 this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_layout : i64 = (GroupLayout__new_1 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO this (deref l_layout))
+    (jm_setLayout_1__hO__xGroupLayout this (deref l_layout))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setHorizontalGroup_1__hU (deref l_layout) (jm_add_4__hOUUI (jm_add_1__hU (jm_add_5__hUOUUI (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_LEADING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop))))) (jgetf_TRAILING (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (RotationImageJPanel__uget_jPanel2 this) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (Short__sget_MAX_VALUE)) (jm_addContainerGap_0 (jm_add_4__hOUUI (jm_addContainerGap_0 (jm_createSequentialGroup_0 (deref l_layout))) (RotationImageJPanel__uget_jPanel3 this) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (Short__sget_MAX_VALUE)))) (RotationImageJPanel__uget_jPanel1 this) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (jgetf_DEFAULT_SIZE (jgetf_GroupLayout (jgetf_layout (org__sget_jdesktop)))) (Short__sget_MAX_VALUE)))
@@ -173,8 +173,8 @@ fn RotationImageJPanel__m_initComponents_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RotationImageJPanel__m_generateJButtonActionPerformed_1__pO i64 i64 -> i64
-fn RotationImageJPanel__m_generateJButtonActionPerformed_1__pO (this p_evt)
+# jsig RotationImageJPanel__m_generateJButtonActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn RotationImageJPanel__m_generateJButtonActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -183,8 +183,8 @@ fn RotationImageJPanel__m_generateJButtonActionPerformed_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RotationImageJPanel__m_totalAngleJComboBoxActionPerformed_1__pO i64 i64 -> i64
-fn RotationImageJPanel__m_totalAngleJComboBoxActionPerformed_1__pO (this p_evt)
+# jsig RotationImageJPanel__m_totalAngleJComboBoxActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn RotationImageJPanel__m_totalAngleJComboBoxActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -195,16 +195,16 @@ fn RotationImageJPanel__m_getImageProcessorInput_0 (this)
     returning i64
     let this = (jI this)
     return (RotationImageJPanel__uget_imageProcessorInput this)
-# jsig RotationImageJPanel__m_setImageProcessorInput_1__pO i64 i64 -> i64
-fn RotationImageJPanel__m_setImageProcessorInput_1__pO (this p_imageProcessorInput)
+# jsig RotationImageJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput i64 i64 -> i64
+fn RotationImageJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput (this p_imageProcessorInput)
     returning i64
     let this = (jI this)
     let p_imageProcessorInput = (jI p_imageProcessorInput)
     local l_imageProcessorInput : i64 = p_imageProcessorInput
     (RotationImageJPanel__uset_imageProcessorInput this (deref l_imageProcessorInput))
     return 0:i64
-# jsig RotationImageJPanel__m_visit_3__pOSI i64 i64 i64 i64 -> i64
-fn RotationImageJPanel__m_visit_3__pOSI (this p_generatedBufferedImage p_name p_index)
+# jsig RotationImageJPanel__m_visit_3__pOSI__xBufferedImage_String_int i64 i64 i64 i64 -> i64
+fn RotationImageJPanel__m_visit_3__pOSI__xBufferedImage_String_int (this p_generatedBufferedImage p_name p_index)
     returning i64
     let this = (jI this)
     let p_generatedBufferedImage = (jI p_generatedBufferedImage)
@@ -234,7 +234,7 @@ fn RotationImageJPanel__m_visit_3__pOSI (this p_generatedBufferedImage p_name p_
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    local l_isWritten : i64 = (ImageIO__s_write_3__hOSO (RotationImageJPanel__uget_result this) (jgetf_PNG (RotationImageJPanel__uget_imageStrings this)) (deref l_file))
+    local l_isWritten : i64 = (ImageIO__s_write_3__hOSO__xRenderedImage_String_File (RotationImageJPanel__uget_result this) (jgetf_PNG (RotationImageJPanel__uget_imageStrings this)) (deref l_file))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_putF_3__hSOS (RotationImageJPanel__uget_logUtil this) (jr_concat (jr_concat (jr_concat (jr_str "File: ") (jr_strOf (deref l_file))) (jr_str " Wrote: ")) (jr_strOfBool (deref l_isWritten))) this (jgetf_RUN (RotationImageJPanel__uget_commonStrings this)))
@@ -316,8 +316,8 @@ fn RotationImageJPanel_2__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig RotationImageJPanel_2__m_paint_1__pO i64 i64 -> i64
-fn RotationImageJPanel_2__m_paint_1__pO (this p_graphics)
+# jsig RotationImageJPanel_2__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn RotationImageJPanel_2__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -353,13 +353,13 @@ fn RotationImageJPanel_3__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig RotationImageJPanel_3__m_actionPerformed_1__pO i64 i64 -> i64
-fn RotationImageJPanel_3__m_actionPerformed_1__pO (this p_evt)
+# jsig RotationImageJPanel_3__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn RotationImageJPanel_3__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (RotationImageJPanel_3__u_generateJButtonActionPerformed_1__hU this (deref l_evt))
+    (RotationImageJPanel_3__u_generateJButtonActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -388,13 +388,13 @@ fn RotationImageJPanel_4__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig RotationImageJPanel_4__m_actionPerformed_1__pO i64 i64 -> i64
-fn RotationImageJPanel_4__m_actionPerformed_1__pO (this p_evt)
+# jsig RotationImageJPanel_4__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn RotationImageJPanel_4__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (RotationImageJPanel_4__u_totalAngleJComboBoxActionPerformed_1__hU this (deref l_evt))
+    (RotationImageJPanel_4__u_totalAngleJComboBoxActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

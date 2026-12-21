@@ -68,8 +68,8 @@ fn ImageArrayRotationAnimationInfo__new_5 (p_imageArray p_angleIncrement p_total
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageArrayRotationAnimationInfo__m_setImageArray_1__pA i64 i64 -> i64
-fn ImageArrayRotationAnimationInfo__m_setImageArray_1__pA (this p_imageArray)
+# jsig ImageArrayRotationAnimationInfo__m_setImageArray_1__pA__xImageA i64 i64 -> i64
+fn ImageArrayRotationAnimationInfo__m_setImageArray_1__pA__xImageA (this p_imageArray)
     returning i64
     let this = (jI this)
     let p_imageArray = (jI p_imageArray)

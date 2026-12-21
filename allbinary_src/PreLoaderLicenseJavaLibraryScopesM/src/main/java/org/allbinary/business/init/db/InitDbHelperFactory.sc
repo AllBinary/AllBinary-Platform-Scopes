@@ -81,7 +81,7 @@ fn InitDbHelperFactory__s_getInstance_2__pOO (p_abeClientInformation p_databaseC
     (jr_aset (deref l_params) 0:i64 (deref l_databaseConnectionInfoInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_anyType : i64 = (jm_getInstance_4__hOSAA (AbeFactory__s_getInstance_0) (deref l_abeClientInformation) (InitDbHelperFactory__uget_CLASSNAME 0:i64) (deref l_classes) (deref l_params))
+    local l_anyType : i64 = (jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA (AbeFactory__s_getInstance_0) (deref l_abeClientInformation) (InitDbHelperFactory__uget_CLASSNAME 0:i64) (deref l_classes) (deref l_params))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_anyType)

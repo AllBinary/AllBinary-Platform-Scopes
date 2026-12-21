@@ -68,8 +68,8 @@ fn LapWidget__new_3 (p_location p_direction p_basicColor)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig LapWidget__m_update_1__pO i64 i64 -> i64
-fn LapWidget__m_update_1__pO (this p_lapInfo)
+# jsig LapWidget__m_update_1__pO__xLapInfo i64 i64 -> i64
+fn LapWidget__m_update_1__pO__xLapInfo (this p_lapInfo)
     returning i64
     let this = (jI this)
     let p_lapInfo = (jI p_lapInfo)
@@ -96,13 +96,13 @@ fn LapWidget__m_update_1__pO (this p_lapInfo)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig LapWidget__m_paint_1__pO i64 i64 -> i64
-fn LapWidget__m_paint_1__pO (this p_graphics)
+# jsig LapWidget__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn LapWidget__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (BasicHud__m_paintString_2__hOS this (deref l_graphics) (LapWidget__uget_string this))
+    (BasicHud__m_paintString_2__hOS__xGraphics_String this (deref l_graphics) (LapWidget__uget_string this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

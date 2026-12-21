@@ -71,16 +71,16 @@ fn SearchRequest__new_6 (p_storeFront p_searchParams p_xslFile p_contentType p_p
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig SearchRequest__m_setStoreFront_1__pO i64 i64 -> i64
-fn SearchRequest__m_setStoreFront_1__pO (this p_storeFront)
+# jsig SearchRequest__m_setStoreFront_1__pO__xStoreFrontInterface i64 i64 -> i64
+fn SearchRequest__m_setStoreFront_1__pO__xStoreFrontInterface (this p_storeFront)
     returning i64
     let this = (jI this)
     let p_storeFront = (jI p_storeFront)
     local l_storeFront : i64 = p_storeFront
     (SearchRequest__uset_storeFront this (deref l_storeFront))
     return 0:i64
-# jsig SearchRequest__m_setParams_1__pO i64 i64 -> i64
-fn SearchRequest__m_setParams_1__pO (this p_searchParams)
+# jsig SearchRequest__m_setParams_1__pO__xSearchParams i64 i64 -> i64
+fn SearchRequest__m_setParams_1__pO__xSearchParams (this p_searchParams)
     returning i64
     let this = (jI this)
     let p_searchParams = (jI p_searchParams)
@@ -136,8 +136,8 @@ fn SearchRequest__m_getContentType_0 (this)
     returning i64
     let this = (jI this)
     return (SearchRequest__uget_contentType this)
-# jsig SearchRequest__m_getFileBaseNameNode_1__pO i64 i64 -> i64
-fn SearchRequest__m_getFileBaseNameNode_1__pO (this p_document)
+# jsig SearchRequest__m_getFileBaseNameNode_1__pO__xDocument i64 i64 -> i64
+fn SearchRequest__m_getFileBaseNameNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)

@@ -66,7 +66,7 @@ fn NameSpaceRequestParam__init_2 (this p_nameSpace p_value)
     local l_sepTokenizer : i64 = (Tokenizer__new_1 (NameSpaceRequestParamData__sget_SEP))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_nameSpaceWithPropertiesVector : i64 = (jm_getTokensFromString_2__hSO (deref l_sepTokenizer) (deref l_packages) (BasicArrayListD__new_0))
+    local l_nameSpaceWithPropertiesVector : i64 = (jm_getTokensFromString_2__hSO__xString_BasicArrayListD (deref l_sepTokenizer) (deref l_packages) (BasicArrayListD__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_HTTPREQUEST (LogConfigTypeFactory__s_getInstance_0))))
@@ -93,7 +93,7 @@ fn NameSpaceRequestParam__init_2 (this p_nameSpace p_value)
             (jm_clear_0 (deref l_list))
             if ((deref jexc) != 0:i64)
                 break;
-            local l_nameSpaceAndPropertiesVector : i64 = (jm_getTokensFromString_2__hSO (deref l_nameSpaceAndPropertiesTokenizer) (deref l_nameSpaceWithProperties) (deref l_list))
+            local l_nameSpaceAndPropertiesVector : i64 = (jm_getTokensFromString_2__hSO__xString_BasicArrayList (deref l_nameSpaceAndPropertiesTokenizer) (deref l_nameSpaceWithProperties) (deref l_list))
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_HTTPREQUEST (LogConfigTypeFactory__s_getInstance_0))))
@@ -120,7 +120,7 @@ fn NameSpaceRequestParam__init_2 (this p_nameSpace p_value)
                     local l_packagePropertiesHashMap : i64 = (jm_generatePackagePropertiesHashMap_1__hS this (deref l_properties))
                     if ((deref jexc) != 0:i64)
                         break;
-                    (jm_put_2__hSO (NameSpaceRequestParam__uget_nameSpacePropertiesHashMap this) (jr_strOfLong (deref l_packageIndex)) (deref l_packagePropertiesHashMap))
+                    (jm_put_2__hSO__xString_HashMap (NameSpaceRequestParam__uget_nameSpacePropertiesHashMap this) (jr_strOfLong (deref l_packageIndex)) (deref l_packagePropertiesHashMap))
                     if ((deref jexc) != 0:i64)
                         break;
                     _;
@@ -200,7 +200,7 @@ fn NameSpaceRequestParam__m_generatePackagePropertiesHashMap_1__pS (this p_prope
     local l_packagePropertiesHashMap : i64 = (jm_createHashMap_0 (StdUtil__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_propertyVector : i64 = (jm_getTokensFromString_2__hSO (deref l_propertiesTokenizer) (deref l_properties) (BasicArrayListD__new_0))
+    local l_propertyVector : i64 = (jm_getTokensFromString_2__hSO__xString_BasicArrayListD (deref l_propertiesTokenizer) (deref l_properties) (BasicArrayListD__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_list : i64 = (BasicArrayListD__new_0)
@@ -221,7 +221,7 @@ fn NameSpaceRequestParam__m_generatePackagePropertiesHashMap_1__pS (this p_prope
             (jm_clear_0 (deref l_list))
             if ((deref jexc) != 0:i64)
                 break;
-            local l_propertyNameValueVector : i64 = (jm_getTokensFromString_2__hSO (deref l_propertyTokenizer) (deref l_property) (deref l_list))
+            local l_propertyNameValueVector : i64 = (jm_getTokensFromString_2__hSO__xString_BasicArrayList (deref l_propertyTokenizer) (deref l_property) (deref l_list))
             if ((deref jexc) != 0:i64)
                 break;
             local l_index2 : i64 = 0:i64

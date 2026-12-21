@@ -54,8 +54,8 @@ fn MiniBasketView__new_1 (p_transformInfoInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig MiniBasketView__m_toXmlNode_1__pO i64 i64 -> i64
-fn MiniBasketView__m_toXmlNode_1__pO (this p_document)
+# jsig MiniBasketView__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn MiniBasketView__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -73,7 +73,7 @@ fn MiniBasketView__m_toXmlNode_1__pO (this p_document)
         local l_totalNumberTextNode : i64 = (jm_createTextNode_1__hS (deref l_document) (jm_toString_0 (jm_getNumberOfItems_0 (deref l_basketInterface))))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hO (deref l_totalNumberNode) (deref l_totalNumberTextNode))
+        (jm_appendChild_1__hO__xNode (deref l_totalNumberNode) (deref l_totalNumberTextNode))
         if ((deref jexc) != 0:i64)
             break;
         local l_totalWeightNode : i64 = (jm_createElement_1__hS (deref l_document) (BasketData__sget_TOTALWEIGHT))
@@ -82,7 +82,7 @@ fn MiniBasketView__m_toXmlNode_1__pO (this p_document)
         local l_totalWeightTextNode : i64 = (jm_createTextNode_1__hS (deref l_document) (jm_toString_0 (jm_getTotalWeight_0 (deref l_basketInterface))))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hO (deref l_totalWeightNode) (deref l_totalWeightTextNode))
+        (jm_appendChild_1__hO__xNode (deref l_totalWeightNode) (deref l_totalWeightTextNode))
         if ((deref jexc) != 0:i64)
             break;
         local l_subTotalNode : i64 = (jm_createElement_1__hS (deref l_document) (BasketData__sget_SUBTOTAL))
@@ -91,16 +91,16 @@ fn MiniBasketView__m_toXmlNode_1__pO (this p_document)
         local l_subTotalTextNode : i64 = (jm_createTextNode_1__hS (deref l_document) (jm_toString_0 (jm_getSubTotal_0 (deref l_basketInterface))))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hO (deref l_subTotalNode) (deref l_subTotalTextNode))
+        (jm_appendChild_1__hO__xNode (deref l_subTotalNode) (deref l_subTotalTextNode))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hO (deref l_basketNode) (deref l_totalNumberNode))
+        (jm_appendChild_1__hO__xNode (deref l_basketNode) (deref l_totalNumberNode))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hO (deref l_basketNode) (deref l_totalWeightNode))
+        (jm_appendChild_1__hO__xNode (deref l_basketNode) (deref l_totalWeightNode))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hO (deref l_basketNode) (deref l_subTotalNode))
+        (jm_appendChild_1__hO__xNode (deref l_basketNode) (deref l_subTotalNode))
         if ((deref jexc) != 0:i64)
             break;
         return (deref l_basketNode)
@@ -123,7 +123,7 @@ fn MiniBasketView__m_toXmlNode_1__pO (this p_document)
 fn MiniBasketView__m_addDomNodeInterfaces_0 (this)
     returning i64
     let this = (jI this)
-    (jm_addDomNodeInterface_1__hO this this)
+    (jm_addDomNodeInterface_1__hO__xDomNodeInterface this this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

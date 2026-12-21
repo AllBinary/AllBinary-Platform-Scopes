@@ -44,7 +44,7 @@ fn TrackingEvent__init_1 (this p_allBinaryLayerInterface)
         return 0:i64
     (TrackingEvent__initFields this)
     if (jt (jb ((deref l_allBinaryLayerInterface) != (TrackingEventHandler__s_getInstance_0))))
-        (jm_setLayerInterface_1__hO this (deref l_allBinaryLayerInterface))
+        (jm_setLayerInterface_1__hO__xAllBinaryLayer this (deref l_allBinaryLayerInterface))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -59,13 +59,13 @@ fn TrackingEvent__new_1 (p_allBinaryLayerInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TrackingEvent__m_init_1__pO i64 i64 -> i64
-fn TrackingEvent__m_init_1__pO (this p_anyType)
+# jsig TrackingEvent__m_init_1__pO__xAny i64 i64 -> i64
+fn TrackingEvent__m_init_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
     local l_anyType : i64 = p_anyType
-    (jm_setSource_1__hO this (deref l_anyType))
+    (jm_setSource_1__hO__xAny this (deref l_anyType))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -74,16 +74,16 @@ fn TrackingEvent__m_getLayerInterface_0 (this)
     returning i64
     let this = (jI this)
     return (TrackingEvent__uget_layerInterface this)
-# jsig TrackingEvent__m_setLayerInterface_1__pO i64 i64 -> i64
-fn TrackingEvent__m_setLayerInterface_1__pO (this p_layerInterface)
+# jsig TrackingEvent__m_setLayerInterface_1__pO__xAllBinaryLayer i64 i64 -> i64
+fn TrackingEvent__m_setLayerInterface_1__pO__xAllBinaryLayer (this p_layerInterface)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)
     local l_layerInterface : i64 = p_layerInterface
     (TrackingEvent__uset_layerInterface this (deref l_layerInterface))
     return 0:i64
-# jsig TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO i64 i64 -> i64
-fn TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO (this p_layerInterface)
+# jsig TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer i64 i64 -> i64
+fn TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer (this p_layerInterface)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)

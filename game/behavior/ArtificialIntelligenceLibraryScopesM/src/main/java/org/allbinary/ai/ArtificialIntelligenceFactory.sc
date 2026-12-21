@@ -46,8 +46,8 @@ fn ArtificialIntelligenceFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ArtificialIntelligenceFactory__m_getInstance_1__pO i64 i64 -> i64
-fn ArtificialIntelligenceFactory__m_getInstance_1__pO (this p_anyType)
+# jsig ArtificialIntelligenceFactory__m_getInstance_1__pO__xAny i64 i64 -> i64
+fn ArtificialIntelligenceFactory__m_getInstance_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)

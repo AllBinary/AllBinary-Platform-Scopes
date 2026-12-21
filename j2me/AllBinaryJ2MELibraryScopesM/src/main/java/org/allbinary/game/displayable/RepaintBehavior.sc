@@ -72,15 +72,15 @@ fn RepaintBehavior__s_getInstance_0 ()
     returning i64
     (RepaintBehavior__clinit)
     return (RepaintBehavior__sget_instance)
-# jsig RepaintBehavior__m_repaint_1__pO i64 i64 -> i64
-fn RepaintBehavior__m_repaint_1__pO (this p_canvas)
+# jsig RepaintBehavior__m_repaint_1__pO__xCanvas i64 i64 -> i64
+fn RepaintBehavior__m_repaint_1__pO__xCanvas (this p_canvas)
     returning i64
     let this = (jI this)
     let p_canvas = (jI p_canvas)
     local l_canvas : i64 = p_canvas
     return 0:i64
-# jsig RepaintBehavior__m_onChangeRepaint_1__pO i64 i64 -> i64
-fn RepaintBehavior__m_onChangeRepaint_1__pO (this p_canvas)
+# jsig RepaintBehavior__m_onChangeRepaint_1__pO__xCanvas i64 i64 -> i64
+fn RepaintBehavior__m_onChangeRepaint_1__pO__xCanvas (this p_canvas)
     returning i64
     let this = (jI this)
     let p_canvas = (jI p_canvas)

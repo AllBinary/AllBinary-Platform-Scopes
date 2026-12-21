@@ -66,8 +66,8 @@ fn CustomMapGeneratorBaseFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CustomMapGeneratorBaseFactory__m_create_1__pO i64 i64 -> i64
-fn CustomMapGeneratorBaseFactory__m_create_1__pO (this p_raceTrackGeographicMap)
+# jsig CustomMapGeneratorBaseFactory__m_create_1__pO__xRaceTrackGeographicMap i64 i64 -> i64
+fn CustomMapGeneratorBaseFactory__m_create_1__pO__xRaceTrackGeographicMap (this p_raceTrackGeographicMap)
     returning i64
     let this = (jI this)
     let p_raceTrackGeographicMap = (jI p_raceTrackGeographicMap)

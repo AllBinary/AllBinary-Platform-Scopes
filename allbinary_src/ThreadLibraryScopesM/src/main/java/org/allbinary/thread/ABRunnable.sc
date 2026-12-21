@@ -50,8 +50,8 @@ fn ABRunnable__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ABRunnable__m_setThread_1__pO i64 i64 -> i64
-fn ABRunnable__m_setThread_1__pO (this p_thread)
+# jsig ABRunnable__m_setThread_1__pO__xThread i64 i64 -> i64
+fn ABRunnable__m_setThread_1__pO__xThread (this p_thread)
     returning i64
     let this = (jI this)
     let p_thread = (jI p_thread)

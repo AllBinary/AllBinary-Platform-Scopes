@@ -52,8 +52,8 @@ fn TenderType__new_1 (p_name)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TenderType__m_isEqual_1__pO i64 i64 -> i64
-fn TenderType__m_isEqual_1__pO (this p_tenderType)
+# jsig TenderType__m_isEqual_1__pO__xTenderType i64 i64 -> i64
+fn TenderType__m_isEqual_1__pO__xTenderType (this p_tenderType)
     returning i64
     let this = (jI this)
     let p_tenderType = (jI p_tenderType)

@@ -79,14 +79,14 @@ fn UpKeyEventHandlerBase__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig UpKeyEventHandlerBase__m_addListener_1__pO i64 i64 -> i64
-fn UpKeyEventHandlerBase__m_addListener_1__pO (this p_playerGameInput)
+# jsig UpKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput i64 i64 -> i64
+fn UpKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput (this p_playerGameInput)
     returning i64
     let this = (jI this)
     let p_playerGameInput = (jI p_playerGameInput)
     local l_playerGameInput : i64 = p_playerGameInput
-    if (jt (jnot (jm_contains_1__hO (UpKeyEventHandlerBase__uget_list this) (deref l_playerGameInput))))
-        (jm_add_1__hO (UpKeyEventHandlerBase__uget_list this) (deref l_playerGameInput))
+    if (jt (jnot (jm_contains_1__hO__xPlayerGameInput (UpKeyEventHandlerBase__uget_list this) (deref l_playerGameInput))))
+        (jm_add_1__hO__xPlayerGameInput (UpKeyEventHandlerBase__uget_list this) (deref l_playerGameInput))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -102,34 +102,34 @@ fn UpKeyEventHandlerBase__m_removeAllListeners_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO i64 i64 -> i64
-fn UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO (this p_eventListenerInterface)
+# jsig UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface i64 i64 -> i64
+fn UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface (this p_eventListenerInterface)
     returning i64
     let this = (jI this)
     let p_eventListenerInterface = (jI p_eventListenerInterface)
     local l_eventListenerInterface : i64 = p_eventListenerInterface
-    (jm_remove_1__hO (UpKeyEventHandlerBase__uget_list this) (deref l_eventListenerInterface))
+    (jm_remove_1__hO__xEventListenerInterface (UpKeyEventHandlerBase__uget_list this) (deref l_eventListenerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (BasicEventHandler__m_removeListenerSingleThreaded_1__hO this (deref l_eventListenerInterface))
+    (BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface this (deref l_eventListenerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig UpKeyEventHandlerBase__m_removeListener_1__pO i64 i64 -> i64
-fn UpKeyEventHandlerBase__m_removeListener_1__pO (this p_eventListenerInterface)
+# jsig UpKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface i64 i64 -> i64
+fn UpKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface (this p_eventListenerInterface)
     returning i64
     let this = (jI this)
     let p_eventListenerInterface = (jI p_eventListenerInterface)
     local l_eventListenerInterface : i64 = p_eventListenerInterface
-    (jm_remove_1__hO (UpKeyEventHandlerBase__uget_list this) (deref l_eventListenerInterface))
+    (jm_remove_1__hO__xEventListenerInterface (UpKeyEventHandlerBase__uget_list this) (deref l_eventListenerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (BasicEventHandler__m_removeListener_1__hO this (deref l_eventListenerInterface))
+    (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface this (deref l_eventListenerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig UpKeyEventHandlerBase__m_fireEventForInteger_1__pO i64 i64 -> i64
-fn UpKeyEventHandlerBase__m_fireEventForInteger_1__pO (this p_eventObject)
+# jsig UpKeyEventHandlerBase__m_fireEventForInteger_1__pO__xInteger i64 i64 -> i64
+fn UpKeyEventHandlerBase__m_fireEventForInteger_1__pO__xInteger (this p_eventObject)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
@@ -144,7 +144,7 @@ fn UpKeyEventHandlerBase__m_fireEventForInteger_1__pO (this p_eventObject)
             local l_playerGameInput : i64 = (jr_aget (jgetf_objectArray (UpKeyEventHandlerBase__uget_list this)) (deref l_index))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_onUpKeyEvent_1__hO (deref l_playerGameInput) (deref l_eventObject))
+            (jm_onUpKeyEvent_1__hO__xInteger (deref l_playerGameInput) (deref l_eventObject))
             if ((deref jexc) != 0:i64)
                 break;
             break;
@@ -168,7 +168,7 @@ fn UpKeyEventHandlerBase__m_fireEventForInteger_1__pO (this p_eventObject)
                 l_eventListenerInterface = (jm_get_1__hI (UpKeyEventHandlerBase__uget_eventListenerInterfaceList this) (deref l_index))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_processForInteger_2__hOO this (deref l_eventObject) (deref l_eventListenerInterface))
+                (jm_processForInteger_2__hOO__xInteger_EventListenerInterface this (deref l_eventObject) (deref l_eventListenerInterface))
                 if ((deref jexc) != 0:i64)
                     break;
                 break;
@@ -188,8 +188,8 @@ fn UpKeyEventHandlerBase__m_fireEventForInteger_1__pO (this p_eventObject)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig UpKeyEventHandlerBase__m_processForInteger_2__pOO i64 i64 i64 -> i64
-fn UpKeyEventHandlerBase__m_processForInteger_2__pOO (this p_eventObject p_eventListenerInterface)
+# jsig UpKeyEventHandlerBase__m_processForInteger_2__pOO__xInteger_EventListenerInterface i64 i64 i64 -> i64
+fn UpKeyEventHandlerBase__m_processForInteger_2__pOO__xInteger_EventListenerInterface (this p_eventObject p_eventListenerInterface)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
@@ -197,7 +197,7 @@ fn UpKeyEventHandlerBase__m_processForInteger_2__pOO (this p_eventObject p_event
     local l_eventObject : i64 = p_eventObject
     local l_eventListenerInterface : i64 = p_eventListenerInterface
     local l_upKeyEventListenerInterface : i64 = (deref l_eventListenerInterface)
-    (jm_onUpKeyEvent_1__hO (deref l_upKeyEventListenerInterface) (deref l_eventObject))
+    (jm_onUpKeyEvent_1__hO__xInteger (deref l_upKeyEventListenerInterface) (deref l_eventObject))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

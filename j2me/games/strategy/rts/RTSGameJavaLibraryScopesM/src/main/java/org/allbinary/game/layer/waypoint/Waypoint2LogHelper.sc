@@ -65,8 +65,8 @@ fn Waypoint2LogHelper__s_getInstance_0 ()
     returning i64
     (Waypoint2LogHelper__clinit)
     return (Waypoint2LogHelper__sget_instance)
-# jsig Waypoint2LogHelper__m_initRange_3__pOII i64 i64 i64 i64 -> i64
-fn Waypoint2LogHelper__m_initRange_3__pOII (this p_associatedAdvancedRTSGameLayer p_closeRange p_sensorRange)
+# jsig Waypoint2LogHelper__m_initRange_3__pOII__xPathFindingLayerInterface_int_int i64 i64 i64 i64 -> i64
+fn Waypoint2LogHelper__m_initRange_3__pOII__xPathFindingLayerInterface_int_int (this p_associatedAdvancedRTSGameLayer p_closeRange p_sensorRange)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -76,8 +76,8 @@ fn Waypoint2LogHelper__m_initRange_3__pOII (this p_associatedAdvancedRTSGameLaye
     local l_closeRange : i64 = p_closeRange
     local l_sensorRange : i64 = p_sensorRange
     return 0:i64
-# jsig Waypoint2LogHelper__m_processPossibleTarget_6__pOOOIZZ i64 i64 i64 i64 i64 i64 i64 -> i64
-fn Waypoint2LogHelper__m_processPossibleTarget_6__pOOOIZZ (this p_associatedAdvancedRTSGameLayer p_unitWaypointBehavior2 p_layerInterface p_anotherTargetDistance p_isShorterThanCurrentTargetDistance p_isCurrentTargetDestroyed)
+# jsig Waypoint2LogHelper__m_processPossibleTarget_6__pOOOIZZ__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int_boolean_boolean i64 i64 i64 i64 i64 i64 i64 -> i64
+fn Waypoint2LogHelper__m_processPossibleTarget_6__pOOOIZZ__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int_boolean_boolean (this p_associatedAdvancedRTSGameLayer p_unitWaypointBehavior2 p_layerInterface p_anotherTargetDistance p_isShorterThanCurrentTargetDistance p_isCurrentTargetDestroyed)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -93,8 +93,8 @@ fn Waypoint2LogHelper__m_processPossibleTarget_6__pOOOIZZ (this p_associatedAdva
     local l_isShorterThanCurrentTargetDistance : i64 = p_isShorterThanCurrentTargetDistance
     local l_isCurrentTargetDestroyed : i64 = p_isCurrentTargetDestroyed
     return 0:i64
-# jsig Waypoint2LogHelper__m_processSetTarget_4__pOOOI i64 i64 i64 i64 i64 -> i64
-fn Waypoint2LogHelper__m_processSetTarget_4__pOOOI (this p_associatedAdvancedRTSGameLayer p_unitWaypointBehavior2 p_layerInterface p_anotherTargetDistance)
+# jsig Waypoint2LogHelper__m_processSetTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int i64 i64 i64 i64 i64 -> i64
+fn Waypoint2LogHelper__m_processSetTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int (this p_associatedAdvancedRTSGameLayer p_unitWaypointBehavior2 p_layerInterface p_anotherTargetDistance)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -106,8 +106,8 @@ fn Waypoint2LogHelper__m_processSetTarget_4__pOOOI (this p_associatedAdvancedRTS
     local l_layerInterface : i64 = p_layerInterface
     local l_anotherTargetDistance : i64 = p_anotherTargetDistance
     return 0:i64
-# jsig Waypoint2LogHelper__m_processPossibleTargetCloser_4__pOOOI i64 i64 i64 i64 i64 -> i64
-fn Waypoint2LogHelper__m_processPossibleTargetCloser_4__pOOOI (this p_associatedAdvancedRTSGameLayer p_unitWaypointBehavior2 p_layerInterface p_anotherTargetDistance)
+# jsig Waypoint2LogHelper__m_processPossibleTargetCloser_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int i64 i64 i64 i64 i64 -> i64
+fn Waypoint2LogHelper__m_processPossibleTargetCloser_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int (this p_associatedAdvancedRTSGameLayer p_unitWaypointBehavior2 p_layerInterface p_anotherTargetDistance)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -119,8 +119,8 @@ fn Waypoint2LogHelper__m_processPossibleTargetCloser_4__pOOOI (this p_associated
     local l_layerInterface : i64 = p_layerInterface
     local l_anotherTargetDistance : i64 = p_anotherTargetDistance
     return 0:i64
-# jsig Waypoint2LogHelper__m_setTarget_4__pOOOI i64 i64 i64 i64 i64 -> i64
-fn Waypoint2LogHelper__m_setTarget_4__pOOOI (this p_associatedAdvancedRTSGameLayer p_unitWaypointBehavior2 p_layerInterface p_anotherTargetDistance)
+# jsig Waypoint2LogHelper__m_setTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int i64 i64 i64 i64 i64 -> i64
+fn Waypoint2LogHelper__m_setTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int (this p_associatedAdvancedRTSGameLayer p_unitWaypointBehavior2 p_layerInterface p_anotherTargetDistance)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -132,15 +132,15 @@ fn Waypoint2LogHelper__m_setTarget_4__pOOOI (this p_associatedAdvancedRTSGameLay
     local l_layerInterface : i64 = p_layerInterface
     local l_anotherTargetDistance : i64 = p_anotherTargetDistance
     return 0:i64
-# jsig Waypoint2LogHelper__m_setTargetPath_1__pO i64 i64 -> i64
-fn Waypoint2LogHelper__m_setTargetPath_1__pO (this p_associatedAdvancedRTSGameLayer)
+# jsig Waypoint2LogHelper__m_setTargetPath_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn Waypoint2LogHelper__m_setTargetPath_1__pO__xPathFindingLayerInterface (this p_associatedAdvancedRTSGameLayer)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
     local l_associatedAdvancedRTSGameLayer : i64 = p_associatedAdvancedRTSGameLayer
     return 0:i64
-# jsig Waypoint2LogHelper__m_setTargetPathIgnoreNewPath_2__pOO i64 i64 i64 -> i64
-fn Waypoint2LogHelper__m_setTargetPathIgnoreNewPath_2__pOO (this p_associatedAdvancedRTSGameLayer p_unitWaypointBehavior2)
+# jsig Waypoint2LogHelper__m_setTargetPathIgnoreNewPath_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase i64 i64 i64 -> i64
+fn Waypoint2LogHelper__m_setTargetPathIgnoreNewPath_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase (this p_associatedAdvancedRTSGameLayer p_unitWaypointBehavior2)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -148,8 +148,8 @@ fn Waypoint2LogHelper__m_setTargetPathIgnoreNewPath_2__pOO (this p_associatedAdv
     local l_associatedAdvancedRTSGameLayer : i64 = p_associatedAdvancedRTSGameLayer
     local l_unitWaypointBehavior2 : i64 = p_unitWaypointBehavior2
     return 0:i64
-# jsig Waypoint2LogHelper__m_processWaypoint_4__pOOOI i64 i64 i64 i64 i64 -> i64
-fn Waypoint2LogHelper__m_processWaypoint_4__pOOOI (this p_associatedAdvancedRTSGameLayer p_unitWaypointBehavior2 p_targetLayer p_size)
+# jsig Waypoint2LogHelper__m_processWaypoint_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int i64 i64 i64 i64 i64 -> i64
+fn Waypoint2LogHelper__m_processWaypoint_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int (this p_associatedAdvancedRTSGameLayer p_unitWaypointBehavior2 p_targetLayer p_size)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -161,8 +161,8 @@ fn Waypoint2LogHelper__m_processWaypoint_4__pOOOI (this p_associatedAdvancedRTSG
     local l_targetLayer : i64 = p_targetLayer
     local l_size : i64 = p_size
     return 0:i64
-# jsig Waypoint2LogHelper__m_processWaypointTracked_2__pOO i64 i64 i64 -> i64
-fn Waypoint2LogHelper__m_processWaypointTracked_2__pOO (this p_associatedAdvancedRTSGameLayer p_unitWaypointBehavior2)
+# jsig Waypoint2LogHelper__m_processWaypointTracked_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase i64 i64 i64 -> i64
+fn Waypoint2LogHelper__m_processWaypointTracked_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase (this p_associatedAdvancedRTSGameLayer p_unitWaypointBehavior2)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -170,8 +170,8 @@ fn Waypoint2LogHelper__m_processWaypointTracked_2__pOO (this p_associatedAdvance
     local l_associatedAdvancedRTSGameLayer : i64 = p_associatedAdvancedRTSGameLayer
     local l_unitWaypointBehavior2 : i64 = p_unitWaypointBehavior2
     return 0:i64
-# jsig Waypoint2LogHelper__m_processWaypointTrackedVisit_2__pOO i64 i64 i64 -> i64
-fn Waypoint2LogHelper__m_processWaypointTrackedVisit_2__pOO (this p_associatedAdvancedRTSGameLayer p_geographicMapCellPosition)
+# jsig Waypoint2LogHelper__m_processWaypointTrackedVisit_2__pOO__xPathFindingLayerInterface_GeographicMapCellPosition i64 i64 i64 -> i64
+fn Waypoint2LogHelper__m_processWaypointTrackedVisit_2__pOO__xPathFindingLayerInterface_GeographicMapCellPosition (this p_associatedAdvancedRTSGameLayer p_geographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -179,8 +179,8 @@ fn Waypoint2LogHelper__m_processWaypointTrackedVisit_2__pOO (this p_associatedAd
     local l_associatedAdvancedRTSGameLayer : i64 = p_associatedAdvancedRTSGameLayer
     local l_geographicMapCellPosition : i64 = p_geographicMapCellPosition
     return 0:i64
-# jsig Waypoint2LogHelper__m_processWaypointTrackedWithoutProgress_2__pOS i64 i64 i64 -> i64
-fn Waypoint2LogHelper__m_processWaypointTrackedWithoutProgress_2__pOS (this p_associatedAdvancedRTSGameLayer p_reason)
+# jsig Waypoint2LogHelper__m_processWaypointTrackedWithoutProgress_2__pOS__xPathFindingLayerInterface_String i64 i64 i64 -> i64
+fn Waypoint2LogHelper__m_processWaypointTrackedWithoutProgress_2__pOS__xPathFindingLayerInterface_String (this p_associatedAdvancedRTSGameLayer p_reason)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -188,33 +188,22 @@ fn Waypoint2LogHelper__m_processWaypointTrackedWithoutProgress_2__pOS (this p_as
     local l_associatedAdvancedRTSGameLayer : i64 = p_associatedAdvancedRTSGameLayer
     local l_reason : i64 = p_reason
     return 0:i64
-# jsig Waypoint2LogHelper__m_wander_1__pO i64 i64 -> i64
-fn Waypoint2LogHelper__m_wander_1__pO (this p_associatedAdvancedRTSGameLayer)
+# jsig Waypoint2LogHelper__m_wander_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn Waypoint2LogHelper__m_wander_1__pO__xPathFindingLayerInterface (this p_associatedAdvancedRTSGameLayer)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
     local l_associatedAdvancedRTSGameLayer : i64 = p_associatedAdvancedRTSGameLayer
     return 0:i64
-# jsig Waypoint2LogHelper__m_targetDestroyed_1__pO i64 i64 -> i64
-fn Waypoint2LogHelper__m_targetDestroyed_1__pO (this p_associatedAdvancedRTSGameLayer)
+# jsig Waypoint2LogHelper__m_targetDestroyed_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn Waypoint2LogHelper__m_targetDestroyed_1__pO__xPathFindingLayerInterface (this p_associatedAdvancedRTSGameLayer)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
     local l_associatedAdvancedRTSGameLayer : i64 = p_associatedAdvancedRTSGameLayer
     return 0:i64
-# jsig Waypoint2LogHelper__m_processTargeting_3__pOII i64 i64 i64 i64 -> i64
-fn Waypoint2LogHelper__m_processTargeting_3__pOII (this p_associatedAdvancedRTSGameLayer p_dx p_dy)
-    returning i64
-    let this = (jI this)
-    let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
-    let p_dx = (jI p_dx)
-    let p_dy = (jI p_dy)
-    local l_associatedAdvancedRTSGameLayer : i64 = p_associatedAdvancedRTSGameLayer
-    local l_dx : i64 = p_dx
-    local l_dy : i64 = p_dy
-    return 0:i64
-# jsig Waypoint2LogHelper__m_processTargetingNonWayPoint_3__pOII i64 i64 i64 i64 -> i64
-fn Waypoint2LogHelper__m_processTargetingNonWayPoint_3__pOII (this p_associatedAdvancedRTSGameLayer p_dx p_dy)
+# jsig Waypoint2LogHelper__m_processTargeting_3__pOII__xPathFindingLayerInterface_int_int i64 i64 i64 i64 -> i64
+fn Waypoint2LogHelper__m_processTargeting_3__pOII__xPathFindingLayerInterface_int_int (this p_associatedAdvancedRTSGameLayer p_dx p_dy)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -224,8 +213,19 @@ fn Waypoint2LogHelper__m_processTargetingNonWayPoint_3__pOII (this p_associatedA
     local l_dx : i64 = p_dx
     local l_dy : i64 = p_dy
     return 0:i64
-# jsig Waypoint2LogHelper__m_removeWaypoint_4__pOOOS i64 i64 i64 i64 i64 -> i64
-fn Waypoint2LogHelper__m_removeWaypoint_4__pOOOS (this p_associatedAdvancedRTSGameLayer p_unitWaypointBehavior2 p_waypointLayer p_reason)
+# jsig Waypoint2LogHelper__m_processTargetingNonWayPoint_3__pOII__xPathFindingLayerInterface_int_int i64 i64 i64 i64 -> i64
+fn Waypoint2LogHelper__m_processTargetingNonWayPoint_3__pOII__xPathFindingLayerInterface_int_int (this p_associatedAdvancedRTSGameLayer p_dx p_dy)
+    returning i64
+    let this = (jI this)
+    let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
+    let p_dx = (jI p_dx)
+    let p_dy = (jI p_dy)
+    local l_associatedAdvancedRTSGameLayer : i64 = p_associatedAdvancedRTSGameLayer
+    local l_dx : i64 = p_dx
+    local l_dy : i64 = p_dy
+    return 0:i64
+# jsig Waypoint2LogHelper__m_removeWaypoint_4__pOOOS__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_String i64 i64 i64 i64 i64 -> i64
+fn Waypoint2LogHelper__m_removeWaypoint_4__pOOOS__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_String (this p_associatedAdvancedRTSGameLayer p_unitWaypointBehavior2 p_waypointLayer p_reason)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -237,8 +237,8 @@ fn Waypoint2LogHelper__m_removeWaypoint_4__pOOOS (this p_associatedAdvancedRTSGa
     local l_waypointLayer : i64 = p_waypointLayer
     local l_reason : i64 = p_reason
     return 0:i64
-# jsig Waypoint2LogHelper__m_removeWaypointList_3__pOOO i64 i64 i64 i64 -> i64
-fn Waypoint2LogHelper__m_removeWaypointList_3__pOOO (this p_associatedAdvancedRTSGameLayer p_unitWaypointBehavior2 p_list)
+# jsig Waypoint2LogHelper__m_removeWaypointList_3__pOOO__xPathFindingLayerInterface_WaypointBehaviorBase_BasicArrayList i64 i64 i64 i64 -> i64
+fn Waypoint2LogHelper__m_removeWaypointList_3__pOOO__xPathFindingLayerInterface_WaypointBehaviorBase_BasicArrayList (this p_associatedAdvancedRTSGameLayer p_unitWaypointBehavior2 p_list)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -248,22 +248,22 @@ fn Waypoint2LogHelper__m_removeWaypointList_3__pOOO (this p_associatedAdvancedRT
     local l_unitWaypointBehavior2 : i64 = p_unitWaypointBehavior2
     local l_list : i64 = p_list
     return 0:i64
-# jsig Waypoint2LogHelper__m_removeWaypointClear_1__pO i64 i64 -> i64
-fn Waypoint2LogHelper__m_removeWaypointClear_1__pO (this p_associatedAdvancedRTSGameLayer)
+# jsig Waypoint2LogHelper__m_removeWaypointClear_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn Waypoint2LogHelper__m_removeWaypointClear_1__pO__xPathFindingLayerInterface (this p_associatedAdvancedRTSGameLayer)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
     local l_associatedAdvancedRTSGameLayer : i64 = p_associatedAdvancedRTSGameLayer
     return 0:i64
-# jsig Waypoint2LogHelper__m_clearTarget_1__pO i64 i64 -> i64
-fn Waypoint2LogHelper__m_clearTarget_1__pO (this p_associatedAdvancedRTSGameLayer)
+# jsig Waypoint2LogHelper__m_clearTarget_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn Waypoint2LogHelper__m_clearTarget_1__pO__xPathFindingLayerInterface (this p_associatedAdvancedRTSGameLayer)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
     local l_associatedAdvancedRTSGameLayer : i64 = p_associatedAdvancedRTSGameLayer
     return 0:i64
-# jsig Waypoint2LogHelper__m_addWaypointFromUser_2__pOO i64 i64 i64 -> i64
-fn Waypoint2LogHelper__m_addWaypointFromUser_2__pOO (this p_associatedAdvancedRTSGameLayer p_advancedRTSGameLayer)
+# jsig Waypoint2LogHelper__m_addWaypointFromUser_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface i64 i64 i64 -> i64
+fn Waypoint2LogHelper__m_addWaypointFromUser_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface (this p_associatedAdvancedRTSGameLayer p_advancedRTSGameLayer)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)
@@ -271,8 +271,8 @@ fn Waypoint2LogHelper__m_addWaypointFromUser_2__pOO (this p_associatedAdvancedRT
     local l_associatedAdvancedRTSGameLayer : i64 = p_associatedAdvancedRTSGameLayer
     local l_advancedRTSGameLayer : i64 = p_advancedRTSGameLayer
     return 0:i64
-# jsig Waypoint2LogHelper__m_targetMovedSoRetarget_1__pO i64 i64 -> i64
-fn Waypoint2LogHelper__m_targetMovedSoRetarget_1__pO (this p_associatedAdvancedRTSGameLayer)
+# jsig Waypoint2LogHelper__m_targetMovedSoRetarget_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn Waypoint2LogHelper__m_targetMovedSoRetarget_1__pO__xPathFindingLayerInterface (this p_associatedAdvancedRTSGameLayer)
     returning i64
     let this = (jI this)
     let p_associatedAdvancedRTSGameLayer = (jI p_associatedAdvancedRTSGameLayer)

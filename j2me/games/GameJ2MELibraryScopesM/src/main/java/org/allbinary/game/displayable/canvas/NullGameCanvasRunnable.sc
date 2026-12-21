@@ -111,8 +111,8 @@ fn NullGameCanvasRunnable__m_isGameOver_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig NullGameCanvasRunnable__m_initCommands_1__pO i64 i64 -> i64
-fn NullGameCanvasRunnable__m_initCommands_1__pO (this p_cmdListener)
+# jsig NullGameCanvasRunnable__m_initCommands_1__pO__xCommandListener i64 i64 -> i64
+fn NullGameCanvasRunnable__m_initCommands_1__pO__xCommandListener (this p_cmdListener)
     returning i64
     let this = (jI this)
     let p_cmdListener = (jI p_cmdListener)
@@ -128,8 +128,8 @@ fn NullGameCanvasRunnable__m_getLoadStateHashtable_0 (this)
     returning i64
     let this = (jI this)
     return (jgetf_NULL_TABLE (StdUtil__s_getInstance_0))
-# jsig NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO i64 i64 -> i64
-fn NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO (this p_hashtable)
+# jsig NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO__xABHashtable i64 i64 -> i64
+fn NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO__xABHashtable (this p_hashtable)
     returning i64
     let this = (jI this)
     let p_hashtable = (jI p_hashtable)
@@ -140,8 +140,8 @@ fn NullGameCanvasRunnable__m_getType_0 (this)
     returning i64
     let this = (jI this)
     return -1:i64
-# jsig NullGameCanvasRunnable__m_setGameState_1__pO i64 i64 -> i64
-fn NullGameCanvasRunnable__m_setGameState_1__pO (this p_gameState)
+# jsig NullGameCanvasRunnable__m_setGameState_1__pO__xGameState i64 i64 -> i64
+fn NullGameCanvasRunnable__m_setGameState_1__pO__xGameState (this p_gameState)
     returning i64
     let this = (jI this)
     let p_gameState = (jI p_gameState)
@@ -152,22 +152,22 @@ fn NullGameCanvasRunnable__m_getGameState_0 (this)
     returning i64
     let this = (jI this)
     return (jgetf_NO_GAME_STATE (NullGameCanvasRunnable__uget_gameStateFactory this))
-# jsig NullGameCanvasRunnable__m_itemStateChanged_1__pO i64 i64 -> i64
-fn NullGameCanvasRunnable__m_itemStateChanged_1__pO (this p_item)
+# jsig NullGameCanvasRunnable__m_itemStateChanged_1__pO__xLcduiItem i64 i64 -> i64
+fn NullGameCanvasRunnable__m_itemStateChanged_1__pO__xLcduiItem (this p_item)
     returning i64
     let this = (jI this)
     let p_item = (jI p_item)
     local l_item : i64 = p_item
     return 0:i64
-# jsig NullGameCanvasRunnable__m_paint_1__pO i64 i64 -> i64
-fn NullGameCanvasRunnable__m_paint_1__pO (this p_graphics)
+# jsig NullGameCanvasRunnable__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn NullGameCanvasRunnable__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
     return 0:i64
-# jsig NullGameCanvasRunnable__m_paintThreed_1__pO i64 i64 -> i64
-fn NullGameCanvasRunnable__m_paintThreed_1__pO (this p_graphics)
+# jsig NullGameCanvasRunnable__m_paintThreed_1__pO__xGraphics i64 i64 -> i64
+fn NullGameCanvasRunnable__m_paintThreed_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -185,8 +185,8 @@ fn NullGameCanvasRunnable__m_setRunning_1__pZ (this p_isRunning)
     let p_isRunning = (jI p_isRunning)
     local l_isRunning : i64 = p_isRunning
     return 0:i64
-# jsig NullGameCanvasRunnable__m_setThread_1__pO i64 i64 -> i64
-fn NullGameCanvasRunnable__m_setThread_1__pO (this p_thread)
+# jsig NullGameCanvasRunnable__m_setThread_1__pO__xThread i64 i64 -> i64
+fn NullGameCanvasRunnable__m_setThread_1__pO__xThread (this p_thread)
     returning i64
     let this = (jI this)
     let p_thread = (jI p_thread)

@@ -108,8 +108,8 @@ fn GeographicMapCellTypeFactory__m_getEmptyType_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GeographicMapCellTypeFactory__m_isPath_1__pO i64 i64 -> i64
-fn GeographicMapCellTypeFactory__m_isPath_1__pO (this p_cellType)
+# jsig GeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType i64 i64 -> i64
+fn GeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType (this p_cellType)
     returning i64
     let this = (jI this)
     let p_cellType = (jI p_cellType)

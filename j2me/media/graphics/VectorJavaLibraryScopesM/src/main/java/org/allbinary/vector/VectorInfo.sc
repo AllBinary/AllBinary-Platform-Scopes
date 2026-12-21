@@ -95,8 +95,8 @@ fn VectorInfo__m_getPoints_0 (this)
     returning i64
     let this = (jI this)
     return (VectorInfo__uget_points this)
-# jsig VectorInfo__m_setPoints_1__pA i64 i64 -> i64
-fn VectorInfo__m_setPoints_1__pA (this p_points)
+# jsig VectorInfo__m_setPoints_1__pA__xintAA i64 i64 -> i64
+fn VectorInfo__m_setPoints_1__pA__xintAA (this p_points)
     returning i64
     let this = (jI this)
     let p_points = (jI p_points)

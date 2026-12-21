@@ -100,8 +100,8 @@ fn GroupFactory__m_getNextGroupByName_1__pS (this p_name)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_group)
-# jsig GroupFactory__m_init_2__pIA i64 i64 i64 -> i64
-fn GroupFactory__m_init_2__pIA (this p_groups p_nameArray)
+# jsig GroupFactory__m_init_2__pIA__xshort_StringA i64 i64 i64 -> i64
+fn GroupFactory__m_init_2__pIA__xshort_StringA (this p_groups p_nameArray)
     returning i64
     let this = (jI this)
     let p_groups = (jI p_groups)
@@ -139,7 +139,7 @@ fn GroupFactory__m_init_2__pIA (this p_groups p_nameArray)
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
-            (jm_add_1__hO (GroupFactory__uget_list this) (Group__new_2 (deref l_name) (jr_i16 (ji ((deref l_size) + 3:i64)))))
+            (jm_add_1__hO__xGroup (GroupFactory__uget_list this) (Group__new_2 (deref l_name) (jr_i16 (ji ((deref l_size) + 3:i64)))))
             if ((deref jexc) != 0:i64)
                 break;
             l_size = (ji ((deref l_size) + 1:i64))

@@ -87,7 +87,7 @@ fn Feature__s_add_2__pSO (p_name p_gameFeature)
     (Feature__clinit)
     local l_name : i64 = p_name
     local l_gameFeature : i64 = p_gameFeature
-    (jm_put_2__hSO (Feature__sget_hashtable) (deref l_name) (deref l_gameFeature))
+    (jm_put_2__hSO__xString_Feature (Feature__sget_hashtable) (deref l_name) (deref l_gameFeature))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

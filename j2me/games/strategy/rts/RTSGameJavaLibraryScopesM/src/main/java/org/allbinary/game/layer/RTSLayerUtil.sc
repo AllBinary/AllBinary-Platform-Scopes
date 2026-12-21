@@ -75,8 +75,8 @@ fn RTSLayerUtil__s_getInstance_0 ()
     returning i64
     (RTSLayerUtil__clinit)
     return (RTSLayerUtil__sget_instance)
-# jsig RTSLayerUtil__m_createWeaponProperties_3__pOII i64 i64 i64 i64 -> i64
-fn RTSLayerUtil__m_createWeaponProperties_3__pOII (this p_weaponProperties p_currentLevel p_lastLevel)
+# jsig RTSLayerUtil__m_createWeaponProperties_3__pOII__xWeaponProperties_int_int i64 i64 i64 i64 -> i64
+fn RTSLayerUtil__m_createWeaponProperties_3__pOII__xWeaponProperties_int_int (this p_weaponProperties p_currentLevel p_lastLevel)
     returning i64
     let this = (jI this)
     let p_weaponProperties = (jI p_weaponProperties)
@@ -100,8 +100,8 @@ fn RTSLayerUtil__m_createWeaponProperties_3__pOII (this p_weaponProperties p_cur
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_newWeaponProperties)
-# jsig RTSLayerUtil__m_downgrade_1__pO i64 i64 -> i64
-fn RTSLayerUtil__m_downgrade_1__pO (this p_rtsLayer)
+# jsig RTSLayerUtil__m_downgrade_1__pO__xRTSLayer i64 i64 -> i64
+fn RTSLayerUtil__m_downgrade_1__pO__xRTSLayer (this p_rtsLayer)
     returning i64
     let this = (jI this)
     let p_rtsLayer = (jI p_rtsLayer)
@@ -115,9 +115,9 @@ fn RTSLayerUtil__m_downgrade_1__pO (this p_rtsLayer)
     local l_size : i64 = (jr_alen (deref l_partInterfaceArray))
     local l_partInterface : i64 = 0:i64
     local l_index : i64 = (deref l_size)
-    local jfirst_N80758 : bool = true
+    local jfirst_N80822 : bool = true
     loop ()
-        jfirst_N80758 = false
+        jfirst_N80822 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
         l_partInterface = (jr_aget (deref l_partInterfaceArray) (deref l_index))
@@ -133,8 +133,8 @@ fn RTSLayerUtil__m_downgrade_1__pO (this p_rtsLayer)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RTSLayerUtil__m_upgrade_1__pO i64 i64 -> i64
-fn RTSLayerUtil__m_upgrade_1__pO (this p_rtsLayer)
+# jsig RTSLayerUtil__m_upgrade_1__pO__xRTSLayer i64 i64 -> i64
+fn RTSLayerUtil__m_upgrade_1__pO__xRTSLayer (this p_rtsLayer)
     returning i64
     let this = (jI this)
     let p_rtsLayer = (jI p_rtsLayer)
@@ -148,9 +148,9 @@ fn RTSLayerUtil__m_upgrade_1__pO (this p_rtsLayer)
     local l_size : i64 = (jr_alen (deref l_partInterfaceArray))
     local l_partInterface : i64 = 0:i64
     local l_index : i64 = (deref l_size)
-    local jfirst_N81212 : bool = true
+    local jfirst_N81276 : bool = true
     loop ()
-        jfirst_N81212 = false
+        jfirst_N81276 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
         l_partInterface = (jr_aget (deref l_partInterfaceArray) (deref l_index))
@@ -173,8 +173,8 @@ fn RTSLayerUtil__m_getCostExponential_1__pL (this p_cost)
     let p_cost = (jI p_cost)
     local l_cost : i64 = p_cost
     return (jldiv (jlmul (jlmul (deref l_cost) (deref l_cost)) (deref l_cost)) (jlmul (deref l_cost) 1000:i64))
-# jsig RTSLayerUtil__m_getWeaponPropertiesCost_1__pO i64 i64 -> i64
-fn RTSLayerUtil__m_getWeaponPropertiesCost_1__pO (this p_weaponProperties)
+# jsig RTSLayerUtil__m_getWeaponPropertiesCost_1__pO__xWeaponProperties i64 i64 -> i64
+fn RTSLayerUtil__m_getWeaponPropertiesCost_1__pO__xWeaponProperties (this p_weaponProperties)
     returning i64
     let this = (jI this)
     let p_weaponProperties = (jI p_weaponProperties)
@@ -186,8 +186,8 @@ fn RTSLayerUtil__m_getWeaponPropertiesCost_1__pO (this p_weaponProperties)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (ji (deref l_cost))
-# jsig RTSLayerUtil__m_getCost_1__pO i64 i64 -> i64
-fn RTSLayerUtil__m_getCost_1__pO (this p_rtsLayer)
+# jsig RTSLayerUtil__m_getCost_1__pO__xRTSLayer i64 i64 -> i64
+fn RTSLayerUtil__m_getCost_1__pO__xRTSLayer (this p_rtsLayer)
     returning i64
     let this = (jI this)
     let p_rtsLayer = (jI p_rtsLayer)
@@ -200,12 +200,12 @@ fn RTSLayerUtil__m_getCost_1__pO (this p_rtsLayer)
     local l_partInterface : i64 = 0:i64
     local l_weaponProperties : i64 = 0:i64
     local l_index : i64 = (ji ((deref l_size) - 1:i64))
-    local jfirst_N82102 : bool = true
+    local jfirst_N82166 : bool = true
     loop ()
-        if (not (deref jfirst_N82102))
+        if (not (deref jfirst_N82166))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N82102 = false
+        jfirst_N82166 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         l_partInterface = (jr_aget (deref l_partInterfaceArray) (deref l_index))
@@ -214,15 +214,15 @@ fn RTSLayerUtil__m_getCost_1__pO (this p_rtsLayer)
         l_weaponProperties = (jm_getWeaponProperties_0 (deref l_partInterface))
         if ((deref jexc) != 0:i64)
             break;
-        l_total = (ji ((deref l_total) + (jm_getWeaponPropertiesCost_1__hO this (deref l_weaponProperties))))
+        l_total = (ji ((deref l_total) + (jm_getWeaponPropertiesCost_1__hO__xWeaponProperties this (deref l_weaponProperties))))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_total)
-# jsig RTSLayerUtil__m_getDowngradeCost_1__pO i64 i64 -> i64
-fn RTSLayerUtil__m_getDowngradeCost_1__pO (this p_rtsLayer)
+# jsig RTSLayerUtil__m_getDowngradeCost_1__pO__xRTSLayer i64 i64 -> i64
+fn RTSLayerUtil__m_getDowngradeCost_1__pO__xRTSLayer (this p_rtsLayer)
     returning i64
     let this = (jI this)
     let p_rtsLayer = (jI p_rtsLayer)
@@ -237,12 +237,12 @@ fn RTSLayerUtil__m_getDowngradeCost_1__pO (this p_rtsLayer)
     local l_downgradeWeaponCost : i64 = 0:i64
     local l_currentWeaponCost : i64 = 0:i64
     local l_index : i64 = (ji ((deref l_size) - 1:i64))
-    local jfirst_N82592 : bool = true
+    local jfirst_N82656 : bool = true
     loop ()
-        if (not (deref jfirst_N82592))
+        if (not (deref jfirst_N82656))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N82592 = false
+        jfirst_N82656 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         l_partInterface = (jr_aget (deref l_partInterfaceArray) (deref l_index))
@@ -251,10 +251,10 @@ fn RTSLayerUtil__m_getDowngradeCost_1__pO (this p_rtsLayer)
         l_weaponProperties = (jm_getWeaponProperties_0 (deref l_partInterface))
         if ((deref jexc) != 0:i64)
             break;
-        l_downgradeWeaponCost = (jm_getWeaponPropertiesCost_1__hO this (jm_createWeaponProperties_3__hOII this (deref l_weaponProperties) (ji ((jm_getLevel_0 (deref l_rtsLayer)) - 1:i64)) (jm_getLevel_0 (deref l_rtsLayer))))
+        l_downgradeWeaponCost = (jm_getWeaponPropertiesCost_1__hO this (jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int this (deref l_weaponProperties) (ji ((jm_getLevel_0 (deref l_rtsLayer)) - 1:i64)) (jm_getLevel_0 (deref l_rtsLayer))))
         if ((deref jexc) != 0:i64)
             break;
-        l_currentWeaponCost = (jm_getWeaponPropertiesCost_1__hO this (deref l_weaponProperties))
+        l_currentWeaponCost = (jm_getWeaponPropertiesCost_1__hO__xWeaponProperties this (deref l_weaponProperties))
         if ((deref jexc) != 0:i64)
             break;
         l_downgradeCost = (ji ((deref l_downgradeCost) + (ji ((deref l_currentWeaponCost) - (deref l_downgradeWeaponCost)))))
@@ -266,8 +266,8 @@ fn RTSLayerUtil__m_getDowngradeCost_1__pO (this p_rtsLayer)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_downgradeCost)
-# jsig RTSLayerUtil__m_getUpgradeCost_1__pO i64 i64 -> i64
-fn RTSLayerUtil__m_getUpgradeCost_1__pO (this p_rtsLayer)
+# jsig RTSLayerUtil__m_getUpgradeCost_1__pO__xRTSLayer i64 i64 -> i64
+fn RTSLayerUtil__m_getUpgradeCost_1__pO__xRTSLayer (this p_rtsLayer)
     returning i64
     let this = (jI this)
     let p_rtsLayer = (jI p_rtsLayer)
@@ -282,12 +282,12 @@ fn RTSLayerUtil__m_getUpgradeCost_1__pO (this p_rtsLayer)
     local l_upgradedWeaponCost : i64 = 0:i64
     local l_currentWeaponCost : i64 = 0:i64
     local l_index : i64 = (ji ((deref l_size) - 1:i64))
-    local jfirst_N83355 : bool = true
+    local jfirst_N83419 : bool = true
     loop ()
-        if (not (deref jfirst_N83355))
+        if (not (deref jfirst_N83419))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N83355 = false
+        jfirst_N83419 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         l_partInterface = (jr_aget (deref l_partInterfaceArray) (deref l_index))
@@ -296,10 +296,10 @@ fn RTSLayerUtil__m_getUpgradeCost_1__pO (this p_rtsLayer)
         l_weaponProperties = (jm_getWeaponProperties_0 (deref l_partInterface))
         if ((deref jexc) != 0:i64)
             break;
-        l_upgradedWeaponCost = (jm_getWeaponPropertiesCost_1__hO this (jm_createWeaponProperties_3__hOII this (deref l_weaponProperties) (ji ((jm_getLevel_0 (deref l_rtsLayer)) + 1:i64)) (jm_getLevel_0 (deref l_rtsLayer))))
+        l_upgradedWeaponCost = (jm_getWeaponPropertiesCost_1__hO this (jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int this (deref l_weaponProperties) (ji ((jm_getLevel_0 (deref l_rtsLayer)) + 1:i64)) (jm_getLevel_0 (deref l_rtsLayer))))
         if ((deref jexc) != 0:i64)
             break;
-        l_currentWeaponCost = (jm_getWeaponPropertiesCost_1__hO this (deref l_weaponProperties))
+        l_currentWeaponCost = (jm_getWeaponPropertiesCost_1__hO__xWeaponProperties this (deref l_weaponProperties))
         if ((deref jexc) != 0:i64)
             break;
         l_upgradeCost = (ji ((deref l_upgradeCost) + (ji ((deref l_upgradedWeaponCost) - (deref l_currentWeaponCost)))))
@@ -310,20 +310,20 @@ fn RTSLayerUtil__m_getUpgradeCost_1__pO (this p_rtsLayer)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_upgradeCost)
-# jsig RTSLayerUtil__m_destroyAndClear_1__pO i64 i64 -> i64
-fn RTSLayerUtil__m_destroyAndClear_1__pO (this p_list)
+# jsig RTSLayerUtil__m_destroyAndClear_1__pO__xBasicArrayList i64 i64 -> i64
+fn RTSLayerUtil__m_destroyAndClear_1__pO__xBasicArrayList (this p_list)
     returning i64
     let this = (jI this)
     let p_list = (jI p_list)
     local l_list : i64 = p_list
     local l_rtsLayer : i64 = 0:i64
     local l_index : i64 = (ji ((jm_size_0 (deref l_list)) - 1:i64))
-    local jfirst_N83874 : bool = true
+    local jfirst_N83938 : bool = true
     loop ()
-        if (not (deref jfirst_N83874))
+        if (not (deref jfirst_N83938))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N83874 = false
+        jfirst_N83938 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         l_rtsLayer = (jm_get_1__hI (deref l_list) (deref l_index))
@@ -339,8 +339,8 @@ fn RTSLayerUtil__m_destroyAndClear_1__pO (this p_list)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO i64 i64 -> i64
-fn RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO (this p_baseRaceTrackGeographicMap)
+# jsig RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap i64 i64 -> i64
+fn RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap (this p_baseRaceTrackGeographicMap)
     returning i64
     let this = (jI this)
     let p_baseRaceTrackGeographicMap = (jI p_baseRaceTrackGeographicMap)
@@ -351,7 +351,7 @@ fn RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO (this p_baseRaceTrackGeogra
     local l_layerManager : i64 = (FakeLayerManager__new_1 (GameInfo__sget_NONE))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setGeographicMapInterface_1__hA (deref l_layerManager) (do (let ja1 = (jr_newArray 1:i64)) (jr_aput ja1 0:i64 (deref l_baseRaceTrackGeographicMap)) ja1))
+    (jm_setGeographicMapInterface_1__hA__xBasicGeographicMapA (deref l_layerManager) (do (let ja1 = (jr_newArray 1:i64)) (jr_aput ja1 0:i64 (deref l_baseRaceTrackGeographicMap)) ja1))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_put_2__hUO (deref l_hashtable) (AllBinaryGameLayerManager__sget_ID) (deref l_layerManager))

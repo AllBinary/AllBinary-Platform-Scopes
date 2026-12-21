@@ -70,8 +70,8 @@ fn GameOptionsFormFactory__s_getInstance_0 ()
     returning i64
     (GameOptionsFormFactory__clinit)
     return (GameOptionsFormFactory__sget_instance)
-# jsig GameOptionsFormFactory__m_init_4__pOSOO i64 i64 i64 i64 i64 -> i64
-fn GameOptionsFormFactory__m_init_4__pOSOO (this p_commandListener p_title p_backgrounBasicColor p_foregroundBasicColor)
+# jsig GameOptionsFormFactory__m_init_4__pOSOO__xCommandListener_String_BasicColor_BasicColor i64 i64 i64 i64 i64 -> i64
+fn GameOptionsFormFactory__m_init_4__pOSOO__xCommandListener_String_BasicColor_BasicColor (this p_commandListener p_title p_backgrounBasicColor p_foregroundBasicColor)
     returning i64
     let this = (jI this)
     let p_commandListener = (jI p_commandListener)

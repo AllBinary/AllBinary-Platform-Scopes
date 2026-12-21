@@ -53,8 +53,8 @@ fn ImageServlet__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageServlet__m_processRequest_2__pOO i64 i64 i64 -> i64
-fn ImageServlet__m_processRequest_2__pOO (this p_request p_response)
+# jsig ImageServlet__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse i64 i64 i64 -> i64
+fn ImageServlet__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse (this p_request p_response)
     returning i64
     let this = (jI this)
     let p_request = (jI p_request)
@@ -63,7 +63,7 @@ fn ImageServlet__m_processRequest_2__pOO (this p_request p_response)
     local l_response : i64 = p_response
     local l_inputStream : i64 = 0:i64
     loop ()
-        (jm_init_1__hO (BlisketServletUtil__s_getInstance_0) (deref l_request))
+        (jm_init_1__hO__xHttpServletRequest (BlisketServletUtil__s_getInstance_0) (deref l_request))
         if ((deref jexc) != 0:i64)
             break;
         local l_requestURI : i64 = (jm_getRequestURI_0 (deref l_request))
@@ -72,19 +72,19 @@ fn ImageServlet__m_processRequest_2__pOO (this p_request p_response)
         local l_file : i64 = (AbFile__s_createAbFile_1__hS (jr_concat (URLGLOBALS__s_getWebappPath_0) (deref l_requestURI)))
         if ((deref jexc) != 0:i64)
             break;
-        l_inputStream = (jm_getFileLocal_1__hO (CloudStreamUtil__s_getInstance_0) (deref l_file))
+        l_inputStream = (jm_getFileLocal_1__hO__xAbFile (CloudStreamUtil__s_getInstance_0) (deref l_file))
         if ((deref jexc) != 0:i64)
             break;
         local l_outputStream : i64 = (ByteArrayOutputStream__new_1 8000:i64)
         if ((deref jexc) != 0:i64)
             break;
-        local l_byteArray : i64 = (jm_getByteArray_3__hOOA (StreamUtil__s_getInstance_0) (deref l_inputStream) (deref l_outputStream) (jr_newArray 16384:i64))
+        local l_byteArray : i64 = (jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA (StreamUtil__s_getInstance_0) (deref l_inputStream) (deref l_outputStream) (jr_newArray 16384:i64))
         if ((deref jexc) != 0:i64)
             break;
         (jm_setContentType_1__hS (deref l_response) (jr_str "image/jpeg;charset=utf-8"))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_write_1__hA (jm_getOutputStream_0 (deref l_response)) (deref l_byteArray))
+        (jm_write_1__hA__xbyteA (jm_getOutputStream_0 (deref l_response)) (deref l_byteArray))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -102,7 +102,7 @@ fn ImageServlet__m_processRequest_2__pOO (this p_request p_response)
     (jm_close_1__hU (StreamUtil__s_getInstance_0) (jm_getOutputStream_0 (deref l_response)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    if (jt (jnot (jm_close_1__hO (StreamUtil__s_getInstance_0) (deref l_inputStream))))
+    if (jt (jnot (jm_close_1__hO__xInputStream (StreamUtil__s_getInstance_0) (deref l_inputStream))))
         (jm_sendError_1__hU (deref l_response) (HttpServletResponse__sget_SC_NOT_FOUND))
         if ((deref jexc) != 0:i64)
             return 0:i64
@@ -113,27 +113,27 @@ fn ImageServlet__m_processRequest_2__pOO (this p_request p_response)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImageServlet__m_doGet_2__pOO i64 i64 i64 -> i64
-fn ImageServlet__m_doGet_2__pOO (this p_request p_response)
+# jsig ImageServlet__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse i64 i64 i64 -> i64
+fn ImageServlet__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse (this p_request p_response)
     returning i64
     let this = (jI this)
     let p_request = (jI p_request)
     let p_response = (jI p_response)
     local l_request : i64 = p_request
     local l_response : i64 = p_response
-    (jm_processRequest_2__hOO this (deref l_request) (deref l_response))
+    (jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse this (deref l_request) (deref l_response))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImageServlet__m_doPost_2__pOO i64 i64 i64 -> i64
-fn ImageServlet__m_doPost_2__pOO (this p_request p_response)
+# jsig ImageServlet__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse i64 i64 i64 -> i64
+fn ImageServlet__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse (this p_request p_response)
     returning i64
     let this = (jI this)
     let p_request = (jI p_request)
     let p_response = (jI p_response)
     local l_request : i64 = p_request
     local l_response : i64 = p_response
-    (jm_processRequest_2__hOO this (deref l_request) (deref l_response))
+    (jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse this (deref l_request) (deref l_response))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

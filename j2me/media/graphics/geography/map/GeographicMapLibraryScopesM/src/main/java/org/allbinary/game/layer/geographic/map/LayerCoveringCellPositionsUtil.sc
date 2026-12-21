@@ -69,8 +69,8 @@ fn LayerCoveringCellPositionsUtil__s_getInstance_0 ()
     returning i64
     (LayerCoveringCellPositionsUtil__clinit)
     return (LayerCoveringCellPositionsUtil__sget_instance)
-# jsig LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO i64 i64 i64 i64 i64 i64 -> i64
-fn LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO (this p_geographicMapInterface p_layerInterface p_x p_y p_reusableList)
+# jsig LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO__xBasicGeographicMap_AllBinaryLayer_int_int_BasicArrayList i64 i64 i64 i64 i64 i64 -> i64
+fn LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO__xBasicGeographicMap_AllBinaryLayer_int_int_BasicArrayList (this p_geographicMapInterface p_layerInterface p_x p_y p_reusableList)
     returning i64
     let this = (jI this)
     let p_geographicMapInterface = (jI p_geographicMapInterface)
@@ -86,9 +86,9 @@ fn LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO (this p_geographicMapInt
     local l_topLeftGeographicMapCellPosition : i64 = (jm_getCellPositionAtXY_2__hII (deref l_geographicMapInterface) (deref l_x) (deref l_y))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (jm_getAll_4__hOOOO this (deref l_geographicMapInterface) (deref l_topLeftGeographicMapCellPosition) (deref l_layerInterface) (deref l_reusableList))
-# jsig LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO i64 i64 i64 i64 i64 -> i64
-fn LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO (this p_geographicMapInterface p_topLeftGeographicMapCellPosition p_layerInterface p_reusableList)
+    return (jm_getAll_4__hOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList this (deref l_geographicMapInterface) (deref l_topLeftGeographicMapCellPosition) (deref l_layerInterface) (deref l_reusableList))
+# jsig LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList i64 i64 i64 i64 i64 -> i64
+fn LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList (this p_geographicMapInterface p_topLeftGeographicMapCellPosition p_layerInterface p_reusableList)
     returning i64
     let this = (jI this)
     let p_geographicMapInterface = (jI p_geographicMapInterface)
@@ -114,5 +114,5 @@ fn LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO (this p_geographicMapInterf
     if (jt (jb ((deref l_rows) == 0:i64)))
         l_rows = 1:i64
         _;
-    return (jm_getAll_5__hOOIIO (LayerCoveringCellPositionsUtil__uget_cellPositionsUtil this) (deref l_geographicMapInterface) (deref l_topLeftGeographicMapCellPosition) (deref l_columns) (deref l_rows) (deref l_reusableList))
+    return (jm_getAll_5__hOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList (LayerCoveringCellPositionsUtil__uget_cellPositionsUtil this) (deref l_geographicMapInterface) (deref l_topLeftGeographicMapCellPosition) (deref l_columns) (deref l_rows) (deref l_reusableList))
 

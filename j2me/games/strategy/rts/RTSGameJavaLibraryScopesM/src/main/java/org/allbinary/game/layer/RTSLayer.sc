@@ -250,13 +250,13 @@ fn RTSLayer__new_16 (p_remoteInfo p_groupInterface p_rootName p_name p_healthInt
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig RTSLayer__m_setAllBinaryGameLayerManager_1__pO i64 i64 -> i64
-fn RTSLayer__m_setAllBinaryGameLayerManager_1__pO (this p_allBinaryGameLayerManager)
+# jsig RTSLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager i64 i64 -> i64
+fn RTSLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this p_allBinaryGameLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryGameLayerManager = (jI p_allBinaryGameLayerManager)
     local l_allBinaryGameLayerManager : i64 = p_allBinaryGameLayerManager
-    (MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO this (deref l_allBinaryGameLayerManager))
+    (MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager this (deref l_allBinaryGameLayerManager))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_geographicMapCompositeInterface : i64 = (RTSLayer__uget_allBinaryGameLayerManagerP this)
@@ -269,30 +269,30 @@ fn RTSLayer__m_setAllBinaryGameLayerManager_1__pO (this p_allBinaryGameLayerMana
     local l_viewPosition2 : i64 = (jm_getViewPosition_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setTiledLayer_1__hO (deref l_viewPosition2) (deref l_tiledLayer))
+    (jm_setTiledLayer_1__hO__xAllBinaryTiledLayer (deref l_viewPosition2) (deref l_tiledLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_updateWaypointBehavior_1__hO this (deref l_geographicMapInterface))
+    (jm_updateWaypointBehavior_1__hO__xBasicGeographicMap this (deref l_geographicMapInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RTSLayer__m_updateWaypointBehavior_1__pO i64 i64 -> i64
-fn RTSLayer__m_updateWaypointBehavior_1__pO (this p_geographicMapInterface)
+# jsig RTSLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap i64 i64 -> i64
+fn RTSLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap (this p_geographicMapInterface)
     returning i64
     let this = (jI this)
     let p_geographicMapInterface = (jI p_geographicMapInterface)
     local l_geographicMapInterface : i64 = p_geographicMapInterface
-    (jm_update_1__hO (RTSLayer__uget_geographicMapCellPositionAreaBase this) (deref l_geographicMapInterface))
+    (jm_update_1__hO__xBasicGeographicMap (RTSLayer__uget_geographicMapCellPositionAreaBase this) (deref l_geographicMapInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RTSLayer__m_construct_1__pO i64 i64 -> i64
-fn RTSLayer__m_construct_1__pO (this p_rtsPlayerLayerInterface)
+# jsig RTSLayer__m_construct_1__pO__xRTSPlayerLayerInterface i64 i64 -> i64
+fn RTSLayer__m_construct_1__pO__xRTSPlayerLayerInterface (this p_rtsPlayerLayerInterface)
     returning i64
     let this = (jI this)
     let p_rtsPlayerLayerInterface = (jI p_rtsPlayerLayerInterface)
     local l_rtsPlayerLayerInterface : i64 = p_rtsPlayerLayerInterface
-    (jm_addListener_1__hO (ViewPositionEventHandler__s_getInstance_0) this)
+    (jm_addListener_1__hO__xAllBinaryLayer (ViewPositionEventHandler__s_getInstance_0) this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (RTSLayer__uset_animationInterface this (RTSLayer__uget_buildAnimationInterface this))
@@ -352,23 +352,23 @@ fn RTSLayer__m_initInputProcessors_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RTSLayer__m_processBuiltTick_1__pO i64 i64 -> i64
-fn RTSLayer__m_processBuiltTick_1__pO (this p_allBinaryLayerManager)
+# jsig RTSLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn RTSLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager (this p_allBinaryLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)
     local l_allBinaryLayerManager : i64 = p_allBinaryLayerManager
     (RTSLayer__uset_animationInterface this (RTSLayer__uget_indexedButShouldBeRotationAnimationInterface this))
     return 0:i64
-# jsig RTSLayer__m_processTick_1__pO i64 i64 -> i64
-fn RTSLayer__m_processTick_1__pO (this p_allBinaryLayerManager)
+# jsig RTSLayer__m_processTick_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn RTSLayer__m_processTick_1__pO__xAllBinaryLayerManager (this p_allBinaryLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)
     local l_allBinaryLayerManager : i64 = p_allBinaryLayerManager
     loop ()
         if (jt (jm_isCompleted_0 this))
-            (jm_processBuiltTick_1__hO this (deref l_allBinaryLayerManager))
+            (jm_processBuiltTick_1__hO__xAllBinaryLayerManager this (deref l_allBinaryLayerManager))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -388,8 +388,8 @@ fn RTSLayer__m_processTick_1__pO (this p_allBinaryLayerManager)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RTSLayer__m_processInput_1__pO i64 i64 -> i64
-fn RTSLayer__m_processInput_1__pO (this p_layerManager)
+# jsig RTSLayer__m_processInput_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn RTSLayer__m_processInput_1__pO__xAllBinaryLayerManager (this p_layerManager)
     returning i64
     let this = (jI this)
     let p_layerManager = (jI p_layerManager)
@@ -400,27 +400,27 @@ fn RTSLayer__m_reload_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig RTSLayer__m_onMovement_1__pO i64 i64 -> i64
-fn RTSLayer__m_onMovement_1__pO (this p_trackingEvent)
+# jsig RTSLayer__m_onMovement_1__pO__xTrackingEvent i64 i64 -> i64
+fn RTSLayer__m_onMovement_1__pO__xTrackingEvent (this p_trackingEvent)
     returning i64
     let this = (jI this)
     let p_trackingEvent = (jI p_trackingEvent)
     local l_trackingEvent : i64 = p_trackingEvent
     return 0:i64
-# jsig RTSLayer__m_onMovementFound_1__pO i64 i64 -> i64
-fn RTSLayer__m_onMovementFound_1__pO (this p_trackingEvent)
+# jsig RTSLayer__m_onMovementFound_1__pO__xTrackingEvent i64 i64 -> i64
+fn RTSLayer__m_onMovementFound_1__pO__xTrackingEvent (this p_trackingEvent)
     returning i64
     let this = (jI this)
     let p_trackingEvent = (jI p_trackingEvent)
     local l_trackingEvent : i64 = p_trackingEvent
     return 0:i64
-# jsig RTSLayer__m_paint_1__pO i64 i64 -> i64
-fn RTSLayer__m_paint_1__pO (this p_graphics)
+# jsig RTSLayer__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn RTSLayer__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (MultiPlayerGameLayer__m_paintFirst_1__hO this (deref l_graphics))
+    (MultiPlayerGameLayer__m_paintFirst_1__hO__xGraphics this (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_viewPosition : i64 = (jm_getViewPosition_0 this)
@@ -432,7 +432,7 @@ fn RTSLayer__m_paint_1__pO (this p_graphics)
     local l_viewY : i64 = (jm_getY_0 (deref l_viewPosition))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paintXY_3__hOII (jm_getAnimationInterface_0 this) (deref l_graphics) (deref l_viewX) (deref l_viewY))
+    (jm_paintXY_3__hOII__xGraphics_int_int (jm_getAnimationInterface_0 this) (deref l_graphics) (deref l_viewX) (deref l_viewY))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -549,27 +549,27 @@ fn RTSLayer__m_getAnimationInterface_0 (this)
     returning i64
     let this = (jI this)
     return (RTSLayer__uget_animationInterface this)
-# jsig RTSLayer__m_setAnimationInterface_1__pO i64 i64 -> i64
-fn RTSLayer__m_setAnimationInterface_1__pO (this p_animationInterface)
+# jsig RTSLayer__m_setAnimationInterface_1__pO__xAnimation i64 i64 -> i64
+fn RTSLayer__m_setAnimationInterface_1__pO__xAnimation (this p_animationInterface)
     returning i64
     let this = (jI this)
     let p_animationInterface = (jI p_animationInterface)
     local l_animationInterface : i64 = p_animationInterface
     (RTSLayer__uset_animationInterface this (deref l_animationInterface))
     return 0:i64
-# jsig RTSLayer__m_setTarget_1__pO i64 i64 -> i64
-fn RTSLayer__m_setTarget_1__pO (this p_targetGameLayer)
+# jsig RTSLayer__m_setTarget_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn RTSLayer__m_setTarget_1__pO__xPathFindingLayerInterface (this p_targetGameLayer)
     returning i64
     let this = (jI this)
     let p_targetGameLayer = (jI p_targetGameLayer)
     local l_targetGameLayer : i64 = p_targetGameLayer
-    local l_anotherTargetDistance : i64 = (jm_getDistance_2__hOO (RTSLayer__uget_layerDistanceUtil this) this (deref l_targetGameLayer))
+    local l_anotherTargetDistance : i64 = (jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer (RTSLayer__uget_layerDistanceUtil this) this (deref l_targetGameLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_waypointBehaviorBase : i64 = (jm_getWaypointBehavior_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setTargetWithDistance_2__hOI (deref l_waypointBehaviorBase) (deref l_targetGameLayer) (deref l_anotherTargetDistance))
+    (jm_setTargetWithDistance_2__hOI__xPathFindingLayerInterface_int (deref l_waypointBehaviorBase) (deref l_targetGameLayer) (deref l_anotherTargetDistance))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -607,8 +607,8 @@ fn RTSLayer__m_getHealthInterface_0 (this)
     returning i64
     let this = (jI this)
     return (RTSLayer__uget_healthInterface this)
-# jsig RTSLayer__m_setHealthInterface_1__pO i64 i64 -> i64
-fn RTSLayer__m_setHealthInterface_1__pO (this p_healthInterface)
+# jsig RTSLayer__m_setHealthInterface_1__pO__xHealth i64 i64 -> i64
+fn RTSLayer__m_setHealthInterface_1__pO__xHealth (this p_healthInterface)
     returning i64
     let this = (jI this)
     let p_healthInterface = (jI p_healthInterface)
@@ -656,8 +656,8 @@ fn RTSLayer__m_shouldHandleStartSameAsEnd_0 (this)
     returning i64
     let this = (jI this)
     return 1:i64
-# jsig RTSLayer__m_handleCost_1__pO i64 i64 -> i64
-fn RTSLayer__m_handleCost_1__pO (this p_ownerLayer)
+# jsig RTSLayer__m_handleCost_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn RTSLayer__m_handleCost_1__pO__xPathFindingLayerInterface (this p_ownerLayer)
     returning i64
     let this = (jI this)
     let p_ownerLayer = (jI p_ownerLayer)
@@ -717,8 +717,8 @@ fn RTSLayer__m_isShowMoreCaptionStates_0 (this)
     returning i64
     let this = (jI this)
     return (RTSLayer__uget_showMoreCaptionStates this)
-# jsig RTSLayer__m_init_2__pOO i64 i64 i64 -> i64
-fn RTSLayer__m_init_2__pOO (this p_geographicMapCellHistory p_geographicMapCellPositionBasicArrayList)
+# jsig RTSLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList i64 i64 i64 -> i64
+fn RTSLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList (this p_geographicMapCellHistory p_geographicMapCellPositionBasicArrayList)
     returning i64
     let this = (jI this)
     let p_geographicMapCellHistory = (jI p_geographicMapCellHistory)
@@ -742,8 +742,8 @@ fn RTSLayer__m_getTopLeftGeographicMapCellPosition_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO i64 i64 -> i64
-fn RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO (this p_geographicMapCellPosition)
+# jsig RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition (this p_geographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_geographicMapCellPosition = (jI p_geographicMapCellPosition)
@@ -752,15 +752,15 @@ fn RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO (this p_geographicMapCellPosition
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RTSLayer__m_setClosestGeographicMapCellHistory_1__pO i64 i64 -> i64
-fn RTSLayer__m_setClosestGeographicMapCellHistory_1__pO (this p_pathsList)
+# jsig RTSLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList i64 i64 -> i64
+fn RTSLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList (this p_pathsList)
     returning i64
     let this = (jI this)
     let p_pathsList = (jI p_pathsList)
     local l_pathsList : i64 = p_pathsList
     return 0:i64
-# jsig RTSLayer__m_teleportTo_1__pO i64 i64 -> i64
-fn RTSLayer__m_teleportTo_1__pO (this p_geographicMapCellPosition)
+# jsig RTSLayer__m_teleportTo_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn RTSLayer__m_teleportTo_1__pO__xGeographicMapCellPosition (this p_geographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_geographicMapCellPosition = (jI p_geographicMapCellPosition)
@@ -810,8 +810,8 @@ fn RTSLayer__m_getTrackingEvent_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RTSLayer__m_buildingChase_2__pOO i64 i64 i64 -> i64
-fn RTSLayer__m_buildingChase_2__pOO (this p_allbinaryLayer p_cellPosition)
+# jsig RTSLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition i64 i64 i64 -> i64
+fn RTSLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition (this p_allbinaryLayer p_cellPosition)
     returning i64
     let this = (jI this)
     let p_allbinaryLayer = (jI p_allbinaryLayer)
@@ -873,8 +873,8 @@ fn RTSLayer__m_setFrame_1__pI (this p_index)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RTSLayer__m_setRotationAnimationInterface_1__pO i64 i64 -> i64
-fn RTSLayer__m_setRotationAnimationInterface_1__pO (this p_rotationAnimationInterface)
+# jsig RTSLayer__m_setRotationAnimationInterface_1__pO__xRotationAnimation i64 i64 -> i64
+fn RTSLayer__m_setRotationAnimationInterface_1__pO__xRotationAnimation (this p_rotationAnimationInterface)
     returning i64
     let this = (jI this)
     let p_rotationAnimationInterface = (jI p_rotationAnimationInterface)

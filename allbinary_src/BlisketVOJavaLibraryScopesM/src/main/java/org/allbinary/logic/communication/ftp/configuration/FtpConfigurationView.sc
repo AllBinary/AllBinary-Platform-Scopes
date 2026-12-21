@@ -40,31 +40,31 @@ fn FtpConfigurationView__init_1 (this p_node)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (FtpConfigurationView__initFields this)
-    (jm_setFtpConfigurationInterface_1__hO this (FtpConfiguration__new_0))
+    (jm_setFtpConfigurationInterface_1__hO__xFtpConfigurationInterface this (FtpConfiguration__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_chileNodeList : i64 = (jm_getChildNodes_0 (deref l_node))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_server : i64 = (DomNodeHelper__s_getTextNodeValue_2__hSO (FtpConfigurationData__sget_SERVER) (deref l_chileNodeList))
+    local l_server : i64 = (DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList (FtpConfigurationData__sget_SERVER) (deref l_chileNodeList))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setServer_1__hS (jm_getFtpConfigurationInterface_0 this) (deref l_server))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_userName : i64 = (DomNodeHelper__s_getTextNodeValue_2__hSO (FtpConfigurationData__sget_USERNAME) (deref l_chileNodeList))
+    local l_userName : i64 = (DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList (FtpConfigurationData__sget_USERNAME) (deref l_chileNodeList))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setUserName_1__hS (jm_getFtpConfigurationInterface_0 this) (deref l_userName))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_password : i64 = (DomNodeHelper__s_getTextNodeValue_2__hSO (FtpConfigurationData__sget_PASSWORD) (deref l_chileNodeList))
+    local l_password : i64 = (DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList (FtpConfigurationData__sget_PASSWORD) (deref l_chileNodeList))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setPassword_1__hS (jm_getFtpConfigurationInterface_0 this) (deref l_password))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_path : i64 = (DomNodeHelper__s_getTextNodeValue_2__hSO (FtpConfigurationData__sget_PATH) (deref l_chileNodeList))
+    local l_path : i64 = (DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList (FtpConfigurationData__sget_PATH) (deref l_chileNodeList))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setPath_1__hS (jm_getFtpConfigurationInterface_0 this) (deref l_path))
@@ -91,7 +91,7 @@ fn FtpConfigurationView__init_b_1 (this p_ftpConfigurationInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (FtpConfigurationView__initFields this)
-    (jm_setFtpConfigurationInterface_1__hO this (deref l_ftpConfigurationInterface))
+    (jm_setFtpConfigurationInterface_1__hO__xFtpConfigurationInterface this (deref l_ftpConfigurationInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -105,8 +105,8 @@ fn FtpConfigurationView__new_b_1 (p_ftpConfigurationInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig FtpConfigurationView__m_toXmlNode_1__pO i64 i64 -> i64
-fn FtpConfigurationView__m_toXmlNode_1__pO (this p_document)
+# jsig FtpConfigurationView__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn FtpConfigurationView__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -117,7 +117,7 @@ fn FtpConfigurationView__m_toXmlNode_1__pO (this p_document)
     local l_hashMap : i64 = (jm_toHashMap_0 (deref l_ftpConfigurationMapping))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_node : i64 = (ModDomHelper__s_createNameValueNodes_3__hOSO (deref l_document) (FtpConfigurationData__sget_NAME) (deref l_hashMap))
+    local l_node : i64 = (ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap (deref l_document) (FtpConfigurationData__sget_NAME) (deref l_hashMap))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_node)
@@ -126,8 +126,8 @@ fn FtpConfigurationView__m_getFtpConfigurationInterface_0 (this)
     returning i64
     let this = (jI this)
     return (FtpConfigurationView__uget_ftpConfigurationInterface this)
-# jsig FtpConfigurationView__m_setFtpConfigurationInterface_1__pO i64 i64 -> i64
-fn FtpConfigurationView__m_setFtpConfigurationInterface_1__pO (this p_ftpConfigurationInterface)
+# jsig FtpConfigurationView__m_setFtpConfigurationInterface_1__pO__xFtpConfigurationInterface i64 i64 -> i64
+fn FtpConfigurationView__m_setFtpConfigurationInterface_1__pO__xFtpConfigurationInterface (this p_ftpConfigurationInterface)
     returning i64
     let this = (jI this)
     let p_ftpConfigurationInterface = (jI p_ftpConfigurationInterface)

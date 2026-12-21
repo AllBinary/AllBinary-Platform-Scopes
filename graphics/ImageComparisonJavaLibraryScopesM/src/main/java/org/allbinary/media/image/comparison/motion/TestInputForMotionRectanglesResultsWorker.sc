@@ -62,8 +62,8 @@ fn TestInputForMotionRectanglesResultsWorker__m_getMotionRectanglesVector_0 (thi
     returning i64
     let this = (jI this)
     return (TestInputForMotionRectanglesResultsWorker__uget_motionRectanglesVector this)
-# jsig TestInputForMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO i64 i64 -> i64
-fn TestInputForMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO (this p_motionRectanglesImageComparisonResultsEvent)
+# jsig TestInputForMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO__xMotionRectanglesResultsEvent i64 i64 -> i64
+fn TestInputForMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO__xMotionRectanglesResultsEvent (this p_motionRectanglesImageComparisonResultsEvent)
     returning i64
     let this = (jI this)
     let p_motionRectanglesImageComparisonResultsEvent = (jI p_motionRectanglesImageComparisonResultsEvent)
@@ -75,13 +75,13 @@ fn TestInputForMotionRectanglesResultsWorker__m_onMotionRectanglesImageCompariso
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig TestInputForMotionRectanglesResultsWorker__m_onEvent_1__pO i64 i64 -> i64
-fn TestInputForMotionRectanglesResultsWorker__m_onEvent_1__pO (this p_allBinaryEventObject)
+# jsig TestInputForMotionRectanglesResultsWorker__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn TestInputForMotionRectanglesResultsWorker__m_onEvent_1__pO__xAllBinaryEventObject (this p_allBinaryEventObject)
     returning i64
     let this = (jI this)
     let p_allBinaryEventObject = (jI p_allBinaryEventObject)
     local l_allBinaryEventObject : i64 = p_allBinaryEventObject
-    (jm_onMotionRectanglesImageComparisonResultsEvent_1__hO this (deref l_allBinaryEventObject))
+    (jm_onMotionRectanglesImageComparisonResultsEvent_1__hO__xMotionRectanglesResultsEvent this (deref l_allBinaryEventObject))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -133,12 +133,12 @@ fn TestInputForMotionRectanglesResultsWorker__m_run_0 (this)
                 break;
             local l_size : i64 = (jr_alen (deref l_inputTypeNameArray))
             local l_index : i64 = 0:i64
-            local jfirst_N72789 : bool = true
+            local jfirst_N72859 : bool = true
             loop ()
-                if (not (deref jfirst_N72789))
+                if (not (deref jfirst_N72859))
                     l_index = (ji ((deref l_index) + 1:i64))
                     _;
-                jfirst_N72789 = false
+                jfirst_N72859 = false
                 if (not (jt (jb ((deref l_index) < (deref l_size)))))
                     break;
                 local l_inputTypeNameString : i64 = (jr_aget (deref l_inputTypeNameArray) (deref l_index))
@@ -147,7 +147,7 @@ fn TestInputForMotionRectanglesResultsWorker__m_run_0 (this)
                 local l_inputRobotInterface : i64 = (jm_get_1__hS (deref l_robotHashtable) (deref l_inputTypeNameString))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_mouseMoveToTarget_1__hO (deref l_inputRobotInterface) (deref l_rectangle))
+                (jm_mouseMoveToTarget_1__hO__xRectangle (deref l_inputRobotInterface) (deref l_rectangle))
                 if ((deref jexc) != 0:i64)
                     break;
                 if (jt (jb ((jm_compareTo_1__hS (jm_getName_0 (deref l_inputRobotInterface)) (TempInputRobotNames__sget_DX_NAME)) == 0:i64)))
@@ -229,7 +229,7 @@ fn TestInputForMotionRectanglesResultsWorker__m_run_0 (this)
                 break;
             _;
         (TestInputForMotionRectanglesResultsWorker__uset_index this (jladd (TestInputForMotionRectanglesResultsWorker__uget_index this) 1:i64))
-        (jm_remove_1__hO (jm_getMotionRectanglesVector_0 this) (deref l_motionRectangles))
+        (jm_remove_1__hO__xMotionRectangles (jm_getMotionRectanglesVector_0 this) (deref l_motionRectangles))
         if ((deref jexc) != 0:i64)
             break;
         (jm_putF_3__hSOS (TestInputForMotionRectanglesResultsWorker__uget_logUtil this) (jr_concat (jgetf_ELAPSED (CommonLabels__s_getInstance_0)) (jr_strOfLong (jm_getElapsedTNT_0 (deref l_timeHelper)))) this (jgetf_RUN (TestInputForMotionRectanglesResultsWorker__uget_commonStrings this)))

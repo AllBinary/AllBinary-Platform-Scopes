@@ -102,8 +102,8 @@ fn RaceTrackGeographicMapCellTypeFactory__m_getEmptyType_0 (this)
     returning i64
     let this = (jI this)
     return (jm_getType_0 (RaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE this))
-# jsig RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO i64 i64 -> i64
-fn RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO (this p_cellType)
+# jsig RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType i64 i64 -> i64
+fn RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType (this p_cellType)
     returning i64
     let this = (jI this)
     let p_cellType = (jI p_cellType)

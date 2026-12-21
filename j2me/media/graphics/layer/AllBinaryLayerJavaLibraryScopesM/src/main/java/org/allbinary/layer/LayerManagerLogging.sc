@@ -110,8 +110,8 @@ fn LayerManagerLogging__s_getInstance_0 ()
     returning i64
     (LayerManagerLogging__clinit)
     return (LayerManagerLogging__sget_instance)
-# jsig LayerManagerLogging__m_append_1__pO i64 i64 -> i64
-fn LayerManagerLogging__m_append_1__pO (this p_layerInterface)
+# jsig LayerManagerLogging__m_append_1__pO__xAllBinaryLayer i64 i64 -> i64
+fn LayerManagerLogging__m_append_1__pO__xAllBinaryLayer (this p_layerInterface)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)
@@ -123,8 +123,8 @@ fn LayerManagerLogging__m_append_1__pO (this p_layerInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig LayerManagerLogging__m_appendAt_2__pOI i64 i64 i64 -> i64
-fn LayerManagerLogging__m_appendAt_2__pOI (this p_layerInterface p_index)
+# jsig LayerManagerLogging__m_appendAt_2__pOI__xAllBinaryLayer_int i64 i64 i64 -> i64
+fn LayerManagerLogging__m_appendAt_2__pOI__xAllBinaryLayer_int (this p_layerInterface p_index)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)
@@ -138,8 +138,8 @@ fn LayerManagerLogging__m_appendAt_2__pOI (this p_layerInterface p_index)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig LayerManagerLogging__m_remove_1__pO i64 i64 -> i64
-fn LayerManagerLogging__m_remove_1__pO (this p_layerInterface)
+# jsig LayerManagerLogging__m_remove_1__pO__xAllBinaryLayer i64 i64 -> i64
+fn LayerManagerLogging__m_remove_1__pO__xAllBinaryLayer (this p_layerInterface)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)
@@ -148,7 +148,7 @@ fn LayerManagerLogging__m_remove_1__pO (this p_layerInterface)
         (jm_delete_2__hII (LayerManagerLogging__uget_stringBuilder this) 0:i64 (jm_length_0 (LayerManagerLogging__uget_stringBuilder this)))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_putF_3__hSOS (LayerManagerLogging__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_appendint_1__hI (LayerManagerLogging__uget_stringBuilder this) (jm_hashCode_1__hO (TsUtil__s_getInstance_0) this)) (LayerManagerLogging__uget_ATTEMPT_REMOVE_ this)) (jm_toString_1__hO (StringUtil__s_getInstance_0) (deref l_layerInterface)))) this (LayerManagerLogging__uget_REMOVE this))
+        (jm_putF_3__hSOS (LayerManagerLogging__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_appendint_1__hI (LayerManagerLogging__uget_stringBuilder this) (jm_hashCode_1__hO (TsUtil__s_getInstance_0) this)) (LayerManagerLogging__uget_ATTEMPT_REMOVE_ this)) (jm_toString_1__hO__xAllBinaryLayer (StringUtil__s_getInstance_0) (deref l_layerInterface)))) this (LayerManagerLogging__uget_REMOVE this))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -161,8 +161,8 @@ fn LayerManagerLogging__m_remove_1__pO (this p_layerInterface)
             return 0:i64
         _;
     return 0:i64
-# jsig LayerManagerLogging__m_removeResult_3__pOOZ i64 i64 i64 i64 -> i64
-fn LayerManagerLogging__m_removeResult_3__pOOZ (this p_layerManager p_layerInterface p_result)
+# jsig LayerManagerLogging__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean i64 i64 i64 i64 -> i64
+fn LayerManagerLogging__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean (this p_layerManager p_layerInterface p_result)
     returning i64
     let this = (jI this)
     let p_layerManager = (jI p_layerManager)
@@ -175,7 +175,7 @@ fn LayerManagerLogging__m_removeResult_3__pOOZ (this p_layerManager p_layerInter
         (jm_delete_2__hII (LayerManagerLogging__uget_stringBuilder this) 0:i64 (jm_length_0 (LayerManagerLogging__uget_stringBuilder this)))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_putF_3__hSOS (LayerManagerLogging__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_appendint_1__hI (LayerManagerLogging__uget_stringBuilder this) (jm_hashCode_1__hO (TsUtil__s_getInstance_0) this)) (LayerManagerLogging__uget_REMOVE_ this)) (jm_toString_1__hO (StringUtil__s_getInstance_0) (deref l_layerInterface)))) this (LayerManagerLogging__uget_REMOVE this))
+        (jm_putF_3__hSOS (LayerManagerLogging__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_appendint_1__hI (LayerManagerLogging__uget_stringBuilder this) (jm_hashCode_1__hO (TsUtil__s_getInstance_0) this)) (LayerManagerLogging__uget_REMOVE_ this)) (jm_toString_1__hO__xAllBinaryLayer (StringUtil__s_getInstance_0) (deref l_layerInterface)))) this (LayerManagerLogging__uget_REMOVE this))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -201,8 +201,8 @@ fn LayerManagerLogging__m_removeResult_3__pOOZ (this p_layerManager p_layerInter
             _;
         _;
     return 0:i64
-# jsig LayerManagerLogging__m_log_1__pO i64 i64 -> i64
-fn LayerManagerLogging__m_log_1__pO (this p_layerManager)
+# jsig LayerManagerLogging__m_log_1__pO__xLayerManager i64 i64 -> i64
+fn LayerManagerLogging__m_log_1__pO__xLayerManager (this p_layerManager)
     returning i64
     let this = (jI this)
     let p_layerManager = (jI p_layerManager)
@@ -216,7 +216,7 @@ fn LayerManagerLogging__m_log_1__pO (this p_layerManager)
     local l_commonSeps : i64 = (CommonSeps__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_append_1__hS (jm_append_1__hS (LayerManagerLogging__uget_stringBuilder this) (Integer__s_toHexString_1__hI (jm_hashCode_1__hO (TsUtil__s_getInstance_0) (deref l_layerManager)))) (jgetf_COLON_SEP (deref l_commonSeps)))
+    (jm_append_1__hS (jm_append_1__hS (LayerManagerLogging__uget_stringBuilder this) (Integer__s_toHexString_1__hI (jm_hashCode_1__hO__xLayerManager (TsUtil__s_getInstance_0) (deref l_layerManager)))) (jgetf_COLON_SEP (deref l_commonSeps)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_append_1__hS (jm_appendint_1__hI (LayerManagerLogging__uget_stringBuilder this) (deref l_size)) (jgetf_COLON_SEP (deref l_commonSeps)))
@@ -224,12 +224,12 @@ fn LayerManagerLogging__m_log_1__pO (this p_layerManager)
         return 0:i64
     local l_allBinaryLayer : i64 = 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N72931 : bool = true
+    local jfirst_N72952 : bool = true
     loop ()
-        if (not (deref jfirst_N72931))
+        if (not (deref jfirst_N72952))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N72931 = false
+        jfirst_N72952 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_allBinaryLayer = (jm_getLayerAt_1__hI (deref l_layerManager) (deref l_index))

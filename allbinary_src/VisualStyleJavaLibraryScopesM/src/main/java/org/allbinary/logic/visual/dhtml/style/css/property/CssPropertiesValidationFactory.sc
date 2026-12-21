@@ -47,8 +47,8 @@ fn CssPropertiesValidationFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CssPropertiesValidationFactory__s_getInstance_1__pO i64 -> i64
-fn CssPropertiesValidationFactory__s_getInstance_1__pO (p_nodeList)
+# jsig CssPropertiesValidationFactory__s_getInstance_1__pO__xNodeList i64 -> i64
+fn CssPropertiesValidationFactory__s_getInstance_1__pO__xNodeList (p_nodeList)
     returning i64
     let p_nodeList = (jI p_nodeList)
     (CssPropertiesValidationFactory__clinit)
@@ -57,22 +57,22 @@ fn CssPropertiesValidationFactory__s_getInstance_1__pO (p_nodeList)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N68124 : bool = true
+    local jfirst_N69422 : bool = true
     loop ()
-        if (not (deref jfirst_N68124))
+        if (not (deref jfirst_N69422))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N68124 = false
+        jfirst_N69422 = false
         if (not (jt (jb ((deref l_index) < (jm_getLength_0 (deref l_nodeList))))))
             break;
         local l_node : i64 = (jm_item_1__hI (deref l_nodeList) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((jm_compareTo_1__hS (jm_getNodeName_0 (deref l_node)) (jgetf_NAME (CssPropertyData__s_getInstance_0))) == 0:i64)))
-            local l_cssPropertyValidationInterface : i64 = (CssPropertyValidationFactory__s_getInstance_1__hO (deref l_node))
+            local l_cssPropertyValidationInterface : i64 = (CssPropertyValidationFactory__s_getInstance_1__hO__xNode (deref l_node))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_add_1__hO (deref l_propertiesVector) (deref l_cssPropertyValidationInterface))
+            (jm_add_1__hO__xValidationInterface (deref l_propertiesVector) (deref l_cssPropertyValidationInterface))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -80,8 +80,8 @@ fn CssPropertiesValidationFactory__s_getInstance_1__pO (p_nodeList)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_propertiesVector)
-# jsig CssPropertiesValidationFactory__s_getInstance_1__pO i64 -> i64
-fn CssPropertiesValidationFactory__s_getInstance_1__pO (p_hashMap)
+# jsig CssPropertiesValidationFactory__s_getInstance_1__pO__xHashMap i64 -> i64
+fn CssPropertiesValidationFactory__s_getInstance_1__pO__xHashMap (p_hashMap)
     returning i64
     let p_hashMap = (jI p_hashMap)
     (CssPropertiesValidationFactory__clinit)

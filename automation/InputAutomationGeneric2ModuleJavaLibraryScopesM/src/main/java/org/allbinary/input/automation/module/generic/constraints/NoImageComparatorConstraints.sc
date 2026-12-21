@@ -50,8 +50,8 @@ fn NoImageComparatorConstraints__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig NoImageComparatorConstraints__m_isColorAllowed_3__pIOO i64 i64 i64 i64 -> i64
-fn NoImageComparatorConstraints__m_isColorAllowed_3__pIOO (this p_frame p_point p_color)
+# jsig NoImageComparatorConstraints__m_isColorAllowed_3__pIOO__xint_GPoint_Color i64 i64 i64 i64 -> i64
+fn NoImageComparatorConstraints__m_isColorAllowed_3__pIOO__xint_GPoint_Color (this p_frame p_point p_color)
     returning i64
     let this = (jI this)
     let p_frame = (jI p_frame)
@@ -61,8 +61,8 @@ fn NoImageComparatorConstraints__m_isColorAllowed_3__pIOO (this p_frame p_point 
     local l_point : i64 = p_point
     local l_color : i64 = p_color
     return 1:i64
-# jsig NoImageComparatorConstraints__m_isImageValid_1__pO i64 i64 -> i64
-fn NoImageComparatorConstraints__m_isImageValid_1__pO (this p_bufferedImage)
+# jsig NoImageComparatorConstraints__m_isImageValid_1__pO__xBufferedImage i64 i64 -> i64
+fn NoImageComparatorConstraints__m_isImageValid_1__pO__xBufferedImage (this p_bufferedImage)
     returning i64
     let this = (jI this)
     let p_bufferedImage = (jI p_bufferedImage)

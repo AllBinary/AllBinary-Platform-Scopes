@@ -82,8 +82,8 @@ fn BasicEmailInfo__m_getEmailServerConfigurationInterface_0 (this)
     returning i64
     let this = (jI this)
     return (BasicEmailInfo__uget_emailServerConfigurationInterface this)
-# jsig BasicEmailInfo__m_setEmailServerConfigurationInterface_1__pO i64 i64 -> i64
-fn BasicEmailInfo__m_setEmailServerConfigurationInterface_1__pO (this p_emailServerConfigurationInterface)
+# jsig BasicEmailInfo__m_setEmailServerConfigurationInterface_1__pO__xEmailServerConfigurationInterface i64 i64 -> i64
+fn BasicEmailInfo__m_setEmailServerConfigurationInterface_1__pO__xEmailServerConfigurationInterface (this p_emailServerConfigurationInterface)
     returning i64
     let this = (jI this)
     let p_emailServerConfigurationInterface = (jI p_emailServerConfigurationInterface)

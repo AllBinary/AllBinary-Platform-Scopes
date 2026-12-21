@@ -68,12 +68,12 @@ fn MethodUtil__s_viewAll_2__pOS (p_myClass p_lineBreak)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N67152 : bool = true
+    local jfirst_N67170 : bool = true
     loop ()
-        if (not (deref jfirst_N67152))
+        if (not (deref jfirst_N67170))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N67152 = false
+        jfirst_N67170 = false
         if (not (jt (jb ((deref l_index) < (jr_alen (deref l_method))))))
             break;
         (jm_append_1__hS (deref l_stringBuffer) (jm_getName_0 (jm_getReturnType_0 (jr_aget (deref l_method) (deref l_index)))))

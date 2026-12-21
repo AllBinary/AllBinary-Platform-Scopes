@@ -66,8 +66,8 @@ fn ScreenRepaintProcessorFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ScreenRepaintProcessorFactory__m_create_1__pO i64 i64 -> i64
-fn ScreenRepaintProcessorFactory__m_create_1__pO (this p_displayable)
+# jsig ScreenRepaintProcessorFactory__m_create_1__pO__xDisplayable i64 i64 -> i64
+fn ScreenRepaintProcessorFactory__m_create_1__pO__xDisplayable (this p_displayable)
     returning i64
     let this = (jI this)
     let p_displayable = (jI p_displayable)

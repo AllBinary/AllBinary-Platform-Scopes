@@ -70,8 +70,8 @@ fn AcceptableResponseGenerator__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AcceptableResponseGenerator__m_get_1__pO i64 i64 -> i64
-fn AcceptableResponseGenerator__m_get_1__pO (this p_httpServletRequest)
+# jsig AcceptableResponseGenerator__m_get_1__pO__xHttpServletRequest i64 i64 -> i64
+fn AcceptableResponseGenerator__m_get_1__pO__xHttpServletRequest (this p_httpServletRequest)
     returning i64
     let this = (jI this)
     let p_httpServletRequest = (jI p_httpServletRequest)

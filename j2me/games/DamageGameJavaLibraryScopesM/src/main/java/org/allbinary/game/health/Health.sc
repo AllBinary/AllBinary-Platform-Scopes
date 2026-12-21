@@ -236,8 +236,8 @@ fn Health__m_getHealth_0 (this)
     returning i64
     let this = (jI this)
     return (Health__uget_health this)
-# jsig Health__m_addListener_1__pO i64 i64 -> i64
-fn Health__m_addListener_1__pO (this p_healthGraphic)
+# jsig Health__m_addListener_1__pO__xHealthListenerInterface i64 i64 -> i64
+fn Health__m_addListener_1__pO__xHealthListenerInterface (this p_healthGraphic)
     returning i64
     let this = (jI this)
     let p_healthGraphic = (jI p_healthGraphic)

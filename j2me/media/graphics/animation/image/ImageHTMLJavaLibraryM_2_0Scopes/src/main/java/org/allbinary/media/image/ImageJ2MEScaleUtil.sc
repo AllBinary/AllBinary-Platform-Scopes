@@ -70,8 +70,8 @@ fn ImageJ2MEScaleUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageJ2MEScaleUtil__m_scaleArray_3__pAII i64 i64 i64 i64 -> i64
-fn ImageJ2MEScaleUtil__m_scaleArray_3__pAII (this p_images p_width p_height)
+# jsig ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int i64 i64 i64 i64 -> i64
+fn ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int (this p_images p_width p_height)
     returning i64
     let this = (jI this)
     let p_images = (jI p_images)
@@ -84,9 +84,9 @@ fn ImageJ2MEScaleUtil__m_scaleArray_3__pAII (this p_images p_width p_height)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (jr_alen (deref l_images))
-    local jfirst_N77083 : bool = true
+    local jfirst_N77188 : bool = true
     loop ()
-        jfirst_N77083 = false
+        jfirst_N77188 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
         (jr_aset (deref l_scaledImages) (deref l_index) (jm_scale_3__hOII this (jr_aget (deref l_images) (deref l_index)) (deref l_width) (deref l_height)))
@@ -96,8 +96,8 @@ fn ImageJ2MEScaleUtil__m_scaleArray_3__pAII (this p_images p_width p_height)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_scaledImages)
-# jsig ImageJ2MEScaleUtil__m_scale_3__pOII i64 i64 i64 i64 -> i64
-fn ImageJ2MEScaleUtil__m_scale_3__pOII (this p_image p_width p_height)
+# jsig ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int i64 i64 i64 i64 -> i64
+fn ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int (this p_image p_width p_height)
     returning i64
     let this = (jI this)
     let p_image = (jI p_image)
@@ -126,10 +126,10 @@ fn ImageJ2MEScaleUtil__m_scale_3__pOII (this p_image p_width p_height)
     local l_scaledPlayNImage : i64 = (jm_getImage_0 (deref l_htmlImage))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_canvas : i64 = (jm_get_1__hO (jm_graphics_0 (PlayN__s_getInstance_0)) (deref l_scaledPlayNImage))
+    local l_canvas : i64 = (jm_get_1__hO__xHtmlImage (jm_graphics_0 (PlayN__s_getInstance_0)) (deref l_scaledPlayNImage))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_drawScale_9__hOIIIIIIII (deref l_canvas) (deref l_originalPlayNImage) 0:i64 0:i64 (jm_getWidth_0 (deref l_scaledImage)) (jm_getHeight_0 (deref l_scaledImage)) 0:i64 0:i64 (jm_getWidth_0 (deref l_image)) (jm_getHeight_0 (deref l_image)))
+    (jm_drawScale_9__hOIIIIIIII__xCoreImage_int_int_int_int_int_int_int_int (deref l_canvas) (deref l_originalPlayNImage) 0:i64 0:i64 (jm_getWidth_0 (deref l_scaledImage)) (jm_getHeight_0 (deref l_scaledImage)) 0:i64 0:i64 (jm_getWidth_0 (deref l_image)) (jm_getHeight_0 (deref l_image)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_scaledImage)

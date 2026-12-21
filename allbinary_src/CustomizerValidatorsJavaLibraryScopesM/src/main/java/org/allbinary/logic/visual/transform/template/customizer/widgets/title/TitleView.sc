@@ -85,7 +85,7 @@ fn TitleView__init_1 (this p_node)
     local l_valueNode : i64 = (DomSearchHelper__s_getNode_2__hSU (DomData__sget_VALUE) (jm_getChildNodes_0 (deref l_titleTextNode)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (TitleView__uset_title this (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_valueNode)))
+    (TitleView__uset_title this (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_valueNode)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jm_isEmpty_1__hS (StringValidationUtil__s_getInstance_0) (TitleView__uget_title this)))
@@ -122,7 +122,7 @@ fn TitleView__init_b_1 (this p_hashMap)
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    (jm_getFormData_1__hO this (deref l_hashMap))
+    (jm_getFormData_1__hO__xHashMap this (deref l_hashMap))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -141,8 +141,8 @@ fn TitleView__m_getTitle_0 (this)
     returning i64
     let this = (jI this)
     return (TitleView__uget_title this)
-# jsig TitleView__m_getFormData_1__pO i64 i64 -> i64
-fn TitleView__m_getFormData_1__pO (this p_hashMap)
+# jsig TitleView__m_getFormData_1__pO__xHashMap i64 i64 -> i64
+fn TitleView__m_getFormData_1__pO__xHashMap (this p_hashMap)
     returning i64
     let this = (jI this)
     let p_hashMap = (jI p_hashMap)
@@ -165,8 +165,8 @@ fn TitleView__m_toHashMap_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_hashMap)
-# jsig TitleView__m_toXmlNode_1__pO i64 i64 -> i64
-fn TitleView__m_toXmlNode_1__pO (this p_document)
+# jsig TitleView__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn TitleView__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -179,5 +179,5 @@ fn TitleView__m_toXmlNode_1__pO (this p_document)
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    return (ModDomHelper__s_createNameValueNodes_3__hOSO (deref l_document) (jgetf_NAME (TitleData__s_getInstance_0)) (deref l_hashMap))
+    return (ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap (deref l_document) (jgetf_NAME (TitleData__s_getInstance_0)) (deref l_hashMap))
 

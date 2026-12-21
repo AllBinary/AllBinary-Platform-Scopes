@@ -52,13 +52,13 @@ fn AdvertisementCampaigns__new_1 (p_vector)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AdvertisementCampaigns__m_add_1__pO i64 i64 -> i64
-fn AdvertisementCampaigns__m_add_1__pO (this p_advertisementInterface)
+# jsig AdvertisementCampaigns__m_add_1__pO__xAdvertisementInterface i64 i64 -> i64
+fn AdvertisementCampaigns__m_add_1__pO__xAdvertisementInterface (this p_advertisementInterface)
     returning i64
     let this = (jI this)
     let p_advertisementInterface = (jI p_advertisementInterface)
     local l_advertisementInterface : i64 = p_advertisementInterface
-    (jm_add_1__hO (AdvertisementCampaigns__uget_advertisementsVector this) (deref l_advertisementInterface))
+    (jm_add_1__hO__xAdvertisementInterface (AdvertisementCampaigns__uget_advertisementsVector this) (deref l_advertisementInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -79,8 +79,8 @@ fn AdvertisementCampaigns__m_isEnabled_0 (this)
     returning i64
     let this = (jI this)
     return 1:i64
-# jsig AdvertisementCampaigns__m_search_1__pO i64 i64 -> i64
-fn AdvertisementCampaigns__m_search_1__pO (this p_advertisementSearchInterface)
+# jsig AdvertisementCampaigns__m_search_1__pO__xAdvertisementSearchInterface i64 i64 -> i64
+fn AdvertisementCampaigns__m_search_1__pO__xAdvertisementSearchInterface (this p_advertisementSearchInterface)
     returning i64
     let this = (jI this)
     let p_advertisementSearchInterface = (jI p_advertisementSearchInterface)

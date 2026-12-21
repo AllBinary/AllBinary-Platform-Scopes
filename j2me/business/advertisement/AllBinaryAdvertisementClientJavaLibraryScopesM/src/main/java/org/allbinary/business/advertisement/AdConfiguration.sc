@@ -65,8 +65,8 @@ fn AdConfiguration__m_getValidAdSpots_0 (this)
     returning i64
     let this = (jI this)
     return (jr_newArray 0:i64)
-# jsig AdConfiguration__m_process_1__pO i64 i64 -> i64
-fn AdConfiguration__m_process_1__pO (this p_gameState)
+# jsig AdConfiguration__m_process_1__pO__xGameState i64 i64 -> i64
+fn AdConfiguration__m_process_1__pO__xGameState (this p_gameState)
     returning i64
     let this = (jI this)
     let p_gameState = (jI p_gameState)

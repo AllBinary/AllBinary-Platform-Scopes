@@ -64,15 +64,15 @@ fn NumberTextFieldItemValidator__new_4 (p_textFieldItem p_maxChars p_min p_max)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig NumberTextFieldItemValidator__m_isNumberValid_1__pO i64 i64 -> i64
-fn NumberTextFieldItemValidator__m_isNumberValid_1__pO (this p_value)
+# jsig NumberTextFieldItemValidator__m_isNumberValid_1__pO__xInteger i64 i64 -> i64
+fn NumberTextFieldItemValidator__m_isNumberValid_1__pO__xInteger (this p_value)
     returning i64
     let this = (jI this)
     let p_value = (jI p_value)
     local l_value : i64 = p_value
     return (jgetf_TRUE (BooleanFactory__s_getInstance_0))
-# jsig NumberTextFieldItemValidator__m_toNumberVector_1__pO i64 i64 -> i64
-fn NumberTextFieldItemValidator__m_toNumberVector_1__pO (this p_value)
+# jsig NumberTextFieldItemValidator__m_toNumberVector_1__pO__xInteger i64 i64 -> i64
+fn NumberTextFieldItemValidator__m_toNumberVector_1__pO__xInteger (this p_value)
     returning i64
     let this = (jI this)
     let p_value = (jI p_value)

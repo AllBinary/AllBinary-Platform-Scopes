@@ -66,8 +66,8 @@ fn TileLayerPositionIntoViewPosition__m_getZ_0 (this)
     returning i64
     let this = (jI this)
     return (ji ((ViewPosition__m_getZ_0 this) - (jm_getZP_0 (TileLayerPositionIntoViewPosition__uget_tiledLayer this))))
-# jsig TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO i64 i64 -> i64
-fn TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO (this p_tiledLayer)
+# jsig TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO__xAllBinaryTiledLayer i64 i64 -> i64
+fn TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO__xAllBinaryTiledLayer (this p_tiledLayer)
     returning i64
     let this = (jI this)
     let p_tiledLayer = (jI p_tiledLayer)

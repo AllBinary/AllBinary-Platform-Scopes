@@ -63,8 +63,8 @@ fn ImageUnifierProperties__m_getRows_0 (this)
     returning i64
     let this = (jI this)
     return (ImageUnifierProperties__uget_rows this)
-# jsig ImageUnifierProperties__m_setRows_1__pO i64 i64 -> i64
-fn ImageUnifierProperties__m_setRows_1__pO (this p_rows)
+# jsig ImageUnifierProperties__m_setRows_1__pO__xInteger i64 i64 -> i64
+fn ImageUnifierProperties__m_setRows_1__pO__xInteger (this p_rows)
     returning i64
     let this = (jI this)
     let p_rows = (jI p_rows)
@@ -76,8 +76,8 @@ fn ImageUnifierProperties__m_getColumns_0 (this)
     returning i64
     let this = (jI this)
     return (ImageUnifierProperties__uget_columns this)
-# jsig ImageUnifierProperties__m_setColumns_1__pO i64 i64 -> i64
-fn ImageUnifierProperties__m_setColumns_1__pO (this p_columns)
+# jsig ImageUnifierProperties__m_setColumns_1__pO__xInteger i64 i64 -> i64
+fn ImageUnifierProperties__m_setColumns_1__pO__xInteger (this p_columns)
     returning i64
     let this = (jI this)
     let p_columns = (jI p_columns)
@@ -89,8 +89,8 @@ fn ImageUnifierProperties__m_getImageUnifierCell_0 (this)
     returning i64
     let this = (jI this)
     return (ImageUnifierProperties__uget_imageUnifierCell this)
-# jsig ImageUnifierProperties__m_setImageUnifierCell_1__pO i64 i64 -> i64
-fn ImageUnifierProperties__m_setImageUnifierCell_1__pO (this p_imageUnifierCell)
+# jsig ImageUnifierProperties__m_setImageUnifierCell_1__pO__xImageUnifierCell i64 i64 -> i64
+fn ImageUnifierProperties__m_setImageUnifierCell_1__pO__xImageUnifierCell (this p_imageUnifierCell)
     returning i64
     let this = (jI this)
     let p_imageUnifierCell = (jI p_imageUnifierCell)

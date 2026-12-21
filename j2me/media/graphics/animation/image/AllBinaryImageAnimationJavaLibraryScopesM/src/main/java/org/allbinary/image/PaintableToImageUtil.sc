@@ -76,7 +76,7 @@ fn PaintableToImageUtil__s_getImage_3__pOII (p_paintableInterface p_width p_heig
     local l_graphics : i64 = (jm_getGraphics_0 (deref l_image))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paint_1__hO (deref l_paintableInterface) (deref l_graphics))
+    (jm_paint_1__hO__xGraphics (deref l_paintableInterface) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_image)

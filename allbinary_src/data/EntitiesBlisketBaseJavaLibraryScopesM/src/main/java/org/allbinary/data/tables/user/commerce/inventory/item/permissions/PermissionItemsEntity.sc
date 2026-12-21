@@ -60,14 +60,14 @@ fn PermissionItemsEntity__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PermissionItemsEntity__m_insert_1__pO i64 i64 -> i64
-fn PermissionItemsEntity__m_insert_1__pO (this p_values)
+# jsig PermissionItemsEntity__m_insert_1__pO__xBasicArrayList i64 i64 -> i64
+fn PermissionItemsEntity__m_insert_1__pO__xBasicArrayList (this p_values)
     returning i64
     let this = (jI this)
     let p_values = (jI p_values)
     local l_values : i64 = p_values
     loop ()
-        (AbSqlBean__m_insert_1__hO this (deref l_values))
+        (AbSqlBean__m_insert_1__hO__xBasicArrayList this (deref l_values))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLLOGGING (LogConfigTypeFactory__s_getInstance_0))))
@@ -135,13 +135,13 @@ fn PermissionItemsEntity__m_createTable_0 (this)
     returning i64
     let this = (jI this)
     return (AbSqlBean__m_createTable_1__hO this (jm_createTableStatement_0 this))
-# jsig PermissionItemsEntity__m_update_1__pO i64 i64 -> i64
-fn PermissionItemsEntity__m_update_1__pO (this p_updatedValues)
+# jsig PermissionItemsEntity__m_update_1__pO__xHashMap i64 i64 -> i64
+fn PermissionItemsEntity__m_update_1__pO__xHashMap (this p_updatedValues)
     returning i64
     let this = (jI this)
     let p_updatedValues = (jI p_updatedValues)
     local l_updatedValues : i64 = p_updatedValues
-    (AbSqlBean__m_updateWhere_3__hSOO this (jgetf_ID (PermissionItemsEntity__uget_basicItemData this)) (jm_get_1__hS (deref l_updatedValues) (jgetf_ID (PermissionItemsEntity__uget_basicItemData this))) (deref l_updatedValues))
+    (AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap this (jgetf_ID (PermissionItemsEntity__uget_basicItemData this)) (jm_get_1__hS (deref l_updatedValues) (jgetf_ID (PermissionItemsEntity__uget_basicItemData this))) (deref l_updatedValues))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

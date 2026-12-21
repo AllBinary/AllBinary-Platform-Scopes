@@ -96,8 +96,8 @@ fn ResourceUtil__m_setLoadingPaths_2__pSS (this p_path p_ext)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ResourceUtil__m_setClassLoader_1__pO i64 i64 -> i64
-fn ResourceUtil__m_setClassLoader_1__pO (this p_classLoader)
+# jsig ResourceUtil__m_setClassLoader_1__pO__xClassLoader i64 i64 -> i64
+fn ResourceUtil__m_setClassLoader_1__pO__xClassLoader (this p_classLoader)
     returning i64
     let this = (jI this)
     let p_classLoader = (jI p_classLoader)
@@ -161,8 +161,8 @@ fn ResourceUtil__m_getResourceAsStreamAtStart_2__pSI (this p_resource p_startInd
     if (jt (jb ((deref l_inputStream) != 0:i64)))
         return (deref l_inputStream)
     return (deref l_inputStream)
-# jsig ResourceUtil__m_addResource_2__pSO i64 i64 i64 -> i64
-fn ResourceUtil__m_addResource_2__pSO (this p_resource p_value)
+# jsig ResourceUtil__m_addResource_2__pSO__xString_Integer i64 i64 i64 -> i64
+fn ResourceUtil__m_addResource_2__pSO__xString_Integer (this p_resource p_value)
     returning i64
     let this = (jI this)
     let p_resource = (jI p_resource)

@@ -65,11 +65,11 @@ fn ChangedGameFeatureListener__s_getInstance_0 ()
     returning i64
     (ChangedGameFeatureListener__clinit)
     return (ChangedGameFeatureListener__sget_gameFeatureListener)
-# jsig ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO i64 i64 -> i64
-fn ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO (this p_gameConfiguration)
+# jsig ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO__xGameConfiguration i64 i64 -> i64
+fn ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO__xGameConfiguration (this p_gameConfiguration)
     returning i64
     let this = (jI this)
     let p_gameConfiguration = (jI p_gameConfiguration)
     local l_gameConfiguration : i64 = p_gameConfiguration
-    return (jm_contains_1__hO (ChangedGameFeatureListener__uget_list this) (deref l_gameConfiguration))
+    return (jm_contains_1__hO__xGameConfiguration (ChangedGameFeatureListener__uget_list this) (deref l_gameConfiguration))
 

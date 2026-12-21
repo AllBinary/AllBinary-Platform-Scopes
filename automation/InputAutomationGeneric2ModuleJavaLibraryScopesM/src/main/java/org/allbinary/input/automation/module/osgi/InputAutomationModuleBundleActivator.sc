@@ -65,8 +65,8 @@ fn InputAutomationModuleBundleActivator__m_init_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InputAutomationModuleBundleActivator__m_getInputAutomationConfigurationModuleChangeListener_1__pO i64 i64 -> i64
-fn InputAutomationModuleBundleActivator__m_getInputAutomationConfigurationModuleChangeListener_1__pO (this p_context)
+# jsig InputAutomationModuleBundleActivator__m_getInputAutomationConfigurationModuleChangeListener_1__pO__xBundleContext i64 i64 -> i64
+fn InputAutomationModuleBundleActivator__m_getInputAutomationConfigurationModuleChangeListener_1__pO__xBundleContext (this p_context)
     returning i64
     let this = (jI this)
     let p_context = (jI p_context)
@@ -75,7 +75,7 @@ fn InputAutomationModuleBundleActivator__m_getInputAutomationConfigurationModule
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_serviceReference) != 0:i64)))
-        local l_inputAutomationConfigurationModuleChangeListener : i64 = (jm_getService_1__hO (deref l_context) (deref l_serviceReference))
+        local l_inputAutomationConfigurationModuleChangeListener : i64 = (jm_getService_1__hO__xServiceReference (deref l_context) (deref l_serviceReference))
         if ((deref jexc) != 0:i64)
             return 0:i64
         if (jt (jb ((deref l_inputAutomationConfigurationModuleChangeListener) == 0:i64)))
@@ -89,8 +89,8 @@ fn InputAutomationModuleBundleActivator__m_getInputAutomationConfigurationModule
         if ((deref jexc) != 0:i64)
             return 0:i64
         return 0:i64
-# jsig InputAutomationModuleBundleActivator__m_addModules_1__pO i64 i64 -> i64
-fn InputAutomationModuleBundleActivator__m_addModules_1__pO (this p_context)
+# jsig InputAutomationModuleBundleActivator__m_addModules_1__pO__xBundleContext i64 i64 -> i64
+fn InputAutomationModuleBundleActivator__m_addModules_1__pO__xBundleContext (this p_context)
     returning i64
     let this = (jI this)
     let p_context = (jI p_context)
@@ -99,7 +99,7 @@ fn InputAutomationModuleBundleActivator__m_addModules_1__pO (this p_context)
         (jm_putF_3__hSOS (InputAutomationModuleBundleActivator__uget_logUtil this) (jgetf_START (InputAutomationModuleBundleActivator__uget_commonStrings this)) this (jr_str "addModules"))
         if ((deref jexc) != 0:i64)
             break;
-        local l_inputAutomationConfigurationModuleChangeListener : i64 = (jm_getInputAutomationConfigurationModuleChangeListener_1__hO this (deref l_context))
+        local l_inputAutomationConfigurationModuleChangeListener : i64 = (jm_getInputAutomationConfigurationModuleChangeListener_1__hO__xBundleContext this (deref l_context))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_inputAutomationConfigurationModuleChangeListener) != 0:i64)))
@@ -115,7 +115,7 @@ fn InputAutomationModuleBundleActivator__m_addModules_1__pO (this p_context)
                 local l_inputAutomationConfigurationModuleChangeEvent : i64 = (InputAutomationConfigurationUtil__s_getChangeEvent_1__hU (jr_aget (jm_getInputAutomationModuleInterface_0 this) (deref l_index)))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_onAdd_1__hO (deref l_inputAutomationConfigurationModuleChangeListener) (deref l_inputAutomationConfigurationModuleChangeEvent))
+                (jm_onAdd_1__hO__xInputAutomationConfigurationModuleChangeEvent (deref l_inputAutomationConfigurationModuleChangeListener) (deref l_inputAutomationConfigurationModuleChangeEvent))
                 if ((deref jexc) != 0:i64)
                     break;
                 repeat;
@@ -133,8 +133,8 @@ fn InputAutomationModuleBundleActivator__m_addModules_1__pO (this p_context)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InputAutomationModuleBundleActivator__m_registerAsService_1__pO i64 i64 -> i64
-fn InputAutomationModuleBundleActivator__m_registerAsService_1__pO (this p_bundleContext)
+# jsig InputAutomationModuleBundleActivator__m_registerAsService_1__pO__xBundleContext i64 i64 -> i64
+fn InputAutomationModuleBundleActivator__m_registerAsService_1__pO__xBundleContext (this p_bundleContext)
     returning i64
     let this = (jI this)
     let p_bundleContext = (jI p_bundleContext)
@@ -143,8 +143,8 @@ fn InputAutomationModuleBundleActivator__m_registerAsService_1__pO (this p_bundl
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InputAutomationModuleBundleActivator__m_removeModules_1__pO i64 i64 -> i64
-fn InputAutomationModuleBundleActivator__m_removeModules_1__pO (this p_context)
+# jsig InputAutomationModuleBundleActivator__m_removeModules_1__pO__xBundleContext i64 i64 -> i64
+fn InputAutomationModuleBundleActivator__m_removeModules_1__pO__xBundleContext (this p_context)
     returning i64
     let this = (jI this)
     let p_context = (jI p_context)
@@ -153,7 +153,7 @@ fn InputAutomationModuleBundleActivator__m_removeModules_1__pO (this p_context)
         (jm_putF_3__hSOS (InputAutomationModuleBundleActivator__uget_logUtil this) (jgetf_START (InputAutomationModuleBundleActivator__uget_commonStrings this)) this (jr_str "removeModules"))
         if ((deref jexc) != 0:i64)
             break;
-        local l_inputAutomationConfigurationModuleChangeListener : i64 = (jm_getInputAutomationConfigurationModuleChangeListener_1__hO this (deref l_context))
+        local l_inputAutomationConfigurationModuleChangeListener : i64 = (jm_getInputAutomationConfigurationModuleChangeListener_1__hO__xBundleContext this (deref l_context))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_inputAutomationConfigurationModuleChangeListener) != 0:i64)))
@@ -169,7 +169,7 @@ fn InputAutomationModuleBundleActivator__m_removeModules_1__pO (this p_context)
                 local l_inputAutomationConfigurationModuleChangeEvent : i64 = (InputAutomationConfigurationUtil__s_getChangeEvent_1__hU (jr_aget (jm_getInputAutomationModuleInterface_0 this) (deref l_index)))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_onRemove_1__hO (deref l_inputAutomationConfigurationModuleChangeListener) (deref l_inputAutomationConfigurationModuleChangeEvent))
+                (jm_onRemove_1__hO__xInputAutomationConfigurationModuleChangeEvent (deref l_inputAutomationConfigurationModuleChangeListener) (deref l_inputAutomationConfigurationModuleChangeEvent))
                 if ((deref jexc) != 0:i64)
                     break;
                 repeat;
@@ -187,8 +187,8 @@ fn InputAutomationModuleBundleActivator__m_removeModules_1__pO (this p_context)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InputAutomationModuleBundleActivator__m_start_1__pO i64 i64 -> i64
-fn InputAutomationModuleBundleActivator__m_start_1__pO (this p_context)
+# jsig InputAutomationModuleBundleActivator__m_start_1__pO__xBundleContext i64 i64 -> i64
+fn InputAutomationModuleBundleActivator__m_start_1__pO__xBundleContext (this p_context)
     returning i64
     let this = (jI this)
     let p_context = (jI p_context)
@@ -196,15 +196,15 @@ fn InputAutomationModuleBundleActivator__m_start_1__pO (this p_context)
     (jm_putF_3__hSOS (InputAutomationModuleBundleActivator__uget_logUtil this) (jgetf_START (InputAutomationModuleBundleActivator__uget_commonStrings this)) this (jgetf_START (InputAutomationModuleBundleActivator__uget_commonStrings this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addModules_1__hO this (deref l_context))
+    (jm_addModules_1__hO__xBundleContext this (deref l_context))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_registerAsService_1__hO this (deref l_context))
+    (jm_registerAsService_1__hO__xBundleContext this (deref l_context))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InputAutomationModuleBundleActivator__m_stop_1__pO i64 i64 -> i64
-fn InputAutomationModuleBundleActivator__m_stop_1__pO (this p_context)
+# jsig InputAutomationModuleBundleActivator__m_stop_1__pO__xBundleContext i64 i64 -> i64
+fn InputAutomationModuleBundleActivator__m_stop_1__pO__xBundleContext (this p_context)
     returning i64
     let this = (jI this)
     let p_context = (jI p_context)
@@ -212,7 +212,7 @@ fn InputAutomationModuleBundleActivator__m_stop_1__pO (this p_context)
     (jm_putF_3__hSOS (InputAutomationModuleBundleActivator__uget_logUtil this) (jgetf_START (InputAutomationModuleBundleActivator__uget_commonStrings this)) this (jr_str "stop"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_removeModules_1__hO this (deref l_context))
+    (jm_removeModules_1__hO__xBundleContext this (deref l_context))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -221,8 +221,8 @@ fn InputAutomationModuleBundleActivator__m_getInputAutomationModuleInterface_0 (
     returning i64
     let this = (jI this)
     return (InputAutomationModuleBundleActivator__uget_inputAutomationModuleInterface this)
-# jsig InputAutomationModuleBundleActivator__m_setInputAutomationModuleInterface_1__pA i64 i64 -> i64
-fn InputAutomationModuleBundleActivator__m_setInputAutomationModuleInterface_1__pA (this p_inputAutomationModuleInterface)
+# jsig InputAutomationModuleBundleActivator__m_setInputAutomationModuleInterface_1__pA__xInputAutomationModuleFactoryInterfaceA i64 i64 -> i64
+fn InputAutomationModuleBundleActivator__m_setInputAutomationModuleInterface_1__pA__xInputAutomationModuleFactoryInterfaceA (this p_inputAutomationModuleInterface)
     returning i64
     let this = (jI this)
     let p_inputAutomationModuleInterface = (jI p_inputAutomationModuleInterface)
@@ -234,8 +234,8 @@ fn InputAutomationModuleBundleActivator__m_getServiceFactory_0 (this)
     returning i64
     let this = (jI this)
     return (InputAutomationModuleBundleActivator__uget_serviceFactory this)
-# jsig InputAutomationModuleBundleActivator__m_setServiceFactory_1__pO i64 i64 -> i64
-fn InputAutomationModuleBundleActivator__m_setServiceFactory_1__pO (this p_serviceObject)
+# jsig InputAutomationModuleBundleActivator__m_setServiceFactory_1__pO__xServiceFactory i64 i64 -> i64
+fn InputAutomationModuleBundleActivator__m_setServiceFactory_1__pO__xServiceFactory (this p_serviceObject)
     returning i64
     let this = (jI this)
     let p_serviceObject = (jI p_serviceObject)

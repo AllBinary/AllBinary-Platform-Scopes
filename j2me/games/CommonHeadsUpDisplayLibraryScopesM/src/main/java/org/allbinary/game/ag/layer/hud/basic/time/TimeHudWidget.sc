@@ -93,8 +93,8 @@ fn TimeHudWidget__new_5 (p_location p_direction p_bufferZone p_basicColor p_time
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TimeHudWidget__m_updateMeasurement_1__pO i64 i64 -> i64
-fn TimeHudWidget__m_updateMeasurement_1__pO (this p_graphics)
+# jsig TimeHudWidget__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn TimeHudWidget__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -105,10 +105,10 @@ fn TimeHudWidget__m_updateMeasurement_1__pO (this p_graphics)
     (TimeHudWidget__uset_updateMaxWidth this (ji ((jm_getSize_0 (deref l_font)) * 5:i64)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (TimeHudWidget__uset_offset this (ji ((jm_stringWidth_1__hS (deref l_font) (TimeHudWidget__uget_TIME_STRING this)) + (MyFontProcessor__s_defaultStringWidth_2__hOI (deref l_font) 3:i64))))
+    (TimeHudWidget__uset_offset this (ji ((jm_stringWidth_1__hS (deref l_font) (TimeHudWidget__uget_TIME_STRING this)) + (MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int (deref l_font) 3:i64))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (BasicHud__m_updateMeasurement_1__hO this (deref l_graphics))
+    (BasicHud__m_updateMeasurement_1__hO__xGraphics this (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -139,8 +139,8 @@ fn TimeHudWidget__m_getTimer_0 (this)
     returning i64
     let this = (jI this)
     return (TimeHudWidget__uget_timer this)
-# jsig TimeHudWidget__m_paint_1__pO i64 i64 -> i64
-fn TimeHudWidget__m_paint_1__pO (this p_graphics)
+# jsig TimeHudWidget__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn TimeHudWidget__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

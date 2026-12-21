@@ -58,13 +58,13 @@ fn BasicWeblisketSession__new_1 (p_pageContext)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BasicWeblisketSession__m_setRole_1__pO i64 i64 -> i64
-fn BasicWeblisketSession__m_setRole_1__pO (this p_aRole)
+# jsig BasicWeblisketSession__m_setRole_1__pO__xBasicUserRole i64 i64 -> i64
+fn BasicWeblisketSession__m_setRole_1__pO__xBasicUserRole (this p_aRole)
     returning i64
     let this = (jI this)
     let p_aRole = (jI p_aRole)
     local l_aRole : i64 = p_aRole
-    (jm_setAttribute_2__hSO (BasicWeblisketSession__uget_session this) (jm_toString_0 (BasicUserRoleData__sget_NAME)) (deref l_aRole))
+    (jm_setAttribute_2__hSO__xString_BasicUserRole (BasicWeblisketSession__uget_session this) (jm_toString_0 (BasicUserRoleData__sget_NAME)) (deref l_aRole))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -111,13 +111,13 @@ fn BasicWeblisketSession__m_setAuthenticated_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicWeblisketSession__m_setAttempts_1__pO i64 i64 -> i64
-fn BasicWeblisketSession__m_setAttempts_1__pO (this p_value)
+# jsig BasicWeblisketSession__m_setAttempts_1__pO__xInteger i64 i64 -> i64
+fn BasicWeblisketSession__m_setAttempts_1__pO__xInteger (this p_value)
     returning i64
     let this = (jI this)
     let p_value = (jI p_value)
     local l_value : i64 = p_value
-    (jm_setAttribute_2__hSO (BasicWeblisketSession__uget_session this) (WeblisketSessionData__sget_ATTEMPTS) (deref l_value))
+    (jm_setAttribute_2__hSO__xString_Integer (BasicWeblisketSession__uget_session this) (WeblisketSessionData__sget_ATTEMPTS) (deref l_value))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -137,7 +137,7 @@ fn BasicWeblisketSession__m_setStoreName_1__pS (this p_value)
     let this = (jI this)
     let p_value = (jI p_value)
     local l_value : i64 = p_value
-    (jm_setAttribute_2__hUS (BasicWeblisketSession__uget_session this) (jgetf_NAME (StoreFrontData__s_getInstance_0)) (deref l_value))
+    (jm_setAttribute_2__hSS (BasicWeblisketSession__uget_session this) (jgetf_NAME (StoreFrontData__s_getInstance_0)) (deref l_value))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -180,7 +180,7 @@ fn BasicWeblisketSession__m_getTimeout_0 (this)
 fn BasicWeblisketSession__m_getStoreName_0 (this)
     returning i64
     let this = (jI this)
-    return (jm_getAttribute_1__hU (BasicWeblisketSession__uget_session this) (jgetf_NAME (StoreFrontData__s_getInstance_0)))
+    return (jm_getAttribute_1__hS (BasicWeblisketSession__uget_session this) (jgetf_NAME (StoreFrontData__s_getInstance_0)))
 # jsig BasicWeblisketSession__m_setAuthenticated_1__pZ i64 i64 -> i64
 fn BasicWeblisketSession__m_setAuthenticated_1__pZ (this p_value)
     returning i64

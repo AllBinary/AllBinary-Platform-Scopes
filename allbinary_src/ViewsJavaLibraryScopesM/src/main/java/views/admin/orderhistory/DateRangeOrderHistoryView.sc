@@ -135,7 +135,7 @@ fn DateRangeOrderHistoryView__m_getFormData_0 (this)
 fn DateRangeOrderHistoryView__m_addDomNodeInterfaces_0 (this)
     returning i64
     let this = (jI this)
-    (jm_addDomNodeInterface_1__hO this this)
+    (jm_addDomNodeInterface_1__hO__xDomNodeInterface this this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -163,8 +163,8 @@ fn DateRangeOrderHistoryView__m_view_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig DateRangeOrderHistoryView__m_toXmlNode_1__pO i64 i64 -> i64
-fn DateRangeOrderHistoryView__m_toXmlNode_1__pO (this p_document)
+# jsig DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -209,18 +209,18 @@ fn DateRangeOrderHistoryView__m_toXmlNode_1__pO (this p_document)
             if ((deref jexc) != 0:i64)
                 break;
             local l_index : i64 = 0:i64
-            local jfirst_N77399 : bool = true
+            local jfirst_N78527 : bool = true
             loop ()
-                if (not (deref jfirst_N77399))
+                if (not (deref jfirst_N78527))
                     l_index = (ji ((deref l_index) + 1:i64))
                     _;
-                jfirst_N77399 = false
+                jfirst_N78527 = false
                 if (not (jt (jb ((deref l_index) < (deref l_size)))))
                     break;
                 local l_orderHistory : i64 = (jm_get_1__hI (deref l_orderHistoryVector) (deref l_index))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO (deref l_orderHistory) (deref l_document)))
+                (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO__xDocument (deref l_orderHistory) (deref l_document)))
                 if ((deref jexc) != 0:i64)
                     break;
                 repeat;
@@ -240,18 +240,18 @@ fn DateRangeOrderHistoryView__m_toXmlNode_1__pO (this p_document)
             if ((deref jexc) != 0:i64)
                 break;
             local l_index : i64 = 0:i64
-            local jfirst_N77901 : bool = true
+            local jfirst_N79029 : bool = true
             loop ()
-                if (not (deref jfirst_N77901))
+                if (not (deref jfirst_N79029))
                     l_index = (ji ((deref l_index) + 1:i64))
                     _;
-                jfirst_N77901 = false
+                jfirst_N79029 = false
                 if (not (jt (jb ((deref l_index) < (deref l_size)))))
                     break;
                 local l_orderHistory : i64 = (jm_get_1__hI (deref l_orderHistoryVector) (deref l_index))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO (deref l_orderHistory) (deref l_document)))
+                (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO__xDocument (deref l_orderHistory) (deref l_document)))
                 if ((deref jexc) != 0:i64)
                     break;
                 repeat;
@@ -271,18 +271,18 @@ fn DateRangeOrderHistoryView__m_toXmlNode_1__pO (this p_document)
             if ((deref jexc) != 0:i64)
                 break;
             local l_index : i64 = 0:i64
-            local jfirst_N78399 : bool = true
+            local jfirst_N79527 : bool = true
             loop ()
-                if (not (deref jfirst_N78399))
+                if (not (deref jfirst_N79527))
                     l_index = (ji ((deref l_index) + 1:i64))
                     _;
-                jfirst_N78399 = false
+                jfirst_N79527 = false
                 if (not (jt (jb ((deref l_index) < (deref l_size)))))
                     break;
                 local l_orderHistory : i64 = (jm_get_1__hI (deref l_orderHistoryVector) (deref l_index))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO (deref l_orderHistory) (deref l_document)))
+                (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO__xDocument (deref l_orderHistory) (deref l_document)))
                 if ((deref jexc) != 0:i64)
                     break;
                 repeat;
@@ -302,18 +302,18 @@ fn DateRangeOrderHistoryView__m_toXmlNode_1__pO (this p_document)
             if ((deref jexc) != 0:i64)
                 break;
             local l_index : i64 = 0:i64
-            local jfirst_N78897 : bool = true
+            local jfirst_N80025 : bool = true
             loop ()
-                if (not (deref jfirst_N78897))
+                if (not (deref jfirst_N80025))
                     l_index = (ji ((deref l_index) + 1:i64))
                     _;
-                jfirst_N78897 = false
+                jfirst_N80025 = false
                 if (not (jt (jb ((deref l_index) < (deref l_size)))))
                     break;
                 local l_orderHistory : i64 = (jm_get_1__hI (deref l_orderHistoryVector) (deref l_index))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO (deref l_orderHistory) (deref l_document)))
+                (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO__xDocument (deref l_orderHistory) (deref l_document)))
                 if ((deref jexc) != 0:i64)
                     break;
                 repeat;
@@ -333,37 +333,37 @@ fn DateRangeOrderHistoryView__m_toXmlNode_1__pO (this p_document)
             if ((deref jexc) != 0:i64)
                 break;
             local l_index : i64 = 0:i64
-            local jfirst_N79395 : bool = true
+            local jfirst_N80523 : bool = true
             loop ()
-                if (not (deref jfirst_N79395))
+                if (not (deref jfirst_N80523))
                     l_index = (ji ((deref l_index) + 1:i64))
                     _;
-                jfirst_N79395 = false
+                jfirst_N80523 = false
                 if (not (jt (jb ((deref l_index) < (deref l_size)))))
                     break;
                 local l_orderHistory : i64 = (jm_get_1__hI (deref l_orderHistoryVector) (deref l_index))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO (deref l_orderHistory) (deref l_document)))
+                (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO__xDocument (deref l_orderHistory) (deref l_document)))
                 if ((deref jexc) != 0:i64)
                     break;
                 repeat;
             if ((deref jexc) != 0:i64)
                 break;
             _;
-        (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSS (deref l_document) (OrderHistoryData__sget_PREPROCESSINGNAME) (OrderHistoryData__sget_PREPROCESSING)))
+        (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String (deref l_document) (OrderHistoryData__sget_PREPROCESSINGNAME) (OrderHistoryData__sget_PREPROCESSING)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSS (deref l_document) (OrderHistoryData__sget_PROCESSINGNAME) (OrderHistoryData__sget_PROCESSING)))
+        (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String (deref l_document) (OrderHistoryData__sget_PROCESSINGNAME) (OrderHistoryData__sget_PROCESSING)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSS (deref l_document) (OrderHistoryData__sget_CANCELLEDNAME) (OrderHistoryData__sget_CANCELLED)))
+        (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String (deref l_document) (OrderHistoryData__sget_CANCELLEDNAME) (OrderHistoryData__sget_CANCELLED)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSS (deref l_document) (OrderHistoryData__sget_PARTIALLYSHIPPEDNAME) (OrderHistoryData__sget_PARTIALLYSHIPPED)))
+        (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String (deref l_document) (OrderHistoryData__sget_PARTIALLYSHIPPEDNAME) (OrderHistoryData__sget_PARTIALLYSHIPPED)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSS (deref l_document) (OrderHistoryData__sget_SHIPPEDNAME) (OrderHistoryData__sget_SHIPPED)))
+        (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String (deref l_document) (OrderHistoryData__sget_SHIPPEDNAME) (OrderHistoryData__sget_SHIPPED)))
         if ((deref jexc) != 0:i64)
             break;
         (jm_appendChild_1__hU (deref l_node) (ModDomHelper__s_createNameValueNodes_3__hOSU (deref l_document) (GLOBALS2__sget_VIEWNAME) (GLOBALS2__sget_VIEW)))
@@ -455,13 +455,13 @@ fn DateRangeOrderHistoryView__m_isValid_0 (this)
                     local l_calendar : i64 = (Calendar__s_getInstance_0)
                     if ((deref jexc) != 0:i64)
                         break;
-                    (jm_setCalendar_5__hOSSSS (TimeUtil__s_getInstance_0) (deref l_calendar) (DateRangeOrderHistoryView__uget_fromYear this) (DateRangeOrderHistoryView__uget_fromMonth this) (DateRangeOrderHistoryView__uget_fromDay this) (DateRangeOrderHistoryView__uget_fromHour this))
+                    (jm_setCalendar_5__hOSSSS__xCalendar_String_String_String_String (TimeUtil__s_getInstance_0) (deref l_calendar) (DateRangeOrderHistoryView__uget_fromYear this) (DateRangeOrderHistoryView__uget_fromMonth this) (DateRangeOrderHistoryView__uget_fromDay this) (DateRangeOrderHistoryView__uget_fromHour this))
                     if ((deref jexc) != 0:i64)
                         break;
                     (DateRangeOrderHistoryView__uset_fromDate this (jm_toString_0 (Long__new_1 (jm_getTimeInMillis_0 (deref l_calendar)))))
                     if ((deref jexc) != 0:i64)
                         break;
-                    (jm_setCalendar_5__hOSSSS (TimeUtil__s_getInstance_0) (deref l_calendar) (DateRangeOrderHistoryView__uget_toYear this) (DateRangeOrderHistoryView__uget_toMonth this) (DateRangeOrderHistoryView__uget_toDay this) (DateRangeOrderHistoryView__uget_toHour this))
+                    (jm_setCalendar_5__hOSSSS__xCalendar_String_String_String_String (TimeUtil__s_getInstance_0) (deref l_calendar) (DateRangeOrderHistoryView__uget_toYear this) (DateRangeOrderHistoryView__uget_toMonth this) (DateRangeOrderHistoryView__uget_toDay this) (DateRangeOrderHistoryView__uget_toHour this))
                     if ((deref jexc) != 0:i64)
                         break;
                     (DateRangeOrderHistoryView__uset_toDate this (jm_toString_0 (Long__new_1 (jm_getTimeInMillis_0 (deref l_calendar)))))
@@ -517,8 +517,8 @@ fn DateRangeOrderHistoryView__m_toValidationInfoDoc_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig DateRangeOrderHistoryView__m_toValidationInfoNode_1__pO i64 i64 -> i64
-fn DateRangeOrderHistoryView__m_toValidationInfoNode_1__pO (this p_document)
+# jsig DateRangeOrderHistoryView__m_toValidationInfoNode_1__pO__xDocument i64 i64 -> i64
+fn DateRangeOrderHistoryView__m_toValidationInfoNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)

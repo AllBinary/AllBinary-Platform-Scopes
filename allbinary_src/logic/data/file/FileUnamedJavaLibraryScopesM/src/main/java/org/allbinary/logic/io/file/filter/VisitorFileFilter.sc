@@ -52,26 +52,26 @@ fn VisitorFileFilter__new_1 (p_booleanVisitorInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig VisitorFileFilter__m_accept_1__pO i64 i64 -> i64
-fn VisitorFileFilter__m_accept_1__pO (this p_file)
+# jsig VisitorFileFilter__m_accept_1__pO__xFile i64 i64 -> i64
+fn VisitorFileFilter__m_accept_1__pO__xFile (this p_file)
     returning i64
     let this = (jI this)
     let p_file = (jI p_file)
     local l_file : i64 = p_file
-    local l_abFile : i64 = (FileWrapperUtil__s_wrapFile_1__hO (deref l_file))
+    local l_abFile : i64 = (FileWrapperUtil__s_wrapFile_1__hO__xFile (deref l_file))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_isFileAcceptable : i64 = (jm_booleanValue_0 (jm_visit_1__hO (VisitorFileFilter__uget_booleanVisitorInterface this) (deref l_abFile)))
+    local l_isFileAcceptable : i64 = (jm_booleanValue_0 (jm_visit_1__hO__xAbFile (VisitorFileFilter__uget_booleanVisitorInterface this) (deref l_abFile)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jb ((jt (deref l_isFileAcceptable)) or (jt (jm_isDirectory_0 (deref l_file)))))
-# jsig VisitorFileFilter__m_accept_1__pO i64 i64 -> i64
-fn VisitorFileFilter__m_accept_1__pO (this p_file)
+# jsig VisitorFileFilter__m_accept_1__pO__xAbFile i64 i64 -> i64
+fn VisitorFileFilter__m_accept_1__pO__xAbFile (this p_file)
     returning i64
     let this = (jI this)
     let p_file = (jI p_file)
     local l_file : i64 = p_file
-    local l_isFileAcceptable : i64 = (jm_booleanValue_0 (jm_visit_1__hO (VisitorFileFilter__uget_booleanVisitorInterface this) (deref l_file)))
+    local l_isFileAcceptable : i64 = (jm_booleanValue_0 (jm_visit_1__hO__xAbFile (VisitorFileFilter__uget_booleanVisitorInterface this) (deref l_file)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jb ((jt (deref l_isFileAcceptable)) or (jt (jm_isDirectory_0 (deref l_file)))))

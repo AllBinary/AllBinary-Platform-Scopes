@@ -129,7 +129,7 @@ fn AllBinaryMediaManager__s_createPlayer_1__pS (p_resource)
             local l_inputStream : i64 = (jm_getResourceAsStream_1__hS (ResourceUtil__s_getInstance_0) (deref l_resource))
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            return (jm_createPlayerFromInputStream_2__hOS (MIDPUtil__s_getInstance_0) (deref l_inputStream) (jm_getName_0 (jgetf_MIME_AUDIO_WAV (AudioContentTypeDataFactory__s_getInstance_0))))
+            return (jm_createPlayerFromInputStream_2__hOS__xInputStream_String (MIDPUtil__s_getInstance_0) (deref l_inputStream) (jm_getName_0 (jgetf_MIME_AUDIO_WAV (AudioContentTypeDataFactory__s_getInstance_0))))
     else
         return (NoPlayer__sget_NO_PLAYER)
 # jsig AllBinaryMediaManager__s_playTone_3__pIII i64 i64 i64 -> i64

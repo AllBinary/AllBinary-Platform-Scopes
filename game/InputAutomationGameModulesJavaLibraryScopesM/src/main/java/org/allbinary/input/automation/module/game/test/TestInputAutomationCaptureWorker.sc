@@ -64,7 +64,7 @@ fn TestInputAutomationCaptureWorker__init_4 (this p_inputAutomationActionInterfa
     (jm_putF_3__hSOS (TestInputAutomationCaptureWorker__uget_logUtil this) (TestInputAutomationCaptureWorker__uget_MESSAGE this) this (jgetf_CONSTRUCTOR (TestInputAutomationCaptureWorker__uget_commonStrings this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setGenericProfileActions_1__hO this (deref l_genericProfileActions))
+    (jm_setGenericProfileActions_1__hO__xGenericProfileActions this (deref l_genericProfileActions))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -106,12 +106,12 @@ fn TestInputAutomationCaptureWorker__m_processDataWorkerResults_0 (this)
             return 0:i64
         local l_size : i64 = (jr_alen (deref l_actionNameArray))
         local l_index : i64 = 0:i64
-        local jfirst_N71987 : bool = true
+        local jfirst_N72089 : bool = true
         loop ()
-            if (not (deref jfirst_N71987))
+            if (not (deref jfirst_N72089))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N71987 = false
+            jfirst_N72089 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             local l_actionNameString : i64 = (jr_aget (deref l_actionNameArray) (deref l_index))
@@ -129,7 +129,7 @@ fn TestInputAutomationCaptureWorker__m_processDataWorkerResults_0 (this)
             repeat;
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_get_1__hO (deref l_cacheInterface) (deref l_anyType))
+        (jm_get_1__hO__xAny (deref l_cacheInterface) (deref l_anyType))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -158,8 +158,8 @@ fn TestInputAutomationCaptureWorker__m_getGenericProfileActions_0 (this)
     returning i64
     let this = (jI this)
     return (TestInputAutomationCaptureWorker__uget_genericProfileActions this)
-# jsig TestInputAutomationCaptureWorker__m_setGenericProfileActions_1__pO i64 i64 -> i64
-fn TestInputAutomationCaptureWorker__m_setGenericProfileActions_1__pO (this p_genericProfileActions)
+# jsig TestInputAutomationCaptureWorker__m_setGenericProfileActions_1__pO__xGenericProfileActions i64 i64 -> i64
+fn TestInputAutomationCaptureWorker__m_setGenericProfileActions_1__pO__xGenericProfileActions (this p_genericProfileActions)
     returning i64
     let this = (jI this)
     let p_genericProfileActions = (jI p_genericProfileActions)

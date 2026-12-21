@@ -78,7 +78,7 @@ fn CustomLoaderTag__m_setCustomLoaderWebappPath_0 (this)
         (jm_setWebappPath_1__hS (deref l_urlGlobals) (CustomLoaderTag__uget_webappPath this))
         if ((deref jexc) != 0:i64)
             break;
-        (URLGLOBALS__s_init_1__hO (deref l_urlGlobals))
+        (URLGLOBALS__s_init_1__hO__xAppUrlGlobals (deref l_urlGlobals))
         if ((deref jexc) != 0:i64)
             break;
         break;

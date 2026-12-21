@@ -86,10 +86,10 @@ fn BuildingLayer__init_17 (this p_remoteInfo p_buildingPropertiesFactory p_advan
     if ((deref jexc) != 0:i64)
         return 0:i64
     (BuildingLayer__initFields this)
-    (jm_setCollidableInferface_1__hO this (CollidableRTSBehavior__new_1 1:i64))
+    (jm_setCollidableInferface_1__hO__xCollidableRTSBehavior this (CollidableRTSBehavior__new_1 1:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setWaypoint_1__hO (jm_getWaypointBehavior_0 this) (Waypoint__new_2 this (SelectSound__s_getInstance_0)))
+    (jm_setWaypoint_1__hO__xWaypoint (jm_getWaypointBehavior_0 this) (Waypoint__new_2 this (SelectSound__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (BuildingLayer__uset_damageFloaters this (jm_getDamageFloaters_1__hO (deref l_buildingPropertiesFactory) this))
@@ -148,8 +148,8 @@ fn BuildingLayer__new_17 (p_remoteInfo p_buildingPropertiesFactory p_advancedRTS
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BuildingLayer__m_initVisibility_1__pO i64 i64 -> i64
-fn BuildingLayer__m_initVisibility_1__pO (this p_rtsPlayerLayerInterface)
+# jsig BuildingLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface i64 i64 -> i64
+fn BuildingLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface (this p_rtsPlayerLayerInterface)
     returning i64
     let this = (jI this)
     let p_rtsPlayerLayerInterface = (jI p_rtsPlayerLayerInterface)
@@ -164,25 +164,25 @@ fn BuildingLayer__m_initVisibility_1__pO (this p_rtsPlayerLayerInterface)
     else
         (BuildingLayer__uset_local this 0:i64)
         _;
-    (AdvancedRTSGameLayer__m_initVisibility_1__hO this (deref l_rtsPlayerLayerInterface))
+    (AdvancedRTSGameLayer__m_initVisibility_1__hO__xRTSPlayerLayerInterface this (deref l_rtsPlayerLayerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BuildingLayer__m_construct_1__pO i64 i64 -> i64
-fn BuildingLayer__m_construct_1__pO (this p_rtsPlayerLayerInterface)
+# jsig BuildingLayer__m_construct_1__pO__xRTSPlayerLayerInterface i64 i64 -> i64
+fn BuildingLayer__m_construct_1__pO__xRTSPlayerLayerInterface (this p_rtsPlayerLayerInterface)
     returning i64
     let this = (jI this)
     let p_rtsPlayerLayerInterface = (jI p_rtsPlayerLayerInterface)
     local l_rtsPlayerLayerInterface : i64 = p_rtsPlayerLayerInterface
-    (AdvancedRTSGameLayer__m_construct_1__hO this (deref l_rtsPlayerLayerInterface))
+    (AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface this (deref l_rtsPlayerLayerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_addListenerInterface_1__hO (TrackingEventHandler__s_getInstance_0) this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BuildingLayer__m_onMovement_1__pO i64 i64 -> i64
-fn BuildingLayer__m_onMovement_1__pO (this p_trackingEvent)
+# jsig BuildingLayer__m_onMovement_1__pO__xTrackingEvent i64 i64 -> i64
+fn BuildingLayer__m_onMovement_1__pO__xTrackingEvent (this p_trackingEvent)
     returning i64
     let this = (jI this)
     let p_trackingEvent = (jI p_trackingEvent)
@@ -207,8 +207,8 @@ fn BuildingLayer__m_onMovement_1__pO (this p_trackingEvent)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BuildingLayer__m_processBuiltTick_1__pO i64 i64 -> i64
-fn BuildingLayer__m_processBuiltTick_1__pO (this p_allBinaryLayerManager)
+# jsig BuildingLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn BuildingLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager (this p_allBinaryLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)
@@ -261,7 +261,7 @@ fn BuildingLayer__m_processBuiltTick_1__pO (this p_allBinaryLayerManager)
             _;
         _;
     else
-        (AdvancedRTSGameLayer__m_processBuiltTick_1__hO this (deref l_allBinaryLayerManager))
+        (AdvancedRTSGameLayer__m_processBuiltTick_1__hO__xAllBinaryLayerManager this (deref l_allBinaryLayerManager))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -395,12 +395,12 @@ fn BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0 (this)
     local l_surroundGeographicMapCellPosition : i64 = 0:i64
     local l_list : i64 = 0:i64
     local l_index2 : i64 = (ji ((jm_size_0 (deref l_occupyList)) - 1:i64))
-    local jfirst_N90315 : bool = true
+    local jfirst_N91567 : bool = true
     loop ()
-        if (not (deref jfirst_N90315))
+        if (not (deref jfirst_N91567))
             l_index2 = (ji ((deref l_index2) - 1:i64))
             _;
-        jfirst_N90315 = false
+        jfirst_N91567 = false
         if (not (jt (jb ((deref l_index2) >= 0:i64))))
             break;
         l_pathsList = (BasicArrayListD__new_0)
@@ -410,45 +410,45 @@ fn BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0 (this)
         if ((deref jexc) != 0:i64)
             break;
         local l_index : i64 = (ji ((jm_size_0 (deref l_surroundList)) - 1:i64))
-        local jfirst_N90408 : bool = true
+        local jfirst_N91660 : bool = true
         loop ()
-            if (not (deref jfirst_N90408))
+            if (not (deref jfirst_N91660))
                 l_index = (ji ((deref l_index) - 1:i64))
                 _;
-            jfirst_N90408 = false
+            jfirst_N91660 = false
             if (not (jt (jb ((deref l_index) >= 0:i64))))
                 break;
             l_surroundGeographicMapCellPosition = (jm_get_1__hI (deref l_surroundList) (deref l_index))
             if ((deref jexc) != 0:i64)
                 break;
-            if (jt (jb ((jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO (deref l_geographicMapDirectionUtil) (deref l_surroundGeographicMapCellPosition) (deref l_occupyGeographicMapCellPosition)) != (deref l_NO_DIRECTION))))
+            if (jt (jb ((jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition (deref l_geographicMapDirectionUtil) (deref l_surroundGeographicMapCellPosition) (deref l_occupyGeographicMapCellPosition)) != (deref l_NO_DIRECTION))))
                 l_list = (BasicArrayListS__new_1 1:i64)
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_add_1__hO (deref l_list) (deref l_surroundGeographicMapCellPosition))
+                (jm_add_1__hO__xGeographicMapCellPosition (deref l_list) (deref l_surroundGeographicMapCellPosition))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_add_1__hO (deref l_pathsList) (deref l_list))
+                (jm_add_1__hO__xBasicArrayList (deref l_pathsList) (deref l_list))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
             repeat;
         if ((deref jexc) != 0:i64)
             break;
-        (jm_put_2__hOO (BuildingLayer__uget_pathsHashtable this) (deref l_occupyGeographicMapCellPosition) (deref l_pathsList))
+        (jm_put_2__hOO__xGeographicMapCellPosition_BasicArrayList (BuildingLayer__uget_pathsHashtable this) (deref l_occupyGeographicMapCellPosition) (deref l_pathsList))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO i64 i64 -> i64
-fn BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO (this p_geographicMapCellPosition)
+# jsig BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition (this p_geographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_geographicMapCellPosition = (jI p_geographicMapCellPosition)
     local l_geographicMapCellPosition : i64 = p_geographicMapCellPosition
-    local l_pathsList : i64 = (jm_get_1__hO (BuildingLayer__uget_pathsHashtable this) (deref l_geographicMapCellPosition))
+    local l_pathsList : i64 = (jm_get_1__hO__xGeographicMapCellPosition (BuildingLayer__uget_pathsHashtable this) (deref l_geographicMapCellPosition))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_pathsList)
@@ -462,20 +462,20 @@ fn BuildingLayer__m_shouldHandleStartSameAsEnd_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig BuildingLayer__m_paint_1__pO i64 i64 -> i64
-fn BuildingLayer__m_paint_1__pO (this p_graphics)
+# jsig BuildingLayer__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn BuildingLayer__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
     if (jt (jm_isVisible_0 this))
-        (AdvancedRTSGameLayer__m_paint_1__hO this (deref l_graphics))
+        (AdvancedRTSGameLayer__m_paint_1__hO__xGraphics this (deref l_graphics))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_paint_1__hO (BuildingLayer__uget_damageFloatersPaintableInterface this) (deref l_graphics))
+        (jm_paint_1__hO__xGraphics (BuildingLayer__uget_damageFloatersPaintableInterface this) (deref l_graphics))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_paint_1__hO (BuildingLayer__uget_healthBar this) (deref l_graphics))
+        (jm_paint_1__hO__xGraphics (BuildingLayer__uget_healthBar this) (deref l_graphics))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -515,13 +515,13 @@ fn BuildingLayer__m_addVisibility_0 (this)
     local l_occupyList : i64 = (jm_getOccupyingGeographicMapCellPositionList_0 (deref l_geographicMapCellPositionArea))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addStationaryCellPositions_1__hO (VisibleCellPositionsSingleton__s_getInstance_0) (deref l_occupyList))
+    (jm_addStationaryCellPositions_1__hO__xBasicArrayList (VisibleCellPositionsSingleton__s_getInstance_0) (deref l_occupyList))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_surroundList : i64 = (jm_getSurroundingGeographicMapCellPositionList_0 (deref l_geographicMapCellPositionArea))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addStationaryCellPositions_1__hO (VisibleCellPositionsSingleton__s_getInstance_0) (deref l_surroundList))
+    (jm_addStationaryCellPositions_1__hO__xBasicArrayList (VisibleCellPositionsSingleton__s_getInstance_0) (deref l_surroundList))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -532,13 +532,13 @@ fn BuildingLayer__m_removeVisibility_0 (this)
     local l_occupyList : i64 = (jm_getOccupyingGeographicMapCellPositionList_0 (BuildingLayer__uget_geographicMapCellPositionAreaBase this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_removeStationaryCellPositions_1__hO (VisibleCellPositionsSingleton__s_getInstance_0) (deref l_occupyList))
+    (jm_removeStationaryCellPositions_1__hO__xBasicArrayList (VisibleCellPositionsSingleton__s_getInstance_0) (deref l_occupyList))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_surroundList : i64 = (jm_getSurroundingGeographicMapCellPositionList_0 (BuildingLayer__uget_geographicMapCellPositionAreaBase this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_removeStationaryCellPositions_1__hO (VisibleCellPositionsSingleton__s_getInstance_0) (deref l_surroundList))
+    (jm_removeStationaryCellPositions_1__hO__xBasicArrayList (VisibleCellPositionsSingleton__s_getInstance_0) (deref l_surroundList))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

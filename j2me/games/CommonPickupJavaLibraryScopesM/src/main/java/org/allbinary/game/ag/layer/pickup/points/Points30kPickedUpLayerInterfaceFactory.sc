@@ -83,13 +83,13 @@ fn Points30kPickedUpLayerInterfaceFactory__s_getInstance_0 ()
     returning i64
     (Points30kPickedUpLayerInterfaceFactory__clinit)
     return (Points30kPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface)
-# jsig Points30kPickedUpLayerInterfaceFactory__m_process_1__pO i64 i64 -> i64
-fn Points30kPickedUpLayerInterfaceFactory__m_process_1__pO (this p_sourceLayerInterface)
+# jsig Points30kPickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer i64 i64 -> i64
+fn Points30kPickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer (this p_sourceLayerInterface)
     returning i64
     let this = (jI this)
     let p_sourceLayerInterface = (jI p_sourceLayerInterface)
     local l_sourceLayerInterface : i64 = p_sourceLayerInterface
-    (jm_visit_1__hO (Points30kPickedUpLayerInterfaceFactory__uget_pool this) (deref l_sourceLayerInterface))
+    (jm_visit_1__hO__xAllBinaryLayer (Points30kPickedUpLayerInterfaceFactory__uget_pool this) (deref l_sourceLayerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

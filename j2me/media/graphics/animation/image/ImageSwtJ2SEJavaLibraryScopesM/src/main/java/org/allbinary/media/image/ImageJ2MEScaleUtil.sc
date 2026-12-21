@@ -66,8 +66,8 @@ fn ImageJ2MEScaleUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageJ2MEScaleUtil__m_scaleArray_3__pAII i64 i64 i64 i64 -> i64
-fn ImageJ2MEScaleUtil__m_scaleArray_3__pAII (this p_images p_width p_height)
+# jsig ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int i64 i64 i64 i64 -> i64
+fn ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int (this p_images p_width p_height)
     returning i64
     let this = (jI this)
     let p_images = (jI p_images)
@@ -80,9 +80,9 @@ fn ImageJ2MEScaleUtil__m_scaleArray_3__pAII (this p_images p_width p_height)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (jr_alen (deref l_images))
-    local jfirst_N71406 : bool = true
+    local jfirst_N71433 : bool = true
     loop ()
-        jfirst_N71406 = false
+        jfirst_N71433 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
         (jr_aset (deref l_scaledImages) (deref l_index) (jm_scale_3__hOII this (jr_aget (deref l_images) (deref l_index)) (deref l_width) (deref l_height)))
@@ -92,8 +92,8 @@ fn ImageJ2MEScaleUtil__m_scaleArray_3__pAII (this p_images p_width p_height)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_scaledImages)
-# jsig ImageJ2MEScaleUtil__m_scale_3__pOII i64 i64 i64 i64 -> i64
-fn ImageJ2MEScaleUtil__m_scale_3__pOII (this p_image p_width p_height)
+# jsig ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int i64 i64 i64 i64 -> i64
+fn ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int (this p_image p_width p_height)
     returning i64
     let this = (jI this)
     let p_image = (jI p_image)
@@ -102,7 +102,7 @@ fn ImageJ2MEScaleUtil__m_scale_3__pOII (this p_image p_width p_height)
     local l_image : i64 = p_image
     local l_width : i64 = p_width
     local l_height : i64 = p_height
-    local l_scaledImage : i64 = (jm_createImageWH_4__hOIIZ (ImageCopyUtil__s_getInstance_0) (deref l_image) (deref l_width) (deref l_height) 1:i64)
+    local l_scaledImage : i64 = (jm_createImageWH_4__hOIIZ__xImage_int_int_boolean (ImageCopyUtil__s_getInstance_0) (deref l_image) (deref l_width) (deref l_height) 1:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_scaledImage)

@@ -66,15 +66,15 @@ fn ABCustomItem__new_3 (p_label p_backgroundBasicColor p_foregroundBasicColor)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ABCustomItem__m_setOwner_1__pO i64 i64 -> i64
-fn ABCustomItem__m_setOwner_1__pO (this p_owner)
+# jsig ABCustomItem__m_setOwner_1__pO__xScreen i64 i64 -> i64
+fn ABCustomItem__m_setOwner_1__pO__xScreen (this p_owner)
     returning i64
     let this = (jI this)
     let p_owner = (jI p_owner)
     local l_owner : i64 = p_owner
     return 0:i64
-# jsig ABCustomItem__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn ABCustomItem__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig ABCustomItem__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn ABCustomItem__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -84,8 +84,8 @@ fn ABCustomItem__m_paintXY_3__pOII (this p_graphics p_x p_y)
     local l_x : i64 = p_x
     local l_y : i64 = p_y
     return 0:i64
-# jsig ABCustomItem__m_paintUnselected_3__pOII i64 i64 i64 i64 -> i64
-fn ABCustomItem__m_paintUnselected_3__pOII (this p_graphics p_x p_y)
+# jsig ABCustomItem__m_paintUnselected_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn ABCustomItem__m_paintUnselected_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -146,8 +146,8 @@ fn ABCustomItem__m_getMinimumHeight_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig ABCustomItem__m_preMeasurement_1__pO i64 i64 -> i64
-fn ABCustomItem__m_preMeasurement_1__pO (this p_graphics)
+# jsig ABCustomItem__m_preMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn ABCustomItem__m_preMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

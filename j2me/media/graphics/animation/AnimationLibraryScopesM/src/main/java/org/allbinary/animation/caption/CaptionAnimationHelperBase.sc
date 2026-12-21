@@ -70,8 +70,8 @@ fn CaptionAnimationHelperBase__m_tick_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig CaptionAnimationHelperBase__m_update_2__pSO i64 i64 i64 -> i64
-fn CaptionAnimationHelperBase__m_update_2__pSO (this p_message p_basicColor)
+# jsig CaptionAnimationHelperBase__m_update_2__pSO__xString_BasicColor i64 i64 i64 -> i64
+fn CaptionAnimationHelperBase__m_update_2__pSO__xString_BasicColor (this p_message p_basicColor)
     returning i64
     let this = (jI this)
     let p_message = (jI p_message)
@@ -79,8 +79,8 @@ fn CaptionAnimationHelperBase__m_update_2__pSO (this p_message p_basicColor)
     local l_message : i64 = p_message
     local l_basicColor : i64 = p_basicColor
     return 0:i64
-# jsig CaptionAnimationHelperBase__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn CaptionAnimationHelperBase__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig CaptionAnimationHelperBase__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn CaptionAnimationHelperBase__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

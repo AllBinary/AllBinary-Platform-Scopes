@@ -65,8 +65,8 @@ fn ImageModifierUtil__s_getInstanceOrCreate_0 ()
     returning i64
     (ImageModifierUtil__clinit)
     return (ImageModifierUtil__sget_instance)
-# jsig ImageModifierUtil__m_setColor_4__pOOIO i64 i64 i64 i64 i64 -> i64
-fn ImageModifierUtil__m_setColor_4__pOOIO (this p_unusedOriginalImage p_image p_imageIndex p_basicColor)
+# jsig ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor i64 i64 i64 i64 i64 -> i64
+fn ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor (this p_unusedOriginalImage p_image p_imageIndex p_basicColor)
     returning i64
     let this = (jI this)
     let p_unusedOriginalImage = (jI p_unusedOriginalImage)
@@ -78,8 +78,8 @@ fn ImageModifierUtil__m_setColor_4__pOOIO (this p_unusedOriginalImage p_image p_
     local l_imageIndex : i64 = p_imageIndex
     local l_basicColor : i64 = p_basicColor
     return 0:i64
-# jsig ImageModifierUtil__m_changeColor_4__pOOIO i64 i64 i64 i64 i64 -> i64
-fn ImageModifierUtil__m_changeColor_4__pOOIO (this p_unusedOriginalImage p_image p_imageIndex p_basicColor)
+# jsig ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor i64 i64 i64 i64 i64 -> i64
+fn ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor (this p_unusedOriginalImage p_image p_imageIndex p_basicColor)
     returning i64
     let this = (jI this)
     let p_unusedOriginalImage = (jI p_unusedOriginalImage)
@@ -91,8 +91,8 @@ fn ImageModifierUtil__m_changeColor_4__pOOIO (this p_unusedOriginalImage p_image
     local l_imageIndex : i64 = p_imageIndex
     local l_basicColor : i64 = p_basicColor
     return 0:i64
-# jsig ImageModifierUtil__m_setAlpha_4__pOOII i64 i64 i64 i64 i64 -> i64
-fn ImageModifierUtil__m_setAlpha_4__pOOII (this p_originalImage p_image p_imageIndex p_alphaInt)
+# jsig ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int i64 i64 i64 i64 i64 -> i64
+fn ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int (this p_originalImage p_image p_imageIndex p_alphaInt)
     returning i64
     let this = (jI this)
     let p_originalImage = (jI p_originalImage)
@@ -104,15 +104,15 @@ fn ImageModifierUtil__m_setAlpha_4__pOOII (this p_originalImage p_image p_imageI
     local l_imageIndex : i64 = p_imageIndex
     local l_alphaInt : i64 = p_alphaInt
     return 0:i64
-# jsig ImageModifierUtil__m_getImageArray_1__pA i64 i64 -> i64
-fn ImageModifierUtil__m_getImageArray_1__pA (this p_originalImageArray)
+# jsig ImageModifierUtil__m_getImageArray_1__pA__xImageA i64 i64 -> i64
+fn ImageModifierUtil__m_getImageArray_1__pA__xImageA (this p_originalImageArray)
     returning i64
     let this = (jI this)
     let p_originalImageArray = (jI p_originalImageArray)
     local l_originalImageArray : i64 = p_originalImageArray
     return (deref l_originalImageArray)
-# jsig ImageModifierUtil__m_handleImage_3__pAIO i64 i64 i64 i64 -> i64
-fn ImageModifierUtil__m_handleImage_3__pAIO (this p_imageArray p_index p_image)
+# jsig ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image i64 i64 i64 i64 -> i64
+fn ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image (this p_imageArray p_index p_image)
     returning i64
     let this = (jI this)
     let p_imageArray = (jI p_imageArray)

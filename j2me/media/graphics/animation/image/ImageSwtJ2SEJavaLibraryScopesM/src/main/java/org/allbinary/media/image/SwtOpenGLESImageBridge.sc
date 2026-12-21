@@ -41,7 +41,7 @@ fn SwtOpenGLESImageBridge__s_addImage_2__pOO (p_util p_image)
     (SwtOpenGLESImageBridge__clinit)
     local l_util : i64 = p_util
     local l_image : i64 = p_image
-    return (jm_addImage_1__hO (deref l_util) (deref l_image))
+    return (jm_addImage_1__hO__xImage (deref l_util) (deref l_image))
 # jsig SwtOpenGLESImageBridge__s_isCustomScaling_2__pOO i64 i64 -> i64
 fn SwtOpenGLESImageBridge__s_isCustomScaling_2__pOO (p_util p_image)
     returning i64
@@ -50,7 +50,7 @@ fn SwtOpenGLESImageBridge__s_isCustomScaling_2__pOO (p_util p_image)
     (SwtOpenGLESImageBridge__clinit)
     local l_util : i64 = p_util
     local l_image : i64 = p_image
-    return (jm_isCustomScaling_1__hO (deref l_util) (deref l_image))
+    return (jm_isCustomScaling_1__hO__xImage (deref l_util) (deref l_image))
 # jsig SwtOpenGLESImageBridge__s_getOpenGLESImage_1__pO i64 -> i64
 fn SwtOpenGLESImageBridge__s_getOpenGLESImage_1__pO (p_image)
     returning i64

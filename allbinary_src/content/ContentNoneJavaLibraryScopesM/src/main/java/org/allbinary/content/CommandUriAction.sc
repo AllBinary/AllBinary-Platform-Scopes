@@ -69,8 +69,8 @@ fn CommandUriAction__s_getInstance_0 ()
     returning i64
     (CommandUriAction__clinit)
     return (CommandUriAction__sget_instance)
-# jsig CommandUriAction__m_add_2__pOS i64 i64 i64 -> i64
-fn CommandUriAction__m_add_2__pOS (this p_command p_url)
+# jsig CommandUriAction__m_add_2__pOS__xCommand_String i64 i64 i64 -> i64
+fn CommandUriAction__m_add_2__pOS__xCommand_String (this p_command p_url)
     returning i64
     let this = (jI this)
     let p_command = (jI p_command)
@@ -78,8 +78,8 @@ fn CommandUriAction__m_add_2__pOS (this p_command p_url)
     local l_command : i64 = p_command
     local l_url : i64 = p_url
     return 0:i64
-# jsig CommandUriAction__m_process_1__pO i64 i64 -> i64
-fn CommandUriAction__m_process_1__pO (this p_command)
+# jsig CommandUriAction__m_process_1__pO__xCommand i64 i64 -> i64
+fn CommandUriAction__m_process_1__pO__xCommand (this p_command)
     returning i64
     let this = (jI this)
     let p_command = (jI p_command)

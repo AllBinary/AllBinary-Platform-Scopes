@@ -60,14 +60,14 @@ fn StaticPagesEntity__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig StaticPagesEntity__m_insert_1__pO i64 i64 -> i64
-fn StaticPagesEntity__m_insert_1__pO (this p_values)
+# jsig StaticPagesEntity__m_insert_1__pO__xBasicArrayList i64 i64 -> i64
+fn StaticPagesEntity__m_insert_1__pO__xBasicArrayList (this p_values)
     returning i64
     let this = (jI this)
     let p_values = (jI p_values)
     local l_values : i64 = p_values
     loop ()
-        (AbSqlBean__m_insert_1__hO this (deref l_values))
+        (AbSqlBean__m_insert_1__hO__xBasicArrayList this (deref l_values))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLLOGGING (LogConfigTypeFactory__s_getInstance_0))))
@@ -105,7 +105,7 @@ fn StaticPagesEntity__m_getFile_2__pSS (this p_store p_keywords)
     (jm_put_2__hSS (deref l_whereHashMap) (jgetf_KEYWORDS (StaticPagesEntity__uget_basicItemData this)) (deref l_keywords))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_file : i64 = (AbSqlBean__m_getField_2__hOS this (deref l_whereHashMap) (SearchData__sget_PAGE))
+    local l_file : i64 = (AbSqlBean__m_getField_2__hOS__xHashMap_String this (deref l_whereHashMap) (SearchData__sget_PAGE))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_file)
@@ -127,13 +127,13 @@ fn StaticPagesEntity__m_dropTable_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_returnStr)
-# jsig StaticPagesEntity__m_update_1__pO i64 i64 -> i64
-fn StaticPagesEntity__m_update_1__pO (this p_updatedValues)
+# jsig StaticPagesEntity__m_update_1__pO__xHashMap i64 i64 -> i64
+fn StaticPagesEntity__m_update_1__pO__xHashMap (this p_updatedValues)
     returning i64
     let this = (jI this)
     let p_updatedValues = (jI p_updatedValues)
     local l_updatedValues : i64 = p_updatedValues
-    (AbSqlBean__m_updateWhere_3__hSOO this (jgetf_KEYWORDS (StaticPagesEntity__uget_basicItemData this)) (jm_get_1__hS (deref l_updatedValues) (jgetf_KEYWORDS (StaticPagesEntity__uget_basicItemData this))) (deref l_updatedValues))
+    (AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap this (jgetf_KEYWORDS (StaticPagesEntity__uget_basicItemData this)) (jm_get_1__hS (deref l_updatedValues) (jgetf_KEYWORDS (StaticPagesEntity__uget_basicItemData this))) (deref l_updatedValues))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

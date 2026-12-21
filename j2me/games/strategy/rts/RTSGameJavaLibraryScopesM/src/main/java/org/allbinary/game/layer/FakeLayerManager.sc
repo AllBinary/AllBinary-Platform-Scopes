@@ -61,8 +61,8 @@ fn FakeLayerManager__m_getGeographicMapInterface_0 (this)
     returning i64
     let this = (jI this)
     return (FakeLayerManager__uget_geographicMapInterfaceArray this)
-# jsig FakeLayerManager__m_setGeographicMapInterface_1__pA i64 i64 -> i64
-fn FakeLayerManager__m_setGeographicMapInterface_1__pA (this p_geographicMapInterfaceArray)
+# jsig FakeLayerManager__m_setGeographicMapInterface_1__pA__xBasicGeographicMapA i64 i64 -> i64
+fn FakeLayerManager__m_setGeographicMapInterface_1__pA__xBasicGeographicMapA (this p_geographicMapInterfaceArray)
     returning i64
     let this = (jI this)
     let p_geographicMapInterfaceArray = (jI p_geographicMapInterfaceArray)

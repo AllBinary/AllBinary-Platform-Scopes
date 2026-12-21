@@ -57,7 +57,7 @@ fn InputAutomationGenericModuleBundleActivator__m_init_0 (this)
     (jm_setInputAutomationModuleInterface_1__hU this (jm_getInputAutomationModuleInterfaceArray_0 (deref l_inputAutomationGenericModuleServiceFactory)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setServiceFactory_1__hO this (deref l_inputAutomationGenericModuleServiceFactory))
+    (jm_setServiceFactory_1__hO__xInputAutomationGenericModuleServiceFactory this (deref l_inputAutomationGenericModuleServiceFactory))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

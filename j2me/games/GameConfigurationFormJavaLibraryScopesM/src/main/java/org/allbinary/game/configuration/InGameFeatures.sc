@@ -54,14 +54,14 @@ fn InGameFeatures__m_init_0 (this)
     local l_orientationData : i64 = (OrientationData__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_exclusiveOrientationSensorVector : i64 = (jm_get_1__hO (jm_get_0 (GameFeatureChoiceGroups__s_getExclusiveInstance_0)) (jgetf_ORIENTATION_SENSOR_INPUT (deref l_orientationData)))
+    local l_exclusiveOrientationSensorVector : i64 = (jm_get_1__hO__xAny (jm_get_0 (GameFeatureChoiceGroups__s_getExclusiveInstance_0)) (jgetf_ORIENTATION_SENSOR_INPUT (deref l_orientationData)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_inGameFeatureChoiceGroups : i64 = (InGameFeatureChoiceGroups__s_getExclusiveInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_exclusiveOrientationSensorVector) != 0:i64)))
-        local l_inGameExclusiveOrientationSensorVectorCanBeNull : i64 = (jm_get_1__hO (jm_get_0 (deref l_inGameFeatureChoiceGroups)) (jgetf_ORIENTATION_SENSOR_INPUT (deref l_orientationData)))
+        local l_inGameExclusiveOrientationSensorVectorCanBeNull : i64 = (jm_get_1__hO__xAny (jm_get_0 (deref l_inGameFeatureChoiceGroups)) (jgetf_ORIENTATION_SENSOR_INPUT (deref l_orientationData)))
         if ((deref jexc) != 0:i64)
             return 0:i64
         if (jt (jb ((deref l_inGameExclusiveOrientationSensorVectorCanBeNull) == 0:i64)))
@@ -97,7 +97,7 @@ fn InGameFeatures__m_init_0 (this)
         (jm_add_1__hU (deref l_exclusiveScreenButtonsVector) (jgetf_HIDE_SCREEN_BUTTONS (deref l_touchFeatureFactory)))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_add_2__hSO (deref l_inGameFeatureChoiceGroups) (deref l_LABEL) (deref l_exclusiveScreenButtonsVector))
+        (jm_add_2__hSO__xString_BasicArrayList (deref l_inGameFeatureChoiceGroups) (deref l_LABEL) (deref l_exclusiveScreenButtonsVector))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -118,7 +118,7 @@ fn InGameFeatures__m_addToInGameMenu_0 (this)
     (jm_add_1__hU (deref l_inGameExclusiveOrientationSensorVector) (jgetf_NO_ORIENTATION (SensorFeatureFactory__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_2__hSO (InGameFeatureChoiceGroups__s_getExclusiveInstance_0) (jgetf_ORIENTATION_SENSOR_INPUT (deref l_orientationData)) (deref l_inGameExclusiveOrientationSensorVector))
+    (jm_add_2__hSO__xString_BasicArrayList (InGameFeatureChoiceGroups__s_getExclusiveInstance_0) (jgetf_ORIENTATION_SENSOR_INPUT (deref l_orientationData)) (deref l_inGameExclusiveOrientationSensorVector))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -134,7 +134,7 @@ fn InGameFeatures__m_isAny_0 (this)
         return 0:i64
     if (jt (jb ((jt (jb ((jt (jm_isFeature_1__hU (deref l_features) (jgetf_SHOW_SCREEN_BUTTONS (deref l_touchFeatureFactory)))) or (jt (jm_isFeature_1__hU (deref l_features) (jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS (deref l_touchFeatureFactory))))))) or (jt (jm_isFeature_1__hU (deref l_features) (jgetf_HIDE_SCREEN_BUTTONS (deref l_touchFeatureFactory)))))))
         return 1:i64
-    local l_exclusiveOrientationSensorVector : i64 = (jm_get_1__hO (jm_get_0 (GameFeatureChoiceGroups__s_getExclusiveInstance_0)) (jgetf_ORIENTATION_SENSOR_INPUT (OrientationData__s_getInstance_0)))
+    local l_exclusiveOrientationSensorVector : i64 = (jm_get_1__hO__xAny (jm_get_0 (GameFeatureChoiceGroups__s_getExclusiveInstance_0)) (jgetf_ORIENTATION_SENSOR_INPUT (OrientationData__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_exclusiveOrientationSensorVector) != 0:i64)))

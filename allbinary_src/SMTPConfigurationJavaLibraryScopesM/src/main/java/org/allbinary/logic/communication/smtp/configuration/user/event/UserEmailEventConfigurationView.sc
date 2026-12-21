@@ -46,19 +46,19 @@ fn UserEmailEventConfigurationView__init_1 (this p_node)
     local l_hashMap : i64 = (jm_createHashMap_0 (StdUtil__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_name : i64 = (DomNodeHelper__s_getTextNodeValue_2__hSO (UserEmailEventConfigurationData__sget_NAME) (deref l_childNodeList))
+    local l_name : i64 = (DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList (UserEmailEventConfigurationData__sget_NAME) (deref l_childNodeList))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_put_2__hSS (deref l_hashMap) (UserEmailEventConfigurationData__sget_NAME) (deref l_name))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_eventListenerClassPath : i64 = (DomNodeHelper__s_getTextNodeValue_2__hSO (UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH) (deref l_childNodeList))
+    local l_eventListenerClassPath : i64 = (DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList (UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH) (deref l_childNodeList))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_put_2__hSS (deref l_hashMap) (UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH) (deref l_eventListenerClassPath))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setUserEmailEventConfigurationInterface_1__hO this (UserEmailEventConfiguration__new_1 (deref l_hashMap)))
+    (jm_setUserEmailEventConfigurationInterface_1__hO__xUserEmailEventConfigurationInterface this (UserEmailEventConfiguration__new_1 (deref l_hashMap)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -82,7 +82,7 @@ fn UserEmailEventConfigurationView__init_b_1 (this p_userEmailEventConfiguration
     if ((deref jexc) != 0:i64)
         return 0:i64
     (UserEmailEventConfigurationView__initFields this)
-    (jm_setUserEmailEventConfigurationInterface_1__hO this (deref l_userEmailEventConfigurationInterface))
+    (jm_setUserEmailEventConfigurationInterface_1__hO__xUserEmailEventConfigurationInterface this (deref l_userEmailEventConfigurationInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -96,8 +96,8 @@ fn UserEmailEventConfigurationView__new_b_1 (p_userEmailEventConfigurationInterf
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig UserEmailEventConfigurationView__m_toXmlNode_1__pO i64 i64 -> i64
-fn UserEmailEventConfigurationView__m_toXmlNode_1__pO (this p_document)
+# jsig UserEmailEventConfigurationView__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn UserEmailEventConfigurationView__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -108,7 +108,7 @@ fn UserEmailEventConfigurationView__m_toXmlNode_1__pO (this p_document)
     local l_hashMap : i64 = (jm_toHashMap_0 (deref l_userEmailEventConfigurationMapping))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_node : i64 = (ModDomHelper__s_createNameValueNodes_3__hOSO (deref l_document) (UserEmailEventConfigurationData__sget_NAME) (deref l_hashMap))
+    local l_node : i64 = (ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap (deref l_document) (UserEmailEventConfigurationData__sget_NAME) (deref l_hashMap))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_node)
@@ -117,8 +117,8 @@ fn UserEmailEventConfigurationView__m_getUserEmailEventConfigurationInterface_0 
     returning i64
     let this = (jI this)
     return (UserEmailEventConfigurationView__uget_userEmailEventConfigurationInterface this)
-# jsig UserEmailEventConfigurationView__m_setUserEmailEventConfigurationInterface_1__pO i64 i64 -> i64
-fn UserEmailEventConfigurationView__m_setUserEmailEventConfigurationInterface_1__pO (this p_userEmailEventConfigurationInterface)
+# jsig UserEmailEventConfigurationView__m_setUserEmailEventConfigurationInterface_1__pO__xUserEmailEventConfigurationInterface i64 i64 -> i64
+fn UserEmailEventConfigurationView__m_setUserEmailEventConfigurationInterface_1__pO__xUserEmailEventConfigurationInterface (this p_userEmailEventConfigurationInterface)
     returning i64
     let this = (jI this)
     let p_userEmailEventConfigurationInterface = (jI p_userEmailEventConfigurationInterface)

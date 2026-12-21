@@ -52,8 +52,8 @@ fn PaintableComposite__new_1 (p_paintableArray)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PaintableComposite__m_paint_1__pO i64 i64 -> i64
-fn PaintableComposite__m_paint_1__pO (this p_graphics)
+# jsig PaintableComposite__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn PaintableComposite__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -67,15 +67,15 @@ fn PaintableComposite__m_paint_1__pO (this p_graphics)
         jfirst_N66519 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
-        (jm_paint_1__hO (jr_aget (PaintableComposite__uget_paintableArray this) (deref l_index)) (deref l_graphics))
+        (jm_paint_1__hO__xGraphics (jr_aget (PaintableComposite__uget_paintableArray this) (deref l_index)) (deref l_graphics))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PaintableComposite__m_paintThreed_1__pO i64 i64 -> i64
-fn PaintableComposite__m_paintThreed_1__pO (this p_graphics)
+# jsig PaintableComposite__m_paintThreed_1__pO__xGraphics i64 i64 -> i64
+fn PaintableComposite__m_paintThreed_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -89,7 +89,7 @@ fn PaintableComposite__m_paintThreed_1__pO (this p_graphics)
         jfirst_N66722 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
-        (jm_paintThreed_1__hO (jr_aget (PaintableComposite__uget_paintableArray this) (deref l_index)) (deref l_graphics))
+        (jm_paintThreed_1__hO__xGraphics (jr_aget (PaintableComposite__uget_paintableArray this) (deref l_index)) (deref l_graphics))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

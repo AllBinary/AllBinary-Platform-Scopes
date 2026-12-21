@@ -69,7 +69,7 @@ fn TransformInfoRequestHelper__m_update_0 (this)
         local l_hashMapData : i64 = (jm_toHashMap_0 (TransformInfoRequestHelper__uget_transformInfoInterface this))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_update_1__hO (TransformInfoEntityBuilder__s_getInstance_0) (deref l_hashMapData))
+        (jm_update_1__hO__xHashMap (TransformInfoEntityBuilder__s_getInstance_0) (deref l_hashMapData))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLTAGS (LogConfigTypeFactory__s_getInstance_0))))
@@ -100,7 +100,7 @@ fn TransformInfoRequestHelper__m_insert_0 (this)
         local l_values : i64 = (jm_toVector_0 (TransformInfoRequestHelper__uget_transformInfoInterface this))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_insert_1__hO (TransformInfoEntityBuilder__s_getInstance_0) (deref l_values))
+        (jm_insert_1__hO__xBasicArrayList (TransformInfoEntityBuilder__s_getInstance_0) (deref l_values))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLTAGS (LogConfigTypeFactory__s_getInstance_0))))
@@ -128,7 +128,7 @@ fn TransformInfoRequestHelper__m_delete_0 (this)
     let this = (jI this)
     loop ()
         local l_success : i64 = (jr_str "Delete Successfully")
-        (jm_delete_1__hO (TransformInfoEntityBuilder__s_getInstance_0) (jm_getKey_0 (TransformInfoRequestHelper__uget_transformInfoInterface this)))
+        (jm_delete_1__hO__xString (TransformInfoEntityBuilder__s_getInstance_0) (jm_getKey_0 (TransformInfoRequestHelper__uget_transformInfoInterface this)))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLTAGS (LogConfigTypeFactory__s_getInstance_0))))

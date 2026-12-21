@@ -43,10 +43,10 @@ fn CategoryHierarchy__init_2 (this p_rootCategoryInterface p_parentCategoryInter
         return 0:i64
     (CategoryHierarchy__initFields this)
     (CategoryHierarchy__uset_level this 0:i64)
-    (jm_setRoot_1__hO this (deref l_rootCategoryInterface))
+    (jm_setRoot_1__hO__xCategoryInterface this (deref l_rootCategoryInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setParent_1__hO this (deref l_parentCategoryInterface))
+    (jm_setParent_1__hO__xCategoryInterface this (deref l_parentCategoryInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -76,10 +76,10 @@ fn CategoryHierarchy__init_3 (this p_rootCategoryInterface p_parentCategoryInter
         return 0:i64
     (CategoryHierarchy__initFields this)
     (CategoryHierarchy__uset_level this (deref l_level))
-    (jm_setRoot_1__hO this (deref l_rootCategoryInterface))
+    (jm_setRoot_1__hO__xCategoryInterface this (deref l_rootCategoryInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setParent_1__hO this (deref l_parentCategoryInterface))
+    (jm_setParent_1__hO__xCategoryInterface this (deref l_parentCategoryInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -109,16 +109,16 @@ fn CategoryHierarchy__init_b_3 (this p_rootCategoryInterface p_parentCategoryInt
     if ((deref jexc) != 0:i64)
         return 0:i64
     (CategoryHierarchy__initFields this)
-    local l_levelString : i64 = (jm_getNonNull_1__hO (StringUtil__s_getInstance_0) (jm_get_1__hS (deref l_categoryPropertiesHashMap) (jgetf_LEVEL (CategoryData__s_getInstance_0))))
+    local l_levelString : i64 = (jm_getNonNull_1__hO__xString (StringUtil__s_getInstance_0) (jm_get_1__hS (deref l_categoryPropertiesHashMap) (jgetf_LEVEL (CategoryData__s_getInstance_0))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (CategoryHierarchy__uset_level this (jm_intValue_0 (Integer__s_valueOfString_1 (deref l_levelString))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setRoot_1__hO this (deref l_rootCategoryInterface))
+    (jm_setRoot_1__hO__xCategoryInterface this (deref l_rootCategoryInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setParent_1__hO this (deref l_parentCategoryInterface))
+    (jm_setParent_1__hO__xCategoryInterface this (deref l_parentCategoryInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -152,16 +152,16 @@ fn CategoryHierarchy__m_setLevel_1__pI (this p_level)
     local l_level : i64 = p_level
     (CategoryHierarchy__uset_level this (deref l_level))
     return 0:i64
-# jsig CategoryHierarchy__m_setParent_1__pO i64 i64 -> i64
-fn CategoryHierarchy__m_setParent_1__pO (this p_categoryInterface)
+# jsig CategoryHierarchy__m_setParent_1__pO__xCategoryInterface i64 i64 -> i64
+fn CategoryHierarchy__m_setParent_1__pO__xCategoryInterface (this p_categoryInterface)
     returning i64
     let this = (jI this)
     let p_categoryInterface = (jI p_categoryInterface)
     local l_categoryInterface : i64 = p_categoryInterface
     (CategoryHierarchy__uset_parentCategoryInterface this (deref l_categoryInterface))
     return 0:i64
-# jsig CategoryHierarchy__m_setRoot_1__pO i64 i64 -> i64
-fn CategoryHierarchy__m_setRoot_1__pO (this p_categoryInterface)
+# jsig CategoryHierarchy__m_setRoot_1__pO__xCategoryInterface i64 i64 -> i64
+fn CategoryHierarchy__m_setRoot_1__pO__xCategoryInterface (this p_categoryInterface)
     returning i64
     let this = (jI this)
     let p_categoryInterface = (jI p_categoryInterface)

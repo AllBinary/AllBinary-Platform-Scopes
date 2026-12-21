@@ -54,8 +54,8 @@ fn UpsShippingModule__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig UpsShippingModule__m_getCost_1__pO i64 i64 -> i64
-fn UpsShippingModule__m_getCost_1__pO (this p_order)
+# jsig UpsShippingModule__m_getCost_1__pO__xOrderInterface i64 i64 -> i64
+fn UpsShippingModule__m_getCost_1__pO__xOrderInterface (this p_order)
     returning i64
     let this = (jI this)
     let p_order = (jI p_order)

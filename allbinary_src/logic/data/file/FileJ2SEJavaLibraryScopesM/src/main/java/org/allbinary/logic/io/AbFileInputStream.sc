@@ -56,7 +56,7 @@ fn AbFileInputStream__s_createFromAbFile_1__pO (p_file)
     let p_file = (jI p_file)
     (AbFileInputStream__clinit)
     local l_file : i64 = p_file
-    return (AbFileInputStream__new_1 (jm_getPath_0 (AbFileNativeUtil__s_get_1__hO (deref l_file))))
+    return (AbFileInputStream__new_1 (jm_getPath_0 (AbFileNativeUtil__s_get_1__hO__xAbFile (deref l_file))))
 # jsig AbFileInputStream__s_createFromFile_1__pO i64 -> i64
 fn AbFileInputStream__s_createFromFile_1__pO (p_file)
     returning i64

@@ -60,8 +60,8 @@ fn CustomizersView__new_1 (p_transformInfoInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CustomizersView__m_toXmlNode_1__pO i64 i64 -> i64
-fn CustomizersView__m_toXmlNode_1__pO (this p_document)
+# jsig CustomizersView__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn CustomizersView__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -77,12 +77,12 @@ fn CustomizersView__m_toXmlNode_1__pO (this p_document)
         if ((deref jexc) != 0:i64)
             break;
         local l_index : i64 = 0:i64
-        local jfirst_N73153 : bool = true
+        local jfirst_N74451 : bool = true
         loop ()
-            if (not (deref jfirst_N73153))
+            if (not (deref jfirst_N74451))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N73153 = false
+            jfirst_N74451 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             local l_viewName : i64 = (jm_get_1__hI (CustomizersView__uget_customizersVector this) (deref l_index))
@@ -99,25 +99,25 @@ fn CustomizersView__m_toXmlNode_1__pO (this p_document)
         local l_objectArray : i64 = (jm_toArray_0 (deref l_unsortedCustomizerViewVector))
         if ((deref jexc) != 0:i64)
             break;
-        (Arrays__s_sort_2__hAO (deref l_objectArray) (StringComparator__new_0))
+        (Arrays__s_sort_2__hAO__xAnyA_StringComparator (deref l_objectArray) (StringComparator__new_0))
         if ((deref jexc) != 0:i64)
             break;
         local l_index : i64 = 0:i64
-        local jfirst_N73675 : bool = true
+        local jfirst_N74973 : bool = true
         loop ()
-            if (not (deref jfirst_N73675))
+            if (not (deref jfirst_N74973))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N73675 = false
+            jfirst_N74973 = false
             if (not (jt (jb ((deref l_index) < (jr_alen (deref l_objectArray))))))
                 break;
             local l_viewName : i64 = (jr_aget (deref l_objectArray) (deref l_index))
             if ((deref jexc) != 0:i64)
                 break;
-            local l_viewNameNode : i64 = (ModDomHelper__s_createNameValueNodes_4__hOSSS (deref l_document) (TransformTemplateCustomizerData__sget_NAME) (deref l_viewName) (jm_getPageNameHack_2__hSS (TransformTemplateCustomizerUtil__s_getInstance_0) (deref l_viewName) (jm_getStoreName_0 (jm_getWeblisketSession_0 this))))
+            local l_viewNameNode : i64 = (ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String (deref l_document) (TransformTemplateCustomizerData__sget_NAME) (deref l_viewName) (jm_getPageNameHack_2__hSS (TransformTemplateCustomizerUtil__s_getInstance_0) (deref l_viewName) (jm_getStoreName_0 (jm_getWeblisketSession_0 this))))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_appendChild_1__hO (deref l_node) (deref l_viewNameNode))
+            (jm_appendChild_1__hO__xNode (deref l_node) (deref l_viewNameNode))
             if ((deref jexc) != 0:i64)
                 break;
             repeat;
@@ -140,7 +140,7 @@ fn CustomizersView__m_toXmlNode_1__pO (this p_document)
 fn CustomizersView__m_addDomNodeInterfaces_0 (this)
     returning i64
     let this = (jI this)
-    (jm_addDomNodeInterface_1__hO this this)
+    (jm_addDomNodeInterface_1__hO__xDomNodeInterface this this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

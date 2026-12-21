@@ -46,8 +46,8 @@ fn OpenGLESStrings__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig OpenGLESStrings__m_set_1__pO i64 i64 -> i64
-fn OpenGLESStrings__m_set_1__pO (this p_gl)
+# jsig OpenGLESStrings__m_set_1__pO__xGL10 i64 i64 -> i64
+fn OpenGLESStrings__m_set_1__pO__xGL10 (this p_gl)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -56,22 +56,8 @@ fn OpenGLESStrings__m_set_1__pO (this p_gl)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OpenGLESStrings__m_initFont_3__pOII i64 i64 i64 i64 -> i64
-fn OpenGLESStrings__m_initFont_3__pOII (this p_gl p_width p_height)
-    returning i64
-    let this = (jI this)
-    let p_gl = (jI p_gl)
-    let p_width = (jI p_width)
-    let p_height = (jI p_height)
-    local l_gl : i64 = p_gl
-    local l_width : i64 = p_width
-    local l_height : i64 = p_height
-    (jthrow (RuntimeException__new_0))
-    if ((deref jexc) != 0:i64)
-        return 0:i64
-    return 0:i64
-# jsig OpenGLESStrings__m_update_3__pOII i64 i64 i64 i64 -> i64
-fn OpenGLESStrings__m_update_3__pOII (this p_gl p_width p_height)
+# jsig OpenGLESStrings__m_initFont_3__pOII__xGL10_int_int i64 i64 i64 i64 -> i64
+fn OpenGLESStrings__m_initFont_3__pOII__xGL10_int_int (this p_gl p_width p_height)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -84,8 +70,22 @@ fn OpenGLESStrings__m_update_3__pOII (this p_gl p_width p_height)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OpenGLESStrings__m_drawChar_6__pOOCIII i64 i64 i64 i64 i64 i64 i64 -> i64
-fn OpenGLESStrings__m_drawChar_6__pOOCIII (this p_gl p_graphics p_character p_x p_y p_anchor)
+# jsig OpenGLESStrings__m_update_3__pOII__xGL10_int_int i64 i64 i64 i64 -> i64
+fn OpenGLESStrings__m_update_3__pOII__xGL10_int_int (this p_gl p_width p_height)
+    returning i64
+    let this = (jI this)
+    let p_gl = (jI p_gl)
+    let p_width = (jI p_width)
+    let p_height = (jI p_height)
+    local l_gl : i64 = p_gl
+    local l_width : i64 = p_width
+    local l_height : i64 = p_height
+    (jthrow (RuntimeException__new_0))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return 0:i64
+# jsig OpenGLESStrings__m_drawChar_6__pOOCIII__xGL10_Graphics_char_int_int_int i64 i64 i64 i64 i64 i64 i64 -> i64
+fn OpenGLESStrings__m_drawChar_6__pOOCIII__xGL10_Graphics_char_int_int_int (this p_gl p_graphics p_character p_x p_y p_anchor)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -104,8 +104,8 @@ fn OpenGLESStrings__m_drawChar_6__pOOCIII (this p_gl p_graphics p_character p_x 
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OpenGLESStrings__m_drawChars_8__pOOAIIIII i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn OpenGLESStrings__m_drawChars_8__pOOAIIIII (this p_gl p_graphics p_data p_offset p_length p_x p_y p_anchor)
+# jsig OpenGLESStrings__m_drawChars_8__pOOAIIIII__xGL10_Graphics_charA_int_int_int_int_int i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn OpenGLESStrings__m_drawChars_8__pOOAIIIII__xGL10_Graphics_charA_int_int_int_int_int (this p_gl p_graphics p_data p_offset p_length p_x p_y p_anchor)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -128,8 +128,8 @@ fn OpenGLESStrings__m_drawChars_8__pOOAIIIII (this p_gl p_graphics p_data p_offs
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OpenGLESStrings__m_drawString_6__pOOSIII i64 i64 i64 i64 i64 i64 i64 -> i64
-fn OpenGLESStrings__m_drawString_6__pOOSIII (this p_gl p_graphics p_string p_x p_y p_anchor)
+# jsig OpenGLESStrings__m_drawString_6__pOOSIII__xGL10_Graphics_String_int_int_int i64 i64 i64 i64 i64 i64 i64 -> i64
+fn OpenGLESStrings__m_drawString_6__pOOSIII__xGL10_Graphics_String_int_int_int (this p_gl p_graphics p_string p_x p_y p_anchor)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -148,8 +148,8 @@ fn OpenGLESStrings__m_drawString_6__pOOSIII (this p_gl p_graphics p_string p_x p
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OpenGLESStrings__m_drawSubstring_8__pOOSIIIII i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn OpenGLESStrings__m_drawSubstring_8__pOOSIIIII (this p_gl p_graphics p_string p_offset p_len p_x p_y p_anchor)
+# jsig OpenGLESStrings__m_drawSubstring_8__pOOSIIIII__xGL10_Graphics_String_int_int_int_int_int i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn OpenGLESStrings__m_drawSubstring_8__pOOSIIIII__xGL10_Graphics_String_int_int_int_int_int (this p_gl p_graphics p_string p_offset p_len p_x p_y p_anchor)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -182,8 +182,8 @@ fn OpenGLESStrings__m_charWidth_1__pC (this p_ch)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OpenGLESStrings__m_charsWidth_3__pAII i64 i64 i64 i64 -> i64
-fn OpenGLESStrings__m_charsWidth_3__pAII (this p_ch p_offset p_length)
+# jsig OpenGLESStrings__m_charsWidth_3__pAII__xcharA_int_int i64 i64 i64 i64 -> i64
+fn OpenGLESStrings__m_charsWidth_3__pAII__xcharA_int_int (this p_ch p_offset p_length)
     returning i64
     let this = (jI this)
     let p_ch = (jI p_ch)

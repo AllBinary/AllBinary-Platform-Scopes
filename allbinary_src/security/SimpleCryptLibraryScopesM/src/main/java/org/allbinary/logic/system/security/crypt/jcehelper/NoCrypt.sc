@@ -46,15 +46,15 @@ fn NoCrypt__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig NoCrypt__m_encrypt_1__pA i64 i64 -> i64
-fn NoCrypt__m_encrypt_1__pA (this p_array)
+# jsig NoCrypt__m_encrypt_1__pA__xbyteA i64 i64 -> i64
+fn NoCrypt__m_encrypt_1__pA__xbyteA (this p_array)
     returning i64
     let this = (jI this)
     let p_array = (jI p_array)
     local l_array : i64 = p_array
     return (deref l_array)
-# jsig NoCrypt__m_decrypt_1__pA i64 i64 -> i64
-fn NoCrypt__m_decrypt_1__pA (this p_array)
+# jsig NoCrypt__m_decrypt_1__pA__xbyteA i64 i64 -> i64
+fn NoCrypt__m_decrypt_1__pA__xbyteA (this p_array)
     returning i64
     let this = (jI this)
     let p_array = (jI p_array)

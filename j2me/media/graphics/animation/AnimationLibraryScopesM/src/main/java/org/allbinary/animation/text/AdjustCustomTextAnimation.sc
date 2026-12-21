@@ -91,8 +91,8 @@ fn AdjustCustomTextAnimation__m_setDy_1__pI (this p_dy)
     local l_dy : i64 = p_dy
     (AdjustCustomTextAnimation__uset_dy this (deref l_dy))
     return 0:i64
-# jsig AdjustCustomTextAnimation__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn AdjustCustomTextAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig AdjustCustomTextAnimation__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn AdjustCustomTextAnimation__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -101,7 +101,7 @@ fn AdjustCustomTextAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
     local l_graphics : i64 = p_graphics
     local l_x : i64 = p_x
     local l_y : i64 = p_y
-    (CustomTextAnimation__m_paintXY_3__hOII this (deref l_graphics) (ji ((deref l_x) + (AdjustCustomTextAnimation__uget_dx this))) (ji ((deref l_y) + (AdjustCustomTextAnimation__uget_dy this))))
+    (CustomTextAnimation__m_paintXY_3__hOII__xGraphics_int_int this (deref l_graphics) (ji ((deref l_x) + (AdjustCustomTextAnimation__uget_dx this))) (ji ((deref l_y) + (AdjustCustomTextAnimation__uget_dy this))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

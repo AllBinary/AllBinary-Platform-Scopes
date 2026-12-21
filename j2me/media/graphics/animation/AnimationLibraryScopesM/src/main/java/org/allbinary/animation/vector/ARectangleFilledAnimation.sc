@@ -39,8 +39,8 @@ fn ARectangleFilledAnimation__m_nextFrame_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig ARectangleFilledAnimation__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn ARectangleFilledAnimation__m_paintXY_3__pOII (this p_graphics p_unusedX p_unusedY)
+# jsig ARectangleFilledAnimation__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn ARectangleFilledAnimation__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_unusedX p_unusedY)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -49,7 +49,7 @@ fn ARectangleFilledAnimation__m_paintXY_3__pOII (this p_graphics p_unusedX p_unu
     local l_graphics : i64 = p_graphics
     local l_unusedX : i64 = p_unusedX
     local l_unusedY : i64 = p_unusedY
-    (RectangleFilledAnimation__m_paintXY_3__hOII this (deref l_graphics) (ARectangleFilledAnimation__uget_x this) (ARectangleFilledAnimation__uget_y this))
+    (RectangleFilledAnimation__m_paintXY_3__hOII__xGraphics_int_int this (deref l_graphics) (ARectangleFilledAnimation__uget_x this) (ARectangleFilledAnimation__uget_y this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

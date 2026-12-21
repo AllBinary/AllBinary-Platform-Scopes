@@ -70,8 +70,8 @@ fn PopupMenuInputProcessor__new_4 (p_gameKeyEventList p_playerInputId p_gameCanv
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PopupMenuInputProcessor__m_init_1__pO i64 i64 -> i64
-fn PopupMenuInputProcessor__m_init_1__pO (this p_rectangle)
+# jsig PopupMenuInputProcessor__m_init_1__pO__xRectangle i64 i64 -> i64
+fn PopupMenuInputProcessor__m_init_1__pO__xRectangle (this p_rectangle)
     returning i64
     let this = (jI this)
     let p_rectangle = (jI p_rectangle)
@@ -110,12 +110,12 @@ fn PopupMenuInputProcessor__m_processInputList_0 (this)
         local l_key : i64 = 0:i64
         local l_gameKeyEvent : i64 = 0:i64
         local l_index : i64 = 0:i64
-        local jfirst_N82819 : bool = true
+        local jfirst_N82909 : bool = true
         loop ()
-            if (not (deref jfirst_N82819))
+            if (not (deref jfirst_N82909))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N82819 = false
+            jfirst_N82909 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             l_gameKeyEvent = (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index))
@@ -159,7 +159,7 @@ fn PopupMenuInputProcessor__m_processMotionInputs_0 (this)
         local l_motionGestureEvent : i64 = (jr_aget (jgetf_objectArray (PopupMenuInputProcessor__uget_motionGestureEventList this)) (deref l_lastIndex))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_processMotionInput_1__hO this (deref l_motionGestureEvent))
+        (jm_processMotionInput_1__hO__xMotionGestureEvent this (deref l_motionGestureEvent))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -167,8 +167,8 @@ fn PopupMenuInputProcessor__m_processMotionInputs_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_lastIndex)
-# jsig PopupMenuInputProcessor__m_processMotionInput_1__pO i64 i64 -> i64
-fn PopupMenuInputProcessor__m_processMotionInput_1__pO (this p_motionGestureEvent)
+# jsig PopupMenuInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent i64 i64 -> i64
+fn PopupMenuInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent (this p_motionGestureEvent)
     returning i64
     let this = (jI this)
     let p_motionGestureEvent = (jI p_motionGestureEvent)

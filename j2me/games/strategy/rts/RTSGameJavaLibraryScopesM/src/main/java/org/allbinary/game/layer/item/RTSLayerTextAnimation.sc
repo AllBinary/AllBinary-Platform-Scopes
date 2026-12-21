@@ -62,8 +62,8 @@ fn RTSLayerTextAnimation__new_2 (p_text p_image)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig RTSLayerTextAnimation__m_updateMeasurement_1__pO i64 i64 -> i64
-fn RTSLayerTextAnimation__m_updateMeasurement_1__pO (this p_graphics)
+# jsig RTSLayerTextAnimation__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn RTSLayerTextAnimation__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -78,8 +78,8 @@ fn RTSLayerTextAnimation__m_updateMeasurement_1__pO (this p_graphics)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RTSLayerTextAnimation__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn RTSLayerTextAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig RTSLayerTextAnimation__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn RTSLayerTextAnimation__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -88,10 +88,10 @@ fn RTSLayerTextAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
     local l_graphics : i64 = p_graphics
     local l_x : i64 = p_x
     local l_y : i64 = p_y
-    (jm_process_1__hO (RTSLayerTextAnimation__uget_myFontProcessor this) (deref l_graphics))
+    (jm_process_1__hO__xGraphics (RTSLayerTextAnimation__uget_myFontProcessor this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (Animation__m_paintXY_3__hOII this (deref l_graphics) (deref l_x) (deref l_y))
+    (Animation__m_paintXY_3__hOII__xGraphics_int_int this (deref l_graphics) (deref l_x) (deref l_y))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_adjustedCostY : i64 = (ji ((jm_getHeight_0 (RTSLayerTextAnimation__uget_image this)) - (RTSLayerTextAnimation__uget_fontHeight this)))

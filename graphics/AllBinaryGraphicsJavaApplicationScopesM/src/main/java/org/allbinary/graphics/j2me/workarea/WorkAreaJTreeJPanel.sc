@@ -72,13 +72,13 @@ fn WorkAreaJTreeJPanel__new_1 (p_workAreaName)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig WorkAreaJTreeJPanel__m_add_1__pO i64 i64 -> i64
-fn WorkAreaJTreeJPanel__m_add_1__pO (this p_treeNode)
+# jsig WorkAreaJTreeJPanel__m_add_1__pO__xMutableTreeNode i64 i64 -> i64
+fn WorkAreaJTreeJPanel__m_add_1__pO__xMutableTreeNode (this p_treeNode)
     returning i64
     let this = (jI this)
     let p_treeNode = (jI p_treeNode)
     local l_treeNode : i64 = p_treeNode
-    (jm_add_1__hO (WorkAreaJTreeJPanel__uget_rootTreeNode this) (deref l_treeNode))
+    (jm_add_1__hO__xMutableTreeNode (WorkAreaJTreeJPanel__uget_rootTreeNode this) (deref l_treeNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -89,7 +89,7 @@ fn WorkAreaJTreeJPanel__m_updateTree_0 (this)
     (WorkAreaJTreeJPanel__uset_workAreaJTree this (JTree__new_1 (WorkAreaJTreeJPanel__uget_rootTreeNode this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addMouseListener_1__hO (WorkAreaJTreeJPanel__uget_workAreaJTree this) (WorkAreaJTreeJPanel_1__new_1 this))
+    (jm_addMouseListener_1__hO__xMouseAdapter (WorkAreaJTreeJPanel__uget_workAreaJTree this) (WorkAreaJTreeJPanel_1__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_removeAll_0 (WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel this))
@@ -99,8 +99,8 @@ fn WorkAreaJTreeJPanel__m_updateTree_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WorkAreaJTreeJPanel__m_getNode_1__pA i64 i64 -> i64
-fn WorkAreaJTreeJPanel__m_getNode_1__pA (this p_treePathArray)
+# jsig WorkAreaJTreeJPanel__m_getNode_1__pA__xTreePathA i64 i64 -> i64
+fn WorkAreaJTreeJPanel__m_getNode_1__pA__xTreePathA (this p_treePathArray)
     returning i64
     let this = (jI this)
     let p_treePathArray = (jI p_treePathArray)
@@ -126,8 +126,8 @@ fn WorkAreaJTreeJPanel__m_getNode_1__pA (this p_treePathArray)
             return 0:i64
         _;
     return (deref l_basicArrayList)
-# jsig WorkAreaJTreeJPanel__m_getNode_1__pO i64 i64 -> i64
-fn WorkAreaJTreeJPanel__m_getNode_1__pO (this p_treePath)
+# jsig WorkAreaJTreeJPanel__m_getNode_1__pO__xTreePath i64 i64 -> i64
+fn WorkAreaJTreeJPanel__m_getNode_1__pO__xTreePath (this p_treePath)
     returning i64
     let this = (jI this)
     let p_treePath = (jI p_treePath)
@@ -165,7 +165,7 @@ fn WorkAreaJTreeJPanel__m_deselectAll_0 (this)
         local l_node : i64 = (jm_get_1__hI (WorkAreaJTreeJPanel__uget_highlightedBasicArrayList this) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (MyGraphicItemEventService__s_fire_1__hO (MyGraphicItemEvent__new_1 (MyGraphicItemEventSource__new_2 (MyGraphicItemEventService__sget_DESELECT) (deref l_node))))
+        (MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent (MyGraphicItemEvent__new_1 (MyGraphicItemEventSource__new_2 (MyGraphicItemEventService__sget_DESELECT) (deref l_node))))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
@@ -175,56 +175,56 @@ fn WorkAreaJTreeJPanel__m_deselectAll_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WorkAreaJTreeJPanel__m_selectGraphicItem_1__pO i64 i64 -> i64
-fn WorkAreaJTreeJPanel__m_selectGraphicItem_1__pO (this p_node)
+# jsig WorkAreaJTreeJPanel__m_selectGraphicItem_1__pO__xDefaultMutableTreeNode i64 i64 -> i64
+fn WorkAreaJTreeJPanel__m_selectGraphicItem_1__pO__xDefaultMutableTreeNode (this p_node)
     returning i64
     let this = (jI this)
     let p_node = (jI p_node)
     local l_node : i64 = p_node
-    (jm_add_1__hO (WorkAreaJTreeJPanel__uget_highlightedBasicArrayList this) (deref l_node))
+    (jm_add_1__hO__xDefaultMutableTreeNode (WorkAreaJTreeJPanel__uget_highlightedBasicArrayList this) (deref l_node))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (MyGraphicItemEventService__s_fire_1__hO (MyGraphicItemEvent__new_1 (MyGraphicItemEventSource__new_2 (MyGraphicItemEventService__sget_SELECT) (deref l_node))))
+    (MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent (MyGraphicItemEvent__new_1 (MyGraphicItemEventSource__new_2 (MyGraphicItemEventService__sget_SELECT) (deref l_node))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WorkAreaJTreeJPanel__m_removeGraphicItem_1__pO i64 i64 -> i64
-fn WorkAreaJTreeJPanel__m_removeGraphicItem_1__pO (this p_node)
+# jsig WorkAreaJTreeJPanel__m_removeGraphicItem_1__pO__xDefaultMutableTreeNode i64 i64 -> i64
+fn WorkAreaJTreeJPanel__m_removeGraphicItem_1__pO__xDefaultMutableTreeNode (this p_node)
     returning i64
     let this = (jI this)
     let p_node = (jI p_node)
     local l_node : i64 = p_node
-    (MyGraphicItemEventService__s_fire_1__hO (MyGraphicItemEvent__new_1 (MyGraphicItemEventSource__new_2 (MyGraphicItemEventService__sget_DELETE) (deref l_node))))
+    (MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent (MyGraphicItemEvent__new_1 (MyGraphicItemEventSource__new_2 (MyGraphicItemEventService__sget_DELETE) (deref l_node))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WorkAreaJTreeJPanel__m_removeCanvas_1__pO i64 i64 -> i64
-fn WorkAreaJTreeJPanel__m_removeCanvas_1__pO (this p_node)
+# jsig WorkAreaJTreeJPanel__m_removeCanvas_1__pO__xDefaultMutableTreeNode i64 i64 -> i64
+fn WorkAreaJTreeJPanel__m_removeCanvas_1__pO__xDefaultMutableTreeNode (this p_node)
     returning i64
     let this = (jI this)
     let p_node = (jI p_node)
     local l_node : i64 = p_node
-    (MyCanvasEventService__s_fire_1__hO (MyCanvasEvent__new_1 (MyCanvasEventSource__new_2 (MyCanvasEventService__sget_DELETE) (deref l_node))))
+    (MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent (MyCanvasEvent__new_1 (MyCanvasEventSource__new_2 (MyCanvasEventService__sget_DELETE) (deref l_node))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WorkAreaJTreeJPanel__m_remove_1__pO i64 i64 -> i64
-fn WorkAreaJTreeJPanel__m_remove_1__pO (this p_treePath)
+# jsig WorkAreaJTreeJPanel__m_remove_1__pO__xTreePath i64 i64 -> i64
+fn WorkAreaJTreeJPanel__m_remove_1__pO__xTreePath (this p_treePath)
     returning i64
     let this = (jI this)
     let p_treePath = (jI p_treePath)
     local l_treePath : i64 = p_treePath
-    local l_node : i64 = (jm_getNode_1__hO this (deref l_treePath))
+    local l_node : i64 = (jm_getNode_1__hO__xTreePath this (deref l_treePath))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_node) != 0:i64)))
         if (jt (jb (jisa (jclass (jm_getUserObject_0 (deref l_node))) (deref jcid_CanvasTreeLabel))))
-            (jm_removeCanvas_1__hO this (deref l_node))
+            (jm_removeCanvas_1__hO__xDefaultMutableTreeNode this (deref l_node))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
         else
-            (jm_removeGraphicItem_1__hO this (deref l_node))
+            (jm_removeGraphicItem_1__hO__xDefaultMutableTreeNode this (deref l_node))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -232,7 +232,7 @@ fn WorkAreaJTreeJPanel__m_remove_1__pO (this p_treePath)
     local l_parent : i64 = (jm_getParent_0 (deref l_node))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_remove_1__hO (deref l_parent) (deref l_node))
+    (jm_remove_1__hO__xDefaultMutableTreeNode (deref l_parent) (deref l_node))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -243,7 +243,7 @@ fn WorkAreaJTreeJPanel__m_copy_0 (this)
     local l_treePath : i64 = (jm_getSelectionPath_0 (WorkAreaJTreeJPanel__uget_workAreaJTree this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_copy_1__hO this (deref l_treePath))
+    (jm_copy_1__hO__xTreePath this (deref l_treePath))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_updateTree_0 this)
@@ -256,47 +256,47 @@ fn WorkAreaJTreeJPanel__m_copy_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WorkAreaJTreeJPanel__m_copy_1__pO i64 i64 -> i64
-fn WorkAreaJTreeJPanel__m_copy_1__pO (this p_treePath)
+# jsig WorkAreaJTreeJPanel__m_copy_1__pO__xTreePath i64 i64 -> i64
+fn WorkAreaJTreeJPanel__m_copy_1__pO__xTreePath (this p_treePath)
     returning i64
     let this = (jI this)
     let p_treePath = (jI p_treePath)
     local l_treePath : i64 = p_treePath
-    local l_node : i64 = (jm_getNode_1__hO this (deref l_treePath))
+    local l_node : i64 = (jm_getNode_1__hO__xTreePath this (deref l_treePath))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_node) != 0:i64)))
         if (jt (jb (jisa (jclass (jm_getUserObject_0 (deref l_node))) (deref jcid_CanvasTreeLabel))))
-            (MyCanvasEventService__s_fire_1__hO (MyCanvasEvent__new_1 (MyCanvasEventSource__new_2 (MyCanvasEventService__sget_DUPLICATE) (deref l_node))))
+            (MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent (MyCanvasEvent__new_1 (MyCanvasEventSource__new_2 (MyCanvasEventService__sget_DUPLICATE) (deref l_node))))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
         else
-            (MyGraphicItemEventService__s_fire_1__hO (MyGraphicItemEvent__new_1 (MyGraphicItemEventSource__new_2 (MyGraphicItemEventService__sget_DUPLICATE) (deref l_node))))
+            (MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent (MyGraphicItemEvent__new_1 (MyGraphicItemEventSource__new_2 (MyGraphicItemEventService__sget_DUPLICATE) (deref l_node))))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
         _;
     return 0:i64
-# jsig WorkAreaJTreeJPanel__m_rotate_2__pOD i64 i64 i64 -> i64
-fn WorkAreaJTreeJPanel__m_rotate_2__pOD (this p_treePath p_angle)
+# jsig WorkAreaJTreeJPanel__m_rotate_2__pOD__xTreePath_double i64 i64 i64 -> i64
+fn WorkAreaJTreeJPanel__m_rotate_2__pOD__xTreePath_double (this p_treePath p_angle)
     returning i64
     let this = (jI this)
     let p_treePath = (jI p_treePath)
     let p_angle = (jI p_angle)
     local l_treePath : i64 = p_treePath
     local l_angle : i64 = p_angle
-    local l_node : i64 = (jm_getNode_1__hO this (deref l_treePath))
+    local l_node : i64 = (jm_getNode_1__hO__xTreePath this (deref l_treePath))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_node) != 0:i64)))
         if (jt (jb (jisa (jclass (jm_getUserObject_0 (deref l_node))) (deref jcid_CanvasTreeLabel))))
-            (MyCanvasEventService__s_fire_1__hO (MyCanvasEvent__new_1 (MyCanvasEventSource__new_3 (MyCanvasEventService__sget_ROTATE) (deref l_angle) (deref l_node))))
+            (MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent (MyCanvasEvent__new_1 (MyCanvasEventSource__new_3 (MyCanvasEventService__sget_ROTATE) (deref l_angle) (deref l_node))))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
         else
-            (MyGraphicItemEventService__s_fire_1__hO (MyGraphicItemEvent__new_1 (MyGraphicItemEventSource__new_3 (MyGraphicItemEventService__sget_ROTATE) (deref l_angle) (deref l_node))))
+            (MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent (MyGraphicItemEvent__new_1 (MyGraphicItemEventSource__new_3 (MyGraphicItemEventService__sget_ROTATE) (deref l_angle) (deref l_node))))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -318,13 +318,13 @@ fn WorkAreaJTreeJPanel__m_expand_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WorkAreaJTreeJPanel__m_expand_1__pO i64 i64 -> i64
-fn WorkAreaJTreeJPanel__m_expand_1__pO (this p_treePath)
+# jsig WorkAreaJTreeJPanel__m_expand_1__pO__xTreePath i64 i64 -> i64
+fn WorkAreaJTreeJPanel__m_expand_1__pO__xTreePath (this p_treePath)
     returning i64
     let this = (jI this)
     let p_treePath = (jI p_treePath)
     local l_treePath : i64 = p_treePath
-    (jm_expandPath_1__hO (WorkAreaJTreeJPanel__uget_workAreaJTree this) (deref l_treePath))
+    (jm_expandPath_1__hO__xTreePath (WorkAreaJTreeJPanel__uget_workAreaJTree this) (deref l_treePath))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -350,13 +350,13 @@ fn WorkAreaJTreeJPanel__m_initComponents_0 (this)
     (WorkAreaJTreeJPanel__uset_workAreaPropertiesJPanel this (JPanel__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addPopupMenuListener_1__hO (WorkAreaJTreeJPanel__uget_itemJPopupMenu this) (WorkAreaJTreeJPanel_2__new_1 this))
+    (jm_addPopupMenuListener_1__hO__xPopupMenuListener (WorkAreaJTreeJPanel__uget_itemJPopupMenu this) (WorkAreaJTreeJPanel_2__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (WorkAreaJTreeJPanel__uget_deleteJMenuItem this) (jr_str "Delete"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addMouseListener_1__hO (WorkAreaJTreeJPanel__uget_deleteJMenuItem this) (WorkAreaJTreeJPanel_3__new_1 this))
+    (jm_addMouseListener_1__hO__xMouseAdapter (WorkAreaJTreeJPanel__uget_deleteJMenuItem this) (WorkAreaJTreeJPanel_3__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_add_1__hO (WorkAreaJTreeJPanel__uget_itemJPopupMenu this) (WorkAreaJTreeJPanel__uget_deleteJMenuItem this))
@@ -365,7 +365,7 @@ fn WorkAreaJTreeJPanel__m_initComponents_0 (this)
     (jm_setText_1__hS (WorkAreaJTreeJPanel__uget_copyJMenuItem this) (jr_str "Copy"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addMouseListener_1__hO (WorkAreaJTreeJPanel__uget_copyJMenuItem this) (WorkAreaJTreeJPanel_4__new_1 this))
+    (jm_addMouseListener_1__hO__xMouseAdapter (WorkAreaJTreeJPanel__uget_copyJMenuItem this) (WorkAreaJTreeJPanel_4__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_add_1__hO (WorkAreaJTreeJPanel__uget_itemJPopupMenu this) (WorkAreaJTreeJPanel__uget_copyJMenuItem this))
@@ -374,19 +374,19 @@ fn WorkAreaJTreeJPanel__m_initComponents_0 (this)
     (jm_setText_1__hS (WorkAreaJTreeJPanel__uget_rotateJMenuItem this) (jr_str "Rotate 45*"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addMouseListener_1__hO (WorkAreaJTreeJPanel__uget_rotateJMenuItem this) (WorkAreaJTreeJPanel_5__new_1 this))
+    (jm_addMouseListener_1__hO__xMouseAdapter (WorkAreaJTreeJPanel__uget_rotateJMenuItem this) (WorkAreaJTreeJPanel_5__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_add_1__hO (WorkAreaJTreeJPanel__uget_itemJPopupMenu this) (WorkAreaJTreeJPanel__uget_rotateJMenuItem this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (WorkAreaJTreeJPanel__u_setLayout_1__hO this (GridLayout__new_2 1:i64 1:i64))
+    (WorkAreaJTreeJPanel__u_setLayout_1__hO__xGridLayout this (GridLayout__new_2 1:i64 1:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addMouseListener_1__hO (WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel this) (WorkAreaJTreeJPanel_6__new_1 this))
+    (jm_addMouseListener_1__hO__xMouseAdapter (WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel this) (WorkAreaJTreeJPanel_6__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO (WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel this) (GridLayout__new_2 1:i64 0:i64))
+    (jm_setLayout_1__hO__xGridLayout (WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel this) (GridLayout__new_2 1:i64 0:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setViewportView_1__hO (WorkAreaJTreeJPanel__uget_itemJScrollPane1 this) (WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel this))
@@ -396,8 +396,8 @@ fn WorkAreaJTreeJPanel__m_initComponents_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WorkAreaJTreeJPanel__m_rotateJMenuItemMousePressed_1__pO i64 i64 -> i64
-fn WorkAreaJTreeJPanel__m_rotateJMenuItemMousePressed_1__pO (this p_evt)
+# jsig WorkAreaJTreeJPanel__m_rotateJMenuItemMousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn WorkAreaJTreeJPanel__m_rotateJMenuItemMousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -406,7 +406,7 @@ fn WorkAreaJTreeJPanel__m_rotateJMenuItemMousePressed_1__pO (this p_evt)
         local l_treePath : i64 = (jm_getSelectionPath_0 (WorkAreaJTreeJPanel__uget_workAreaJTree this))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_rotate_2__hOI this (deref l_treePath) 45:i64)
+        (jm_rotate_2__hOI__xTreePath_int this (deref l_treePath) 45:i64)
         if ((deref jexc) != 0:i64)
             break;
         (jm_updateTree_0 this)
@@ -429,8 +429,8 @@ fn WorkAreaJTreeJPanel__m_rotateJMenuItemMousePressed_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO i64 i64 -> i64
-fn WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO (this p_evt)
+# jsig WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -439,7 +439,7 @@ fn WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO (this p_evt)
         local l_selectedTreePathArray : i64 = (jm_getSelectionPaths_0 (WorkAreaJTreeJPanel__uget_workAreaJTree this))
         if ((deref jexc) != 0:i64)
             break;
-        local l_list : i64 = (jm_getNode_1__hA this (deref l_selectedTreePathArray))
+        local l_list : i64 = (jm_getNode_1__hA__xTreePathA this (deref l_selectedTreePathArray))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((jm_size_0 (deref l_list)) > 0:i64)))
@@ -487,12 +487,12 @@ fn WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO (this p_evt)
                     if ((deref jexc) != 0:i64)
                         break;
                     if (jt (jb (jisa (jclass (jm_getUserObject_0 (deref l_defaultMutableTreeNode))) (deref jcid_CanvasTreeLabel))))
-                        (MyCanvasEventService__s_fire_1__hO (MyCanvasEvent__new_1 (MyCanvasEventSource__new_2 (MyCanvasEventService__sget_SELECT) (deref l_defaultMutableTreeNode))))
+                        (MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent (MyCanvasEvent__new_1 (MyCanvasEventSource__new_2 (MyCanvasEventService__sget_SELECT) (deref l_defaultMutableTreeNode))))
                         if ((deref jexc) != 0:i64)
                             break;
                         _;
                     else
-                        (jm_selectGraphicItem_1__hO this (deref l_defaultMutableTreeNode))
+                        (jm_selectGraphicItem_1__hO__xDefaultMutableTreeNode this (deref l_defaultMutableTreeNode))
                         if ((deref jexc) != 0:i64)
                             break;
                         _;
@@ -512,22 +512,22 @@ fn WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeInvisible_1__pO i64 i64 -> i64
-fn WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeInvisible_1__pO (this p_evt)
+# jsig WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeInvisible_1__pO__xPopupMenuEvent i64 i64 -> i64
+fn WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeInvisible_1__pO__xPopupMenuEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
     return 0:i64
-# jsig WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeVisible_1__pO i64 i64 -> i64
-fn WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeVisible_1__pO (this p_evt)
+# jsig WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeVisible_1__pO__xPopupMenuEvent i64 i64 -> i64
+fn WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeVisible_1__pO__xPopupMenuEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
     return 0:i64
-# jsig WorkAreaJTreeJPanel__m_copyJMenuItemMousePressed_1__pO i64 i64 -> i64
-fn WorkAreaJTreeJPanel__m_copyJMenuItemMousePressed_1__pO (this p_evt)
+# jsig WorkAreaJTreeJPanel__m_copyJMenuItemMousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn WorkAreaJTreeJPanel__m_copyJMenuItemMousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -547,8 +547,8 @@ fn WorkAreaJTreeJPanel__m_copyJMenuItemMousePressed_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO i64 i64 -> i64
-fn WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO (this p_evt)
+# jsig WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -569,7 +569,7 @@ fn WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO (this p_evt)
             local l_treePath : i64 = (jr_aget (deref l_selectedTreePathArray) (deref l_index))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_remove_1__hO this (deref l_treePath))
+            (jm_remove_1__hO__xTreePath this (deref l_treePath))
             if ((deref jexc) != 0:i64)
                 break;
             (jm_updateTree_0 this)
@@ -595,8 +595,8 @@ fn WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO (this p_evt)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WorkAreaJTreeJPanel__m_workAreaPropertiesJPanelMousePressed_1__pO i64 i64 -> i64
-fn WorkAreaJTreeJPanel__m_workAreaPropertiesJPanelMousePressed_1__pO (this p_evt)
+# jsig WorkAreaJTreeJPanel__m_workAreaPropertiesJPanelMousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn WorkAreaJTreeJPanel__m_workAreaPropertiesJPanelMousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -627,13 +627,13 @@ fn WorkAreaJTreeJPanel_1__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig WorkAreaJTreeJPanel_1__m_mousePressed_1__pO i64 i64 -> i64
-fn WorkAreaJTreeJPanel_1__m_mousePressed_1__pO (this p_evt)
+# jsig WorkAreaJTreeJPanel_1__m_mousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn WorkAreaJTreeJPanel_1__m_mousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (WorkAreaJTreeJPanel_1__u_workAreaJTreeMousePressed_1__hU this (deref l_evt))
+    (WorkAreaJTreeJPanel_1__u_workAreaJTreeMousePressed_1__hU__xMouseEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -662,30 +662,30 @@ fn WorkAreaJTreeJPanel_2__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig WorkAreaJTreeJPanel_2__m_popupMenuCanceled_1__pO i64 i64 -> i64
-fn WorkAreaJTreeJPanel_2__m_popupMenuCanceled_1__pO (this p_evt)
+# jsig WorkAreaJTreeJPanel_2__m_popupMenuCanceled_1__pO__xPopupMenuEvent i64 i64 -> i64
+fn WorkAreaJTreeJPanel_2__m_popupMenuCanceled_1__pO__xPopupMenuEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
     return 0:i64
-# jsig WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeInvisible_1__pO i64 i64 -> i64
-fn WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeInvisible_1__pO (this p_evt)
+# jsig WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeInvisible_1__pO__xPopupMenuEvent i64 i64 -> i64
+fn WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeInvisible_1__pO__xPopupMenuEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (WorkAreaJTreeJPanel_2__u_itemJPopupMenuPopupMenuWillBecomeInvisible_1__hU this (deref l_evt))
+    (WorkAreaJTreeJPanel_2__u_itemJPopupMenuPopupMenuWillBecomeInvisible_1__hU__xMouseEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeVisible_1__pO i64 i64 -> i64
-fn WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeVisible_1__pO (this p_evt)
+# jsig WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeVisible_1__pO__xPopupMenuEvent i64 i64 -> i64
+fn WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeVisible_1__pO__xPopupMenuEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (WorkAreaJTreeJPanel_2__u_itemJPopupMenuPopupMenuWillBecomeVisible_1__hU this (deref l_evt))
+    (WorkAreaJTreeJPanel_2__u_itemJPopupMenuPopupMenuWillBecomeVisible_1__hU__xMouseEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -714,13 +714,13 @@ fn WorkAreaJTreeJPanel_3__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig WorkAreaJTreeJPanel_3__m_mousePressed_1__pO i64 i64 -> i64
-fn WorkAreaJTreeJPanel_3__m_mousePressed_1__pO (this p_evt)
+# jsig WorkAreaJTreeJPanel_3__m_mousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn WorkAreaJTreeJPanel_3__m_mousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (WorkAreaJTreeJPanel_3__u_deleteJMenuItemMousePressed_1__hU this (deref l_evt))
+    (WorkAreaJTreeJPanel_3__u_deleteJMenuItemMousePressed_1__hU__xMouseEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -749,13 +749,13 @@ fn WorkAreaJTreeJPanel_4__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig WorkAreaJTreeJPanel_4__m_mousePressed_1__pO i64 i64 -> i64
-fn WorkAreaJTreeJPanel_4__m_mousePressed_1__pO (this p_evt)
+# jsig WorkAreaJTreeJPanel_4__m_mousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn WorkAreaJTreeJPanel_4__m_mousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (WorkAreaJTreeJPanel_4__u_copyJMenuItemMousePressed_1__hU this (deref l_evt))
+    (WorkAreaJTreeJPanel_4__u_copyJMenuItemMousePressed_1__hU__xMouseEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -784,13 +784,13 @@ fn WorkAreaJTreeJPanel_5__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig WorkAreaJTreeJPanel_5__m_mousePressed_1__pO i64 i64 -> i64
-fn WorkAreaJTreeJPanel_5__m_mousePressed_1__pO (this p_evt)
+# jsig WorkAreaJTreeJPanel_5__m_mousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn WorkAreaJTreeJPanel_5__m_mousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (WorkAreaJTreeJPanel_5__u_rotateJMenuItemMousePressed_1__hU this (deref l_evt))
+    (WorkAreaJTreeJPanel_5__u_rotateJMenuItemMousePressed_1__hU__xMouseEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -819,13 +819,13 @@ fn WorkAreaJTreeJPanel_6__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig WorkAreaJTreeJPanel_6__m_mousePressed_1__pO i64 i64 -> i64
-fn WorkAreaJTreeJPanel_6__m_mousePressed_1__pO (this p_evt)
+# jsig WorkAreaJTreeJPanel_6__m_mousePressed_1__pO__xMouseEvent i64 i64 -> i64
+fn WorkAreaJTreeJPanel_6__m_mousePressed_1__pO__xMouseEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (WorkAreaJTreeJPanel_6__u_workAreaPropertiesJPanelMousePressed_1__hU this (deref l_evt))
+    (WorkAreaJTreeJPanel_6__u_workAreaPropertiesJPanelMousePressed_1__hU__xMouseEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

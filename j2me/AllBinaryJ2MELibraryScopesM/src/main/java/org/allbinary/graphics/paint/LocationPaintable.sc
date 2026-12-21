@@ -65,8 +65,8 @@ fn LocationPaintable__s_getInstance_0 ()
     returning i64
     (LocationPaintable__clinit)
     return (LocationPaintable__sget_instance)
-# jsig LocationPaintable__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn LocationPaintable__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig LocationPaintable__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn LocationPaintable__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

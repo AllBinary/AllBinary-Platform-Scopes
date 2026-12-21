@@ -46,8 +46,8 @@ fn OpenGLVUtilBase__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig OpenGLVUtilBase__m_glTexEnvix_4__pOIII i64 i64 i64 i64 i64 -> i64
-fn OpenGLVUtilBase__m_glTexEnvix_4__pOIII (this p_gl p_target p_pname p_param)
+# jsig OpenGLVUtilBase__m_glTexEnvix_4__pOIII__xGL10_int_int_int i64 i64 i64 i64 i64 -> i64
+fn OpenGLVUtilBase__m_glTexEnvix_4__pOIII__xGL10_int_int_int (this p_gl p_target p_pname p_param)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -59,8 +59,8 @@ fn OpenGLVUtilBase__m_glTexEnvix_4__pOIII (this p_gl p_target p_pname p_param)
     local l_pname : i64 = p_pname
     local l_param : i64 = p_param
     return 0:i64
-# jsig OpenGLVUtilBase__m_glTexParameterix_4__pOIII i64 i64 i64 i64 i64 -> i64
-fn OpenGLVUtilBase__m_glTexParameterix_4__pOIII (this p_gl p_target p_pname p_param)
+# jsig OpenGLVUtilBase__m_glTexParameterix_4__pOIII__xGL10_int_int_int i64 i64 i64 i64 i64 -> i64
+fn OpenGLVUtilBase__m_glTexParameterix_4__pOIII__xGL10_int_int_int (this p_gl p_target p_pname p_param)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -72,8 +72,8 @@ fn OpenGLVUtilBase__m_glTexParameterix_4__pOIII (this p_gl p_target p_pname p_pa
     local l_pname : i64 = p_pname
     local l_param : i64 = p_param
     return 0:i64
-# jsig OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ i64 i64 i64 i64 i64 -> i64
-fn OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ (this p_gl p_textureId p_target p_generateMipMap)
+# jsig OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ__xGL10_int_int_boolean i64 i64 i64 i64 i64 -> i64
+fn OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ__xGL10_int_int_boolean (this p_gl p_textureId p_target p_generateMipMap)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)

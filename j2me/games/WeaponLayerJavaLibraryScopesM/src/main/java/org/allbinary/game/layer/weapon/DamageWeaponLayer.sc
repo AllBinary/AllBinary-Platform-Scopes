@@ -59,7 +59,7 @@ fn DamageWeaponLayer__init_11 (this p_name p_remoteInfo p_movement p_animationIn
     if ((deref jexc) != 0:i64)
         return 0:i64
     (DamageWeaponLayer__initFields this)
-    (jm_setCollidableInferface_1__hO this (CollidableDamageWeaponBehavior__new_1 1:i64))
+    (jm_setCollidableInferface_1__hO__xCollidableDamageWeaponBehavior this (CollidableDamageWeaponBehavior__new_1 1:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

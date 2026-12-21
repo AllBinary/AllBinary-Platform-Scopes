@@ -52,7 +52,7 @@ fn UsersValidationView__init_1 (this p_transformInfoInterface)
     local l_userRole : i64 = (UserRoleB__s_getRole_1__hS (deref l_role))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (UsersValidationView__uset_userVector this (jm_getUsersWithRole_1__hO (UserEntityFactory__s_getInstance_0) (deref l_userRole)))
+    (UsersValidationView__uset_userVector this (jm_getUsersWithRole_1__hO__xUserRole (UserEntityFactory__s_getInstance_0) (deref l_userRole)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -86,8 +86,8 @@ fn UsersValidationView__m_toValidationInfoDoc_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig UsersValidationView__m_toValidationInfoNode_1__pO i64 i64 -> i64
-fn UsersValidationView__m_toValidationInfoNode_1__pO (this p_document)
+# jsig UsersValidationView__m_toValidationInfoNode_1__pO__xDocument i64 i64 -> i64
+fn UsersValidationView__m_toValidationInfoNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)

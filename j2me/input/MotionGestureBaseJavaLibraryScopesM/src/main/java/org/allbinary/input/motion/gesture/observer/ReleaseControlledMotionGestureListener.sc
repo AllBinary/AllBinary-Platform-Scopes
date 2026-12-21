@@ -70,8 +70,8 @@ fn ReleaseControlledMotionGestureListener__new_1 (p_signed)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ReleaseControlledMotionGestureListener__m_onEvent_1__pO i64 i64 -> i64
-fn ReleaseControlledMotionGestureListener__m_onEvent_1__pO (this p_eventObject)
+# jsig ReleaseControlledMotionGestureListener__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn ReleaseControlledMotionGestureListener__m_onEvent_1__pO__xAllBinaryEventObject (this p_eventObject)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
@@ -80,88 +80,88 @@ fn ReleaseControlledMotionGestureListener__m_onEvent_1__pO (this p_eventObject)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO i64 i64 -> i64
-fn ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO (this p_ev)
+# jsig ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO__xMotionGestureEvent i64 i64 -> i64
+fn ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO__xMotionGestureEvent (this p_ev)
     returning i64
     let this = (jI this)
     let p_ev = (jI p_ev)
     local l_ev : i64 = p_ev
-    (jm_onMotionGestureEvent_1__hO this (deref l_ev))
+    (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent this (deref l_ev))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO i64 i64 -> i64
-fn ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO (this p_ev)
+# jsig ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO__xMotionGestureEvent i64 i64 -> i64
+fn ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO__xMotionGestureEvent (this p_ev)
     returning i64
     let this = (jI this)
     let p_ev = (jI p_ev)
     local l_ev : i64 = p_ev
-    (jm_onMotionGestureEvent_1__hO this (deref l_ev))
+    (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent this (deref l_ev))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO i64 i64 -> i64
-fn ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO (this p_ev)
+# jsig ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO__xMotionGestureEvent i64 i64 -> i64
+fn ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO__xMotionGestureEvent (this p_ev)
     returning i64
     let this = (jI this)
     let p_ev = (jI p_ev)
     local l_ev : i64 = p_ev
-    (jm_onMotionGestureEvent_1__hO this (deref l_ev))
+    (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent this (deref l_ev))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO i64 i64 -> i64
-fn ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO (this p_ev)
+# jsig ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO__xMotionGestureEvent i64 i64 -> i64
+fn ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO__xMotionGestureEvent (this p_ev)
     returning i64
     let this = (jI this)
     let p_ev = (jI p_ev)
     local l_ev : i64 = p_ev
-    (jm_onMotionGestureEvent_1__hO this (deref l_ev))
+    (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent this (deref l_ev))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO i64 i64 -> i64
-fn ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO (this p_ev)
+# jsig ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO__xMotionGestureEvent i64 i64 -> i64
+fn ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO__xMotionGestureEvent (this p_ev)
     returning i64
     let this = (jI this)
     let p_ev = (jI p_ev)
     local l_ev : i64 = p_ev
-    (jm_onMotionGestureEvent_1__hO this (deref l_ev))
+    (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent this (deref l_ev))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO i64 i64 -> i64
-fn ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO (this p_ev)
+# jsig ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO__xMotionGestureEvent i64 i64 -> i64
+fn ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO__xMotionGestureEvent (this p_ev)
     returning i64
     let this = (jI this)
     let p_ev = (jI p_ev)
     local l_ev : i64 = p_ev
-    (jm_onMotionGestureEvent_1__hO this (deref l_ev))
+    (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent this (deref l_ev))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO i64 i64 -> i64
-fn ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO (this p_ev)
+# jsig ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO__xMotionGestureEvent i64 i64 -> i64
+fn ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO__xMotionGestureEvent (this p_ev)
     returning i64
     let this = (jI this)
     let p_ev = (jI p_ev)
     local l_ev : i64 = p_ev
-    (jm_onMotionGestureEvent_1__hO this (deref l_ev))
+    (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent this (deref l_ev))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO i64 i64 -> i64
-fn ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO (this p_ev)
+# jsig ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO__xMotionGestureEvent i64 i64 -> i64
+fn ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO__xMotionGestureEvent (this p_ev)
     returning i64
     let this = (jI this)
     let p_ev = (jI p_ev)
     local l_ev : i64 = p_ev
-    (jm_onMotionGestureEvent_1__hO this (deref l_ev))
+    (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent this (deref l_ev))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO i64 i64 -> i64
-fn ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO (this p_ev)
+# jsig ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO__xMotionGestureEvent i64 i64 -> i64
+fn ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO__xMotionGestureEvent (this p_ev)
     returning i64
     let this = (jI this)
     let p_ev = (jI p_ev)
@@ -170,19 +170,19 @@ fn ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO (
     (ReleaseControlledMotionGestureListener__uset_currentMotionGesture this (jgetf_NO_MOTION (TouchMotionGestureFactory__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_onMotionGestureEvent_1__hO this (deref l_ev))
+    (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent this (deref l_ev))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO i64 i64 -> i64
-fn ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO (this p_motionGestureEvent)
+# jsig ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent i64 i64 -> i64
+fn ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent (this p_motionGestureEvent)
     returning i64
     let this = (jI this)
     let p_motionGestureEvent = (jI p_motionGestureEvent)
     local l_motionGestureEvent : i64 = p_motionGestureEvent
     return 0:i64
-# jsig ReleaseControlledMotionGestureListener__m_released_1__pO i64 i64 -> i64
-fn ReleaseControlledMotionGestureListener__m_released_1__pO (this p_ev)
+# jsig ReleaseControlledMotionGestureListener__m_released_1__pO__xMotionGestureEvent i64 i64 -> i64
+fn ReleaseControlledMotionGestureListener__m_released_1__pO__xMotionGestureEvent (this p_ev)
     returning i64
     let this = (jI this)
     let p_ev = (jI p_ev)
@@ -208,8 +208,8 @@ fn ReleaseControlledMotionGestureListener__m_released_1__pO (this p_ev)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO i64 i64 -> i64
-fn ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO (this p_ev)
+# jsig ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGestureEvent i64 i64 -> i64
+fn ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGestureEvent (this p_ev)
     returning i64
     let this = (jI this)
     let p_ev = (jI p_ev)
@@ -220,13 +220,13 @@ fn ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO (this p_
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_motionGestureInput) == (jgetf_PRESSED (TouchMotionGestureFactory__s_getInstance_0)))))
-        (jm_onPressedMotionGestureEvent_1__hO this (deref l_ev))
+        (jm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent this (deref l_ev))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     else
         if (jt (jb ((deref l_motionGestureInput) == (jgetf_RELEASED (TouchMotionGestureFactory__s_getInstance_0)))))
-            (jm_released_1__hO this (deref l_ev))
+            (jm_released_1__hO__xMotionGestureEvent this (deref l_ev))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;

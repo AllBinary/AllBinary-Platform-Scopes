@@ -85,12 +85,12 @@ fn GroupLayerManagerListener__m_clear_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (ji ((deref l_size) - 1:i64))
-    local jfirst_N71357 : bool = true
+    local jfirst_N72573 : bool = true
     loop ()
-        if (not (deref jfirst_N71357))
+        if (not (deref jfirst_N72573))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N71357 = false
+        jfirst_N72573 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         l_groupList = (jr_aget (jgetf_objectArray (GroupLayerManagerListener__uget_list this)) (deref l_index))
@@ -103,8 +103,8 @@ fn GroupLayerManagerListener__m_clear_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO i64 i64 -> i64
-fn GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO (this p_groupInterfaceCompositeInterface)
+# jsig GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO__xGroupInterfaceCompositeInterface i64 i64 -> i64
+fn GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO__xGroupInterfaceCompositeInterface (this p_groupInterfaceCompositeInterface)
     returning i64
     let this = (jI this)
     let p_groupInterfaceCompositeInterface = (jI p_groupInterfaceCompositeInterface)
@@ -113,8 +113,8 @@ fn GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO (this p_groupInt
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jm_getGroupSize_1__hO this (jr_aget (deref l_groupInterfaceArray) 0:i64))
-# jsig GroupLayerManagerListener__m_getGroupSize_1__pO i64 i64 -> i64
-fn GroupLayerManagerListener__m_getGroupSize_1__pO (this p_groupInterface)
+# jsig GroupLayerManagerListener__m_getGroupSize_1__pO__xGroup i64 i64 -> i64
+fn GroupLayerManagerListener__m_getGroupSize_1__pO__xGroup (this p_groupInterface)
     returning i64
     let this = (jI this)
     let p_groupInterface = (jI p_groupInterface)
@@ -123,8 +123,8 @@ fn GroupLayerManagerListener__m_getGroupSize_1__pO (this p_groupInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jm_getGroupSizeById_1__hI this (deref l_id))
-# jsig GroupLayerManagerListener__m_getList_1__pO i64 i64 -> i64
-fn GroupLayerManagerListener__m_getList_1__pO (this p_groupInterface)
+# jsig GroupLayerManagerListener__m_getList_1__pO__xGroup i64 i64 -> i64
+fn GroupLayerManagerListener__m_getList_1__pO__xGroup (this p_groupInterface)
     returning i64
     let this = (jI this)
     let p_groupInterface = (jI p_groupInterface)
@@ -156,8 +156,8 @@ fn GroupLayerManagerListener__m_getGroupSizeById_1__pI (this p_groupId)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_size)
-# jsig GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO i64 i64 -> i64
-fn GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO (this p_groupInterface)
+# jsig GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO__xGroup i64 i64 -> i64
+fn GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO__xGroup (this p_groupInterface)
     returning i64
     let this = (jI this)
     let p_groupInterface = (jI p_groupInterface)
@@ -169,12 +169,12 @@ fn GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO (this p_groupInterf
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (ji ((deref l_size) - 1:i64))
-    local jfirst_N72390 : bool = true
+    local jfirst_N73606 : bool = true
     loop ()
-        if (not (deref jfirst_N72390))
+        if (not (deref jfirst_N73606))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N72390 = false
+        jfirst_N73606 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         if (jt (jb ((deref l_id) != (deref l_index))))
@@ -191,8 +191,8 @@ fn GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO (this p_groupInterf
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 1:i64
-# jsig GroupLayerManagerListener__m_isIdInList_2__pIO i64 i64 i64 -> i64
-fn GroupLayerManagerListener__m_isIdInList_2__pIO (this p_id p_excludeGroupList)
+# jsig GroupLayerManagerListener__m_isIdInList_2__pIO__xint_BasicArrayList i64 i64 i64 -> i64
+fn GroupLayerManagerListener__m_isIdInList_2__pIO__xint_BasicArrayList (this p_id p_excludeGroupList)
     returning i64
     let this = (jI this)
     let p_id = (jI p_id)
@@ -206,12 +206,12 @@ fn GroupLayerManagerListener__m_isIdInList_2__pIO (this p_id p_excludeGroupList)
     local l_groupInterface : i64 = 0:i64
     local l_groupId : i64 = 0:i64
     local l_index : i64 = (ji ((deref l_size) - 1:i64))
-    local jfirst_N72862 : bool = true
+    local jfirst_N74078 : bool = true
     loop ()
-        if (not (deref jfirst_N72862))
+        if (not (deref jfirst_N74078))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N72862 = false
+        jfirst_N74078 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         l_groupInterfaceArray = (jr_aget (jgetf_objectArray (deref l_excludeGroupList)) (deref l_index))
@@ -219,12 +219,12 @@ fn GroupLayerManagerListener__m_isIdInList_2__pIO (this p_id p_excludeGroupList)
             break;
         local l_size2 : i64 = (jr_alen (deref l_groupInterfaceArray))
         local l_index2 : i64 = 0:i64
-        local jfirst_N72978 : bool = true
+        local jfirst_N74194 : bool = true
         loop ()
-            if (not (deref jfirst_N72978))
+            if (not (deref jfirst_N74194))
                 l_index2 = (ji ((deref l_index2) + 1:i64))
                 _;
-            jfirst_N72978 = false
+            jfirst_N74194 = false
             if (not (jt (jb ((deref l_index2) < (deref l_size2)))))
                 break;
             l_groupInterface = (jr_aget (deref l_groupInterfaceArray) (deref l_index2))
@@ -242,8 +242,8 @@ fn GroupLayerManagerListener__m_isIdInList_2__pIO (this p_id p_excludeGroupList)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI i64 i64 i64 -> i64
-fn GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI (this p_excludeGroupList p_maxSize)
+# jsig GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI__xBasicArrayList_int i64 i64 i64 -> i64
+fn GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI__xBasicArrayList_int (this p_excludeGroupList p_maxSize)
     returning i64
     let this = (jI this)
     let p_excludeGroupList = (jI p_excludeGroupList)
@@ -254,15 +254,15 @@ fn GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI (this p_exclude
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (ji ((deref l_size) - 1:i64))
-    local jfirst_N73379 : bool = true
+    local jfirst_N74595 : bool = true
     loop ()
-        if (not (deref jfirst_N73379))
+        if (not (deref jfirst_N74595))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N73379 = false
+        jfirst_N74595 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
-        if (jt (jnot (jm_isIdInList_2__hIO this (deref l_index) (deref l_excludeGroupList))))
+        if (jt (jnot (jm_isIdInList_2__hIO__xint_BasicArrayList this (deref l_index) (deref l_excludeGroupList))))
             local l_groupSize : i64 = (jm_getGroupSizeById_1__hI this (deref l_index))
             if ((deref jexc) != 0:i64)
                 break;
@@ -281,7 +281,7 @@ fn GroupLayerManagerListener__m_init_1__pI (this p_total)
     local l_total : i64 = p_total
     loop ()
         if (jt (jb ((jm_size_0 (GroupLayerManagerListener__uget_list this)) <= (ji ((deref l_total) + 1:i64)))))
-            (jm_add_1__hO (GroupLayerManagerListener__uget_list this) (BasicArrayListD__new_0))
+            (jm_add_1__hO__xBasicArrayListD (GroupLayerManagerListener__uget_list this) (BasicArrayListD__new_0))
             if ((deref jexc) != 0:i64)
                 break;
             repeat;
@@ -290,8 +290,8 @@ fn GroupLayerManagerListener__m_init_1__pI (this p_total)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GroupLayerManagerListener__m_onEvent_1__pO i64 i64 -> i64
-fn GroupLayerManagerListener__m_onEvent_1__pO (this p_eventObject)
+# jsig GroupLayerManagerListener__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn GroupLayerManagerListener__m_onEvent_1__pO__xAllBinaryEventObject (this p_eventObject)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
@@ -300,8 +300,8 @@ fn GroupLayerManagerListener__m_onEvent_1__pO (this p_eventObject)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO i64 i64 -> i64
-fn GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO (this p_layerManagerEvent)
+# jsig GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent i64 i64 -> i64
+fn GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent (this p_layerManagerEvent)
     returning i64
     let this = (jI this)
     let p_layerManagerEvent = (jI p_layerManagerEvent)
@@ -316,12 +316,12 @@ fn GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO (this p_layerMan
     local l_id : i64 = 0:i64
     local l_groupList : i64 = 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N74131 : bool = true
+    local jfirst_N75347 : bool = true
     loop ()
-        if (not (deref jfirst_N74131))
+        if (not (deref jfirst_N75347))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N74131 = false
+        jfirst_N75347 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_id = (jm_getGroupId_0 (jr_aget (deref l_groupInterfaceArray) (deref l_index)))
@@ -335,8 +335,8 @@ fn GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO (this p_layerMan
             if ((deref jexc) != 0:i64)
                 break;
             _;
-        if (jt (jnot (jm_contains_1__hO (deref l_groupList) (deref l_layerInterface))))
-            (jm_add_1__hO (deref l_groupList) (deref l_layerInterface))
+        if (jt (jnot (jm_contains_1__hO__xAllBinaryLayer (deref l_groupList) (deref l_layerInterface))))
+            (jm_add_1__hO__xAllBinaryLayer (deref l_groupList) (deref l_layerInterface))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -346,8 +346,8 @@ fn GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO (this p_layerMan
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO i64 i64 -> i64
-fn GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO (this p_layerManagerEvent)
+# jsig GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent i64 i64 -> i64
+fn GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent (this p_layerManagerEvent)
     returning i64
     let this = (jI this)
     let p_layerManagerEvent = (jI p_layerManagerEvent)
@@ -362,12 +362,12 @@ fn GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO (this p_layerMan
     local l_id : i64 = 0:i64
     local l_groupList : i64 = 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N74796 : bool = true
+    local jfirst_N76012 : bool = true
     loop ()
-        if (not (deref jfirst_N74796))
+        if (not (deref jfirst_N76012))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N74796 = false
+        jfirst_N76012 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_id = (jm_getGroupId_0 (jr_aget (deref l_groupInterfaceArray) (deref l_index)))
@@ -376,7 +376,7 @@ fn GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO (this p_layerMan
         l_groupList = (jr_aget (jgetf_objectArray (GroupLayerManagerListener__uget_list this)) (deref l_id))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_remove_1__hO (deref l_groupList) (deref l_layerInterface))
+        (jm_remove_1__hO__xAllBinaryLayer (deref l_groupList) (deref l_layerInterface))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
@@ -401,12 +401,12 @@ fn GroupLayerManagerListener__m_log_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (ji ((deref l_size) - 1:i64))
-    local jfirst_N75334 : bool = true
+    local jfirst_N76550 : bool = true
     loop ()
-        if (not (deref jfirst_N75334))
+        if (not (deref jfirst_N76550))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N75334 = false
+        jfirst_N76550 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         local l_groupList : i64 = (jr_aget (jgetf_objectArray (GroupLayerManagerListener__uget_list this)) (deref l_index))

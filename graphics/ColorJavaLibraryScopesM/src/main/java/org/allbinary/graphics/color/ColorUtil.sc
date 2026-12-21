@@ -65,8 +65,8 @@ fn ColorUtil__s_getInstance_0 ()
     returning i64
     (ColorUtil__clinit)
     return (ColorUtil__sget_instance)
-# jsig ColorUtil__m_isGreyishOrWhiteLike_1__pO i64 i64 -> i64
-fn ColorUtil__m_isGreyishOrWhiteLike_1__pO (this p_color)
+# jsig ColorUtil__m_isGreyishOrWhiteLike_1__pO__xColor i64 i64 -> i64
+fn ColorUtil__m_isGreyishOrWhiteLike_1__pO__xColor (this p_color)
     returning i64
     let this = (jI this)
     let p_color = (jI p_color)
@@ -74,8 +74,8 @@ fn ColorUtil__m_isGreyishOrWhiteLike_1__pO (this p_color)
     if (jt (jb ((jt (jb ((jt (jb ((jr_iabs (ji ((jm_getRed_0 (deref l_color)) - (jm_getGreen_0 (deref l_color))))) > 20:i64))) or (jt (jb ((jr_iabs (ji ((jm_getRed_0 (deref l_color)) - (jm_getBlue_0 (deref l_color))))) > 20:i64)))))) or (jt (jb ((jr_iabs (ji ((jm_getGreen_0 (deref l_color)) - (jm_getBlue_0 (deref l_color))))) > 20:i64))))))
         return 0:i64
     return 1:i64
-# jsig ColorUtil__m_isDark_1__pO i64 i64 -> i64
-fn ColorUtil__m_isDark_1__pO (this p_color)
+# jsig ColorUtil__m_isDark_1__pO__xColor i64 i64 -> i64
+fn ColorUtil__m_isDark_1__pO__xColor (this p_color)
     returning i64
     let this = (jI this)
     let p_color = (jI p_color)

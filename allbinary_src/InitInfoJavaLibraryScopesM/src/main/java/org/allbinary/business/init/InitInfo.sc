@@ -135,8 +135,8 @@ fn InitInfo__m_set_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InitInfo__m_set_1__pO i64 i64 -> i64
-fn InitInfo__m_set_1__pO (this p_hashMap)
+# jsig InitInfo__m_set_1__pO__xHashMap i64 i64 -> i64
+fn InitInfo__m_set_1__pO__xHashMap (this p_hashMap)
     returning i64
     let this = (jI this)
     let p_hashMap = (jI p_hashMap)
@@ -282,31 +282,31 @@ fn InitInfo__m_setTesting_1__pS (this p_value)
     local l_value : i64 = p_value
     (InitInfo__uset_testing this (deref l_value))
     return 0:i64
-# jsig InitInfo__m_setTestHtmlPath_1__pO i64 i64 -> i64
-fn InitInfo__m_setTestHtmlPath_1__pO (this p_value)
+# jsig InitInfo__m_setTestHtmlPath_1__pO__xAbPath i64 i64 -> i64
+fn InitInfo__m_setTestHtmlPath_1__pO__xAbPath (this p_value)
     returning i64
     let this = (jI this)
     let p_value = (jI p_value)
     local l_value : i64 = p_value
     (InitInfo__uset_testHtmlPath this (deref l_value))
     return 0:i64
-# jsig InitInfo__m_setMainPath_1__pO i64 i64 -> i64
-fn InitInfo__m_setMainPath_1__pO (this p_value)
+# jsig InitInfo__m_setMainPath_1__pO__xAbPath i64 i64 -> i64
+fn InitInfo__m_setMainPath_1__pO__xAbPath (this p_value)
     returning i64
     let this = (jI this)
     let p_value = (jI p_value)
     local l_value : i64 = p_value
     (InitInfo__uset_mainPath this (deref l_value))
     return 0:i64
-# jsig InitInfo__m_isMainPathValid_1__pO i64 i64 -> i64
-fn InitInfo__m_isMainPathValid_1__pO (this p_abPath)
+# jsig InitInfo__m_isMainPathValid_1__pO__xAbPath i64 i64 -> i64
+fn InitInfo__m_isMainPathValid_1__pO__xAbPath (this p_abPath)
     returning i64
     let this = (jI this)
     let p_abPath = (jI p_abPath)
     local l_abPath : i64 = p_abPath
     return 1:i64
-# jsig InitInfo__m_isTestHtmlPathValid_1__pO i64 i64 -> i64
-fn InitInfo__m_isTestHtmlPathValid_1__pO (this p_abPath)
+# jsig InitInfo__m_isTestHtmlPathValid_1__pO__xAbPath i64 i64 -> i64
+fn InitInfo__m_isTestHtmlPathValid_1__pO__xAbPath (this p_abPath)
     returning i64
     let this = (jI this)
     let p_abPath = (jI p_abPath)

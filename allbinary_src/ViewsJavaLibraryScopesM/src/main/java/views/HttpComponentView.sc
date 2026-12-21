@@ -81,21 +81,21 @@ fn HttpComponentView__m_getTransformDocumentInterface_0 (this)
     returning i64
     let this = (jI this)
     return (HttpComponentView__uget_transformDocumentInterface this)
-# jsig HttpComponentView__m_setTransformDocumentInterface_1__pO i64 i64 -> i64
-fn HttpComponentView__m_setTransformDocumentInterface_1__pO (this p_transformDocumentInterface)
+# jsig HttpComponentView__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface i64 i64 -> i64
+fn HttpComponentView__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface (this p_transformDocumentInterface)
     returning i64
     let this = (jI this)
     let p_transformDocumentInterface = (jI p_transformDocumentInterface)
     local l_transformDocumentInterface : i64 = p_transformDocumentInterface
     (HttpComponentView__uset_transformDocumentInterface this (deref l_transformDocumentInterface))
     return 0:i64
-# jsig HttpComponentView__m_addDomNodeInterface_1__pO i64 i64 -> i64
-fn HttpComponentView__m_addDomNodeInterface_1__pO (this p_domNodeInterface)
+# jsig HttpComponentView__m_addDomNodeInterface_1__pO__xDomNodeInterface i64 i64 -> i64
+fn HttpComponentView__m_addDomNodeInterface_1__pO__xDomNodeInterface (this p_domNodeInterface)
     returning i64
     let this = (jI this)
     let p_domNodeInterface = (jI p_domNodeInterface)
     local l_domNodeInterface : i64 = p_domNodeInterface
-    (jm_add_1__hO (HttpComponentView__uget_domNodeInterfaceVector this) (deref l_domNodeInterface))
+    (jm_add_1__hO__xDomNodeInterface (HttpComponentView__uget_domNodeInterfaceVector this) (deref l_domNodeInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -108,12 +108,12 @@ fn HttpComponentView__m_toXmlDoc_0 (this)
         if ((deref jexc) != 0:i64)
             break;
         local l_index : i64 = 0:i64
-        local jfirst_N72441 : bool = true
+        local jfirst_N73569 : bool = true
         loop ()
-            if (not (deref jfirst_N72441))
+            if (not (deref jfirst_N73569))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N72441 = false
+            jfirst_N73569 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             local l_domNodeInterface : i64 = (jm_get_1__hI (HttpComponentView__uget_domNodeInterfaceVector this) (deref l_index))
@@ -148,15 +148,15 @@ fn HttpComponentView__m_getDoc_0 (this)
     local l_document : i64 = (jm_getDataDocument_0 (jm_getTransformInfoInterface_0 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_node : i64 = (DomNodeHelper__s_getFirstChildElement_1__hO (deref l_document))
+    local l_node : i64 = (DomNodeHelper__s_getFirstChildElement_1__hO__xDocument (deref l_document))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_node) != 0:i64)))
-        local l_dataNode : i64 = (jm_importNode_2__hOZ (jm_getDoc_0 (jm_getTransformDocumentInterface_0 this)) (deref l_node) 1:i64)
+        local l_dataNode : i64 = (jm_importNode_2__hOZ__xNode_boolean (jm_getDoc_0 (jm_getTransformDocumentInterface_0 this)) (deref l_node) 1:i64)
         if ((deref jexc) != 0:i64)
             return 0:i64
         if (jt (jb ((deref l_dataNode) != 0:i64)))
-            (jm_appendChild_1__hO (jm_getBaseNode_0 (jm_getTransformDocumentInterface_0 this)) (deref l_dataNode))
+            (jm_appendChild_1__hO__xNode (jm_getBaseNode_0 (jm_getTransformDocumentInterface_0 this)) (deref l_dataNode))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;

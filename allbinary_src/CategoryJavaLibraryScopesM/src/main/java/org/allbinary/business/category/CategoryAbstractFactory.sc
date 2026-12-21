@@ -62,8 +62,8 @@ fn CategoryAbstractFactory__m_getRootInstance_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CategoryAbstractFactory__m_getRootInstance_1__pO i64 i64 -> i64
-fn CategoryAbstractFactory__m_getRootInstance_1__pO (this p_categoryAbPath)
+# jsig CategoryAbstractFactory__m_getRootInstance_1__pO__xAbPath i64 i64 -> i64
+fn CategoryAbstractFactory__m_getRootInstance_1__pO__xAbPath (this p_categoryAbPath)
     returning i64
     let this = (jI this)
     let p_categoryAbPath = (jI p_categoryAbPath)
@@ -72,8 +72,8 @@ fn CategoryAbstractFactory__m_getRootInstance_1__pO (this p_categoryAbPath)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CategoryAbstractFactory__m_getRootInstanceFromNode_1__pO i64 i64 -> i64
-fn CategoryAbstractFactory__m_getRootInstanceFromNode_1__pO (this p_node)
+# jsig CategoryAbstractFactory__m_getRootInstanceFromNode_1__pO__xNode i64 i64 -> i64
+fn CategoryAbstractFactory__m_getRootInstanceFromNode_1__pO__xNode (this p_node)
     returning i64
     let this = (jI this)
     let p_node = (jI p_node)
@@ -110,8 +110,8 @@ fn CategoryAbstractFactory__m_getInstance_1__pS (this p_categoryName)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CategoryAbstractFactory__m_getInstance_3__pOOS i64 i64 i64 i64 -> i64
-fn CategoryAbstractFactory__m_getInstance_3__pOOS (this p_rootCategoryInterface p_parentCategoryInterface p_categoryName)
+# jsig CategoryAbstractFactory__m_getInstance_3__pOOS__xCategoryInterface_CategoryInterface_String i64 i64 i64 i64 -> i64
+fn CategoryAbstractFactory__m_getInstance_3__pOOS__xCategoryInterface_CategoryInterface_String (this p_rootCategoryInterface p_parentCategoryInterface p_categoryName)
     returning i64
     let this = (jI this)
     let p_rootCategoryInterface = (jI p_rootCategoryInterface)
@@ -142,8 +142,8 @@ fn CategoryAbstractFactory__m_getInstance_3__pOOS (this p_rootCategoryInterface 
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CategoryAbstractFactory__m_getInstance_1__pO i64 i64 -> i64
-fn CategoryAbstractFactory__m_getInstance_1__pO (this p_node)
+# jsig CategoryAbstractFactory__m_getInstance_1__pO__xNode i64 i64 -> i64
+fn CategoryAbstractFactory__m_getInstance_1__pO__xNode (this p_node)
     returning i64
     let this = (jI this)
     let p_node = (jI p_node)
@@ -170,8 +170,8 @@ fn CategoryAbstractFactory__m_getInstance_1__pO (this p_node)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CategoryAbstractFactory__m_getInstance_3__pOOO i64 i64 i64 i64 -> i64
-fn CategoryAbstractFactory__m_getInstance_3__pOOO (this p_rootCategoryInterface p_parentCategoryInterface p_node)
+# jsig CategoryAbstractFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_Node i64 i64 i64 i64 -> i64
+fn CategoryAbstractFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_Node (this p_rootCategoryInterface p_parentCategoryInterface p_node)
     returning i64
     let this = (jI this)
     let p_rootCategoryInterface = (jI p_rootCategoryInterface)
@@ -202,8 +202,8 @@ fn CategoryAbstractFactory__m_getInstance_3__pOOO (this p_rootCategoryInterface 
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CategoryAbstractFactory__m_getInstance_3__pOOO i64 i64 i64 i64 -> i64
-fn CategoryAbstractFactory__m_getInstance_3__pOOO (this p_rootCategoryInterface p_parentCategoryInterface p_categoryPropertiesHashMap)
+# jsig CategoryAbstractFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_HashMap i64 i64 i64 i64 -> i64
+fn CategoryAbstractFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_HashMap (this p_rootCategoryInterface p_parentCategoryInterface p_categoryPropertiesHashMap)
     returning i64
     let this = (jI this)
     let p_rootCategoryInterface = (jI p_rootCategoryInterface)

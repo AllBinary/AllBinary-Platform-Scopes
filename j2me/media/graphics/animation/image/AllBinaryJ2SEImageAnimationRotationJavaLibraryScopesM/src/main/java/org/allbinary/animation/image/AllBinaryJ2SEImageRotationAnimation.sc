@@ -92,7 +92,7 @@ fn AllBinaryJ2SEImageRotationAnimation__init_5 (this p_originalImage p_image p_a
     (jr_aset (AllBinaryJ2SEImageRotationAnimation__uget_twoImages this) 0:i64 (deref l_image))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jr_aset (AllBinaryJ2SEImageRotationAnimation__uget_twoImages this) 1:i64 (jm_createImageForRotation_1__hO (ImageCopyUtil__s_getInstance_0) (deref l_image)))
+    (jr_aset (AllBinaryJ2SEImageRotationAnimation__uget_twoImages this) 1:i64 (jm_createImageForRotation_1__hO__xImage (ImageCopyUtil__s_getInstance_0) (deref l_image)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -110,8 +110,8 @@ fn AllBinaryJ2SEImageRotationAnimation__new_5 (p_originalImage p_image p_angleIn
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AllBinaryJ2SEImageRotationAnimation__m_setBasicColorP_1__pO i64 i64 -> i64
-fn AllBinaryJ2SEImageRotationAnimation__m_setBasicColorP_1__pO (this p_basicColor)
+# jsig AllBinaryJ2SEImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor i64 i64 -> i64
+fn AllBinaryJ2SEImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor (this p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)
@@ -120,7 +120,7 @@ fn AllBinaryJ2SEImageRotationAnimation__m_setBasicColorP_1__pO (this p_basicColo
     if (jt (jb ((jt (jb ((jm_getBasicColorP_0 this) == 0:i64))) or (jt (jb ((jm_intValue_0 (jm_getBasicColorP_0 this)) != (jm_intValue_0 (deref l_basicColor))))))))
         l_changed = 1:i64
         _;
-    (ImageBaseRotationAnimation__m_setBasicColorP_1__hO this (deref l_basicColor))
+    (ImageBaseRotationAnimation__m_setBasicColorP_1__hO__xBasicColor this (deref l_basicColor))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (deref l_changed))
@@ -132,8 +132,8 @@ fn AllBinaryJ2SEImageRotationAnimation__m_setBasicColorP_1__pO (this p_basicColo
             return 0:i64
         _;
     return 0:i64
-# jsig AllBinaryJ2SEImageRotationAnimation__m_changeBasicColor_1__pO i64 i64 -> i64
-fn AllBinaryJ2SEImageRotationAnimation__m_changeBasicColor_1__pO (this p_basicColor)
+# jsig AllBinaryJ2SEImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor i64 i64 -> i64
+fn AllBinaryJ2SEImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor (this p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)
@@ -142,7 +142,7 @@ fn AllBinaryJ2SEImageRotationAnimation__m_changeBasicColor_1__pO (this p_basicCo
     if (jt (jb ((jt (jb ((jm_getChangeBasicColor_0 this) == 0:i64))) or (jt (jb ((jm_intValue_0 (jm_getChangeBasicColor_0 this)) != (jm_intValue_0 (deref l_basicColor))))))))
         l_changed = 1:i64
         _;
-    (ImageBaseRotationAnimation__m_changeBasicColor_1__hO this (deref l_basicColor))
+    (ImageBaseRotationAnimation__m_changeBasicColor_1__hO__xBasicColor this (deref l_basicColor))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (deref l_changed))
@@ -283,8 +283,8 @@ fn AllBinaryJ2SEImageRotationAnimation__m_swap_0 (this)
         (AllBinaryJ2SEImageRotationAnimation__uset_bufferedImageIndex this 0:i64)
         _;
     return 0:i64
-# jsig AllBinaryJ2SEImageRotationAnimation__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn AllBinaryJ2SEImageRotationAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig AllBinaryJ2SEImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn AllBinaryJ2SEImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -309,12 +309,12 @@ fn AllBinaryJ2SEImageRotationAnimation__m_close_0 (this)
         return 0:i64
     local l_size2 : i64 = (jr_alen (AllBinaryJ2SEImageRotationAnimation__uget_twoImages this))
     local l_index : i64 = 0:i64
-    local jfirst_N77868 : bool = true
+    local jfirst_N77895 : bool = true
     loop ()
-        if (not (deref jfirst_N77868))
+        if (not (deref jfirst_N77895))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N77868 = false
+        jfirst_N77895 = false
         if (not (jt (jb ((deref l_index) < (deref l_size2)))))
             break;
         (jm_disposeImage_1__hO (deref l_disposalUtil) (jr_aget (AllBinaryJ2SEImageRotationAnimation__uget_twoImages this) (deref l_index)))
@@ -325,12 +325,12 @@ fn AllBinaryJ2SEImageRotationAnimation__m_close_0 (this)
         return 0:i64
     local l_size : i64 = (jr_alen (AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray this))
     local l_index : i64 = 0:i64
-    local jfirst_N78037 : bool = true
+    local jfirst_N78064 : bool = true
     loop ()
-        if (not (deref jfirst_N78037))
+        if (not (deref jfirst_N78064))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N78037 = false
+        jfirst_N78064 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         (jm_disposeImage_1__hO (deref l_disposalUtil) (jr_aget (AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray this) (deref l_index)))
@@ -358,12 +358,12 @@ fn AllBinaryJ2SEImageRotationAnimation__m_finalize_0 (this)
         return 0:i64
     local l_size2 : i64 = (jr_alen (AllBinaryJ2SEImageRotationAnimation__uget_twoImages this))
     local l_index : i64 = 0:i64
-    local jfirst_N78386 : bool = true
+    local jfirst_N78413 : bool = true
     loop ()
-        if (not (deref jfirst_N78386))
+        if (not (deref jfirst_N78413))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N78386 = false
+        jfirst_N78413 = false
         if (not (jt (jb ((deref l_index) < (deref l_size2)))))
             break;
         (jm_disposeImage_1__hO (deref l_disposalUtil) (jr_aget (AllBinaryJ2SEImageRotationAnimation__uget_twoImages this) (deref l_index)))
@@ -374,12 +374,12 @@ fn AllBinaryJ2SEImageRotationAnimation__m_finalize_0 (this)
         return 0:i64
     local l_size : i64 = (jr_alen (AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray this))
     local l_index : i64 = 0:i64
-    local jfirst_N78555 : bool = true
+    local jfirst_N78582 : bool = true
     loop ()
-        if (not (deref jfirst_N78555))
+        if (not (deref jfirst_N78582))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N78555 = false
+        jfirst_N78582 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         (jm_disposeImage_1__hO (deref l_disposalUtil) (jr_aget (AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray this) (deref l_index)))

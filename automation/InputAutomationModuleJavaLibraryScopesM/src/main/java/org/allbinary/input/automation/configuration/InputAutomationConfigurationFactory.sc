@@ -73,8 +73,8 @@ fn InputAutomationConfigurationFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig InputAutomationConfigurationFactory__m_init_1__pO i64 i64 -> i64
-fn InputAutomationConfigurationFactory__m_init_1__pO (this p_abeClientInformation)
+# jsig InputAutomationConfigurationFactory__m_init_1__pO__xAbeClientInformationInterface i64 i64 -> i64
+fn InputAutomationConfigurationFactory__m_init_1__pO__xAbeClientInformationInterface (this p_abeClientInformation)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -93,13 +93,13 @@ fn InputAutomationConfigurationFactory__m_init_1__pO (this p_abeClientInformatio
         (jm_putF_3__hSSS (deref l_logUtil) (jr_str "LoadingConfiguration") (deref l_INPUT_AUTOMATION_CONFIGURATION) (jgetf_INIT (deref l_commonStrings)))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        local l_jaxbContext : i64 = (JAXBContext__s_newInstance_1__hU (jr_str "InputAutomationConfiguration"))
+        local l_jaxbContext : i64 = (JAXBContext__s_newInstance_1__hU__xClass (jr_str "InputAutomationConfiguration"))
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_unmarshaller : i64 = (jm_createUnmarshaller_0 (deref l_jaxbContext))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        local l_root : i64 = (jm_unmarshal_2__hOU (deref l_unmarshaller) (StreamSource__new_1 (FileInputStream__new_1 (deref l_file))) (jr_str "InputAutomationConfiguration"))
+        local l_root : i64 = (jm_unmarshal_2__hOU__xStreamSource_Class (deref l_unmarshaller) (StreamSource__new_1 (FileInputStream__new_1 (deref l_file))) (jr_str "InputAutomationConfiguration"))
         if ((deref jexc) != 0:i64)
             return 0:i64
         (InputAutomationConfigurationFactory__uset_inputAutomationConfiguration this (jm_getValue_0 (deref l_root)))
@@ -117,18 +117,18 @@ fn InputAutomationConfigurationFactory__m_init_1__pO (this p_abeClientInformatio
                 return 0:i64
             local l_inputAutomationModuleConfiguration : i64 = 0:i64
             local l_index : i64 = 0:i64
-            local jfirst_N78304 : bool = true
+            local jfirst_N78414 : bool = true
             loop ()
-                if (not (deref jfirst_N78304))
+                if (not (deref jfirst_N78414))
                     l_index = (ji ((deref l_index) + 1:i64))
                     _;
-                jfirst_N78304 = false
+                jfirst_N78414 = false
                 if (not (jt (jb ((deref l_index) < (deref l_size)))))
                     break;
                 l_inputAutomationModuleConfiguration = (jm_get_1__hI (deref l_inputAutomationModuleConfigurationList) (deref l_index))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_init_1__hO (deref l_inputAutomationModuleConfiguration) (deref l_abeClientInformation))
+                (jm_init_1__hO__xAbeClientInformationInterface (deref l_inputAutomationModuleConfiguration) (deref l_abeClientInformation))
                 if ((deref jexc) != 0:i64)
                     break;
                 repeat;

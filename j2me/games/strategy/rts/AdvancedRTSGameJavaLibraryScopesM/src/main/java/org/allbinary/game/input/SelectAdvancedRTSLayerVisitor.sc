@@ -52,8 +52,8 @@ fn SelectAdvancedRTSLayerVisitor__new_1 (p_selectedRTSLayersPlayerGameInput)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig SelectAdvancedRTSLayerVisitor__m_visit_1__pO i64 i64 -> i64
-fn SelectAdvancedRTSLayerVisitor__m_visit_1__pO (this p_anyType)
+# jsig SelectAdvancedRTSLayerVisitor__m_visit_1__pO__xAny i64 i64 -> i64
+fn SelectAdvancedRTSLayerVisitor__m_visit_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
@@ -70,12 +70,12 @@ fn SelectAdvancedRTSLayerVisitor__m_visit_1__pO (this p_anyType)
         local l_currentRTSLayer : i64 = 0:i64
         local l_unitLayer : i64 = 0:i64
         local l_index : i64 = (ji ((jm_size_0 (deref l_list)) - 1:i64))
-        local jfirst_N78922 : bool = true
+        local jfirst_N78943 : bool = true
         loop ()
-            if (not (deref jfirst_N78922))
+            if (not (deref jfirst_N78943))
                 l_index = (ji ((deref l_index) - 1:i64))
                 _;
-            jfirst_N78922 = false
+            jfirst_N78943 = false
             if (not (jt (jb ((deref l_index) >= 0:i64))))
                 break;
             l_currentRTSLayer = (jm_get_1__hI (deref l_list) (deref l_index))
@@ -83,10 +83,10 @@ fn SelectAdvancedRTSLayerVisitor__m_visit_1__pO (this p_anyType)
                 break;
             if (jt (jb ((jm_getType_0 (deref l_currentRTSLayer)) == (UnitLayer__s_getStaticType_0))))
                 l_unitLayer = (deref l_currentRTSLayer)
-                (jm_setParentLayer_1__hO (deref l_unitLayer) (deref l_rtsGameLayer))
+                (jm_setParentLayer_1__hO__xAdvancedRTSGameLayer (deref l_unitLayer) (deref l_rtsGameLayer))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_set_2__hOO (deref l_assignWaypointsUtil) (deref l_unitLayer) (deref l_rtsGameLayer))
+                (jm_set_2__hOO__xUnitLayer_AdvancedRTSGameLayer (deref l_assignWaypointsUtil) (deref l_unitLayer) (deref l_rtsGameLayer))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;

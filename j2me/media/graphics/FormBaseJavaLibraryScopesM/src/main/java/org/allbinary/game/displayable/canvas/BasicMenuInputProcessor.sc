@@ -64,25 +64,25 @@ fn BasicMenuInputProcessor__new_3 (p_gameKeyEventList p_playerInputId p_gameCanv
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO i64 i64 -> i64
-fn BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO (this p_motionGestureEvent)
+# jsig BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent i64 i64 -> i64
+fn BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent (this p_motionGestureEvent)
     returning i64
     let this = (jI this)
     let p_motionGestureEvent = (jI p_motionGestureEvent)
     local l_motionGestureEvent : i64 = p_motionGestureEvent
-    (jm_add_1__hO (BasicMenuInputProcessor__uget_motionGestureEventList this) (deref l_motionGestureEvent))
+    (jm_add_1__hO__xMotionGestureEvent (BasicMenuInputProcessor__uget_motionGestureEventList this) (deref l_motionGestureEvent))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO i64 i64 -> i64
-fn BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO (this p_motionGestureEvent)
+# jsig BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent i64 i64 -> i64
+fn BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent (this p_motionGestureEvent)
     returning i64
     let this = (jI this)
     let p_motionGestureEvent = (jI p_motionGestureEvent)
     local l_motionGestureEvent : i64 = p_motionGestureEvent
     return 0:i64
-# jsig BasicMenuInputProcessor__m_setCanvas_1__pO i64 i64 -> i64
-fn BasicMenuInputProcessor__m_setCanvas_1__pO (this p_canvas)
+# jsig BasicMenuInputProcessor__m_setCanvas_1__pO__xMyCanvas i64 i64 -> i64
+fn BasicMenuInputProcessor__m_setCanvas_1__pO__xMyCanvas (this p_canvas)
     returning i64
     let this = (jI this)
     let p_canvas = (jI p_canvas)

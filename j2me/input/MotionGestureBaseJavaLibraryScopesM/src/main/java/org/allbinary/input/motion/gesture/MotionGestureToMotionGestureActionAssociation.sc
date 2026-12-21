@@ -61,8 +61,8 @@ fn MotionGestureToMotionGestureActionAssociation__m_getMotionGesture_0 (this)
     returning i64
     let this = (jI this)
     return (MotionGestureToMotionGestureActionAssociation__uget_list this)
-# jsig MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO i64 i64 -> i64
-fn MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO (this p_list)
+# jsig MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO__xBasicArrayList i64 i64 -> i64
+fn MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO__xBasicArrayList (this p_list)
     returning i64
     let this = (jI this)
     let p_list = (jI p_list)
@@ -74,16 +74,16 @@ fn MotionGestureToMotionGestureActionAssociation__m_getCommandAction_0 (this)
     returning i64
     let this = (jI this)
     return (MotionGestureToMotionGestureActionAssociation__uget_motionGestureAction this)
-# jsig MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO i64 i64 -> i64
-fn MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO (this p_commandAction)
+# jsig MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO__xCompleteMotionGestureInputEvent i64 i64 -> i64
+fn MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO__xCompleteMotionGestureInputEvent (this p_commandAction)
     returning i64
     let this = (jI this)
     let p_commandAction = (jI p_commandAction)
     local l_commandAction : i64 = p_commandAction
     (MotionGestureToMotionGestureActionAssociation__uset_motionGestureAction this (deref l_commandAction))
     return 0:i64
-# jsig MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO i64 i64 -> i64
-fn MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO (this p_aList)
+# jsig MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO__xBasicArrayList i64 i64 -> i64
+fn MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO__xBasicArrayList (this p_aList)
     returning i64
     let this = (jI this)
     let p_aList = (jI p_aList)

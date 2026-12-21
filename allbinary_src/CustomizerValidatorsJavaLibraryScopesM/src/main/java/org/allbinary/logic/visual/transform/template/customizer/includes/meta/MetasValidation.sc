@@ -61,13 +61,13 @@ fn MetasValidation__init_1 (this p_storeName)
     local l_descriptionMetaValidation : i64 = (MetaValidation__new_4 (jgetf_NAME (HtmlMetaAttributeDataFactory__s_getInstance_0)) (jr_str "Description") (jgetf_DESCRIPTION (HtmlMetaAttributeValuesData__s_getInstance_0)) (deref l_contentValue))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_1__hO (MetasValidation__uget_metaValidationVector this) (deref l_keywordsMetaValidation))
+    (jm_add_1__hO__xMetaValidation (MetasValidation__uget_metaValidationVector this) (deref l_keywordsMetaValidation))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_1__hO (MetasValidation__uget_metaValidationVector this) (deref l_abstractMetaValidation))
+    (jm_add_1__hO__xMetaValidation (MetasValidation__uget_metaValidationVector this) (deref l_abstractMetaValidation))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_1__hO (MetasValidation__uget_metaValidationVector this) (deref l_descriptionMetaValidation))
+    (jm_add_1__hO__xMetaValidation (MetasValidation__uget_metaValidationVector this) (deref l_descriptionMetaValidation))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -138,39 +138,39 @@ fn MetasValidation__m_toValidationInfoDoc_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig MetasValidation__m_toValidationInfoNode_1__pO i64 i64 -> i64
-fn MetasValidation__m_toValidationInfoNode_1__pO (this p_document)
+# jsig MetasValidation__m_toValidationInfoNode_1__pO__xDocument i64 i64 -> i64
+fn MetasValidation__m_toValidationInfoNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
     local l_document : i64 = p_document
     return 0:i64
-# jsig MetasValidation__m_toXmlNode_1__pO i64 i64 -> i64
-fn MetasValidation__m_toXmlNode_1__pO (this p_document)
+# jsig MetasValidation__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn MetasValidation__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
     local l_document : i64 = p_document
-    local l_node : i64 = (jm_createElement_1__hU (deref l_document) (jgetf_NAME (HtmlMetasData__s_getInstance_0)))
+    local l_node : i64 = (jm_createElement_1__hS (deref l_document) (jgetf_NAME (HtmlMetasData__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_metaArray : i64 = (jm_toArrayType_1__hA (MetasValidation__uget_metaValidationVector this) (jr_newArray (jm_size_0 (MetasValidation__uget_metaValidationVector this))))
+    local l_metaArray : i64 = (jm_toArrayType_1__hA__xMetaValidationA (MetasValidation__uget_metaValidationVector this) (jr_newArray (jm_size_0 (MetasValidation__uget_metaValidationVector this))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_size : i64 = (jr_alen (deref l_metaArray))
     local l_i : i64 = 0:i64
-    local jfirst_N73285 : bool = true
+    local jfirst_N74583 : bool = true
     loop ()
-        if (not (deref jfirst_N73285))
+        if (not (deref jfirst_N74583))
             l_i = (ji ((deref l_i) + 1:i64))
             _;
-        jfirst_N73285 = false
+        jfirst_N74583 = false
         if (not (jt (jb ((deref l_i) < (deref l_size)))))
             break;
         local l_metaValidation : i64 = (jr_aget (deref l_metaArray) (deref l_i))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO (deref l_metaValidation) (deref l_document)))
+        (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO__xDocument (deref l_metaValidation) (deref l_document)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

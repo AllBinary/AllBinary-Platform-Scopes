@@ -80,7 +80,7 @@ fn LicenseRegistrationUtil__s_process_2__pOS (p_abeClientInformation p_registrat
         (jm_put_2__hSS (deref l_hashtable) (jr_str "message") (jm_get_0 (SpecialMessageUtil__s_getInstance_0)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_get_1__hO (XmlRpcRemoteLicenseRegistrationClient__new_1 (deref l_abeClientInformation)) (deref l_hashtable))
+        (jm_get_1__hO__xABHashtable (XmlRpcRemoteLicenseRegistrationClient__new_1 (deref l_abeClientInformation)) (deref l_hashtable))
         if ((deref jexc) != 0:i64)
             break;
         break;

@@ -87,9 +87,9 @@ fn HealthBarThreedAnimation__m_updateColor_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (deref l_size)
-    local jfirst_N73483 : bool = true
+    local jfirst_N73516 : bool = true
     loop ()
-        jfirst_N73483 = false
+        jfirst_N73516 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
         (jm_set_2__hIU (deref l_colorBufferList) (deref l_index) (HealthBarThreedAnimation__uget_basicColor this))
@@ -118,21 +118,21 @@ fn HealthBarThreedAnimation__m_updateSize_0 (this)
     local l_height5 : i64 = (jd2f (jd ((jf (jd2f (jl2d (deref l_height)))) / (jf (jd 2.0:f64)))))
     local l_index : i64 = 0:i64
     l_row = 0:i64
-    local jfirst_N74046 : bool = true
+    local jfirst_N74079 : bool = true
     loop ()
-        if (not (deref jfirst_N74046))
+        if (not (deref jfirst_N74079))
             l_row = (ji ((deref l_row) + 1:i64))
             _;
-        jfirst_N74046 = false
+        jfirst_N74079 = false
         if (not (jt (jb ((deref l_row) <= (deref l_segsH)))))
             break;
         l_col = 0:i64
-        local jfirst_N74054 : bool = true
+        local jfirst_N74087 : bool = true
         loop ()
-            if (not (deref jfirst_N74054))
+            if (not (deref jfirst_N74087))
                 l_col = (ji ((deref l_col) + 1:i64))
                 _;
-            jfirst_N74054 = false
+            jfirst_N74087 = false
             if (not (jt (jb ((deref l_col) <= (deref l_segsW)))))
                 break;
             (jm_set_4__hIDDD (deref l_number3dBufferList) (do (let jo1 = (deref l_index)) (l_index = (ji (jo1 + 1:i64))) jo1) (jd2f (jd ((jf (jd2f (jd ((jf (jd2f (jl2d (deref l_col)))) * (jf (deref l_w)))))) - (jf (deref l_width5))))) (jd2f (jd ((jf (jd2f (jd ((jf (jd2f (jl2d (deref l_row)))) * (jf (deref l_h)))))) - (jf (deref l_height5))))) (jd 0.0:f64))
@@ -161,8 +161,8 @@ fn HealthBarThreedAnimation__m_onHealthChange_1__pI (this p_newX2)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig HealthBarThreedAnimation__m_paintThreedXYZ_4__pOIII i64 i64 i64 i64 i64 -> i64
-fn HealthBarThreedAnimation__m_paintThreedXYZ_4__pOIII (this p_graphics p_x p_y p_z)
+# jsig HealthBarThreedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int i64 i64 i64 i64 i64 -> i64
+fn HealthBarThreedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int (this p_graphics p_x p_y p_z)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

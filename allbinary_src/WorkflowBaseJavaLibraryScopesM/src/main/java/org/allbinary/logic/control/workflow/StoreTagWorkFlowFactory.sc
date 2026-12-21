@@ -70,8 +70,8 @@ fn StoreTagWorkFlowFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig StoreTagWorkFlowFactory__m_getInstance_3__pOOO i64 i64 i64 i64 -> i64
-fn StoreTagWorkFlowFactory__m_getInstance_3__pOOO (this p_abeClientInformation p_propertiesHashMap p_pageContext)
+# jsig StoreTagWorkFlowFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMap_PageContext i64 i64 i64 i64 -> i64
+fn StoreTagWorkFlowFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMap_PageContext (this p_abeClientInformation p_propertiesHashMap p_pageContext)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -116,7 +116,7 @@ fn StoreTagWorkFlowFactory__m_getInstance_3__pOOO (this p_abeClientInformation p
         (jr_aset (deref l_classes) 0:i64 (jr_classNameOf (deref l_propertiesHashMap)))
         if ((deref jexc) != 0:i64)
             break;
-        (jr_aset (deref l_classes) 1:i64 (jm_getClass_2__hOS (AbeFactory__s_getInstance_0) (deref l_abeClientInformation) (jr_str "javax.servlet.jsp.PageContext")))
+        (jr_aset (deref l_classes) 1:i64 (jm_getClass_2__hOS__xAbeClientInformationInterface_String (AbeFactory__s_getInstance_0) (deref l_abeClientInformation) (jr_str "javax.servlet.jsp.PageContext")))
         if ((deref jexc) != 0:i64)
             break;
         (jr_aset (deref l_params) 0:i64 (deref l_propertiesHashMap))
@@ -125,7 +125,7 @@ fn StoreTagWorkFlowFactory__m_getInstance_3__pOOO (this p_abeClientInformation p
         (jr_aset (deref l_params) 1:i64 (deref l_pageContext))
         if ((deref jexc) != 0:i64)
             break;
-        return (jm_getInstance_4__hOSAA (AbeFactory__s_getInstance_0) (deref l_abeClientInformation) (deref l_workFlowClassName) (deref l_classes) (deref l_params))
+        return (jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA (AbeFactory__s_getInstance_0) (deref l_abeClientInformation) (deref l_workFlowClassName) (deref l_classes) (deref l_params))
     if (((deref jexc) != 0:i64) and (jr_catch (deref jcid_LicensingException)))
         local l_e : i64 = (deref jexc)
         jexc = 0:i64

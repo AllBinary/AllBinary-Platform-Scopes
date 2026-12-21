@@ -66,8 +66,8 @@ fn TrackingEventHandler__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TrackingEventHandler__m_process_2__pOO i64 i64 i64 -> i64
-fn TrackingEventHandler__m_process_2__pOO (this p_eventObject p_eventListenerInterface)
+# jsig TrackingEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface i64 i64 i64 -> i64
+fn TrackingEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (this p_eventObject p_eventListenerInterface)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
@@ -75,7 +75,7 @@ fn TrackingEventHandler__m_process_2__pOO (this p_eventObject p_eventListenerInt
     local l_eventObject : i64 = p_eventObject
     local l_eventListenerInterface : i64 = p_eventListenerInterface
     local l_trackingEventListenerInterface : i64 = (deref l_eventListenerInterface)
-    (jm_onMovement_1__hO (deref l_trackingEventListenerInterface) (deref l_eventObject))
+    (jm_onMovement_1__hO__xTrackingEvent (deref l_trackingEventListenerInterface) (deref l_eventObject))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

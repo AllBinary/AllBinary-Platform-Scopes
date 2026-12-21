@@ -65,8 +65,8 @@ fn SetColorProcessor__s_getInstance_0 ()
     returning i64
     (SetColorProcessor__clinit)
     return (SetColorProcessor__sget_instanceC)
-# jsig SetColorProcessor__m_updateColor_5__pOOOIO i64 i64 i64 i64 i64 i64 -> i64
-fn SetColorProcessor__m_updateColor_5__pOOOIO (this p_imageModifierUtil p_originalImage p_imageToShow p_index p_basicColor)
+# jsig SetColorProcessor__m_updateColor_5__pOOOIO__xImageModifierUtil_Image_Image_int_BasicColor i64 i64 i64 i64 i64 i64 -> i64
+fn SetColorProcessor__m_updateColor_5__pOOOIO__xImageModifierUtil_Image_Image_int_BasicColor (this p_imageModifierUtil p_originalImage p_imageToShow p_index p_basicColor)
     returning i64
     let this = (jI this)
     let p_imageModifierUtil = (jI p_imageModifierUtil)
@@ -79,7 +79,7 @@ fn SetColorProcessor__m_updateColor_5__pOOOIO (this p_imageModifierUtil p_origin
     local l_imageToShow : i64 = p_imageToShow
     local l_index : i64 = p_index
     local l_basicColor : i64 = p_basicColor
-    (jm_setColor_4__hOOIO (deref l_imageModifierUtil) (deref l_originalImage) (deref l_imageToShow) (deref l_index) (deref l_basicColor))
+    (jm_setColor_4__hOOIO__xImage_Image_int_BasicColor (deref l_imageModifierUtil) (deref l_originalImage) (deref l_imageToShow) (deref l_index) (deref l_basicColor))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

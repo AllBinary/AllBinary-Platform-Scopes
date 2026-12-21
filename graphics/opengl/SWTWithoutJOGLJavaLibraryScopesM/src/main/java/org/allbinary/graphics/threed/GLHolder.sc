@@ -51,15 +51,15 @@ fn GLHolder__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig GLHolder__m_runOnSurfaceCreated_1__pO i64 i64 -> i64
-fn GLHolder__m_runOnSurfaceCreated_1__pO (this p_renderer)
+# jsig GLHolder__m_runOnSurfaceCreated_1__pO__xAny i64 i64 -> i64
+fn GLHolder__m_runOnSurfaceCreated_1__pO__xAny (this p_renderer)
     returning i64
     let this = (jI this)
     let p_renderer = (jI p_renderer)
     local l_renderer : i64 = p_renderer
     return 0:i64
-# jsig GLHolder__m_runOnSurfaceChanged_3__pOII i64 i64 i64 i64 -> i64
-fn GLHolder__m_runOnSurfaceChanged_3__pOII (this p_renderer p_width p_height)
+# jsig GLHolder__m_runOnSurfaceChanged_3__pOII__xAny_int_int i64 i64 i64 i64 -> i64
+fn GLHolder__m_runOnSurfaceChanged_3__pOII__xAny_int_int (this p_renderer p_width p_height)
     returning i64
     let this = (jI this)
     let p_renderer = (jI p_renderer)
@@ -69,8 +69,8 @@ fn GLHolder__m_runOnSurfaceChanged_3__pOII (this p_renderer p_width p_height)
     local l_width : i64 = p_width
     local l_height : i64 = p_height
     return 0:i64
-# jsig GLHolder__m_run_1__pO i64 i64 -> i64
-fn GLHolder__m_run_1__pO (this p_renderer)
+# jsig GLHolder__m_run_1__pO__xAny i64 i64 -> i64
+fn GLHolder__m_run_1__pO__xAny (this p_renderer)
     returning i64
     let this = (jI this)
     let p_renderer = (jI p_renderer)

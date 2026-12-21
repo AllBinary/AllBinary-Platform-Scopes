@@ -60,7 +60,7 @@ fn TestRemoteLogUtil__init_0 (this)
     local l_commonStrings : i64 = (CommonStrings__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_put_4__hSSSO (deref l_logUtil) (jgetf_EXCEPTION (deref l_commonStrings)) (jr_str "Test") (jr_str "TestClass") (Exception__new_1 (jr_str "Pretend Exception")))
+    (jm_put_4__hSSSO__xString_String_String_Exception (deref l_logUtil) (jgetf_EXCEPTION (deref l_commonStrings)) (jr_str "Test") (jr_str "TestClass") (Exception__new_1 (jr_str "Pretend Exception")))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

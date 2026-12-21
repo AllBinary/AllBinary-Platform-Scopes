@@ -70,8 +70,8 @@ fn TransformInfoObjectConfigNoManipulationFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO i64 i64 i64 -> i64
-fn TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO (this p_transformInfoInterface p_objectConfigFileAbPath)
+# jsig TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO__xTransformInfoInterface_AbPath i64 i64 i64 -> i64
+fn TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO__xTransformInfoInterface_AbPath (this p_transformInfoInterface p_objectConfigFileAbPath)
     returning i64
     let this = (jI this)
     let p_transformInfoInterface = (jI p_transformInfoInterface)
@@ -82,7 +82,7 @@ fn TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO (this p_
         local l_transformInfoObjectConfigData : i64 = (TransformInfoObjectConfigData__s_getInstance_0)
         if ((deref jexc) != 0:i64)
             break;
-        local l_data : i64 = (jm_get_1__hO (CryptFileReader__new_2 (jgetf_UNCRYPTED_EXTENSION (deref l_transformInfoObjectConfigData)) (jgetf_ENCRYPTED_EXTENSION (jm_getInstance_0 (deref l_transformInfoObjectConfigData)))) (deref l_objectConfigFileAbPath))
+        local l_data : i64 = (jm_get_1__hO__xAbPath (CryptFileReader__new_2 (jgetf_UNCRYPTED_EXTENSION (deref l_transformInfoObjectConfigData)) (jgetf_ENCRYPTED_EXTENSION (jm_getInstance_0 (deref l_transformInfoObjectConfigData)))) (deref l_objectConfigFileAbPath))
         if ((deref jexc) != 0:i64)
             break;
         return (TransformInfoObjectConfig__new_2 (deref l_transformInfoInterface) (DomDocumentHelper__s_create_1__hS (deref l_data)))

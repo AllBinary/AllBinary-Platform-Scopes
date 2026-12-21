@@ -82,7 +82,7 @@ fn PooledThread__m_run_0 (this)
                 if ((deref jexc) != 0:i64)
                     break;
                 (jsetf_runningTask (PooledThread__uget_threadPool this) 1:i64)
-                (jm_startTask_1__hO (PooledThread__uget_threadPool this) (deref l_task2))
+                (jm_startTask_1__hO__xRunnable (PooledThread__uget_threadPool this) (deref l_task2))
                 if ((deref jexc) != 0:i64)
                     break;
                 break;
@@ -104,7 +104,7 @@ fn PooledThread__m_run_0 (this)
                 (jm_run_0 (deref l_task2))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_completedTask_1__hO (PooledThread__uget_threadPool this) (deref l_task2))
+                (jm_completedTask_1__hO__xRunnable (PooledThread__uget_threadPool this) (deref l_task2))
                 if ((deref jexc) != 0:i64)
                     break;
                 (jsetf_runningTask (PooledThread__uget_threadPool this) 0:i64)
@@ -115,7 +115,7 @@ fn PooledThread__m_run_0 (this)
                 local l_logUtil : i64 = (LogUtil__s_getInstance_0)
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_put_4__hSOSU (deref l_logUtil) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_EXCEPTION_LABEL (PooledThread__uget_commonStrings this))) (jm_toString_1__hO (StringUtil__s_getInstance_0) (deref l_task2)))) this (jgetf_RUN (PooledThread__uget_commonStrings this)) (deref l_e))
+                (jm_put_4__hSOSU (deref l_logUtil) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_EXCEPTION_LABEL (PooledThread__uget_commonStrings this))) (jm_toString_1__hO__xRunnable (StringUtil__s_getInstance_0) (deref l_task2)))) this (jgetf_RUN (PooledThread__uget_commonStrings this)) (deref l_e))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;

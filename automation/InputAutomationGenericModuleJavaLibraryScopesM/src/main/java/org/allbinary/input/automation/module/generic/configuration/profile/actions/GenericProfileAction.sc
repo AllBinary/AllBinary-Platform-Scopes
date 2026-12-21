@@ -49,7 +49,7 @@ fn GenericProfileAction__init_2 (this p_genericProfileActionJPanel p_node)
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_actionNameNode) != 0:i64)))
-        (GenericProfileAction__uset_name this (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_actionNameNode)))
+        (GenericProfileAction__uset_name this (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_actionNameNode)))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -58,7 +58,7 @@ fn GenericProfileAction__init_2 (this p_genericProfileActionJPanel p_node)
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    (jm_setGenericProfileActionScript_1__hO this (GenericProfileActionScript__new_2 (GenericProfileAction__uget_genericProfileActionJPanel this) (deref l_node)))
+    (jm_setGenericProfileActionScript_1__hO__xGenericProfileActionScript this (GenericProfileActionScript__new_2 (GenericProfileAction__uget_genericProfileActionJPanel this) (deref l_node)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -84,7 +84,7 @@ fn GenericProfileAction__init_1 (this p_name)
         return 0:i64
     (GenericProfileAction__initFields this)
     (GenericProfileAction__uset_name this (deref l_name))
-    (jm_setGenericProfileActionScript_1__hO this (GenericProfileActionScript__new_1 (GenericProfileAction__uget_genericProfileActionJPanel this)))
+    (jm_setGenericProfileActionScript_1__hO__xGenericProfileActionScript this (GenericProfileActionScript__new_1 (GenericProfileAction__uget_genericProfileActionJPanel this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -125,8 +125,8 @@ fn GenericProfileAction__m_toHashMap_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_hashMap)
-# jsig GenericProfileAction__m_toXmlNode_1__pO i64 i64 -> i64
-fn GenericProfileAction__m_toXmlNode_1__pO (this p_document)
+# jsig GenericProfileAction__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn GenericProfileAction__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -134,7 +134,7 @@ fn GenericProfileAction__m_toXmlNode_1__pO (this p_document)
     local l_node : i64 = (ModDomHelper__s_createNodeWithValueNodes_3__hOSO (deref l_document) (GenericProfileActionData__sget_NAME) (jm_toHashMap_0 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO (GenericProfileAction__u_getGenericProfileActionScript_0 this) (deref l_document)))
+    (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO__xDocument (GenericProfileAction__u_getGenericProfileActionScript_0 this) (deref l_document)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_node)
@@ -143,8 +143,8 @@ fn GenericProfileAction__m_getGenericProfileActionScript_0 (this)
     returning i64
     let this = (jI this)
     return (GenericProfileAction__uget_genericProfileActionScript this)
-# jsig GenericProfileAction__m_setGenericProfileActionScript_1__pO i64 i64 -> i64
-fn GenericProfileAction__m_setGenericProfileActionScript_1__pO (this p_genericProfileActionScript)
+# jsig GenericProfileAction__m_setGenericProfileActionScript_1__pO__xGenericProfileActionScript i64 i64 -> i64
+fn GenericProfileAction__m_setGenericProfileActionScript_1__pO__xGenericProfileActionScript (this p_genericProfileActionScript)
     returning i64
     let this = (jI this)
     let p_genericProfileActionScript = (jI p_genericProfileActionScript)

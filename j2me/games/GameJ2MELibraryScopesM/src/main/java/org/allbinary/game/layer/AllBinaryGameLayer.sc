@@ -79,8 +79,8 @@ fn AllBinaryGameLayer__new_3 (p_name p_layerInfo p_viewPosition)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AllBinaryGameLayer__m_set_1__pO i64 i64 -> i64
-fn AllBinaryGameLayer__m_set_1__pO (this p_gl)
+# jsig AllBinaryGameLayer__m_set_1__pO__xGL i64 i64 -> i64
+fn AllBinaryGameLayer__m_set_1__pO__xGL (this p_gl)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -99,8 +99,8 @@ fn AllBinaryGameLayer__m_getGameKeyEventList_0 (this)
     returning i64
     let this = (jI this)
     return (AllBinaryGameLayer__uget_gameKeyEventList this)
-# jsig AllBinaryGameLayer__m_processInput_1__pO i64 i64 -> i64
-fn AllBinaryGameLayer__m_processInput_1__pO (this p_allBinaryLayerManager)
+# jsig AllBinaryGameLayer__m_processInput_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn AllBinaryGameLayer__m_processInput_1__pO__xAllBinaryLayerManager (this p_allBinaryLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)
@@ -109,8 +109,8 @@ fn AllBinaryGameLayer__m_processInput_1__pO (this p_allBinaryLayerManager)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AllBinaryGameLayer__m_processTick_1__pO i64 i64 -> i64
-fn AllBinaryGameLayer__m_processTick_1__pO (this p_allBinaryLayerManager)
+# jsig AllBinaryGameLayer__m_processTick_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn AllBinaryGameLayer__m_processTick_1__pO__xAllBinaryLayerManager (this p_allBinaryLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)
@@ -119,8 +119,8 @@ fn AllBinaryGameLayer__m_processTick_1__pO (this p_allBinaryLayerManager)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AllBinaryGameLayer__m_onEvent_1__pO i64 i64 -> i64
-fn AllBinaryGameLayer__m_onEvent_1__pO (this p_eventObject)
+# jsig AllBinaryGameLayer__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn AllBinaryGameLayer__m_onEvent_1__pO__xAllBinaryEventObject (this p_eventObject)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
@@ -137,8 +137,8 @@ fn AllBinaryGameLayer__m_onViewPositionChangeEvent_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AllBinaryGameLayer__m_onChangeEvent_1__pO i64 i64 -> i64
-fn AllBinaryGameLayer__m_onChangeEvent_1__pO (this p_layerManagerEvent)
+# jsig AllBinaryGameLayer__m_onChangeEvent_1__pO__xViewPositionEvent i64 i64 -> i64
+fn AllBinaryGameLayer__m_onChangeEvent_1__pO__xViewPositionEvent (this p_layerManagerEvent)
     returning i64
     let this = (jI this)
     let p_layerManagerEvent = (jI p_layerManagerEvent)
@@ -154,18 +154,18 @@ fn AllBinaryGameLayer__m_onChangeEvent_1__pO (this p_layerManagerEvent)
             return 0:i64
         _;
     return 0:i64
-# jsig AllBinaryGameLayer__m_paintFirst_1__pO i64 i64 -> i64
-fn AllBinaryGameLayer__m_paintFirst_1__pO (this p_graphics)
+# jsig AllBinaryGameLayer__m_paintFirst_1__pO__xGraphics i64 i64 -> i64
+fn AllBinaryGameLayer__m_paintFirst_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_paint_1__hO (AllBinaryGameLayer__uget_paintable this) (deref l_graphics))
+    (jm_paint_1__hO__xGraphics (AllBinaryGameLayer__uget_paintable this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AllBinaryGameLayer__m_paintDebug_1__pO i64 i64 -> i64
-fn AllBinaryGameLayer__m_paintDebug_1__pO (this p_graphics)
+# jsig AllBinaryGameLayer__m_paintDebug_1__pO__xGraphics i64 i64 -> i64
+fn AllBinaryGameLayer__m_paintDebug_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

@@ -74,21 +74,21 @@ fn RaceTrackDropCellPositionGenerator__m_init_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO i64 i64 -> i64
-fn RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO (this p_geographicMapCellPosition)
+# jsig RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition (this p_geographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_geographicMapCellPosition = (jI p_geographicMapCellPosition)
     local l_geographicMapCellPosition : i64 = p_geographicMapCellPosition
-    local l_raceTrackGeographicMapCellType : i64 = (jm_getCellTypeAt_1__hO (RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap this) (deref l_geographicMapCellPosition))
+    local l_raceTrackGeographicMapCellType : i64 = (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition (RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap this) (deref l_geographicMapCellPosition))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_raceTrackGeographicMapCellTypeFactory : i64 = (RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMapCellTypeFactory this)
     if (jt (jb ((jt (jb ((deref l_raceTrackGeographicMapCellType) == (jgetf_HORIZONTAL_STRAIGHT_ROAD_CELL_TYPE (deref l_raceTrackGeographicMapCellTypeFactory))))) or (jt (jb ((deref l_raceTrackGeographicMapCellType) == (jgetf_VERTICAL_STRAIGHT_ROAD_CELL_TYPE (deref l_raceTrackGeographicMapCellTypeFactory))))))))
         return 1:i64
     return 0:i64
-# jsig RaceTrackDropCellPositionGenerator__m_update_2__pOO i64 i64 i64 -> i64
-fn RaceTrackDropCellPositionGenerator__m_update_2__pOO (this p_allBinaryGameLayerManager p_geographicMapInterface)
+# jsig RaceTrackDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap i64 i64 i64 -> i64
+fn RaceTrackDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap (this p_allBinaryGameLayerManager p_geographicMapInterface)
     returning i64
     let this = (jI this)
     let p_allBinaryGameLayerManager = (jI p_allBinaryGameLayerManager)
@@ -130,10 +130,10 @@ fn RaceTrackDropCellPositionGenerator__m_update_2__pOO (this p_allBinaryGameLaye
         l_total = 0:i64
         l_ahead = (deref l_index)
         loop ()
-            if (jt (jm_isDropAllowedAt_1__hO this (jm_get_1__hI (deref l_trackedList) (deref l_ahead))))
+            if (jt (jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition this (jm_get_1__hI (deref l_trackedList) (deref l_ahead))))
                 l_total = (ji ((deref l_total) + 1:i64))
                 if (jt (jb ((deref l_total) > (RaceTrackDropCellPositionGenerator__uget_STRAIGHTAWAY this))))
-                    (jm_add_1__hO (RaceTrackDropCellPositionGenerator__uget_list this) (deref l_geographicMapCellPosition))
+                    (jm_add_1__hO__xGeographicMapCellPosition (RaceTrackDropCellPositionGenerator__uget_list this) (deref l_geographicMapCellPosition))
                     if ((deref jexc) != 0:i64)
                         break;
                     break;
@@ -160,15 +160,15 @@ fn RaceTrackDropCellPositionGenerator__m_update_2__pOO (this p_allBinaryGameLaye
         jfirst_N73353 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
-        (jm_drop_2__hOI this (deref l_allBinaryGameLayerManager) (deref l_index))
+        (jm_drop_2__hOI__xAllBinaryGameLayerManager_int this (deref l_allBinaryGameLayerManager) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RaceTrackDropCellPositionGenerator__m_processTick_1__pO i64 i64 -> i64
-fn RaceTrackDropCellPositionGenerator__m_processTick_1__pO (this p_allBinaryLayerManager)
+# jsig RaceTrackDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn RaceTrackDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager (this p_allBinaryLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)
@@ -177,13 +177,13 @@ fn RaceTrackDropCellPositionGenerator__m_processTick_1__pO (this p_allBinaryLaye
         local l_index : i64 = (jm_getRandomIndex_1__hO (RaceTrackDropCellPositionGenerator__uget_basicArrayListUtil this) (RaceTrackDropCellPositionGenerator__uget_list this))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_drop_2__hOI this (deref l_allBinaryLayerManager) (deref l_index))
+        (jm_drop_2__hOI__xAllBinaryLayerManager_int this (deref l_allBinaryLayerManager) (deref l_index))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     return 0:i64
-# jsig RaceTrackDropCellPositionGenerator__m_drop_2__pOI i64 i64 i64 -> i64
-fn RaceTrackDropCellPositionGenerator__m_drop_2__pOI (this p_allBinaryLayerManager p_index)
+# jsig RaceTrackDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int i64 i64 i64 -> i64
+fn RaceTrackDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int (this p_allBinaryLayerManager p_index)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)

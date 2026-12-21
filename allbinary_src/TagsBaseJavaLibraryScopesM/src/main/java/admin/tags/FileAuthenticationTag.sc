@@ -83,16 +83,16 @@ fn FileAuthenticationTag__m_setNewPassword_1__pS (this p_value)
     local l_value : i64 = p_value
     (FileAuthenticationTag__uset_newPassword this (deref l_value))
     return 0:i64
-# jsig FileAuthenticationTag__m_setRoles_1__pO i64 i64 -> i64
-fn FileAuthenticationTag__m_setRoles_1__pO (this p_values)
+# jsig FileAuthenticationTag__m_setRoles_1__pO__xBasicArrayList i64 i64 -> i64
+fn FileAuthenticationTag__m_setRoles_1__pO__xBasicArrayList (this p_values)
     returning i64
     let this = (jI this)
     let p_values = (jI p_values)
     local l_values : i64 = p_values
     (FileAuthenticationTag__uset_roles this (deref l_values))
     return 0:i64
-# jsig FileAuthenticationTag__m_makeSessionValid_2__pOS i64 i64 i64 -> i64
-fn FileAuthenticationTag__m_makeSessionValid_2__pOS (this p_storedRole p_userName)
+# jsig FileAuthenticationTag__m_makeSessionValid_2__pOS__xBasicUserRole_String i64 i64 i64 -> i64
+fn FileAuthenticationTag__m_makeSessionValid_2__pOS__xBasicUserRole_String (this p_storedRole p_userName)
     returning i64
     let this = (jI this)
     let p_storedRole = (jI p_storedRole)
@@ -102,7 +102,7 @@ fn FileAuthenticationTag__m_makeSessionValid_2__pOS (this p_storedRole p_userNam
     (jm_setAuthenticated_0 (FileAuthenticationTag__uget_weblisketSession this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setRole_1__hO (FileAuthenticationTag__uget_weblisketSession this) (deref l_storedRole))
+    (jm_setRole_1__hO__xBasicUserRole (FileAuthenticationTag__uget_weblisketSession this) (deref l_storedRole))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setUserName_1__hS (FileAuthenticationTag__uget_weblisketSession this) (deref l_userName))
@@ -140,12 +140,12 @@ fn FileAuthenticationTag__m_nextAttempt_0 (this)
     returning i64
     let this = (jI this)
     if (jt (jb ((jt (jb ((FileAuthenticationTag__uget_attemptsInteger this) != 0:i64))) and (jt (jb ((jm_intValue_0 (FileAuthenticationTag__uget_attemptsInteger this)) > 0:i64))))))
-        (jm_setAttempts_1__hO (FileAuthenticationTag__uget_weblisketSession this) (Integer__new_1 (ji ((jm_intValue_0 (FileAuthenticationTag__uget_attemptsInteger this)) + 1:i64))))
+        (jm_setAttempts_1__hO__xInteger (FileAuthenticationTag__uget_weblisketSession this) (Integer__new_1 (ji ((jm_intValue_0 (FileAuthenticationTag__uget_attemptsInteger this)) + 1:i64))))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     else
-        (jm_setAttempts_1__hO (FileAuthenticationTag__uget_weblisketSession this) (Integer__new_1 1:i64))
+        (jm_setAttempts_1__hO__xInteger (FileAuthenticationTag__uget_weblisketSession this) (Integer__new_1 1:i64))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -449,7 +449,7 @@ fn FileAuthenticationTag__m_isAuthenticationSessionValid_0 (this)
                 local l_mustBeOfRole : i64 = (jm_get_1__hI (FileAuthenticationTag__uget_roles this) (deref l_index))
                 if ((deref jexc) != 0:i64)
                     break;
-                if (jt (jb ((jt (jb ((FileAuthenticationTag__uget_sessionUserName this) != 0:i64))) and (jt (jm_equals_1__hO (FileAuthenticationTag__uget_role this) (deref l_mustBeOfRole))))))
+                if (jt (jb ((jt (jb ((FileAuthenticationTag__uget_sessionUserName this) != 0:i64))) and (jt (jm_equals_1__hO__xBasicUserRole (FileAuthenticationTag__uget_role this) (deref l_mustBeOfRole))))))
                     return (jm_booleanValue_0 1:i64)
                 repeat;
             if ((deref jexc) != 0:i64)
@@ -490,7 +490,7 @@ fn FileAuthenticationTag__m_processIfNewLogin_0 (this)
                 l_login = (GLOBALS2__sget_LOGINFAILED)
                 _;
             if (jt (jb ((jm_compareTo_1__hS (deref l_login) (GLOBALS2__sget_LOGINSUCCESS)) == 0:i64)))
-                (jm_setAttempts_1__hO (FileAuthenticationTag__uget_weblisketSession this) (Integer__new_1 0:i64))
+                (jm_setAttempts_1__hO__xInteger (FileAuthenticationTag__uget_weblisketSession this) (Integer__new_1 0:i64))
                 if ((deref jexc) != 0:i64)
                     break;
                 return (jm_booleanValue_0 1:i64)

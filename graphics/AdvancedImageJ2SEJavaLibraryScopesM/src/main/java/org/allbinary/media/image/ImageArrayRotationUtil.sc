@@ -75,8 +75,8 @@ fn ImageArrayRotationUtil__s_getInstance_0 ()
     returning i64
     (ImageArrayRotationUtil__clinit)
     return (ImageArrayRotationUtil__sget_instance)
-# jsig ImageArrayRotationUtil__m_process_3__pOSO i64 i64 i64 i64 -> i64
-fn ImageArrayRotationUtil__m_process_3__pOSO (this p_imageProcessorInput p_input p_visitor)
+# jsig ImageArrayRotationUtil__m_process_3__pOSO__xImageProcessorInput_String_ImageProcessedVisitor i64 i64 i64 i64 -> i64
+fn ImageArrayRotationUtil__m_process_3__pOSO__xImageProcessorInput_String_ImageProcessedVisitor (this p_imageProcessorInput p_input p_visitor)
     returning i64
     let this = (jI this)
     let p_imageProcessorInput = (jI p_imageProcessorInput)
@@ -122,7 +122,7 @@ fn ImageArrayRotationUtil__m_process_3__pOSO (this p_imageProcessorInput p_input
         l_generatedBufferedImage = (jm_getRotatedImage_2__hOI (ImageJ2SERotationUtil__s_getInstance_0) (jr_aget (deref l_bufferedImageArray) (deref l_index)) (jm_intValue_0 (deref l_totalAngle)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_visit_3__hOSI (deref l_visitor) (deref l_generatedBufferedImage) (deref l_input) (deref l_index))
+        (jm_visit_3__hOSI__xBufferedImage_String_int (deref l_visitor) (deref l_generatedBufferedImage) (deref l_input) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

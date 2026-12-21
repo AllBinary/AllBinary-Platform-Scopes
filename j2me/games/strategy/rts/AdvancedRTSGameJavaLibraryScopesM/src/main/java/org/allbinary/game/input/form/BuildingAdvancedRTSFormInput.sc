@@ -62,13 +62,13 @@ fn BuildingAdvancedRTSFormInput__new_2 (p_groupInterface p_isUnitProducer)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO i64 i64 -> i64
-fn BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO (this p_allBinaryGameLayerManager)
+# jsig BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager i64 i64 -> i64
+fn BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this p_allBinaryGameLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryGameLayerManager = (jI p_allBinaryGameLayerManager)
     local l_allBinaryGameLayerManager : i64 = p_allBinaryGameLayerManager
-    (BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO this (deref l_allBinaryGameLayerManager))
+    (BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager this (deref l_allBinaryGameLayerManager))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_geographicMapCompositeInterface : i64 = (deref l_allBinaryGameLayerManager)
@@ -87,8 +87,8 @@ fn BuildingAdvancedRTSFormInput__m_isPositionBlocked_0 (this)
         return 1:i64
     else
         return 0:i64
-# jsig BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO i64 i64 i64 -> i64
-fn BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO (this p_rtsPlayerLayerInterface p_layerInterface)
+# jsig BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO__xRTSPlayerLayerInterface_RTSLayer i64 i64 i64 -> i64
+fn BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO__xRTSPlayerLayerInterface_RTSLayer (this p_rtsPlayerLayerInterface p_layerInterface)
     returning i64
     let this = (jI this)
     let p_rtsPlayerLayerInterface = (jI p_rtsPlayerLayerInterface)
@@ -112,9 +112,9 @@ fn BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO (this p_rtsPlayerL
                 return 0:i64
             _;
         return 0:i64
-    return (BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO this (deref l_rtsPlayerLayerInterface) (deref l_layerInterface))
-# jsig BuildingAdvancedRTSFormInput__m_add_3__pOOO i64 i64 i64 i64 -> i64
-fn BuildingAdvancedRTSFormInput__m_add_3__pOOO (this p_rtsPlayerLayerInterface p_layerManager p_layerInterface)
+    return (BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer this (deref l_rtsPlayerLayerInterface) (deref l_layerInterface))
+# jsig BuildingAdvancedRTSFormInput__m_add_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer i64 i64 i64 i64 -> i64
+fn BuildingAdvancedRTSFormInput__m_add_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer (this p_rtsPlayerLayerInterface p_layerManager p_layerInterface)
     returning i64
     let this = (jI this)
     let p_rtsPlayerLayerInterface = (jI p_rtsPlayerLayerInterface)
@@ -123,7 +123,7 @@ fn BuildingAdvancedRTSFormInput__m_add_3__pOOO (this p_rtsPlayerLayerInterface p
     local l_rtsPlayerLayerInterface : i64 = p_rtsPlayerLayerInterface
     local l_layerManager : i64 = p_layerManager
     local l_layerInterface : i64 = p_layerInterface
-    (jm_setRtsLayer_1__hO (BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT this) (deref l_layerInterface))
+    (jm_setRtsLayer_1__hO__xRTSLayer (BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT this) (deref l_layerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_fireEvent_1__hO (BuildingEventHandler__s_getInstance_0) (BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT this))
@@ -134,7 +134,7 @@ fn BuildingAdvancedRTSFormInput__m_add_3__pOOO (this p_rtsPlayerLayerInterface p
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    (BuildingRTSFormInput__m_add_3__hOOO this (deref l_rtsPlayerLayerInterface) (deref l_layerManager) (deref l_layerInterface))
+    (BuildingRTSFormInput__m_add_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer this (deref l_rtsPlayerLayerInterface) (deref l_layerManager) (deref l_layerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

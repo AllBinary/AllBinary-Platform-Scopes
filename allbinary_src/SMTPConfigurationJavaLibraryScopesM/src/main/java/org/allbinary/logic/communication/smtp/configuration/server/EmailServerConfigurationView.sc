@@ -43,13 +43,13 @@ fn EmailServerConfigurationView__init_1 (this p_node)
     local l_childNodeList : i64 = (jm_getChildNodes_0 (deref l_node))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_server : i64 = (DomNodeHelper__s_getTextNodeValue_2__hSO (EmailServerConfigurationData__sget_SERVER) (deref l_childNodeList))
+    local l_server : i64 = (DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList (EmailServerConfigurationData__sget_SERVER) (deref l_childNodeList))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_accountName : i64 = (DomNodeHelper__s_getTextNodeValue_2__hSO (EmailServerConfigurationData__sget_ACCOUNT) (deref l_childNodeList))
+    local l_accountName : i64 = (DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList (EmailServerConfigurationData__sget_ACCOUNT) (deref l_childNodeList))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_password : i64 = (DomNodeHelper__s_getTextNodeValue_2__hSO (EmailServerConfigurationData__sget_PASSWORD) (deref l_childNodeList))
+    local l_password : i64 = (DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList (EmailServerConfigurationData__sget_PASSWORD) (deref l_childNodeList))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (EmailServerConfigurationView__uset_emailServerConfigurationInterface this (EmailServerConfiguration__new_3 (deref l_accountName) (deref l_password) (deref l_server)))
@@ -93,8 +93,8 @@ fn EmailServerConfigurationView__m_getEmailConfigurationInterface_0 (this)
     returning i64
     let this = (jI this)
     return (EmailServerConfigurationView__uget_emailServerConfigurationInterface this)
-# jsig EmailServerConfigurationView__m_toXmlNode_1__pO i64 i64 -> i64
-fn EmailServerConfigurationView__m_toXmlNode_1__pO (this p_document)
+# jsig EmailServerConfigurationView__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn EmailServerConfigurationView__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -105,7 +105,7 @@ fn EmailServerConfigurationView__m_toXmlNode_1__pO (this p_document)
     local l_hashMap : i64 = (jm_toHashMap_0 (deref l_emailConfigurationMapping))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_node : i64 = (ModDomHelper__s_createNodeWithValueNodes_3__hOSO (deref l_document) (EmailServerConfigurationData__sget_NAME) (deref l_hashMap))
+    local l_node : i64 = (ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap (deref l_document) (EmailServerConfigurationData__sget_NAME) (deref l_hashMap))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_node)

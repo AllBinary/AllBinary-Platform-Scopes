@@ -70,8 +70,8 @@ fn FileLockUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig FileLockUtil__m_getAll_2__pOZ i64 i64 i64 -> i64
-fn FileLockUtil__m_getAll_2__pOZ (this p_vector p_isReturnOnFailure)
+# jsig FileLockUtil__m_getAll_2__pOZ__xBasicArrayList_boolean i64 i64 i64 -> i64
+fn FileLockUtil__m_getAll_2__pOZ__xBasicArrayList_boolean (this p_vector p_isReturnOnFailure)
     returning i64
     let this = (jI this)
     let p_vector = (jI p_vector)
@@ -96,14 +96,14 @@ fn FileLockUtil__m_getAll_2__pOZ (this p_vector p_isReturnOnFailure)
         local l_file : i64 = (jm_get_1__hI (deref l_vector) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        local l_fileLock : i64 = (jm_getLock_1__hO this (deref l_file))
+        local l_fileLock : i64 = (jm_getLock_1__hO__xAbFile this (deref l_file))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_fileLock) != 0:i64)))
             (jm_putF_3__hSOS (FileLockUtil__uget_logUtil this) (jr_concat (jr_str "File Lock Obtained: ") (jm_getAbsolutePath_0 (deref l_file))) this (jr_str "getAll"))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_add_1__hO (deref l_fileLockVector) (deref l_fileLock))
+            (jm_add_1__hO__xFileLock (deref l_fileLockVector) (deref l_fileLock))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -121,36 +121,36 @@ fn FileLockUtil__m_getAll_2__pOZ (this p_vector p_isReturnOnFailure)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_fileLockVector)
-# jsig FileLockUtil__m_getAllPossible_1__pO i64 i64 -> i64
-fn FileLockUtil__m_getAllPossible_1__pO (this p_vector)
+# jsig FileLockUtil__m_getAllPossible_1__pO__xBasicArrayList i64 i64 -> i64
+fn FileLockUtil__m_getAllPossible_1__pO__xBasicArrayList (this p_vector)
     returning i64
     let this = (jI this)
     let p_vector = (jI p_vector)
     local l_vector : i64 = p_vector
-    return (jm_getAll_2__hOZ this (deref l_vector) 0:i64)
-# jsig FileLockUtil__m_getAllOrNone_1__pO i64 i64 -> i64
-fn FileLockUtil__m_getAllOrNone_1__pO (this p_vector)
+    return (jm_getAll_2__hOZ__xBasicArrayList_boolean this (deref l_vector) 0:i64)
+# jsig FileLockUtil__m_getAllOrNone_1__pO__xBasicArrayList i64 i64 -> i64
+fn FileLockUtil__m_getAllOrNone_1__pO__xBasicArrayList (this p_vector)
     returning i64
     let this = (jI this)
     let p_vector = (jI p_vector)
     local l_vector : i64 = p_vector
-    local l_fileLockVector : i64 = (jm_getAll_2__hOZ this (deref l_vector) 1:i64)
+    local l_fileLockVector : i64 = (jm_getAll_2__hOZ__xBasicArrayList_boolean this (deref l_vector) 1:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((jm_size_0 (deref l_vector)) != (jm_size_0 (deref l_fileLockVector)))))
         return (BasicArrayListD__new_0)
     else
         return (deref l_fileLockVector)
-# jsig FileLockUtil__m_getLock_1__pO i64 i64 -> i64
-fn FileLockUtil__m_getLock_1__pO (this p_file)
+# jsig FileLockUtil__m_getLock_1__pO__xAbFile i64 i64 -> i64
+fn FileLockUtil__m_getLock_1__pO__xAbFile (this p_file)
     returning i64
     let this = (jI this)
     let p_file = (jI p_file)
     local l_file : i64 = p_file
     loop ()
-        return (jm_getLock_1__hU this (AbFileOutputStream__s_createFromAbFileAppend_2__hOZ (deref l_file) 1:i64))
-# jsig FileLockUtil__m_getLock_1__pO i64 i64 -> i64
-fn FileLockUtil__m_getLock_1__pO (this p_fileOutputStream)
+        return (jm_getLock_1__hU this (AbFileOutputStream__s_createFromAbFileAppend_2__hOZ__xAbFile_boolean (deref l_file) 1:i64))
+# jsig FileLockUtil__m_getLock_1__pO__xAbFileOutputStream i64 i64 -> i64
+fn FileLockUtil__m_getLock_1__pO__xAbFileOutputStream (this p_fileOutputStream)
     returning i64
     let this = (jI this)
     let p_fileOutputStream = (jI p_fileOutputStream)
@@ -172,7 +172,7 @@ fn FileLockUtil__m_getLock_1__pO (this p_fileOutputStream)
     (jm_putF_3__hSOS (FileLockUtil__uget_logUtil this) (jr_str "Finally - Closing FileOutputStream") this (jr_str "getLock"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_close_1__hO (StreamUtil__s_getInstance_0) (deref l_fileOutputStream))
+    (jm_close_1__hO__xAbFileOutputStream (StreamUtil__s_getInstance_0) (deref l_fileOutputStream))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if ((deref jexc) == 0:i64)
@@ -181,8 +181,8 @@ fn FileLockUtil__m_getLock_1__pO (this p_fileOutputStream)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig FileLockUtil__m_getLock_1__pO i64 i64 -> i64
-fn FileLockUtil__m_getLock_1__pO (this p_fileChannel)
+# jsig FileLockUtil__m_getLock_1__pO__xFileChannel i64 i64 -> i64
+fn FileLockUtil__m_getLock_1__pO__xFileChannel (this p_fileChannel)
     returning i64
     let this = (jI this)
     let p_fileChannel = (jI p_fileChannel)

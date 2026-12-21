@@ -46,8 +46,8 @@ fn AnalogControllerVisitor__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AnalogControllerVisitor__m_process_2__pOO i64 i64 i64 -> i64
-fn AnalogControllerVisitor__m_process_2__pOO (this p_allbinaryLayerManager p_analogLocationInputProcessor)
+# jsig AnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor i64 i64 i64 -> i64
+fn AnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor (this p_allbinaryLayerManager p_analogLocationInputProcessor)
     returning i64
     let this = (jI this)
     let p_allbinaryLayerManager = (jI p_allbinaryLayerManager)

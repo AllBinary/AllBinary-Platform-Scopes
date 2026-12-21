@@ -165,8 +165,8 @@ fn Layer__m_isVisible_0 (this)
     returning i64
     let this = (jI this)
     return (Layer__uget_visible this)
-# jsig Layer__m_paint_1__pO i64 i64 -> i64
-fn Layer__m_paint_1__pO (this p_graphics)
+# jsig Layer__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn Layer__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -207,8 +207,8 @@ fn Layer__m_setLayerHeight_1__pI (this p_height)
         _;
     (Layer__uset_height this (deref l_height))
     return 0:i64
-# jsig Layer__m_toStringAppend_1__pO i64 i64 -> i64
-fn Layer__m_toStringAppend_1__pO (this p_stringBuffer)
+# jsig Layer__m_toStringAppend_1__pO__xStringMaker i64 i64 -> i64
+fn Layer__m_toStringAppend_1__pO__xStringMaker (this p_stringBuffer)
     returning i64
     let this = (jI this)
     let p_stringBuffer = (jI p_stringBuffer)

@@ -64,8 +64,8 @@ fn GeographicPathFinderBase__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig GeographicPathFinderBase__m_searchTotalPath_3__pOOI i64 i64 i64 i64 -> i64
-fn GeographicPathFinderBase__m_searchTotalPath_3__pOOI (this p_startPathFindingNodeList p_endPathFindingNodeList p_totalPaths)
+# jsig GeographicPathFinderBase__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int i64 i64 i64 i64 -> i64
+fn GeographicPathFinderBase__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int (this p_startPathFindingNodeList p_endPathFindingNodeList p_totalPaths)
     returning i64
     let this = (jI this)
     let p_startPathFindingNodeList = (jI p_startPathFindingNodeList)
@@ -78,8 +78,8 @@ fn GeographicPathFinderBase__m_searchTotalPath_3__pOOI (this p_startPathFindingN
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO i64 i64 i64 i64 i64 -> i64
-fn GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO (this p_startPathFindingNodeList p_endPathFindingNodeList p_totalPaths p_multipassState)
+# jsig GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState i64 i64 i64 i64 i64 -> i64
+fn GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState (this p_startPathFindingNodeList p_endPathFindingNodeList p_totalPaths p_multipassState)
     returning i64
     let this = (jI this)
     let p_startPathFindingNodeList = (jI p_startPathFindingNodeList)

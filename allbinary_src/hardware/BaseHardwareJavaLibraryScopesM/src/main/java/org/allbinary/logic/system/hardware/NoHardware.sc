@@ -77,15 +77,15 @@ fn NoHardware__m_toString_0 (this)
     returning i64
     let this = (jI this)
     return (jr_str "No Hardware")
-# jsig NoHardware__m_compareTo_1__pO i64 i64 -> i64
-fn NoHardware__m_compareTo_1__pO (this p_hardwareInterface)
+# jsig NoHardware__m_compareTo_1__pO__xHardwareInterface i64 i64 -> i64
+fn NoHardware__m_compareTo_1__pO__xHardwareInterface (this p_hardwareInterface)
     returning i64
     let this = (jI this)
     let p_hardwareInterface = (jI p_hardwareInterface)
     local l_hardwareInterface : i64 = p_hardwareInterface
     return 1:i64
-# jsig NoHardware__m_difference_1__pO i64 i64 -> i64
-fn NoHardware__m_difference_1__pO (this p_hardwareInterface)
+# jsig NoHardware__m_difference_1__pO__xHardwareInterface i64 i64 -> i64
+fn NoHardware__m_difference_1__pO__xHardwareInterface (this p_hardwareInterface)
     returning i64
     let this = (jI this)
     let p_hardwareInterface = (jI p_hardwareInterface)

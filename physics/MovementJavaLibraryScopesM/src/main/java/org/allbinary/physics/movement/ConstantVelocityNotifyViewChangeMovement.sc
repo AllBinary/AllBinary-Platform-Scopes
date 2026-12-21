@@ -55,8 +55,8 @@ fn ConstantVelocityNotifyViewChangeMovement__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII i64 i64 i64 i64 -> i64
-fn ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII (this p_speedBasicDecimal p_angle p_otherAngle)
+# jsig ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII__xBasicDecimal_int_int i64 i64 i64 i64 -> i64
+fn ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII__xBasicDecimal_int_int (this p_speedBasicDecimal p_angle p_otherAngle)
     returning i64
     let this = (jI this)
     let p_speedBasicDecimal = (jI p_speedBasicDecimal)
@@ -73,8 +73,8 @@ fn ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII (this p_speedBasicDe
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII i64 i64 i64 i64 i64 -> i64
-fn ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII (this p_layer p_radius p_angle p_otherAngle)
+# jsig ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int i64 i64 i64 i64 i64 -> i64
+fn ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int (this p_layer p_radius p_angle p_otherAngle)
     returning i64
     let this = (jI this)
     let p_layer = (jI p_layer)
@@ -101,8 +101,8 @@ fn ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII (this 
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ConstantVelocityNotifyViewChangeMovement__m_process_1__pO i64 i64 -> i64
-fn ConstantVelocityNotifyViewChangeMovement__m_process_1__pO (this p_layer)
+# jsig ConstantVelocityNotifyViewChangeMovement__m_process_1__pO__xAllBinaryGameLayer i64 i64 -> i64
+fn ConstantVelocityNotifyViewChangeMovement__m_process_1__pO__xAllBinaryGameLayer (this p_layer)
     returning i64
     let this = (jI this)
     let p_layer = (jI p_layer)

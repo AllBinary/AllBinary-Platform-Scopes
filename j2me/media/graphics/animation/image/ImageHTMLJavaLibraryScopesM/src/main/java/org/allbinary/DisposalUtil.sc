@@ -65,8 +65,8 @@ fn DisposalUtil__s_getInstance_0 ()
     returning i64
     (DisposalUtil__clinit)
     return (DisposalUtil__sget_instance)
-# jsig DisposalUtil__m_dispose_1__pO i64 i64 -> i64
-fn DisposalUtil__m_dispose_1__pO (this p_resource)
+# jsig DisposalUtil__m_dispose_1__pO__xResource i64 i64 -> i64
+fn DisposalUtil__m_dispose_1__pO__xResource (this p_resource)
     returning i64
     let this = (jI this)
     let p_resource = (jI p_resource)

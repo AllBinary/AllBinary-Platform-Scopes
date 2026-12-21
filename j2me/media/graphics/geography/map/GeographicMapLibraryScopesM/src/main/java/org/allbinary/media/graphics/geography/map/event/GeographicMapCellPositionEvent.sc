@@ -58,18 +58,18 @@ fn GeographicMapCellPositionEvent__new_2 (p_anyType p_geographicMapCellPosition)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig GeographicMapCellPositionEvent__m_init_1__pO i64 i64 -> i64
-fn GeographicMapCellPositionEvent__m_init_1__pO (this p_anyType)
+# jsig GeographicMapCellPositionEvent__m_init_1__pO__xAny i64 i64 -> i64
+fn GeographicMapCellPositionEvent__m_init_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
     local l_anyType : i64 = p_anyType
-    (jm_setSource_1__hO this (deref l_anyType))
+    (jm_setSource_1__hO__xAny this (deref l_anyType))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO i64 i64 -> i64
-fn GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO (this p_geographicMapCellPosition)
+# jsig GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO__xGeographicMapCellPosition (this p_geographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_geographicMapCellPosition = (jI p_geographicMapCellPosition)

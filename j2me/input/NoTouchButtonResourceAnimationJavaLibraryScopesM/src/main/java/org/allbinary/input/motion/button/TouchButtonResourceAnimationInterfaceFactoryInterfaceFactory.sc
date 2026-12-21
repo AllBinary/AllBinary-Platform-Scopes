@@ -65,8 +65,8 @@ fn TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI (t
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI i64 i64 i64 -> i64
-fn TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI (this p_imageCache p_level)
+# jsig TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int i64 i64 i64 -> i64
+fn TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int (this p_imageCache p_level)
     returning i64
     let this = (jI this)
     let p_imageCache = (jI p_imageCache)

@@ -116,14 +116,14 @@ fn OpenGLESGL11VBOImage__m_initVertices_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OpenGLESGL11VBOImage__m_set_1__pO i64 i64 -> i64
-fn OpenGLESGL11VBOImage__m_set_1__pO (this p_gl)
+# jsig OpenGLESGL11VBOImage__m_set_1__pO__xGL i64 i64 -> i64
+fn OpenGLESGL11VBOImage__m_set_1__pO__xGL (this p_gl)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
     local l_gl : i64 = p_gl
     local l_gl10 : i64 = (deref l_gl)
-    if (jt (OpenGLESImage__m_initTexture_1__hO this (deref l_gl10)))
+    if (jt (OpenGLESImage__m_initTexture_1__hO__xGL10 this (deref l_gl10)))
         (jm_load_6__hOIIOIZ (OpenGLESGL11VBOImage__uget_textureFactory this) (deref l_gl10) (GL10__sget_GL_TEXTURE_2D) 0:i64 this 0:i64 1:i64)
         if ((deref jexc) != 0:i64)
             return 0:i64
@@ -135,8 +135,8 @@ fn OpenGLESGL11VBOImage__m_set_1__pO (this p_gl)
             return 0:i64
         _;
     return 0:i64
-# jsig OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII (this p_gl p_viewHeight p_x_src p_y_src p_width p_height p_x p_y p_z)
+# jsig OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int (this p_gl p_viewHeight p_x_src p_y_src p_width p_height p_x p_y p_z)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -242,8 +242,8 @@ fn OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII (this p_gl p_viewHeight p_x_
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OpenGLESGL11VBOImage__m_draw_4__pOIII i64 i64 i64 i64 i64 -> i64
-fn OpenGLESGL11VBOImage__m_draw_4__pOIII (this p_gl p_x p_y p_z)
+# jsig OpenGLESGL11VBOImage__m_draw_4__pOIII__xGL10_int_int_int i64 i64 i64 i64 i64 -> i64
+fn OpenGLESGL11VBOImage__m_draw_4__pOIII__xGL10_int_int_int (this p_gl p_x p_y p_z)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)

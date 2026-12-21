@@ -77,7 +77,7 @@ fn RemoteHighScores__init_7 (this p_abeClientInformation p_softwareInformation p
     (RemoteHighScores__initFields this)
     (RemoteHighScores__uset_abeClientInformation this (deref l_abeClientInformation))
     (RemoteHighScores__uset_softwareInformation this (deref l_softwareInformation))
-    (jm_setAscending_1__hO this (deref l_ascending))
+    (jm_setAscending_1__hO__xBoolean this (deref l_ascending))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (deref l_preload))
@@ -118,7 +118,7 @@ fn RemoteHighScores__s_getInstance_6__pOOOSSO (p_abeClientInformation p_software
     local l_heading : i64 = p_heading
     local l_columnTwoHeading : i64 = p_columnTwoHeading
     local l_isAscending : i64 = p_isAscending
-    return (RemoteHighScores__s_getInstancePreload_7__hOOOSSOZ (deref l_abeClientInformation) (deref l_softwareInformation) (deref l_gameInfo) (deref l_heading) (deref l_columnTwoHeading) (deref l_isAscending) 1:i64)
+    return (RemoteHighScores__s_getInstancePreload_7__hOOOSSOZ__xAbeClientInformationInterface_SoftwareInformation_GameInfo_String_String_Boolean_boolean (deref l_abeClientInformation) (deref l_softwareInformation) (deref l_gameInfo) (deref l_heading) (deref l_columnTwoHeading) (deref l_isAscending) 1:i64)
 # jsig RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ i64 i64 i64 i64 i64 i64 i64 -> i64
 fn RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ (p_abeClientInformation p_softwareInformation p_gameInfo p_heading p_columnTwoHeading p_isAscending p_preload)
     returning i64
@@ -141,14 +141,14 @@ fn RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ (p_abeClientInformation p_
     if ((deref jexc) != 0:i64)
         return 0:i64
     loop ()
-        local l_highScores : i64 = (jm_get_1__hO (RemoteHighScores__sget_hashTable) (deref l_gameInfo))
+        local l_highScores : i64 = (jm_get_1__hO__xGameInfo (RemoteHighScores__sget_hashTable) (deref l_gameInfo))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_highScores) == 0:i64)))
             l_highScores = (RemoteHighScores__new_7 (deref l_abeClientInformation) (deref l_softwareInformation) (deref l_gameInfo) (deref l_heading) (deref l_columnTwoHeading) (deref l_isAscending) (deref l_preload))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_put_2__hOO (RemoteHighScores__sget_hashTable) (deref l_gameInfo) (deref l_highScores))
+            (jm_put_2__hOO__xGameInfo_HighScores (RemoteHighScores__sget_hashTable) (deref l_gameInfo) (deref l_highScores))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -166,8 +166,8 @@ fn RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ (p_abeClientInformation p_
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RemoteHighScores__m_addHighScore_1__pO i64 i64 -> i64
-fn RemoteHighScores__m_addHighScore_1__pO (this p_newHighScore)
+# jsig RemoteHighScores__m_addHighScore_1__pO__xHighScore i64 i64 -> i64
+fn RemoteHighScores__m_addHighScore_1__pO__xHighScore (this p_newHighScore)
     returning i64
     let this = (jI this)
     let p_newHighScore = (jI p_newHighScore)
@@ -176,8 +176,8 @@ fn RemoteHighScores__m_addHighScore_1__pO (this p_newHighScore)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RemoteHighScores__m_update_1__pO i64 i64 -> i64
-fn RemoteHighScores__m_update_1__pO (this p_hashtable)
+# jsig RemoteHighScores__m_update_1__pO__xABHashtable i64 i64 -> i64
+fn RemoteHighScores__m_update_1__pO__xABHashtable (this p_hashtable)
     returning i64
     let this = (jI this)
     let p_hashtable = (jI p_hashtable)
@@ -185,7 +185,7 @@ fn RemoteHighScores__m_update_1__pO (this p_hashtable)
     (jm_clear_0 (jm_getList_0 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_vector : i64 = (jm_get_1__hO (deref l_hashtable) (jgetf_HIGH_SCORES (RemoteHighScoresData__s_getInstance_0)))
+    local l_vector : i64 = (jm_get_1__hO__xAny (deref l_hashtable) (jgetf_HIGH_SCORES (RemoteHighScoresData__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_vector) != 0:i64)))
@@ -193,12 +193,12 @@ fn RemoteHighScores__m_update_1__pO (this p_hashtable)
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_index : i64 = 0:i64
-        local jfirst_N72817 : bool = true
+        local jfirst_N72860 : bool = true
         loop ()
-            if (not (deref jfirst_N72817))
+            if (not (deref jfirst_N72860))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N72817 = false
+            jfirst_N72860 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             local l_highScoreVector : i64 = (jm_get_1__hI (deref l_vector) (deref l_index))
@@ -216,7 +216,7 @@ fn RemoteHighScores__m_update_1__pO (this p_hashtable)
             local l_highScore : i64 = (HighScore__new_4 -1:i64 (deref l_displayName) 0:i64 (deref l_longScore))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_add_1__hO (jm_getList_0 this) (deref l_highScore))
+            (jm_add_1__hO__xHighScore (jm_getList_0 this) (deref l_highScore))
             if ((deref jexc) != 0:i64)
                 break;
             repeat;
@@ -235,8 +235,8 @@ fn RemoteHighScores__m_update_1__pO (this p_hashtable)
             return 0:i64
         local l_nextElement : i64 = 0:i64
         loop ()
-            if (jt (jm_hasMoreElements_1__hO (RemoteHighScores__uget_enumerationUtil this) (deref l_enumeration)))
-                l_nextElement = (jm_nextElement_1__hO (RemoteHighScores__uget_enumerationUtil this) (deref l_enumeration))
+            if (jt (jm_hasMoreElements_1__hO__xEnumeration (RemoteHighScores__uget_enumerationUtil this) (deref l_enumeration)))
+                l_nextElement = (jm_nextElement_1__hO__xEnumeration (RemoteHighScores__uget_enumerationUtil this) (deref l_enumeration))
                 if ((deref jexc) != 0:i64)
                     break;
                 (jm_putF_3__hSOS (RemoteHighScores__uget_logUtil this) (jr_concat (deref l_NEXT_ELEMENT) (jr_strOf (deref l_nextElement))) this (jgetf_PROCESS (deref l_commonStrings)))
@@ -249,8 +249,8 @@ fn RemoteHighScores__m_update_1__pO (this p_hashtable)
             return 0:i64
         _;
     return 0:i64
-# jsig RemoteHighScores__m_setAscending_1__pO i64 i64 -> i64
-fn RemoteHighScores__m_setAscending_1__pO (this p_ascending)
+# jsig RemoteHighScores__m_setAscending_1__pO__xBoolean i64 i64 -> i64
+fn RemoteHighScores__m_setAscending_1__pO__xBoolean (this p_ascending)
     returning i64
     let this = (jI this)
     let p_ascending = (jI p_ascending)

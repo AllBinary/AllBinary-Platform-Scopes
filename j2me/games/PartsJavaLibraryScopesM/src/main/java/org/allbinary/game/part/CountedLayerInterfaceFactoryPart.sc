@@ -74,7 +74,7 @@ fn CountedLayerInterfaceFactoryPart__init_2 (this p_total p_countedPickedUpLayer
     (CountedLayerInterfaceFactoryPart__uset_primitiveLongUtil this (PrimitiveLongUtil__s_createPowerOfTen_1__hI 1000:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_init_2__hIO this (deref l_total) (deref l_countedPickedUpLayerInterfaceFactory))
+    (jm_init_2__hIO__xint_CountedPickedUpLayerInterfaceFactory this (deref l_total) (deref l_countedPickedUpLayerInterfaceFactory))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -89,8 +89,8 @@ fn CountedLayerInterfaceFactoryPart__new_2 (p_total p_countedPickedUpLayerInterf
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO i64 i64 -> i64
-fn CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO (this p_graphics)
+# jsig CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -105,21 +105,21 @@ fn CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO (this p_graphics)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CountedLayerInterfaceFactoryPart__m_init_2__pIO i64 i64 i64 -> i64
-fn CountedLayerInterfaceFactoryPart__m_init_2__pIO (this p_total p_countedPickedUpLayerInterfaceFactory)
+# jsig CountedLayerInterfaceFactoryPart__m_init_2__pIO__xint_CountedPickedUpLayerInterfaceFactory i64 i64 i64 -> i64
+fn CountedLayerInterfaceFactoryPart__m_init_2__pIO__xint_CountedPickedUpLayerInterfaceFactory (this p_total p_countedPickedUpLayerInterfaceFactory)
     returning i64
     let this = (jI this)
     let p_total = (jI p_total)
     let p_countedPickedUpLayerInterfaceFactory = (jI p_countedPickedUpLayerInterfaceFactory)
     local l_total : i64 = p_total
     local l_countedPickedUpLayerInterfaceFactory : i64 = p_countedPickedUpLayerInterfaceFactory
-    (jm_setCountedPickedUpLayerInterfaceFactory_1__hO this (deref l_countedPickedUpLayerInterfaceFactory))
+    (jm_setCountedPickedUpLayerInterfaceFactory_1__hO__xCountedPickedUpLayerInterfaceFactory this (deref l_countedPickedUpLayerInterfaceFactory))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (CountedLayerInterfaceFactoryPart__uset_total this (deref l_total))
     return 0:i64
-# jsig CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII i64 i64 i64 i64 i64 -> i64
-fn CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII (this p_hashtable p_x p_y p_z)
+# jsig CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII__xABHashtable_int_int_int i64 i64 i64 i64 i64 -> i64
+fn CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII__xABHashtable_int_int_int (this p_hashtable p_x p_y p_z)
     returning i64
     let this = (jI this)
     let p_hashtable = (jI p_hashtable)
@@ -134,7 +134,7 @@ fn CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII (this p_hashtable p_
         (jm_setTotal_1__hI this (ji ((CountedLayerInterfaceFactoryPart__uget_total this) - 1:i64)))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        return (jm_getNextInstance_4__hOIII (jm_getCountedPickedUpLayerInterfaceFactory_0 this) (deref l_hashtable) (deref l_x) (deref l_y) (deref l_z))
+        return (jm_getNextInstance_4__hOIII__xABHashtable_int_int_int (jm_getCountedPickedUpLayerInterfaceFactory_0 this) (deref l_hashtable) (deref l_x) (deref l_y) (deref l_z))
     else
         (jthrow (Exception__new_1 (jr_str "No more left. Could use a listener to automatically remove")))
         if ((deref jexc) != 0:i64)
@@ -158,18 +158,18 @@ fn CountedLayerInterfaceFactoryPart__m_setTotal_1__pI (this p_total)
         return 0:i64
     (CountedLayerInterfaceFactoryPart__uset_myFontProcessor this (CountedLayerInterfaceFactoryPart__uget_updateMyFontProcessor this))
     return 0:i64
-# jsig CountedLayerInterfaceFactoryPart__m_paint_1__pO i64 i64 -> i64
-fn CountedLayerInterfaceFactoryPart__m_paint_1__pO (this p_graphics)
+# jsig CountedLayerInterfaceFactoryPart__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn CountedLayerInterfaceFactoryPart__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_process_1__hO (CountedLayerInterfaceFactoryPart__uget_myFontProcessor this) (deref l_graphics))
+    (jm_process_1__hO__xGraphics (CountedLayerInterfaceFactoryPart__uget_myFontProcessor this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO i64 i64 -> i64
-fn CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO (this p_graphics)
+# jsig CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO__xGraphics i64 i64 -> i64
+fn CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -180,8 +180,8 @@ fn CountedLayerInterfaceFactoryPart__m_getAnimationInterface_0 (this)
     returning i64
     let this = (jI this)
     return (CountedLayerInterfaceFactoryPart__uget_animationInterface this)
-# jsig CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO i64 i64 -> i64
-fn CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO (this p_animationInterface)
+# jsig CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO__xAnimation i64 i64 -> i64
+fn CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO__xAnimation (this p_animationInterface)
     returning i64
     let this = (jI this)
     let p_animationInterface = (jI p_animationInterface)
@@ -211,8 +211,8 @@ fn CountedLayerInterfaceFactoryPart__m_getCountedPickedUpLayerInterfaceFactory_0
     returning i64
     let this = (jI this)
     return (CountedLayerInterfaceFactoryPart__uget_countedPickedUpLayerInterfaceFactory this)
-# jsig CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO i64 i64 -> i64
-fn CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO (this p_countedPickedUpLayerInterfaceFactory)
+# jsig CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO__xCountedPickedUpLayerInterfaceFactory i64 i64 -> i64
+fn CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO__xCountedPickedUpLayerInterfaceFactory (this p_countedPickedUpLayerInterfaceFactory)
     returning i64
     let this = (jI this)
     let p_countedPickedUpLayerInterfaceFactory = (jI p_countedPickedUpLayerInterfaceFactory)

@@ -130,9 +130,9 @@ fn GameGraphicsResourceUtil__m_getString_0 (this)
                 _;
             _;
         _;
-    return (jm_getStringForFeature_1__hO this (deref l_graphicsFeature))
-# jsig GameGraphicsResourceUtil__m_getStringForFeature_1__pO i64 i64 -> i64
-fn GameGraphicsResourceUtil__m_getStringForFeature_1__pO (this p_graphicsFeature)
+    return (jm_getStringForFeature_1__hO__xGraphicsFeature this (deref l_graphicsFeature))
+# jsig GameGraphicsResourceUtil__m_getStringForFeature_1__pO__xGraphicsFeature i64 i64 -> i64
+fn GameGraphicsResourceUtil__m_getStringForFeature_1__pO__xGraphicsFeature (this p_graphicsFeature)
     returning i64
     let this = (jI this)
     let p_graphicsFeature = (jI p_graphicsFeature)

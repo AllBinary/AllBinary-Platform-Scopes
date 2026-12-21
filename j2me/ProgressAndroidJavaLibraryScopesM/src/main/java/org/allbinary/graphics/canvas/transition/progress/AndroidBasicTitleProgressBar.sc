@@ -106,12 +106,12 @@ fn AndroidBasicTitleProgressBar__init_3 (this p_title p_backgroundBasicColor p_f
         return 0:i64
     local l_size : i64 = (jr_alen (AndroidBasicTitleProgressBar__uget_IMAGE this))
     local l_index : i64 = 0:i64
-    local jfirst_N86435 : bool = true
+    local jfirst_N86668 : bool = true
     loop ()
-        if (not (deref jfirst_N86435))
+        if (not (deref jfirst_N86668))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N86435 = false
+        jfirst_N86668 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         (jr_aset (AndroidBasicTitleProgressBar__uget_IMAGE this) (deref l_index) (NullImage__sget_NULL_IMAGE))
@@ -139,7 +139,7 @@ fn AndroidBasicTitleProgressBar__m_init_0 (this)
     let this = (jI this)
     loop ()
         if (jt (jb ((AndroidBasicTitleProgressBar__sget_background) != 0:i64)))
-            (jm_addResource_2__hSO (ResourceUtil__s_getInstance_0) (AndroidBasicTitleProgressBar__sget_RESOURCE) (Integer__new_1 (AndroidBasicTitleProgressBar__sget_background)))
+            (jm_addResource_2__hSO__xString_Integer (ResourceUtil__s_getInstance_0) (AndroidBasicTitleProgressBar__sget_RESOURCE) (Integer__new_1 (AndroidBasicTitleProgressBar__sget_background)))
             if ((deref jexc) != 0:i64)
                 break;
             (GameFeatureImageCacheFactory__s_init_0)
@@ -160,8 +160,8 @@ fn AndroidBasicTitleProgressBar__m_init_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AndroidBasicTitleProgressBar__m_initActivity_1__pO i64 i64 -> i64
-fn AndroidBasicTitleProgressBar__m_initActivity_1__pO (this p_activity)
+# jsig AndroidBasicTitleProgressBar__m_initActivity_1__pO__xActivity i64 i64 -> i64
+fn AndroidBasicTitleProgressBar__m_initActivity_1__pO__xActivity (this p_activity)
     returning i64
     let this = (jI this)
     let p_activity = (jI p_activity)
@@ -248,8 +248,8 @@ fn AndroidBasicTitleProgressBar__m_updateCurrent_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AndroidBasicTitleProgressBar__m_onEvent_1__pO i64 i64 -> i64
-fn AndroidBasicTitleProgressBar__m_onEvent_1__pO (this p_eventObject)
+# jsig AndroidBasicTitleProgressBar__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn AndroidBasicTitleProgressBar__m_onEvent_1__pO__xAllBinaryEventObject (this p_eventObject)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
@@ -258,8 +258,8 @@ fn AndroidBasicTitleProgressBar__m_onEvent_1__pO (this p_eventObject)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AndroidBasicTitleProgressBar__m_onDisplayChangeEvent_1__pO i64 i64 -> i64
-fn AndroidBasicTitleProgressBar__m_onDisplayChangeEvent_1__pO (this p_displayChangeEvent)
+# jsig AndroidBasicTitleProgressBar__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent i64 i64 -> i64
+fn AndroidBasicTitleProgressBar__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent (this p_displayChangeEvent)
     returning i64
     let this = (jI this)
     let p_displayChangeEvent = (jI p_displayChangeEvent)
@@ -538,8 +538,8 @@ fn AndroidBasicTitleProgressBar__m_setImages_3__pIII (this p_index p_lastWidth p
             _;
         _;
     return 0:i64
-# jsig AndroidBasicTitleProgressBar__m_initOpenGL_1__pO i64 i64 -> i64
-fn AndroidBasicTitleProgressBar__m_initOpenGL_1__pO (this p_graphics)
+# jsig AndroidBasicTitleProgressBar__m_initOpenGL_1__pO__xGraphics i64 i64 -> i64
+fn AndroidBasicTitleProgressBar__m_initOpenGL_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -555,12 +555,12 @@ fn AndroidBasicTitleProgressBar__m_initOpenGL_1__pO (this p_graphics)
         return 0:i64
     local l_size : i64 = (jr_alen (AndroidBasicTitleProgressBar__uget_IMAGE this))
     local l_index : i64 = 0:i64
-    local jfirst_N91761 : bool = true
+    local jfirst_N91994 : bool = true
     loop ()
-        if (not (deref jfirst_N91761))
+        if (not (deref jfirst_N91994))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N91761 = false
+        jfirst_N91994 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         if (jt (jb ((jr_aget (AndroidBasicTitleProgressBar__uget_IMAGE this) (deref l_index)) != (NullImage__sget_NULL_IMAGE))))
@@ -575,8 +575,8 @@ fn AndroidBasicTitleProgressBar__m_initOpenGL_1__pO (this p_graphics)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AndroidBasicTitleProgressBar__m_update_1__pO i64 i64 -> i64
-fn AndroidBasicTitleProgressBar__m_update_1__pO (this p_graphics)
+# jsig AndroidBasicTitleProgressBar__m_update_1__pO__xGraphics i64 i64 -> i64
+fn AndroidBasicTitleProgressBar__m_update_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -584,7 +584,7 @@ fn AndroidBasicTitleProgressBar__m_update_1__pO (this p_graphics)
     (jm_putF_3__hSOS (AndroidBasicTitleProgressBar__uget_logUtil this) (jgetf_START (AndroidBasicTitleProgressBar__uget_commonStrings this)) this (jgetf_UPDATE (AndroidBasicTitleProgressBar__uget_commonStrings this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_initOpenGL_1__hO this (deref l_graphics))
+    (jm_initOpenGL_1__hO__xGraphics this (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (AndroidBasicTitleProgressBar__uset_image this (jm_getWithKey_1__hS (GameFeatureImageCacheFactory__s_getInstance_0) (AndroidBasicTitleProgressBar__sget_RESOURCE)))
@@ -595,12 +595,12 @@ fn AndroidBasicTitleProgressBar__m_update_1__pO (this p_graphics)
         return 0:i64
     local l_size : i64 = (jr_alen (AndroidBasicTitleProgressBar__uget_IMAGE this))
     local l_index : i64 = 0:i64
-    local jfirst_N92276 : bool = true
+    local jfirst_N92509 : bool = true
     loop ()
-        if (not (deref jfirst_N92276))
+        if (not (deref jfirst_N92509))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N92276 = false
+        jfirst_N92509 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         if (jt (jb ((jr_aget (AndroidBasicTitleProgressBar__uget_IMAGE this) (deref l_index)) != (NullImage__sget_NULL_IMAGE))))
@@ -630,17 +630,17 @@ fn AndroidBasicTitleProgressBar__m_getImage_1__pI (this p_index)
             return 0:i64
         _;
     return (deref l_image)
-# jsig AndroidBasicTitleProgressBar__m_paint2_1__pO i64 i64 -> i64
-fn AndroidBasicTitleProgressBar__m_paint2_1__pO (this p_graphics)
+# jsig AndroidBasicTitleProgressBar__m_paint2_1__pO__xGraphics i64 i64 -> i64
+fn AndroidBasicTitleProgressBar__m_paint2_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
     loop ()
-        (jm_paintXY_3__hOII (AndroidBasicTitleProgressBar__uget_animation this) (deref l_graphics) 0:i64 20:i64)
+        (jm_paintXY_3__hOII__xGraphics_int_int (AndroidBasicTitleProgressBar__uget_animation this) (deref l_graphics) 0:i64 20:i64)
         if ((deref jexc) != 0:i64)
             break;
-        (ProgressCanvas__m_paint2_1__hO this (deref l_graphics))
+        (ProgressCanvas__m_paint2_1__hO__xGraphics this (deref l_graphics))
         if ((deref jexc) != 0:i64)
             break;
         break;

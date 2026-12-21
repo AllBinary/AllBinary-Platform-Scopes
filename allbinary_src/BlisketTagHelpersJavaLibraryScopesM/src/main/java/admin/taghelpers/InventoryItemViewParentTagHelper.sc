@@ -65,8 +65,8 @@ fn InventoryItemViewParentTagHelper__s_getInstance_0 ()
     returning i64
     (InventoryItemViewParentTagHelper__clinit)
     return (InventoryItemViewParentTagHelper__sget_instance)
-# jsig InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO i64 i64 -> i64
-fn InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO (this p_inventoryTag)
+# jsig InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO__xHelperTag i64 i64 -> i64
+fn InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO__xHelperTag (this p_inventoryTag)
     returning i64
     let this = (jI this)
     let p_inventoryTag = (jI p_inventoryTag)
@@ -105,8 +105,8 @@ fn InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO (this p_invent
             return 0:i64
         _;
     return 0:i64
-# jsig InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO i64 i64 -> i64
-fn InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO (this p_inventoryTag)
+# jsig InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO__xHelperTag i64 i64 -> i64
+fn InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO__xHelperTag (this p_inventoryTag)
     returning i64
     let this = (jI this)
     let p_inventoryTag = (jI p_inventoryTag)
@@ -145,8 +145,8 @@ fn InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO (t
             return 0:i64
         _;
     return 0:i64
-# jsig InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO i64 i64 -> i64
-fn InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO (this p_inventoryTag)
+# jsig InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO__xHelperTag i64 i64 -> i64
+fn InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO__xHelperTag (this p_inventoryTag)
     returning i64
     let this = (jI this)
     let p_inventoryTag = (jI p_inventoryTag)
@@ -185,8 +185,8 @@ fn InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO (this p_inve
             return 0:i64
         _;
     return 0:i64
-# jsig InventoryItemViewParentTagHelper__m_checkForValidationViewHelper_1__pO i64 i64 -> i64
-fn InventoryItemViewParentTagHelper__m_checkForValidationViewHelper_1__pO (this p_helperObject)
+# jsig InventoryItemViewParentTagHelper__m_checkForValidationViewHelper_1__pO__xAny i64 i64 -> i64
+fn InventoryItemViewParentTagHelper__m_checkForValidationViewHelper_1__pO__xAny (this p_helperObject)
     returning i64
     let this = (jI this)
     let p_helperObject = (jI p_helperObject)

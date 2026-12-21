@@ -64,13 +64,13 @@ fn AdvancedRTSLayerUtil__s_getInstance_0 ()
     returning i64
     (AdvancedRTSLayerUtil__clinit)
     return (AdvancedRTSLayerUtil__sget_instance)
-# jsig AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO i64 i64 -> i64
-fn AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO (this p_baseRaceTrackGeographicMap)
+# jsig AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap i64 i64 -> i64
+fn AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap (this p_baseRaceTrackGeographicMap)
     returning i64
     let this = (jI this)
     let p_baseRaceTrackGeographicMap = (jI p_baseRaceTrackGeographicMap)
     local l_baseRaceTrackGeographicMap : i64 = p_baseRaceTrackGeographicMap
-    local l_hashtable : i64 = (jm_createFakeRTSLayerHashtable_1__hO (RTSLayerUtil__s_getInstance_0) (deref l_baseRaceTrackGeographicMap))
+    local l_hashtable : i64 = (jm_createFakeRTSLayerHashtable_1__hO__xBaseRaceTrackGeographicMap (RTSLayerUtil__s_getInstance_0) (deref l_baseRaceTrackGeographicMap))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_put_2__hUU (deref l_hashtable) (WorkWaypoint__sget_ID) (jm_getAt_1__hI (SmallIntegerSingletonFactory__s_getInstance_0) 50:i64))

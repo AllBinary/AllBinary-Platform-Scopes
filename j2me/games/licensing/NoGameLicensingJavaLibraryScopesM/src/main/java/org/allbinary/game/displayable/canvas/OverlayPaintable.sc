@@ -70,8 +70,8 @@ fn OverlayPaintable__m_update_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OverlayPaintable__m_paint_1__pO i64 i64 -> i64
-fn OverlayPaintable__m_paint_1__pO (this p_graphics)
+# jsig OverlayPaintable__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn OverlayPaintable__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

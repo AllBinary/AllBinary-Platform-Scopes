@@ -65,13 +65,13 @@ fn HttpFilePermissionsUtil__s_getInstance_0 ()
     returning i64
     (HttpFilePermissionsUtil__clinit)
     return (HttpFilePermissionsUtil__sget_instance)
-# jsig HttpFilePermissionsUtil__m_create_1__pO i64 i64 -> i64
-fn HttpFilePermissionsUtil__m_create_1__pO (this p_path)
+# jsig HttpFilePermissionsUtil__m_create_1__pO__xAbPath i64 i64 -> i64
+fn HttpFilePermissionsUtil__m_create_1__pO__xAbPath (this p_path)
     returning i64
     let this = (jI this)
     let p_path = (jI p_path)
     local l_path : i64 = p_path
-    local l_file : i64 = (AbFile__s_createAbFileFromAbPath_1__hO (deref l_path))
+    local l_file : i64 = (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath (deref l_path))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jnot (jm_isFile_0 (deref l_file))))

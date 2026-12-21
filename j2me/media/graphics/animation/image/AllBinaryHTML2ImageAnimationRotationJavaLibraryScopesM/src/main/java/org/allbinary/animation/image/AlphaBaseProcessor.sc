@@ -65,8 +65,8 @@ fn AlphaBaseProcessor__s_getInstance_0 ()
     returning i64
     (AlphaBaseProcessor__clinit)
     return (AlphaBaseProcessor__sget_instance)
-# jsig AlphaBaseProcessor__m_setAlpha_4__pOOOI i64 i64 i64 i64 i64 -> i64
-fn AlphaBaseProcessor__m_setAlpha_4__pOOOI (this p_imageModifierUtil p_originalImage p_imageToShow p_alpha)
+# jsig AlphaBaseProcessor__m_setAlpha_4__pOOOI__xImageModifierUtil_Image_Image_int i64 i64 i64 i64 i64 -> i64
+fn AlphaBaseProcessor__m_setAlpha_4__pOOOI__xImageModifierUtil_Image_Image_int (this p_imageModifierUtil p_originalImage p_imageToShow p_alpha)
     returning i64
     let this = (jI this)
     let p_imageModifierUtil = (jI p_imageModifierUtil)

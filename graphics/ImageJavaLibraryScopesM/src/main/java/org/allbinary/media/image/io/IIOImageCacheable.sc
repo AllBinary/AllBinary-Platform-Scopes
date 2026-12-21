@@ -57,13 +57,13 @@ fn IIOImageCacheable__m_getKey_0 (this)
     returning i64
     let this = (jI this)
     return (IIOImageCacheable__uget_key this)
-# jsig IIOImageCacheable__m_setBufferedImage_1__pO i64 i64 -> i64
-fn IIOImageCacheable__m_setBufferedImage_1__pO (this p_bufferedImage)
+# jsig IIOImageCacheable__m_setBufferedImage_1__pO__xBufferedImage i64 i64 -> i64
+fn IIOImageCacheable__m_setBufferedImage_1__pO__xBufferedImage (this p_bufferedImage)
     returning i64
     let this = (jI this)
     let p_bufferedImage = (jI p_bufferedImage)
     local l_bufferedImage : i64 = p_bufferedImage
-    (jm_setIioImage_1__hO this (IIOImage__new_3 (deref l_bufferedImage) 0:i64 0:i64))
+    (jm_setIioImage_1__hO__xIIOImage this (IIOImage__new_3 (deref l_bufferedImage) 0:i64 0:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -72,8 +72,8 @@ fn IIOImageCacheable__m_getIioImage_0 (this)
     returning i64
     let this = (jI this)
     return (IIOImageCacheable__uget_iioImage this)
-# jsig IIOImageCacheable__m_setIioImage_1__pO i64 i64 -> i64
-fn IIOImageCacheable__m_setIioImage_1__pO (this p_iioImage)
+# jsig IIOImageCacheable__m_setIioImage_1__pO__xIIOImage i64 i64 -> i64
+fn IIOImageCacheable__m_setIioImage_1__pO__xIIOImage (this p_iioImage)
     returning i64
     let this = (jI this)
     let p_iioImage = (jI p_iioImage)

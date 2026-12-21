@@ -64,13 +64,13 @@ fn Points__m_getPoints_0 (this)
     returning i64
     let this = (jI this)
     return (Points__uget_pointVector this)
-# jsig Points__m_addPoints_1__pO i64 i64 -> i64
-fn Points__m_addPoints_1__pO (this p_vector)
+# jsig Points__m_addPoints_1__pO__xBasicArrayList i64 i64 -> i64
+fn Points__m_addPoints_1__pO__xBasicArrayList (this p_vector)
     returning i64
     let this = (jI this)
     let p_vector = (jI p_vector)
     local l_vector : i64 = p_vector
-    (jm_addAll2_1__hO (Points__uget_pointVector this) (deref l_vector))
+    (jm_addAll2_1__hO__xBasicArrayList (Points__uget_pointVector this) (deref l_vector))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

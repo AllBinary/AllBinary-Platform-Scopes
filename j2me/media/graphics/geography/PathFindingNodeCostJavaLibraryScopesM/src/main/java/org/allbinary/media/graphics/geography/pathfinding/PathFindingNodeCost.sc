@@ -90,16 +90,16 @@ fn PathFindingNodeCost__m_getPathFindingNodeCostInfo_0 (this)
     returning i64
     let this = (jI this)
     return (PathFindingNodeCost__uget_pathFindingNodeCostInfoP this)
-# jsig PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO i64 i64 -> i64
-fn PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO (this p_pathFindingNodeCostInfo)
+# jsig PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO__xPathFindingNodeCostInfo i64 i64 -> i64
+fn PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO__xPathFindingNodeCostInfo (this p_pathFindingNodeCostInfo)
     returning i64
     let this = (jI this)
     let p_pathFindingNodeCostInfo = (jI p_pathFindingNodeCostInfo)
     local l_pathFindingNodeCostInfo : i64 = p_pathFindingNodeCostInfo
     (PathFindingNodeCost__uset_pathFindingNodeCostInfoP this (deref l_pathFindingNodeCostInfo))
     return 0:i64
-# jsig PathFindingNodeCost__m_compareTo_1__pO i64 i64 -> i64
-fn PathFindingNodeCost__m_compareTo_1__pO (this p_pathFindingNodeCost)
+# jsig PathFindingNodeCost__m_compareTo_1__pO__xPathFindingNodeCost i64 i64 -> i64
+fn PathFindingNodeCost__m_compareTo_1__pO__xPathFindingNodeCost (this p_pathFindingNodeCost)
     returning i64
     let this = (jI this)
     let p_pathFindingNodeCost = (jI p_pathFindingNodeCost)

@@ -46,10 +46,10 @@ fn Line__init_2 (this p_p1 p_p2)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (Line__uset_p2 this (Line__uget_p1 this))
-    (jm_setP1_1__hO this (deref l_p1))
+    (jm_setP1_1__hO__xGPoint this (deref l_p1))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setP2_1__hO this (deref l_p2))
+    (jm_setP2_1__hO__xGPoint this (deref l_p2))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -100,8 +100,8 @@ fn Line__m_getP2_0 (this)
     returning i64
     let this = (jI this)
     return (Line__uget_p2 this)
-# jsig Line__m_setP1_1__pO i64 i64 -> i64
-fn Line__m_setP1_1__pO (this p_p1)
+# jsig Line__m_setP1_1__pO__xGPoint i64 i64 -> i64
+fn Line__m_setP1_1__pO__xGPoint (this p_p1)
     returning i64
     let this = (jI this)
     let p_p1 = (jI p_p1)
@@ -111,8 +111,8 @@ fn Line__m_setP1_1__pO (this p_p1)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig Line__m_setP2_1__pO i64 i64 -> i64
-fn Line__m_setP2_1__pO (this p_p2)
+# jsig Line__m_setP2_1__pO__xGPoint i64 i64 -> i64
+fn Line__m_setP2_1__pO__xGPoint (this p_p2)
     returning i64
     let this = (jI this)
     let p_p2 = (jI p_p2)

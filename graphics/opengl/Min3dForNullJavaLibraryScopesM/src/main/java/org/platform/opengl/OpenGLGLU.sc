@@ -51,8 +51,8 @@ fn OpenGLGLU__s_getInstance_0 ()
     returning i64
     (OpenGLGLU__clinit)
     return (OpenGLGLU__sget_instance)
-# jsig OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD (this p_gl p_eyeX p_eyeY p_eyeZ p_centerX p_centerY p_centerZ p_upX p_upY p_upZ)
+# jsig OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD__xGL10_float_float_float_float_float_float_float_float_float i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD__xGL10_float_float_float_float_float_float_float_float_float (this p_gl p_eyeX p_eyeY p_eyeZ p_centerX p_centerY p_centerZ p_upX p_upY p_upZ)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -79,8 +79,8 @@ fn OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD (this p_gl p_eyeX p_eyeY p_eyeZ p_cent
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI (this p_gl p_objX p_objY p_objZ p_model p_modelOffset p_project p_projectOffset p_view p_viewOffset p_win p_winOffset)
+# jsig OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int (this p_gl p_objX p_objY p_objZ p_model p_modelOffset p_project p_projectOffset p_view p_viewOffset p_win p_winOffset)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -111,8 +111,8 @@ fn OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI (this p_gl p_objX p_objY p_objZ p_m
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI (this p_gl p_winX p_winY p_winZ p_model p_modelOffset p_project p_projectOffset p_view p_viewOffset p_obj p_objOffset)
+# jsig OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int (this p_gl p_winX p_winY p_winZ p_model p_modelOffset p_project p_projectOffset p_view p_viewOffset p_obj p_objOffset)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -143,8 +143,8 @@ fn OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI (this p_gl p_winX p_winY p_winZ p
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OpenGLGLU__m_glFrustumf_7__pODDDDDD i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn OpenGLGLU__m_glFrustumf_7__pODDDDDD (this p_gl p_lt p_rt p_btm p_top p_zNear p_zFar)
+# jsig OpenGLGLU__m_glFrustumf_7__pODDDDDD__xGL10_float_float_float_float_float_float i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn OpenGLGLU__m_glFrustumf_7__pODDDDDD__xGL10_float_float_float_float_float_float (this p_gl p_lt p_rt p_btm p_top p_zNear p_zFar)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)

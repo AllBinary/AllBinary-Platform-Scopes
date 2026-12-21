@@ -38,8 +38,8 @@ fn OpenGLBitmap__new_1 (p_bitmap)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig OpenGLBitmap__m_getPixels_7__pAIIIIII i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn OpenGLBitmap__m_getPixels_7__pAIIIIII (this p_pixels p_offset p_stride p_x p_y p_width p_height)
+# jsig OpenGLBitmap__m_getPixels_7__pAIIIIII__xintA_int_int_int_int_int_int i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn OpenGLBitmap__m_getPixels_7__pAIIIIII__xintA_int_int_int_int_int_int (this p_pixels p_offset p_stride p_x p_y p_width p_height)
     returning i64
     let this = (jI this)
     let p_pixels = (jI p_pixels)
@@ -56,12 +56,12 @@ fn OpenGLBitmap__m_getPixels_7__pAIIIIII (this p_pixels p_offset p_stride p_x p_
     local l_y : i64 = p_y
     local l_width : i64 = p_width
     local l_height : i64 = p_height
-    (jm_getPixels_7__hAIIIIII (OpenGLBitmap__uget_bitmap this) (deref l_pixels) (deref l_offset) (deref l_stride) (deref l_x) (deref l_y) (deref l_width) (deref l_height))
+    (jm_getPixels_7__hAIIIIII__xintA_int_int_int_int_int_int (OpenGLBitmap__uget_bitmap this) (deref l_pixels) (deref l_offset) (deref l_stride) (deref l_x) (deref l_y) (deref l_width) (deref l_height))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OpenGLBitmap__m_setPixels_7__pAIIIIII i64 i64 i64 i64 i64 i64 i64 i64 -> i64
-fn OpenGLBitmap__m_setPixels_7__pAIIIIII (this p_pixels p_offset p_stride p_x p_y p_width p_height)
+# jsig OpenGLBitmap__m_setPixels_7__pAIIIIII__xintA_int_int_int_int_int_int i64 i64 i64 i64 i64 i64 i64 i64 -> i64
+fn OpenGLBitmap__m_setPixels_7__pAIIIIII__xintA_int_int_int_int_int_int (this p_pixels p_offset p_stride p_x p_y p_width p_height)
     returning i64
     let this = (jI this)
     let p_pixels = (jI p_pixels)
@@ -78,7 +78,7 @@ fn OpenGLBitmap__m_setPixels_7__pAIIIIII (this p_pixels p_offset p_stride p_x p_
     local l_y : i64 = p_y
     local l_width : i64 = p_width
     local l_height : i64 = p_height
-    (jm_setPixels_7__hAIIIIII (OpenGLBitmap__uget_bitmap this) (deref l_pixels) (deref l_offset) (deref l_stride) (deref l_x) (deref l_y) (deref l_width) (deref l_height))
+    (jm_setPixels_7__hAIIIIII__xintA_int_int_int_int_int_int (OpenGLBitmap__uget_bitmap this) (deref l_pixels) (deref l_offset) (deref l_stride) (deref l_x) (deref l_y) (deref l_width) (deref l_height))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

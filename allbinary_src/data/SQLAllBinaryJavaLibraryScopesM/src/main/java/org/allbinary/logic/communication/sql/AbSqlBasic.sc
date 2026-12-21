@@ -144,7 +144,7 @@ fn AbSqlBasic__m_executeSQLStatement_1__pS (this p_statement)
             break;
         local l_tempConnection : i64 = (AbSqlBasic__uget_conn this)
         (AbSqlBasic__uset_conn this 0:i64)
-        (jm_add_2__hSO (AbSqlBasic__uget_sqlConnectionPool this) (jm_getUrl_0 (jm_getDatabaseConnectionInfoInterface_0 this)) (deref l_tempConnection))
+        (jm_add_2__hSO__xString_Connection (AbSqlBasic__uget_sqlConnectionPool this) (jm_getUrl_0 (jm_getDatabaseConnectionInfoInterface_0 this)) (deref l_tempConnection))
         if ((deref jexc) != 0:i64)
             break;
         return (deref l_rset)
@@ -286,8 +286,8 @@ fn AbSqlBasic__m_getDatabaseConnectionInfoInterface_0 (this)
     returning i64
     let this = (jI this)
     return (AbSqlBasic__uget_databaseConnectionInfoInterface this)
-# jsig AbSqlBasic__m_setDatabaseConnectionInfoInterface_1__pO i64 i64 -> i64
-fn AbSqlBasic__m_setDatabaseConnectionInfoInterface_1__pO (this p_databaseConnectionInfoInterface)
+# jsig AbSqlBasic__m_setDatabaseConnectionInfoInterface_1__pO__xDbConnectionInfo i64 i64 -> i64
+fn AbSqlBasic__m_setDatabaseConnectionInfoInterface_1__pO__xDbConnectionInfo (this p_databaseConnectionInfoInterface)
     returning i64
     let this = (jI this)
     let p_databaseConnectionInfoInterface = (jI p_databaseConnectionInfoInterface)

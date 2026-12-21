@@ -83,8 +83,8 @@ fn LazyImageRotationAnimationFactory__m_getInstance_1__pI (this p_instanceId)
         return (jm_getInstance_1__hI (LazyImageRotationAnimationFactory__uget_animationInterfaceFactoryInterface this) (deref l_instanceId))
     else
         return (LazyImageRotationAnimation__new_5 (LazyImageRotationAnimationFactory__uget_layoutIndex this) (deref l_instanceId) (LazyImageRotationAnimationFactory__uget_scaleProperties this) (LazyImageRotationAnimationFactory__uget_animationInterfaceFactoryInterface this) (jm_getOrCreateInstance_0 (jgetf_animationBehaviorFactory (LazyImageRotationAnimationFactory__uget_animationInterfaceFactoryInterface this))))
-# jsig LazyImageRotationAnimationFactory__m_setInitialScale_1__pO i64 i64 -> i64
-fn LazyImageRotationAnimationFactory__m_setInitialScale_1__pO (this p_scaleProperties)
+# jsig LazyImageRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties i64 i64 -> i64
+fn LazyImageRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties (this p_scaleProperties)
     returning i64
     let this = (jI this)
     let p_scaleProperties = (jI p_scaleProperties)

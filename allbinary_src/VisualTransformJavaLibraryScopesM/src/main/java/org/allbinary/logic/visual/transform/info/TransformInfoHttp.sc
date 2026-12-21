@@ -55,7 +55,7 @@ fn TransformInfoHttp__init_3 (this p_propertiesHashMap p_pageContext p_crud)
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    (jm_override_1__hO this (deref l_propertiesHashMap))
+    (jm_override_1__hO__xHashMap this (deref l_propertiesHashMap))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -96,7 +96,7 @@ fn TransformInfoHttp__init_b_3 (this p_request p_propertiesHashMap p_pageContext
     (jm_set_1__hU this (jm_toHashMap_0 (RequestParams__new_1 (deref l_request))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_override_1__hO this (deref l_propertiesHashMap))
+    (jm_override_1__hO__xHashMap this (deref l_propertiesHashMap))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -134,7 +134,7 @@ fn TransformInfoHttp__init_c_3 (this p_databaseHashMap p_propertiesHashMap p_pag
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    (jm_set_1__hO this (deref l_databaseHashMap))
+    (jm_set_1__hO__xHashMap this (deref l_databaseHashMap))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -170,7 +170,7 @@ fn TransformInfoHttp__init_2 (this p_propertiesHashMap p_pageContext)
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    (jm_set_1__hO this (deref l_propertiesHashMap))
+    (jm_set_1__hO__xHashMap this (deref l_propertiesHashMap))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -209,8 +209,8 @@ fn TransformInfoHttp__new_1 (p_parentViewOfThisTransformInfoInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TransformInfoHttp__m_set_1__pO i64 i64 -> i64
-fn TransformInfoHttp__m_set_1__pO (this p_hashMap)
+# jsig TransformInfoHttp__m_set_1__pO__xHashMap i64 i64 -> i64
+fn TransformInfoHttp__m_set_1__pO__xHashMap (this p_hashMap)
     returning i64
     let this = (jI this)
     let p_hashMap = (jI p_hashMap)
@@ -223,16 +223,16 @@ fn TransformInfoHttp__m_set_1__pO (this p_hashMap)
     local l_transformInfoData : i64 = (TransformInfoData__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setName_1__hO this (jm_get_1__hS (deref l_hashMap) (jgetf_NAME (deref l_transformInfoData))))
+    (jm_setName_1__hO__xString this (jm_get_1__hS (deref l_hashMap) (jgetf_NAME (deref l_transformInfoData))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setStoreName_1__hO this (jm_get_1__hS (deref l_hashMap) (jgetf_NAME (StoreFrontData__s_getInstance_0))))
+    (jm_setStoreName_1__hO__xString this (jm_get_1__hS (deref l_hashMap) (jgetf_NAME (StoreFrontData__s_getInstance_0))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setObjectFile_1__hO this (jm_get_1__hS (deref l_hashMap) (jgetf_OBJECTFILENAME (deref l_transformInfoData))))
+    (jm_setObjectFile_1__hO__xString this (jm_get_1__hS (deref l_hashMap) (jgetf_OBJECTFILENAME (deref l_transformInfoData))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setObject_1__hO this (jm_get_1__hS (deref l_hashMap) (jgetf_OBJECT (deref l_transformInfoData))))
+    (jm_setObject_1__hO__xString this (jm_get_1__hS (deref l_hashMap) (jgetf_OBJECT (deref l_transformInfoData))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_stringValidationUtil : i64 = (StringValidationUtil__s_getInstance_0)
@@ -251,21 +251,21 @@ fn TransformInfoHttp__m_set_1__pO (this p_hashMap)
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    if (jt (jnot (jm_isEmpty_1__hO (deref l_stringValidationUtil) (jm_get_1__hS (deref l_hashMap) (jgetf_OBJECTCONFIGFILENAME (deref l_transformInfoData))))))
-        (jm_setObjectConfigFile_1__hO this (jm_get_1__hS (deref l_hashMap) (jgetf_OBJECTCONFIGFILENAME (deref l_transformInfoData))))
+    if (jt (jnot (jm_isEmpty_1__hO__xString (deref l_stringValidationUtil) (jm_get_1__hS (deref l_hashMap) (jgetf_OBJECTCONFIGFILENAME (deref l_transformInfoData))))))
+        (jm_setObjectConfigFile_1__hO__xString this (jm_get_1__hS (deref l_hashMap) (jgetf_OBJECTCONFIGFILENAME (deref l_transformInfoData))))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    (jm_setTemplateFile_1__hO this (jm_get_1__hS (deref l_hashMap) (jgetf_TEMPLATEFILENAME (deref l_transformInfoData))))
+    (jm_setTemplateFile_1__hO__xString this (jm_get_1__hS (deref l_hashMap) (jgetf_TEMPLATEFILENAME (deref l_transformInfoData))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setTemplate_1__hO this (jm_get_1__hS (deref l_hashMap) (jgetf_TEMPLATE (deref l_transformInfoData))))
+    (jm_setTemplate_1__hO__xString this (jm_get_1__hS (deref l_hashMap) (jgetf_TEMPLATE (deref l_transformInfoData))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setDataFile_1__hO this (jm_get_1__hS (deref l_hashMap) (jgetf_DATAFILENAME (deref l_transformInfoData))))
+    (jm_setDataFile_1__hO__xString this (jm_get_1__hS (deref l_hashMap) (jgetf_DATAFILENAME (deref l_transformInfoData))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setData_1__hO this (jm_get_1__hS (deref l_hashMap) (jgetf_DATA (deref l_transformInfoData))))
+    (jm_setData_1__hO__xString this (jm_get_1__hS (deref l_hashMap) (jgetf_DATA (deref l_transformInfoData))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_TAGHELPERFACTORY (LogConfigTypeFactory__s_getInstance_0))))

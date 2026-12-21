@@ -68,7 +68,7 @@ fn Unit2DecalGameResources__init_0 (this)
     local l_SIZE_FIVE : i64 = (deref l_SMALL)
     local l_SIZE_SIX : i64 = (deref l_SMALL)
     local l_SIZE : i64 = (do (let ja1 = (jr_newArray 5:i64)) (jr_aput ja1 0:i64 (deref l_SMALL)) (jr_aput ja1 1:i64 (deref l_MEDIUM)) (jr_aput ja1 2:i64 (deref l_SIZE_FOUR)) (jr_aput ja1 3:i64 (deref l_SIZE_FIVE)) (jr_aput ja1 4:i64 (deref l_SIZE_SIX)) ja1)
-    (BasicGameResources__m_init_2__hSA this (deref l_ROOT) (deref l_SIZE))
+    (BasicGameResources__m_init_2__hSA__xString_StringA this (deref l_ROOT) (deref l_SIZE))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

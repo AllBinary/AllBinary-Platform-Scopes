@@ -88,15 +88,15 @@ fn ScrollCurrentSelectionForm__new_8 (p_title p_items p_formPaintableFactory p_b
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ScrollCurrentSelectionForm__m_init_2__pOO i64 i64 i64 -> i64
-fn ScrollCurrentSelectionForm__m_init_2__pOO (this p_rectangle p_formType)
+# jsig ScrollCurrentSelectionForm__m_init_2__pOO__xRectangle_FormType i64 i64 i64 -> i64
+fn ScrollCurrentSelectionForm__m_init_2__pOO__xRectangle_FormType (this p_rectangle p_formType)
     returning i64
     let this = (jI this)
     let p_rectangle = (jI p_rectangle)
     let p_formType = (jI p_formType)
     local l_rectangle : i64 = p_rectangle
     local l_formType : i64 = p_formType
-    (ScrollSelectionForm__m_init_2__hOO this (deref l_rectangle) (deref l_formType))
+    (ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType this (deref l_rectangle) (deref l_formType))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_formTypeFactory : i64 = (FormTypeFactory__s_getInstance_0)
@@ -141,8 +141,8 @@ fn ScrollCurrentSelectionForm__m_init_2__pOO (this p_rectangle p_formType)
         _;
     (ScrollCurrentSelectionForm__uset_myFontProcessor this (ScrollCurrentSelectionForm__uget_updateMyFontProcessor this))
     return 0:i64
-# jsig ScrollCurrentSelectionForm__m_updateMeasurement_1__pO i64 i64 -> i64
-fn ScrollCurrentSelectionForm__m_updateMeasurement_1__pO (this p_graphics)
+# jsig ScrollCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn ScrollCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -170,12 +170,12 @@ fn ScrollCurrentSelectionForm__m_processHorizontalForm_0 (this)
     local l_totalWidth : i64 = 0:i64
     local l_item : i64 = 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N75084 : bool = true
+    local jfirst_N75104 : bool = true
     loop ()
-        if (not (deref jfirst_N75084))
+        if (not (deref jfirst_N75104))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N75084 = false
+        jfirst_N75104 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_item = (jm_get_1__hI this (deref l_index))
@@ -210,12 +210,12 @@ fn ScrollCurrentSelectionForm__m_processVerticalForm_0 (this)
         return 0:i64
     local l_item2 : i64 = 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N75641 : bool = true
+    local jfirst_N75661 : bool = true
     loop ()
-        if (not (deref jfirst_N75641))
+        if (not (deref jfirst_N75661))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N75641 = false
+        jfirst_N75661 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_item2 = (jm_get_1__hI this (deref l_index))
@@ -250,8 +250,8 @@ fn ScrollCurrentSelectionForm__m_processVerticalForm_0 (this)
         (ScrollCurrentSelectionForm__uset_dy this (ScrollCurrentSelectionForm__uget_y this))
         _;
     return 0:i64
-# jsig ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII i64 i64 i64 i64 i64 -> i64
-fn ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII (this p_index p_item p_dx p_dy)
+# jsig ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII__xint_ABCustomItem_int_int i64 i64 i64 i64 i64 -> i64
+fn ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII__xint_ABCustomItem_int_int (this p_index p_item p_dx p_dy)
     returning i64
     let this = (jI this)
     let p_index = (jI p_index)
@@ -262,9 +262,9 @@ fn ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII (this p_index p
     local l_item : i64 = p_item
     local l_dx : i64 = p_dx
     local l_dy : i64 = p_dy
-    return (jm_getDiffX_1__hO this (deref l_item))
-# jsig ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII i64 i64 i64 i64 i64 -> i64
-fn ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII (this p_index p_item p_dx p_dy)
+    return (jm_getDiffX_1__hO__xABCustomItem this (deref l_item))
+# jsig ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII__xint_ABCustomItem_int_int i64 i64 i64 i64 i64 -> i64
+fn ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII__xint_ABCustomItem_int_int (this p_index p_item p_dx p_dy)
     returning i64
     let this = (jI this)
     let p_index = (jI p_index)
@@ -276,8 +276,8 @@ fn ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII (this p_index p_ite
     local l_dx : i64 = p_dx
     local l_dy : i64 = p_dy
     return 0:i64
-# jsig ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII i64 i64 i64 i64 i64 -> i64
-fn ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII (this p_index p_item p_dx p_dy)
+# jsig ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII__xint_ABCustomItem_int_int i64 i64 i64 i64 i64 -> i64
+fn ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII__xint_ABCustomItem_int_int (this p_index p_item p_dx p_dy)
     returning i64
     let this = (jI this)
     let p_index = (jI p_index)
@@ -288,9 +288,9 @@ fn ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII (this p_index p_item 
     local l_item : i64 = p_item
     local l_dx : i64 = p_dx
     local l_dy : i64 = p_dy
-    return (ji ((jm_getDiffX_1__hO this (deref l_item)) + (ScrollCurrentSelectionForm__uget_halfBorder this)))
-# jsig ScrollCurrentSelectionForm__m_getDiffX_1__pO i64 i64 -> i64
-fn ScrollCurrentSelectionForm__m_getDiffX_1__pO (this p_item)
+    return (ji ((jm_getDiffX_1__hO__xABCustomItem this (deref l_item)) + (ScrollCurrentSelectionForm__uget_halfBorder this)))
+# jsig ScrollCurrentSelectionForm__m_getDiffX_1__pO__xABCustomItem i64 i64 -> i64
+fn ScrollCurrentSelectionForm__m_getDiffX_1__pO__xABCustomItem (this p_item)
     returning i64
     let this = (jI this)
     let p_item = (jI p_item)
@@ -306,8 +306,8 @@ fn ScrollCurrentSelectionForm__m_getDy_0 (this)
     returning i64
     let this = (jI this)
     return (ScrollCurrentSelectionForm__uget_dy this)
-# jsig ScrollCurrentSelectionForm__m_paint_1__pO i64 i64 -> i64
-fn ScrollCurrentSelectionForm__m_paint_1__pO (this p_graphics)
+# jsig ScrollCurrentSelectionForm__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn ScrollCurrentSelectionForm__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -331,33 +331,33 @@ fn ScrollCurrentSelectionForm__m_paint_1__pO (this p_graphics)
             break;
         local l_item : i64 = 0:i64
         local l_index : i64 = 0:i64
-        local jfirst_N77097 : bool = true
+        local jfirst_N77117 : bool = true
         loop ()
-            if (not (deref jfirst_N77097))
+            if (not (deref jfirst_N77117))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N77097 = false
+            jfirst_N77117 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             l_item = (jm_get_1__hI this (deref l_index))
             if ((deref jexc) != 0:i64)
                 break;
-            local l_diffX : i64 = (jm_getDx_4__hIOII (ScrollCurrentSelectionForm__uget_preItemIndexDx this) (deref l_index) (deref l_item) (ScrollCurrentSelectionForm__uget_dx this) (ScrollCurrentSelectionForm__uget_dy this))
+            local l_diffX : i64 = (jm_getDx_4__hIOII__xint_ABCustomItem_int_int (ScrollCurrentSelectionForm__uget_preItemIndexDx this) (deref l_index) (deref l_item) (ScrollCurrentSelectionForm__uget_dx this) (ScrollCurrentSelectionForm__uget_dy this))
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jb ((deref l_index) == (jm_getSelectedIndex_0 this))))
-                l_delta = (jm_paintItem_5__hOIOII this (deref l_graphics) (deref l_index) (deref l_item) (ji ((deref l_deltaX) + (deref l_diffX))) (deref l_deltaY))
+                l_delta = (jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int this (deref l_graphics) (deref l_index) (deref l_item) (ji ((deref l_deltaX) + (deref l_diffX))) (deref l_deltaY))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_paint_4__hOIII (ScrollCurrentSelectionForm__uget_paintable this) (deref l_graphics) (deref l_index) (ji ((deref l_deltaX) + (deref l_diffX))) (deref l_deltaY))
+                (jm_paint_4__hOIII__xGraphics_int_int_int (ScrollCurrentSelectionForm__uget_paintable this) (deref l_graphics) (deref l_index) (ji ((deref l_deltaX) + (deref l_diffX))) (deref l_deltaY))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
             else
-                l_delta = (jm_paintUnselectedItem_5__hOIOII this (deref l_graphics) (deref l_index) (deref l_item) (ji ((deref l_deltaX) + (deref l_diffX))) (deref l_deltaY))
+                l_delta = (jm_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int this (deref l_graphics) (deref l_index) (deref l_item) (ji ((deref l_deltaX) + (deref l_diffX))) (deref l_deltaY))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_paint_4__hOIII (ScrollCurrentSelectionForm__uget_paintable this) (deref l_graphics) (deref l_index) (ji ((deref l_deltaX) + (deref l_diffX))) (deref l_deltaY))
+                (jm_paint_4__hOIII__xGraphics_int_int_int (ScrollCurrentSelectionForm__uget_paintable this) (deref l_graphics) (deref l_index) (ji ((deref l_deltaX) + (deref l_diffX))) (deref l_deltaY))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;

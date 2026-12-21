@@ -65,8 +65,8 @@ fn ModifierBaseProcessor__s_getInstance_0 ()
     returning i64
     (ModifierBaseProcessor__clinit)
     return (ModifierBaseProcessor__sget_instance)
-# jsig ModifierBaseProcessor__m_updateColor_5__pOOOIO i64 i64 i64 i64 i64 i64 -> i64
-fn ModifierBaseProcessor__m_updateColor_5__pOOOIO (this p_imageModifierUtil p_originalImage p_imageToShow p_index p_basicColor)
+# jsig ModifierBaseProcessor__m_updateColor_5__pOOOIO__xImageModifierUtil_Image_Image_int_BasicColor i64 i64 i64 i64 i64 i64 -> i64
+fn ModifierBaseProcessor__m_updateColor_5__pOOOIO__xImageModifierUtil_Image_Image_int_BasicColor (this p_imageModifierUtil p_originalImage p_imageToShow p_index p_basicColor)
     returning i64
     let this = (jI this)
     let p_imageModifierUtil = (jI p_imageModifierUtil)
@@ -80,8 +80,8 @@ fn ModifierBaseProcessor__m_updateColor_5__pOOOIO (this p_imageModifierUtil p_or
     local l_index : i64 = p_index
     local l_basicColor : i64 = p_basicColor
     return 0:i64
-# jsig ModifierBaseProcessor__m_updateAlpha_5__pOOOII i64 i64 i64 i64 i64 i64 -> i64
-fn ModifierBaseProcessor__m_updateAlpha_5__pOOOII (this p_imageModifierUtil p_originalImage p_imageToShow p_index p_alpha)
+# jsig ModifierBaseProcessor__m_updateAlpha_5__pOOOII__xImageModifierUtil_Image_Image_int_int i64 i64 i64 i64 i64 i64 -> i64
+fn ModifierBaseProcessor__m_updateAlpha_5__pOOOII__xImageModifierUtil_Image_Image_int_int (this p_imageModifierUtil p_originalImage p_imageToShow p_index p_alpha)
     returning i64
     let this = (jI this)
     let p_imageModifierUtil = (jI p_imageModifierUtil)

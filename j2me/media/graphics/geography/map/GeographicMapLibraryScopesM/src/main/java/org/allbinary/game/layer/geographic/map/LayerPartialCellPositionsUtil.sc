@@ -60,8 +60,8 @@ fn LayerPartialCellPositionsUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig LayerPartialCellPositionsUtil__m_getAll_3__pOOO i64 i64 i64 i64 -> i64
-fn LayerPartialCellPositionsUtil__m_getAll_3__pOOO (this p_geographicMapInterface p_layerInterface p_reusableList)
+# jsig LayerPartialCellPositionsUtil__m_getAll_3__pOOO__xBasicGeographicMap_AllBinaryLayer_BasicArrayList i64 i64 i64 i64 -> i64
+fn LayerPartialCellPositionsUtil__m_getAll_3__pOOO__xBasicGeographicMap_AllBinaryLayer_BasicArrayList (this p_geographicMapInterface p_layerInterface p_reusableList)
     returning i64
     let this = (jI this)
     let p_geographicMapInterface = (jI p_geographicMapInterface)
@@ -86,28 +86,28 @@ fn LayerPartialCellPositionsUtil__m_getAll_3__pOOO (this p_geographicMapInterfac
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_topLeftGeographicMapCellPosition) != (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION))))
-        (jm_add_1__hO (deref l_reusableList) (deref l_topLeftGeographicMapCellPosition))
+        (jm_add_1__hO__xGeographicMapCellPosition (deref l_reusableList) (deref l_topLeftGeographicMapCellPosition))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     if (jt (jb ((jt (jb ((deref l_topRightGeographicMapCellPosition) != (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)))) and (jt (jb ((deref l_topLeftGeographicMapCellPosition) != (deref l_topRightGeographicMapCellPosition)))))))
-        (jm_add_1__hO (deref l_reusableList) (deref l_topRightGeographicMapCellPosition))
+        (jm_add_1__hO__xGeographicMapCellPosition (deref l_reusableList) (deref l_topRightGeographicMapCellPosition))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    if (jt (jb ((jt (jb ((deref l_bottomLeftGeographicMapCellPosition) != (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)))) and (jt (jnot (jm_contains_1__hO (deref l_reusableList) (deref l_bottomLeftGeographicMapCellPosition)))))))
-        (jm_add_1__hO (deref l_reusableList) (deref l_bottomLeftGeographicMapCellPosition))
+    if (jt (jb ((jt (jb ((deref l_bottomLeftGeographicMapCellPosition) != (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)))) and (jt (jnot (jm_contains_1__hO__xGeographicMapCellPosition (deref l_reusableList) (deref l_bottomLeftGeographicMapCellPosition)))))))
+        (jm_add_1__hO__xGeographicMapCellPosition (deref l_reusableList) (deref l_bottomLeftGeographicMapCellPosition))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    if (jt (jb ((jt (jb ((deref l_bottomRightGeographicMapCellPosition) != (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)))) and (jt (jnot (jm_contains_1__hO (deref l_reusableList) (deref l_bottomRightGeographicMapCellPosition)))))))
-        (jm_add_1__hO (deref l_reusableList) (deref l_bottomRightGeographicMapCellPosition))
+    if (jt (jb ((jt (jb ((deref l_bottomRightGeographicMapCellPosition) != (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)))) and (jt (jnot (jm_contains_1__hO__xGeographicMapCellPosition (deref l_reusableList) (deref l_bottomRightGeographicMapCellPosition)))))))
+        (jm_add_1__hO__xGeographicMapCellPosition (deref l_reusableList) (deref l_bottomRightGeographicMapCellPosition))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     return (deref l_reusableList)
-# jsig LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO i64 i64 i64 i64 i64 i64 -> i64
-fn LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO (this p_geographicMapInterface p_layerInterface p_dx p_dy p_reusableList)
+# jsig LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO__xBasicGeographicMap_AllBinaryLayer_int_int_BasicArrayList i64 i64 i64 i64 i64 i64 -> i64
+fn LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO__xBasicGeographicMap_AllBinaryLayer_int_int_BasicArrayList (this p_geographicMapInterface p_layerInterface p_dx p_dy p_reusableList)
     returning i64
     let this = (jI this)
     let p_geographicMapInterface = (jI p_geographicMapInterface)
@@ -136,22 +136,22 @@ fn LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO (this p_geographicMapInt
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_topLeftGeographicMapCellPosition) != (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION))))
-        (jm_add_1__hO (deref l_reusableList) (deref l_topLeftGeographicMapCellPosition))
+        (jm_add_1__hO__xGeographicMapCellPosition (deref l_reusableList) (deref l_topLeftGeographicMapCellPosition))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     if (jt (jb ((jt (jb ((deref l_topRightGeographicMapCellPosition) != (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)))) and (jt (jb ((deref l_topLeftGeographicMapCellPosition) != (deref l_topRightGeographicMapCellPosition)))))))
-        (jm_add_1__hO (deref l_reusableList) (deref l_topRightGeographicMapCellPosition))
+        (jm_add_1__hO__xGeographicMapCellPosition (deref l_reusableList) (deref l_topRightGeographicMapCellPosition))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    if (jt (jb ((jt (jb ((deref l_bottomLeftGeographicMapCellPosition) != (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)))) and (jt (jnot (jm_contains_1__hO (deref l_reusableList) (deref l_bottomLeftGeographicMapCellPosition)))))))
-        (jm_add_1__hO (deref l_reusableList) (deref l_bottomLeftGeographicMapCellPosition))
+    if (jt (jb ((jt (jb ((deref l_bottomLeftGeographicMapCellPosition) != (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)))) and (jt (jnot (jm_contains_1__hO__xGeographicMapCellPosition (deref l_reusableList) (deref l_bottomLeftGeographicMapCellPosition)))))))
+        (jm_add_1__hO__xGeographicMapCellPosition (deref l_reusableList) (deref l_bottomLeftGeographicMapCellPosition))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    if (jt (jb ((jt (jb ((deref l_bottomRightGeographicMapCellPosition) != (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)))) and (jt (jnot (jm_contains_1__hO (deref l_reusableList) (deref l_bottomRightGeographicMapCellPosition)))))))
-        (jm_add_1__hO (deref l_reusableList) (deref l_bottomRightGeographicMapCellPosition))
+    if (jt (jb ((jt (jb ((deref l_bottomRightGeographicMapCellPosition) != (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)))) and (jt (jnot (jm_contains_1__hO__xGeographicMapCellPosition (deref l_reusableList) (deref l_bottomRightGeographicMapCellPosition)))))))
+        (jm_add_1__hO__xGeographicMapCellPosition (deref l_reusableList) (deref l_bottomRightGeographicMapCellPosition))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;

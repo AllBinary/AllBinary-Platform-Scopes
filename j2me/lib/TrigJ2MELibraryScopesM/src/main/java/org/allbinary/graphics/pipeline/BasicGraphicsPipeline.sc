@@ -55,8 +55,8 @@ fn BasicGraphicsPipeline__new_1 (p_points)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BasicGraphicsPipeline__m_setInitMatrix_1__pO i64 i64 -> i64
-fn BasicGraphicsPipeline__m_setInitMatrix_1__pO (this p_points)
+# jsig BasicGraphicsPipeline__m_setInitMatrix_1__pO__xBasicArrayList i64 i64 -> i64
+fn BasicGraphicsPipeline__m_setInitMatrix_1__pO__xBasicArrayList (this p_points)
     returning i64
     let this = (jI this)
     let p_points = (jI p_points)
@@ -104,7 +104,7 @@ fn BasicGraphicsPipeline__m_translate_2__pII (this p_x p_y)
                 break;
             _;
         else
-            (jm_add_1__hO (deref l_newBasicArrayList) (deref l_secondPoint))
+            (jm_add_1__hO__xGPoint (deref l_newBasicArrayList) (deref l_secondPoint))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -113,8 +113,8 @@ fn BasicGraphicsPipeline__m_translate_2__pII (this p_x p_y)
         return 0:i64
     (BasicGraphicsPipeline__uset_pointBasicArrayList this (deref l_newBasicArrayList))
     return 0:i64
-# jsig BasicGraphicsPipeline__m_rotateToAngle_1__pO i64 i64 -> i64
-fn BasicGraphicsPipeline__m_rotateToAngle_1__pO (this p_angle)
+# jsig BasicGraphicsPipeline__m_rotateToAngle_1__pO__xAngle i64 i64 -> i64
+fn BasicGraphicsPipeline__m_rotateToAngle_1__pO__xAngle (this p_angle)
     returning i64
     let this = (jI this)
     let p_angle = (jI p_angle)
@@ -176,12 +176,12 @@ fn BasicGraphicsPipeline__m_rotate_1__pI (this p_angle)
             l_point = (jm_createXY_2__hII (deref l_pointFactory) (jidiv (ji (deref l_secondX)) 10000:i64) (jidiv (ji (deref l_secondY)) 10000:i64))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_add_1__hO (deref l_newBasicArrayList) (deref l_point))
+            (jm_add_1__hO__xGPoint (deref l_newBasicArrayList) (deref l_point))
             if ((deref jexc) != 0:i64)
                 break;
             _;
         else
-            (jm_add_1__hO (deref l_newBasicArrayList) (deref l_secondPoint))
+            (jm_add_1__hO__xGPoint (deref l_newBasicArrayList) (deref l_secondPoint))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -236,12 +236,12 @@ fn BasicGraphicsPipeline__m_mirror_1__pI (this p_width)
             l_point = (jm_createXY_2__hII (deref l_pointFactory) (deref l_newX) (jm_getY_0 (deref l_secondPoint)))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_add_1__hO (deref l_newBasicArrayList) (deref l_point))
+            (jm_add_1__hO__xGPoint (deref l_newBasicArrayList) (deref l_point))
             if ((deref jexc) != 0:i64)
                 break;
             _;
         else
-            (jm_add_1__hO (deref l_newBasicArrayList) (deref l_secondPoint))
+            (jm_add_1__hO__xGPoint (deref l_newBasicArrayList) (deref l_secondPoint))
             if ((deref jexc) != 0:i64)
                 break;
             _;

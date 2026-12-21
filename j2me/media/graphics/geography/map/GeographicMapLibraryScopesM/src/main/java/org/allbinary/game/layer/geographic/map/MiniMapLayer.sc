@@ -86,8 +86,8 @@ fn MiniMapLayer__m_init_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig MiniMapLayer__m_onEvent_1__pO i64 i64 -> i64
-fn MiniMapLayer__m_onEvent_1__pO (this p_eventObject)
+# jsig MiniMapLayer__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn MiniMapLayer__m_onEvent_1__pO__xAllBinaryEventObject (this p_eventObject)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
@@ -96,8 +96,8 @@ fn MiniMapLayer__m_onEvent_1__pO (this p_eventObject)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO i64 i64 -> i64
-fn MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO (this p_geographicMapCellPositionEvent)
+# jsig MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO__xGeographicMapCellPositionEvent i64 i64 -> i64
+fn MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO__xGeographicMapCellPositionEvent (this p_geographicMapCellPositionEvent)
     returning i64
     let this = (jI this)
     let p_geographicMapCellPositionEvent = (jI p_geographicMapCellPositionEvent)
@@ -105,7 +105,7 @@ fn MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO (this p_geograph
     local l_colorCompositeInterface : i64 = (jm_getSource_0 (deref l_geographicMapCellPositionEvent))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_index : i64 = (jm_indexOf_1__hO (MiniMapLayer__uget_list this) (deref l_colorCompositeInterface))
+    local l_index : i64 = (jm_indexOf_1__hO__xColorCompositeInterface (MiniMapLayer__uget_list this) (deref l_colorCompositeInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_index) >= 0:i64)))
@@ -120,8 +120,8 @@ fn MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO (this p_geograph
             return 0:i64
         _;
     return 0:i64
-# jsig MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO i64 i64 -> i64
-fn MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO (this p_geographicMapCellPositionEvent)
+# jsig MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO__xGeographicMapCellPositionEvent i64 i64 -> i64
+fn MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO__xGeographicMapCellPositionEvent (this p_geographicMapCellPositionEvent)
     returning i64
     let this = (jI this)
     let p_geographicMapCellPositionEvent = (jI p_geographicMapCellPositionEvent)
@@ -135,12 +135,12 @@ fn MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO (this p_geographicMapC
         return 0:i64
     local l_nextColorCompositeInterface : i64 = 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N73839 : bool = true
+    local jfirst_N73872 : bool = true
     loop ()
-        if (not (deref jfirst_N73839))
+        if (not (deref jfirst_N73872))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N73839 = false
+        jfirst_N73872 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_nextColorCompositeInterface = (jm_get_1__hI (MiniMapLayer__uget_list this) (deref l_index))
@@ -159,16 +159,16 @@ fn MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO (this p_geographicMapC
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_layerIndex) == -1:i64)))
-        (jm_add_1__hO (MiniMapLayer__uget_list this) (deref l_colorCompositeInterface))
+        (jm_add_1__hO__xColorCompositeInterface (MiniMapLayer__uget_list this) (deref l_colorCompositeInterface))
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_basicColor : i64 = (jm_getBasicColorP_0 (deref l_colorCompositeInterface))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_add_1__hO (MiniMapLayer__uget_basicColorList this) (deref l_basicColor))
+        (jm_add_1__hO__xBasicColor (MiniMapLayer__uget_basicColorList this) (deref l_basicColor))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_add_1__hO (MiniMapLayer__uget_positionList this) (deref l_point))
+        (jm_add_1__hO__xGPoint (MiniMapLayer__uget_positionList this) (deref l_point))
         if ((deref jexc) != 0:i64)
             return 0:i64
         l_layerIndex = (ji ((jm_size_0 (MiniMapLayer__uget_basicColorList this)) - 1:i64))
@@ -176,13 +176,13 @@ fn MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO (this p_geographicMapC
             return 0:i64
         _;
     else
-        (jm_set_2__hIO (MiniMapLayer__uget_positionList this) (deref l_layerIndex) (deref l_point))
+        (jm_set_2__hIO__xint_GPoint (MiniMapLayer__uget_positionList this) (deref l_layerIndex) (deref l_point))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     return 0:i64
-# jsig MiniMapLayer__m_paintDots_1__pO i64 i64 -> i64
-fn MiniMapLayer__m_paintDots_1__pO (this p_graphics)
+# jsig MiniMapLayer__m_paintDots_1__pO__xGraphics i64 i64 -> i64
+fn MiniMapLayer__m_paintDots_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -195,9 +195,9 @@ fn MiniMapLayer__m_paintDots_1__pO (this p_graphics)
     local l_point : i64 = 0:i64
     local l_basicColor : i64 = 0:i64
     local l_index : i64 = (deref l_length)
-    local jfirst_N74695 : bool = true
+    local jfirst_N74728 : bool = true
     loop ()
-        jfirst_N74695 = false
+        jfirst_N74728 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
         l_point = (jm_get_1__hI (deref l_localPositionList) (deref l_index))
@@ -209,7 +209,7 @@ fn MiniMapLayer__m_paintDots_1__pO (this p_graphics)
         (jm_setColor_1__hI (deref l_graphics) (jm_intValue_0 (deref l_basicColor)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_setBasicColorP_1__hO (MiniMapLayer__uget_animationInterface this) (deref l_basicColor))
+        (jm_setBasicColorP_1__hO__xBasicColor (MiniMapLayer__uget_animationInterface this) (deref l_basicColor))
         if ((deref jexc) != 0:i64)
             break;
         (jm_paintXY_3__hOUU (MiniMapLayer__uget_animationInterface this) (deref l_graphics) (ji ((jm_getX_0 (deref l_point)) + (MiniMapLayer__uget_x this))) (ji ((jm_getY_0 (deref l_point)) + (MiniMapLayer__uget_y this))))
@@ -219,16 +219,16 @@ fn MiniMapLayer__m_paintDots_1__pO (this p_graphics)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig MiniMapLayer__m_paint_1__pO i64 i64 -> i64
-fn MiniMapLayer__m_paint_1__pO (this p_graphics)
+# jsig MiniMapLayer__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn MiniMapLayer__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_paint_1__hO (MiniMapLayer__uget_allBinaryTiledLayer this) (deref l_graphics))
+    (jm_paint_1__hO__xGraphics (MiniMapLayer__uget_allBinaryTiledLayer this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paintDots_1__hO this (deref l_graphics))
+    (jm_paintDots_1__hO__xGraphics this (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

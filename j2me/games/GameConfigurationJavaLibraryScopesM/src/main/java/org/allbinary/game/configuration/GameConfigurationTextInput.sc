@@ -120,7 +120,7 @@ fn GameConfigurationTextInput__s_update_1__pO (p_textField)
     local l_anyType : i64 = (jm_getLabel_0 (deref l_textField))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_gameConfigurationTextInput : i64 = (jm_get_1__hO (GameConfigurationTextInput__sget_hashtable) (deref l_anyType))
+    local l_gameConfigurationTextInput : i64 = (jm_get_1__hO__xAny (GameConfigurationTextInput__sget_hashtable) (deref l_anyType))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (deref l_gameConfigurationTextInput) (jm_getString_0 (deref l_textField)))

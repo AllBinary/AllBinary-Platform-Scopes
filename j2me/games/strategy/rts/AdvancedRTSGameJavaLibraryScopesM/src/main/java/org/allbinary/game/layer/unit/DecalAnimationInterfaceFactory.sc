@@ -65,8 +65,8 @@ fn DecalAnimationInterfaceFactory__s_getInstance_0 ()
     returning i64
     (DecalAnimationInterfaceFactory__clinit)
     return (DecalAnimationInterfaceFactory__sget_instance)
-# jsig DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO i64 i64 i64 -> i64
-fn DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO (this p_basicGameResources p_basicColor)
+# jsig DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO__xBasicGameResources_BasicColor i64 i64 i64 -> i64
+fn DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO__xBasicGameResources_BasicColor (this p_basicGameResources p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicGameResources = (jI p_basicGameResources)

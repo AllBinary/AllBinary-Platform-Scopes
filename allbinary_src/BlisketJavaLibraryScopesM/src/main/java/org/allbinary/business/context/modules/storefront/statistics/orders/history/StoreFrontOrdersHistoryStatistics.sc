@@ -55,7 +55,7 @@ fn StoreFrontOrdersHistoryStatistics__init_1 (this p_storeFrontInterface)
     local l_orderHistoryEntityInterface : i64 = (OrderHistoryEntityFactory__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_orderHistoryInterfaceVector : i64 = (jm_getStoreOrders_1__hO (deref l_orderHistoryEntityInterface) (deref l_storeFrontInterface))
+    local l_orderHistoryInterfaceVector : i64 = (jm_getStoreOrders_1__hO__xStoreFrontInterface (deref l_orderHistoryEntityInterface) (deref l_storeFrontInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_numberOfOrders : i64 = 0:i64

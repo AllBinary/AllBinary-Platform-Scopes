@@ -46,8 +46,8 @@ fn TiledLayerFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TiledLayerFactory__m_getInstance_1__pO i64 i64 -> i64
-fn TiledLayerFactory__m_getInstance_1__pO (this p_raceTrackData)
+# jsig TiledLayerFactory__m_getInstance_1__pO__xRaceTrackData i64 i64 -> i64
+fn TiledLayerFactory__m_getInstance_1__pO__xRaceTrackData (this p_raceTrackData)
     returning i64
     let this = (jI this)
     let p_raceTrackData = (jI p_raceTrackData)
@@ -56,8 +56,8 @@ fn TiledLayerFactory__m_getInstance_1__pO (this p_raceTrackData)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (TiledLayer__new_5 (jr_alen (jr_aget (deref l_mapArray) 0:i64)) (jr_alen (deref l_mapArray)) (jm_getTileSetImage_0 (deref l_raceTrackData)) (jm_getCellWidth_0 (deref l_raceTrackData)) (jm_getCellHeight_0 (deref l_raceTrackData)))
-# jsig TiledLayerFactory__m_getMiniInstance_1__pO i64 i64 -> i64
-fn TiledLayerFactory__m_getMiniInstance_1__pO (this p_raceTrackData)
+# jsig TiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData i64 i64 -> i64
+fn TiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData (this p_raceTrackData)
     returning i64
     let this = (jI this)
     let p_raceTrackData = (jI p_raceTrackData)

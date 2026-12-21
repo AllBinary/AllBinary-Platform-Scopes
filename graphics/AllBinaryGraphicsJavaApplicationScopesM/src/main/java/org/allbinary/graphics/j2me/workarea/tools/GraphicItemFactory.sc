@@ -63,7 +63,7 @@ fn GraphicItemFactory__init_0 (this)
     (GraphicItemFactory__uset_graphicItems this (jm_createHashMap_0 (StdUtil__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_put_2__hSO (GraphicItemFactory__uget_graphicItems this) (LinesGraphicItem__s_getStaticName_0) (LinesGraphicItemFactory__new_0))
+    (jm_put_2__hSO__xString_LinesGraphicItemFactory (GraphicItemFactory__uget_graphicItems this) (LinesGraphicItem__s_getStaticName_0) (LinesGraphicItemFactory__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -89,8 +89,8 @@ fn GraphicItemFactory__m_getInstance_1__pS (this p_itemName)
         l_graphicsItemInterfaceFactoryInterface = (GraphicItemFactory__uget_DEFAULT this)
         _;
     return (deref l_graphicsItemInterfaceFactoryInterface)
-# jsig GraphicItemFactory__m_getInstance_1__pO i64 i64 -> i64
-fn GraphicItemFactory__m_getInstance_1__pO (this p_graphicItemNodeList)
+# jsig GraphicItemFactory__m_getInstance_1__pO__xBasicArrayList i64 i64 -> i64
+fn GraphicItemFactory__m_getInstance_1__pO__xBasicArrayList (this p_graphicItemNodeList)
     returning i64
     let this = (jI this)
     let p_graphicItemNodeList = (jI p_graphicItemNodeList)
@@ -104,15 +104,15 @@ fn GraphicItemFactory__m_getInstance_1__pO (this p_graphicItemNodeList)
     if (jt (LOGGING__s_contains_1__hU (LOGGING__sget_MENUEVENT)))
         _;
     local l_index : i64 = 0:i64
-    local jfirst_N69971 : bool = true
+    local jfirst_N71269 : bool = true
     loop ()
-        if (not (deref jfirst_N69971))
+        if (not (deref jfirst_N71269))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N69971 = false
+        jfirst_N71269 = false
         if (not (jt (jb ((deref l_index) < (deref l_numberOfItems)))))
             break;
-        local l_graphicItem : i64 = (GraphicItemBuilder__s_getInstance_1__hO (jm_get_1__hI (deref l_graphicItemNodeList) (deref l_index)))
+        local l_graphicItem : i64 = (GraphicItemBuilder__s_getInstance_1__hO__xNode (jm_get_1__hI (deref l_graphicItemNodeList) (deref l_index)))
         if ((deref jexc) != 0:i64)
             break;
         (jm_put_2__hUO (deref l_graphicItemHashMap) (jm_getTreeNode_0 (deref l_graphicItem)) (deref l_graphicItem))

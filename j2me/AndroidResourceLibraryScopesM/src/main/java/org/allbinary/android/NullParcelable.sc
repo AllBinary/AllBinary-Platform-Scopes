@@ -68,8 +68,8 @@ fn NullParcelable__m_describeContents_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NullParcelable__m_writeToParcel_2__pOI i64 i64 i64 -> i64
-fn NullParcelable__m_writeToParcel_2__pOI (this p_dest p_flags)
+# jsig NullParcelable__m_writeToParcel_2__pOI__xParcel_int i64 i64 i64 -> i64
+fn NullParcelable__m_writeToParcel_2__pOI__xParcel_int (this p_dest p_flags)
     returning i64
     let this = (jI this)
     let p_dest = (jI p_dest)

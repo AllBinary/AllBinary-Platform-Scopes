@@ -65,8 +65,8 @@ fn AllBinaryRenderer__s_getInstance_0 ()
     returning i64
     (AllBinaryRenderer__clinit)
     return (AllBinaryRenderer__sget_instance)
-# jsig AllBinaryRenderer__m_setRunnable_1__pO i64 i64 -> i64
-fn AllBinaryRenderer__m_setRunnable_1__pO (this p_runnable)
+# jsig AllBinaryRenderer__m_setRunnable_1__pO__xRunnable i64 i64 -> i64
+fn AllBinaryRenderer__m_setRunnable_1__pO__xRunnable (this p_runnable)
     returning i64
     let this = (jI this)
     let p_runnable = (jI p_runnable)

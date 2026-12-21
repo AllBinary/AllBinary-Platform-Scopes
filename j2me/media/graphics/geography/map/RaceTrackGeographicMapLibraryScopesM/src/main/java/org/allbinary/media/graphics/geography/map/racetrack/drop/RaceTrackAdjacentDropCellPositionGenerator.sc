@@ -113,26 +113,26 @@ fn RaceTrackAdjacentDropCellPositionGenerator__m_getFirstNonRoadAdjacentCellPosi
     local l_geographicMapCellPosition : i64 = 0:i64
     local l_raceTrackGeographicMapCellType : i64 = 0:i64
     local l_index : i64 = (jr_alen (RaceTrackAdjacentDropCellPositionGenerator__uget_surroundingCellPositions this))
-    local jfirst_N75470 : bool = true
+    local jfirst_N75534 : bool = true
     loop ()
-        jfirst_N75470 = false
+        jfirst_N75534 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
         l_geographicMapCellPosition = (jr_aget (RaceTrackAdjacentDropCellPositionGenerator__uget_surroundingCellPositions this) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        l_raceTrackGeographicMapCellType = (jm_getCellTypeAt_1__hO (RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap this) (deref l_geographicMapCellPosition))
+        l_raceTrackGeographicMapCellType = (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition (RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap this) (deref l_geographicMapCellPosition))
         if ((deref jexc) != 0:i64)
             break;
-        if (jt (jnot (jm_isPath_1__hO (deref l_raceTrackGeographicMapCellTypeFactory) (deref l_raceTrackGeographicMapCellType))))
+        if (jt (jnot (jm_isPath_1__hO__xRaceTrackGeographicMapCellType (deref l_raceTrackGeographicMapCellTypeFactory) (deref l_raceTrackGeographicMapCellType))))
             l_nonRoadGeographicMapCellPosition = (deref l_geographicMapCellPosition)
             break;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_nonRoadGeographicMapCellPosition)
-# jsig RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO i64 i64 i64 -> i64
-fn RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO (this p_allBinaryGameLayerManager p_geographicMapInterface)
+# jsig RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap i64 i64 i64 -> i64
+fn RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap (this p_allBinaryGameLayerManager p_geographicMapInterface)
     returning i64
     let this = (jI this)
     let p_allBinaryGameLayerManager = (jI p_allBinaryGameLayerManager)
@@ -142,12 +142,12 @@ fn RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO (this p_allBinary
     (jm_put_2__hUO (RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable this) (AllBinaryGameLayerManager__sget_ID) (deref l_allBinaryGameLayerManager))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (RaceTrackDropCellPositionGenerator__m_update_2__hOO this (deref l_allBinaryGameLayerManager) (deref l_geographicMapInterface))
+    (RaceTrackDropCellPositionGenerator__m_update_2__hOO__xAllBinaryGameLayerManager_BasicGeographicMap this (deref l_allBinaryGameLayerManager) (deref l_geographicMapInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI i64 i64 i64 -> i64
-fn RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI (this p_allBinaryLayerManager p_index)
+# jsig RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int i64 i64 i64 -> i64
+fn RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int (this p_allBinaryLayerManager p_index)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)
@@ -165,8 +165,8 @@ fn RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI (this p_allBinaryLa
     local l_dropCellPositionHistory : i64 = (DropCellPositionHistory__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    if (jt (jnot (jm_isCellPositionWithDrop_1__hO (deref l_dropCellPositionHistory) (deref l_geographicMapCellPosition))))
-        local l_direction : i64 = (jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO (RaceTrackAdjacentDropCellPositionGenerator__uget_geographicMapDirectionUtil this) (deref l_randomGeographicMapCellPosition) (deref l_geographicMapCellPosition))
+    if (jt (jnot (jm_isCellPositionWithDrop_1__hO__xGeographicMapCellPosition (deref l_dropCellPositionHistory) (deref l_geographicMapCellPosition))))
+        local l_direction : i64 = (jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition (RaceTrackAdjacentDropCellPositionGenerator__uget_geographicMapDirectionUtil this) (deref l_randomGeographicMapCellPosition) (deref l_geographicMapCellPosition))
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_objectCanBeNull : i64 = (jm_get_1__hU (RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable this) (jgetf_ID (RaceTrackAdjacentDropCellPositionGenerator__uget_groupCommonFactory this)))
@@ -179,7 +179,7 @@ fn RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI (this p_allBinaryLa
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
-        (jm_put_2__hSO (RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable this) (jgetf_NAME (DirectionFactory__s_getInstance_0)) (deref l_direction))
+        (jm_put_2__hSO__xString_Direction (RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable this) (jgetf_NAME (DirectionFactory__s_getInstance_0)) (deref l_direction))
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_point : i64 = (jm_getPoint_0 (deref l_randomGeographicMapCellPosition))
@@ -194,31 +194,31 @@ fn RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI (this p_allBinaryLa
         local l_z : i64 = (jm_getZ_0 (deref l_point))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        local l_layerInterface : i64 = (jm_getNextInstance_4__hOIII (jm_getRandomInstance_0 (RaceTrackAdjacentDropLayerFactory__s_getInstance_0)) (RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable this) (deref l_x) (deref l_y) (deref l_z))
+        local l_layerInterface : i64 = (jm_getNextInstance_4__hOIII__xABHashtable_int_int_int (jm_getRandomInstance_0 (RaceTrackAdjacentDropLayerFactory__s_getInstance_0)) (RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable this) (deref l_x) (deref l_y) (deref l_z))
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_baseRaceTrackGeographicMap : i64 = (RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap this)
-        local l_list : i64 = (jm_getAll_4__hOOOO (RaceTrackAdjacentDropCellPositionGenerator__uget_layerCoveringCellPositionsUtil this) (deref l_baseRaceTrackGeographicMap) (deref l_randomGeographicMapCellPosition) (deref l_layerInterface) (BasicArrayListD__new_0))
+        local l_list : i64 = (jm_getAll_4__hOOOO__xBaseRaceTrackGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayListD (RaceTrackAdjacentDropCellPositionGenerator__uget_layerCoveringCellPositionsUtil this) (deref l_baseRaceTrackGeographicMap) (deref l_randomGeographicMapCellPosition) (deref l_layerInterface) (BasicArrayListD__new_0))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        if (jt (jm_anyCellPositionWithDrop_1__hO (deref l_dropCellPositionHistory) (deref l_list)))
+        if (jt (jm_anyCellPositionWithDrop_1__hO__xBasicArrayList (deref l_dropCellPositionHistory) (deref l_list)))
             return 0:i64
         local l_geographicMapCellType : i64 = 0:i64
         local l_index2 : i64 = (jm_size_0 (deref l_list))
-        local jfirst_N77226 : bool = true
+        local jfirst_N77290 : bool = true
         loop ()
-            jfirst_N77226 = false
+            jfirst_N77290 = false
             if (not (jt (jb ((do (l_index2 = (ji ((deref l_index2) - 1:i64))) (deref l_index2)) >= 0:i64))))
                 break;
-            l_geographicMapCellType = (jm_getCellTypeAt_1__hO (RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap this) (jm_get_1__hI (deref l_list) (deref l_index2)))
+            l_geographicMapCellType = (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition (RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap this) (jm_get_1__hI (deref l_list) (deref l_index2)))
             if ((deref jexc) != 0:i64)
                 break;
-            if (jt (jm_isPath_1__hO (RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMapCellTypeFactory this) (deref l_geographicMapCellType)))
+            if (jt (jm_isPath_1__hO__xGeographicMapCellType (RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMapCellTypeFactory this) (deref l_geographicMapCellType)))
                 return 0:i64
             repeat;
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_addAll_2__hOO (deref l_dropCellPositionHistory) (deref l_list) (deref l_layerInterface))
+        (jm_addAll_2__hOO__xBasicArrayList_AllBinaryLayer (deref l_dropCellPositionHistory) (deref l_list) (deref l_layerInterface))
         if ((deref jexc) != 0:i64)
             return 0:i64
         (jm_append_1 (deref l_allBinaryLayerManager) (jr_strOf (deref l_layerInterface)))

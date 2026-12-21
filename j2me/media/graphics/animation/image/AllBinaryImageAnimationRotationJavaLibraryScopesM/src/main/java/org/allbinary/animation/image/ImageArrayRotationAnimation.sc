@@ -56,7 +56,7 @@ fn ImageArrayRotationAnimation__init_4 (this p_imageArray p_angleInfo p_totalAng
     if ((deref jexc) != 0:i64)
         return 0:i64
     (ImageArrayRotationAnimation__initFields this)
-    (jm_initImageArray_3__hAOI this (deref l_imageArray) (deref l_angleInfo) (deref l_totalAngle))
+    (jm_initImageArray_3__hAOI__xImageA_AngleInfo_int this (deref l_imageArray) (deref l_angleInfo) (deref l_totalAngle))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -73,8 +73,8 @@ fn ImageArrayRotationAnimation__new_4 (p_imageArray p_angleInfo p_totalAngle p_a
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageArrayRotationAnimation__m_initImageArray_3__pAOI i64 i64 i64 i64 -> i64
-fn ImageArrayRotationAnimation__m_initImageArray_3__pAOI (this p_imageArray p_angleInfo p_totalAngle)
+# jsig ImageArrayRotationAnimation__m_initImageArray_3__pAOI__xImageA_AngleInfo_int i64 i64 i64 i64 -> i64
+fn ImageArrayRotationAnimation__m_initImageArray_3__pAOI__xImageA_AngleInfo_int (this p_imageArray p_angleInfo p_totalAngle)
     returning i64
     let this = (jI this)
     let p_imageArray = (jI p_imageArray)
@@ -95,13 +95,13 @@ fn ImageArrayRotationAnimation__m_initImageArray_3__pAOI (this p_imageArray p_an
             return 0:i64
         _;
     return 0:i64
-# jsig ImageArrayRotationAnimation__m_setImageArray_1__pA i64 i64 -> i64
-fn ImageArrayRotationAnimation__m_setImageArray_1__pA (this p_imageArray)
+# jsig ImageArrayRotationAnimation__m_setImageArray_1__pA__xImageA i64 i64 -> i64
+fn ImageArrayRotationAnimation__m_setImageArray_1__pA__xImageA (this p_imageArray)
     returning i64
     let this = (jI this)
     let p_imageArray = (jI p_imageArray)
     local l_imageArray : i64 = p_imageArray
-    (ImageArrayBaseRotationAnimation__m_setImageArray_1__hA this (deref l_imageArray))
+    (ImageArrayBaseRotationAnimation__m_setImageArray_1__hA__xImageA this (deref l_imageArray))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_adjustAngle_1__hI (ImageArrayRotationAnimation__uget_angleInfo this) 0:i64)

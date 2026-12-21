@@ -128,11 +128,11 @@ fn DownloadableInventoryItemView__m_addDomNodeInterfaces_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((DownloadableInventoryItemView__uget_downloadableItem this) != 0:i64)))
-        (jm_add_1__hO (deref l_vector) (DownloadableItemView__new_1 (DownloadableInventoryItemView__uget_downloadableItem this)))
+        (jm_add_1__hO__xDownloadableItemView (deref l_vector) (DownloadableItemView__new_1 (DownloadableInventoryItemView__uget_downloadableItem this)))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    (jm_addDomNodeInterface_1__hO this (BasicItemView__new_2 (DownloadableInventoryItemView__uget_itemInterface this) (deref l_vector)))
+    (jm_addDomNodeInterface_1__hO__xBasicItemView this (BasicItemView__new_2 (DownloadableInventoryItemView__uget_itemInterface this) (deref l_vector)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -160,8 +160,8 @@ fn DownloadableInventoryItemView__m_view_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig DownloadableInventoryItemView__m_processFile_1__pO i64 i64 -> i64
-fn DownloadableInventoryItemView__m_processFile_1__pO (this p_fileItem)
+# jsig DownloadableInventoryItemView__m_processFile_1__pO__xFileItem i64 i64 -> i64
+fn DownloadableInventoryItemView__m_processFile_1__pO__xFileItem (this p_fileItem)
     returning i64
     let this = (jI this)
     let p_fileItem = (jI p_fileItem)
@@ -202,12 +202,12 @@ fn DownloadableInventoryItemView__m_processFile_1__pO (this p_fileItem)
     local l_byteArray : i64 = (jm_get_0 (deref l_fileItem))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_write_2__hOO (FileUtil__s_getInstance_0) (ByteArrayInputStream__new_1 (deref l_byteArray)) (deref l_file))
+    (jm_write_2__hOO__xByteArrayInputStream_AbFile (FileUtil__s_getInstance_0) (ByteArrayInputStream__new_1 (deref l_byteArray)) (deref l_file))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig DownloadableInventoryItemView__m_unzip_1__pO i64 i64 -> i64
-fn DownloadableInventoryItemView__m_unzip_1__pO (this p_fileItem)
+# jsig DownloadableInventoryItemView__m_unzip_1__pO__xFileItem i64 i64 -> i64
+fn DownloadableInventoryItemView__m_unzip_1__pO__xFileItem (this p_fileItem)
     returning i64
     let this = (jI this)
     let p_fileItem = (jI p_fileItem)
@@ -236,7 +236,7 @@ fn DownloadableInventoryItemView__m_unzip_1__pO (this p_fileItem)
     (jm_putF_3__hSOS (DownloadableInventoryItemView__uget_logUtil this) (jm_getPath_0 (deref l_file)) this (jr_str "unzip()"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_unzip_3__hSOS (ZipFileUtil__s_getInstance_0) (deref l_fullPath) (deref l_file) (deref l_fileName))
+    (jm_unzip_3__hSOS__xString_AbFile_String (ZipFileUtil__s_getInstance_0) (deref l_fullPath) (deref l_file) (deref l_fileName))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -278,8 +278,8 @@ fn DownloadableInventoryItemView__m_getItemFilePath_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jm_toString_0 (deref l_stringBuffer))
-# jsig DownloadableInventoryItemView__m_setRequestHashMap_1__pO i64 i64 -> i64
-fn DownloadableInventoryItemView__m_setRequestHashMap_1__pO (this p_requestHashMap)
+# jsig DownloadableInventoryItemView__m_setRequestHashMap_1__pO__xHashMap i64 i64 -> i64
+fn DownloadableInventoryItemView__m_setRequestHashMap_1__pO__xHashMap (this p_requestHashMap)
     returning i64
     let this = (jI this)
     let p_requestHashMap = (jI p_requestHashMap)

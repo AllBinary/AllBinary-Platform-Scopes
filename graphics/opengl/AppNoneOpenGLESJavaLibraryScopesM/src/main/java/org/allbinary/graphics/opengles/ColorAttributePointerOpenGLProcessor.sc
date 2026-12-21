@@ -66,8 +66,8 @@ fn ColorAttributePointerOpenGLProcessor__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ColorAttributePointerOpenGLProcessor__m_process_2__pOO i64 i64 i64 -> i64
-fn ColorAttributePointerOpenGLProcessor__m_process_2__pOO (this p_gl p_anyType)
+# jsig ColorAttributePointerOpenGLProcessor__m_process_2__pOO__xGL10_Any i64 i64 i64 -> i64
+fn ColorAttributePointerOpenGLProcessor__m_process_2__pOO__xGL10_Any (this p_gl p_anyType)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)

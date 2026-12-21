@@ -77,60 +77,60 @@ fn PlatformKeyFactory__m_getString_1__pI (this p_keyCode)
     let p_keyCode = (jI p_keyCode)
     local l_keyCode : i64 = p_keyCode
     return (PCGameKey__s_getString_1__hI (deref l_keyCode))
-# jsig PlatformKeyFactory__m_isSubmission_1__pO i64 i64 -> i64
-fn PlatformKeyFactory__m_isSubmission_1__pO (this p_input)
+# jsig PlatformKeyFactory__m_isSubmission_1__pO__xInput i64 i64 -> i64
+fn PlatformKeyFactory__m_isSubmission_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
     local l_input : i64 = p_input
-    return (jm_isSubmission_1__hO (PCKeyFactory__s_getInstance_0) (deref l_input))
-# jsig PlatformKeyFactory__m_isDelete_1__pO i64 i64 -> i64
-fn PlatformKeyFactory__m_isDelete_1__pO (this p_input)
+    return (jm_isSubmission_1__hO__xInput (PCKeyFactory__s_getInstance_0) (deref l_input))
+# jsig PlatformKeyFactory__m_isDelete_1__pO__xInput i64 i64 -> i64
+fn PlatformKeyFactory__m_isDelete_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
     local l_input : i64 = p_input
-    return (jm_isDelete_1__hO (PCKeyFactory__s_getInstance_0) (deref l_input))
-# jsig PlatformKeyFactory__m_isBackSpace_1__pO i64 i64 -> i64
-fn PlatformKeyFactory__m_isBackSpace_1__pO (this p_input)
+    return (jm_isDelete_1__hO__xInput (PCKeyFactory__s_getInstance_0) (deref l_input))
+# jsig PlatformKeyFactory__m_isBackSpace_1__pO__xInput i64 i64 -> i64
+fn PlatformKeyFactory__m_isBackSpace_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
     local l_input : i64 = p_input
-    return (jm_isBackSpace_1__hO (PCKeyFactory__s_getInstance_0) (deref l_input))
-# jsig PlatformKeyFactory__m_isUp_1__pO i64 i64 -> i64
-fn PlatformKeyFactory__m_isUp_1__pO (this p_input)
+    return (jm_isBackSpace_1__hO__xInput (PCKeyFactory__s_getInstance_0) (deref l_input))
+# jsig PlatformKeyFactory__m_isUp_1__pO__xInput i64 i64 -> i64
+fn PlatformKeyFactory__m_isUp_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
     local l_input : i64 = p_input
-    return (jm_isUp_1__hO (PCKeyFactory__s_getInstance_0) (deref l_input))
-# jsig PlatformKeyFactory__m_isDown_1__pO i64 i64 -> i64
-fn PlatformKeyFactory__m_isDown_1__pO (this p_input)
+    return (jm_isUp_1__hO__xInput (PCKeyFactory__s_getInstance_0) (deref l_input))
+# jsig PlatformKeyFactory__m_isDown_1__pO__xInput i64 i64 -> i64
+fn PlatformKeyFactory__m_isDown_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
     local l_input : i64 = p_input
-    return (jm_isDown_1__hO (PCKeyFactory__s_getInstance_0) (deref l_input))
-# jsig PlatformKeyFactory__m_isEnter_1__pO i64 i64 -> i64
-fn PlatformKeyFactory__m_isEnter_1__pO (this p_input)
+    return (jm_isDown_1__hO__xInput (PCKeyFactory__s_getInstance_0) (deref l_input))
+# jsig PlatformKeyFactory__m_isEnter_1__pO__xInput i64 i64 -> i64
+fn PlatformKeyFactory__m_isEnter_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
     local l_input : i64 = p_input
-    return (jm_isEnter_1__hO (PCKeyFactory__s_getInstance_0) (deref l_input))
-# jsig PlatformKeyFactory__m_isLeft_1__pO i64 i64 -> i64
-fn PlatformKeyFactory__m_isLeft_1__pO (this p_input)
+    return (jm_isEnter_1__hO__xInput (PCKeyFactory__s_getInstance_0) (deref l_input))
+# jsig PlatformKeyFactory__m_isLeft_1__pO__xInput i64 i64 -> i64
+fn PlatformKeyFactory__m_isLeft_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
     local l_input : i64 = p_input
-    return (jm_isLeft_1__hO (PCKeyFactory__s_getInstance_0) (deref l_input))
-# jsig PlatformKeyFactory__m_isRight_1__pO i64 i64 -> i64
-fn PlatformKeyFactory__m_isRight_1__pO (this p_input)
+    return (jm_isLeft_1__hO__xInput (PCKeyFactory__s_getInstance_0) (deref l_input))
+# jsig PlatformKeyFactory__m_isRight_1__pO__xInput i64 i64 -> i64
+fn PlatformKeyFactory__m_isRight_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
     local l_input : i64 = p_input
-    return (jm_isRight_1__hO (PCKeyFactory__s_getInstance_0) (deref l_input))
+    return (jm_isRight_1__hO__xInput (PCKeyFactory__s_getInstance_0) (deref l_input))
 

@@ -66,8 +66,8 @@ fn ImageRotationUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageRotationUtil__m_createRotatedImage_2__pOI i64 i64 i64 -> i64
-fn ImageRotationUtil__m_createRotatedImage_2__pOI (this p_originalImage p_rotationInDegrees)
+# jsig ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int i64 i64 i64 -> i64
+fn ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int (this p_originalImage p_rotationInDegrees)
     returning i64
     let this = (jI this)
     let p_originalImage = (jI p_originalImage)
@@ -95,7 +95,7 @@ fn ImageRotationUtil__m_createRotatedImage_2__pOI (this p_originalImage p_rotati
         local l_canvasImage : i64 = (jm_getImage_0 (deref l_htmlImage))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        local l_canvasSurface : i64 = (jm_getCanvasSurface_1__hO (deref l_htmlImage) (deref l_canvasImage))
+        local l_canvasSurface : i64 = (jm_getCanvasSurface_1__hO__xCanvasImage (deref l_htmlImage) (deref l_canvasImage))
         if ((deref jexc) != 0:i64)
             return 0:i64
         (jm_translate_2__hUU (deref l_canvasSurface) (jidiv (jm_width_0 (deref l_originalPlayNImage)) 2:i64) (jidiv (jm_height_0 (deref l_originalPlayNImage)) 2:i64))

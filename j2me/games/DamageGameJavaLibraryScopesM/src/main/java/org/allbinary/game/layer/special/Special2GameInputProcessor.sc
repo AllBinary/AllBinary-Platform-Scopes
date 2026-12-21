@@ -50,15 +50,15 @@ fn Special2GameInputProcessor__new_1 (p_collidableDestroyableDamageableLayer)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig Special2GameInputProcessor__m_processEvent_2__pOO i64 i64 i64 -> i64
-fn Special2GameInputProcessor__m_processEvent_2__pOO (this p_allbinaryLayerManager p_gameKeyEvent)
+# jsig Special2GameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent i64 i64 i64 -> i64
+fn Special2GameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this p_allbinaryLayerManager p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_allbinaryLayerManager = (jI p_allbinaryLayerManager)
     let p_gameKeyEvent = (jI p_gameKeyEvent)
     local l_allbinaryLayerManager : i64 = p_allbinaryLayerManager
     local l_gameKeyEvent : i64 = p_gameKeyEvent
-    (jm_special2_2__hOO (Special2GameInputProcessor__uget_collidableDestroyableDamageableLayer this) (deref l_allbinaryLayerManager) (deref l_gameKeyEvent))
+    (jm_special2_2__hOO__xAllBinaryLayerManager_GameKeyEvent (Special2GameInputProcessor__uget_collidableDestroyableDamageableLayer this) (deref l_allbinaryLayerManager) (deref l_gameKeyEvent))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

@@ -46,13 +46,13 @@ fn ContextConfigurationView__init_1 (this p_node)
     (ContextConfigurationView__uset_contextConfigurationInterface this (ContextConfiguration__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_emailConfigurationNode : i64 = (DomSearchHelper__s_getNode_2__hSO (EmailServerConfigurationData__sget_NAME) (deref l_childNodeList))
+    local l_emailConfigurationNode : i64 = (DomSearchHelper__s_getNode_2__hSO__xString_NodeList (EmailServerConfigurationData__sget_NAME) (deref l_childNodeList))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_emailServerConfigurationView : i64 = (EmailServerConfigurationView__new_1 (deref l_emailConfigurationNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setEmailServerConfigurationInterface_1__hO (ContextConfigurationView__uget_contextConfigurationInterface this) (jm_getEmailConfigurationInterface_0 (deref l_emailServerConfigurationView)))
+    (jm_setEmailServerConfigurationInterface_1__hO__xEmailServerConfigurationInterface (ContextConfigurationView__uget_contextConfigurationInterface this) (jm_getEmailConfigurationInterface_0 (deref l_emailServerConfigurationView)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -93,8 +93,8 @@ fn ContextConfigurationView__m_getContextConfigurationInterface_0 (this)
     returning i64
     let this = (jI this)
     return (ContextConfigurationView__uget_contextConfigurationInterface this)
-# jsig ContextConfigurationView__m_toXmlNode_1__pO i64 i64 -> i64
-fn ContextConfigurationView__m_toXmlNode_1__pO (this p_document)
+# jsig ContextConfigurationView__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn ContextConfigurationView__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -105,7 +105,7 @@ fn ContextConfigurationView__m_toXmlNode_1__pO (this p_document)
     local l_emailServerConfigurationView : i64 = (EmailServerConfigurationView__new_1 (jm_getEmailServerConfigurationInterface_0 (jm_getContextConfigurationInterface_0 this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO (deref l_emailServerConfigurationView) (deref l_document)))
+    (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO__xDocument (deref l_emailServerConfigurationView) (deref l_document)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_node)

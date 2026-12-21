@@ -63,8 +63,8 @@ fn StoreFrontView__new_1 (p_storeFrontInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig StoreFrontView__m_toXmlNode_1__pO i64 i64 -> i64
-fn StoreFrontView__m_toXmlNode_1__pO (this p_document)
+# jsig StoreFrontView__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn StoreFrontView__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -90,7 +90,7 @@ fn StoreFrontView__m_toXmlNode_1__pO (this p_document)
     (jm_put_2__hSS (deref l_hashMap) (BasketData__sget_NAME) (jm_getBasketName_0 (StoreFrontView__uget_storeFrontInterface this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_node : i64 = (ModDomHelper__s_createNameValueNodes_3__hOSO (deref l_document) (jgetf_NAME (deref l_storeFrontData)) (deref l_hashMap))
+    local l_node : i64 = (ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap (deref l_document) (jgetf_NAME (deref l_storeFrontData)) (deref l_hashMap))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_node)

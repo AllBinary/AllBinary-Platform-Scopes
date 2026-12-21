@@ -52,7 +52,7 @@ fn PrimitiveLongUtil__s_createPowerOfTen_1__pI (p_powerOfTen)
         local l_commonStrings : i64 = (CommonStrings__s_getInstance_0)
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_put_4__hSOSO (deref l_logUtil) (jgetf_EXCEPTION (deref l_commonStrings)) (deref l_primitiveLongUtil) (jgetf_CONSTRUCTOR (deref l_commonStrings)) (Exception__new_1 (jr_str "Max must be power of 10")))
+        (jm_put_4__hSOSO__xString_PrimitiveLongUtil_String_Exception (deref l_logUtil) (jgetf_EXCEPTION (deref l_commonStrings)) (deref l_primitiveLongUtil) (jgetf_CONSTRUCTOR (deref l_commonStrings)) (Exception__new_1 (jr_str "Max must be power of 10")))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;

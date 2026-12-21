@@ -107,7 +107,7 @@ fn AllBinaryMediaManager__s_init_1__pO (p_soundsFactoryInterface)
     (jm_putF_3__hSSS (deref l_logUtil) (jgetf_START (deref l_commonString)) (AllBinaryMediaManager__sget_THIS) (jgetf_INIT (deref l_commonString)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (AllBinaryMediaManager__s_shutdown_1__hO (deref l_soundsFactoryInterface))
+    (AllBinaryMediaManager__s_shutdown_1__hO__xSoundsFactoryInterface (deref l_soundsFactoryInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_addNormalPortion_2__hIS (ProgressCanvasFactory__s_getInstance_0) 50:i64 (jr_str "Media Manager"))

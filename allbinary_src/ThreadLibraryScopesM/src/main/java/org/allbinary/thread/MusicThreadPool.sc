@@ -75,36 +75,36 @@ fn MusicThreadPool__new_3 (p_poolName p_numThreads p_priority)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig MusicThreadPool__m_runTask_1__pO i64 i64 -> i64
-fn MusicThreadPool__m_runTask_1__pO (this p_task)
+# jsig MusicThreadPool__m_runTask_1__pO__xRunnable i64 i64 -> i64
+fn MusicThreadPool__m_runTask_1__pO__xRunnable (this p_task)
     returning i64
     let this = (jI this)
     let p_task = (jI p_task)
     local l_task : i64 = p_task
-    (jm_putF_3__hSOS (MusicThreadPool__uget_logUtil this) (jm_toString_0 (jm_appendlong_1__hL (jm_append_1__hS (StringMaker__new_0) (jm_toString_1__hO (StringUtil__s_getInstance_0) (deref l_task))) (System__s_currentTimeMillis_0))) this (jgetf_ADD_TASK (MusicThreadPool__uget_threadPoolStrings this)))
+    (jm_putF_3__hSOS (MusicThreadPool__uget_logUtil this) (jm_toString_0 (jm_appendlong_1__hL (jm_append_1__hS (StringMaker__new_0) (jm_toString_1__hO__xRunnable (StringUtil__s_getInstance_0) (deref l_task))) (System__s_currentTimeMillis_0))) this (jgetf_ADD_TASK (MusicThreadPool__uget_threadPoolStrings this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (ThreadPool__m_runTask_1__hO this (deref l_task))
-    if ((deref jexc) != 0:i64)
-        return 0:i64
-    return 0:i64
-# jsig MusicThreadPool__m_startTask_1__pO i64 i64 -> i64
-fn MusicThreadPool__m_startTask_1__pO (this p_task)
-    returning i64
-    let this = (jI this)
-    let p_task = (jI p_task)
-    local l_task : i64 = p_task
-    (jm_putF_3__hSOS (MusicThreadPool__uget_logUtil this) (jm_toString_0 (jm_appendlong_1__hL (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_START_TASK (MusicThreadPool__uget_threadPoolStrings this))) (jm_toString_1__hO (StringUtil__s_getInstance_0) (deref l_task))) (System__s_currentTimeMillis_0))) this (jgetf_RUN (MusicThreadPool__uget_commonStrings this)))
+    (ThreadPool__m_runTask_1__hO__xRunnable this (deref l_task))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig MusicThreadPool__m_completedTask_1__pO i64 i64 -> i64
-fn MusicThreadPool__m_completedTask_1__pO (this p_task)
+# jsig MusicThreadPool__m_startTask_1__pO__xRunnable i64 i64 -> i64
+fn MusicThreadPool__m_startTask_1__pO__xRunnable (this p_task)
     returning i64
     let this = (jI this)
     let p_task = (jI p_task)
     local l_task : i64 = p_task
-    (jm_putF_3__hSOS (MusicThreadPool__uget_logUtil this) (jm_toString_0 (jm_appendlong_1__hL (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_COMPLETE_TASK (MusicThreadPool__uget_threadPoolStrings this))) (jm_toString_1__hO (StringUtil__s_getInstance_0) (deref l_task))) (System__s_currentTimeMillis_0))) this (jgetf_RUN (MusicThreadPool__uget_commonStrings this)))
+    (jm_putF_3__hSOS (MusicThreadPool__uget_logUtil this) (jm_toString_0 (jm_appendlong_1__hL (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_START_TASK (MusicThreadPool__uget_threadPoolStrings this))) (jm_toString_1__hO__xRunnable (StringUtil__s_getInstance_0) (deref l_task))) (System__s_currentTimeMillis_0))) this (jgetf_RUN (MusicThreadPool__uget_commonStrings this)))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return 0:i64
+# jsig MusicThreadPool__m_completedTask_1__pO__xRunnable i64 i64 -> i64
+fn MusicThreadPool__m_completedTask_1__pO__xRunnable (this p_task)
+    returning i64
+    let this = (jI this)
+    let p_task = (jI p_task)
+    local l_task : i64 = p_task
+    (jm_putF_3__hSOS (MusicThreadPool__uget_logUtil this) (jm_toString_0 (jm_appendlong_1__hL (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_COMPLETE_TASK (MusicThreadPool__uget_threadPoolStrings this))) (jm_toString_1__hO__xRunnable (StringUtil__s_getInstance_0) (deref l_task))) (System__s_currentTimeMillis_0))) this (jgetf_RUN (MusicThreadPool__uget_commonStrings this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

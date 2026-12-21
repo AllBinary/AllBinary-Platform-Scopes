@@ -51,7 +51,7 @@ fn AllBinaryScreenRelationalImageAnimationInterfaceFactory__init_2 (this p_image
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    local l_scale : i64 = (jm_getScaleImage_1__hO (ScreenRelationalUtil__s_getInstance_0) (deref l_image))
+    local l_scale : i64 = (jm_getScaleImage_1__hO__xImage (ScreenRelationalUtil__s_getInstance_0) (deref l_image))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (AllBinaryScreenRelationalImageAnimationInterfaceFactory__uset_lastImage this (jm_createImage_5__hUUDDZ (ImageScaleUtil__s_getInstance_0) (GameFeatureImageCacheFactory__s_getInstance_0) (jm_getImage_0 this) (deref l_scale) (deref l_scale) 0:i64))

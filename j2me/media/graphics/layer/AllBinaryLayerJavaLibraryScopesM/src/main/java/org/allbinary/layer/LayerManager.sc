@@ -59,20 +59,20 @@ fn LayerManager__new_1 (p_layerManagerLogging)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig LayerManager__m_contains_1__pO i64 i64 -> i64
-fn LayerManager__m_contains_1__pO (this p_layerInterface)
+# jsig LayerManager__m_contains_1__pO__xAllBinaryLayer i64 i64 -> i64
+fn LayerManager__m_contains_1__pO__xAllBinaryLayer (this p_layerInterface)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)
     local l_layerInterface : i64 = p_layerInterface
-    return (jm_contains_1__hO (LayerManager__uget_list this) (deref l_layerInterface))
-# jsig LayerManager__m_update_1__pO i64 i64 -> i64
-fn LayerManager__m_update_1__pO (this p_layerInterface)
+    return (jm_contains_1__hO__xAllBinaryLayer (LayerManager__uget_list this) (deref l_layerInterface))
+# jsig LayerManager__m_update_1__pO__xAllBinaryLayer i64 i64 -> i64
+fn LayerManager__m_update_1__pO__xAllBinaryLayer (this p_layerInterface)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)
     local l_layerInterface : i64 = p_layerInterface
-    local l_had : i64 = (jm_remove_1__hO (LayerManager__uget_list this) (deref l_layerInterface))
+    local l_had : i64 = (jm_remove_1__hO__xAllBinaryLayer (LayerManager__uget_list this) (deref l_layerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (deref l_had))
@@ -81,32 +81,32 @@ fn LayerManager__m_update_1__pO (this p_layerInterface)
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_index : i64 = 0:i64
-        local jfirst_N71513 : bool = true
+        local jfirst_N71534 : bool = true
         loop ()
-            if (not (deref jfirst_N71513))
+            if (not (deref jfirst_N71534))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N71513 = false
+            jfirst_N71534 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             l_nextLayerInterface = (jm_get_1__hI (LayerManager__uget_list this) (deref l_index))
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jb ((jm_getZP_0 (deref l_layerInterface)) > (jm_getZP_0 (deref l_nextLayerInterface)))))
-                (jm_addAt_2__hIO (LayerManager__uget_list this) (deref l_index) (deref l_layerInterface))
+                (jm_addAt_2__hIO__xint_AllBinaryLayer (LayerManager__uget_list this) (deref l_index) (deref l_layerInterface))
                 if ((deref jexc) != 0:i64)
                     break;
                 return 0:i64
             repeat;
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_add_1__hO (LayerManager__uget_list this) (deref l_layerInterface))
+        (jm_add_1__hO__xAllBinaryLayer (LayerManager__uget_list this) (deref l_layerInterface))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     return 0:i64
-# jsig LayerManager__m_insert_1__pO i64 i64 -> i64
-fn LayerManager__m_insert_1__pO (this p_layerInterface)
+# jsig LayerManager__m_insert_1__pO__xAllBinaryLayer i64 i64 -> i64
+fn LayerManager__m_insert_1__pO__xAllBinaryLayer (this p_layerInterface)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)
@@ -116,67 +116,67 @@ fn LayerManager__m_insert_1__pO (this p_layerInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N71915 : bool = true
+    local jfirst_N71936 : bool = true
     loop ()
-        if (not (deref jfirst_N71915))
+        if (not (deref jfirst_N71936))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N71915 = false
+        jfirst_N71936 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_nextLayerInterface = (jm_get_1__hI (LayerManager__uget_list this) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((jm_getZP_0 (deref l_layerInterface)) > (jm_getZP_0 (deref l_nextLayerInterface)))))
-            (jm_appendAt_2__hOI this (deref l_layerInterface) (deref l_index))
+            (jm_appendAt_2__hOI__xAllBinaryLayer_int this (deref l_layerInterface) (deref l_index))
             if ((deref jexc) != 0:i64)
                 break;
             return 0:i64
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_append_1__hO this (deref l_layerInterface))
+    (jm_append_1__hO__xAllBinaryLayer this (deref l_layerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig LayerManager__m_append_1__pO i64 i64 -> i64
-fn LayerManager__m_append_1__pO (this p_layerInterface)
+# jsig LayerManager__m_append_1__pO__xAllBinaryLayer i64 i64 -> i64
+fn LayerManager__m_append_1__pO__xAllBinaryLayer (this p_layerInterface)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)
     local l_layerInterface : i64 = p_layerInterface
-    (jm_append_1__hO (LayerManager__uget_layerManagerLogging this) (deref l_layerInterface))
+    (jm_append_1__hO__xAllBinaryLayer (LayerManager__uget_layerManagerLogging this) (deref l_layerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_1__hO (LayerManager__uget_list this) (deref l_layerInterface))
+    (jm_add_1__hO__xAllBinaryLayer (LayerManager__uget_list this) (deref l_layerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig LayerManager__m_appendAt_2__pOI i64 i64 i64 -> i64
-fn LayerManager__m_appendAt_2__pOI (this p_layerInterface p_index)
+# jsig LayerManager__m_appendAt_2__pOI__xAllBinaryLayer_int i64 i64 i64 -> i64
+fn LayerManager__m_appendAt_2__pOI__xAllBinaryLayer_int (this p_layerInterface p_index)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)
     let p_index = (jI p_index)
     local l_layerInterface : i64 = p_layerInterface
     local l_index : i64 = p_index
-    (jm_appendAt_2__hOI (LayerManager__uget_layerManagerLogging this) (deref l_layerInterface) (deref l_index))
+    (jm_appendAt_2__hOI__xAllBinaryLayer_int (LayerManager__uget_layerManagerLogging this) (deref l_layerInterface) (deref l_index))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addAt_2__hIO (LayerManager__uget_list this) (deref l_index) (deref l_layerInterface))
+    (jm_addAt_2__hIO__xint_AllBinaryLayer (LayerManager__uget_list this) (deref l_index) (deref l_layerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig LayerManager__m_remove_1__pO i64 i64 -> i64
-fn LayerManager__m_remove_1__pO (this p_layerInterface)
+# jsig LayerManager__m_remove_1__pO__xAllBinaryLayer i64 i64 -> i64
+fn LayerManager__m_remove_1__pO__xAllBinaryLayer (this p_layerInterface)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)
     local l_layerInterface : i64 = p_layerInterface
-    (jm_remove_1__hO (LayerManager__uget_layerManagerLogging this) (deref l_layerInterface))
+    (jm_remove_1__hO__xAllBinaryLayer (LayerManager__uget_layerManagerLogging this) (deref l_layerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_result : i64 = (jm_remove_1__hO (LayerManager__uget_list this) (deref l_layerInterface))
+    local l_result : i64 = (jm_remove_1__hO__xAllBinaryLayer (LayerManager__uget_list this) (deref l_layerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_removeResult_3__hOOZ (LayerManager__uget_layerManagerLogging this) this (deref l_layerInterface) (deref l_result))
@@ -212,8 +212,8 @@ fn LayerManager__m_cleanup_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig LayerManager__m_paint_3__pOII i64 i64 i64 i64 -> i64
-fn LayerManager__m_paint_3__pOII (this p_g p_x p_y)
+# jsig LayerManager__m_paint_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn LayerManager__m_paint_3__pOII__xGraphics_int_int (this p_g p_x p_y)
     returning i64
     let this = (jI this)
     let p_g = (jI p_g)
@@ -224,16 +224,16 @@ fn LayerManager__m_paint_3__pOII (this p_g p_x p_y)
     local l_y : i64 = p_y
     local l_comp : i64 = 0:i64
     local l_index : i64 = (jm_size_0 (LayerManager__uget_list this))
-    local jfirst_N73086 : bool = true
+    local jfirst_N73107 : bool = true
     loop ()
-        jfirst_N73086 = false
+        jfirst_N73107 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
         l_comp = (jr_aget (jgetf_objectArray (LayerManager__uget_list this)) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((jt (jb ((deref l_comp) != 0:i64))) and (jt (jm_isVisible_0 (deref l_comp))))))
-            (jm_paint_1__hO (deref l_comp) (deref l_g))
+            (jm_paint_1__hO__xGraphics (deref l_comp) (deref l_g))
             if ((deref jexc) != 0:i64)
                 break;
             _;

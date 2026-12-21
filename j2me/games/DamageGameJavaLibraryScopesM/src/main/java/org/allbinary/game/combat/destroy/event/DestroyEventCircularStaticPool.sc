@@ -70,18 +70,18 @@ fn DestroyEventCircularStaticPool__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig DestroyEventCircularStaticPool__m_init_1__pO i64 i64 -> i64
-fn DestroyEventCircularStaticPool__m_init_1__pO (this p_combatGameCanvas)
+# jsig DestroyEventCircularStaticPool__m_init_1__pO__xAllBinaryGameCanvas i64 i64 -> i64
+fn DestroyEventCircularStaticPool__m_init_1__pO__xAllBinaryGameCanvas (this p_combatGameCanvas)
     returning i64
     let this = (jI this)
     let p_combatGameCanvas = (jI p_combatGameCanvas)
     local l_combatGameCanvas : i64 = p_combatGameCanvas
-    (jm_initAllBinaryEventCircularPool_1__hO (DestroyEventCircularStaticPool__uget_EVENT_POOL this) (DestroyEventFactory__new_1 (deref l_combatGameCanvas)))
+    (jm_initAllBinaryEventCircularPool_1__hO__xDestroyEventFactory (DestroyEventCircularStaticPool__uget_EVENT_POOL this) (DestroyEventFactory__new_1 (deref l_combatGameCanvas)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig DestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO i64 i64 -> i64
-fn DestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO (this p_layerInterface)
+# jsig DestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO__xAllBinaryLayer i64 i64 -> i64
+fn DestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO__xAllBinaryLayer (this p_layerInterface)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)
@@ -89,7 +89,7 @@ fn DestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO (this p_layerInte
     local l_destroyedEvent : i64 = (jm_getNextInstance_0 (DestroyEventCircularStaticPool__uget_EVENT_POOL this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayerInterfaceForCircularStaticPool_1__hO (deref l_destroyedEvent) (deref l_layerInterface))
+    (jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer (deref l_destroyedEvent) (deref l_layerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_destroyedEvent)

@@ -76,13 +76,13 @@ fn UpgradableRTSLayerHudPaintable__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO i64 i64 -> i64
-fn UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO (this p_graphics)
+# jsig UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (SelectionHudPaintable__m_updateMeasurement_1__hO this (deref l_graphics))
+    (SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics this (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_font : i64 = (jm_getFont_0 (deref l_graphics))
@@ -91,7 +91,7 @@ fn UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO (this p_graphics)
     (UpgradableRTSLayerHudPaintable__uset_charHeight this (jm_getHeight_0 (deref l_font)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (UpgradableRTSLayerHudPaintable__uset_charWidth this (MyFontProcessor__s_defaultCharWidth_1__hO (deref l_font)))
+    (UpgradableRTSLayerHudPaintable__uset_charWidth this (MyFontProcessor__s_defaultCharWidth_1__hO__xFont (deref l_font)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -129,7 +129,7 @@ fn UpgradableRTSLayerHudPaintable__m_updateSelectionInfo_0 (this)
     local l_rtsLayer : i64 = (jm_getRtsLayer_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_update_1__hO (UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit this) (deref l_rtsLayer))
+    (jm_update_1__hO__xRTSLayer (UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit this) (deref l_rtsLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setAnimationInterface_1__hU this (jm_getVerticleBuildAnimationInterface_0 (deref l_rtsLayer)))
@@ -167,16 +167,16 @@ fn UpgradableRTSLayerHudPaintable__m_updateInfo_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig UpgradableRTSLayerHudPaintable__m_paint_1__pO i64 i64 -> i64
-fn UpgradableRTSLayerHudPaintable__m_paint_1__pO (this p_graphics)
+# jsig UpgradableRTSLayerHudPaintable__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn UpgradableRTSLayerHudPaintable__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (SelectionHudPaintable__m_paint_1__hO this (deref l_graphics))
+    (SelectionHudPaintable__m_paint_1__hO__xGraphics this (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paint_1__hO (UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit this) (deref l_graphics))
+    (jm_paint_1__hO__xGraphics (UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_drawChars_6__hAIIUII (deref l_graphics) (UpgradableRTSLayerHudPaintable__uget_percentCompleteArray this) 0:i64 (UpgradableRTSLayerHudPaintable__uget_currentTotalDigits this) (ji ((UpgradableRTSLayerHudPaintable__uget_imageX this) + (UpgradableRTSLayerHudPaintable__uget_percentCompleteX this))) (UpgradableRTSLayerHudPaintable__uget_costY this) 0:i64)
@@ -189,8 +189,8 @@ fn UpgradableRTSLayerHudPaintable__m_paint_1__pO (this p_graphics)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig UpgradableRTSLayerHudPaintable__m_setRtsLayer_1__pO i64 i64 -> i64
-fn UpgradableRTSLayerHudPaintable__m_setRtsLayer_1__pO (this p_rtsLayer)
+# jsig UpgradableRTSLayerHudPaintable__m_setRtsLayer_1__pO__xRTSLayer i64 i64 -> i64
+fn UpgradableRTSLayerHudPaintable__m_setRtsLayer_1__pO__xRTSLayer (this p_rtsLayer)
     returning i64
     let this = (jI this)
     let p_rtsLayer = (jI p_rtsLayer)

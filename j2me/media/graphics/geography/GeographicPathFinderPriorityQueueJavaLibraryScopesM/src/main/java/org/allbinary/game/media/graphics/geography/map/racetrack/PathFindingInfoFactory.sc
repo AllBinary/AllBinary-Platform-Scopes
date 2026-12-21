@@ -95,8 +95,8 @@ fn PathFindingInfoFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA i64 i64 i64 -> i64
-fn PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA (this p_geographicMapInterface p_mapArray)
+# jsig PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA i64 i64 i64 -> i64
+fn PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA (this p_geographicMapInterface p_mapArray)
     returning i64
     let this = (jI this)
     let p_geographicMapInterface = (jI p_geographicMapInterface)
@@ -109,18 +109,18 @@ fn PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA (this p_geographi
     (jm_init_0 (RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_init_3__hOOA this (deref l_geographicMapInterface) (deref l_pathFindingInfo) (deref l_mapArray))
+    (jm_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA this (deref l_geographicMapInterface) (deref l_pathFindingInfo) (deref l_mapArray))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_init_1__hO (PathFindingInfoFactory__uget_pathFinder this) (deref l_geographicMapInterface))
+    (jm_init_1__hO__xBasicGeographicMap (PathFindingInfoFactory__uget_pathFinder this) (deref l_geographicMapInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setPathFinder_1__hO (deref l_pathFindingInfo) (PathFindingInfoFactory__uget_pathFinder this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_pathFindingInfo)
-# jsig PathFindingInfoFactory__m_init_3__pOOA i64 i64 i64 i64 -> i64
-fn PathFindingInfoFactory__m_init_3__pOOA (this p_geographicMapInterface p_pathFindingInfo p_mapArray)
+# jsig PathFindingInfoFactory__m_init_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA i64 i64 i64 i64 -> i64
+fn PathFindingInfoFactory__m_init_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA (this p_geographicMapInterface p_pathFindingInfo p_mapArray)
     returning i64
     let this = (jI this)
     let p_geographicMapInterface = (jI p_geographicMapInterface)
@@ -129,15 +129,15 @@ fn PathFindingInfoFactory__m_init_3__pOOA (this p_geographicMapInterface p_pathF
     local l_geographicMapInterface : i64 = p_geographicMapInterface
     local l_pathFindingInfo : i64 = p_pathFindingInfo
     local l_mapArray : i64 = p_mapArray
-    (BasePathFindingInfoFactory__m_init_3__hOOA this (deref l_geographicMapInterface) (deref l_pathFindingInfo) (deref l_mapArray))
+    (BasePathFindingInfoFactory__m_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA this (deref l_geographicMapInterface) (deref l_pathFindingInfo) (deref l_mapArray))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_buildPathFindingNodes_3__hOOA this (deref l_geographicMapInterface) (deref l_pathFindingInfo) (deref l_mapArray))
+    (jm_buildPathFindingNodes_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA this (deref l_geographicMapInterface) (deref l_pathFindingInfo) (deref l_mapArray))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO i64 i64 i64 i64 i64 -> i64
-fn PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO (this p_geographicMapInterface p_pathFindingInfo p_mapArray p_cellPosition)
+# jsig PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO__xBasicGeographicMap_PathFindingInfo_intAA_GeographicMapCellPosition i64 i64 i64 i64 i64 -> i64
+fn PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO__xBasicGeographicMap_PathFindingInfo_intAA_GeographicMapCellPosition (this p_geographicMapInterface p_pathFindingInfo p_mapArray p_cellPosition)
     returning i64
     let this = (jI this)
     let p_geographicMapInterface = (jI p_geographicMapInterface)
@@ -149,8 +149,8 @@ fn PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO (this
     local l_mapArray : i64 = p_mapArray
     local l_cellPosition : i64 = p_cellPosition
     return 0:i64
-# jsig PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA i64 i64 i64 i64 -> i64
-fn PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA (this p_geographicMapInterface p_pathFindingInfo p_mapArray)
+# jsig PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA i64 i64 i64 i64 -> i64
+fn PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA (this p_geographicMapInterface p_pathFindingInfo p_mapArray)
     returning i64
     let this = (jI this)
     let p_geographicMapInterface = (jI p_geographicMapInterface)

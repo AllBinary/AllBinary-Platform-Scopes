@@ -95,8 +95,8 @@ fn BasicVelocityProperties__m_getVelocityZBasicDecimalP_0 (this)
     returning i64
     let this = (jI this)
     return (BasicVelocityProperties__uget_velocityZBasicDecimal this)
-# jsig BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO i64 i64 i64 i64 -> i64
-fn BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO (this p_magnitudeBasicDecimal p_direction p_otherDirection)
+# jsig BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction i64 i64 i64 i64 -> i64
+fn BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction (this p_magnitudeBasicDecimal p_direction p_otherDirection)
     returning i64
     let this = (jI this)
     let p_magnitudeBasicDecimal = (jI p_magnitudeBasicDecimal)
@@ -105,18 +105,18 @@ fn BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO (thi
     local l_magnitudeBasicDecimal : i64 = p_magnitudeBasicDecimal
     local l_direction : i64 = p_direction
     local l_otherDirection : i64 = p_otherDirection
-    local l_angle : i64 = (jm_getAngle_1__hO (BasicVelocityProperties__uget_directionUtil this) (deref l_direction))
+    local l_angle : i64 = (jm_getAngle_1__hO__xDirection (BasicVelocityProperties__uget_directionUtil this) (deref l_direction))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_otherAngle : i64 = (jm_getAngle_1__hO (BasicVelocityProperties__uget_directionUtil this) (deref l_otherDirection))
+    local l_otherAngle : i64 = (jm_getAngle_1__hO__xDirection (BasicVelocityProperties__uget_directionUtil this) (deref l_otherDirection))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setVelocityWithBigDecimal_3__hOOO this (deref l_magnitudeBasicDecimal) (deref l_angle) (deref l_otherAngle))
+    (jm_setVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle this (deref l_magnitudeBasicDecimal) (deref l_angle) (deref l_otherAngle))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO i64 i64 i64 i64 -> i64
-fn BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO (this p_magnitude p_direction p_otherDirection)
+# jsig BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO__xlong_Direction_Direction i64 i64 i64 i64 -> i64
+fn BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO__xlong_Direction_Direction (this p_magnitude p_direction p_otherDirection)
     returning i64
     let this = (jI this)
     let p_magnitude = (jI p_magnitude)
@@ -125,18 +125,18 @@ fn BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO (this p_magnitude
     local l_magnitude : i64 = p_magnitude
     local l_direction : i64 = p_direction
     local l_otherDirection : i64 = p_otherDirection
-    local l_angle : i64 = (jm_getAngle_1__hO (BasicVelocityProperties__uget_directionUtil this) (deref l_direction))
+    local l_angle : i64 = (jm_getAngle_1__hO__xDirection (BasicVelocityProperties__uget_directionUtil this) (deref l_direction))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_otherAngle : i64 = (jm_getAngle_1__hO (BasicVelocityProperties__uget_directionUtil this) (deref l_otherDirection))
+    local l_otherAngle : i64 = (jm_getAngle_1__hO__xDirection (BasicVelocityProperties__uget_directionUtil this) (deref l_otherDirection))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setVelocity_3__hLOO this (deref l_magnitude) (deref l_angle) (deref l_otherAngle))
+    (jm_setVelocity_3__hLOO__xlong_Angle_Angle this (deref l_magnitude) (deref l_angle) (deref l_otherAngle))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO i64 i64 i64 i64 -> i64
-fn BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO (this p_magnitudeBasicDecimal p_direction p_otherDirection)
+# jsig BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction i64 i64 i64 i64 -> i64
+fn BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction (this p_magnitudeBasicDecimal p_direction p_otherDirection)
     returning i64
     let this = (jI this)
     let p_magnitudeBasicDecimal = (jI p_magnitudeBasicDecimal)
@@ -145,18 +145,18 @@ fn BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO (thi
     local l_magnitudeBasicDecimal : i64 = p_magnitudeBasicDecimal
     local l_direction : i64 = p_direction
     local l_otherDirection : i64 = p_otherDirection
-    local l_angle : i64 = (jm_getAngle_1__hO (BasicVelocityProperties__uget_directionUtil this) (deref l_direction))
+    local l_angle : i64 = (jm_getAngle_1__hO__xDirection (BasicVelocityProperties__uget_directionUtil this) (deref l_direction))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_otherAngle : i64 = (jm_getAngle_1__hO (BasicVelocityProperties__uget_directionUtil this) (deref l_otherDirection))
+    local l_otherAngle : i64 = (jm_getAngle_1__hO__xDirection (BasicVelocityProperties__uget_directionUtil this) (deref l_otherDirection))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addVelocityWithBigDecimal_3__hOOO this (deref l_magnitudeBasicDecimal) (deref l_angle) (deref l_otherAngle))
+    (jm_addVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle this (deref l_magnitudeBasicDecimal) (deref l_angle) (deref l_otherAngle))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO i64 i64 i64 i64 -> i64
-fn BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO (this p_magnitude p_direction p_otherDirection)
+# jsig BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO__xlong_Direction_Direction i64 i64 i64 i64 -> i64
+fn BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO__xlong_Direction_Direction (this p_magnitude p_direction p_otherDirection)
     returning i64
     let this = (jI this)
     let p_magnitude = (jI p_magnitude)
@@ -165,18 +165,18 @@ fn BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO (this p_magnitude
     local l_magnitude : i64 = p_magnitude
     local l_direction : i64 = p_direction
     local l_otherDirection : i64 = p_otherDirection
-    local l_angle : i64 = (jm_getAngle_1__hO (BasicVelocityProperties__uget_directionUtil this) (deref l_direction))
+    local l_angle : i64 = (jm_getAngle_1__hO__xDirection (BasicVelocityProperties__uget_directionUtil this) (deref l_direction))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_otherAngle : i64 = (jm_getAngle_1__hO (BasicVelocityProperties__uget_directionUtil this) (deref l_otherDirection))
+    local l_otherAngle : i64 = (jm_getAngle_1__hO__xDirection (BasicVelocityProperties__uget_directionUtil this) (deref l_otherDirection))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addVelocity_3__hLOO this (deref l_magnitude) (deref l_angle) (deref l_otherAngle))
+    (jm_addVelocity_3__hLOO__xlong_Angle_Angle this (deref l_magnitude) (deref l_angle) (deref l_otherAngle))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO i64 i64 i64 i64 -> i64
-fn BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO (this p_magnitudeBasicDecimal p_angle p_otherAngle)
+# jsig BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle i64 i64 i64 i64 -> i64
+fn BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle (this p_magnitudeBasicDecimal p_angle p_otherAngle)
     returning i64
     let this = (jI this)
     let p_magnitudeBasicDecimal = (jI p_magnitudeBasicDecimal)
@@ -188,12 +188,12 @@ fn BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO (this p_magnitud
     local l_magnitude : i64 = (jm_getUnscaled_0 (deref l_magnitudeBasicDecimal))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setVelocity_3__hLOO this (deref l_magnitude) (deref l_angle) (deref l_otherAngle))
+    (jm_setVelocity_3__hLOO__xlong_Angle_Angle this (deref l_magnitude) (deref l_angle) (deref l_otherAngle))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO i64 i64 i64 i64 -> i64
-fn BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO (this p_magnitudeBasicDecimal p_angle p_otherAngle)
+# jsig BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle i64 i64 i64 i64 -> i64
+fn BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle (this p_magnitudeBasicDecimal p_angle p_otherAngle)
     returning i64
     let this = (jI this)
     let p_magnitudeBasicDecimal = (jI p_magnitudeBasicDecimal)
@@ -205,12 +205,12 @@ fn BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO (this p_magnitud
     local l_magnitude : i64 = (jm_getUnscaled_0 (deref l_magnitudeBasicDecimal))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addVelocity_3__hLOO this (deref l_magnitude) (deref l_angle) (deref l_otherAngle))
+    (jm_addVelocity_3__hLOO__xlong_Angle_Angle this (deref l_magnitude) (deref l_angle) (deref l_otherAngle))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicVelocityProperties__m_setVelocity_3__pLOO i64 i64 i64 i64 -> i64
-fn BasicVelocityProperties__m_setVelocity_3__pLOO (this p_magnitude p_angle p_otherAngle)
+# jsig BasicVelocityProperties__m_setVelocity_3__pLOO__xlong_Angle_Angle i64 i64 i64 i64 -> i64
+fn BasicVelocityProperties__m_setVelocity_3__pLOO__xlong_Angle_Angle (this p_magnitude p_angle p_otherAngle)
     returning i64
     let this = (jI this)
     let p_magnitude = (jI p_magnitude)
@@ -223,8 +223,8 @@ fn BasicVelocityProperties__m_setVelocity_3__pLOO (this p_magnitude p_angle p_ot
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicVelocityProperties__m_addVelocity_3__pLOO i64 i64 i64 i64 -> i64
-fn BasicVelocityProperties__m_addVelocity_3__pLOO (this p_magnitude p_angle p_otherAngle)
+# jsig BasicVelocityProperties__m_addVelocity_3__pLOO__xlong_Angle_Angle i64 i64 i64 i64 -> i64
+fn BasicVelocityProperties__m_addVelocity_3__pLOO__xlong_Angle_Angle (this p_magnitude p_angle p_otherAngle)
     returning i64
     let this = (jI this)
     let p_magnitude = (jI p_magnitude)

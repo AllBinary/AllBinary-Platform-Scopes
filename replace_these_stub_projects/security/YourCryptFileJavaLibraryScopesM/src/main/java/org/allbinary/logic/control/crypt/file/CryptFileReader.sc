@@ -39,15 +39,15 @@ fn CryptFileReader__new_2 (p_decryptedExtension p_encryptedExtension)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CryptFileReader__m_get_1__pO i64 i64 -> i64
-fn CryptFileReader__m_get_1__pO (this p_fileAbPath)
+# jsig CryptFileReader__m_get_1__pO__xAbPath i64 i64 -> i64
+fn CryptFileReader__m_get_1__pO__xAbPath (this p_fileAbPath)
     returning i64
     let this = (jI this)
     let p_fileAbPath = (jI p_fileAbPath)
     local l_fileAbPath : i64 = p_fileAbPath
     return 0:i64
-# jsig CryptFileReader__m_getInputStream_1__pO i64 i64 -> i64
-fn CryptFileReader__m_getInputStream_1__pO (this p_fileAbPath)
+# jsig CryptFileReader__m_getInputStream_1__pO__xAbPath i64 i64 -> i64
+fn CryptFileReader__m_getInputStream_1__pO__xAbPath (this p_fileAbPath)
     returning i64
     let this = (jI this)
     let p_fileAbPath = (jI p_fileAbPath)

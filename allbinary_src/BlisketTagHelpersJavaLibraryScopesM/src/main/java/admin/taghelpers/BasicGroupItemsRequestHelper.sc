@@ -213,7 +213,7 @@ fn BasicGroupItemsRequestHelper__m_insert_0 (this)
         (jm_add_1__hS (deref l_values) (deref l_time))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_insert_1__hO (jm_getBasicGroupItemsEntityInstance_0 (BasicGroupItemsEntityFactory__s_getInstance_0)) (deref l_values))
+        (jm_insert_1__hO__xBasicArrayList (jm_getBasicGroupItemsEntityInstance_0 (BasicGroupItemsEntityFactory__s_getInstance_0)) (deref l_values))
         if ((deref jexc) != 0:i64)
             break;
         local l_success : i64 = (jr_concat (jr_concat (jr_str "Successfully inserted ") (BasicGroupItemsRequestHelper__uget_id this)) (jr_str " into items table"))
@@ -273,7 +273,7 @@ fn BasicGroupItemsRequestHelper__m_update_0 (this)
         local l_values : i64 = (jm_getHashMap_0 this)
         if ((deref jexc) != 0:i64)
             break;
-        (jm_update_1__hO (jm_getBasicGroupItemsEntityInstance_0 (BasicGroupItemsEntityFactory__s_getInstance_0)) (deref l_values))
+        (jm_update_1__hO__xHashMap (jm_getBasicGroupItemsEntityInstance_0 (BasicGroupItemsEntityFactory__s_getInstance_0)) (deref l_values))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLTAGS (LogConfigTypeFactory__s_getInstance_0))))

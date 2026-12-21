@@ -65,13 +65,13 @@ fn MidletExitProcessorFactory__s_getInstance_0 ()
     returning i64
     (MidletExitProcessorFactory__clinit)
     return (MidletExitProcessorFactory__sget_instance)
-# jsig MidletExitProcessorFactory__m_getExitInstance_1__pO i64 i64 -> i64
-fn MidletExitProcessorFactory__m_getExitInstance_1__pO (this p_midlet)
+# jsig MidletExitProcessorFactory__m_getExitInstance_1__pO__xMIDlet i64 i64 -> i64
+fn MidletExitProcessorFactory__m_getExitInstance_1__pO__xMIDlet (this p_midlet)
     returning i64
     let this = (jI this)
     let p_midlet = (jI p_midlet)
     local l_midlet : i64 = p_midlet
-    if (jt (jb ((jt (AppletUtil__s_isAppletLoader_1__hO (deref l_midlet))) or (jt (J2MEUtil__s_isJ2ME_0)))))
+    if (jt (jb ((jt (AppletUtil__s_isAppletLoader_1__hO__xMIDlet (deref l_midlet))) or (jt (J2MEUtil__s_isJ2ME_0)))))
         return (Processor__s_getInstance_0)
     else
         return (MidletExitProcessor__new_1 (deref l_midlet))

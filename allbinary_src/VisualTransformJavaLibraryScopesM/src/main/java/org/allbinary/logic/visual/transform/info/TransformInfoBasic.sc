@@ -68,8 +68,8 @@ fn TransformInfoBasic__m_log_0 (this)
     returning i64
     let this = (jI this)
     return (jgetf_NOT_IMPLEMENTED (TransformInfoBasic__uget_commonStrings this))
-# jsig TransformInfoBasic__m_override_1__pO i64 i64 -> i64
-fn TransformInfoBasic__m_override_1__pO (this p_hashMap)
+# jsig TransformInfoBasic__m_override_1__pO__xHashMap i64 i64 -> i64
+fn TransformInfoBasic__m_override_1__pO__xHashMap (this p_hashMap)
     returning i64
     let this = (jI this)
     let p_hashMap = (jI p_hashMap)
@@ -95,8 +95,8 @@ fn TransformInfoBasic__m_getObjectConfigInterface_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig TransformInfoBasic__m_setObjectConfigInterface_1__pO i64 i64 -> i64
-fn TransformInfoBasic__m_setObjectConfigInterface_1__pO (this p_transformInfoObjectConfigInterface)
+# jsig TransformInfoBasic__m_setObjectConfigInterface_1__pO__xTransformInfoObjectConfigInterface i64 i64 -> i64
+fn TransformInfoBasic__m_setObjectConfigInterface_1__pO__xTransformInfoObjectConfigInterface (this p_transformInfoObjectConfigInterface)
     returning i64
     let this = (jI this)
     let p_transformInfoObjectConfigInterface = (jI p_transformInfoObjectConfigInterface)
@@ -156,8 +156,8 @@ fn TransformInfoBasic__m_setObjectFile_1__pS (this p_value)
     let p_value = (jI p_value)
     local l_value : i64 = p_value
     return 0:i64
-# jsig TransformInfoBasic__m_setObject_1__pO i64 i64 -> i64
-fn TransformInfoBasic__m_setObject_1__pO (this p_anyType)
+# jsig TransformInfoBasic__m_setObject_1__pO__xAny i64 i64 -> i64
+fn TransformInfoBasic__m_setObject_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)

@@ -149,8 +149,8 @@ fn OpenGLCapabilities__m_requireInitialization_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig OpenGLCapabilities__m_initCapabilities_1__pO i64 i64 -> i64
-fn OpenGLCapabilities__m_initCapabilities_1__pO (this p_gl)
+# jsig OpenGLCapabilities__m_initCapabilities_1__pO__xGL10 i64 i64 -> i64
+fn OpenGLCapabilities__m_initCapabilities_1__pO__xGL10 (this p_gl)
     returning i64
     let this = (jI this)
     let p_gl = (jI p_gl)
@@ -292,7 +292,7 @@ fn OpenGLCapabilities__m_initCapabilities_1__pO (this p_gl)
             break;
         if (jt (jm_isDefault_1__hU (deref l_features) (jgetf_OPENGL_AUTO_SELECT (deref l_openGLFeatureFactory))))
             if (jt (OpenGLCapabilities__uget_vertexBufferObjectSupport this))
-                (jm_setImageFactory_1__hO (deref l_openGLImageSpecificFactory) (OpenGLESGL11VBOImageFactory__new_0))
+                (jm_setImageFactory_1__hO__xOpenGLESGL11VBOImageFactory (deref l_openGLImageSpecificFactory) (OpenGLESGL11VBOImageFactory__new_0))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
@@ -309,7 +309,7 @@ fn OpenGLCapabilities__m_initCapabilities_1__pO (this p_gl)
                 (PreLogUtil__s_put_3__hSOS (jm_toString_0 (deref l_stringBuffer)) this (deref l_METHOD_NAME))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_setImageFactory_1__hO (deref l_openGLImageSpecificFactory) (OpenGLESGL10ImageFactory__new_0))
+                (jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory (deref l_openGLImageSpecificFactory) (OpenGLESGL10ImageFactory__new_0))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
@@ -324,14 +324,14 @@ fn OpenGLCapabilities__m_initCapabilities_1__pO (this p_gl)
             (PreLogUtil__s_put_3__hSOS (jm_toString_0 (deref l_stringBuffer)) this (deref l_METHOD_NAME))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_setImageFactory_1__hO (deref l_openGLImageSpecificFactory) (OpenGLESGL10ImageFactory__new_0))
+            (jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory (deref l_openGLImageSpecificFactory) (OpenGLESGL10ImageFactory__new_0))
             if ((deref jexc) != 0:i64)
                 break;
             _;
         local l_maxTextureSizeArray : i64 = (jr_newArray 1:i64)
         if ((deref jexc) != 0:i64)
             break;
-        (jm_glGetIntegerv_3__hIAI (deref l_gl) (GL10__sget_GL_MAX_TEXTURE_SIZE) (deref l_maxTextureSizeArray) 0:i64)
+        (jm_glGetIntegerv_3__hIAI__xint_intA_int (deref l_gl) (GL10__sget_GL_MAX_TEXTURE_SIZE) (deref l_maxTextureSizeArray) 0:i64)
         if ((deref jexc) != 0:i64)
             break;
         (OpenGLCapabilities__uset_maxTextureSize this (jr_aget (deref l_maxTextureSizeArray) 0:i64))
@@ -352,8 +352,8 @@ fn OpenGLCapabilities__m_initCapabilities_1__pO (this p_gl)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OpenGLCapabilities__m_isExtension_1__pO i64 i64 -> i64
-fn OpenGLCapabilities__m_isExtension_1__pO (this p_gameFeature)
+# jsig OpenGLCapabilities__m_isExtension_1__pO__xOpenGLFeature i64 i64 -> i64
+fn OpenGLCapabilities__m_isExtension_1__pO__xOpenGLFeature (this p_gameFeature)
     returning i64
     let this = (jI this)
     let p_gameFeature = (jI p_gameFeature)
@@ -517,19 +517,19 @@ fn OpenGLCapabilities__m_toString_0 (this)
         local l_tokenizer : i64 = (Tokenizer__new_1 (jgetf_SPACE (deref l_commonSeps)))
         if ((deref jexc) != 0:i64)
             break;
-        local l_list : i64 = (jm_getTokensFromString_2__hSO (deref l_tokenizer) (OpenGLCapabilities__uget_glExtensions this) (BasicArrayListD__new_0))
+        local l_list : i64 = (jm_getTokensFromString_2__hSO__xString_BasicArrayListD (deref l_tokenizer) (OpenGLCapabilities__uget_glExtensions this) (BasicArrayListD__new_0))
         if ((deref jexc) != 0:i64)
             break;
         local l_size : i64 = (jm_size_0 (deref l_list))
         if ((deref jexc) != 0:i64)
             break;
         local l_index : i64 = 0:i64
-        local jfirst_N79144 : bool = true
+        local jfirst_N80327 : bool = true
         loop ()
-            if (not (deref jfirst_N79144))
+            if (not (deref jfirst_N80327))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N79144 = false
+            jfirst_N80327 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             (jm_append_1__hS (deref l_stringBuffer) (jgetf_NEW_LINE (deref l_commonSeps)))

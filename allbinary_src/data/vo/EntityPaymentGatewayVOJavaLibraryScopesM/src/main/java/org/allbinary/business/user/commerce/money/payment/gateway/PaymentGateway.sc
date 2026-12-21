@@ -40,7 +40,7 @@ fn PaymentGateway__init_1 (this p_hashMap)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (PaymentGateway__initFields this)
-    (jm_getFormData_1__hO this (deref l_hashMap))
+    (jm_getFormData_1__hO__xHashMap this (deref l_hashMap))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -54,8 +54,8 @@ fn PaymentGateway__new_1 (p_hashMap)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PaymentGateway__m_getFormData_1__pO i64 i64 -> i64
-fn PaymentGateway__m_getFormData_1__pO (this p_hashMap)
+# jsig PaymentGateway__m_getFormData_1__pO__xHashMap i64 i64 -> i64
+fn PaymentGateway__m_getFormData_1__pO__xHashMap (this p_hashMap)
     returning i64
     let this = (jI this)
     let p_hashMap = (jI p_hashMap)
@@ -70,22 +70,22 @@ fn PaymentGateway__m_getFormData_1__pO (this p_hashMap)
     (PaymentGateway__uset_name this (jm_get_1__hS (deref l_hashMap) (jm_toString_0 (PaymentGatewayData__sget_NAME))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (PaymentGateway__uset_enable this (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_hashMap) (jm_toString_0 (jgetf_ENABLE (EntryData__s_getInstance_0))))))
+    (PaymentGateway__uset_enable this (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_hashMap) (jm_toString_0 (jgetf_ENABLE (EntryData__s_getInstance_0))))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (PaymentGateway__uset_paymentMethod this (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_hashMap) (jm_toString_0 (PaymentData__sget_METHOD)))))
+    (PaymentGateway__uset_paymentMethod this (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_hashMap) (jm_toString_0 (PaymentData__sget_METHOD)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (PaymentGateway__uset_mode this (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_hashMap) (jm_toString_0 (PaymentGatewayData__sget_MODE)))))
+    (PaymentGateway__uset_mode this (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_hashMap) (jm_toString_0 (PaymentGatewayData__sget_MODE)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (PaymentGateway__uset_testProtocol this (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_hashMap) (jm_toString_0 (PaymentGatewayData__sget_TESTPROTOCOL)))))
+    (PaymentGateway__uset_testProtocol this (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_hashMap) (jm_toString_0 (PaymentGatewayData__sget_TESTPROTOCOL)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (PaymentGateway__uset_testServer this (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_hashMap) (jm_toString_0 (PaymentGatewayData__sget_TESTSERVER)))))
+    (PaymentGateway__uset_testServer this (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_hashMap) (jm_toString_0 (PaymentGatewayData__sget_TESTSERVER)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (PaymentGateway__uset_testPort this (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_hashMap) (jm_toString_0 (PaymentGatewayData__sget_TESTPORT)))))
+    (PaymentGateway__uset_testPort this (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_hashMap) (jm_toString_0 (PaymentGatewayData__sget_TESTPORT)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (PaymentGateway__uset_testPath this (jm_get_1__hS (deref l_hashMap) (jm_toString_0 (PaymentGatewayData__sget_TESTPATH))))

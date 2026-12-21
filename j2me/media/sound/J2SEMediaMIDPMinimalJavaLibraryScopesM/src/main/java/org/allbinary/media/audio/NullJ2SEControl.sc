@@ -14,7 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.media.audio
-# jclass NullJ2SEControl extends Control
+# jclass NullJ2SEControl extends SoundControl
 global NullJ2SEControl__sinit = 0:i64
 # jsig NullJ2SEControl__clinit -> i64
 fn NullJ2SEControl__clinit ()
@@ -22,7 +22,7 @@ fn NullJ2SEControl__clinit ()
     if ((deref NullJ2SEControl__sinit) != 0:i64)
         return 0:i64
     NullJ2SEControl__sinit = 1:i64
-    (Control__clinit)
+    (SoundControl__clinit)
     return 0:i64
 # jsig NullJ2SEControl__initFields i64 -> i64
 fn NullJ2SEControl__initFields (this)
@@ -35,7 +35,7 @@ fn NullJ2SEControl__init_1 (this p_type)
     let this = (jI this)
     let p_type = (jI p_type)
     local l_type : i64 = p_type
-    (Control__init_1 this (deref l_type))
+    (SoundControl__init_1 this (deref l_type))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (NullJ2SEControl__initFields this)

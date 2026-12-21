@@ -46,8 +46,8 @@ fn RTSLayerFormFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig RTSLayerFormFactory__m_getInstance_1__pO i64 i64 -> i64
-fn RTSLayerFormFactory__m_getInstance_1__pO (this p_rtsLayer)
+# jsig RTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer i64 i64 -> i64
+fn RTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer (this p_rtsLayer)
     returning i64
     let this = (jI this)
     let p_rtsLayer = (jI p_rtsLayer)

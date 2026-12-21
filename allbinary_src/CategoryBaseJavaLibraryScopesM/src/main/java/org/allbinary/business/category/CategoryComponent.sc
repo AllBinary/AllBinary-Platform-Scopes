@@ -69,8 +69,8 @@ fn CategoryComponent__m_getTransformInfoInterface_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig CategoryComponent__m_setTransformDocumentInterface_1__pO i64 i64 -> i64
-fn CategoryComponent__m_setTransformDocumentInterface_1__pO (this p_viewDocumentInterface)
+# jsig CategoryComponent__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface i64 i64 -> i64
+fn CategoryComponent__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface (this p_viewDocumentInterface)
     returning i64
     let this = (jI this)
     let p_viewDocumentInterface = (jI p_viewDocumentInterface)
@@ -83,7 +83,7 @@ fn CategoryComponent__m_toXmlDoc_0 (this)
     local l_document : i64 = (DomDocumentHelper__s_create_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hU (deref l_document) (jm_toXmlNode_1__hO (CategoryView__new_1 (jm_getCategoryInterface_0 this)) (deref l_document)))
+    (jm_appendChild_1__hU (deref l_document) (jm_toXmlNode_1__hO__xDocument (CategoryView__new_1 (jm_getCategoryInterface_0 this)) (deref l_document)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_document)

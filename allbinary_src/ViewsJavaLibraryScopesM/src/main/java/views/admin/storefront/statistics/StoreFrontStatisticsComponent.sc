@@ -64,7 +64,7 @@ fn StoreFrontStatisticsComponent__new_1 (p_transformInfoInterface)
 fn StoreFrontStatisticsComponent__m_addDomNodeInterfaces_0 (this)
     returning i64
     let this = (jI this)
-    (jm_addDomNodeInterface_1__hO this (StoreFrontStatisticsComponent__uget_domNodeInterface this))
+    (jm_addDomNodeInterface_1__hO__xDomNodeInterface this (StoreFrontStatisticsComponent__uget_domNodeInterface this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

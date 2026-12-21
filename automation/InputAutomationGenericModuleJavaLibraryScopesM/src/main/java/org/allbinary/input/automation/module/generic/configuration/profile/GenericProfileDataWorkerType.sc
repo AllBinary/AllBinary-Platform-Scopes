@@ -140,13 +140,13 @@ fn GenericProfileDataWorkerType__m_setName_1__pS (this p_name)
     local l_name : i64 = p_name
     (GenericProfileDataWorkerType__uset_name this (deref l_name))
     return 0:i64
-# jsig GenericProfileDataWorkerType__m_toXmlNode_1__pO i64 i64 -> i64
-fn GenericProfileDataWorkerType__m_toXmlNode_1__pO (this p_document)
+# jsig GenericProfileDataWorkerType__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn GenericProfileDataWorkerType__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
     local l_document : i64 = p_document
-    local l_node : i64 = (ModDomHelper__s_createTextNode_3__hOSS (deref l_document) (GenericProfileDataWorkerData__sget_NAME) (GenericProfileDataWorkerType__uget_name this))
+    local l_node : i64 = (ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String (deref l_document) (GenericProfileDataWorkerData__sget_NAME) (GenericProfileDataWorkerType__uget_name this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_node)
@@ -161,7 +161,7 @@ fn GenericProfileDataWorkerType__s_getInstance_1__pO (p_node)
     let p_node = (jI p_node)
     (GenericProfileDataWorkerType__clinit)
     local l_node : i64 = p_node
-    local l_name : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_node))
+    local l_name : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_node))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jm_get_1__hS (GenericProfileDataWorkerType__sget_hashMap) (deref l_name))

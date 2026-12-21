@@ -46,8 +46,8 @@ fn DemoSetup__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig DemoSetup__m_init_1__pO i64 i64 -> i64
-fn DemoSetup__m_init_1__pO (this p_gameMidlet)
+# jsig DemoSetup__m_init_1__pO__xGameMidlet i64 i64 -> i64
+fn DemoSetup__m_init_1__pO__xGameMidlet (this p_gameMidlet)
     returning i64
     let this = (jI this)
     let p_gameMidlet = (jI p_gameMidlet)

@@ -52,8 +52,8 @@ fn CollisionHelper__new_1 (p_sourceLayerInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CollisionHelper__m_isCollidable_1__pO i64 i64 -> i64
-fn CollisionHelper__m_isCollidable_1__pO (this p_layerInterface)
+# jsig CollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer i64 i64 -> i64
+fn CollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer (this p_layerInterface)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)
@@ -64,8 +64,8 @@ fn CollisionHelper__m_getOwnerLayerInterface_0 (this)
     returning i64
     let this = (jI this)
     return (CollisionHelper__uget_sourceLayerInterface this)
-# jsig CollisionHelper__m_setOwnerLayerInterface_1__pO i64 i64 -> i64
-fn CollisionHelper__m_setOwnerLayerInterface_1__pO (this p_sourceLayerInterface)
+# jsig CollisionHelper__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer i64 i64 -> i64
+fn CollisionHelper__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer (this p_sourceLayerInterface)
     returning i64
     let this = (jI this)
     let p_sourceLayerInterface = (jI p_sourceLayerInterface)

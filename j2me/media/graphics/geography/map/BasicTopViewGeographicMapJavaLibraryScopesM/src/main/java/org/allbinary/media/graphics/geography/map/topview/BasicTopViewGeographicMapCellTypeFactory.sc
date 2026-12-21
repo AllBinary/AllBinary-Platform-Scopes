@@ -75,7 +75,7 @@ fn BasicTopViewGeographicMapCellTypeFactory__init_2 (this p_tileTypeToTileIdsMap
     local l_STAIRS_UP_CELL_TYPE : i64 = (deref l_BLOCK_CELL_TYPE)
     local l_STAIRS_DOWN_CELL_TYPE : i64 = (deref l_BLOCK_CELL_TYPE)
     local l_OTHER_CELL_TYPE : i64 = (deref l_BLOCK_CELL_TYPE)
-    local l_keyArray : i64 = (jm_getKeysAsArray_1__hO (HashtableUtil__s_getInstance_0) (deref l_tileTypeToTileIdsMap))
+    local l_keyArray : i64 = (jm_getKeysAsArray_1__hO__xABHashtable (HashtableUtil__s_getInstance_0) (deref l_tileTypeToTileIdsMap))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_size : i64 = (jr_alen (deref l_keyArray))
@@ -83,12 +83,12 @@ fn BasicTopViewGeographicMapCellTypeFactory__init_2 (this p_tileTypeToTileIdsMap
     local l_key : i64 = 0:i64
     local l_basicPlatormGeographicMapCellType : i64 = 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N69310 : bool = true
+    local jfirst_N69353 : bool = true
     loop ()
-        if (not (deref jfirst_N69310))
+        if (not (deref jfirst_N69353))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N69310 = false
+        jfirst_N69353 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_key = (jr_aget (deref l_keyArray) (deref l_index))
@@ -204,13 +204,13 @@ fn BasicTopViewGeographicMapCellTypeFactory__m_getEmptyType_0 (this)
     returning i64
     let this = (jI this)
     return (jr_aget (jm_getTypes_0 (BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE this)) 0:i64)
-# jsig BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO i64 i64 -> i64
-fn BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO (this p_cellType)
+# jsig BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType i64 i64 -> i64
+fn BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType (this p_cellType)
     returning i64
     let this = (jI this)
     let p_cellType = (jI p_cellType)
     local l_cellType : i64 = p_cellType
-    if (jt (jm_isType_1__hO (BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE this) (deref l_cellType)))
+    if (jt (jm_isType_1__hO__xGeographicMapCellType (BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE this) (deref l_cellType)))
         return 1:i64
     return 0:i64
 # jsig BasicTopViewGeographicMapCellTypeFactory__m_toString_0 i64 -> i64

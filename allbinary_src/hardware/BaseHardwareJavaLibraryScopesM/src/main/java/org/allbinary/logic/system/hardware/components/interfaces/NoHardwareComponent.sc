@@ -65,8 +65,8 @@ fn NoHardwareComponent__s_getInstance_0 ()
     returning i64
     (NoHardwareComponent__clinit)
     return (NoHardwareComponent__sget_instance)
-# jsig NoHardwareComponent__m_compareTo_1__pO i64 i64 -> i64
-fn NoHardwareComponent__m_compareTo_1__pO (this p_componentInterface)
+# jsig NoHardwareComponent__m_compareTo_1__pO__xHardwareComponentInterface i64 i64 -> i64
+fn NoHardwareComponent__m_compareTo_1__pO__xHardwareComponentInterface (this p_componentInterface)
     returning i64
     let this = (jI this)
     let p_componentInterface = (jI p_componentInterface)

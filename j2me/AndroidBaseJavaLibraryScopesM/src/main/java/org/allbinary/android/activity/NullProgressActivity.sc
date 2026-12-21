@@ -60,8 +60,8 @@ fn NullProgressActivity__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig NullProgressActivity__m_runOnUiThread_1__pO i64 i64 -> i64
-fn NullProgressActivity__m_runOnUiThread_1__pO (this p_action)
+# jsig NullProgressActivity__m_runOnUiThread_1__pO__xRunnable i64 i64 -> i64
+fn NullProgressActivity__m_runOnUiThread_1__pO__xRunnable (this p_action)
     returning i64
     let this = (jI this)
     let p_action = (jI p_action)

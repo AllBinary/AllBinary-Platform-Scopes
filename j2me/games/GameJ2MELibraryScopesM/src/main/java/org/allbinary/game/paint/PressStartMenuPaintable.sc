@@ -83,8 +83,8 @@ fn PressStartMenuPaintable__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PressStartMenuPaintable__m_updateMeasurement_1__pO i64 i64 -> i64
-fn PressStartMenuPaintable__m_updateMeasurement_1__pO (this p_graphics)
+# jsig PressStartMenuPaintable__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn PressStartMenuPaintable__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -95,15 +95,15 @@ fn PressStartMenuPaintable__m_updateMeasurement_1__pO (this p_graphics)
     (PressStartMenuPaintable__uset_beginWidth this (jishr (jm_stringWidth_1__hS (jm_getFont_0 (deref l_graphics)) (PressStartMenuPaintable__uget_startString this)) 1:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (PressStartMenuPaintable__uset_line this (ji ((ji (4:i64 * (MyFontProcessor__s_defaultCharWidth_1__hO (deref l_font)))) + (jishr (jm_getHeight_0 (deref l_font)) 1:i64))))
+    (PressStartMenuPaintable__uset_line this (ji ((ji (4:i64 * (MyFontProcessor__s_defaultCharWidth_1__hO__xFont (deref l_font)))) + (jishr (jm_getHeight_0 (deref l_font)) 1:i64))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (PressStartMenuPaintable__uset_myFontProcessor this (MyFontProcessor__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PressStartMenuPaintable__m_paint_1__pO i64 i64 -> i64
-fn PressStartMenuPaintable__m_paint_1__pO (this p_graphics)
+# jsig PressStartMenuPaintable__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn PressStartMenuPaintable__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -121,7 +121,7 @@ fn PressStartMenuPaintable__m_paint_1__pO (this p_graphics)
             _;
         _;
     if (jt (jm_isFlash_0 this))
-        (jm_process_1__hO (PressStartMenuPaintable__uget_myFontProcessor this) (deref l_graphics))
+        (jm_process_1__hO__xGraphics (PressStartMenuPaintable__uget_myFontProcessor this) (deref l_graphics))
         if ((deref jexc) != 0:i64)
             return 0:i64
         (jm_drawString_4__hSIII (deref l_graphics) (PressStartMenuPaintable__uget_startString this) (ji ((jm_getLastHalfWidth_0 (PressStartMenuPaintable__uget_displayInfo this)) - (PressStartMenuPaintable__uget_beginWidth this))) (ji ((jm_getLastHeight_0 (PressStartMenuPaintable__uget_displayInfo this)) - (PressStartMenuPaintable__uget_line this))) (PressStartMenuPaintable__uget_anchor this))

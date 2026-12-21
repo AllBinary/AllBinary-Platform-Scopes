@@ -168,12 +168,12 @@ fn LoggingInitInfo__s_getTypeList_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N67701 : bool = true
+    local jfirst_N67803 : bool = true
     loop ()
-        if (not (deref jfirst_N67701))
+        if (not (deref jfirst_N67803))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N67701 = false
+        jfirst_N67803 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_logConfigInfo : i64 = (jr_aget (jgetf_objectArray (LoggingInitInfo__sget_logConfigInfoList)) (deref l_index))
@@ -183,7 +183,7 @@ fn LoggingInitInfo__s_getTypeList_0 ()
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_isEnabled_0 (deref l_logConfigInfo)))
-            (jm_addAllList_1__hO (deref l_allLogTypeVector) (deref l_logTypeVector))
+            (jm_addAllList_1__hO__xBasicArrayList (deref l_allLogTypeVector) (deref l_logTypeVector))
             if ((deref jexc) != 0:i64)
                 break;
             _;

@@ -91,13 +91,13 @@ fn RaceTrackAdjacentDropLayerFactory__m_getRandomInstance_0 (this)
     returning i64
     let this = (jI this)
     return (jm_getRandom_1__hO (RaceTrackAdjacentDropLayerFactory__uget_basicArrayListUtil this) (RaceTrackAdjacentDropLayerFactory__uget_list this))
-# jsig RaceTrackAdjacentDropLayerFactory__m_add_1__pO i64 i64 -> i64
-fn RaceTrackAdjacentDropLayerFactory__m_add_1__pO (this p_layerInterfaceFactoryInterface)
+# jsig RaceTrackAdjacentDropLayerFactory__m_add_1__pO__xLayerInterfaceFactoryInterface i64 i64 -> i64
+fn RaceTrackAdjacentDropLayerFactory__m_add_1__pO__xLayerInterfaceFactoryInterface (this p_layerInterfaceFactoryInterface)
     returning i64
     let this = (jI this)
     let p_layerInterfaceFactoryInterface = (jI p_layerInterfaceFactoryInterface)
     local l_layerInterfaceFactoryInterface : i64 = p_layerInterfaceFactoryInterface
-    (jm_add_1__hO (RaceTrackAdjacentDropLayerFactory__uget_list this) (deref l_layerInterfaceFactoryInterface))
+    (jm_add_1__hO__xLayerInterfaceFactoryInterface (RaceTrackAdjacentDropLayerFactory__uget_list this) (deref l_layerInterfaceFactoryInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

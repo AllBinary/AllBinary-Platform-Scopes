@@ -75,8 +75,8 @@ fn RTSLayerEvent__m_getRtsLayer_0 (this)
     returning i64
     let this = (jI this)
     return (RTSLayerEvent__uget_rtsLayer this)
-# jsig RTSLayerEvent__m_setRtsLayer_1__pO i64 i64 -> i64
-fn RTSLayerEvent__m_setRtsLayer_1__pO (this p_rtsLayer)
+# jsig RTSLayerEvent__m_setRtsLayer_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn RTSLayerEvent__m_setRtsLayer_1__pO__xPathFindingLayerInterface (this p_rtsLayer)
     returning i64
     let this = (jI this)
     let p_rtsLayer = (jI p_rtsLayer)

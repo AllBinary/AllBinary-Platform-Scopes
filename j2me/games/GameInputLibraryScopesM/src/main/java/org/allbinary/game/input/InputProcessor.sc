@@ -59,8 +59,8 @@ fn InputProcessor__m_keyPressedByDevice_2__pII (this p_keyCode p_deviceId)
     local l_keyCode : i64 = p_keyCode
     local l_deviceId : i64 = p_deviceId
     return 0:i64
-# jsig InputProcessor__m_keyReleasedByDevice_3__pOII i64 i64 i64 i64 -> i64
-fn InputProcessor__m_keyReleasedByDevice_3__pOII (this p_canvas p_keyCode p_deviceId)
+# jsig InputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int i64 i64 i64 i64 -> i64
+fn InputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int (this p_canvas p_keyCode p_deviceId)
     returning i64
     let this = (jI this)
     let p_canvas = (jI p_canvas)

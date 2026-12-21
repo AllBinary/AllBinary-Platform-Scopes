@@ -57,8 +57,8 @@ fn RemoteHighScoresSubmissionProcessor__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig RemoteHighScoresSubmissionProcessor__m_process_3__pOOO i64 i64 i64 i64 -> i64
-fn RemoteHighScoresSubmissionProcessor__m_process_3__pOOO (this p_remoteHighScores p_abeClientInformation p_highScore)
+# jsig RemoteHighScoresSubmissionProcessor__m_process_3__pOOO__xRemoteHighScores_AbeClientInformationInterface_HighScore i64 i64 i64 i64 -> i64
+fn RemoteHighScoresSubmissionProcessor__m_process_3__pOOO__xRemoteHighScores_AbeClientInformationInterface_HighScore (this p_remoteHighScores p_abeClientInformation p_highScore)
     returning i64
     let this = (jI this)
     let p_remoteHighScores = (jI p_remoteHighScores)
@@ -108,7 +108,7 @@ fn RemoteHighScoresSubmissionProcessor__m_process_3__pOOO (this p_remoteHighScor
             local l_resultHashtable : i64 = (jm_get_2__hOO (XmlRpcRemoteHighScoresClient__new_3 (deref l_abeClientInformation) (jr_str "highscoresubmissionservicessl.php") (jr_str "HighScoreSubmissionService.process")) (deref l_hashtable) (RemoteHighScoresSubmissionProcessor__uget_noCrypt this))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_update_1__hO (deref l_remoteHighScores) (deref l_resultHashtable))
+            (jm_update_1__hO__xABHashtable (deref l_remoteHighScores) (deref l_resultHashtable))
             if ((deref jexc) != 0:i64)
                 break;
             _;

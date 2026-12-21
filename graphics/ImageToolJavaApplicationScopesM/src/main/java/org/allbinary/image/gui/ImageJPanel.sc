@@ -70,8 +70,8 @@ fn ImageJPanel__new_1 (p_bufferedImage)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageJPanel__m_paint_1__pO i64 i64 -> i64
-fn ImageJPanel__m_paint_1__pO (this p_graphics)
+# jsig ImageJPanel__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn ImageJPanel__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -93,7 +93,7 @@ fn ImageJPanel__m_initComponents_0 (this)
     local l_layout : i64 = (GroupLayout__new_1 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO this (deref l_layout))
+    (jm_setLayout_1__hO__xGroupLayout this (deref l_layout))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setHorizontalGroup_1__hU (deref l_layout) (jm_addGap_3__hIII (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_LEADING (GroupLayout__sget_Alignment))) 0:i64 400:i64 (Short__sget_MAX_VALUE)))

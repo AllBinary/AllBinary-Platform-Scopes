@@ -84,8 +84,8 @@ fn ExceptionUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ExceptionUtil__m_getStackTrace_1__pO i64 i64 -> i64
-fn ExceptionUtil__m_getStackTrace_1__pO (this p_e)
+# jsig ExceptionUtil__m_getStackTrace_1__pO__xThrowable i64 i64 -> i64
+fn ExceptionUtil__m_getStackTrace_1__pO__xThrowable (this p_e)
     returning i64
     let this = (jI this)
     let p_e = (jI p_e)
@@ -97,7 +97,7 @@ fn ExceptionUtil__m_getStackTrace_1__pO (this p_e)
         local l_printStream : i64 = (PrintStream__new_1 (deref l_byteArrayOutputStream))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_printStackTrace_1__hO (deref l_e) (deref l_printStream))
+        (jm_printStackTrace_1__hO__xPrintStream (deref l_e) (deref l_printStream))
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_output : i64 = (jm_toString_0 (deref l_byteArrayOutputStream))

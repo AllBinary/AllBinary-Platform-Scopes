@@ -69,21 +69,21 @@ fn RemoveActionScriptItemJPanel__m_initComponents_0 (this)
     (RemoveActionScriptItemJPanel__uset_removeJButton this (JButton__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (RemoveActionScriptItemJPanel__u_setLayout_1__hO this (GridLayout__new_0))
+    (RemoveActionScriptItemJPanel__u_setLayout_1__hO__xGridLayout this (GridLayout__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (RemoveActionScriptItemJPanel__uget_removeJButton this) (jr_str "Remove"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (RemoveActionScriptItemJPanel__uget_removeJButton this) (RemoveActionScriptItemJPanel_1__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (RemoveActionScriptItemJPanel__uget_removeJButton this) (RemoveActionScriptItemJPanel_1__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (RemoveActionScriptItemJPanel__u_add_1__hO this (RemoveActionScriptItemJPanel__uget_removeJButton this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RemoveActionScriptItemJPanel__m_removeJButtonActionPerformed_1__pO i64 i64 -> i64
-fn RemoveActionScriptItemJPanel__m_removeJButtonActionPerformed_1__pO (this p_evt)
+# jsig RemoveActionScriptItemJPanel__m_removeJButtonActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn RemoveActionScriptItemJPanel__m_removeJButtonActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -128,13 +128,13 @@ fn RemoveActionScriptItemJPanel_1__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig RemoveActionScriptItemJPanel_1__m_actionPerformed_1__pO i64 i64 -> i64
-fn RemoveActionScriptItemJPanel_1__m_actionPerformed_1__pO (this p_evt)
+# jsig RemoveActionScriptItemJPanel_1__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn RemoveActionScriptItemJPanel_1__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (RemoveActionScriptItemJPanel_1__u_removeJButtonActionPerformed_1__hU this (deref l_evt))
+    (RemoveActionScriptItemJPanel_1__u_removeJButtonActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

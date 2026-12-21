@@ -380,7 +380,7 @@ fn FileLog__s_put_4__pSOSO (p_specialMessage p_anyType p_functionName p_exceptio
             if ((deref jexc) != 0:i64)
                 break;
             _;
-        local l_message : i64 = (jm_get_4__hSSSO (LogFormatUtil__s_getInstance_0) (deref l_className) (deref l_functionName) (deref l_specialMessage) (deref l_exception))
+        local l_message : i64 = (jm_get_4__hSSSO__xString_String_String_Throwable (LogFormatUtil__s_getInstance_0) (deref l_className) (deref l_functionName) (deref l_specialMessage) (deref l_exception))
         if ((deref jexc) != 0:i64)
             break;
         (jm_write_3__hSII (FileLog__sget_fileOut) (deref l_message) 0:i64 (jm_length_0 (deref l_message)))
@@ -448,7 +448,7 @@ fn FileLog__s_put_4__pSSSO (p_specialMessage p_className p_functionName p_except
             if ((deref jexc) != 0:i64)
                 break;
             _;
-        local l_message : i64 = (jm_get_4__hSSSO (LogFormatUtil__s_getInstance_0) (deref l_className) (deref l_functionName) (deref l_specialMessage) (deref l_exception))
+        local l_message : i64 = (jm_get_4__hSSSO__xString_String_String_Exception (LogFormatUtil__s_getInstance_0) (deref l_className) (deref l_functionName) (deref l_specialMessage) (deref l_exception))
         if ((deref jexc) != 0:i64)
             break;
         (jm_write_3__hSII (FileLog__sget_fileOut) (deref l_message) 0:i64 (jm_length_0 (deref l_message)))

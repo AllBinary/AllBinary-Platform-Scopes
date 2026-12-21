@@ -93,7 +93,7 @@ fn LogoValidation__init_b_1 (this p_hashMap)
         return 0:i64
     (LogoValidation__initFields this)
     (LogoValidation__uset_isFile this 1:i64)
-    (jm_getFormData_1__hO this (deref l_hashMap))
+    (jm_getFormData_1__hO__xHashMap this (deref l_hashMap))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -107,8 +107,8 @@ fn LogoValidation__new_b_1 (p_hashMap)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig LogoValidation__m_getFormData_1__pO i64 i64 -> i64
-fn LogoValidation__m_getFormData_1__pO (this p_hashMap)
+# jsig LogoValidation__m_getFormData_1__pO__xHashMap i64 i64 -> i64
+fn LogoValidation__m_getFormData_1__pO__xHashMap (this p_hashMap)
     returning i64
     let this = (jI this)
     let p_hashMap = (jI p_hashMap)
@@ -231,8 +231,8 @@ fn LogoValidation__m_toValidationInfoDoc_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig LogoValidation__m_toValidationInfoNode_1__pO i64 i64 -> i64
-fn LogoValidation__m_toValidationInfoNode_1__pO (this p_document)
+# jsig LogoValidation__m_toValidationInfoNode_1__pO__xDocument i64 i64 -> i64
+fn LogoValidation__m_toValidationInfoNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -268,8 +268,8 @@ fn LogoValidation__m_toHashMap_0 (this)
             return 0:i64
         _;
     return (deref l_hashMap)
-# jsig LogoValidation__m_toXmlNode_1__pO i64 i64 -> i64
-fn LogoValidation__m_toXmlNode_1__pO (this p_document)
+# jsig LogoValidation__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn LogoValidation__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -277,7 +277,7 @@ fn LogoValidation__m_toXmlNode_1__pO (this p_document)
     local l_hashMap : i64 = (jm_toHashMap_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (ModDomHelper__s_createNameValueNodes_3__hOSO (deref l_document) (jgetf_NAME (LogoData__s_getInstance_0)) (deref l_hashMap))
+    return (ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap (deref l_document) (jgetf_NAME (LogoData__s_getInstance_0)) (deref l_hashMap))
 # jsig LogoValidation__m_processLogoFile_0 i64 -> i64
 fn LogoValidation__m_processLogoFile_0 (this)
     returning i64

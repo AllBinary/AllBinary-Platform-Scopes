@@ -70,8 +70,8 @@ fn ImageAnalysis__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageAnalysis__m_process_2__pAO i64 i64 i64 -> i64
-fn ImageAnalysis__m_process_2__pAO (this p_bufferedImageArray p_colorRangeInterface)
+# jsig ImageAnalysis__m_process_2__pAO__xBufferedImageA_ColorRangeInterface i64 i64 i64 -> i64
+fn ImageAnalysis__m_process_2__pAO__xBufferedImageA_ColorRangeInterface (this p_bufferedImageArray p_colorRangeInterface)
     returning i64
     let this = (jI this)
     let p_bufferedImageArray = (jI p_bufferedImageArray)
@@ -138,13 +138,13 @@ fn ImageAnalysis__s_process_2__pOO (p_bufferedImage p_colorRangeInterface)
             local l_keyInteger : i64 = (Integer__s_valueOf_1__hU (jm_getRGB_2__hII (deref l_bufferedImage) (deref l_indexX) (deref l_indexY)))
             if ((deref jexc) != 0:i64)
                 break;
-            local l_colorCacheable : i64 = (jm_get_1__hO (ColorCacheFactory__s_getInstance_0) (deref l_keyInteger))
+            local l_colorCacheable : i64 = (jm_get_1__hO__xInteger (ColorCacheFactory__s_getInstance_0) (deref l_keyInteger))
             if ((deref jexc) != 0:i64)
                 break;
             local l_color : i64 = (jm_getColor_0 (deref l_colorCacheable))
             if ((deref jexc) != 0:i64)
                 break;
-            (ImageAnalysis__s_processColorRangeResults_3__hOOO (deref l_imageAnalysisResults) (deref l_colorRangeInterface) (deref l_color))
+            (ImageAnalysis__s_processColorRangeResults_3__hOOO__xImageAnalysisResults_ColorRangeInterface_Color (deref l_imageAnalysisResults) (deref l_colorRangeInterface) (deref l_color))
             if ((deref jexc) != 0:i64)
                 break;
             (ImageAnalysis__s_processImageColorResults_3__hUOO (jm_getImageColorResults_0 (deref l_imageAnalysisResults)) (deref l_colorRangeInterface) (deref l_color))
@@ -191,7 +191,7 @@ fn ImageAnalysis__s_processColorRangeResults_3__pOOO (p_imageAnalysisResults p_c
     local l_imageAnalysisResults : i64 = p_imageAnalysisResults
     local l_colorRangeInterface : i64 = p_colorRangeInterface
     local l_color : i64 = p_color
-    if (jt (jm_isInRange_1__hO (deref l_colorRangeInterface) (deref l_color)))
+    if (jt (jm_isInRange_1__hO__xColor (deref l_colorRangeInterface) (deref l_color)))
         (jm_addMatchingPixelsChecked_0 (jm_getImageColorRangeResults_0 (deref l_imageAnalysisResults)))
         if ((deref jexc) != 0:i64)
             return 0:i64

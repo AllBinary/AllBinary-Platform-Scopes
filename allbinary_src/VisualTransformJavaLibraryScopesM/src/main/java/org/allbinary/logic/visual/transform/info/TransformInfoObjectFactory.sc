@@ -70,8 +70,8 @@ fn TransformInfoObjectFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TransformInfoObjectFactory__m_getInstance_2__pOO i64 i64 i64 -> i64
-fn TransformInfoObjectFactory__m_getInstance_2__pOO (this p_abeClientInformation p_transformInfoInterface)
+# jsig TransformInfoObjectFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface i64 i64 i64 -> i64
+fn TransformInfoObjectFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface (this p_abeClientInformation p_transformInfoInterface)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -99,7 +99,7 @@ fn TransformInfoObjectFactory__m_getInstance_2__pOO (this p_abeClientInformation
         (jr_aset (deref l_params) 0:i64 (deref l_transformInfoInterface))
         if ((deref jexc) != 0:i64)
             break;
-        local l_anyType : i64 = (jm_getInstance_4__hOSAA (AbeFactory__s_getInstance_0) (deref l_abeClientInformation) (jm_getObjectFile_0 (deref l_transformInfoInterface)) (deref l_classes) (deref l_params))
+        local l_anyType : i64 = (jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA (AbeFactory__s_getInstance_0) (deref l_abeClientInformation) (jm_getObjectFile_0 (deref l_transformInfoInterface)) (deref l_classes) (deref l_params))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_anyType) == 0:i64)))

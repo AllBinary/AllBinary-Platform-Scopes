@@ -71,7 +71,7 @@ fn CssProperty__init_b_1 (this p_node)
     local l_propertyNode : i64 = (DomSearchHelper__s_getNode_2__hSU (DomData__sget_VALUE) (jm_getChildNodes_0 (deref l_node)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (CssProperty__uset_propertyName this (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_propertyNode)))
+    (CssProperty__uset_propertyName this (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_propertyNode)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_STYLE (LogConfigTypeFactory__s_getInstance_0))))
@@ -79,7 +79,7 @@ fn CssProperty__init_b_1 (this p_node)
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    local l_propertyValuesNode : i64 = (DomSearchHelper__s_getNode_2__hUU (jgetf_VALUES (CssPropertyData__s_getInstance_0)) (jm_getChildNodes_0 (deref l_node)))
+    local l_propertyValuesNode : i64 = (DomSearchHelper__s_getNode_2__hSU (jgetf_VALUES (CssPropertyData__s_getInstance_0)) (jm_getChildNodes_0 (deref l_node)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (CssProperty__uset_cssPropertyValues this (CssPropertyValues__new_1 (deref l_propertyValuesNode)))
@@ -112,8 +112,8 @@ fn CssProperty__m_toHashMap_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_hashMap)
-# jsig CssProperty__m_toXmlNode_1__pO i64 i64 -> i64
-fn CssProperty__m_toXmlNode_1__pO (this p_document)
+# jsig CssProperty__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn CssProperty__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -126,10 +126,10 @@ fn CssProperty__m_toXmlNode_1__pO (this p_document)
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    local l_node : i64 = (ModDomHelper__s_createNameValueNodes_3__hOSS (deref l_document) (jgetf_NAME (CssPropertyData__s_getInstance_0)) (CssProperty__uget_propertyName this))
+    local l_node : i64 = (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String (deref l_document) (jgetf_NAME (CssPropertyData__s_getInstance_0)) (CssProperty__uget_propertyName this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO (CssProperty__uget_cssPropertyValues this) (deref l_document)))
+    (jm_appendChild_1__hU (deref l_node) (jm_toXmlNode_1__hO__xDocument (CssProperty__uget_cssPropertyValues this) (deref l_document)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_node)

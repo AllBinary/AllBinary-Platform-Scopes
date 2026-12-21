@@ -50,11 +50,11 @@ fn AbFileUpload__new_1 (p_fileItemFactory)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AbFileUpload__m_getItemIterator_1__pO i64 i64 -> i64
-fn AbFileUpload__m_getItemIterator_1__pO (this p_request)
+# jsig AbFileUpload__m_getItemIterator_1__pO__xHttpServletRequest i64 i64 -> i64
+fn AbFileUpload__m_getItemIterator_1__pO__xHttpServletRequest (this p_request)
     returning i64
     let this = (jI this)
     let p_request = (jI p_request)
     local l_request : i64 = p_request
-    return (FileUpload__m_getItemIterator_1__hO this (ServletRequestContext__new_1 (deref l_request)))
+    return (FileUpload__m_getItemIterator_1__hO__xServletRequestContext this (ServletRequestContext__new_1 (deref l_request)))
 

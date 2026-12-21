@@ -42,10 +42,10 @@ fn ImageUnifierCell__init_2 (this p_width p_height)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (ImageUnifierCell__initFields this)
-    (jm_setWidth_1__hO this (deref l_width))
+    (jm_setWidth_1__hO__xInteger this (deref l_width))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setHeight_1__hO this (deref l_height))
+    (jm_setHeight_1__hO__xInteger this (deref l_height))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -65,8 +65,8 @@ fn ImageUnifierCell__m_getWidth_0 (this)
     returning i64
     let this = (jI this)
     return (ImageUnifierCell__uget_width this)
-# jsig ImageUnifierCell__m_setWidth_1__pO i64 i64 -> i64
-fn ImageUnifierCell__m_setWidth_1__pO (this p_width)
+# jsig ImageUnifierCell__m_setWidth_1__pO__xInteger i64 i64 -> i64
+fn ImageUnifierCell__m_setWidth_1__pO__xInteger (this p_width)
     returning i64
     let this = (jI this)
     let p_width = (jI p_width)
@@ -78,8 +78,8 @@ fn ImageUnifierCell__m_getHeight_0 (this)
     returning i64
     let this = (jI this)
     return (ImageUnifierCell__uget_height this)
-# jsig ImageUnifierCell__m_setHeight_1__pO i64 i64 -> i64
-fn ImageUnifierCell__m_setHeight_1__pO (this p_height)
+# jsig ImageUnifierCell__m_setHeight_1__pO__xInteger i64 i64 -> i64
+fn ImageUnifierCell__m_setHeight_1__pO__xInteger (this p_height)
     returning i64
     let this = (jI this)
     let p_height = (jI p_height)

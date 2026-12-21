@@ -67,7 +67,7 @@ fn GameSkill__init_3 (this p_gameSkillType p_extra p_time)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (GameSkill__initFields this)
-    (jm_setGameSkillType_1__hO this (deref l_gameSkillType))
+    (jm_setGameSkillType_1__hO__xGameSkillType this (deref l_gameSkillType))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setExtra_1__hS this (deref l_extra))
@@ -100,8 +100,8 @@ fn GameSkill__m_getGameSkillType_0 (this)
     returning i64
     let this = (jI this)
     return (GameSkill__uget_gameSkillType this)
-# jsig GameSkill__m_setGameSkillType_1__pO i64 i64 -> i64
-fn GameSkill__m_setGameSkillType_1__pO (this p_gameSkillType)
+# jsig GameSkill__m_setGameSkillType_1__pO__xGameSkillType i64 i64 -> i64
+fn GameSkill__m_setGameSkillType_1__pO__xGameSkillType (this p_gameSkillType)
     returning i64
     let this = (jI this)
     let p_gameSkillType = (jI p_gameSkillType)
@@ -134,13 +134,13 @@ fn GameSkill__m_setTime_1__pI (this p_time)
     local l_time : i64 = p_time
     (GameSkill__uset_time this (deref l_time))
     return 0:i64
-# jsig GameSkill__m_addProperty_1__pO i64 i64 -> i64
-fn GameSkill__m_addProperty_1__pO (this p_gameSkillPropertyInterface)
+# jsig GameSkill__m_addProperty_1__pO__xGameSkillPropertyInterface i64 i64 -> i64
+fn GameSkill__m_addProperty_1__pO__xGameSkillPropertyInterface (this p_gameSkillPropertyInterface)
     returning i64
     let this = (jI this)
     let p_gameSkillPropertyInterface = (jI p_gameSkillPropertyInterface)
     local l_gameSkillPropertyInterface : i64 = p_gameSkillPropertyInterface
-    (jm_add_1__hO (GameSkill__uget_vector this) (deref l_gameSkillPropertyInterface))
+    (jm_add_1__hO__xGameSkillPropertyInterface (GameSkill__uget_vector this) (deref l_gameSkillPropertyInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

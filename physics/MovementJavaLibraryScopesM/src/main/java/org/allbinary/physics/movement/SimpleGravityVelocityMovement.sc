@@ -54,8 +54,8 @@ fn SimpleGravityVelocityMovement__new_1 (p_speedBasicDecimal)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig SimpleGravityVelocityMovement__m_process_1__pO i64 i64 -> i64
-fn SimpleGravityVelocityMovement__m_process_1__pO (this p_layer)
+# jsig SimpleGravityVelocityMovement__m_process_1__pO__xAllBinaryGameLayer i64 i64 -> i64
+fn SimpleGravityVelocityMovement__m_process_1__pO__xAllBinaryGameLayer (this p_layer)
     returning i64
     let this = (jI this)
     let p_layer = (jI p_layer)
@@ -63,7 +63,7 @@ fn SimpleGravityVelocityMovement__m_process_1__pO (this p_layer)
     (jm_process_2__hUI (SimpleGravityVelocityMovement__uget_gravityUtil this) (jm_getVelocityProperties_0 this) (jgetf_GAME_GRAVITY_VELOCITY (SimpleGravityVelocityMovement__uget_gravityUtil this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (BasicConstantVelocityMovement__m_process_1__hO this (deref l_layer))
+    (BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer this (deref l_layer))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

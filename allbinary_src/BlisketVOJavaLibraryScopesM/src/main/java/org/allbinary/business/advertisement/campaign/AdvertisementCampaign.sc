@@ -82,8 +82,8 @@ fn AdvertisementCampaign__m_setName_1__pS (this p_name)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig AdvertisementCampaign__m_search_1__pO i64 i64 -> i64
-fn AdvertisementCampaign__m_search_1__pO (this p_advertisementSearchInterface)
+# jsig AdvertisementCampaign__m_search_1__pO__xAdvertisementSearchInterface i64 i64 -> i64
+fn AdvertisementCampaign__m_search_1__pO__xAdvertisementSearchInterface (this p_advertisementSearchInterface)
     returning i64
     let this = (jI this)
     let p_advertisementSearchInterface = (jI p_advertisementSearchInterface)

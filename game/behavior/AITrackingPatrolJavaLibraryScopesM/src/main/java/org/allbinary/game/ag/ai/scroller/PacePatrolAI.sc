@@ -66,8 +66,8 @@ fn PacePatrolAI__new_3 (p_hashtable p_ownerLayerInterface p_gameInput)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PacePatrolAI__m_processAI_1__pO i64 i64 -> i64
-fn PacePatrolAI__m_processAI_1__pO (this p_allBinaryLayerManager)
+# jsig PacePatrolAI__m_processAI_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn PacePatrolAI__m_processAI_1__pO__xAllBinaryLayerManager (this p_allBinaryLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)
@@ -133,12 +133,12 @@ fn PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N79276 : bool = true
+    local jfirst_N79418 : bool = true
     loop ()
-        if (not (deref jfirst_N79276))
+        if (not (deref jfirst_N79418))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N79276 = false
+        jfirst_N79418 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_lastTrackingEvent = (jm_get_1__hI (PacePatrolAI__uget_trackingList this) 0:i64)
@@ -189,8 +189,8 @@ fn PacePatrolAI__m_disable_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig PacePatrolAI__m_onEvent_1__pO i64 i64 -> i64
-fn PacePatrolAI__m_onEvent_1__pO (this p_eventObject)
+# jsig PacePatrolAI__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn PacePatrolAI__m_onEvent_1__pO__xAllBinaryEventObject (this p_eventObject)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
@@ -199,8 +199,8 @@ fn PacePatrolAI__m_onEvent_1__pO (this p_eventObject)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PacePatrolAI__m_onMovement_1__pO i64 i64 -> i64
-fn PacePatrolAI__m_onMovement_1__pO (this p_trackingEvent)
+# jsig PacePatrolAI__m_onMovement_1__pO__xTrackingEvent i64 i64 -> i64
+fn PacePatrolAI__m_onMovement_1__pO__xTrackingEvent (this p_trackingEvent)
     returning i64
     let this = (jI this)
     let p_trackingEvent = (jI p_trackingEvent)
@@ -208,7 +208,7 @@ fn PacePatrolAI__m_onMovement_1__pO (this p_trackingEvent)
     (jm_clear_0 (PacePatrolAI__uget_trackingList this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_1__hO (PacePatrolAI__uget_trackingList this) (deref l_trackingEvent))
+    (jm_add_1__hO__xTrackingEvent (PacePatrolAI__uget_trackingList this) (deref l_trackingEvent))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

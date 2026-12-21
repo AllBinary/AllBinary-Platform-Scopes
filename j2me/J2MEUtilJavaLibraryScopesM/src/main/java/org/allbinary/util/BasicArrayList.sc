@@ -58,8 +58,8 @@ fn BasicArrayList__new_1 (p_objectArray)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BasicArrayList__m_addAt_2__pIO i64 i64 i64 -> i64
-fn BasicArrayList__m_addAt_2__pIO (this p_index p_element)
+# jsig BasicArrayList__m_addAt_2__pIO__xint_Any i64 i64 i64 -> i64
+fn BasicArrayList__m_addAt_2__pIO__xint_Any (this p_index p_element)
     returning i64
     let this = (jI this)
     let p_index = (jI p_index)
@@ -97,8 +97,8 @@ fn BasicArrayList__m_addAt_2__pIO (this p_index p_element)
         return 0:i64
     (BasicArrayList__uset_currentIndex this (ji ((BasicArrayList__uget_currentIndex this) + 1:i64)))
     return 0:i64
-# jsig BasicArrayList__m_add_1__pO i64 i64 -> i64
-fn BasicArrayList__m_add_1__pO (this p_anyType)
+# jsig BasicArrayList__m_add_1__pO__xAny i64 i64 -> i64
+fn BasicArrayList__m_add_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
@@ -149,8 +149,8 @@ fn BasicArrayList__m_removeAt_1__pI (this p_index)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_oldValue)
-# jsig BasicArrayList__m_remove_1__pO i64 i64 -> i64
-fn BasicArrayList__m_remove_1__pO (this p_anyType)
+# jsig BasicArrayList__m_remove_1__pO__xAny i64 i64 -> i64
+fn BasicArrayList__m_remove_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
@@ -206,8 +206,8 @@ fn BasicArrayList__m_remove_1__pO (this p_anyType)
             return 0:i64
         _;
     return 0:i64
-# jsig BasicArrayList__m_removeAll2_1__pO i64 i64 -> i64
-fn BasicArrayList__m_removeAll2_1__pO (this p_list)
+# jsig BasicArrayList__m_removeAll2_1__pO__xBasicArrayList i64 i64 -> i64
+fn BasicArrayList__m_removeAll2_1__pO__xBasicArrayList (this p_list)
     returning i64
     let this = (jI this)
     let p_list = (jI p_list)
@@ -234,8 +234,8 @@ fn BasicArrayList__m_removeAll2_1__pO (this p_list)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_result)
-# jsig BasicArrayList__m_addAll2_1__pO i64 i64 -> i64
-fn BasicArrayList__m_addAll2_1__pO (this p_list)
+# jsig BasicArrayList__m_addAll2_1__pO__xBasicArrayList i64 i64 -> i64
+fn BasicArrayList__m_addAll2_1__pO__xBasicArrayList (this p_list)
     returning i64
     let this = (jI this)
     let p_list = (jI p_list)
@@ -260,8 +260,8 @@ fn BasicArrayList__m_addAll2_1__pO (this p_list)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 1:i64
-# jsig BasicArrayList__m_addAllList_1__pO i64 i64 -> i64
-fn BasicArrayList__m_addAllList_1__pO (this p_list)
+# jsig BasicArrayList__m_addAllList_1__pO__xBasicArrayList i64 i64 -> i64
+fn BasicArrayList__m_addAllList_1__pO__xBasicArrayList (this p_list)
     returning i64
     let this = (jI this)
     let p_list = (jI p_list)
@@ -269,9 +269,9 @@ fn BasicArrayList__m_addAllList_1__pO (this p_list)
     local l_newObjectArray : i64 = (jm_toArray_0 (deref l_list))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (jm_addAll_1__hA this (deref l_newObjectArray))
-# jsig BasicArrayList__m_addAll_1__pA i64 i64 -> i64
-fn BasicArrayList__m_addAll_1__pA (this p_newObjectArray)
+    return (jm_addAll_1__hA__xAnyA this (deref l_newObjectArray))
+# jsig BasicArrayList__m_addAll_1__pA__xAnyA i64 i64 -> i64
+fn BasicArrayList__m_addAll_1__pA__xAnyA (this p_newObjectArray)
     returning i64
     let this = (jI this)
     let p_newObjectArray = (jI p_newObjectArray)
@@ -313,8 +313,8 @@ fn BasicArrayList__m_trimToSize_0 (this)
             return 0:i64
         _;
     return 0:i64
-# jsig BasicArrayList__m_indexOf_1__pO i64 i64 -> i64
-fn BasicArrayList__m_indexOf_1__pO (this p_anyType)
+# jsig BasicArrayList__m_indexOf_1__pO__xAny i64 i64 -> i64
+fn BasicArrayList__m_indexOf_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
@@ -352,8 +352,8 @@ fn BasicArrayList__m_indexOf_1__pO (this p_anyType)
             return 0:i64
         _;
     return -1:i64
-# jsig BasicArrayList__m_lastIndexOf_1__pO i64 i64 -> i64
-fn BasicArrayList__m_lastIndexOf_1__pO (this p_anyType)
+# jsig BasicArrayList__m_lastIndexOf_1__pO__xAny i64 i64 -> i64
+fn BasicArrayList__m_lastIndexOf_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
@@ -418,8 +418,8 @@ fn BasicArrayList__m_get_1__pI (this p_index)
             return 0:i64
         _;
     return (jr_aget (BasicArrayList__uget_objectArray this) (deref l_index))
-# jsig BasicArrayList__m_set_2__pIO i64 i64 i64 -> i64
-fn BasicArrayList__m_set_2__pIO (this p_index p_element)
+# jsig BasicArrayList__m_set_2__pIO__xint_Any i64 i64 i64 -> i64
+fn BasicArrayList__m_set_2__pIO__xint_Any (this p_index p_element)
     returning i64
     let this = (jI this)
     let p_index = (jI p_index)
@@ -484,20 +484,20 @@ fn BasicArrayList__m_isEmpty_0 (this)
     returning i64
     let this = (jI this)
     return (jb ((BasicArrayList__uget_currentIndex this) == 0:i64))
-# jsig BasicArrayList__m_contains_1__pO i64 i64 -> i64
-fn BasicArrayList__m_contains_1__pO (this p_anyType)
+# jsig BasicArrayList__m_contains_1__pO__xAny i64 i64 -> i64
+fn BasicArrayList__m_contains_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
     local l_anyType : i64 = p_anyType
-    return (jb ((jm_indexOf_1__hO this (deref l_anyType)) >= 0:i64))
+    return (jb ((jm_indexOf_1__hO__xAny this (deref l_anyType)) >= 0:i64))
 # jsig BasicArrayList__m_toArray_0 i64 -> i64
 fn BasicArrayList__m_toArray_0 (this)
     returning i64
     let this = (jI this)
     return (jm_copyOf_2__hAI (BasicArrayList__uget_arrayUtil this) (BasicArrayList__uget_objectArray this) (BasicArrayList__uget_currentIndex this))
-# jsig BasicArrayList__m_toArrayType_1__pA i64 i64 -> i64
-fn BasicArrayList__m_toArrayType_1__pA (this p_objectArray)
+# jsig BasicArrayList__m_toArrayType_1__pA__xAnyA i64 i64 -> i64
+fn BasicArrayList__m_toArrayType_1__pA__xAnyA (this p_objectArray)
     returning i64
     let this = (jI this)
     let p_objectArray = (jI p_objectArray)
@@ -536,7 +536,7 @@ fn BasicArrayList__m_clone_0 (this)
         l_anyType = (jr_aget (BasicArrayList__uget_objectArray this) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (deref l_list) (deref l_anyType))
+        (jm_add_1__hO__xAny (deref l_list) (deref l_anyType))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

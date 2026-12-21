@@ -61,7 +61,7 @@ fn WorkFlowsView__new_1 (p_transformInfoInterface)
 fn WorkFlowsView__m_addDomNodeInterfaces_0 (this)
     returning i64
     let this = (jI this)
-    (jm_addDomNodeInterface_1__hO this this)
+    (jm_addDomNodeInterface_1__hO__xDomNodeInterface this this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -89,8 +89,8 @@ fn WorkFlowsView__m_view_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WorkFlowsView__m_toXmlNode_1__pO i64 i64 -> i64
-fn WorkFlowsView__m_toXmlNode_1__pO (this p_document)
+# jsig WorkFlowsView__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn WorkFlowsView__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -103,12 +103,12 @@ fn WorkFlowsView__m_toXmlNode_1__pO (this p_document)
         if ((deref jexc) != 0:i64)
             break;
         local l_index : i64 = 0:i64
-        local jfirst_N71751 : bool = true
+        local jfirst_N72879 : bool = true
         loop ()
-            if (not (deref jfirst_N71751))
+            if (not (deref jfirst_N72879))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N71751 = false
+            jfirst_N72879 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             local l_workFlowInterface : i64 = (jm_get_1__hI (WorkFlowsView__uget_workFlowsVector this) (deref l_index))

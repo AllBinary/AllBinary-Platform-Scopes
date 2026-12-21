@@ -66,15 +66,15 @@ fn NoPlayerGameInput__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig NoPlayerGameInput__m_onDownGameKeyEvent_1__pO i64 i64 -> i64
-fn NoPlayerGameInput__m_onDownGameKeyEvent_1__pO (this p_gameKeyEvent)
+# jsig NoPlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent i64 i64 -> i64
+fn NoPlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent (this p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_gameKeyEvent = (jI p_gameKeyEvent)
     local l_gameKeyEvent : i64 = p_gameKeyEvent
     return 0:i64
-# jsig NoPlayerGameInput__m_onUpGameKeyEvent_1__pO i64 i64 -> i64
-fn NoPlayerGameInput__m_onUpGameKeyEvent_1__pO (this p_gameKeyEvent)
+# jsig NoPlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent i64 i64 -> i64
+fn NoPlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent (this p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_gameKeyEvent = (jI p_gameKeyEvent)

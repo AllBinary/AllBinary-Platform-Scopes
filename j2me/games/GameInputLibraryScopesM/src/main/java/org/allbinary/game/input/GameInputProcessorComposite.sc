@@ -67,7 +67,7 @@ fn GameInputProcessorComposite__m_update_0 (this)
         local l_list : i64 = (jm_getGameKeyEventList_0 this)
         if ((deref jexc) != 0:i64)
             break;
-        (jm_onInput_1__hO (GameInputProcessorComposite__uget_gameInputProcessorInterface this) (deref l_list))
+        (jm_onInput_1__hO__xBasicArrayList (GameInputProcessorComposite__uget_gameInputProcessorInterface this) (deref l_list))
         if ((deref jexc) != 0:i64)
             break;
         break;

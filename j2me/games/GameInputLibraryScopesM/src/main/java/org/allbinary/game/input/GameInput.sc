@@ -65,16 +65,16 @@ fn GameInput__new_2 (p_gameKeyEventList p_removalGameKeyEventList)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig GameInput__m_add_1__pO i64 i64 -> i64
-fn GameInput__m_add_1__pO (this p_gameKeyEvent)
+# jsig GameInput__m_add_1__pO__xGameKeyEvent i64 i64 -> i64
+fn GameInput__m_add_1__pO__xGameKeyEvent (this p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_gameKeyEvent = (jI p_gameKeyEvent)
     local l_gameKeyEvent : i64 = p_gameKeyEvent
-    if (jt (jb ((jt (GameInput__uget_isRemoveDuplicateKeyPresses this)) and (jt (jm_contains_1__hO (GameInput__uget_gameKeyEventList this) (deref l_gameKeyEvent))))))
+    if (jt (jb ((jt (GameInput__uget_isRemoveDuplicateKeyPresses this)) and (jt (jm_contains_1__hO__xGameKeyEvent (GameInput__uget_gameKeyEventList this) (deref l_gameKeyEvent))))))
         return 0:i64
     if (jt (jb ((deref l_gameKeyEvent) != 0:i64)))
-        (jm_add_1__hO (GameInput__uget_gameKeyEventList this) (deref l_gameKeyEvent))
+        (jm_add_1__hO__xGameKeyEvent (GameInput__uget_gameKeyEventList this) (deref l_gameKeyEvent))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -84,23 +84,23 @@ fn GameInput__m_add_1__pO (this p_gameKeyEvent)
             return 0:i64
         _;
     return 0:i64
-# jsig GameInput__m_addForRemoval_1__pO i64 i64 -> i64
-fn GameInput__m_addForRemoval_1__pO (this p_gameKeyEvent)
+# jsig GameInput__m_addForRemoval_1__pO__xGameKeyEvent i64 i64 -> i64
+fn GameInput__m_addForRemoval_1__pO__xGameKeyEvent (this p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_gameKeyEvent = (jI p_gameKeyEvent)
     local l_gameKeyEvent : i64 = p_gameKeyEvent
-    (jm_add_1__hO (GameInput__uget_removalGameKeyEventList this) (deref l_gameKeyEvent))
+    (jm_add_1__hO__xGameKeyEvent (GameInput__uget_removalGameKeyEventList this) (deref l_gameKeyEvent))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GameInput__m_isForRemoval_1__pO i64 i64 -> i64
-fn GameInput__m_isForRemoval_1__pO (this p_gameKeyEvent)
+# jsig GameInput__m_isForRemoval_1__pO__xGameKeyEvent i64 i64 -> i64
+fn GameInput__m_isForRemoval_1__pO__xGameKeyEvent (this p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_gameKeyEvent = (jI p_gameKeyEvent)
     local l_gameKeyEvent : i64 = p_gameKeyEvent
-    return (jm_contains_1__hO (GameInput__uget_removalGameKeyEventList this) (deref l_gameKeyEvent))
+    return (jm_contains_1__hO__xGameKeyEvent (GameInput__uget_removalGameKeyEventList this) (deref l_gameKeyEvent))
 # jsig GameInput__m_clear_0 i64 -> i64
 fn GameInput__m_clear_0 (this)
     returning i64

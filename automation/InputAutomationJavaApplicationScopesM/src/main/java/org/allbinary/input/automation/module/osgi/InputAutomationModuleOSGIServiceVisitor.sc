@@ -54,15 +54,15 @@ fn InputAutomationModuleOSGIServiceVisitor__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO i64 i64 -> i64
-fn InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO (this p_anyType)
+# jsig InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO__xAny i64 i64 -> i64
+fn InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
     local l_anyType : i64 = p_anyType
-    return (jm_visit_1__hO this (deref l_anyType))
-# jsig InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO i64 i64 -> i64
-fn InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO (this p_osgiServiceInterface)
+    return (jm_visit_1__hO__xOSGIServiceInterface this (deref l_anyType))
+# jsig InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO__xOSGIServiceInterface i64 i64 -> i64
+fn InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO__xOSGIServiceInterface (this p_osgiServiceInterface)
     returning i64
     let this = (jI this)
     let p_osgiServiceInterface = (jI p_osgiServiceInterface)

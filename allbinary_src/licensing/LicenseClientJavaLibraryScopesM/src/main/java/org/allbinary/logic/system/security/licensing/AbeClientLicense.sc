@@ -51,7 +51,7 @@ fn AbeClientLicense__init_1 (this p_hashtable)
         return 0:i64
     if (jt (jb ((deref l_keyValue) != 0:i64)))
         if (jt (jb (jisa (jclass (deref l_keyValue)) (deref jcid_String))))
-            (jm_put_2__hSO (AbeClientLicense__uget_hashtable this) (jgetf_KEY (deref l_abeClientInformationData)) (deref l_keyValue))
+            (jm_put_2__hSO__xString_Any (AbeClientLicense__uget_hashtable this) (jgetf_KEY (deref l_abeClientInformationData)) (deref l_keyValue))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -69,12 +69,12 @@ fn AbeClientLicense__init_1 (this p_hashtable)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N69126 : bool = true
+    local jfirst_N69169 : bool = true
     loop ()
-        if (not (deref jfirst_N69126))
+        if (not (deref jfirst_N69169))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N69126 = false
+        jfirst_N69169 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         (jm_add_1__hU (AbeClientLicense__uget_servers this) (jm_get_1__hI (deref l_vector) (deref l_index)))
@@ -86,10 +86,10 @@ fn AbeClientLicense__init_1 (this p_hashtable)
     local l_stringUtil : i64 = (StringUtil__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setSpecial_1__hS this (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_hashtable) (jgetf_SPECIAL (deref l_abeClientInformationData)))))
+    (jm_setSpecial_1__hS this (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_hashtable) (jgetf_SPECIAL (deref l_abeClientInformationData)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_licenseTypeString : i64 = (jm_getNonNull_1__hO (deref l_stringUtil) (jm_get_1__hS (deref l_hashtable) (jgetf_LICENSE_TYPE (deref l_abeClientInformationData))))
+    local l_licenseTypeString : i64 = (jm_getNonNull_1__hO__xString (deref l_stringUtil) (jm_get_1__hS (deref l_hashtable) (jgetf_LICENSE_TYPE (deref l_abeClientInformationData))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (AbeClientLicense__uset_licenseType this (jm_getInstance_1__hS (LicenseTypeFactory__s_getInstance_0) (deref l_licenseTypeString)))
@@ -193,12 +193,12 @@ fn AbeClientLicense__m_toString_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N70742 : bool = true
+    local jfirst_N70785 : bool = true
     loop ()
-        if (not (deref jfirst_N70742))
+        if (not (deref jfirst_N70785))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N70742 = false
+        jfirst_N70785 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_nextServerString : i64 = (jm_get_1__hI (deref l_serverVector) (deref l_index))

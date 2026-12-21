@@ -72,8 +72,8 @@ fn ColorFromEventUtil__s_getInstance_0 ()
     returning i64
     (ColorFromEventUtil__clinit)
     return (ColorFromEventUtil__sget_instance)
-# jsig ColorFromEventUtil__m_getForegroundColor_1__pO i64 i64 -> i64
-fn ColorFromEventUtil__m_getForegroundColor_1__pO (this p_gameCanvasInterface)
+# jsig ColorFromEventUtil__m_getForegroundColor_1__pO__xAllBinaryGameCanvas i64 i64 -> i64
+fn ColorFromEventUtil__m_getForegroundColor_1__pO__xAllBinaryGameCanvas (this p_gameCanvasInterface)
     returning i64
     let this = (jI this)
     let p_gameCanvasInterface = (jI p_gameCanvasInterface)

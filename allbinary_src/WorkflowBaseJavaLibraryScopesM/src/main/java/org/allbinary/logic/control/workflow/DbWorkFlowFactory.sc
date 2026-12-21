@@ -70,8 +70,8 @@ fn DbWorkFlowFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig DbWorkFlowFactory__m_getInstance_2__pOO i64 i64 i64 -> i64
-fn DbWorkFlowFactory__m_getInstance_2__pOO (this p_abeClientInformation p_hashMap)
+# jsig DbWorkFlowFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_HashMap i64 i64 i64 -> i64
+fn DbWorkFlowFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_HashMap (this p_abeClientInformation p_hashMap)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -94,7 +94,7 @@ fn DbWorkFlowFactory__m_getInstance_2__pOO (this p_abeClientInformation p_hashMa
         (jr_aset (deref l_params) 0:i64 (deref l_hashMap))
         if ((deref jexc) != 0:i64)
             break;
-        local l_anyType : i64 = (jm_getInstance_4__hOSAA (AbeFactory__s_getInstance_0) (deref l_abeClientInformation) (deref l_className) (deref l_classes) (deref l_params))
+        local l_anyType : i64 = (jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA (AbeFactory__s_getInstance_0) (deref l_abeClientInformation) (deref l_className) (deref l_classes) (deref l_params))
         if ((deref jexc) != 0:i64)
             break;
         return (WorkFlowWrapper__new_1 (deref l_anyType))

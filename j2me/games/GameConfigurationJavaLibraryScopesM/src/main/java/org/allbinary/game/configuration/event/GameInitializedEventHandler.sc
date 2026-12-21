@@ -66,8 +66,8 @@ fn GameInitializedEventHandler__s_getInstance_0 ()
     returning i64
     (GameInitializedEventHandler__clinit)
     return (GameInitializedEventHandler__sget_gameKeyEventHandler)
-# jsig GameInitializedEventHandler__m_process_2__pOO i64 i64 i64 -> i64
-fn GameInitializedEventHandler__m_process_2__pOO (this p_eventObject p_eventListenerInterface)
+# jsig GameInitializedEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface i64 i64 i64 -> i64
+fn GameInitializedEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (this p_eventObject p_eventListenerInterface)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
@@ -75,7 +75,7 @@ fn GameInitializedEventHandler__m_process_2__pOO (this p_eventObject p_eventList
     local l_eventObject : i64 = p_eventObject
     local l_eventListenerInterface : i64 = p_eventListenerInterface
     local l_gameInitializedListenerInterface : i64 = (deref l_eventListenerInterface)
-    (jm_onGameInitialized_1__hO (deref l_gameInitializedListenerInterface) (deref l_eventObject))
+    (jm_onGameInitialized_1__hO__xGameInitializedEvent (deref l_gameInitializedListenerInterface) (deref l_eventObject))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

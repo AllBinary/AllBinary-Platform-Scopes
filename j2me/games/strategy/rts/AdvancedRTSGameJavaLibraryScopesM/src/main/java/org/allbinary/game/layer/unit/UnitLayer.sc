@@ -181,7 +181,7 @@ fn UnitLayer__init_25 (this p_remoteInfo p_parentLayer p_advancedRTSProperties p
     if ((deref jexc) != 0:i64)
         return 0:i64
     (UnitLayer__initFields this)
-    (jm_setCollidableInferface_1__hO this (CollidableUnitBehavior__new_1 1:i64))
+    (jm_setCollidableInferface_1__hO__xCollidableUnitBehavior this (CollidableUnitBehavior__new_1 1:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (UnitLayer__uset_waypointLayerInterfaceFactoryInterface this (deref l_waypointLayerInterfaceFactoryInterface))
@@ -219,14 +219,14 @@ fn UnitLayer__init_25 (this p_remoteInfo p_parentLayer p_advancedRTSProperties p
     (UnitLayer__uset_initResourceAnimation this (jm_getInstance_1__hI (deref l_resourceAnimationInterfaceFactoryInterface) 0:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setFrameByDirection_1__hO (UnitLayer__uget_initResourceAnimation this) (deref l_direction))
+    (jm_setFrameByDirection_1__hO__xDirection (UnitLayer__uget_initResourceAnimation this) (deref l_direction))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setFrameByDirection_1__hO (UnitLayer__uget_decalAnimation this) (deref l_direction))
+    (jm_setFrameByDirection_1__hO__xDirection (UnitLayer__uget_decalAnimation this) (deref l_direction))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (UnitLayer__uset_rotationAnimationInterfaceP this (UnitLayer__uget_indexedButShouldBeRotationAnimationInterface this))
-    (jm_setFrameByDirection_1__hO (UnitLayer__uget_rotationAnimationInterfaceP this) (deref l_direction))
+    (jm_setFrameByDirection_1__hO__xDirection (UnitLayer__uget_rotationAnimationInterfaceP this) (deref l_direction))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setMaxLevel_1__hI this 12:i64)
@@ -274,21 +274,21 @@ fn UnitLayer__new_25 (p_remoteInfo p_parentLayer p_advancedRTSProperties p_group
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig UnitLayer__m_setAllBinaryGameLayerManager_1__pO i64 i64 -> i64
-fn UnitLayer__m_setAllBinaryGameLayerManager_1__pO (this p_allBinaryGameLayerManager)
+# jsig UnitLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager i64 i64 -> i64
+fn UnitLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this p_allBinaryGameLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryGameLayerManager = (jI p_allBinaryGameLayerManager)
     local l_allBinaryGameLayerManager : i64 = p_allBinaryGameLayerManager
-    (AdvancedRTSGameLayer__m_setAllBinaryGameLayerManager_1__hO this (deref l_allBinaryGameLayerManager))
+    (AdvancedRTSGameLayer__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager this (deref l_allBinaryGameLayerManager))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setAllBinaryGameLayerManager_1__hO (UnitLayer__uget_initPathAnimation this) (deref l_allBinaryGameLayerManager))
+    (jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager (UnitLayer__uget_initPathAnimation this) (deref l_allBinaryGameLayerManager))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig UnitLayer__m_updateWaypointBehavior_1__pO i64 i64 -> i64
-fn UnitLayer__m_updateWaypointBehavior_1__pO (this p_geographicMapInterface)
+# jsig UnitLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap i64 i64 -> i64
+fn UnitLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap (this p_geographicMapInterface)
     returning i64
     let this = (jI this)
     let p_geographicMapInterface = (jI p_geographicMapInterface)
@@ -305,7 +305,7 @@ fn UnitLayer__m_updateWaypointBehavior_1__pO (this p_geographicMapInterface)
     (jm_put_2__hUU (deref l_hashtable) (AllBinaryGameLayerManager__sget_ID) (UnitLayer__uget_allBinaryGameLayerManagerP this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setWaypointBehavior_1__hO this (UnitWaypointBehavior2__new_2 this (jm_getNextInstance_4__hOUUU (UnitLayer__uget_waypointLayerInterfaceFactoryInterface this) (deref l_hashtable) (UnitLayer__uget_x this) (UnitLayer__uget_y this) (UnitLayer__uget_z this))))
+    (jm_setWaypointBehavior_1__hO__xUnitWaypointBehavior2 this (UnitWaypointBehavior2__new_2 this (jm_getNextInstance_4__hOUUU (UnitLayer__uget_waypointLayerInterfaceFactoryInterface this) (deref l_hashtable) (UnitLayer__uget_x this) (UnitLayer__uget_y this) (UnitLayer__uget_z this))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_features : i64 = (Features__s_getInstance_0)
@@ -314,23 +314,23 @@ fn UnitLayer__m_updateWaypointBehavior_1__pO (this p_geographicMapInterface)
     local l_waypoint : i64 = (do (if (jt (J2MEUtil__s_isHTML_0)) (MultipassNoCacheWaypoint__new_2 this (AttackSound__s_getInstance_0))) (else (NoCacheWaypoint__new_2 this (AttackSound__s_getInstance_0))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setWaypoint_1__hO (jm_getWaypointBehavior_0 this) (deref l_waypoint))
+    (jm_setWaypoint_1__hO__xWaypointBase (jm_getWaypointBehavior_0 this) (deref l_waypoint))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (AdvancedRTSGameLayer__m_updateWaypointBehavior_1__hO this (deref l_geographicMapInterface))
+    (AdvancedRTSGameLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap this (deref l_geographicMapInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_initRangeHack_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig UnitLayer__m_construct_1__pO i64 i64 -> i64
-fn UnitLayer__m_construct_1__pO (this p_rtsPlayerLayerInterface)
+# jsig UnitLayer__m_construct_1__pO__xRTSPlayerLayerInterface i64 i64 -> i64
+fn UnitLayer__m_construct_1__pO__xRTSPlayerLayerInterface (this p_rtsPlayerLayerInterface)
     returning i64
     let this = (jI this)
     let p_rtsPlayerLayerInterface = (jI p_rtsPlayerLayerInterface)
     local l_rtsPlayerLayerInterface : i64 = p_rtsPlayerLayerInterface
-    (AdvancedRTSGameLayer__m_construct_1__hO this (deref l_rtsPlayerLayerInterface))
+    (AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface this (deref l_rtsPlayerLayerInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_addListenerInterface_1__hO (TrackingEventHandler__s_getInstance_0) this)
@@ -363,7 +363,7 @@ fn UnitLayer__m_updateSensorGeographicMapCellPositionList_0 (this)
         (jm_clear_0 (UnitLayer__uget_sensorGeographicMapCellPositionList this))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_add_1__hO (UnitLayer__uget_sensorGeographicMapCellPositionList this) (deref l_currentGeographicMapCellPosition))
+        (jm_add_1__hO__xGeographicMapCellPosition (UnitLayer__uget_sensorGeographicMapCellPositionList this) (deref l_currentGeographicMapCellPosition))
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_sensorRange : i64 = (ji ((UnitLayer__uget_weaponRange this) * (UnitLayer__sget_SENSOR_RANGE_MULTIPLIER)))
@@ -407,28 +407,28 @@ fn UnitLayer__m_updateSensorGeographicMapCellPositionList_0 (this)
             l_firstRow = 0:i64
             _;
         local l_index : i64 = (ji ((deref l_lastColumn) - 1:i64))
-        local jfirst_N105285 : bool = true
+        local jfirst_N106241 : bool = true
         loop ()
-            if (not (deref jfirst_N105285))
+            if (not (deref jfirst_N106241))
                 l_index = (ji ((deref l_index) - 1:i64))
                 _;
-            jfirst_N105285 = false
+            jfirst_N106241 = false
             if (not (jt (jb ((deref l_index) >= (deref l_firstColumn)))))
                 break;
             local l_index2 : i64 = (ji ((deref l_lastRow) - 1:i64))
-            local jfirst_N105293 : bool = true
+            local jfirst_N106249 : bool = true
             loop ()
-                if (not (deref jfirst_N105293))
+                if (not (deref jfirst_N106249))
                     l_index2 = (ji ((deref l_index2) - 1:i64))
                     _;
-                jfirst_N105293 = false
+                jfirst_N106249 = false
                 if (not (jt (jb ((deref l_index2) >= (deref l_firstRow)))))
                     break;
                 local l_geographicMapCellPosition : i64 = (jm_getAt_2__hII (deref l_geographicMapCellPositionFactory) (deref l_index) (deref l_index2))
                 if ((deref jexc) != 0:i64)
                     break;
-                if (jt (jnot (jm_contains_1__hO (UnitLayer__uget_sensorGeographicMapCellPositionList this) (deref l_geographicMapCellPosition))))
-                    (jm_add_1__hO (UnitLayer__uget_sensorGeographicMapCellPositionList this) (deref l_geographicMapCellPosition))
+                if (jt (jnot (jm_contains_1__hO__xGeographicMapCellPosition (UnitLayer__uget_sensorGeographicMapCellPositionList this) (deref l_geographicMapCellPosition))))
+                    (jm_add_1__hO__xGeographicMapCellPosition (UnitLayer__uget_sensorGeographicMapCellPositionList this) (deref l_geographicMapCellPosition))
                     if ((deref jexc) != 0:i64)
                         break;
                     _;
@@ -495,8 +495,8 @@ fn UnitLayer__m_setSelected_1__pZ (this p_selected)
             return 0:i64
         _;
     return 0:i64
-# jsig UnitLayer__m_setClosestGeographicMapCellHistory_1__pO i64 i64 -> i64
-fn UnitLayer__m_setClosestGeographicMapCellHistory_1__pO (this p_pathsList)
+# jsig UnitLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList i64 i64 -> i64
+fn UnitLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList (this p_pathsList)
     returning i64
     let this = (jI this)
     let p_pathsList = (jI p_pathsList)
@@ -508,12 +508,12 @@ fn UnitLayer__m_setClosestGeographicMapCellHistory_1__pO (this p_pathsList)
     local l_shortestDistance : i64 = (Integer__sget_MAX_VALUE)
     local l_currentDistance : i64 = (Integer__sget_MAX_VALUE)
     local l_index : i64 = (ji ((jm_size_0 (deref l_pathsList)) - 1:i64))
-    local jfirst_N106319 : bool = true
+    local jfirst_N107275 : bool = true
     loop ()
-        if (not (deref jfirst_N106319))
+        if (not (deref jfirst_N107275))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N106319 = false
+        jfirst_N107275 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         local l_geographicMapCellPositionBasicArrayList : i64 = (jm_get_1__hI (deref l_pathsList) (deref l_index))
@@ -539,25 +539,25 @@ fn UnitLayer__m_setClosestGeographicMapCellHistory_1__pO (this p_pathsList)
         local l_geographicMapCellPosition : i64 = (jm_get_1__hI (deref l_geographicMapCellPositionBasicArrayList) 0:i64)
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_teleportTo_1__hO this (deref l_geographicMapCellPosition))
+        (jm_teleportTo_1__hO__xGeographicMapCellPosition this (deref l_geographicMapCellPosition))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     return 0:i64
-# jsig UnitLayer__m_init_2__pOO i64 i64 i64 -> i64
-fn UnitLayer__m_init_2__pOO (this p_geographicMapCellHistory p_geographicMapCellPositionBasicArrayList)
+# jsig UnitLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList i64 i64 i64 -> i64
+fn UnitLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList (this p_geographicMapCellHistory p_geographicMapCellPositionBasicArrayList)
     returning i64
     let this = (jI this)
     let p_geographicMapCellHistory = (jI p_geographicMapCellHistory)
     let p_geographicMapCellPositionBasicArrayList = (jI p_geographicMapCellPositionBasicArrayList)
     local l_geographicMapCellHistory : i64 = p_geographicMapCellHistory
     local l_geographicMapCellPositionBasicArrayList : i64 = p_geographicMapCellPositionBasicArrayList
-    (jm_trackAll_1__hO (deref l_geographicMapCellHistory) (deref l_geographicMapCellPositionBasicArrayList))
+    (jm_trackAll_1__hO__xBasicArrayList (deref l_geographicMapCellHistory) (deref l_geographicMapCellPositionBasicArrayList))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig UnitLayer__m_onMovement_1__pO i64 i64 -> i64
-fn UnitLayer__m_onMovement_1__pO (this p_trackingEvent)
+# jsig UnitLayer__m_onMovement_1__pO__xTrackingEvent i64 i64 -> i64
+fn UnitLayer__m_onMovement_1__pO__xTrackingEvent (this p_trackingEvent)
     returning i64
     let this = (jI this)
     let p_trackingEvent = (jI p_trackingEvent)
@@ -567,7 +567,7 @@ fn UnitLayer__m_onMovement_1__pO (this p_trackingEvent)
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((jr_aget (jm_getGroupInterface_0 (deref l_layerInterface)) 0:i64) != (jr_aget (jm_getGroupInterface_0 this) 0:i64))))
-            (jm_add_1__hO (jm_getPossibleTargetList_0 (jm_getUnitWaypointBehavior_0 this)) (deref l_layerInterface))
+            (jm_add_1__hO__xAdvancedRTSGameLayer (jm_getPossibleTargetList_0 (jm_getUnitWaypointBehavior_0 this)) (deref l_layerInterface))
             if ((deref jexc) != 0:i64)
                 break;
             (jm_onMovementFound_1__hO (deref l_layerInterface) (jm_getTrackingEvent_0 this))
@@ -585,8 +585,8 @@ fn UnitLayer__m_onMovement_1__pO (this p_trackingEvent)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig UnitLayer__m_onMovementFound_1__pO i64 i64 -> i64
-fn UnitLayer__m_onMovementFound_1__pO (this p_trackingEvent)
+# jsig UnitLayer__m_onMovementFound_1__pO__xTrackingEvent i64 i64 -> i64
+fn UnitLayer__m_onMovementFound_1__pO__xTrackingEvent (this p_trackingEvent)
     returning i64
     let this = (jI this)
     let p_trackingEvent = (jI p_trackingEvent)
@@ -595,7 +595,7 @@ fn UnitLayer__m_onMovementFound_1__pO (this p_trackingEvent)
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((jr_aget (jm_getGroupInterface_0 (deref l_layerInterface)) 0:i64) != (jr_aget (jm_getGroupInterface_0 this) 0:i64))))
-        (jm_add_1__hO (jm_getPossibleTargetList_0 (jm_getUnitWaypointBehavior_0 this)) (deref l_layerInterface))
+        (jm_add_1__hO__xAdvancedRTSGameLayer (jm_getPossibleTargetList_0 (jm_getUnitWaypointBehavior_0 this)) (deref l_layerInterface))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -627,8 +627,8 @@ fn UnitLayer__m_initRangeHack_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig UnitLayer__m_processBuiltTick_1__pO i64 i64 -> i64
-fn UnitLayer__m_processBuiltTick_1__pO (this p_allBinaryLayerManager)
+# jsig UnitLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn UnitLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager (this p_allBinaryLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)
@@ -673,19 +673,19 @@ fn UnitLayer__m_processBuiltTick_1__pO (this p_allBinaryLayerManager)
             _;
         _;
     else
-        (AdvancedRTSGameLayer__m_processBuiltTick_1__hO this (deref l_allBinaryLayerManager))
+        (AdvancedRTSGameLayer__m_processBuiltTick_1__hO__xAllBinaryLayerManager this (deref l_allBinaryLayerManager))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     (jm_tick_0 (UnitLayer__uget_captionAnimationHelper this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_processTick_1__hO (jm_getUnitWaypointBehavior_0 this) (deref l_allBinaryLayerManager))
+    (jm_processTick_1__hO__xAllBinaryLayerManager (jm_getUnitWaypointBehavior_0 this) (deref l_allBinaryLayerManager))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig UnitLayer__m_teleportTo_1__pO i64 i64 -> i64
-fn UnitLayer__m_teleportTo_1__pO (this p_geographicMapCellPosition)
+# jsig UnitLayer__m_teleportTo_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn UnitLayer__m_teleportTo_1__pO__xGeographicMapCellPosition (this p_geographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_geographicMapCellPosition = (jI p_geographicMapCellPosition)
@@ -709,14 +709,14 @@ fn UnitLayer__m_getCurrentGeographicMapCellPosition_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_raceTrackGeographicMap : i64 = (deref l_geographicMapInterface)
-    if (jt (jnot (jm_isValid_1__hO (deref l_raceTrackGeographicMap) (deref l_geographicMapCellPosition))))
+    if (jt (jnot (jm_isValid_1__hO__xGeographicMapCellPosition (deref l_raceTrackGeographicMap) (deref l_geographicMapCellPosition))))
         (jthrow (Exception__new_1 (jr_concat (jr_str "Position is not really on the map: ") (jr_strOf (deref l_geographicMapCellPosition)))))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     return (deref l_geographicMapCellPosition)
-# jsig UnitLayer__m_fire_2__pOO i64 i64 i64 -> i64
-fn UnitLayer__m_fire_2__pOO (this p_layerManager p_gameKeyEvent)
+# jsig UnitLayer__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent i64 i64 i64 -> i64
+fn UnitLayer__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this p_layerManager p_gameKeyEvent)
     returning i64
     let this = (jI this)
     let p_layerManager = (jI p_layerManager)
@@ -724,7 +724,7 @@ fn UnitLayer__m_fire_2__pOO (this p_layerManager p_gameKeyEvent)
     local l_layerManager : i64 = p_layerManager
     local l_gameKeyEvent : i64 = p_gameKeyEvent
     if (jt (jm_isTimeTNT_0 (UnitLayer__uget_fireTimeHelper this)))
-        (jm_fireAll_1__hO this (deref l_layerManager))
+        (jm_fireAll_1__hO__xAllBinaryLayerManager this (deref l_layerManager))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -814,8 +814,8 @@ fn UnitLayer__m_initInputProcessors_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig UnitLayer__m_processInput_1__pO i64 i64 -> i64
-fn UnitLayer__m_processInput_1__pO (this p_layerManager)
+# jsig UnitLayer__m_processInput_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn UnitLayer__m_processInput_1__pO__xAllBinaryLayerManager (this p_layerManager)
     returning i64
     let this = (jI this)
     let p_layerManager = (jI p_layerManager)
@@ -827,18 +827,18 @@ fn UnitLayer__m_processInput_1__pO (this p_layerManager)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N110784 : bool = true
+    local jfirst_N111740 : bool = true
     loop ()
-        if (not (deref jfirst_N110784))
+        if (not (deref jfirst_N111740))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N110784 = false
+        jfirst_N111740 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_anyType : i64 = (jm_get_1__hI (deref l_list) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        local l_key : i64 = (GameKeyEventUtil__s_getKey_1__hO (deref l_anyType))
+        local l_key : i64 = (GameKeyEventUtil__s_getKey_1__hO__xAny (deref l_anyType))
         if ((deref jexc) != 0:i64)
             break;
         (jm_processEvent_2__hOU (jr_aget (UnitLayer__uget_inputProcessorArray this) (deref l_key)) (deref l_layerManager) (GameKeyEvent__sget_NONE))
@@ -857,8 +857,8 @@ fn UnitLayer__m_processInput_1__pO (this p_layerManager)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig UnitLayer__m_accelerate_1__pO i64 i64 -> i64
-fn UnitLayer__m_accelerate_1__pO (this p_accelerate)
+# jsig UnitLayer__m_accelerate_1__pO__xBasicDecimal i64 i64 -> i64
+fn UnitLayer__m_accelerate_1__pO__xBasicDecimal (this p_accelerate)
     returning i64
     let this = (jI this)
     let p_accelerate = (jI p_accelerate)
@@ -867,8 +867,8 @@ fn UnitLayer__m_accelerate_1__pO (this p_accelerate)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig UnitLayer__m_fireAll_1__pO i64 i64 -> i64
-fn UnitLayer__m_fireAll_1__pO (this p_layerManager)
+# jsig UnitLayer__m_fireAll_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn UnitLayer__m_fireAll_1__pO__xAllBinaryLayerManager (this p_layerManager)
     returning i64
     let this = (jI this)
     let p_layerManager = (jI p_layerManager)
@@ -885,7 +885,7 @@ fn UnitLayer__m_fireAll_1__pO (this p_layerManager)
     local l_salvoInterface : i64 = (jr_aget (jm_getPartInterfaceArray_0 this) 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_process_3__hOII (deref l_salvoInterface) (deref l_layerManager) (jr_i16 (deref l_angle)) (jr_i16 90:i64))
+    (jm_process_3__hOII__xAllBinaryLayerManager_short_short (deref l_salvoInterface) (deref l_layerManager) (jr_i16 (deref l_angle)) (jr_i16 90:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -1147,12 +1147,12 @@ fn UnitLayer__m_trackToDXYTargetAngle_3__pIII (this p_dx p_dy p_targetAngle)
         return 0:i64
     if (jt (jb ((jm_size_0 (deref l_list)) > 0:i64)))
         local l_index : i64 = (ji ((jm_size_0 (deref l_list)) - 1:i64))
-        local jfirst_N115749 : bool = true
+        local jfirst_N116705 : bool = true
         loop ()
-            if (not (deref jfirst_N115749))
+            if (not (deref jfirst_N116705))
                 l_index = (ji ((deref l_index) - 1:i64))
                 _;
-            jfirst_N115749 = false
+            jfirst_N116705 = false
             if (not (jt (jb ((deref l_index) >= 0:i64))))
                 break;
             local l_steeringVisitor : i64 = (jm_get_1__hI (deref l_list) (deref l_index))
@@ -1202,7 +1202,7 @@ fn UnitLayer__m_fireOrMove_0 (this)
             return 0:i64
         _;
     else
-        (jm_update_2__hUU (UnitLayer__uget_captionAnimationHelper this) (jgetf_FIRE (CommonPhoneStrings__s_getInstance_0)) (jgetf_RED (UnitLayer__uget_basicColorFactory this)))
+        (jm_update_2__hSU (UnitLayer__uget_captionAnimationHelper this) (jgetf_FIRE (CommonPhoneStrings__s_getInstance_0)) (jgetf_RED (UnitLayer__uget_basicColorFactory this)))
         if ((deref jexc) != 0:i64)
             return 0:i64
         (jm_steeringFireOrStop_1__hO (UnitLayer__uget_rtsLayer2LogHelper this) this)
@@ -1259,10 +1259,10 @@ fn UnitLayer__m_move_0 (this)
                     break;
                 local l_x : i64 = (ji ((UnitLayer__uget_x this) + (ji (deref l_velocityXScaled))))
                 local l_y : i64 = (ji ((UnitLayer__uget_y this) + (ji (deref l_velocityYScaled))))
-                l_x = (jm_keepOnMapX_3__hOII (deref l_tiledLayerUtil) (deref l_tiledLayer) (deref l_x) (jm_getWidth_0 this))
+                l_x = (jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int (deref l_tiledLayerUtil) (deref l_tiledLayer) (deref l_x) (jm_getWidth_0 this))
                 if ((deref jexc) != 0:i64)
                     break;
-                l_y = (jm_keepOnMapY_3__hOII (deref l_tiledLayerUtil) (deref l_tiledLayer) (deref l_y) (jm_getHeight_0 this))
+                l_y = (jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int (deref l_tiledLayerUtil) (deref l_tiledLayer) (deref l_y) (jm_getHeight_0 this))
                 if ((deref jexc) != 0:i64)
                     break;
                 (jm_setPosition_3__hIIU this (deref l_x) (deref l_y) (UnitLayer__uget_z this))
@@ -1270,13 +1270,13 @@ fn UnitLayer__m_move_0 (this)
                     break;
                 _;
             else
-                local l_allbinaryLayer : i64 = (jm_getLayerInterface_1__hO (DropCellPositionHistory__s_getInstance_0) (deref l_cellPosition))
+                local l_allbinaryLayer : i64 = (jm_getLayerInterface_1__hO__xGeographicMapCellPosition (DropCellPositionHistory__s_getInstance_0) (deref l_cellPosition))
                 if ((deref jexc) != 0:i64)
                     break;
                 (jm_setMovingFromStopped_1__hZ (jm_getUnitWaypointBehavior_0 this) 0:i64)
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_addBuildingChase_2__hOO (jm_getUnitWaypointBehavior_0 this) (deref l_allbinaryLayer) (deref l_cellPosition))
+                (jm_addBuildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition (jm_getUnitWaypointBehavior_0 this) (deref l_allbinaryLayer) (deref l_cellPosition))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
@@ -1321,14 +1321,14 @@ fn UnitLayer__m_allStop_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig UnitLayer__m_paint_1__pO i64 i64 -> i64
-fn UnitLayer__m_paint_1__pO (this p_graphics)
+# jsig UnitLayer__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn UnitLayer__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
     if (jt (jm_isVisible_0 this))
-        (AdvancedRTSGameLayer__m_paint_1__hO this (deref l_graphics))
+        (AdvancedRTSGameLayer__m_paint_1__hO__xGraphics this (deref l_graphics))
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_viewPosition : i64 = (jm_getViewPosition_0 this)
@@ -1340,34 +1340,34 @@ fn UnitLayer__m_paint_1__pO (this p_graphics)
         local l_viewY : i64 = (jm_getY_0 (deref l_viewPosition))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_paintXY_3__hOII (UnitLayer__uget_decalAnimation this) (deref l_graphics) (deref l_viewX) (deref l_viewY))
+        (jm_paintXY_3__hOII__xGraphics_int_int (UnitLayer__uget_decalAnimation this) (deref l_graphics) (deref l_viewX) (deref l_viewY))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_paintXY_3__hOII (UnitLayer__uget_rangeAnimation this) (deref l_graphics) (deref l_viewX) (deref l_viewY))
+        (jm_paintXY_3__hOII__xGraphics_int_int (UnitLayer__uget_rangeAnimation this) (deref l_graphics) (deref l_viewX) (deref l_viewY))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_paintXY_3__hOII (UnitLayer__uget_sensorRangeAnimation this) (deref l_graphics) (deref l_viewX) (deref l_viewY))
+        (jm_paintXY_3__hOII__xGraphics_int_int (UnitLayer__uget_sensorRangeAnimation this) (deref l_graphics) (deref l_viewX) (deref l_viewY))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_paint_1__hO (UnitLayer__uget_damageFloatersPaintableInterface this) (deref l_graphics))
+        (jm_paint_1__hO__xGraphics (UnitLayer__uget_damageFloatersPaintableInterface this) (deref l_graphics))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_paint_1__hO (UnitLayer__uget_healthBar this) (deref l_graphics))
+        (jm_paint_1__hO__xGraphics (UnitLayer__uget_healthBar this) (deref l_graphics))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_paintXY_3__hOII (UnitLayer__uget_captionAnimationHelper this) (deref l_graphics) (deref l_viewX) (deref l_viewY))
+        (jm_paintXY_3__hOII__xGraphics_int_int (UnitLayer__uget_captionAnimationHelper this) (deref l_graphics) (deref l_viewX) (deref l_viewY))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_paintXY_3__hOII (UnitLayer__uget_pathAnimation this) (deref l_graphics) (deref l_viewX) (deref l_viewY))
+        (jm_paintXY_3__hOII__xGraphics_int_int (UnitLayer__uget_pathAnimation this) (deref l_graphics) (deref l_viewX) (deref l_viewY))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_paintXY_3__hOII (UnitLayer__uget_resourceAnimation this) (deref l_graphics) (deref l_viewX) (deref l_viewY))
+        (jm_paintXY_3__hOII__xGraphics_int_int (UnitLayer__uget_resourceAnimation this) (deref l_graphics) (deref l_viewX) (deref l_viewY))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     return 0:i64
-# jsig UnitLayer__m_onBuildingEvent_1__pO i64 i64 -> i64
-fn UnitLayer__m_onBuildingEvent_1__pO (this p_event)
+# jsig UnitLayer__m_onBuildingEvent_1__pO__xRTSLayerEvent i64 i64 -> i64
+fn UnitLayer__m_onBuildingEvent_1__pO__xRTSLayerEvent (this p_event)
     returning i64
     let this = (jI this)
     let p_event = (jI p_event)
@@ -1375,7 +1375,7 @@ fn UnitLayer__m_onBuildingEvent_1__pO (this p_event)
     local l_buildingLayer : i64 = (jm_getRtsLayer_0 (deref l_event))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_moveAwayFromBuilding_1__hO (jm_getUnitWaypointBehavior_0 this) (deref l_buildingLayer))
+    (jm_moveAwayFromBuilding_1__hO__xBuildingLayer (jm_getUnitWaypointBehavior_0 this) (deref l_buildingLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -1510,8 +1510,8 @@ fn UnitLayer__m_addLoad_1__pI (this p_resource)
     local l_resource : i64 = p_resource
     (UnitLayer__uset_resourceLoad this (ji ((UnitLayer__uget_resourceLoad this) + (deref l_resource))))
     return 0:i64
-# jsig UnitLayer__m_handleCost_1__pO i64 i64 -> i64
-fn UnitLayer__m_handleCost_1__pO (this p_ownerLayer)
+# jsig UnitLayer__m_handleCost_1__pO__xPathFindingLayerInterface i64 i64 -> i64
+fn UnitLayer__m_handleCost_1__pO__xPathFindingLayerInterface (this p_ownerLayer)
     returning i64
     let this = (jI this)
     let p_ownerLayer = (jI p_ownerLayer)

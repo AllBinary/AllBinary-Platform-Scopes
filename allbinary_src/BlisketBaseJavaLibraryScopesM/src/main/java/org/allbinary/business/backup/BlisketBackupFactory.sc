@@ -87,10 +87,10 @@ fn BlisketBackupFactory__m_getFileBasicArrayList_1__pS (this p_pathString)
     local l_path : i64 = (AbPath__new_2 (deref l_pathString) (jgetf_EMPTY_STRING (BlisketBackupFactory__uget_stringUtil this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_file : i64 = (AbFile__s_createAbFileFromAbPath_1__hO (deref l_path))
+    local l_file : i64 = (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath (deref l_path))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (jm_search_2__hOZ (BlisketBackupFactory__uget_directory this) (deref l_file) 1:i64)
+    return (jm_search_2__hOZ__xAbFile_boolean (BlisketBackupFactory__uget_directory this) (deref l_file) 1:i64)
 # jsig BlisketBackupFactory__m_backup_0 i64 -> i64
 fn BlisketBackupFactory__m_backup_0 (this)
     returning i64
@@ -117,7 +117,7 @@ fn BlisketBackupFactory__m_backup_0 (this)
         local l_fileBasicArrayList : i64 = (jm_getFileBasicArrayList_1__hS this (deref l_backupPath))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_backup_2__hOS this (deref l_fileBasicArrayList) (jr_concat (jm_toFileSystemString_0 (deref l_path)) (jr_str "backup.zip")))
+        (jm_backup_2__hOS__xBasicArrayList_String this (deref l_fileBasicArrayList) (jr_concat (jm_toFileSystemString_0 (deref l_path)) (jr_str "backup.zip")))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -219,7 +219,7 @@ fn BlisketBackupFactory__m_backupViews_0 (this)
             repeat;
         if ((deref jexc) != 0:i64)
             break;
-        (jm_backup_2__hOS this (deref l_fileBasicArrayList) (jr_concat (jm_toFileSystemString_0 (deref l_path)) (jr_str "backupViews.zip")))
+        (jm_backup_2__hOS__xBasicArrayList_String this (deref l_fileBasicArrayList) (jr_concat (jm_toFileSystemString_0 (deref l_path)) (jr_str "backupViews.zip")))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -325,7 +325,7 @@ fn BlisketBackupFactory__m_backupResources_0 (this)
             repeat;
         if ((deref jexc) != 0:i64)
             break;
-        (jm_backup_2__hOS this (deref l_fileBasicArrayList) (jr_concat (jm_toFileSystemString_0 (deref l_path)) (jr_str "backupResources.zip")))
+        (jm_backup_2__hOS__xBasicArrayList_String this (deref l_fileBasicArrayList) (jr_concat (jm_toFileSystemString_0 (deref l_path)) (jr_str "backupResources.zip")))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -405,7 +405,7 @@ fn BlisketBackupFactory__m_backupJsps_0 (this)
             repeat;
         if ((deref jexc) != 0:i64)
             break;
-        (jm_backup_2__hOS this (deref l_fileBasicArrayList) (jr_concat (jm_toFileSystemString_0 (deref l_path)) (jr_str "backupJsps.zip")))
+        (jm_backup_2__hOS__xBasicArrayList_String this (deref l_fileBasicArrayList) (jr_concat (jm_toFileSystemString_0 (deref l_path)) (jr_str "backupJsps.zip")))
         if ((deref jexc) != 0:i64)
             break;
         break;
@@ -419,8 +419,8 @@ fn BlisketBackupFactory__m_backupJsps_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BlisketBackupFactory__m_backup_2__pOS i64 i64 i64 -> i64
-fn BlisketBackupFactory__m_backup_2__pOS (this p_fileBasicArrayList p_zipFile)
+# jsig BlisketBackupFactory__m_backup_2__pOS__xBasicArrayList_String i64 i64 i64 -> i64
+fn BlisketBackupFactory__m_backup_2__pOS__xBasicArrayList_String (this p_fileBasicArrayList p_zipFile)
     returning i64
     let this = (jI this)
     let p_fileBasicArrayList = (jI p_fileBasicArrayList)
@@ -449,7 +449,7 @@ fn BlisketBackupFactory__m_backup_2__pOS (this p_fileBasicArrayList p_zipFile)
         (PreLogUtil__s_put_3__hSOS (jr_concat (jr_str "Creating Backup Zip File: ") (jm_toString_0 (deref l_stringBuffer))) this (jr_str "backup()"))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_create_2__hSO (ZipFileUtil__s_getInstance_0) (deref l_zipFile) (deref l_fileBasicArrayList))
+        (jm_create_2__hSO__xString_BasicArrayList (ZipFileUtil__s_getInstance_0) (deref l_zipFile) (deref l_fileBasicArrayList))
         if ((deref jexc) != 0:i64)
             break;
         (jm_putF_3__hSOS (BlisketBackupFactory__uget_logUtil this) (jr_str "Created Backup Zip File") this (jr_str "backup()"))

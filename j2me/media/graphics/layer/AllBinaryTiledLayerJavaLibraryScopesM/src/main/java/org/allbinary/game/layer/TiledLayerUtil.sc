@@ -65,8 +65,8 @@ fn TiledLayerUtil__s_getInstance_0 ()
     returning i64
     (TiledLayerUtil__clinit)
     return (TiledLayerUtil__sget_instance)
-# jsig TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII i64 i64 i64 i64 i64 -> i64
-fn TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII (this p_terrainTiledLayer p_x p_width p_mapBorderBufferWidth)
+# jsig TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII__xAllBinaryTiledLayer_int_int_int i64 i64 i64 i64 i64 -> i64
+fn TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII__xAllBinaryTiledLayer_int_int_int (this p_terrainTiledLayer p_x p_width p_mapBorderBufferWidth)
     returning i64
     let this = (jI this)
     let p_terrainTiledLayer = (jI p_terrainTiledLayer)
@@ -88,8 +88,8 @@ fn TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII (this p_terrainTiledLayer p_x p_
         l_newX = (deref l_mapBorderBufferWidth)
         _;
     return (deref l_newX)
-# jsig TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII i64 i64 i64 i64 i64 -> i64
-fn TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII (this p_terrainTiledLayer p_y p_height p_mapBorderBufferHeight)
+# jsig TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII__xAllBinaryTiledLayer_int_int_int i64 i64 i64 i64 i64 -> i64
+fn TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII__xAllBinaryTiledLayer_int_int_int (this p_terrainTiledLayer p_y p_height p_mapBorderBufferHeight)
     returning i64
     let this = (jI this)
     let p_terrainTiledLayer = (jI p_terrainTiledLayer)
@@ -111,8 +111,8 @@ fn TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII (this p_terrainTiledLayer p_y p_
         l_newY = (deref l_mapBorderBufferHeight)
         _;
     return (deref l_newY)
-# jsig TiledLayerUtil__m_keepOnMapX_3__pOII i64 i64 i64 i64 -> i64
-fn TiledLayerUtil__m_keepOnMapX_3__pOII (this p_terrainTiledLayer p_x p_width)
+# jsig TiledLayerUtil__m_keepOnMapX_3__pOII__xAllBinaryTiledLayer_int_int i64 i64 i64 i64 -> i64
+fn TiledLayerUtil__m_keepOnMapX_3__pOII__xAllBinaryTiledLayer_int_int (this p_terrainTiledLayer p_x p_width)
     returning i64
     let this = (jI this)
     let p_terrainTiledLayer = (jI p_terrainTiledLayer)
@@ -132,8 +132,8 @@ fn TiledLayerUtil__m_keepOnMapX_3__pOII (this p_terrainTiledLayer p_x p_width)
         l_newX = 0:i64
         _;
     return (deref l_newX)
-# jsig TiledLayerUtil__m_keepOnMapY_3__pOII i64 i64 i64 i64 -> i64
-fn TiledLayerUtil__m_keepOnMapY_3__pOII (this p_terrainTiledLayer p_y p_height)
+# jsig TiledLayerUtil__m_keepOnMapY_3__pOII__xAllBinaryTiledLayer_int_int i64 i64 i64 i64 -> i64
+fn TiledLayerUtil__m_keepOnMapY_3__pOII__xAllBinaryTiledLayer_int_int (this p_terrainTiledLayer p_y p_height)
     returning i64
     let this = (jI this)
     let p_terrainTiledLayer = (jI p_terrainTiledLayer)

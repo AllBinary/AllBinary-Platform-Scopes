@@ -41,7 +41,7 @@ fn ContextTransformer__init_2 (this p_abeClientInformation p_transformInfoInterf
     if ((deref jexc) != 0:i64)
         return 0:i64
     (ContextTransformer__initFields this)
-    (jm_setURIResolver_1__hO this (ContextUriResolver__new_1 (jm_getURIResolver_0 this)))
+    (jm_setURIResolver_1__hO__xURIResolver this (ContextUriResolver__new_1 (jm_getURIResolver_0 this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

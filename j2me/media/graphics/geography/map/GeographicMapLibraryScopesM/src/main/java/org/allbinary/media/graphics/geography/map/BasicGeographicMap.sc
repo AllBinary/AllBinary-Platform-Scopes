@@ -97,8 +97,8 @@ fn BasicGeographicMap__new_9 (p_id p_name p_cellTypeIdToGeographicMapCellType p_
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BasicGeographicMap__m_getCellPosition_2__pIO i64 i64 i64 -> i64
-fn BasicGeographicMap__m_getCellPosition_2__pIO (this p_direction p_oldGeographicMapCellPosition)
+# jsig BasicGeographicMap__m_getCellPosition_2__pIO__xint_GeographicMapCellPosition i64 i64 i64 -> i64
+fn BasicGeographicMap__m_getCellPosition_2__pIO__xint_GeographicMapCellPosition (this p_direction p_oldGeographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_direction = (jI p_direction)
@@ -131,8 +131,8 @@ fn BasicGeographicMap__m_getCellPosition_2__pIO (this p_direction p_oldGeographi
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicGeographicMap__m_getCellPositionNoThrow_2__pIO i64 i64 i64 -> i64
-fn BasicGeographicMap__m_getCellPositionNoThrow_2__pIO (this p_direction p_oldGeographicMapCellPosition)
+# jsig BasicGeographicMap__m_getCellPositionNoThrow_2__pIO__xint_GeographicMapCellPosition i64 i64 i64 -> i64
+fn BasicGeographicMap__m_getCellPositionNoThrow_2__pIO__xint_GeographicMapCellPosition (this p_direction p_oldGeographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_direction = (jI p_direction)
@@ -167,8 +167,8 @@ fn BasicGeographicMap__m_getCellPositionNoThrow_2__pIO (this p_direction p_oldGe
                             return (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)
                     else
                         return (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)
-# jsig BasicGeographicMap__m_isOfFourDirections_2__pOO i64 i64 i64 -> i64
-fn BasicGeographicMap__m_isOfFourDirections_2__pOO (this p_oldGeographicMapCellPosition p_newGeographicMapCellPosition)
+# jsig BasicGeographicMap__m_isOfFourDirections_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition i64 i64 i64 -> i64
+fn BasicGeographicMap__m_isOfFourDirections_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition (this p_oldGeographicMapCellPosition p_newGeographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_oldGeographicMapCellPosition = (jI p_oldGeographicMapCellPosition)
@@ -184,7 +184,7 @@ fn BasicGeographicMap__m_isOfFourDirections_2__pOO (this p_oldGeographicMapCellP
         jfirst_N70866 = false
         if (not (jt (jb ((deref l_index) < 4:i64))))
             break;
-        if (jt (jb ((deref l_newGeographicMapCellPosition) == (jm_getCellPositionNoThrow_2__hIO this (deref l_index) (deref l_oldGeographicMapCellPosition)))))
+        if (jt (jb ((deref l_newGeographicMapCellPosition) == (jm_getCellPositionNoThrow_2__hIO__xint_GeographicMapCellPosition this (deref l_index) (deref l_oldGeographicMapCellPosition)))))
             return 1:i64
         repeat;
     if ((deref jexc) != 0:i64)
@@ -230,8 +230,8 @@ fn BasicGeographicMap__m_getCellPositionAtXYNoThrow_2__pII (this p_x p_y)
             return (jm_getAt_2__hII (BasicGeographicMap__uget_geographicMapCellPositionFactory this) (deref l_i_column) (deref l_i_row))
     else
         return (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)
-# jsig BasicGeographicMap__m_isOnMap_1__pO i64 i64 -> i64
-fn BasicGeographicMap__m_isOnMap_1__pO (this p_geographicMapCellPosition)
+# jsig BasicGeographicMap__m_isOnMap_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn BasicGeographicMap__m_isOnMap_1__pO__xGeographicMapCellPosition (this p_geographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_geographicMapCellPosition = (jI p_geographicMapCellPosition)
@@ -249,8 +249,8 @@ fn BasicGeographicMap__m_isOnMap_1__pO (this p_geographicMapCellPosition)
         return 1:i64
     else
         return 0:i64
-# jsig BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO i64 i64 i64 i64 i64 i64 -> i64
-fn BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO (this p_x p_y p_x2 p_y2 p_geographicMapCellPositionList)
+# jsig BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO__xint_int_int_int_BasicArrayList i64 i64 i64 i64 i64 i64 -> i64
+fn BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO__xint_int_int_int_BasicArrayList (this p_x p_y p_x2 p_y2 p_geographicMapCellPositionList)
     returning i64
     let this = (jI this)
     let p_x = (jI p_x)
@@ -311,8 +311,8 @@ fn BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO (this p_x p_y p_x2 p
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_geographicMapCellPositionList)
-# jsig BasicGeographicMap__m_getCellPositionsAt_3__pOAA i64 i64 i64 i64 -> i64
-fn BasicGeographicMap__m_getCellPositionsAt_3__pOAA (this p_layer p_currentCellPositionArray p_cellPositionArray)
+# jsig BasicGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA i64 i64 i64 i64 -> i64
+fn BasicGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA (this p_layer p_currentCellPositionArray p_cellPositionArray)
     returning i64
     let this = (jI this)
     let p_layer = (jI p_layer)
@@ -376,7 +376,7 @@ fn BasicGeographicMap__m_getCellTypeAtXY_2__pII (this p_x p_y)
     local l_cellPosition : i64 = (jm_getCellPositionAtXY_2__hII this (deref l_x) (deref l_y))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (jm_getCellTypeAt_1__hO this (deref l_cellPosition))
+    return (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition this (deref l_cellPosition))
 # jsig BasicGeographicMap__m_getGeographicMapCellPositionFactory_0 i64 -> i64
 fn BasicGeographicMap__m_getGeographicMapCellPositionFactory_0 (this)
     returning i64
@@ -422,13 +422,13 @@ fn BasicGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI (this p_cellTypeId)
     let p_cellTypeId = (jI p_cellTypeId)
     local l_cellTypeId : i64 = p_cellTypeId
     return (SimpleGeographicMap__m_getCellTypeFromMapCellTypeInt_1__hI this (deref l_cellTypeId))
-# jsig BasicGeographicMap__m_getCellTypeAt_1__pO i64 i64 -> i64
-fn BasicGeographicMap__m_getCellTypeAt_1__pO (this p_cellPosition)
+# jsig BasicGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn BasicGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition (this p_cellPosition)
     returning i64
     let this = (jI this)
     let p_cellPosition = (jI p_cellPosition)
     local l_cellPosition : i64 = p_cellPosition
-    return (SimpleGeographicMap__m_getCellTypeAt_1__hO this (deref l_cellPosition))
+    return (SimpleGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition this (deref l_cellPosition))
 # jsig BasicGeographicMap__m_getForegroundBasicColor_0 i64 -> i64
 fn BasicGeographicMap__m_getForegroundBasicColor_0 (this)
     returning i64

@@ -99,7 +99,7 @@ fn AndroidHardware__m_init_1__pS (this p_filePath)
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    local jsave_N69939 : i64 = (deref jexc)
+    local jsave_N69982 : i64 = (deref jexc)
     jexc = 0:i64
     if (jt (jb ((deref l_lineNumberReader) != 0:i64)))
         (jm_close_0 (deref l_lineNumberReader))
@@ -107,7 +107,7 @@ fn AndroidHardware__m_init_1__pS (this p_filePath)
             return 0:i64
         _;
     if ((deref jexc) == 0:i64)
-        jexc = (deref jsave_N69939)
+        jexc = (deref jsave_N69982)
         _;
     if ((deref jexc) != 0:i64)
         return 0:i64
@@ -138,7 +138,7 @@ fn AndroidHardware__m_get_1__pS (this p_filePath)
             l_nextLine = (jm_readLine_0 (deref l_lineNumberReader))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_add_1__hO (AndroidHardware__uget_componentInterfaceVector this) (UnknownHardware__new_1 (deref l_nextLine)))
+            (jm_add_1__hO__xUnknownHardware (AndroidHardware__uget_componentInterfaceVector this) (UnknownHardware__new_1 (deref l_nextLine)))
             if ((deref jexc) != 0:i64)
                 break;
             repeat;
@@ -165,12 +165,12 @@ fn AndroidHardware__m_toString_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N70873 : bool = true
+    local jfirst_N70916 : bool = true
     loop ()
-        if (not (deref jfirst_N70873))
+        if (not (deref jfirst_N70916))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N70873 = false
+        jfirst_N70916 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_componentInterface : i64 = (jm_get_1__hI (AndroidHardware__uget_componentInterfaceVector this) (deref l_index))
@@ -186,15 +186,15 @@ fn AndroidHardware__m_toString_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jm_toString_0 (deref l_stringBuilder))
-# jsig AndroidHardware__m_compareTo_1__pO i64 i64 -> i64
-fn AndroidHardware__m_compareTo_1__pO (this p_hardwareInterface)
+# jsig AndroidHardware__m_compareTo_1__pO__xHardwareInterface i64 i64 -> i64
+fn AndroidHardware__m_compareTo_1__pO__xHardwareInterface (this p_hardwareInterface)
     returning i64
     let this = (jI this)
     let p_hardwareInterface = (jI p_hardwareInterface)
     local l_hardwareInterface : i64 = p_hardwareInterface
     return 1:i64
-# jsig AndroidHardware__m_difference_1__pO i64 i64 -> i64
-fn AndroidHardware__m_difference_1__pO (this p_hardwareInterface)
+# jsig AndroidHardware__m_difference_1__pO__xHardwareInterface i64 i64 -> i64
+fn AndroidHardware__m_difference_1__pO__xHardwareInterface (this p_hardwareInterface)
     returning i64
     let this = (jI this)
     let p_hardwareInterface = (jI p_hardwareInterface)

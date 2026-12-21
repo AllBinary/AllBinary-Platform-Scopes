@@ -73,13 +73,13 @@ fn RTSLayerHudPaintable__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig RTSLayerHudPaintable__m_updateMeasurement_1__pO i64 i64 -> i64
-fn RTSLayerHudPaintable__m_updateMeasurement_1__pO (this p_graphics)
+# jsig RTSLayerHudPaintable__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn RTSLayerHudPaintable__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (SelectionHudPaintable__m_updateMeasurement_1__hO this (deref l_graphics))
+    (SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics this (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_font : i64 = (jm_getFont_0 (deref l_graphics))
@@ -111,23 +111,23 @@ fn RTSLayerHudPaintable__m_updateSelectionInfo_0 (this)
         return 0:i64
     (RTSLayerHudPaintable__uset_myFontProcessor this (RTSLayerHudPaintable__uget_updateMyFontProcessor this))
     return 0:i64
-# jsig RTSLayerHudPaintable__m_paint_1__pO i64 i64 -> i64
-fn RTSLayerHudPaintable__m_paint_1__pO (this p_graphics)
+# jsig RTSLayerHudPaintable__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn RTSLayerHudPaintable__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (SelectionHudPaintable__m_paint_1__hO this (deref l_graphics))
+    (SelectionHudPaintable__m_paint_1__hO__xGraphics this (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_size : i64 = (jr_alen (RTSLayerHudPaintable__uget_weaponProperties this))
     local l_index : i64 = 0:i64
-    local jfirst_N77858 : bool = true
+    local jfirst_N77879 : bool = true
     loop ()
-        if (not (deref jfirst_N77858))
+        if (not (deref jfirst_N77879))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N77858 = false
+        jfirst_N77879 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         (jm_drawString_4__hSUUI (deref l_graphics) (jr_aget (RTSLayerHudPaintable__uget_weaponProperties this) (deref l_index)) (RTSLayerHudPaintable__uget_textX this) (ji ((RTSLayerHudPaintable__uget_y this) + (ji ((ji ((deref l_index) + 1:i64)) * (RTSLayerHudPaintable__uget_fontHeight this))))) 0:i64)
@@ -137,8 +137,8 @@ fn RTSLayerHudPaintable__m_paint_1__pO (this p_graphics)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig RTSLayerHudPaintable__m_setRtsLayer_1__pO i64 i64 -> i64
-fn RTSLayerHudPaintable__m_setRtsLayer_1__pO (this p_rtsLayer)
+# jsig RTSLayerHudPaintable__m_setRtsLayer_1__pO__xRTSLayer i64 i64 -> i64
+fn RTSLayerHudPaintable__m_setRtsLayer_1__pO__xRTSLayer (this p_rtsLayer)
     returning i64
     let this = (jI this)
     let p_rtsLayer = (jI p_rtsLayer)

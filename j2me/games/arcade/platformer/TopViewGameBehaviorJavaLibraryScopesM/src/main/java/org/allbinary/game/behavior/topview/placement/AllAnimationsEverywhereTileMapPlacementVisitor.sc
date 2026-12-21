@@ -46,8 +46,8 @@ fn AllAnimationsEverywhereTileMapPlacementVisitor__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA i64 i64 i64 -> i64
-fn AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA (this p_lastMap p_mapData)
+# jsig AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA i64 i64 i64 -> i64
+fn AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA (this p_lastMap p_mapData)
     returning i64
     let this = (jI this)
     let p_lastMap = (jI p_lastMap)
@@ -59,21 +59,21 @@ fn AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA (this p_lastMa
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N67621 : bool = true
+    local jfirst_N67648 : bool = true
     loop ()
-        if (not (deref jfirst_N67621))
+        if (not (deref jfirst_N67648))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N67621 = false
+        jfirst_N67648 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_index2 : i64 = 0:i64
-        local jfirst_N67629 : bool = true
+        local jfirst_N67656 : bool = true
         loop ()
-            if (not (deref jfirst_N67629))
+            if (not (deref jfirst_N67656))
                 l_index2 = (ji ((deref l_index2) + 7:i64))
                 _;
-            jfirst_N67629 = false
+            jfirst_N67656 = false
             if (not (jt (jb ((deref l_index2) < (deref l_size2)))))
                 break;
             (jr_aset (jr_aget (deref l_mapData) (deref l_index)) (deref l_index2) 1:i64)

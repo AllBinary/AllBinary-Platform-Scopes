@@ -53,13 +53,13 @@ fn HighScoresHelper__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig HighScoresHelper__m_setHighScoresArray_1__pA i64 i64 -> i64
-fn HighScoresHelper__m_setHighScoresArray_1__pA (this p_highScoresArrayP)
+# jsig HighScoresHelper__m_setHighScoresArray_1__pA__xHighScoresA i64 i64 -> i64
+fn HighScoresHelper__m_setHighScoresArray_1__pA__xHighScoresA (this p_highScoresArrayP)
     returning i64
     let this = (jI this)
     let p_highScoresArrayP = (jI p_highScoresArrayP)
     local l_highScoresArrayP : i64 = p_highScoresArrayP
-    (HighScoresHelperBase__m_setHighScoresArray_1__hA this (deref l_highScoresArrayP))
+    (HighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA this (deref l_highScoresArrayP))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setSize_1__hI (HighScoresHelper__uget_circularIndexUtil this) (jr_alen (HighScoresHelper__uget_highScoresArrayP this)))

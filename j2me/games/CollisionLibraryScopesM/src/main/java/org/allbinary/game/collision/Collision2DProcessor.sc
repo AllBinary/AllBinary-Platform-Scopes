@@ -32,8 +32,8 @@ fn Collision2DProcessor__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig Collision2DProcessor__m_isCollision_2__pOO i64 i64 i64 -> i64
-fn Collision2DProcessor__m_isCollision_2__pOO (this p_myLayer p_myLayer2)
+# jsig Collision2DProcessor__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer i64 i64 i64 -> i64
+fn Collision2DProcessor__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer (this p_myLayer p_myLayer2)
     returning i64
     let this = (jI this)
     let p_myLayer = (jI p_myLayer)

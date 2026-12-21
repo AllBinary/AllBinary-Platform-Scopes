@@ -84,7 +84,7 @@ fn LayerUtil__s_toString_4__pOIII (p_hashtable p_x p_y p_z)
     (jm_append_1__hS (deref l_stringBuffer) (LayerUtil__sget_HASHTABLE))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_append_1__hS (deref l_stringBuffer) (jm_toString_1__hO (StringUtil__s_getInstance_0) (deref l_hashtable)))
+    (jm_append_1__hS (deref l_stringBuffer) (jm_toString_1__hO__xABHashtable (StringUtil__s_getInstance_0) (deref l_hashtable)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_append_1__hS (deref l_stringBuffer) (jgetf_SPACE (deref l_commonSeps)))

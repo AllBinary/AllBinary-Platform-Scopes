@@ -100,12 +100,12 @@ fn ValidationViewHelper__m_toValidationInfoDoc_0 (this)
     let this = (jI this)
     loop ()
         return (jm_toValidationInfoDoc_0 (ValidationViewHelper__uget_viewInterface this))
-# jsig ValidationViewHelper__m_toValidationInfoNode_1__pO i64 i64 -> i64
-fn ValidationViewHelper__m_toValidationInfoNode_1__pO (this p_document)
+# jsig ValidationViewHelper__m_toValidationInfoNode_1__pO__xDocument i64 i64 -> i64
+fn ValidationViewHelper__m_toValidationInfoNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
     local l_document : i64 = p_document
     loop ()
-        return (jm_toValidationInfoNode_1__hO (ValidationViewHelper__uget_viewInterface this) (deref l_document))
+        return (jm_toValidationInfoNode_1__hO__xDocument (ValidationViewHelper__uget_viewInterface this) (deref l_document))
 

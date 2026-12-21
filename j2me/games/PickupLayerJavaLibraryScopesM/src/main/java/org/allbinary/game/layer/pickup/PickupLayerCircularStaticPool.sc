@@ -66,8 +66,8 @@ fn PickupLayerCircularStaticPool__s_getInstance_0 ()
     returning i64
     (PickupLayerCircularStaticPool__clinit)
     return (PickupLayerCircularStaticPool__sget_SINGLETON)
-# jsig PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII i64 i64 i64 i64 i64 -> i64
-fn PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII (this p_pickedUpLayerInterfaceFactoryInterface p_x p_y p_z)
+# jsig PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int i64 i64 i64 i64 i64 -> i64
+fn PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int (this p_pickedUpLayerInterfaceFactoryInterface p_x p_y p_z)
     returning i64
     let this = (jI this)
     let p_pickedUpLayerInterfaceFactoryInterface = (jI p_pickedUpLayerInterfaceFactoryInterface)

@@ -65,13 +65,13 @@ fn DataOutputStreamFactory__s_getInstance_0 ()
     returning i64
     (DataOutputStreamFactory__clinit)
     return (DataOutputStreamFactory__sget_instance)
-# jsig DataOutputStreamFactory__m_getInstanceForAbFile_1__pO i64 i64 -> i64
-fn DataOutputStreamFactory__m_getInstanceForAbFile_1__pO (this p_file)
+# jsig DataOutputStreamFactory__m_getInstanceForAbFile_1__pO__xAbFile i64 i64 -> i64
+fn DataOutputStreamFactory__m_getInstanceForAbFile_1__pO__xAbFile (this p_file)
     returning i64
     let this = (jI this)
     let p_file = (jI p_file)
     local l_file : i64 = p_file
-    local l_idFileOutputStream : i64 = (AbFileOutputStream__s_createFromAbFile_1__hO (deref l_file))
+    local l_idFileOutputStream : i64 = (AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile (deref l_file))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_idOutData : i64 = (AbDataOutputStream__new_1 (deref l_idFileOutputStream))

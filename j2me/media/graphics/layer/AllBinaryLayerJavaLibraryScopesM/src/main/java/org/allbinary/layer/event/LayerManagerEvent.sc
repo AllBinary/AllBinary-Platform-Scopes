@@ -63,8 +63,8 @@ fn LayerManagerEvent__m_getLayerInterface_0 (this)
     returning i64
     let this = (jI this)
     return (LayerManagerEvent__uget_layerInterface this)
-# jsig LayerManagerEvent__m_setLayerInterface_1__pO i64 i64 -> i64
-fn LayerManagerEvent__m_setLayerInterface_1__pO (this p_layerInterface)
+# jsig LayerManagerEvent__m_setLayerInterface_1__pO__xAllBinaryLayer i64 i64 -> i64
+fn LayerManagerEvent__m_setLayerInterface_1__pO__xAllBinaryLayer (this p_layerInterface)
     returning i64
     let this = (jI this)
     let p_layerInterface = (jI p_layerInterface)

@@ -74,8 +74,8 @@ fn ImageMiniMapLayer__m_init_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ImageMiniMapLayer__m_paint_1__pO i64 i64 -> i64
-fn ImageMiniMapLayer__m_paint_1__pO (this p_graphics)
+# jsig ImageMiniMapLayer__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn ImageMiniMapLayer__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -83,7 +83,7 @@ fn ImageMiniMapLayer__m_paint_1__pO (this p_graphics)
     (jm_drawImage_4__hOUUI (deref l_graphics) (ImageMiniMapLayer__uget_image this) (ImageMiniMapLayer__uget_x this) (ImageMiniMapLayer__uget_y this) (ImageMiniMapLayer__uget_anchor this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paintDots_1__hO this (deref l_graphics))
+    (jm_paintDots_1__hO__xGraphics this (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

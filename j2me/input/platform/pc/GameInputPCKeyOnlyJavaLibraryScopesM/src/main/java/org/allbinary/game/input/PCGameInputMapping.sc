@@ -47,8 +47,8 @@ fn PCGameInputMapping__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PCGameInputMapping__m_init_1__pO i64 i64 -> i64
-fn PCGameInputMapping__m_init_1__pO (this p_abeClientInformation)
+# jsig PCGameInputMapping__m_init_1__pO__xAbeClientInformationInterface i64 i64 -> i64
+fn PCGameInputMapping__m_init_1__pO__xAbeClientInformationInterface (this p_abeClientInformation)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -59,20 +59,20 @@ fn PCGameInputMapping__m_init_1__pO (this p_abeClientInformation)
     (PCKeyFactory__s_getInstance_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (PersistentInputMapping__m_init_1__hO this (deref l_abeClientInformation))
+    (PersistentInputMapping__m_init_1__hO__xAbeClientInformationInterface this (deref l_abeClientInformation))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((jt (jb ((jm_getTotalMapped_0 this) == 0:i64))) or (jt (jm_isDefaultNew_0 this)))))
         (jm_addMapping_1__hU (jm_getInputMapping_0 this) (jm_getDefault_0 this))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_save_1__hO this (deref l_abeClientInformation))
+        (jm_save_1__hO__xAbeClientInformationInterface this (deref l_abeClientInformation))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     return 0:i64
-# jsig PCGameInputMapping__m_isDelete_1__pO i64 i64 -> i64
-fn PCGameInputMapping__m_isDelete_1__pO (this p_input)
+# jsig PCGameInputMapping__m_isDelete_1__pO__xInput i64 i64 -> i64
+fn PCGameInputMapping__m_isDelete_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
@@ -81,8 +81,8 @@ fn PCGameInputMapping__m_isDelete_1__pO (this p_input)
         return 1:i64
     else
         return 0:i64
-# jsig PCGameInputMapping__m_isSystemInput_1__pO i64 i64 -> i64
-fn PCGameInputMapping__m_isSystemInput_1__pO (this p_input)
+# jsig PCGameInputMapping__m_isSystemInput_1__pO__xInput i64 i64 -> i64
+fn PCGameInputMapping__m_isSystemInput_1__pO__xInput (this p_input)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)

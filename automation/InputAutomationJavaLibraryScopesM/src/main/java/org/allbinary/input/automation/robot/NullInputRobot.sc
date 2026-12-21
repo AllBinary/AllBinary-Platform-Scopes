@@ -94,8 +94,8 @@ fn NullInputRobot__m_getMousePoint_0 (this)
     returning i64
     let this = (jI this)
     return (PointFactory__s_getInstance_2__hII 0:i64 0:i64)
-# jsig NullInputRobot__m_keyPress_1__pO i64 i64 -> i64
-fn NullInputRobot__m_keyPress_1__pO (this p_keycode)
+# jsig NullInputRobot__m_keyPress_1__pO__xInteger i64 i64 -> i64
+fn NullInputRobot__m_keyPress_1__pO__xInteger (this p_keycode)
     returning i64
     let this = (jI this)
     let p_keycode = (jI p_keycode)
@@ -104,8 +104,8 @@ fn NullInputRobot__m_keyPress_1__pO (this p_keycode)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NullInputRobot__m_keyRelease_1__pO i64 i64 -> i64
-fn NullInputRobot__m_keyRelease_1__pO (this p_keycode)
+# jsig NullInputRobot__m_keyRelease_1__pO__xInteger i64 i64 -> i64
+fn NullInputRobot__m_keyRelease_1__pO__xInteger (this p_keycode)
     returning i64
     let this = (jI this)
     let p_keycode = (jI p_keycode)
@@ -114,8 +114,8 @@ fn NullInputRobot__m_keyRelease_1__pO (this p_keycode)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NullInputRobot__m_mouseMove_2__pOO i64 i64 i64 -> i64
-fn NullInputRobot__m_mouseMove_2__pOO (this p_x p_y)
+# jsig NullInputRobot__m_mouseMove_2__pOO__xInteger_Integer i64 i64 i64 -> i64
+fn NullInputRobot__m_mouseMove_2__pOO__xInteger_Integer (this p_x p_y)
     returning i64
     let this = (jI this)
     let p_x = (jI p_x)
@@ -126,8 +126,8 @@ fn NullInputRobot__m_mouseMove_2__pOO (this p_x p_y)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NullInputRobot__m_mousePress_1__pO i64 i64 -> i64
-fn NullInputRobot__m_mousePress_1__pO (this p_buttons)
+# jsig NullInputRobot__m_mousePress_1__pO__xInteger i64 i64 -> i64
+fn NullInputRobot__m_mousePress_1__pO__xInteger (this p_buttons)
     returning i64
     let this = (jI this)
     let p_buttons = (jI p_buttons)
@@ -136,8 +136,8 @@ fn NullInputRobot__m_mousePress_1__pO (this p_buttons)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NullInputRobot__m_mouseRelease_1__pO i64 i64 -> i64
-fn NullInputRobot__m_mouseRelease_1__pO (this p_buttons)
+# jsig NullInputRobot__m_mouseRelease_1__pO__xInteger i64 i64 -> i64
+fn NullInputRobot__m_mouseRelease_1__pO__xInteger (this p_buttons)
     returning i64
     let this = (jI this)
     let p_buttons = (jI p_buttons)
@@ -146,15 +146,15 @@ fn NullInputRobot__m_mouseRelease_1__pO (this p_buttons)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NullInputRobot__m_createScreenCapture_1__pO i64 i64 -> i64
-fn NullInputRobot__m_createScreenCapture_1__pO (this p_screenRect)
+# jsig NullInputRobot__m_createScreenCapture_1__pO__xRectangle i64 i64 -> i64
+fn NullInputRobot__m_createScreenCapture_1__pO__xRectangle (this p_screenRect)
     returning i64
     let this = (jI this)
     let p_screenRect = (jI p_screenRect)
     local l_screenRect : i64 = p_screenRect
     return 0:i64
-# jsig NullInputRobot__m_delay_1__pO i64 i64 -> i64
-fn NullInputRobot__m_delay_1__pO (this p_ms)
+# jsig NullInputRobot__m_delay_1__pO__xInteger i64 i64 -> i64
+fn NullInputRobot__m_delay_1__pO__xInteger (this p_ms)
     returning i64
     let this = (jI this)
     let p_ms = (jI p_ms)
@@ -165,8 +165,8 @@ fn NullInputRobot__m_getAutoDelay_0 (this)
     returning i64
     let this = (jI this)
     return -1:i64
-# jsig NullInputRobot__m_getPixelColor_2__pOO i64 i64 i64 -> i64
-fn NullInputRobot__m_getPixelColor_2__pOO (this p_x p_y)
+# jsig NullInputRobot__m_getPixelColor_2__pOO__xInteger_Integer i64 i64 i64 -> i64
+fn NullInputRobot__m_getPixelColor_2__pOO__xInteger_Integer (this p_x p_y)
     returning i64
     let this = (jI this)
     let p_x = (jI p_x)
@@ -179,15 +179,15 @@ fn NullInputRobot__m_isAutoWaitForIdle_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig NullInputRobot__m_mouseWheel_1__pO i64 i64 -> i64
-fn NullInputRobot__m_mouseWheel_1__pO (this p_wheelAmt)
+# jsig NullInputRobot__m_mouseWheel_1__pO__xInteger i64 i64 -> i64
+fn NullInputRobot__m_mouseWheel_1__pO__xInteger (this p_wheelAmt)
     returning i64
     let this = (jI this)
     let p_wheelAmt = (jI p_wheelAmt)
     local l_wheelAmt : i64 = p_wheelAmt
     return 0:i64
-# jsig NullInputRobot__m_setAutoDelay_1__pO i64 i64 -> i64
-fn NullInputRobot__m_setAutoDelay_1__pO (this p_ms)
+# jsig NullInputRobot__m_setAutoDelay_1__pO__xInteger i64 i64 -> i64
+fn NullInputRobot__m_setAutoDelay_1__pO__xInteger (this p_ms)
     returning i64
     let this = (jI this)
     let p_ms = (jI p_ms)
@@ -210,28 +210,28 @@ fn NullInputRobot__m_waitForIdle_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig NullInputRobot__m_mouseMove_1__pO i64 i64 -> i64
-fn NullInputRobot__m_mouseMove_1__pO (this p_point)
+# jsig NullInputRobot__m_mouseMove_1__pO__xPoint i64 i64 -> i64
+fn NullInputRobot__m_mouseMove_1__pO__xPoint (this p_point)
     returning i64
     let this = (jI this)
     let p_point = (jI p_point)
     local l_point : i64 = p_point
-    (AbstractInputRobot__m_mouseMove_1__hO this (deref l_point))
+    (AbstractInputRobot__m_mouseMove_1__hO__xPoint this (deref l_point))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NullInputRobot__m_mouseMoveToTarget_1__pO i64 i64 -> i64
-fn NullInputRobot__m_mouseMoveToTarget_1__pO (this p_rectangle)
+# jsig NullInputRobot__m_mouseMoveToTarget_1__pO__xRectangle i64 i64 -> i64
+fn NullInputRobot__m_mouseMoveToTarget_1__pO__xRectangle (this p_rectangle)
     returning i64
     let this = (jI this)
     let p_rectangle = (jI p_rectangle)
     local l_rectangle : i64 = p_rectangle
-    (AbstractInputRobot__m_mouseMoveToTarget_1__hO this (deref l_rectangle))
+    (AbstractInputRobot__m_mouseMoveToTarget_1__hO__xRectangle this (deref l_rectangle))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig NullInputRobot__m_mouseMoveToTarget_3__pOOO i64 i64 i64 i64 -> i64
-fn NullInputRobot__m_mouseMoveToTarget_3__pOOO (this p_rectangle p_x p_y)
+# jsig NullInputRobot__m_mouseMoveToTarget_3__pOOO__xRectangle_Integer_Integer i64 i64 i64 i64 -> i64
+fn NullInputRobot__m_mouseMoveToTarget_3__pOOO__xRectangle_Integer_Integer (this p_rectangle p_x p_y)
     returning i64
     let this = (jI this)
     let p_rectangle = (jI p_rectangle)
@@ -240,7 +240,7 @@ fn NullInputRobot__m_mouseMoveToTarget_3__pOOO (this p_rectangle p_x p_y)
     local l_rectangle : i64 = p_rectangle
     local l_x : i64 = p_x
     local l_y : i64 = p_y
-    (AbstractInputRobot__m_mouseMoveToTarget_3__hOOO this (deref l_rectangle) (deref l_x) (deref l_y))
+    (AbstractInputRobot__m_mouseMoveToTarget_3__hOOO__xRectangle_Integer_Integer this (deref l_rectangle) (deref l_x) (deref l_y))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

@@ -114,8 +114,8 @@ fn LicenseInitInfo__m_getServerList_0 (this)
     returning i64
     let this = (jI this)
     return (LicenseInitInfo__uget_serverList this)
-# jsig LicenseInitInfo__m_setServerList_1__pO i64 i64 -> i64
-fn LicenseInitInfo__m_setServerList_1__pO (this p_servers)
+# jsig LicenseInitInfo__m_setServerList_1__pO__xBasicArrayList i64 i64 -> i64
+fn LicenseInitInfo__m_setServerList_1__pO__xBasicArrayList (this p_servers)
     returning i64
     let this = (jI this)
     let p_servers = (jI p_servers)

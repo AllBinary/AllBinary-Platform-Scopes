@@ -95,12 +95,12 @@ fn InputToGameKeyMapping__m_clear_0 (this)
     returning i64
     let this = (jI this)
     local l_index : i64 = (ji ((jr_alen (InputToGameKeyMapping__uget_platformToGameKeyMapping this)) - 1:i64))
-    local jfirst_N75509 : bool = true
+    local jfirst_N75587 : bool = true
     loop ()
-        if (not (deref jfirst_N75509))
+        if (not (deref jfirst_N75587))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N75509 = false
+        jfirst_N75587 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         (jr_aset (InputToGameKeyMapping__uget_platformToGameKeyMapping this) (deref l_index) (jgetf_NONE (InputToGameKeyMapping__uget_gameKeyFactory this)))
@@ -121,26 +121,26 @@ fn InputToGameKeyMapping__m_removeAll_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InputToGameKeyMapping__m_addMapping_1__pO i64 i64 -> i64
-fn InputToGameKeyMapping__m_addMapping_1__pO (this p_inputToGameKeyMapping)
+# jsig InputToGameKeyMapping__m_addMapping_1__pO__xInputToGameKeyMapping i64 i64 -> i64
+fn InputToGameKeyMapping__m_addMapping_1__pO__xInputToGameKeyMapping (this p_inputToGameKeyMapping)
     returning i64
     let this = (jI this)
     let p_inputToGameKeyMapping = (jI p_inputToGameKeyMapping)
     local l_inputToGameKeyMapping : i64 = p_inputToGameKeyMapping
     local l_index : i64 = (ji ((jm_getMaxMappable_0 (deref l_inputToGameKeyMapping)) - 1:i64))
-    local jfirst_N75745 : bool = true
+    local jfirst_N75823 : bool = true
     loop ()
-        if (not (deref jfirst_N75745))
+        if (not (deref jfirst_N75823))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N75745 = false
+        jfirst_N75823 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         local l_input : i64 = (jm_getInstance_1__hI (deref l_inputToGameKeyMapping) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_input) != (jgetf_NONE (InputToGameKeyMapping__uget_gameKeyFactory this)))))
-            (jm_addAll_2__hOU this (deref l_input) (jm_getMappedInput_1__hO (deref l_inputToGameKeyMapping) (deref l_input)))
+            (jm_addAll_2__hOU this (deref l_input) (jm_getMappedInput_1__hO__xInput (deref l_inputToGameKeyMapping) (deref l_input)))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -148,8 +148,8 @@ fn InputToGameKeyMapping__m_addMapping_1__pO (this p_inputToGameKeyMapping)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InputToGameKeyMapping__m_addAll_2__pOO i64 i64 i64 -> i64
-fn InputToGameKeyMapping__m_addAll_2__pOO (this p_input p_list)
+# jsig InputToGameKeyMapping__m_addAll_2__pOO__xInput_BasicArrayList i64 i64 i64 -> i64
+fn InputToGameKeyMapping__m_addAll_2__pOO__xInput_BasicArrayList (this p_input p_list)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
@@ -157,59 +157,59 @@ fn InputToGameKeyMapping__m_addAll_2__pOO (this p_input p_list)
     local l_input : i64 = p_input
     local l_list : i64 = p_list
     local l_index : i64 = (ji ((jm_size_0 (deref l_list)) - 1:i64))
-    local jfirst_N76064 : bool = true
+    local jfirst_N76142 : bool = true
     loop ()
-        if (not (deref jfirst_N76064))
+        if (not (deref jfirst_N76142))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N76064 = false
+        jfirst_N76142 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         local l_mappedToInput : i64 = (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_2__hOO this (deref l_input) (deref l_mappedToInput))
+        (jm_add_2__hOO__xInput_Input this (deref l_input) (deref l_mappedToInput))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InputToGameKeyMapping__m_add_2__pOO i64 i64 i64 -> i64
-fn InputToGameKeyMapping__m_add_2__pOO (this p_input p_mappedToInput)
+# jsig InputToGameKeyMapping__m_add_2__pOO__xInput_Input i64 i64 i64 -> i64
+fn InputToGameKeyMapping__m_add_2__pOO__xInput_Input (this p_input p_mappedToInput)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
     let p_mappedToInput = (jI p_mappedToInput)
     local l_input : i64 = p_input
     local l_mappedToInput : i64 = p_mappedToInput
-    (InputMapping__m_add_2__hOO this (deref l_input) (deref l_mappedToInput))
+    (InputMapping__m_add_2__hOO__xInput_Input this (deref l_input) (deref l_mappedToInput))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_set_2__hOO this (deref l_input) (deref l_mappedToInput))
+    (jm_set_2__hOO__xInput_Input this (deref l_input) (deref l_mappedToInput))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InputToGameKeyMapping__m_remove_2__pOO i64 i64 i64 -> i64
-fn InputToGameKeyMapping__m_remove_2__pOO (this p_input p_mappedToInput)
+# jsig InputToGameKeyMapping__m_remove_2__pOO__xInput_Input i64 i64 i64 -> i64
+fn InputToGameKeyMapping__m_remove_2__pOO__xInput_Input (this p_input p_mappedToInput)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
     let p_mappedToInput = (jI p_mappedToInput)
     local l_input : i64 = p_input
     local l_mappedToInput : i64 = p_mappedToInput
-    (jm_putF_3__hSOS (InputToGameKeyMapping__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_START_LABEL (CommonLabels__s_getInstance_0))) (jm_toString_1__hO (StringUtil__s_getInstance_0) (deref l_input))) (jr_str " == ")) (jm_toString_1__hO (StringUtil__s_getInstance_0) (deref l_mappedToInput)))) this (jr_str "InputToGameKeyMapping::remove"))
+    (jm_putF_3__hSOS (InputToGameKeyMapping__uget_logUtil this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (jgetf_START_LABEL (CommonLabels__s_getInstance_0))) (jm_toString_1__hO__xInput (StringUtil__s_getInstance_0) (deref l_input))) (jr_str " == ")) (jm_toString_1__hO__xInput (StringUtil__s_getInstance_0) (deref l_mappedToInput)))) this (jr_str "InputToGameKeyMapping::remove"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (InputMapping__m_remove_2__hOO this (deref l_input) (deref l_mappedToInput))
+    (InputMapping__m_remove_2__hOO__xInput_Input this (deref l_input) (deref l_mappedToInput))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_set_2__hOU this (deref l_input) (jgetf_NONE (InputToGameKeyMapping__uget_gameKeyFactory this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InputToGameKeyMapping__m_set_2__pOO i64 i64 i64 -> i64
-fn InputToGameKeyMapping__m_set_2__pOO (this p_input p_mappedToInput)
+# jsig InputToGameKeyMapping__m_set_2__pOO__xInput_Input i64 i64 i64 -> i64
+fn InputToGameKeyMapping__m_set_2__pOO__xInput_Input (this p_input p_mappedToInput)
     returning i64
     let this = (jI this)
     let p_input = (jI p_input)
@@ -243,12 +243,12 @@ fn InputToGameKeyMapping__m_getReverseInstance_1__pI (this p_id)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N77178 : bool = true
+    local jfirst_N77256 : bool = true
     loop ()
-        if (not (deref jfirst_N77178))
+        if (not (deref jfirst_N77256))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N77178 = false
+        jfirst_N77256 = false
         if (not (jt (jb ((deref l_index) < (jr_alen (InputToGameKeyMapping__uget_platformToGameKeyMapping this))))))
             break;
         if (jt (jb ((jm_getId_0 (jr_aget (InputToGameKeyMapping__uget_platformToGameKeyMapping this) (deref l_index))) == (deref l_id))))
@@ -256,7 +256,7 @@ fn InputToGameKeyMapping__m_getReverseInstance_1__pI (this p_id)
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jb ((deref l_input) != 0:i64)))
-                (jm_add_1__hO (deref l_list) (deref l_input))
+                (jm_add_1__hO__xInput (deref l_list) (deref l_input))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
@@ -265,8 +265,8 @@ fn InputToGameKeyMapping__m_getReverseInstance_1__pI (this p_id)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_list)
-# jsig InputToGameKeyMapping__m_initGameKey_2__pOO i64 i64 i64 -> i64
-fn InputToGameKeyMapping__m_initGameKey_2__pOO (this p_canvas p_gameKey)
+# jsig InputToGameKeyMapping__m_initGameKey_2__pOO__xCanvas_GameKey i64 i64 i64 -> i64
+fn InputToGameKeyMapping__m_initGameKey_2__pOO__xCanvas_GameKey (this p_canvas p_gameKey)
     returning i64
     let this = (jI this)
     let p_canvas = (jI p_canvas)
@@ -296,8 +296,8 @@ fn InputToGameKeyMapping__m_initGameKey_2__pOO (this p_canvas p_gameKey)
             _;
         _;
     return 0:i64
-# jsig InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO i64 i64 -> i64
-fn InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO (this p_canvas)
+# jsig InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO__xCanvas i64 i64 -> i64
+fn InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO__xCanvas (this p_canvas)
     returning i64
     let this = (jI this)
     let p_canvas = (jI p_canvas)
@@ -305,9 +305,9 @@ fn InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO (this p_canvas)
     local l_nextKey : i64 = 0:i64
     local l_smallestKey : i64 = 0:i64
     local l_index : i64 = (jr_alen (InputToGameKeyMapping__uget_mappedGameKeys this))
-    local jfirst_N78087 : bool = true
+    local jfirst_N78165 : bool = true
     loop ()
-        jfirst_N78087 = false
+        jfirst_N78165 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
         l_nextKey = (jm_getKeyCode_1__hI (deref l_canvas) (jm_getId_0 (jr_aget (InputToGameKeyMapping__uget_mappedGameKeys this) (deref l_index))))
@@ -320,8 +320,8 @@ fn InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO (this p_canvas)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_smallestKey)
-# jsig InputToGameKeyMapping__m_init_1__pO i64 i64 -> i64
-fn InputToGameKeyMapping__m_init_1__pO (this p_canvas)
+# jsig InputToGameKeyMapping__m_init_1__pO__xCanvas i64 i64 -> i64
+fn InputToGameKeyMapping__m_init_1__pO__xCanvas (this p_canvas)
     returning i64
     let this = (jI this)
     let p_canvas = (jI p_canvas)
@@ -330,7 +330,7 @@ fn InputToGameKeyMapping__m_init_1__pO (this p_canvas)
         local l_negativePlatformToGameKeyMapping : i64 = (jr_newArray 0:i64)
         if ((deref jexc) != 0:i64)
             break;
-        local l_smallestKey : i64 = (jm_getSmallestCanvasGameKeyCode_1__hO this (deref l_canvas))
+        local l_smallestKey : i64 = (jm_getSmallestCanvasGameKeyCode_1__hO__xCanvas this (deref l_canvas))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_smallestKey) < 0:i64)))
@@ -342,9 +342,9 @@ fn InputToGameKeyMapping__m_init_1__pO (this p_canvas)
             if ((deref jexc) != 0:i64)
                 break;
             local l_index : i64 = (jr_alen (deref l_negativePlatformToGameKeyMapping))
-            local jfirst_N78612 : bool = true
+            local jfirst_N78690 : bool = true
             loop ()
-                jfirst_N78612 = false
+                jfirst_N78690 = false
                 if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
                     break;
                 (jr_aset (deref l_negativePlatformToGameKeyMapping) (deref l_index) (jgetf_NONE (InputToGameKeyMapping__uget_gameKeyFactory this)))
@@ -356,9 +356,9 @@ fn InputToGameKeyMapping__m_init_1__pO (this p_canvas)
             (InputToGameKeyMapping__uset_negativePlatformToGameKeyMapping this (deref l_negativePlatformToGameKeyMapping))
             _;
         local l_index : i64 = (jr_alen (InputToGameKeyMapping__uget_mappedGameKeys this))
-        local jfirst_N78762 : bool = true
+        local jfirst_N78840 : bool = true
         loop ()
-            jfirst_N78762 = false
+            jfirst_N78840 = false
             if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
                 break;
             (jm_initGameKey_2__hOO this (deref l_canvas) (jr_aget (InputToGameKeyMapping__uget_mappedGameKeys this) (deref l_index)))
@@ -378,8 +378,8 @@ fn InputToGameKeyMapping__m_init_1__pO (this p_canvas)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig InputToGameKeyMapping__m_getInstanceForCanvas_2__pOI i64 i64 i64 -> i64
-fn InputToGameKeyMapping__m_getInstanceForCanvas_2__pOI (this p_canvas p_id)
+# jsig InputToGameKeyMapping__m_getInstanceForCanvas_2__pOI__xCanvas_int i64 i64 i64 -> i64
+fn InputToGameKeyMapping__m_getInstanceForCanvas_2__pOI__xCanvas_int (this p_canvas p_id)
     returning i64
     let this = (jI this)
     let p_canvas = (jI p_canvas)

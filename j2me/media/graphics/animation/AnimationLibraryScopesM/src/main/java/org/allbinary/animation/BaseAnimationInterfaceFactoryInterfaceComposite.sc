@@ -64,16 +64,16 @@ fn BaseAnimationInterfaceFactoryInterfaceComposite__m_getBasicAnimationInterface
     returning i64
     let this = (jI this)
     return (BaseAnimationInterfaceFactoryInterfaceComposite__uget_basicAnimationInterfaceFactoryInterfaceArray this)
-# jsig BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA i64 i64 -> i64
-fn BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA (this p_basicAnimationInterfaceFactoryInterfaceArray)
+# jsig BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA__xBasicAnimationInterfaceFactoryInterfaceA i64 i64 -> i64
+fn BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA__xBasicAnimationInterfaceFactoryInterfaceA (this p_basicAnimationInterfaceFactoryInterfaceArray)
     returning i64
     let this = (jI this)
     let p_basicAnimationInterfaceFactoryInterfaceArray = (jI p_basicAnimationInterfaceFactoryInterfaceArray)
     local l_basicAnimationInterfaceFactoryInterfaceArray : i64 = p_basicAnimationInterfaceFactoryInterfaceArray
     (BaseAnimationInterfaceFactoryInterfaceComposite__uset_basicAnimationInterfaceFactoryInterfaceArray this (deref l_basicAnimationInterfaceFactoryInterfaceArray))
     return 0:i64
-# jsig BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO i64 i64 -> i64
-fn BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO (this p_scaleProperties)
+# jsig BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties i64 i64 -> i64
+fn BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties (this p_scaleProperties)
     returning i64
     let this = (jI this)
     let p_scaleProperties = (jI p_scaleProperties)

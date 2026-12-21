@@ -111,9 +111,9 @@ fn AbFileSystem__m_readAsString_1__pS (this p_fileName)
     local l_bytes : i64 = (jr_newArray 1000000:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (jm_readAsString_2__hSA this (deref l_fileName) (deref l_bytes))
-# jsig AbFileSystem__m_readAsString_2__pSA i64 i64 i64 -> i64
-fn AbFileSystem__m_readAsString_2__pSA (this p_fileName p_bytes)
+    return (jm_readAsString_2__hSA__xString_byteA this (deref l_fileName) (deref l_bytes))
+# jsig AbFileSystem__m_readAsString_2__pSA__xString_byteA i64 i64 i64 -> i64
+fn AbFileSystem__m_readAsString_2__pSA__xString_byteA (this p_fileName p_bytes)
     returning i64
     let this = (jI this)
     let p_fileName = (jI p_fileName)
@@ -128,7 +128,7 @@ fn AbFileSystem__m_readAsString_2__pSA (this p_fileName p_bytes)
         if ((deref jexc) != 0:i64)
             break;
         l_closeable = (deref l_idFile)
-        local l_size : i64 = (jm_read_1__hA (deref l_idFile) (deref l_bytes))
+        local l_size : i64 = (jm_read_1__hA__xbyteA (deref l_idFile) (deref l_bytes))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_size) > 0:i64)))
@@ -143,7 +143,7 @@ fn AbFileSystem__m_readAsString_2__pSA (this p_fileName p_bytes)
         _;
     local jsave_N70261 : i64 = (deref jexc)
     jexc = 0:i64
-    (jm_close_1__hO this (deref l_closeable))
+    (jm_close_1__hO__xAny this (deref l_closeable))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if ((deref jexc) == 0:i64)
@@ -152,8 +152,8 @@ fn AbFileSystem__m_readAsString_2__pSA (this p_fileName p_bytes)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))
-# jsig AbFileSystem__m_close_1__pO i64 i64 -> i64
-fn AbFileSystem__m_close_1__pO (this p_closeable)
+# jsig AbFileSystem__m_close_1__pO__xAny i64 i64 -> i64
+fn AbFileSystem__m_close_1__pO__xAny (this p_closeable)
     returning i64
     let this = (jI this)
     let p_closeable = (jI p_closeable)

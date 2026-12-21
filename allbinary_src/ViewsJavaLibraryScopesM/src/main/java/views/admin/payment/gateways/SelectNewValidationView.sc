@@ -60,8 +60,8 @@ fn SelectNewValidationView__m_toValidationInfoDoc_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig SelectNewValidationView__m_toValidationInfoNode_1__pO i64 i64 -> i64
-fn SelectNewValidationView__m_toValidationInfoNode_1__pO (this p_document)
+# jsig SelectNewValidationView__m_toValidationInfoNode_1__pO__xDocument i64 i64 -> i64
+fn SelectNewValidationView__m_toValidationInfoNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -80,8 +80,8 @@ fn SelectNewValidationView__m_toXmlDoc_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig SelectNewValidationView__m_toXmlNode_1__pO i64 i64 -> i64
-fn SelectNewValidationView__m_toXmlNode_1__pO (this p_document)
+# jsig SelectNewValidationView__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn SelectNewValidationView__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)

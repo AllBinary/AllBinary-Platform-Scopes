@@ -51,8 +51,8 @@ fn PaymentGatewayInterfaceFactory__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig PaymentGatewayInterfaceFactory__m_getInstance_1__pO i64 i64 -> i64
-fn PaymentGatewayInterfaceFactory__m_getInstance_1__pO (this p_httpServletRequest)
+# jsig PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xHttpServletRequest i64 i64 -> i64
+fn PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xHttpServletRequest (this p_httpServletRequest)
     returning i64
     let this = (jI this)
     let p_httpServletRequest = (jI p_httpServletRequest)
@@ -82,8 +82,8 @@ fn PaymentGatewayInterfaceFactory__m_getInstance_1__pO (this p_httpServletReques
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig PaymentGatewayInterfaceFactory__m_getInstance_1__pO i64 i64 -> i64
-fn PaymentGatewayInterfaceFactory__m_getInstance_1__pO (this p_paymentType)
+# jsig PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xBasicPaymentType i64 i64 -> i64
+fn PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xBasicPaymentType (this p_paymentType)
     returning i64
     let this = (jI this)
     let p_paymentType = (jI p_paymentType)
@@ -94,9 +94,9 @@ fn PaymentGatewayInterfaceFactory__m_getInstance_1__pO (this p_paymentType)
     (jm_put_2__hSS (deref l_hashMap) (jm_toString_0 (PaymentGatewayData__sget_NAME)) (jm_getName_0 (deref l_paymentType)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (jm_getInstance_1__hO this (deref l_hashMap))
-# jsig PaymentGatewayInterfaceFactory__m_getInstance_1__pO i64 i64 -> i64
-fn PaymentGatewayInterfaceFactory__m_getInstance_1__pO (this p_hashMap)
+    return (jm_getInstance_1__hO__xHashMap this (deref l_hashMap))
+# jsig PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xHashMap i64 i64 -> i64
+fn PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xHashMap (this p_hashMap)
     returning i64
     let this = (jI this)
     let p_hashMap = (jI p_hashMap)
@@ -119,7 +119,7 @@ fn PaymentGatewayInterfaceFactory__m_getInstance_1__pO (this p_hashMap)
         local l_paymentGatewayInterfaceFactoryInterface : i64 = (jm_getPaymentGatewayInterfaceFactoryInterface_0 (deref l_paymentType))
         if ((deref jexc) != 0:i64)
             break;
-        return (jm_getInstance_1__hO (deref l_paymentGatewayInterfaceFactoryInterface) (deref l_hashMap))
+        return (jm_getInstance_1__hO__xHashMap (deref l_paymentGatewayInterfaceFactoryInterface) (deref l_hashMap))
     if (((deref jexc) != 0:i64) and (jr_catch (deref jcid_Exception)))
         local l_e : i64 = (deref jexc)
         jexc = 0:i64

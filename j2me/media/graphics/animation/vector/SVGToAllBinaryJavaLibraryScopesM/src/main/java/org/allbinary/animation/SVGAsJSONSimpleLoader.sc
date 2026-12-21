@@ -138,7 +138,7 @@ fn SVGAsJSONSimpleLoader__m_load_1__pS (this p_svgAsJson)
         local l_svgValue : i64 = (jm_opt_1__hS (deref l_root) (SVGAsJSONSimpleLoader__uget_KEY_SVG this))
         if ((deref jexc) != 0:i64)
             break;
-        local l_svg : i64 = (do (if (jt (jb ((deref l_svgValue) == 0:i64))) (deref l_root)) (else (jm_asObject_2__hOS this (deref l_svgValue) (SVGAsJSONSimpleLoader__uget_KEY_SVG this))))
+        local l_svg : i64 = (do (if (jt (jb ((deref l_svgValue) == 0:i64))) (deref l_root)) (else (jm_asObject_2__hOS__xAny_String this (deref l_svgValue) (SVGAsJSONSimpleLoader__uget_KEY_SVG this))))
         if ((deref jexc) != 0:i64)
             break;
         local l_pointVector : i64 = (BasicArrayListD__new_0)
@@ -149,12 +149,12 @@ fn SVGAsJSONSimpleLoader__m_load_1__pS (this p_svgAsJson)
             break;
         local l_size : i64 = (jr_alen (deref l_objectArray))
         local l_index : i64 = 0:i64
-        local jfirst_N70519 : bool = true
+        local jfirst_N71140 : bool = true
         loop ()
-            if (not (deref jfirst_N70519))
+            if (not (deref jfirst_N71140))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N70519 = false
+            jfirst_N71140 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             local l_key : i64 = (jr_aget (deref l_objectArray) (deref l_index))
@@ -185,7 +185,7 @@ fn SVGAsJSONSimpleLoader__m_load_1__pS (this p_svgAsJson)
             repeat;
         if ((deref jexc) != 0:i64)
             break;
-        return (jm_toPoints_1__hO this (deref l_pointVector))
+        return (jm_toPoints_1__hO__xBasicArrayList this (deref l_pointVector))
     if (((deref jexc) != 0:i64) and (jr_catch (deref jcid_JSONException)))
         local l_e : i64 = (deref jexc)
         jexc = 0:i64
@@ -196,8 +196,8 @@ fn SVGAsJSONSimpleLoader__m_load_1__pS (this p_svgAsJson)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig SVGAsJSONSimpleLoader__m_addShapes_3__pOOO i64 i64 i64 i64 -> i64
-fn SVGAsJSONSimpleLoader__m_addShapes_3__pOOO (this p_pointVector p_value p_shapeType)
+# jsig SVGAsJSONSimpleLoader__m_addShapes_3__pOOO__xBasicArrayList_Any_ShapeType i64 i64 i64 i64 -> i64
+fn SVGAsJSONSimpleLoader__m_addShapes_3__pOOO__xBasicArrayList_Any_ShapeType (this p_pointVector p_value p_shapeType)
     returning i64
     let this = (jI this)
     let p_pointVector = (jI p_pointVector)
@@ -212,12 +212,12 @@ fn SVGAsJSONSimpleLoader__m_addShapes_3__pOOO (this p_pointVector p_value p_shap
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_index : i64 = 0:i64
-        local jfirst_N71414 : bool = true
+        local jfirst_N72035 : bool = true
         loop ()
-            if (not (deref jfirst_N71414))
+            if (not (deref jfirst_N72035))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N71414 = false
+            jfirst_N72035 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             (jm_addShape_3__hOUO this (deref l_pointVector) (jm_opt_1__hI (deref l_array) (deref l_index)) (deref l_shapeType))
@@ -228,13 +228,13 @@ fn SVGAsJSONSimpleLoader__m_addShapes_3__pOOO (this p_pointVector p_value p_shap
             return 0:i64
         _;
     else
-        (jm_addShape_3__hOOO this (deref l_pointVector) (deref l_value) (deref l_shapeType))
+        (jm_addShape_3__hOOO__xBasicArrayList_Any_ShapeType this (deref l_pointVector) (deref l_value) (deref l_shapeType))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     return 0:i64
-# jsig SVGAsJSONSimpleLoader__m_addShape_3__pOOO i64 i64 i64 i64 -> i64
-fn SVGAsJSONSimpleLoader__m_addShape_3__pOOO (this p_pointVector p_value p_shapeType)
+# jsig SVGAsJSONSimpleLoader__m_addShape_3__pOOO__xBasicArrayList_Any_ShapeType i64 i64 i64 i64 -> i64
+fn SVGAsJSONSimpleLoader__m_addShape_3__pOOO__xBasicArrayList_Any_ShapeType (this p_pointVector p_value p_shapeType)
     returning i64
     let this = (jI this)
     let p_pointVector = (jI p_pointVector)
@@ -243,69 +243,69 @@ fn SVGAsJSONSimpleLoader__m_addShape_3__pOOO (this p_pointVector p_value p_shape
     local l_pointVector : i64 = p_pointVector
     local l_value : i64 = p_value
     local l_shapeType : i64 = p_shapeType
-    local l_shape : i64 = (jm_asObject_2__hOS this (deref l_value) (jm_getName_0 (deref l_shapeType)))
+    local l_shape : i64 = (jm_asObject_2__hOS__xAny_String this (deref l_value) (jm_getName_0 (deref l_shapeType)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_shapeType) == (jgetf_LINE (SVGAsJSONSimpleLoader__uget_shapeTypeFactory this)))))
-        (jm_addLine_2__hOO this (deref l_pointVector) (deref l_shape))
+        (jm_addLine_2__hOO__xBasicArrayList_JSONObject this (deref l_pointVector) (deref l_shape))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
     else
         if (jt (jb ((deref l_shapeType) == (jgetf_CIRCLE (SVGAsJSONSimpleLoader__uget_shapeTypeFactory this)))))
-            (jm_addCircle_2__hOO this (deref l_pointVector) (deref l_shape))
+            (jm_addCircle_2__hOO__xBasicArrayList_JSONObject this (deref l_pointVector) (deref l_shape))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
         else
-            (jm_addRectangle_2__hOO this (deref l_pointVector) (deref l_shape))
+            (jm_addRectangle_2__hOO__xBasicArrayList_JSONObject this (deref l_pointVector) (deref l_shape))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
         _;
     return 0:i64
-# jsig SVGAsJSONSimpleLoader__m_addLine_2__pOO i64 i64 i64 -> i64
-fn SVGAsJSONSimpleLoader__m_addLine_2__pOO (this p_pointVector p_line)
+# jsig SVGAsJSONSimpleLoader__m_addLine_2__pOO__xBasicArrayList_JSONObject i64 i64 i64 -> i64
+fn SVGAsJSONSimpleLoader__m_addLine_2__pOO__xBasicArrayList_JSONObject (this p_pointVector p_line)
     returning i64
     let this = (jI this)
     let p_pointVector = (jI p_pointVector)
     let p_line = (jI p_line)
     local l_pointVector : i64 = p_pointVector
     local l_line : i64 = p_line
-    (jm_addPoint_3__hOII this (deref l_pointVector) (jm_readInt_2__hOS this (deref l_line) (SVGAsJSONSimpleLoader__uget_KEY_X1 this)) (jm_readInt_2__hOS this (deref l_line) (SVGAsJSONSimpleLoader__uget_KEY_Y1 this)))
+    (jm_addPoint_3__hOII__xBasicArrayList_int_int this (deref l_pointVector) (jm_readInt_2__hOS__xJSONObject_String this (deref l_line) (SVGAsJSONSimpleLoader__uget_KEY_X1 this)) (jm_readInt_2__hOS__xJSONObject_String this (deref l_line) (SVGAsJSONSimpleLoader__uget_KEY_Y1 this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addPoint_3__hOII this (deref l_pointVector) (jm_readInt_2__hOS this (deref l_line) (SVGAsJSONSimpleLoader__uget_KEY_X2 this)) (jm_readInt_2__hOS this (deref l_line) (SVGAsJSONSimpleLoader__uget_KEY_Y2 this)))
+    (jm_addPoint_3__hOII__xBasicArrayList_int_int this (deref l_pointVector) (jm_readInt_2__hOS__xJSONObject_String this (deref l_line) (SVGAsJSONSimpleLoader__uget_KEY_X2 this)) (jm_readInt_2__hOS__xJSONObject_String this (deref l_line) (SVGAsJSONSimpleLoader__uget_KEY_Y2 this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addSeparator_1__hO this (deref l_pointVector))
+    (jm_addSeparator_1__hO__xBasicArrayList this (deref l_pointVector))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig SVGAsJSONSimpleLoader__m_addCircle_2__pOO i64 i64 i64 -> i64
-fn SVGAsJSONSimpleLoader__m_addCircle_2__pOO (this p_pointVector p_circle)
+# jsig SVGAsJSONSimpleLoader__m_addCircle_2__pOO__xBasicArrayList_JSONObject i64 i64 i64 -> i64
+fn SVGAsJSONSimpleLoader__m_addCircle_2__pOO__xBasicArrayList_JSONObject (this p_pointVector p_circle)
     returning i64
     let this = (jI this)
     let p_pointVector = (jI p_pointVector)
     let p_circle = (jI p_circle)
     local l_pointVector : i64 = p_pointVector
     local l_circle : i64 = p_circle
-    local l_cx : i64 = (jm_readInt_2__hOS this (deref l_circle) (SVGAsJSONSimpleLoader__uget_KEY_CX this))
+    local l_cx : i64 = (jm_readInt_2__hOS__xJSONObject_String this (deref l_circle) (SVGAsJSONSimpleLoader__uget_KEY_CX this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_cy : i64 = (jm_readInt_2__hOS this (deref l_circle) (SVGAsJSONSimpleLoader__uget_KEY_CY this))
+    local l_cy : i64 = (jm_readInt_2__hOS__xJSONObject_String this (deref l_circle) (SVGAsJSONSimpleLoader__uget_KEY_CY this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_radius : i64 = (jm_readInt_2__hOS this (deref l_circle) (SVGAsJSONSimpleLoader__uget_KEY_R this))
+    local l_radius : i64 = (jm_readInt_2__hOS__xJSONObject_String this (deref l_circle) (SVGAsJSONSimpleLoader__uget_KEY_R this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N72506 : bool = true
+    local jfirst_N73127 : bool = true
     loop ()
-        if (not (deref jfirst_N72506))
+        if (not (deref jfirst_N73127))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N72506 = false
+        jfirst_N73127 = false
         if (not (jt (jb ((deref l_index) <= (SVGAsJSONSimpleLoader__uget_CIRCLE_SEGMENTS this)))))
             break;
         local l_angle : i64 = (jd ((jf (jd ((jf (jd ((jf (Math__sget_PI)) * (jf (jd 2.0:f64))))) * (jf (jl2d (deref l_index)))))) / (jf (jl2d (SVGAsJSONSimpleLoader__uget_CIRCLE_SEGMENTS this)))))
@@ -315,57 +315,57 @@ fn SVGAsJSONSimpleLoader__m_addCircle_2__pOO (this p_pointVector p_circle)
         local l_y : i64 = (ji (Math__s_round_1 (jd ((jf (jl2d (deref l_cy))) + (jf (jd ((jf (Math__s_sin_1 (deref l_angle))) * (jf (jl2d (deref l_radius))))))))))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_addPoint_3__hOII this (deref l_pointVector) (deref l_x) (deref l_y))
+        (jm_addPoint_3__hOII__xBasicArrayList_int_int this (deref l_pointVector) (deref l_x) (deref l_y))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addSeparator_1__hO this (deref l_pointVector))
+    (jm_addSeparator_1__hO__xBasicArrayList this (deref l_pointVector))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig SVGAsJSONSimpleLoader__m_addRectangle_2__pOO i64 i64 i64 -> i64
-fn SVGAsJSONSimpleLoader__m_addRectangle_2__pOO (this p_pointVector p_rectangle)
+# jsig SVGAsJSONSimpleLoader__m_addRectangle_2__pOO__xBasicArrayList_JSONObject i64 i64 i64 -> i64
+fn SVGAsJSONSimpleLoader__m_addRectangle_2__pOO__xBasicArrayList_JSONObject (this p_pointVector p_rectangle)
     returning i64
     let this = (jI this)
     let p_pointVector = (jI p_pointVector)
     let p_rectangle = (jI p_rectangle)
     local l_pointVector : i64 = p_pointVector
     local l_rectangle : i64 = p_rectangle
-    local l_x : i64 = (jm_readInt_3__hOSI this (deref l_rectangle) (SVGAsJSONSimpleLoader__uget_KEY_X this) 0:i64)
+    local l_x : i64 = (jm_readInt_3__hOSI__xJSONObject_String_int this (deref l_rectangle) (SVGAsJSONSimpleLoader__uget_KEY_X this) 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_y : i64 = (jm_readInt_3__hOSI this (deref l_rectangle) (SVGAsJSONSimpleLoader__uget_KEY_Y this) 0:i64)
+    local l_y : i64 = (jm_readInt_3__hOSI__xJSONObject_String_int this (deref l_rectangle) (SVGAsJSONSimpleLoader__uget_KEY_Y this) 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_width : i64 = (jm_readInt_2__hOS this (deref l_rectangle) (jgetf_WIDTH (SVGAsJSONSimpleLoader__uget_graphicsStrings this)))
+    local l_width : i64 = (jm_readInt_2__hOS__xJSONObject_String this (deref l_rectangle) (jgetf_WIDTH (SVGAsJSONSimpleLoader__uget_graphicsStrings this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_height : i64 = (jm_readInt_2__hOS this (deref l_rectangle) (jgetf_HEIGHT (SVGAsJSONSimpleLoader__uget_graphicsStrings this)))
+    local l_height : i64 = (jm_readInt_2__hOS__xJSONObject_String this (deref l_rectangle) (jgetf_HEIGHT (SVGAsJSONSimpleLoader__uget_graphicsStrings this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addPoint_3__hOII this (deref l_pointVector) (deref l_x) (deref l_y))
+    (jm_addPoint_3__hOII__xBasicArrayList_int_int this (deref l_pointVector) (deref l_x) (deref l_y))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addPoint_3__hOII this (deref l_pointVector) (ji ((deref l_x) + (deref l_width))) (deref l_y))
+    (jm_addPoint_3__hOII__xBasicArrayList_int_int this (deref l_pointVector) (ji ((deref l_x) + (deref l_width))) (deref l_y))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addPoint_3__hOII this (deref l_pointVector) (ji ((deref l_x) + (deref l_width))) (ji ((deref l_y) + (deref l_height))))
+    (jm_addPoint_3__hOII__xBasicArrayList_int_int this (deref l_pointVector) (ji ((deref l_x) + (deref l_width))) (ji ((deref l_y) + (deref l_height))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addPoint_3__hOII this (deref l_pointVector) (deref l_x) (ji ((deref l_y) + (deref l_height))))
+    (jm_addPoint_3__hOII__xBasicArrayList_int_int this (deref l_pointVector) (deref l_x) (ji ((deref l_y) + (deref l_height))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addPoint_3__hOII this (deref l_pointVector) (deref l_x) (deref l_y))
+    (jm_addPoint_3__hOII__xBasicArrayList_int_int this (deref l_pointVector) (deref l_x) (deref l_y))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addSeparator_1__hO this (deref l_pointVector))
+    (jm_addSeparator_1__hO__xBasicArrayList this (deref l_pointVector))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig SVGAsJSONSimpleLoader__m_addPoint_3__pOII i64 i64 i64 i64 -> i64
-fn SVGAsJSONSimpleLoader__m_addPoint_3__pOII (this p_pointVector p_x p_y)
+# jsig SVGAsJSONSimpleLoader__m_addPoint_3__pOII__xBasicArrayList_int_int i64 i64 i64 i64 -> i64
+fn SVGAsJSONSimpleLoader__m_addPoint_3__pOII__xBasicArrayList_int_int (this p_pointVector p_x p_y)
     returning i64
     let this = (jI this)
     let p_pointVector = (jI p_pointVector)
@@ -374,22 +374,22 @@ fn SVGAsJSONSimpleLoader__m_addPoint_3__pOII (this p_pointVector p_x p_y)
     local l_pointVector : i64 = p_pointVector
     local l_x : i64 = p_x
     local l_y : i64 = p_y
-    (jm_add_1__hA (deref l_pointVector) (do (let ja1 = (jr_newArray 2:i64)) (jr_aput ja1 0:i64 (deref l_x)) (jr_aput ja1 1:i64 (deref l_y)) ja1))
+    (jm_add_1__hA__xintA (deref l_pointVector) (do (let ja1 = (jr_newArray 2:i64)) (jr_aput ja1 0:i64 (deref l_x)) (jr_aput ja1 1:i64 (deref l_y)) ja1))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig SVGAsJSONSimpleLoader__m_addSeparator_1__pO i64 i64 -> i64
-fn SVGAsJSONSimpleLoader__m_addSeparator_1__pO (this p_pointVector)
+# jsig SVGAsJSONSimpleLoader__m_addSeparator_1__pO__xBasicArrayList i64 i64 -> i64
+fn SVGAsJSONSimpleLoader__m_addSeparator_1__pO__xBasicArrayList (this p_pointVector)
     returning i64
     let this = (jI this)
     let p_pointVector = (jI p_pointVector)
     local l_pointVector : i64 = p_pointVector
-    (jm_add_1__hA (deref l_pointVector) (do (let ja1 = (jr_newArray 2:i64)) (jr_aput ja1 0:i64 (jr_aget (SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR this) 0:i64)) (jr_aput ja1 1:i64 (jr_aget (SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR this) 1:i64)) ja1))
+    (jm_add_1__hA__xintA (deref l_pointVector) (do (let ja1 = (jr_newArray 2:i64)) (jr_aput ja1 0:i64 (jr_aget (SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR this) 0:i64)) (jr_aput ja1 1:i64 (jr_aget (SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR this) 1:i64)) ja1))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig SVGAsJSONSimpleLoader__m_readInt_2__pOS i64 i64 i64 -> i64
-fn SVGAsJSONSimpleLoader__m_readInt_2__pOS (this p_anyType p_key)
+# jsig SVGAsJSONSimpleLoader__m_readInt_2__pOS__xJSONObject_String i64 i64 i64 -> i64
+fn SVGAsJSONSimpleLoader__m_readInt_2__pOS__xJSONObject_String (this p_anyType p_key)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
@@ -404,9 +404,9 @@ fn SVGAsJSONSimpleLoader__m_readInt_2__pOS (this p_anyType p_key)
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    return (jm_toInt_2__hOS this (deref l_value) (deref l_key))
-# jsig SVGAsJSONSimpleLoader__m_readInt_3__pOSI i64 i64 i64 i64 -> i64
-fn SVGAsJSONSimpleLoader__m_readInt_3__pOSI (this p_anyType p_key p_defaultValue)
+    return (jm_toInt_2__hOS__xAny_String this (deref l_value) (deref l_key))
+# jsig SVGAsJSONSimpleLoader__m_readInt_3__pOSI__xJSONObject_String_int i64 i64 i64 i64 -> i64
+fn SVGAsJSONSimpleLoader__m_readInt_3__pOSI__xJSONObject_String_int (this p_anyType p_key p_defaultValue)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
@@ -420,7 +420,7 @@ fn SVGAsJSONSimpleLoader__m_readInt_3__pOSI (this p_anyType p_key p_defaultValue
             local l_value : i64 = (jm_get_1__hS (deref l_anyType) (deref l_key))
             if ((deref jexc) != 0:i64)
                 break;
-            return (jm_toInt_2__hOS this (deref l_value) (deref l_key))
+            return (jm_toInt_2__hOS__xAny_String this (deref l_value) (deref l_key))
         break;
     if (((deref jexc) != 0:i64) and (jr_catch (deref jcid_Exception)))
         local l_e : i64 = (deref jexc)
@@ -432,8 +432,8 @@ fn SVGAsJSONSimpleLoader__m_readInt_3__pOSI (this p_anyType p_key p_defaultValue
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_defaultValue)
-# jsig SVGAsJSONSimpleLoader__m_toInt_2__pOS i64 i64 i64 -> i64
-fn SVGAsJSONSimpleLoader__m_toInt_2__pOS (this p_value p_key)
+# jsig SVGAsJSONSimpleLoader__m_toInt_2__pOS__xAny_String i64 i64 i64 -> i64
+fn SVGAsJSONSimpleLoader__m_toInt_2__pOS__xAny_String (this p_value p_key)
     returning i64
     let this = (jI this)
     let p_value = (jI p_value)
@@ -443,13 +443,13 @@ fn SVGAsJSONSimpleLoader__m_toInt_2__pOS (this p_value p_key)
     if (jt (jb (jisa (jclass (deref l_value)) (deref jcid_Number))))
         return (ji (Math__s_round_1 (jm_doubleValue_0 (deref l_value))))
     if (jt (jb (jisa (jclass (deref l_value)) (deref jcid_String))))
-        return (ji (Math__s_round_1 (Double__s_parseDouble_1__hO (deref l_value))))
+        return (ji (Math__s_round_1 (Double__s_parseDouble_1__hO__xString (deref l_value))))
     (jthrow (IllegalArgumentException__new_1 (jr_concat (SVGAsJSONSimpleLoader__uget_ERROR_INVALID_NUMBER_PREFIX this) (deref l_key))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig SVGAsJSONSimpleLoader__m_asObject_2__pOS i64 i64 i64 -> i64
-fn SVGAsJSONSimpleLoader__m_asObject_2__pOS (this p_value p_name)
+# jsig SVGAsJSONSimpleLoader__m_asObject_2__pOS__xAny_String i64 i64 i64 -> i64
+fn SVGAsJSONSimpleLoader__m_asObject_2__pOS__xAny_String (this p_value p_name)
     returning i64
     let this = (jI this)
     let p_value = (jI p_value)
@@ -462,8 +462,8 @@ fn SVGAsJSONSimpleLoader__m_asObject_2__pOS (this p_value p_name)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig SVGAsJSONSimpleLoader__m_toPoints_1__pO i64 i64 -> i64
-fn SVGAsJSONSimpleLoader__m_toPoints_1__pO (this p_pointVector)
+# jsig SVGAsJSONSimpleLoader__m_toPoints_1__pO__xBasicArrayList i64 i64 -> i64
+fn SVGAsJSONSimpleLoader__m_toPoints_1__pO__xBasicArrayList (this p_pointVector)
     returning i64
     let this = (jI this)
     let p_pointVector = (jI p_pointVector)
@@ -474,12 +474,12 @@ fn SVGAsJSONSimpleLoader__m_toPoints_1__pO (this p_pointVector)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N75136 : bool = true
+    local jfirst_N75757 : bool = true
     loop ()
-        if (not (deref jfirst_N75136))
+        if (not (deref jfirst_N75757))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N75136 = false
+        jfirst_N75757 = false
         if (not (jt (jb ((deref l_index) < (jm_size_0 (deref l_pointVector))))))
             break;
         local l_point : i64 = (jm_get_1__hI (deref l_pointVector) (deref l_index))
@@ -507,24 +507,24 @@ fn SVGAsJSONSimpleLoader__s_main_1__pA (p_args)
         return 0:i64
     local l_size : i64 = (jr_alen (deref l_points))
     local l_index : i64 = 0:i64
-    local jfirst_N75695 : bool = true
+    local jfirst_N76316 : bool = true
     loop ()
-        if (not (deref jfirst_N75695))
+        if (not (deref jfirst_N76316))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N75695 = false
+        jfirst_N76316 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_size2 : i64 = (jr_alen (jr_aget (deref l_points) (deref l_index)))
         if ((deref jexc) != 0:i64)
             break;
         local l_index2 : i64 = 0:i64
-        local jfirst_N75761 : bool = true
+        local jfirst_N76382 : bool = true
         loop ()
-            if (not (deref jfirst_N75761))
+            if (not (deref jfirst_N76382))
                 l_index2 = (ji ((deref l_index2) + 1:i64))
                 _;
-            jfirst_N75761 = false
+            jfirst_N76382 = false
             if (not (jt (jb ((deref l_index2) < (deref l_size2)))))
                 break;
             (jm_appendint_1__hU (deref l_stringBuilder) (ji (jr_aget (jr_aget (deref l_points) (deref l_index)) (deref l_index2))))

@@ -87,8 +87,8 @@ fn InitDb__new_1 (p_dbConnectionInfo)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig InitDb__m_setHelper_1__pO i64 i64 -> i64
-fn InitDb__m_setHelper_1__pO (this p_anyType)
+# jsig InitDb__m_setHelper_1__pO__xAny i64 i64 -> i64
+fn InitDb__m_setHelper_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)

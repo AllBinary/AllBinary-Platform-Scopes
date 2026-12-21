@@ -85,8 +85,8 @@ fn ImageSwtRotationUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageSwtRotationUtil__m_getRotatedImage_2__pOI i64 i64 i64 -> i64
-fn ImageSwtRotationUtil__m_getRotatedImage_2__pOI (this p_bufferedImage p_totalAngle)
+# jsig ImageSwtRotationUtil__m_getRotatedImage_2__pOI__xSwtGraphicsImage_int i64 i64 i64 -> i64
+fn ImageSwtRotationUtil__m_getRotatedImage_2__pOI__xSwtGraphicsImage_int (this p_bufferedImage p_totalAngle)
     returning i64
     let this = (jI this)
     let p_bufferedImage = (jI p_bufferedImage)
@@ -99,8 +99,8 @@ fn ImageSwtRotationUtil__m_getRotatedImage_2__pOI (this p_bufferedImage p_totalA
             return 0:i64
         return (deref l_bufferedImage)
     return (deref l_bufferedImage)
-# jsig ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD i64 i64 i64 i64 i64 -> i64
-fn ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD (this p_bufferedImage p_newBufferedImage p_gc p_angle)
+# jsig ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD__xSwtGraphicsImage_SwtGraphicsImage_GC_float i64 i64 i64 i64 i64 -> i64
+fn ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD__xSwtGraphicsImage_SwtGraphicsImage_GC_float (this p_bufferedImage p_newBufferedImage p_gc p_angle)
     returning i64
     let this = (jI this)
     let p_bufferedImage = (jI p_bufferedImage)
@@ -117,8 +117,8 @@ fn ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD (this p_bufferedImage p_new
             return 0:i64
         return (deref l_bufferedImage)
     return (deref l_bufferedImage)
-# jsig ImageSwtRotationUtil__m_rotateImage_4__pOOOI i64 i64 i64 i64 i64 -> i64
-fn ImageSwtRotationUtil__m_rotateImage_4__pOOOI (this p_originalSwtImage p_newSwtImage p_gc p_totalAngle)
+# jsig ImageSwtRotationUtil__m_rotateImage_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int i64 i64 i64 i64 i64 -> i64
+fn ImageSwtRotationUtil__m_rotateImage_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int (this p_originalSwtImage p_newSwtImage p_gc p_totalAngle)
     returning i64
     let this = (jI this)
     let p_originalSwtImage = (jI p_originalSwtImage)
@@ -129,9 +129,9 @@ fn ImageSwtRotationUtil__m_rotateImage_4__pOOOI (this p_originalSwtImage p_newSw
     local l_newSwtImage : i64 = p_newSwtImage
     local l_gc : i64 = p_gc
     local l_totalAngle : i64 = p_totalAngle
-    return (jm_getRotatedImage2_4__hOOOI this (deref l_originalSwtImage) (deref l_newSwtImage) (deref l_gc) (deref l_totalAngle))
-# jsig ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI i64 i64 i64 i64 i64 -> i64
-fn ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI (this p_bufferedImage p_newSwtImage p_gc p_totalAngle)
+    return (jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int this (deref l_originalSwtImage) (deref l_newSwtImage) (deref l_gc) (deref l_totalAngle))
+# jsig ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int i64 i64 i64 i64 i64 -> i64
+fn ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int (this p_bufferedImage p_newSwtImage p_gc p_totalAngle)
     returning i64
     let this = (jI this)
     let p_bufferedImage = (jI p_bufferedImage)
@@ -142,9 +142,9 @@ fn ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI (this p_bufferedImage p_n
     local l_newSwtImage : i64 = p_newSwtImage
     local l_gc : i64 = p_gc
     local l_totalAngle : i64 = p_totalAngle
-    return (jm_getRotatedImage2_4__hOOOI this (deref l_bufferedImage) (deref l_newSwtImage) (deref l_gc) (deref l_totalAngle))
-# jsig ImageSwtRotationUtil__m_getRotatedImages_3__pOII i64 i64 i64 i64 -> i64
-fn ImageSwtRotationUtil__m_getRotatedImages_3__pOII (this p_bufferedImage p_numberOfFrames p_totalAngle)
+    return (jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int this (deref l_bufferedImage) (deref l_newSwtImage) (deref l_gc) (deref l_totalAngle))
+# jsig ImageSwtRotationUtil__m_getRotatedImages_3__pOII__xSwtGraphicsImage_int_int i64 i64 i64 i64 -> i64
+fn ImageSwtRotationUtil__m_getRotatedImages_3__pOII__xSwtGraphicsImage_int_int (this p_bufferedImage p_numberOfFrames p_totalAngle)
     returning i64
     let this = (jI this)
     let p_bufferedImage = (jI p_bufferedImage)
@@ -159,24 +159,24 @@ fn ImageSwtRotationUtil__m_getRotatedImages_3__pOII (this p_bufferedImage p_numb
     local l_angle : i64 = 0:i64
     local l_size : i64 = (jr_alen (deref l_bufferedImageArray))
     local l_index : i64 = 0:i64
-    local jfirst_N76485 : bool = true
+    local jfirst_N76648 : bool = true
     loop ()
-        if (not (deref jfirst_N76485))
+        if (not (deref jfirst_N76648))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N76485 = false
+        jfirst_N76648 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_angle = (ji ((jidiv (deref l_totalAngle) (deref l_size)) * (deref l_index)))
-        (jr_aset (deref l_bufferedImageArray) (deref l_index) (jm_getRotatedImage_2__hOI this (deref l_bufferedImage) (deref l_angle)))
+        (jr_aset (deref l_bufferedImageArray) (deref l_index) (jm_getRotatedImage_2__hOI__xSwtGraphicsImage_int this (deref l_bufferedImage) (deref l_angle)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_bufferedImageArray)
-# jsig ImageSwtRotationUtil__m_createSpriteImage_1__pA i64 i64 -> i64
-fn ImageSwtRotationUtil__m_createSpriteImage_1__pA (this p_bufferedImageArray)
+# jsig ImageSwtRotationUtil__m_createSpriteImage_1__pA__xSwtGraphicsImageA i64 i64 -> i64
+fn ImageSwtRotationUtil__m_createSpriteImage_1__pA__xSwtGraphicsImageA (this p_bufferedImageArray)
     returning i64
     let this = (jI this)
     let p_bufferedImageArray = (jI p_bufferedImageArray)
@@ -213,12 +213,12 @@ fn ImageSwtRotationUtil__m_createSpriteImage_1__pA (this p_bufferedImageArray)
     local l_rowIndex : i64 = 0:i64
     local l_nextBufferedImage : i64 = 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N77475 : bool = true
+    local jfirst_N77638 : bool = true
     loop ()
-        if (not (deref jfirst_N77475))
+        if (not (deref jfirst_N77638))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N77475 = false
+        jfirst_N77638 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         if (jt (jb ((jt (jb ((jidiv (deref l_index) 9:i64) != 0:i64))) and (jt (jb ((jirem (deref l_index) 9:i64) == 0:i64))))))

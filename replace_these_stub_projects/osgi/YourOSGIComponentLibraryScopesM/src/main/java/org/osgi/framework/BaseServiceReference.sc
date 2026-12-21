@@ -64,8 +64,8 @@ fn BaseServiceReference__m_getPropertyKeys_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BaseServiceReference__m_compareTo_1__pO i64 i64 -> i64
-fn BaseServiceReference__m_compareTo_1__pO (this p_o)
+# jsig BaseServiceReference__m_compareTo_1__pO__xAny i64 i64 -> i64
+fn BaseServiceReference__m_compareTo_1__pO__xAny (this p_o)
     returning i64
     let this = (jI this)
     let p_o = (jI p_o)

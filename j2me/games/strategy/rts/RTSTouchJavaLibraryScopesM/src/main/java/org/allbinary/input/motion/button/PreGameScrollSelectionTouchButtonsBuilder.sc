@@ -79,13 +79,13 @@ fn PreGameScrollSelectionTouchButtonsBuilder__m_getList_0 (this)
         local l_START : i64 = (TouchButton__s_createButton_6__hUUUUII (jgetf_SPECIAL_BUTTON_FIVE (BasicTouchInputFactory__s_getInstance_0)) (TouchButtonStartResource__s_getInstance_0) (jgetf_NORMAL_BUTTON (deref l_commonButtons)) (jgetf_BOTTOM_RIGHT (deref l_basicTouchButtonCellPositionFactory)) (jm_getColumnsRemainderHalf_0 (deref l_touchButtonLocationHelper)) (jm_getRowsRemainderHalf_0 (deref l_touchButtonLocationHelper)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (deref l_list) (deref l_LEFT))
+        (jm_add_1__hO__xTouchButton (deref l_list) (deref l_LEFT))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (deref l_list) (deref l_RIGHT))
+        (jm_add_1__hO__xTouchButton (deref l_list) (deref l_RIGHT))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (deref l_list) (deref l_START))
+        (jm_add_1__hO__xTouchButton (deref l_list) (deref l_START))
         if ((deref jexc) != 0:i64)
             break;
         return (deref l_list)

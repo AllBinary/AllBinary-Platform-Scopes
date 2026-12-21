@@ -136,7 +136,7 @@ fn LicenseClientAndServerTest__m_test_0 (this)
                 (jm_addServer_1__hS (deref l_licenseInitInfo) (deref l_serverName))
                 if ((deref jexc) != 0:i64)
                     break;
-                (jm_write_1__hO (LicenseInitInfoUtil__s_getInstance_0) (deref l_licenseInitInfo))
+                (jm_write_1__hO__xLicenseInitInfo (LicenseInitInfoUtil__s_getInstance_0) (deref l_licenseInitInfo))
                 if ((deref jexc) != 0:i64)
                     break;
                 local l_abeClientInformation : i64 = (AbeClientInformationInterfaceFactory__s_getInstance_0)

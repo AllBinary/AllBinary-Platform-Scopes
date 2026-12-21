@@ -79,15 +79,15 @@ fn TsUtil__m_intBitsToFloat_1__pI (this p_bits)
     let p_bits = (jI p_bits)
     local l_bits : i64 = p_bits
     return (Float__s_intBitsToFloat_1__hI (deref l_bits))
-# jsig TsUtil__m_hashCode_1__pO i64 i64 -> i64
-fn TsUtil__m_hashCode_1__pO (this p_anyType)
+# jsig TsUtil__m_hashCode_1__pO__xAny i64 i64 -> i64
+fn TsUtil__m_hashCode_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
     local l_anyType : i64 = p_anyType
     return (jm_hashCode_0 (deref l_anyType))
-# jsig TsUtil__m_waitFor_2__pOL i64 i64 i64 -> i64
-fn TsUtil__m_waitFor_2__pOL (this p_any p_timeoutMillis)
+# jsig TsUtil__m_waitFor_2__pOL__xAny_long i64 i64 i64 -> i64
+fn TsUtil__m_waitFor_2__pOL__xAny_long (this p_any p_timeoutMillis)
     returning i64
     let this = (jI this)
     let p_any = (jI p_any)

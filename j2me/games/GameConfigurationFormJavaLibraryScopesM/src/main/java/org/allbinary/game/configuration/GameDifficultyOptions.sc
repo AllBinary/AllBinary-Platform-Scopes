@@ -58,7 +58,7 @@ fn GameDifficultyOptions__init_5 (this p_commandListener p_title p_list p_backgr
     (jm_update_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_initCommands_1__hO this (deref l_commandListener))
+    (jm_initCommands_1__hO__xCommandListener this (deref l_commandListener))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_gameDifficultyFactory : i64 = (GameDifficultyFactory__s_getInstance_0)
@@ -112,8 +112,8 @@ fn GameDifficultyOptions__m_save_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GameDifficultyOptions__m_initCommands_1__pO i64 i64 -> i64
-fn GameDifficultyOptions__m_initCommands_1__pO (this p_cmdListener)
+# jsig GameDifficultyOptions__m_initCommands_1__pO__xCommandListener i64 i64 -> i64
+fn GameDifficultyOptions__m_initCommands_1__pO__xCommandListener (this p_cmdListener)
     returning i64
     let this = (jI this)
     let p_cmdListener = (jI p_cmdListener)
@@ -127,7 +127,7 @@ fn GameDifficultyOptions__m_initCommands_1__pO (this p_cmdListener)
     (jm_addCommand_1__hU this (jgetf_CLOSE_AND_SHOW_GAME_CANVAS (deref l_gameCommandsFactory)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setCommandListener_1__hO this (deref l_cmdListener))
+    (jm_setCommandListener_1__hO__xCommandListener this (deref l_cmdListener))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -145,8 +145,8 @@ fn GameDifficultyOptions__m_update_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GameDifficultyOptions__m_add_3__pOSI i64 i64 i64 i64 -> i64
-fn GameDifficultyOptions__m_add_3__pOSI (this p_list p_name p_option)
+# jsig GameDifficultyOptions__m_add_3__pOSI__xBasicArrayList_String_int i64 i64 i64 i64 -> i64
+fn GameDifficultyOptions__m_add_3__pOSI__xBasicArrayList_String_int (this p_list p_name p_option)
     returning i64
     let this = (jI this)
     let p_list = (jI p_list)
@@ -155,7 +155,7 @@ fn GameDifficultyOptions__m_add_3__pOSI (this p_list p_name p_option)
     local l_list : i64 = p_list
     local l_name : i64 = p_name
     local l_option : i64 = p_option
-    local l_choiceGroup : i64 = (jm_getChoiceGroup_3__hOSI this (deref l_list) (deref l_name) (deref l_option))
+    local l_choiceGroup : i64 = (jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int this (deref l_list) (deref l_name) (deref l_option))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((jm_size_0 (deref l_list)) > 0:i64)))
@@ -167,8 +167,8 @@ fn GameDifficultyOptions__m_add_3__pOSI (this p_list p_name p_option)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GameDifficultyOptions__m_getChoiceGroup_3__pOSI i64 i64 i64 i64 -> i64
-fn GameDifficultyOptions__m_getChoiceGroup_3__pOSI (this p_list p_name p_option)
+# jsig GameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int i64 i64 i64 i64 -> i64
+fn GameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int (this p_list p_name p_option)
     returning i64
     let this = (jI this)
     let p_list = (jI p_list)
@@ -187,12 +187,12 @@ fn GameDifficultyOptions__m_getChoiceGroup_3__pOSI (this p_list p_name p_option)
         return 0:i64
     local l_anyType : i64 = 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N80069 : bool = true
+    local jfirst_N80178 : bool = true
     loop ()
-        if (not (deref jfirst_N80069))
+        if (not (deref jfirst_N80178))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N80069 = false
+        jfirst_N80178 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_anyType = (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index))

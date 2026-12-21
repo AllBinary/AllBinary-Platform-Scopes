@@ -73,8 +73,8 @@ fn DamageUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig DamageUtil__m_process_2__pOO i64 i64 i64 -> i64
-fn DamageUtil__m_process_2__pOO (this p_damageableInterface p_damageableInterface2)
+# jsig DamageUtil__m_process_2__pOO__xDamageableInterface_DamageableInterface i64 i64 i64 -> i64
+fn DamageUtil__m_process_2__pOO__xDamageableInterface_DamageableInterface (this p_damageableInterface p_damageableInterface2)
     returning i64
     let this = (jI this)
     let p_damageableInterface = (jI p_damageableInterface)
@@ -85,8 +85,8 @@ fn DamageUtil__m_process_2__pOO (this p_damageableInterface p_damageableInterfac
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig DamageUtil__m_debugDamage_2__pOO i64 i64 i64 -> i64
-fn DamageUtil__m_debugDamage_2__pOO (this p_collidableInterfaceCompositeInterface1 p_collidableInterfaceCompositeInterface)
+# jsig DamageUtil__m_debugDamage_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer i64 i64 i64 -> i64
+fn DamageUtil__m_debugDamage_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (this p_collidableInterfaceCompositeInterface1 p_collidableInterfaceCompositeInterface)
     returning i64
     let this = (jI this)
     let p_collidableInterfaceCompositeInterface1 = (jI p_collidableInterfaceCompositeInterface1)
@@ -119,7 +119,7 @@ fn DamageUtil__m_debugDamage_2__pOO (this p_collidableInterfaceCompositeInterfac
         (jm_appendint_1__hI (deref l_stringBuffer) (deref l_damage))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_putF_3__hSOS (DamageUtil__uget_logUtil this) (jm_toString_0 (deref l_stringBuffer)) (deref l_collidableInterfaceCompositeInterface1) (DamageUtil__uget_COLLIDE this))
+        (jm_putF_3__hSOS__xString_CollidableCompositeLayer_String (DamageUtil__uget_logUtil this) (jm_toString_0 (deref l_stringBuffer)) (deref l_collidableInterfaceCompositeInterface1) (DamageUtil__uget_COLLIDE this))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;

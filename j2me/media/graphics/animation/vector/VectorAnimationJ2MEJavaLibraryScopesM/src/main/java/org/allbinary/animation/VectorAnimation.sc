@@ -83,10 +83,10 @@ fn VectorAnimation__init_3 (this p_currentPoints p_basicColor p_animationBehavio
     if ((deref jexc) != 0:i64)
         return 0:i64
     (VectorAnimation__initFields this)
-    (jm_setPoints_1__hA this (deref l_currentPoints))
+    (jm_setPoints_1__hA__xintAAA this (deref l_currentPoints))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setBasicColorP_1__hO this (deref l_basicColor))
+    (jm_setBasicColorP_1__hO__xBasicColor this (deref l_basicColor))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -102,8 +102,8 @@ fn VectorAnimation__new_3 (p_currentPoints p_basicColor p_animationBehavior)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig VectorAnimation__m_setBasicColorP_1__pO i64 i64 -> i64
-fn VectorAnimation__m_setBasicColorP_1__pO (this p_basicColor)
+# jsig VectorAnimation__m_setBasicColorP_1__pO__xBasicColor i64 i64 -> i64
+fn VectorAnimation__m_setBasicColorP_1__pO__xBasicColor (this p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)
@@ -112,7 +112,7 @@ fn VectorAnimation__m_setBasicColorP_1__pO (this p_basicColor)
     if (jt (jb ((jt (jb ((jm_getBasicColorP_0 this) == 0:i64))) or (jt (jb ((jm_intValue_0 (jm_getBasicColorP_0 this)) != (jm_intValue_0 (deref l_basicColor))))))))
         l_changed = 1:i64
         _;
-    (IndexedAnimation__m_setBasicColorP_1__hO this (deref l_basicColor))
+    (IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor this (deref l_basicColor))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (deref l_changed))
@@ -121,8 +121,8 @@ fn VectorAnimation__m_setBasicColorP_1__pO (this p_basicColor)
             return 0:i64
         _;
     return 0:i64
-# jsig VectorAnimation__m_changeBasicColor_1__pO i64 i64 -> i64
-fn VectorAnimation__m_changeBasicColor_1__pO (this p_basicColor)
+# jsig VectorAnimation__m_changeBasicColor_1__pO__xBasicColor i64 i64 -> i64
+fn VectorAnimation__m_changeBasicColor_1__pO__xBasicColor (this p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)
@@ -131,7 +131,7 @@ fn VectorAnimation__m_changeBasicColor_1__pO (this p_basicColor)
     if (jt (jb ((jt (jb ((jm_getChangeBasicColor_0 this) == 0:i64))) or (jt (jb ((jm_intValue_0 (jm_getChangeBasicColor_0 this)) != (jm_intValue_0 (deref l_basicColor))))))))
         l_changed = 1:i64
         _;
-    (IndexedAnimation__m_changeBasicColor_1__hO this (deref l_basicColor))
+    (IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor this (deref l_basicColor))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (deref l_changed))
@@ -192,8 +192,8 @@ fn VectorAnimation__m_getSize_0 (this)
     returning i64
     let this = (jI this)
     return (jr_alen (VectorAnimation__uget_currentPoints this))
-# jsig VectorAnimation__m_setSequence_1__pA i64 i64 -> i64
-fn VectorAnimation__m_setSequence_1__pA (this p_sequence)
+# jsig VectorAnimation__m_setSequence_1__pA__xintA i64 i64 -> i64
+fn VectorAnimation__m_setSequence_1__pA__xintA (this p_sequence)
     returning i64
     let this = (jI this)
     let p_sequence = (jI p_sequence)
@@ -220,8 +220,8 @@ fn VectorAnimation__m_previousFrame_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig VectorAnimation__m_paintVectors_3__pOII i64 i64 i64 i64 -> i64
-fn VectorAnimation__m_paintVectors_3__pOII (this p_graphics p_x p_y)
+# jsig VectorAnimation__m_paintVectors_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn VectorAnimation__m_paintVectors_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -278,8 +278,8 @@ fn VectorAnimation__m_paintVectors_3__pOII (this p_graphics p_x p_y)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig VectorAnimation__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn VectorAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig VectorAnimation__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn VectorAnimation__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -291,7 +291,7 @@ fn VectorAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
     (jm_setBasicColorP_2__hOU (VectorAnimation__uget_basicSetColorUtil this) (deref l_graphics) (VectorAnimation__uget_basicColor this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paintVectors_3__hOII this (deref l_graphics) (deref l_x) (deref l_y))
+    (jm_paintVectors_3__hOII__xGraphics_int_int this (deref l_graphics) (deref l_x) (deref l_y))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -317,8 +317,8 @@ fn VectorAnimation__m_getPoints_1__pI (this p_frame)
     let p_frame = (jI p_frame)
     local l_frame : i64 = p_frame
     return (jr_aget (VectorAnimation__uget_currentPoints this) (deref l_frame))
-# jsig VectorAnimation__m_setPoints_1__pA i64 i64 -> i64
-fn VectorAnimation__m_setPoints_1__pA (this p_currentPoints)
+# jsig VectorAnimation__m_setPoints_1__pA__xintAAA i64 i64 -> i64
+fn VectorAnimation__m_setPoints_1__pA__xintAAA (this p_currentPoints)
     returning i64
     let this = (jI this)
     let p_currentPoints = (jI p_currentPoints)

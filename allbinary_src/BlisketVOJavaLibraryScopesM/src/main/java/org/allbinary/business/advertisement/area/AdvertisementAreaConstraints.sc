@@ -60,16 +60,16 @@ fn AdvertisementAreaConstraints__new_1 (p_document)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig AdvertisementAreaConstraints__m_setDisplayInBrowserContraints_1__pO i64 i64 -> i64
-fn AdvertisementAreaConstraints__m_setDisplayInBrowserContraints_1__pO (this p_displayInBrowserContraintsInterface)
+# jsig AdvertisementAreaConstraints__m_setDisplayInBrowserContraints_1__pO__xDisplayInBrowserContraintsInterface i64 i64 -> i64
+fn AdvertisementAreaConstraints__m_setDisplayInBrowserContraints_1__pO__xDisplayInBrowserContraintsInterface (this p_displayInBrowserContraintsInterface)
     returning i64
     let this = (jI this)
     let p_displayInBrowserContraintsInterface = (jI p_displayInBrowserContraintsInterface)
     local l_displayInBrowserContraintsInterface : i64 = p_displayInBrowserContraintsInterface
     (AdvertisementAreaConstraints__uset_displayInBrowserContraintsInterface this (deref l_displayInBrowserContraintsInterface))
     return 0:i64
-# jsig AdvertisementAreaConstraints__m_getTwoDimensionContraints_1__pO i64 i64 -> i64
-fn AdvertisementAreaConstraints__m_getTwoDimensionContraints_1__pO (this p_twoDimensionConstraintsInterface)
+# jsig AdvertisementAreaConstraints__m_getTwoDimensionContraints_1__pO__xTwoDimensionalConstraintInterface i64 i64 -> i64
+fn AdvertisementAreaConstraints__m_getTwoDimensionContraints_1__pO__xTwoDimensionalConstraintInterface (this p_twoDimensionConstraintsInterface)
     returning i64
     let this = (jI this)
     let p_twoDimensionConstraintsInterface = (jI p_twoDimensionConstraintsInterface)

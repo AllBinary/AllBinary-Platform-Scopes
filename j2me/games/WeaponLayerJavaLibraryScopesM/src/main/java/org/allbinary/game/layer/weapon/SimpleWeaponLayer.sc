@@ -58,7 +58,7 @@ fn SimpleWeaponLayer__init_8 (this p_name p_remoteInfo p_multiPlayerType p_movem
     if ((deref jexc) != 0:i64)
         return 0:i64
     (SimpleWeaponLayer__initFields this)
-    (jm_setCollidableInferface_1__hO this (CollidableWeaponBehavior__new_1 1:i64))
+    (jm_setCollidableInferface_1__hO__xCollidableWeaponBehavior this (CollidableWeaponBehavior__new_1 1:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

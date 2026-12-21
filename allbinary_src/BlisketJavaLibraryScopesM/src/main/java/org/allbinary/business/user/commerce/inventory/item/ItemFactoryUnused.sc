@@ -47,15 +47,15 @@ fn ItemFactoryUnused__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ItemFactoryUnused__s_getInstance_1__pO i64 -> i64
-fn ItemFactoryUnused__s_getInstance_1__pO (p_hashMap)
+# jsig ItemFactoryUnused__s_getInstance_1__pO__xHashMap i64 -> i64
+fn ItemFactoryUnused__s_getInstance_1__pO__xHashMap (p_hashMap)
     returning i64
     let p_hashMap = (jI p_hashMap)
     (ItemFactoryUnused__clinit)
     local l_hashMap : i64 = p_hashMap
     return (Item__new_1 (deref l_hashMap))
-# jsig ItemFactoryUnused__s_getInstance_1__pO i64 -> i64
-fn ItemFactoryUnused__s_getInstance_1__pO (p_request)
+# jsig ItemFactoryUnused__s_getInstance_1__pO__xHttpServletRequest i64 -> i64
+fn ItemFactoryUnused__s_getInstance_1__pO__xHttpServletRequest (p_request)
     returning i64
     let p_request = (jI p_request)
     (ItemFactoryUnused__clinit)

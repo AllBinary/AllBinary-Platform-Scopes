@@ -71,7 +71,7 @@ fn BasicGeographicMapExtractedPathsCacheFactory__m_init_2__pII (this p_maxConcur
             jfirst_N66640 = false
             if (not (jt (jb ((deref l_index) >= (BasicGeographicMapExtractedPathsCacheFactory__uget_maxConcurrentPaths this)))))
                 break;
-            (jm_add_1__hO (BasicGeographicMapExtractedPathsCacheFactory__uget_list this) (BasicArrayListS__new_1 (deref l_maxPaths)))
+            (jm_add_1__hO__xBasicArrayListS (BasicGeographicMapExtractedPathsCacheFactory__uget_list this) (BasicArrayListS__new_1 (deref l_maxPaths)))
             if ((deref jexc) != 0:i64)
                 break;
             repeat;
@@ -89,8 +89,8 @@ fn BasicGeographicMapExtractedPathsCacheFactory__m_getPaths_0 (this)
         return (jm_removeAt_1__hI (BasicGeographicMapExtractedPathsCacheFactory__uget_list this) 0:i64)
     else
         return (BasicArrayListS__new_1 (BasicGeographicMapExtractedPathsCacheFactory__uget_maxPaths this))
-# jsig BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO i64 i64 -> i64
-fn BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO (this p_list)
+# jsig BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO__xBasicArrayList i64 i64 -> i64
+fn BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO__xBasicArrayList (this p_list)
     returning i64
     let this = (jI this)
     let p_list = (jI p_list)
@@ -104,7 +104,7 @@ fn BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO (this p_list)
         jfirst_N67035 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
-        (jm_release_1__hO (BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0) (jm_get_1__hI (deref l_list) (deref l_index)))
+        (jm_release_1__hO__xBasicArrayList (BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0) (jm_get_1__hI (deref l_list) (deref l_index)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
@@ -113,7 +113,7 @@ fn BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO (this p_list)
     (jm_clear_0 (deref l_list))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_1__hO (BasicGeographicMapExtractedPathsCacheFactory__uget_list this) (deref l_list))
+    (jm_add_1__hO__xBasicArrayList (BasicGeographicMapExtractedPathsCacheFactory__uget_list this) (deref l_list))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

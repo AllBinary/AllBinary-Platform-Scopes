@@ -206,12 +206,12 @@ fn LinesGraphicItem__init_1 (this p_linesNode)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N77546 : bool = true
+    local jfirst_N78886 : bool = true
     loop ()
-        if (not (deref jfirst_N77546))
+        if (not (deref jfirst_N78886))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N77546 = false
+        jfirst_N78886 = false
         if (not (jt (jb ((deref l_index) < (deref l_numberOfLines)))))
             break;
         local l_lineNode : i64 = (jm_get_1__hI (deref l_lineNodes) (deref l_index))
@@ -220,14 +220,14 @@ fn LinesGraphicItem__init_1 (this p_linesNode)
         local l_pointNodes : i64 = (jm_getWithoutTextNodes_1__hU (DomHelper__s_getInstance_0) (jm_getChildNodes_0 (deref l_lineNode)))
         if ((deref jexc) != 0:i64)
             break;
-        local l_pointOneNode : i64 = (jm_searchNodeList_2__hSO (DomHelper__s_getInstance_0) (jgetf_POINTONE (PointsDomUtil__s_getInstance_0)) (deref l_pointNodes))
+        local l_pointOneNode : i64 = (jm_searchNodeList_2__hSO__xString_BasicArrayList (DomHelper__s_getInstance_0) (jgetf_POINTONE (PointsDomUtil__s_getInstance_0)) (deref l_pointNodes))
         if ((deref jexc) != 0:i64)
             break;
         (jm_addPoint_1__hU this (jm_getChildNodes_0 (deref l_pointOneNode)))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_index) == (ji ((deref l_numberOfLines) - 1:i64)))))
-            local l_pointTwoNode : i64 = (jm_searchNodeList_2__hSO (DomHelper__s_getInstance_0) (jgetf_POINTTWO (PointsDomUtil__s_getInstance_0)) (deref l_pointNodes))
+            local l_pointTwoNode : i64 = (jm_searchNodeList_2__hSO__xString_BasicArrayList (DomHelper__s_getInstance_0) (jgetf_POINTTWO (PointsDomUtil__s_getInstance_0)) (deref l_pointNodes))
             if ((deref jexc) != 0:i64)
                 break;
             (jm_addPoint_1__hU this (jm_getChildNodes_0 (deref l_pointTwoNode)))
@@ -360,16 +360,16 @@ fn LinesGraphicItem__s_getStaticName_0 ()
     returning i64
     (LinesGraphicItem__clinit)
     return (LinesGraphicItem__sget_NAME)
-# jsig LinesGraphicItem__m_addPoint_1__pO i64 i64 -> i64
-fn LinesGraphicItem__m_addPoint_1__pO (this p_pointNodes)
+# jsig LinesGraphicItem__m_addPoint_1__pO__xNodeList i64 i64 -> i64
+fn LinesGraphicItem__m_addPoint_1__pO__xNodeList (this p_pointNodes)
     returning i64
     let this = (jI this)
     let p_pointNodes = (jI p_pointNodes)
     local l_pointNodes : i64 = p_pointNodes
-    local l_list : i64 = (jm_getWithoutTextNodes_1__hO (DomHelper__s_getInstance_0) (deref l_pointNodes))
+    local l_list : i64 = (jm_getWithoutTextNodes_1__hO__xNodeList (DomHelper__s_getInstance_0) (deref l_pointNodes))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_xNode : i64 = (jm_searchNodeList_2__hSO (DomHelper__s_getInstance_0) (jgetf_X (PositionStrings__s_getInstance_0)) (deref l_list))
+    local l_xNode : i64 = (jm_searchNodeList_2__hSO__xString_BasicArrayList (DomHelper__s_getInstance_0) (jgetf_X (PositionStrings__s_getInstance_0)) (deref l_list))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_xTextNode : i64 = (jm_getFirstChild_0 (deref l_xNode))
@@ -378,7 +378,7 @@ fn LinesGraphicItem__m_addPoint_1__pO (this p_pointNodes)
     local l_xInteger : i64 = (Integer__new_1 (jm_getNodeValue_0 (deref l_xTextNode)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_yNode : i64 = (jm_searchNodeList_2__hSO (DomHelper__s_getInstance_0) (jgetf_Y (PositionStrings__s_getInstance_0)) (deref l_list))
+    local l_yNode : i64 = (jm_searchNodeList_2__hSO__xString_BasicArrayList (DomHelper__s_getInstance_0) (jgetf_Y (PositionStrings__s_getInstance_0)) (deref l_list))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_yTextNode : i64 = (jm_getFirstChild_0 (deref l_yNode))
@@ -390,26 +390,26 @@ fn LinesGraphicItem__m_addPoint_1__pO (this p_pointNodes)
     local l_point : i64 = (jm_createXY_2__hII (PointFactory__s_getInstance_0) (jm_intValue_0 (deref l_xInteger)) (jm_intValue_0 (deref l_yInteger)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addPoint_1__hO this (deref l_point))
+    (jm_addPoint_1__hO__xGPoint this (deref l_point))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig LinesGraphicItem__m_addPoint_1__pO i64 i64 -> i64
-fn LinesGraphicItem__m_addPoint_1__pO (this p_point)
+# jsig LinesGraphicItem__m_addPoint_1__pO__xGPoint i64 i64 -> i64
+fn LinesGraphicItem__m_addPoint_1__pO__xGPoint (this p_point)
     returning i64
     let this = (jI this)
     let p_point = (jI p_point)
     local l_point : i64 = p_point
-    (jm_add_1__hO (jm_getPoints_0 (LinesGraphicItem__uget_points this)) (deref l_point))
+    (jm_add_1__hO__xGPoint (jm_getPoints_0 (LinesGraphicItem__uget_points this)) (deref l_point))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_putF_3__hSOS (LinesGraphicItem__uget_logUtil this) (jm_toString_0 (deref l_point)) this (jr_str "addPoint"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_1__hO (LinesGraphicItem__uget_pointTreeNodeVector this) (DefaultMutableTreeNode__new_1 (jm_toString_0 (deref l_point))))
+    (jm_add_1__hO__xDefaultMutableTreeNode (LinesGraphicItem__uget_pointTreeNodeVector this) (DefaultMutableTreeNode__new_1 (jm_toString_0 (deref l_point))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_add_1__hO (LinesGraphicItem__uget_treeNode this) (jm_get_1__hI (LinesGraphicItem__uget_pointTreeNodeVector this) (ji ((jm_size_0 (LinesGraphicItem__uget_pointTreeNodeVector this)) - 1:i64))))
+    (jm_add_1__hO__xDefaultMutableTreeNode (LinesGraphicItem__uget_treeNode this) (jm_get_1__hI (LinesGraphicItem__uget_pointTreeNodeVector this) (ji ((jm_size_0 (LinesGraphicItem__uget_pointTreeNodeVector this)) - 1:i64))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -429,7 +429,7 @@ fn LinesGraphicItem__m_removePoint_0 (this)
         if ((deref jexc) != 0:i64)
             return 0:i64
         if (jt (jb ((deref l_index) > 0:i64)))
-            (jm_remove_1__hO (LinesGraphicItem__uget_treeNode this) (jm_get_1__hI (LinesGraphicItem__uget_pointTreeNodeVector this) (deref l_index)))
+            (jm_remove_1__hO__xDefaultMutableTreeNode (LinesGraphicItem__uget_treeNode this) (jm_get_1__hI (LinesGraphicItem__uget_pointTreeNodeVector this) (deref l_index)))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             (jm_removeAt_1 (LinesGraphicItem__uget_pointTreeNodeVector this) (deref l_index))
@@ -455,8 +455,8 @@ fn LinesGraphicItem__m_activate_0 (this)
     let this = (jI this)
     (LinesGraphicItem__uset_active this 1:i64)
     return 0:i64
-# jsig LinesGraphicItem__m_duplicatePoints_1__pO i64 i64 -> i64
-fn LinesGraphicItem__m_duplicatePoints_1__pO (this p_list)
+# jsig LinesGraphicItem__m_duplicatePoints_1__pO__xBasicArrayList i64 i64 -> i64
+fn LinesGraphicItem__m_duplicatePoints_1__pO__xBasicArrayList (this p_list)
     returning i64
     let this = (jI this)
     let p_list = (jI p_list)
@@ -465,12 +465,12 @@ fn LinesGraphicItem__m_duplicatePoints_1__pO (this p_list)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N80879 : bool = true
+    local jfirst_N82219 : bool = true
     loop ()
-        if (not (deref jfirst_N80879))
+        if (not (deref jfirst_N82219))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N80879 = false
+        jfirst_N82219 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_point : i64 = (jm_get_1__hI (deref l_list) (deref l_index))
@@ -480,10 +480,10 @@ fn LinesGraphicItem__m_duplicatePoints_1__pO (this p_list)
             (jm_add_1__hU (jm_getPoints_0 (LinesGraphicItem__uget_points this)) (jm_createXY_2__hII (PointFactory__s_getInstance_0) (jm_getX_0 (deref l_point)) (jm_getY_0 (deref l_point))))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_add_1__hO (LinesGraphicItem__uget_pointTreeNodeVector this) (DefaultMutableTreeNode__new_1 (jm_toString_0 (deref l_point))))
+            (jm_add_1__hO__xDefaultMutableTreeNode (LinesGraphicItem__uget_pointTreeNodeVector this) (DefaultMutableTreeNode__new_1 (jm_toString_0 (deref l_point))))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_add_1__hO (LinesGraphicItem__uget_treeNode this) (jm_get_1__hI (LinesGraphicItem__uget_pointTreeNodeVector this) (ji ((jm_size_0 (LinesGraphicItem__uget_pointTreeNodeVector this)) - 1:i64))))
+            (jm_add_1__hO__xDefaultMutableTreeNode (LinesGraphicItem__uget_treeNode this) (jm_get_1__hI (LinesGraphicItem__uget_pointTreeNodeVector this) (ji ((jm_size_0 (LinesGraphicItem__uget_pointTreeNodeVector this)) - 1:i64))))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -510,16 +510,16 @@ fn LinesGraphicItem__m_getAngle_0 (this)
     returning i64
     let this = (jI this)
     return (Math__s_toDegrees_1 (LinesGraphicItem__uget_theta this))
-# jsig LinesGraphicItem__m_setFulcrumPoint_1__pO i64 i64 -> i64
-fn LinesGraphicItem__m_setFulcrumPoint_1__pO (this p_point)
+# jsig LinesGraphicItem__m_setFulcrumPoint_1__pO__xGPoint i64 i64 -> i64
+fn LinesGraphicItem__m_setFulcrumPoint_1__pO__xGPoint (this p_point)
     returning i64
     let this = (jI this)
     let p_point = (jI p_point)
     local l_point : i64 = p_point
     (LinesGraphicItem__uset_fulcrumPoint this (deref l_point))
     return 0:i64
-# jsig LinesGraphicItem__m_paint_5__pOOOII i64 i64 i64 i64 i64 i64 -> i64
-fn LinesGraphicItem__m_paint_5__pOOOII (this p_g p_canvasAngle p_dimension p_x p_y)
+# jsig LinesGraphicItem__m_paint_5__pOOOII__xGraphics_Double_IntegerDimension_int_int i64 i64 i64 i64 i64 i64 -> i64
+fn LinesGraphicItem__m_paint_5__pOOOII__xGraphics_Double_IntegerDimension_int_int (this p_g p_canvasAngle p_dimension p_x p_y)
     returning i64
     let this = (jI this)
     let p_g = (jI p_g)
@@ -537,7 +537,7 @@ fn LinesGraphicItem__m_paint_5__pOOOII (this p_g p_canvasAngle p_dimension p_x p
         (jm_setColor_1__hO (deref l_graphics) (LinesGraphicItem__u_getColor_0 this))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_setStroke_1__hO (deref l_graphics) (BasicStroke__new_1 (deref l_x)))
+        (jm_setStroke_1__hO__xBasicStroke (deref l_graphics) (BasicStroke__new_1 (deref l_x)))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((jt (jm_isActive_0 this)) and (jt (jb ((LinesGraphicItem__uget_currentMousePoint this) != 0:i64))))))
@@ -563,12 +563,12 @@ fn LinesGraphicItem__m_paint_5__pOOOII (this p_g p_canvasAngle p_dimension p_x p
                 break;
             _;
         local l_index : i64 = 1:i64
-        local jfirst_N82275 : bool = true
+        local jfirst_N83615 : bool = true
         loop ()
-            if (not (deref jfirst_N82275))
+            if (not (deref jfirst_N83615))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N82275 = false
+            jfirst_N83615 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             local l_secondPoint : i64 = (jm_get_1__hI (deref l_tempPointVector) (deref l_index))
@@ -592,8 +592,8 @@ fn LinesGraphicItem__m_paint_5__pOOOII (this p_g p_canvasAngle p_dimension p_x p
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig LinesGraphicItem__m_toDom_1__pO i64 i64 -> i64
-fn LinesGraphicItem__m_toDom_1__pO (this p_canvasDom)
+# jsig LinesGraphicItem__m_toDom_1__pO__xCanvasDom i64 i64 -> i64
+fn LinesGraphicItem__m_toDom_1__pO__xCanvasDom (this p_canvasDom)
     returning i64
     let this = (jI this)
     let p_canvasDom = (jI p_canvasDom)
@@ -609,8 +609,8 @@ fn LinesGraphicItem__m_getPointsInterface_0 (this)
     returning i64
     let this = (jI this)
     return (LinesGraphicItem__uget_points this)
-# jsig LinesGraphicItem__m_setPointsInterface_1__pO i64 i64 -> i64
-fn LinesGraphicItem__m_setPointsInterface_1__pO (this p_points)
+# jsig LinesGraphicItem__m_setPointsInterface_1__pO__xPoints i64 i64 -> i64
+fn LinesGraphicItem__m_setPointsInterface_1__pO__xPoints (this p_points)
     returning i64
     let this = (jI this)
     let p_points = (jI p_points)
@@ -622,16 +622,16 @@ fn LinesGraphicItem__m_getColor_0 (this)
     returning i64
     let this = (jI this)
     return (LinesGraphicItem__uget_color this)
-# jsig LinesGraphicItem__m_setColor_1__pO i64 i64 -> i64
-fn LinesGraphicItem__m_setColor_1__pO (this p_color)
+# jsig LinesGraphicItem__m_setColor_1__pO__xColor i64 i64 -> i64
+fn LinesGraphicItem__m_setColor_1__pO__xColor (this p_color)
     returning i64
     let this = (jI this)
     let p_color = (jI p_color)
     local l_color : i64 = p_color
     (LinesGraphicItem__uset_color this (deref l_color))
     return 0:i64
-# jsig LinesGraphicItem__m_mouseClicked_3__pOII i64 i64 i64 i64 -> i64
-fn LinesGraphicItem__m_mouseClicked_3__pOII (this p_mouseEvent p_x p_y)
+# jsig LinesGraphicItem__m_mouseClicked_3__pOII__xMouseEvent_int_int i64 i64 i64 i64 -> i64
+fn LinesGraphicItem__m_mouseClicked_3__pOII__xMouseEvent_int_int (this p_mouseEvent p_x p_y)
     returning i64
     let this = (jI this)
     let p_mouseEvent = (jI p_mouseEvent)
@@ -651,7 +651,7 @@ fn LinesGraphicItem__m_mouseClicked_3__pOII (this p_mouseEvent p_x p_y)
             (jm_setStatus_1__hS (StatusFactory__s_getInstance_0) (jr_concat (jr_str "Line Point Added: ") (jm_toString_0 (deref l_point))))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_addPoint_1__hO this (deref l_point))
+            (jm_addPoint_1__hO__xGPoint this (deref l_point))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -677,33 +677,22 @@ fn LinesGraphicItem__m_mouseClicked_3__pOII (this p_mouseEvent p_x p_y)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig LinesGraphicItem__m_mouseEntered_1__pO i64 i64 -> i64
-fn LinesGraphicItem__m_mouseEntered_1__pO (this p_mouseEvent)
+# jsig LinesGraphicItem__m_mouseEntered_1__pO__xMouseEvent i64 i64 -> i64
+fn LinesGraphicItem__m_mouseEntered_1__pO__xMouseEvent (this p_mouseEvent)
     returning i64
     let this = (jI this)
     let p_mouseEvent = (jI p_mouseEvent)
     local l_mouseEvent : i64 = p_mouseEvent
     return 0:i64
-# jsig LinesGraphicItem__m_mouseExited_1__pO i64 i64 -> i64
-fn LinesGraphicItem__m_mouseExited_1__pO (this p_mouseEvent)
+# jsig LinesGraphicItem__m_mouseExited_1__pO__xMouseEvent i64 i64 -> i64
+fn LinesGraphicItem__m_mouseExited_1__pO__xMouseEvent (this p_mouseEvent)
     returning i64
     let this = (jI this)
     let p_mouseEvent = (jI p_mouseEvent)
     local l_mouseEvent : i64 = p_mouseEvent
     return 0:i64
-# jsig LinesGraphicItem__m_mousePressed_3__pOII i64 i64 i64 i64 -> i64
-fn LinesGraphicItem__m_mousePressed_3__pOII (this p_mouseEvent p_xPixelsPerCell p_yPixelsPerCell)
-    returning i64
-    let this = (jI this)
-    let p_mouseEvent = (jI p_mouseEvent)
-    let p_xPixelsPerCell = (jI p_xPixelsPerCell)
-    let p_yPixelsPerCell = (jI p_yPixelsPerCell)
-    local l_mouseEvent : i64 = p_mouseEvent
-    local l_xPixelsPerCell : i64 = p_xPixelsPerCell
-    local l_yPixelsPerCell : i64 = p_yPixelsPerCell
-    return 0:i64
-# jsig LinesGraphicItem__m_mouseReleased_3__pOII i64 i64 i64 i64 -> i64
-fn LinesGraphicItem__m_mouseReleased_3__pOII (this p_mouseEvent p_xPixelsPerCell p_yPixelsPerCell)
+# jsig LinesGraphicItem__m_mousePressed_3__pOII__xMouseEvent_int_int i64 i64 i64 i64 -> i64
+fn LinesGraphicItem__m_mousePressed_3__pOII__xMouseEvent_int_int (this p_mouseEvent p_xPixelsPerCell p_yPixelsPerCell)
     returning i64
     let this = (jI this)
     let p_mouseEvent = (jI p_mouseEvent)
@@ -713,8 +702,8 @@ fn LinesGraphicItem__m_mouseReleased_3__pOII (this p_mouseEvent p_xPixelsPerCell
     local l_xPixelsPerCell : i64 = p_xPixelsPerCell
     local l_yPixelsPerCell : i64 = p_yPixelsPerCell
     return 0:i64
-# jsig LinesGraphicItem__m_mouseDragged_3__pOII i64 i64 i64 i64 -> i64
-fn LinesGraphicItem__m_mouseDragged_3__pOII (this p_mouseEvent p_xPixelsPerCell p_yPixelsPerCell)
+# jsig LinesGraphicItem__m_mouseReleased_3__pOII__xMouseEvent_int_int i64 i64 i64 i64 -> i64
+fn LinesGraphicItem__m_mouseReleased_3__pOII__xMouseEvent_int_int (this p_mouseEvent p_xPixelsPerCell p_yPixelsPerCell)
     returning i64
     let this = (jI this)
     let p_mouseEvent = (jI p_mouseEvent)
@@ -724,8 +713,19 @@ fn LinesGraphicItem__m_mouseDragged_3__pOII (this p_mouseEvent p_xPixelsPerCell 
     local l_xPixelsPerCell : i64 = p_xPixelsPerCell
     local l_yPixelsPerCell : i64 = p_yPixelsPerCell
     return 0:i64
-# jsig LinesGraphicItem__m_mouseMoved_3__pOII i64 i64 i64 i64 -> i64
-fn LinesGraphicItem__m_mouseMoved_3__pOII (this p_mouseEvent p_x p_y)
+# jsig LinesGraphicItem__m_mouseDragged_3__pOII__xMouseEvent_int_int i64 i64 i64 i64 -> i64
+fn LinesGraphicItem__m_mouseDragged_3__pOII__xMouseEvent_int_int (this p_mouseEvent p_xPixelsPerCell p_yPixelsPerCell)
+    returning i64
+    let this = (jI this)
+    let p_mouseEvent = (jI p_mouseEvent)
+    let p_xPixelsPerCell = (jI p_xPixelsPerCell)
+    let p_yPixelsPerCell = (jI p_yPixelsPerCell)
+    local l_mouseEvent : i64 = p_mouseEvent
+    local l_xPixelsPerCell : i64 = p_xPixelsPerCell
+    local l_yPixelsPerCell : i64 = p_yPixelsPerCell
+    return 0:i64
+# jsig LinesGraphicItem__m_mouseMoved_3__pOII__xMouseEvent_int_int i64 i64 i64 i64 -> i64
+fn LinesGraphicItem__m_mouseMoved_3__pOII__xMouseEvent_int_int (this p_mouseEvent p_x p_y)
     returning i64
     let this = (jI this)
     let p_mouseEvent = (jI p_mouseEvent)
@@ -753,8 +753,8 @@ fn LinesGraphicItem__m_mouseMoved_3__pOII (this p_mouseEvent p_x p_y)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig LinesGraphicItem__m_keyPressed_1__pO i64 i64 -> i64
-fn LinesGraphicItem__m_keyPressed_1__pO (this p_keyEvent)
+# jsig LinesGraphicItem__m_keyPressed_1__pO__xAwtKeyEvent i64 i64 -> i64
+fn LinesGraphicItem__m_keyPressed_1__pO__xAwtKeyEvent (this p_keyEvent)
     returning i64
     let this = (jI this)
     let p_keyEvent = (jI p_keyEvent)
@@ -810,15 +810,15 @@ fn LinesGraphicItem__m_keyPressed_1__pO (this p_keyEvent)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig LinesGraphicItem__m_keyReleased_1__pO i64 i64 -> i64
-fn LinesGraphicItem__m_keyReleased_1__pO (this p_keyEvent)
+# jsig LinesGraphicItem__m_keyReleased_1__pO__xAwtKeyEvent i64 i64 -> i64
+fn LinesGraphicItem__m_keyReleased_1__pO__xAwtKeyEvent (this p_keyEvent)
     returning i64
     let this = (jI this)
     let p_keyEvent = (jI p_keyEvent)
     local l_keyEvent : i64 = p_keyEvent
     return 0:i64
-# jsig LinesGraphicItem__m_keyTyped_1__pO i64 i64 -> i64
-fn LinesGraphicItem__m_keyTyped_1__pO (this p_keyEvent)
+# jsig LinesGraphicItem__m_keyTyped_1__pO__xAwtKeyEvent i64 i64 -> i64
+fn LinesGraphicItem__m_keyTyped_1__pO__xAwtKeyEvent (this p_keyEvent)
     returning i64
     let this = (jI this)
     let p_keyEvent = (jI p_keyEvent)

@@ -62,7 +62,7 @@ fn KeyboardActionScriptInputJPanel__init_1 (this p_keyActionScriptInputInterface
     (jm_addElement_1__hS (deref l_defaultComboBoxModel) (InputRobot__sget_NAME))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setModel_1__hO (KeyboardActionScriptInputJPanel__uget_inputAutomationTypeJComboBox this) (deref l_defaultComboBoxModel))
+    (jm_setModel_1__hO__xDefaultComboBoxModel (KeyboardActionScriptInputJPanel__uget_inputAutomationTypeJComboBox this) (deref l_defaultComboBoxModel))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setModel_1__hU (KeyboardActionScriptInputJPanel__uget_keyNameJComboBox this) (KeyNameDefaultComboBoxModelFactory__s_getInstance_0))
@@ -207,8 +207,8 @@ fn KeyboardActionScriptInputJPanel__m_getKeyActionJDialog_0 (this)
     returning i64
     let this = (jI this)
     return (KeyboardActionScriptInputJPanel__uget_keyActionJDialog this)
-# jsig KeyboardActionScriptInputJPanel__m_setKeyActionJDialog_1__pO i64 i64 -> i64
-fn KeyboardActionScriptInputJPanel__m_setKeyActionJDialog_1__pO (this p_keyActionJDialog)
+# jsig KeyboardActionScriptInputJPanel__m_setKeyActionJDialog_1__pO__xJDialog i64 i64 -> i64
+fn KeyboardActionScriptInputJPanel__m_setKeyActionJDialog_1__pO__xJDialog (this p_keyActionJDialog)
     returning i64
     let this = (jI this)
     let p_keyActionJDialog = (jI p_keyActionJDialog)
@@ -285,7 +285,7 @@ fn KeyboardActionScriptInputJPanel__m_initComponents_0 (this)
     (KeyboardActionScriptInputJPanel__uset_jLabel1 this (JLabel__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setMinimumSize_1__hO (KeyboardActionScriptInputJPanel__uget_keyActionJDialog this) (Dimension__new_2 255:i64 280:i64))
+    (jm_setMinimumSize_1__hO__xDimension (KeyboardActionScriptInputJPanel__uget_keyActionJDialog this) (Dimension__new_2 255:i64 280:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setHorizontalAlignment_1__hU (KeyboardActionScriptInputJPanel__uget_titleJLabel this) (SwingConstants__sget_CENTER))
@@ -297,7 +297,7 @@ fn KeyboardActionScriptInputJPanel__m_initComponents_0 (this)
     (jm_setText_1__hS (KeyboardActionScriptInputJPanel__uget_addKeyJLabel this) (jr_str "Add Key:"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (KeyboardActionScriptInputJPanel__uget_keyNameJComboBox this) (KeyboardActionScriptInputJPanel_1__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (KeyboardActionScriptInputJPanel__uget_keyNameJComboBox this) (KeyboardActionScriptInputJPanel_1__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (KeyboardActionScriptInputJPanel__uget_timeJTextField this) (jgetf_ZERO (CommonPhoneStrings__s_getInstance_0)))
@@ -327,10 +327,10 @@ fn KeyboardActionScriptInputJPanel__m_initComponents_0 (this)
     (jm_setBorder_1__hU (KeyboardActionScriptInputJPanel__uget_pressJRadioButton this) (BorderFactory__s_createEmptyBorder_4__hIIII 0:i64 0:i64 0:i64 0:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setMargin_1__hO (KeyboardActionScriptInputJPanel__uget_pressJRadioButton this) (Insets__new_4 0:i64 0:i64 0:i64 0:i64))
+    (jm_setMargin_1__hO__xInsets (KeyboardActionScriptInputJPanel__uget_pressJRadioButton this) (Insets__new_4 0:i64 0:i64 0:i64 0:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (KeyboardActionScriptInputJPanel__uget_pressJRadioButton this) (KeyboardActionScriptInputJPanel_2__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (KeyboardActionScriptInputJPanel__uget_pressJRadioButton this) (KeyboardActionScriptInputJPanel_2__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (KeyboardActionScriptInputJPanel__uget_releaseJRadioButton this) (jr_str "Release"))
@@ -339,10 +339,10 @@ fn KeyboardActionScriptInputJPanel__m_initComponents_0 (this)
     (jm_setBorder_1__hU (KeyboardActionScriptInputJPanel__uget_releaseJRadioButton this) (BorderFactory__s_createEmptyBorder_4__hIIII 0:i64 0:i64 0:i64 0:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setMargin_1__hO (KeyboardActionScriptInputJPanel__uget_releaseJRadioButton this) (Insets__new_4 0:i64 0:i64 0:i64 0:i64))
+    (jm_setMargin_1__hO__xInsets (KeyboardActionScriptInputJPanel__uget_releaseJRadioButton this) (Insets__new_4 0:i64 0:i64 0:i64 0:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (KeyboardActionScriptInputJPanel__uget_releaseJRadioButton this) (KeyboardActionScriptInputJPanel_3__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (KeyboardActionScriptInputJPanel__uget_releaseJRadioButton this) (KeyboardActionScriptInputJPanel_3__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setSelected_1__hZ (KeyboardActionScriptInputJPanel__uget_normalJRadioButton this) 1:i64)
@@ -354,10 +354,10 @@ fn KeyboardActionScriptInputJPanel__m_initComponents_0 (this)
     (jm_setBorder_1__hU (KeyboardActionScriptInputJPanel__uget_normalJRadioButton this) (BorderFactory__s_createEmptyBorder_4__hIIII 0:i64 0:i64 0:i64 0:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setMargin_1__hO (KeyboardActionScriptInputJPanel__uget_normalJRadioButton this) (Insets__new_4 0:i64 0:i64 0:i64 0:i64))
+    (jm_setMargin_1__hO__xInsets (KeyboardActionScriptInputJPanel__uget_normalJRadioButton this) (Insets__new_4 0:i64 0:i64 0:i64 0:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (KeyboardActionScriptInputJPanel__uget_normalJRadioButton this) (KeyboardActionScriptInputJPanel_4__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (KeyboardActionScriptInputJPanel__uget_normalJRadioButton this) (KeyboardActionScriptInputJPanel_4__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setSelected_1__hZ (KeyboardActionScriptInputJPanel__uget_simultaneousJRadioButton this) 1:i64)
@@ -369,10 +369,10 @@ fn KeyboardActionScriptInputJPanel__m_initComponents_0 (this)
     (jm_setBorder_1__hU (KeyboardActionScriptInputJPanel__uget_simultaneousJRadioButton this) (BorderFactory__s_createEmptyBorder_4__hIIII 0:i64 0:i64 0:i64 0:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setMargin_1__hO (KeyboardActionScriptInputJPanel__uget_simultaneousJRadioButton this) (Insets__new_4 0:i64 0:i64 0:i64 0:i64))
+    (jm_setMargin_1__hO__xInsets (KeyboardActionScriptInputJPanel__uget_simultaneousJRadioButton this) (Insets__new_4 0:i64 0:i64 0:i64 0:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (KeyboardActionScriptInputJPanel__uget_simultaneousJRadioButton this) (KeyboardActionScriptInputJPanel_5__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (KeyboardActionScriptInputJPanel__uget_simultaneousJRadioButton this) (KeyboardActionScriptInputJPanel_5__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (KeyboardActionScriptInputJPanel__uget_sequenceJRadioButton this) (jr_str "Sequence"))
@@ -381,10 +381,10 @@ fn KeyboardActionScriptInputJPanel__m_initComponents_0 (this)
     (jm_setBorder_1__hU (KeyboardActionScriptInputJPanel__uget_sequenceJRadioButton this) (BorderFactory__s_createEmptyBorder_4__hIIII 0:i64 0:i64 0:i64 0:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setMargin_1__hO (KeyboardActionScriptInputJPanel__uget_sequenceJRadioButton this) (Insets__new_4 0:i64 0:i64 0:i64 0:i64))
+    (jm_setMargin_1__hO__xInsets (KeyboardActionScriptInputJPanel__uget_sequenceJRadioButton this) (Insets__new_4 0:i64 0:i64 0:i64 0:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (KeyboardActionScriptInputJPanel__uget_sequenceJRadioButton this) (KeyboardActionScriptInputJPanel_6__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (KeyboardActionScriptInputJPanel__uget_sequenceJRadioButton this) (KeyboardActionScriptInputJPanel_6__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (KeyboardActionScriptInputJPanel__uget_okJButton this) (jr_str "OK"))
@@ -393,34 +393,34 @@ fn KeyboardActionScriptInputJPanel__m_initComponents_0 (this)
     (jm_setHorizontalTextPosition_1__hU (KeyboardActionScriptInputJPanel__uget_okJButton this) (SwingConstants__sget_CENTER))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (KeyboardActionScriptInputJPanel__uget_okJButton this) (KeyboardActionScriptInputJPanel_7__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (KeyboardActionScriptInputJPanel__uget_okJButton this) (KeyboardActionScriptInputJPanel_7__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_add_1__hO (KeyboardActionScriptInputJPanel__uget_jPanel1 this) (KeyboardActionScriptInputJPanel__uget_okJButton this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (KeyboardActionScriptInputJPanel__uget_keyIntegerJComboBox this) (KeyboardActionScriptInputJPanel_8__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (KeyboardActionScriptInputJPanel__uget_keyIntegerJComboBox this) (KeyboardActionScriptInputJPanel_8__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_keyActionJDialogLayout : i64 = (GroupLayout__new_1 (jm_getContentPane_0 (KeyboardActionScriptInputJPanel__uget_keyActionJDialog this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO (jm_getContentPane_0 (KeyboardActionScriptInputJPanel__uget_keyActionJDialog this)) (deref l_keyActionJDialogLayout))
+    (jm_setLayout_1__hO__xGroupLayout (jm_getContentPane_0 (KeyboardActionScriptInputJPanel__uget_keyActionJDialog this)) (deref l_keyActionJDialogLayout))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setHorizontalGroup_1__hU (deref l_keyActionJDialogLayout) (jm_addComponent_4__hOUII (jm_addComponent_5__hOUUII (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_keyActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addContainerGap_0 (jm_addGroup_1__hU (jm_addContainerGap_0 (jm_createSequentialGroup_0 (deref l_keyActionJDialogLayout))) (jm_addGroup_1__hU (jm_addGroup_1__hU (jm_addGroup_2__hUU (jm_addGroup_1__hU (jm_addComponent_4__hOUIU (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_keyActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_createSequentialGroup_0 (deref l_keyActionJDialogLayout)) (jm_addComponent_4__hOUUI (jm_addComponent_4__hOUUI (jm_createParallelGroup_2__hUZ (deref l_keyActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment)) 0:i64) (KeyboardActionScriptInputJPanel__uget_addKeyJLabel this) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (Short__sget_MAX_VALUE)) (KeyboardActionScriptInputJPanel__uget_inputTypeJLabel this) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (Short__sget_MAX_VALUE))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addGroup_1__hU (jm_addComponent_5__hOUUII (jm_addComponent_4__hOIII (jm_createParallelGroup_1__hU (deref l_keyActionJDialogLayout) (jgetf_TRAILING (GroupLayout__sget_Alignment))) (KeyboardActionScriptInputJPanel__uget_inputAutomationTypeJComboBox this) 0:i64 148:i64 (Short__sget_MAX_VALUE)) (KeyboardActionScriptInputJPanel__uget_textJTextField this) (jgetf_LEADING (GroupLayout__sget_Alignment)) (GroupLayout__sget_DEFAULT_SIZE) 148:i64 (Short__sget_MAX_VALUE)) (jm_addComponent_4__hOUIU (jm_addPreferredGap_1__hU (jm_addComponent_4__hOIII (jm_createSequentialGroup_0 (deref l_keyActionJDialogLayout)) (KeyboardActionScriptInputJPanel__uget_keyNameJComboBox this) 0:i64 101:i64 (Short__sget_MAX_VALUE)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (KeyboardActionScriptInputJPanel__uget_keyIntegerJComboBox this) (GroupLayout__sget_PREFERRED_SIZE) 41:i64 (GroupLayout__sget_PREFERRED_SIZE))))) (KeyboardActionScriptInputJPanel__uget_testJLabel this) (GroupLayout__sget_PREFERRED_SIZE) 60:i64 (GroupLayout__sget_PREFERRED_SIZE)) (jm_addPreferredGap_3__hUIU (jm_addComponent_1__hO (jm_addPreferredGap_1__hU (jm_addComponent_1__hO (jm_addPreferredGap_1__hU (jm_addComponent_1__hO (jm_createSequentialGroup_0 (deref l_keyActionJDialogLayout)) (KeyboardActionScriptInputJPanel__uget_normalJRadioButton this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (KeyboardActionScriptInputJPanel__uget_pressJRadioButton this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (KeyboardActionScriptInputJPanel__uget_releaseJRadioButton this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement)) 48:i64 (GroupLayout__sget_PREFERRED_SIZE))) (jgetf_TRAILING (GroupLayout__sget_Alignment)) (jm_addComponent_4__hOUII (jm_addGap_3__hIII (jm_addComponent_1__hO (jm_createSequentialGroup_0 (deref l_keyActionJDialogLayout)) (KeyboardActionScriptInputJPanel__uget_holdTimeJLabel this)) 22:i64 22:i64 22:i64) (KeyboardActionScriptInputJPanel__uget_timeJTextField this) (GroupLayout__sget_DEFAULT_SIZE) 113:i64 (Short__sget_MAX_VALUE))) (jm_addComponent_4__hOUIU (jm_addPreferredGap_3__hUII (jm_addComponent_1__hO (jm_createSequentialGroup_0 (deref l_keyActionJDialogLayout)) (KeyboardActionScriptInputJPanel__uget_delayBetweenJLabel this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement)) 15:i64 (Short__sget_MAX_VALUE)) (KeyboardActionScriptInputJPanel__uget_delayJTextField this) (GroupLayout__sget_PREFERRED_SIZE) 68:i64 (GroupLayout__sget_PREFERRED_SIZE))) (jm_addComponent_1__hO (jm_addPreferredGap_1__hU (jm_addComponent_1__hO (jm_createSequentialGroup_0 (deref l_keyActionJDialogLayout)) (KeyboardActionScriptInputJPanel__uget_simultaneousJRadioButton this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (KeyboardActionScriptInputJPanel__uget_sequenceJRadioButton this)))))) (KeyboardActionScriptInputJPanel__uget_titleJLabel this) (jgetf_TRAILING (GroupLayout__sget_Alignment)) (GroupLayout__sget_DEFAULT_SIZE) 229:i64 (Short__sget_MAX_VALUE)) (KeyboardActionScriptInputJPanel__uget_jPanel1 this) (GroupLayout__sget_DEFAULT_SIZE) 229:i64 (Short__sget_MAX_VALUE)))
+    (jm_setHorizontalGroup_1__hU (deref l_keyActionJDialogLayout) (jm_addComponent_4__hOUII (jm_addComponent_5__hOUUII (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_keyActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addContainerGap_0 (jm_addGroup_1__hU (jm_addContainerGap_0 (jm_createSequentialGroup_0 (deref l_keyActionJDialogLayout))) (jm_addGroup_1__hU (jm_addGroup_1__hU (jm_addGroup_2__hUU (jm_addGroup_1__hU (jm_addComponent_4__hOUIU (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_keyActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_createSequentialGroup_0 (deref l_keyActionJDialogLayout)) (jm_addComponent_4__hOUUI (jm_addComponent_4__hOUUI (jm_createParallelGroup_2__hUZ (deref l_keyActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment)) 0:i64) (KeyboardActionScriptInputJPanel__uget_addKeyJLabel this) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (Short__sget_MAX_VALUE)) (KeyboardActionScriptInputJPanel__uget_inputTypeJLabel this) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (Short__sget_MAX_VALUE))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addGroup_1__hU (jm_addComponent_5__hOUUII (jm_addComponent_4__hOIII__xJComboBox_int_int_short (jm_createParallelGroup_1__hU (deref l_keyActionJDialogLayout) (jgetf_TRAILING (GroupLayout__sget_Alignment))) (KeyboardActionScriptInputJPanel__uget_inputAutomationTypeJComboBox this) 0:i64 148:i64 (Short__sget_MAX_VALUE)) (KeyboardActionScriptInputJPanel__uget_textJTextField this) (jgetf_LEADING (GroupLayout__sget_Alignment)) (GroupLayout__sget_DEFAULT_SIZE) 148:i64 (Short__sget_MAX_VALUE)) (jm_addComponent_4__hOUIU (jm_addPreferredGap_1__hU (jm_addComponent_4__hOIII__xJComboBox_int_int_short (jm_createSequentialGroup_0 (deref l_keyActionJDialogLayout)) (KeyboardActionScriptInputJPanel__uget_keyNameJComboBox this) 0:i64 101:i64 (Short__sget_MAX_VALUE)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (KeyboardActionScriptInputJPanel__uget_keyIntegerJComboBox this) (GroupLayout__sget_PREFERRED_SIZE) 41:i64 (GroupLayout__sget_PREFERRED_SIZE))))) (KeyboardActionScriptInputJPanel__uget_testJLabel this) (GroupLayout__sget_PREFERRED_SIZE) 60:i64 (GroupLayout__sget_PREFERRED_SIZE)) (jm_addPreferredGap_3__hUIU (jm_addComponent_1__hO__xJRadioButton (jm_addPreferredGap_1__hU (jm_addComponent_1__hO__xJRadioButton (jm_addPreferredGap_1__hU (jm_addComponent_1__hO__xJRadioButton (jm_createSequentialGroup_0 (deref l_keyActionJDialogLayout)) (KeyboardActionScriptInputJPanel__uget_normalJRadioButton this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (KeyboardActionScriptInputJPanel__uget_pressJRadioButton this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (KeyboardActionScriptInputJPanel__uget_releaseJRadioButton this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement)) 48:i64 (GroupLayout__sget_PREFERRED_SIZE))) (jgetf_TRAILING (GroupLayout__sget_Alignment)) (jm_addComponent_4__hOUII (jm_addGap_3__hIII (jm_addComponent_1__hO__xJLabel (jm_createSequentialGroup_0 (deref l_keyActionJDialogLayout)) (KeyboardActionScriptInputJPanel__uget_holdTimeJLabel this)) 22:i64 22:i64 22:i64) (KeyboardActionScriptInputJPanel__uget_timeJTextField this) (GroupLayout__sget_DEFAULT_SIZE) 113:i64 (Short__sget_MAX_VALUE))) (jm_addComponent_4__hOUIU (jm_addPreferredGap_3__hUII (jm_addComponent_1__hO__xJLabel (jm_createSequentialGroup_0 (deref l_keyActionJDialogLayout)) (KeyboardActionScriptInputJPanel__uget_delayBetweenJLabel this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement)) 15:i64 (Short__sget_MAX_VALUE)) (KeyboardActionScriptInputJPanel__uget_delayJTextField this) (GroupLayout__sget_PREFERRED_SIZE) 68:i64 (GroupLayout__sget_PREFERRED_SIZE))) (jm_addComponent_1__hO__xJRadioButton (jm_addPreferredGap_1__hU (jm_addComponent_1__hO__xJRadioButton (jm_createSequentialGroup_0 (deref l_keyActionJDialogLayout)) (KeyboardActionScriptInputJPanel__uget_simultaneousJRadioButton this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (KeyboardActionScriptInputJPanel__uget_sequenceJRadioButton this)))))) (KeyboardActionScriptInputJPanel__uget_titleJLabel this) (jgetf_TRAILING (GroupLayout__sget_Alignment)) (GroupLayout__sget_DEFAULT_SIZE) 229:i64 (Short__sget_MAX_VALUE)) (KeyboardActionScriptInputJPanel__uget_jPanel1 this) (GroupLayout__sget_DEFAULT_SIZE) 229:i64 (Short__sget_MAX_VALUE)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setVerticalGroup_1__hU (deref l_keyActionJDialogLayout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_keyActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addContainerGap_0 (jm_addComponent_4__hOUUU (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addComponent_1__hO (jm_createSequentialGroup_0 (deref l_keyActionJDialogLayout)) (KeyboardActionScriptInputJPanel__uget_titleJLabel this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addComponent_4__hOUUU (jm_addComponent_1__hO (jm_createParallelGroup_1__hU (deref l_keyActionJDialogLayout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (KeyboardActionScriptInputJPanel__uget_inputTypeJLabel this)) (KeyboardActionScriptInputJPanel__uget_inputAutomationTypeJComboBox this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addComponent_4__hOUUU (jm_addComponent_4__hOUUU (jm_addComponent_1__hO (jm_createParallelGroup_1__hU (deref l_keyActionJDialogLayout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (KeyboardActionScriptInputJPanel__uget_addKeyJLabel this)) (KeyboardActionScriptInputJPanel__uget_keyIntegerJComboBox this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE)) (KeyboardActionScriptInputJPanel__uget_keyNameJComboBox this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addComponent_4__hOUUU (jm_addComponent_1__hO (jm_createParallelGroup_1__hU (deref l_keyActionJDialogLayout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (KeyboardActionScriptInputJPanel__uget_testJLabel this)) (KeyboardActionScriptInputJPanel__uget_textJTextField this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addComponent_1__hO (jm_addComponent_1__hO (jm_addComponent_1__hO (jm_createParallelGroup_1__hU (deref l_keyActionJDialogLayout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (KeyboardActionScriptInputJPanel__uget_pressJRadioButton this)) (KeyboardActionScriptInputJPanel__uget_normalJRadioButton this)) (KeyboardActionScriptInputJPanel__uget_releaseJRadioButton this))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addComponent_4__hOUUU (jm_addComponent_1__hO (jm_createParallelGroup_1__hU (deref l_keyActionJDialogLayout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (KeyboardActionScriptInputJPanel__uget_holdTimeJLabel this)) (KeyboardActionScriptInputJPanel__uget_timeJTextField this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addComponent_4__hOUUU (jm_addComponent_1__hO (jm_createParallelGroup_1__hU (deref l_keyActionJDialogLayout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (KeyboardActionScriptInputJPanel__uget_delayBetweenJLabel this)) (KeyboardActionScriptInputJPanel__uget_delayJTextField this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addComponent_1__hO (jm_addComponent_1__hO (jm_createParallelGroup_1__hU (deref l_keyActionJDialogLayout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (KeyboardActionScriptInputJPanel__uget_simultaneousJRadioButton this)) (KeyboardActionScriptInputJPanel__uget_sequenceJRadioButton this))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (KeyboardActionScriptInputJPanel__uget_jPanel1 this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE)))))
+    (jm_setVerticalGroup_1__hU (deref l_keyActionJDialogLayout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_keyActionJDialogLayout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addContainerGap_0 (jm_addComponent_4__hOUUU (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addGroup_1__hU (jm_addPreferredGap_1__hU (jm_addComponent_1__hO__xJLabel (jm_createSequentialGroup_0 (deref l_keyActionJDialogLayout)) (KeyboardActionScriptInputJPanel__uget_titleJLabel this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addComponent_4__hOUUU (jm_addComponent_1__hO__xJLabel (jm_createParallelGroup_1__hU (deref l_keyActionJDialogLayout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (KeyboardActionScriptInputJPanel__uget_inputTypeJLabel this)) (KeyboardActionScriptInputJPanel__uget_inputAutomationTypeJComboBox this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addComponent_4__hOUUU (jm_addComponent_4__hOUUU (jm_addComponent_1__hO__xJLabel (jm_createParallelGroup_1__hU (deref l_keyActionJDialogLayout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (KeyboardActionScriptInputJPanel__uget_addKeyJLabel this)) (KeyboardActionScriptInputJPanel__uget_keyIntegerJComboBox this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE)) (KeyboardActionScriptInputJPanel__uget_keyNameJComboBox this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addComponent_4__hOUUU (jm_addComponent_1__hO__xJLabel (jm_createParallelGroup_1__hU (deref l_keyActionJDialogLayout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (KeyboardActionScriptInputJPanel__uget_testJLabel this)) (KeyboardActionScriptInputJPanel__uget_textJTextField this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addComponent_1__hO__xJRadioButton (jm_addComponent_1__hO__xJRadioButton (jm_addComponent_1__hO__xJRadioButton (jm_createParallelGroup_1__hU (deref l_keyActionJDialogLayout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (KeyboardActionScriptInputJPanel__uget_pressJRadioButton this)) (KeyboardActionScriptInputJPanel__uget_normalJRadioButton this)) (KeyboardActionScriptInputJPanel__uget_releaseJRadioButton this))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addComponent_4__hOUUU (jm_addComponent_1__hO__xJLabel (jm_createParallelGroup_1__hU (deref l_keyActionJDialogLayout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (KeyboardActionScriptInputJPanel__uget_holdTimeJLabel this)) (KeyboardActionScriptInputJPanel__uget_timeJTextField this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addComponent_4__hOUUU (jm_addComponent_1__hO__xJLabel (jm_createParallelGroup_1__hU (deref l_keyActionJDialogLayout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (KeyboardActionScriptInputJPanel__uget_delayBetweenJLabel this)) (KeyboardActionScriptInputJPanel__uget_delayJTextField this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (jm_addComponent_1__hO__xJRadioButton (jm_addComponent_1__hO__xJRadioButton (jm_createParallelGroup_1__hU (deref l_keyActionJDialogLayout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (KeyboardActionScriptInputJPanel__uget_simultaneousJRadioButton this)) (KeyboardActionScriptInputJPanel__uget_sequenceJRadioButton this))) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement))) (KeyboardActionScriptInputJPanel__uget_jPanel1 this) (GroupLayout__sget_PREFERRED_SIZE) (GroupLayout__sget_DEFAULT_SIZE) (GroupLayout__sget_PREFERRED_SIZE)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (KeyboardActionScriptInputJPanel__u_setMinimumSize_1__hO this (Dimension__new_2 100:i64 0:i64))
+    (KeyboardActionScriptInputJPanel__u_setMinimumSize_1__hO__xDimension this (Dimension__new_2 100:i64 0:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (KeyboardActionScriptInputJPanel__uget_keyActionJButton this) (jr_str "Edit"))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addActionListener_1__hO (KeyboardActionScriptInputJPanel__uget_keyActionJButton this) (KeyboardActionScriptInputJPanel_9__new_1 this))
+    (jm_addActionListener_1__hO__xActionListener (KeyboardActionScriptInputJPanel__uget_keyActionJButton this) (KeyboardActionScriptInputJPanel_9__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setText_1__hS (KeyboardActionScriptInputJPanel__uget_jLabel1 this) (jr_str "Key:"))
@@ -429,18 +429,18 @@ fn KeyboardActionScriptInputJPanel__m_initComponents_0 (this)
     local l_layout : i64 = (GroupLayout__new_1 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setLayout_1__hO this (deref l_layout))
+    (jm_setLayout_1__hO__xGroupLayout this (deref l_layout))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setHorizontalGroup_1__hU (deref l_layout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addComponent_1__hO (jm_addPreferredGap_3__hUII (jm_addComponent_1__hO (jm_createSequentialGroup_0 (deref l_layout)) (KeyboardActionScriptInputJPanel__uget_jLabel1 this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement)) 49:i64 (Short__sget_MAX_VALUE)) (KeyboardActionScriptInputJPanel__uget_keyActionJButton this))))
+    (jm_setHorizontalGroup_1__hU (deref l_layout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addComponent_1__hO__xJButton (jm_addPreferredGap_3__hUII (jm_addComponent_1__hO__xJLabel (jm_createSequentialGroup_0 (deref l_layout)) (KeyboardActionScriptInputJPanel__uget_jLabel1 this)) (jgetf_RELATED (LayoutStyle__sget_ComponentPlacement)) 49:i64 (Short__sget_MAX_VALUE)) (KeyboardActionScriptInputJPanel__uget_keyActionJButton this))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setVerticalGroup_1__hU (deref l_layout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addComponent_1__hO (jm_addComponent_1__hO (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (KeyboardActionScriptInputJPanel__uget_jLabel1 this)) (KeyboardActionScriptInputJPanel__uget_keyActionJButton this))))
+    (jm_setVerticalGroup_1__hU (deref l_layout) (jm_addGroup_1__hU (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_LEADING (GroupLayout__sget_Alignment))) (jm_addComponent_1__hO__xJButton (jm_addComponent_1__hO__xJLabel (jm_createParallelGroup_1__hU (deref l_layout) (jgetf_BASELINE (GroupLayout__sget_Alignment))) (KeyboardActionScriptInputJPanel__uget_jLabel1 this)) (KeyboardActionScriptInputJPanel__uget_keyActionJButton this))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig KeyboardActionScriptInputJPanel__m_prependText_1__pO i64 i64 -> i64
-fn KeyboardActionScriptInputJPanel__m_prependText_1__pO (this p_integer)
+# jsig KeyboardActionScriptInputJPanel__m_prependText_1__pO__xInteger i64 i64 -> i64
+fn KeyboardActionScriptInputJPanel__m_prependText_1__pO__xInteger (this p_integer)
     returning i64
     let this = (jI this)
     let p_integer = (jI p_integer)
@@ -454,8 +454,8 @@ fn KeyboardActionScriptInputJPanel__m_prependText_1__pO (this p_integer)
             return 0:i64
         _;
     return 0:i64
-# jsig KeyboardActionScriptInputJPanel__m_keyIntegerJComboBoxActionPerformed_1__pO i64 i64 -> i64
-fn KeyboardActionScriptInputJPanel__m_keyIntegerJComboBoxActionPerformed_1__pO (this p_evt)
+# jsig KeyboardActionScriptInputJPanel__m_keyIntegerJComboBoxActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn KeyboardActionScriptInputJPanel__m_keyIntegerJComboBoxActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -467,8 +467,8 @@ fn KeyboardActionScriptInputJPanel__m_keyIntegerJComboBoxActionPerformed_1__pO (
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig KeyboardActionScriptInputJPanel__m_sequenceJRadioButtonActionPerformed_1__pO i64 i64 -> i64
-fn KeyboardActionScriptInputJPanel__m_sequenceJRadioButtonActionPerformed_1__pO (this p_evt)
+# jsig KeyboardActionScriptInputJPanel__m_sequenceJRadioButtonActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn KeyboardActionScriptInputJPanel__m_sequenceJRadioButtonActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -482,8 +482,8 @@ fn KeyboardActionScriptInputJPanel__m_sequenceJRadioButtonActionPerformed_1__pO 
             return 0:i64
         _;
     return 0:i64
-# jsig KeyboardActionScriptInputJPanel__m_simultaneousJRadioButtonActionPerformed_1__pO i64 i64 -> i64
-fn KeyboardActionScriptInputJPanel__m_simultaneousJRadioButtonActionPerformed_1__pO (this p_evt)
+# jsig KeyboardActionScriptInputJPanel__m_simultaneousJRadioButtonActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn KeyboardActionScriptInputJPanel__m_simultaneousJRadioButtonActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -497,8 +497,8 @@ fn KeyboardActionScriptInputJPanel__m_simultaneousJRadioButtonActionPerformed_1_
             return 0:i64
         _;
     return 0:i64
-# jsig KeyboardActionScriptInputJPanel__m_keyNameJComboBoxActionPerformed_1__pO i64 i64 -> i64
-fn KeyboardActionScriptInputJPanel__m_keyNameJComboBoxActionPerformed_1__pO (this p_evt)
+# jsig KeyboardActionScriptInputJPanel__m_keyNameJComboBoxActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn KeyboardActionScriptInputJPanel__m_keyNameJComboBoxActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -506,15 +506,15 @@ fn KeyboardActionScriptInputJPanel__m_keyNameJComboBoxActionPerformed_1__pO (thi
     local l_integer : i64 = (jm_getSelectedKey_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_prependText_1__hO this (deref l_integer))
+    (jm_prependText_1__hO__xInteger this (deref l_integer))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setSelectedIndex_1__hU (KeyboardActionScriptInputJPanel__uget_keyIntegerJComboBox this) (jm_getSelectedIndex_0 (KeyboardActionScriptInputJPanel__uget_keyNameJComboBox this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig KeyboardActionScriptInputJPanel__m_okJButtonActionPerformed_1__pO i64 i64 -> i64
-fn KeyboardActionScriptInputJPanel__m_okJButtonActionPerformed_1__pO (this p_evt)
+# jsig KeyboardActionScriptInputJPanel__m_okJButtonActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn KeyboardActionScriptInputJPanel__m_okJButtonActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -537,8 +537,8 @@ fn KeyboardActionScriptInputJPanel__m_okJButtonActionPerformed_1__pO (this p_evt
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig KeyboardActionScriptInputJPanel__m_keyActionJButtonActionPerformed_1__pO i64 i64 -> i64
-fn KeyboardActionScriptInputJPanel__m_keyActionJButtonActionPerformed_1__pO (this p_evt)
+# jsig KeyboardActionScriptInputJPanel__m_keyActionJButtonActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn KeyboardActionScriptInputJPanel__m_keyActionJButtonActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -547,8 +547,8 @@ fn KeyboardActionScriptInputJPanel__m_keyActionJButtonActionPerformed_1__pO (thi
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig KeyboardActionScriptInputJPanel__m_normalJRadioButtonActionPerformed_1__pO i64 i64 -> i64
-fn KeyboardActionScriptInputJPanel__m_normalJRadioButtonActionPerformed_1__pO (this p_evt)
+# jsig KeyboardActionScriptInputJPanel__m_normalJRadioButtonActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn KeyboardActionScriptInputJPanel__m_normalJRadioButtonActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -565,8 +565,8 @@ fn KeyboardActionScriptInputJPanel__m_normalJRadioButtonActionPerformed_1__pO (t
             return 0:i64
         _;
     return 0:i64
-# jsig KeyboardActionScriptInputJPanel__m_releaseJRadioButtonActionPerformed_1__pO i64 i64 -> i64
-fn KeyboardActionScriptInputJPanel__m_releaseJRadioButtonActionPerformed_1__pO (this p_evt)
+# jsig KeyboardActionScriptInputJPanel__m_releaseJRadioButtonActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn KeyboardActionScriptInputJPanel__m_releaseJRadioButtonActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -586,8 +586,8 @@ fn KeyboardActionScriptInputJPanel__m_releaseJRadioButtonActionPerformed_1__pO (
             return 0:i64
         _;
     return 0:i64
-# jsig KeyboardActionScriptInputJPanel__m_pressJRadioButtonActionPerformed_1__pO i64 i64 -> i64
-fn KeyboardActionScriptInputJPanel__m_pressJRadioButtonActionPerformed_1__pO (this p_evt)
+# jsig KeyboardActionScriptInputJPanel__m_pressJRadioButtonActionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn KeyboardActionScriptInputJPanel__m_pressJRadioButtonActionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
@@ -632,13 +632,13 @@ fn KeyboardActionScriptInputJPanel_1__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig KeyboardActionScriptInputJPanel_1__m_actionPerformed_1__pO i64 i64 -> i64
-fn KeyboardActionScriptInputJPanel_1__m_actionPerformed_1__pO (this p_evt)
+# jsig KeyboardActionScriptInputJPanel_1__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn KeyboardActionScriptInputJPanel_1__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (KeyboardActionScriptInputJPanel_1__u_keyNameJComboBoxActionPerformed_1__hU this (deref l_evt))
+    (KeyboardActionScriptInputJPanel_1__u_keyNameJComboBoxActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -667,13 +667,13 @@ fn KeyboardActionScriptInputJPanel_2__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig KeyboardActionScriptInputJPanel_2__m_actionPerformed_1__pO i64 i64 -> i64
-fn KeyboardActionScriptInputJPanel_2__m_actionPerformed_1__pO (this p_evt)
+# jsig KeyboardActionScriptInputJPanel_2__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn KeyboardActionScriptInputJPanel_2__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (KeyboardActionScriptInputJPanel_2__u_pressJRadioButtonActionPerformed_1__hU this (deref l_evt))
+    (KeyboardActionScriptInputJPanel_2__u_pressJRadioButtonActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -702,13 +702,13 @@ fn KeyboardActionScriptInputJPanel_3__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig KeyboardActionScriptInputJPanel_3__m_actionPerformed_1__pO i64 i64 -> i64
-fn KeyboardActionScriptInputJPanel_3__m_actionPerformed_1__pO (this p_evt)
+# jsig KeyboardActionScriptInputJPanel_3__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn KeyboardActionScriptInputJPanel_3__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (KeyboardActionScriptInputJPanel_3__u_releaseJRadioButtonActionPerformed_1__hU this (deref l_evt))
+    (KeyboardActionScriptInputJPanel_3__u_releaseJRadioButtonActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -737,13 +737,13 @@ fn KeyboardActionScriptInputJPanel_4__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig KeyboardActionScriptInputJPanel_4__m_actionPerformed_1__pO i64 i64 -> i64
-fn KeyboardActionScriptInputJPanel_4__m_actionPerformed_1__pO (this p_evt)
+# jsig KeyboardActionScriptInputJPanel_4__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn KeyboardActionScriptInputJPanel_4__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (KeyboardActionScriptInputJPanel_4__u_normalJRadioButtonActionPerformed_1__hU this (deref l_evt))
+    (KeyboardActionScriptInputJPanel_4__u_normalJRadioButtonActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -772,13 +772,13 @@ fn KeyboardActionScriptInputJPanel_5__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig KeyboardActionScriptInputJPanel_5__m_actionPerformed_1__pO i64 i64 -> i64
-fn KeyboardActionScriptInputJPanel_5__m_actionPerformed_1__pO (this p_evt)
+# jsig KeyboardActionScriptInputJPanel_5__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn KeyboardActionScriptInputJPanel_5__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (KeyboardActionScriptInputJPanel_5__u_simultaneousJRadioButtonActionPerformed_1__hU this (deref l_evt))
+    (KeyboardActionScriptInputJPanel_5__u_simultaneousJRadioButtonActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -807,13 +807,13 @@ fn KeyboardActionScriptInputJPanel_6__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig KeyboardActionScriptInputJPanel_6__m_actionPerformed_1__pO i64 i64 -> i64
-fn KeyboardActionScriptInputJPanel_6__m_actionPerformed_1__pO (this p_evt)
+# jsig KeyboardActionScriptInputJPanel_6__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn KeyboardActionScriptInputJPanel_6__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (KeyboardActionScriptInputJPanel_6__u_sequenceJRadioButtonActionPerformed_1__hU this (deref l_evt))
+    (KeyboardActionScriptInputJPanel_6__u_sequenceJRadioButtonActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -842,13 +842,13 @@ fn KeyboardActionScriptInputJPanel_7__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig KeyboardActionScriptInputJPanel_7__m_actionPerformed_1__pO i64 i64 -> i64
-fn KeyboardActionScriptInputJPanel_7__m_actionPerformed_1__pO (this p_evt)
+# jsig KeyboardActionScriptInputJPanel_7__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn KeyboardActionScriptInputJPanel_7__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (KeyboardActionScriptInputJPanel_7__u_okJButtonActionPerformed_1__hU this (deref l_evt))
+    (KeyboardActionScriptInputJPanel_7__u_okJButtonActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -877,13 +877,13 @@ fn KeyboardActionScriptInputJPanel_8__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig KeyboardActionScriptInputJPanel_8__m_actionPerformed_1__pO i64 i64 -> i64
-fn KeyboardActionScriptInputJPanel_8__m_actionPerformed_1__pO (this p_evt)
+# jsig KeyboardActionScriptInputJPanel_8__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn KeyboardActionScriptInputJPanel_8__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (KeyboardActionScriptInputJPanel_8__u_keyIntegerJComboBoxActionPerformed_1__hU this (deref l_evt))
+    (KeyboardActionScriptInputJPanel_8__u_keyIntegerJComboBoxActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -912,13 +912,13 @@ fn KeyboardActionScriptInputJPanel_9__new_1 (p_jouter)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig KeyboardActionScriptInputJPanel_9__m_actionPerformed_1__pO i64 i64 -> i64
-fn KeyboardActionScriptInputJPanel_9__m_actionPerformed_1__pO (this p_evt)
+# jsig KeyboardActionScriptInputJPanel_9__m_actionPerformed_1__pO__xActionEvent i64 i64 -> i64
+fn KeyboardActionScriptInputJPanel_9__m_actionPerformed_1__pO__xActionEvent (this p_evt)
     returning i64
     let this = (jI this)
     let p_evt = (jI p_evt)
     local l_evt : i64 = p_evt
-    (KeyboardActionScriptInputJPanel_9__u_keyActionJButtonActionPerformed_1__hU this (deref l_evt))
+    (KeyboardActionScriptInputJPanel_9__u_keyActionJButtonActionPerformed_1__hU__xActionEvent this (deref l_evt))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

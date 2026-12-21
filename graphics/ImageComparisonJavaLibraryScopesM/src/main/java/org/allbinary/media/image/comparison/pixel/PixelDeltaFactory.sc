@@ -111,7 +111,7 @@ fn PixelDeltaFactory__s_getInstance_4__pIIII (p_x p_y p_rgb1 p_rgb2)
     local l_colorDelta : i64 = (ColorDeltaFactory__s_getInstance_2__hII (deref l_rgb1) (deref l_rgb2))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_pixelDelta : i64 = (jm_get_1__hU (PixelDeltaFactory__sget_cacheInterface) (PixelDelta__s_getKey_2__hOO (deref l_point) (deref l_colorDelta)))
+    local l_pixelDelta : i64 = (jm_get_1__hU (PixelDeltaFactory__sget_cacheInterface) (PixelDelta__s_getKey_2__hOO__xGPoint_ColorDelta (deref l_point) (deref l_colorDelta)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_pixelDelta) == 0:i64)))

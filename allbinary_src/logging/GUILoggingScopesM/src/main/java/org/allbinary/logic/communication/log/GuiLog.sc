@@ -89,7 +89,7 @@ fn GuiLog__m_showDialog_1__pS (this p_msg)
     if (jt (jb ((deref l_x) > 550:i64)))
         l_x = 550:i64
         _;
-    (jm_setLayout_1__hO (jm_getContentPane_0 (deref l_error)) (GridLayout__new_2 1:i64 1:i64))
+    (jm_setLayout_1__hO__xGridLayout (jm_getContentPane_0 (deref l_error)) (GridLayout__new_2 1:i64 1:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_size) > 255:i64)))
@@ -97,7 +97,7 @@ fn GuiLog__m_showDialog_1__pS (this p_msg)
         (jm_setSize_2__hII (deref l_error) (deref l_x) (deref l_y))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_add_1__hO (jm_getContentPane_0 (deref l_error)) (JScrollPane__new_1 (JTextArea__new_1 (deref l_msg))))
+        (jm_add_1__hO__xJScrollPane (jm_getContentPane_0 (deref l_error)) (JScrollPane__new_1 (JTextArea__new_1 (deref l_msg))))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -107,7 +107,7 @@ fn GuiLog__m_showDialog_1__pS (this p_msg)
             (jm_setSize_2__hII (deref l_error) (deref l_x) (deref l_y))
             if ((deref jexc) != 0:i64)
                 return 0:i64
-            (jm_add_1__hO (jm_getContentPane_0 (deref l_error)) (JScrollPane__new_1 (JLabel__new_1 (deref l_msg))))
+            (jm_add_1__hO__xJScrollPane (jm_getContentPane_0 (deref l_error)) (JScrollPane__new_1 (JLabel__new_1 (deref l_msg))))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -116,8 +116,8 @@ fn GuiLog__m_showDialog_1__pS (this p_msg)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GuiLog__m_put_3__pSOS i64 i64 i64 i64 -> i64
-fn GuiLog__m_put_3__pSOS (this p_specialMessage p_anyType p_functionName)
+# jsig GuiLog__m_put_3__pSOS__xString_Any_String i64 i64 i64 i64 -> i64
+fn GuiLog__m_put_3__pSOS__xString_Any_String (this p_specialMessage p_anyType p_functionName)
     returning i64
     let this = (jI this)
     let p_specialMessage = (jI p_specialMessage)
@@ -127,8 +127,8 @@ fn GuiLog__m_put_3__pSOS (this p_specialMessage p_anyType p_functionName)
     local l_anyType : i64 = p_anyType
     local l_functionName : i64 = p_functionName
     return (jm_put_4__hSOSN this (deref l_specialMessage) (deref l_anyType) (deref l_functionName) 0:i64)
-# jsig GuiLog__m_put_4__pSOSO i64 i64 i64 i64 i64 -> i64
-fn GuiLog__m_put_4__pSOSO (this p_specialMessage p_anyType p_functionName p_exception)
+# jsig GuiLog__m_put_4__pSOSO__xString_Any_String_Exception i64 i64 i64 i64 i64 -> i64
+fn GuiLog__m_put_4__pSOSO__xString_Any_String_Exception (this p_specialMessage p_anyType p_functionName p_exception)
     returning i64
     let this = (jI this)
     let p_specialMessage = (jI p_specialMessage)
@@ -140,7 +140,7 @@ fn GuiLog__m_put_4__pSOSO (this p_specialMessage p_anyType p_functionName p_exce
     local l_functionName : i64 = p_functionName
     local l_exception : i64 = p_exception
     loop ()
-        local l_data : i64 = (jm_get_4__hSSSO (GuiLog__uget_logFormatUtil this) (deref l_specialMessage) (jr_classNameOf (deref l_anyType)) (deref l_functionName) (deref l_exception))
+        local l_data : i64 = (jm_get_4__hSSSO__xString_String_String_Exception (GuiLog__uget_logFormatUtil this) (deref l_specialMessage) (jr_classNameOf (deref l_anyType)) (deref l_functionName) (deref l_exception))
         if ((deref jexc) != 0:i64)
             break;
         (jm_showDialog_1__hS this (deref l_data))
@@ -171,8 +171,8 @@ fn GuiLog__m_put_3__pSSS (this p_specialMessage p_className p_functionName)
     local l_className : i64 = p_className
     local l_functionName : i64 = p_functionName
     return (jm_put_4__hSSSN this (deref l_specialMessage) (deref l_className) (deref l_functionName) 0:i64)
-# jsig GuiLog__m_put_4__pSSSO i64 i64 i64 i64 i64 -> i64
-fn GuiLog__m_put_4__pSSSO (this p_specialMessage p_className p_functionName p_exception)
+# jsig GuiLog__m_put_4__pSSSO__xString_String_String_Exception i64 i64 i64 i64 i64 -> i64
+fn GuiLog__m_put_4__pSSSO__xString_String_String_Exception (this p_specialMessage p_className p_functionName p_exception)
     returning i64
     let this = (jI this)
     let p_specialMessage = (jI p_specialMessage)
@@ -184,7 +184,7 @@ fn GuiLog__m_put_4__pSSSO (this p_specialMessage p_className p_functionName p_ex
     local l_functionName : i64 = p_functionName
     local l_exception : i64 = p_exception
     loop ()
-        local l_data : i64 = (jm_get_4__hSSSO (GuiLog__uget_logFormatUtil this) (deref l_specialMessage) (deref l_className) (deref l_functionName) (deref l_exception))
+        local l_data : i64 = (jm_get_4__hSSSO__xString_String_String_Exception (GuiLog__uget_logFormatUtil this) (deref l_specialMessage) (deref l_className) (deref l_functionName) (deref l_exception))
         if ((deref jexc) != 0:i64)
             break;
         (jm_showDialog_1__hS this (deref l_data))

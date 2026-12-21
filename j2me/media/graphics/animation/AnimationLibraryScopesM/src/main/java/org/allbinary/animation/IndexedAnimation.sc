@@ -112,8 +112,8 @@ fn IndexedAnimation__m_isLastFrame_0 (this)
         return 1:i64
     else
         return 0:i64
-# jsig IndexedAnimation__m_setSequence_1__pA i64 i64 -> i64
-fn IndexedAnimation__m_setSequence_1__pA (this p_sequence)
+# jsig IndexedAnimation__m_setSequence_1__pA__xintA i64 i64 -> i64
+fn IndexedAnimation__m_setSequence_1__pA__xintA (this p_sequence)
     returning i64
     let this = (jI this)
     let p_sequence = (jI p_sequence)
@@ -124,8 +124,8 @@ fn IndexedAnimation__m_getSequence_0 (this)
     returning i64
     let this = (jI this)
     return (PrimitiveIntUtil__s_getArrayInstance_0)
-# jsig IndexedAnimation__m_setState_1__pO i64 i64 -> i64
-fn IndexedAnimation__m_setState_1__pO (this p_indexedAnimation)
+# jsig IndexedAnimation__m_setState_1__pO__xIndexedAnimation i64 i64 -> i64
+fn IndexedAnimation__m_setState_1__pO__xIndexedAnimation (this p_indexedAnimation)
     returning i64
     let this = (jI this)
     let p_indexedAnimation = (jI p_indexedAnimation)

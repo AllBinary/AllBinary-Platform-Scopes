@@ -89,7 +89,7 @@ fn PartnerIdentifierFileUtil__m_get_0 (this)
         local l_chars : i64 = (jr_newArray 30:i64)
         if ((deref jexc) != 0:i64)
             break;
-        local l_size : i64 = (jm_read_1__hA (deref l_inputStreamReader) (deref l_chars))
+        local l_size : i64 = (jm_read_1__hA__xcharA (deref l_inputStreamReader) (deref l_chars))
         if ((deref jexc) != 0:i64)
             break;
         local l_partnerString : i64 = (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))

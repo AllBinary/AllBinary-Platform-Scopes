@@ -104,15 +104,15 @@ fn EditCssStyleValidation__m_toValidationInfoDoc_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig EditCssStyleValidation__m_toValidationInfoNode_1__pO i64 i64 -> i64
-fn EditCssStyleValidation__m_toValidationInfoNode_1__pO (this p_document)
+# jsig EditCssStyleValidation__m_toValidationInfoNode_1__pO__xDocument i64 i64 -> i64
+fn EditCssStyleValidation__m_toValidationInfoNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
     local l_document : i64 = p_document
     return 0:i64
-# jsig EditCssStyleValidation__m_toXmlNode_1__pO i64 i64 -> i64
-fn EditCssStyleValidation__m_toXmlNode_1__pO (this p_document)
+# jsig EditCssStyleValidation__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn EditCssStyleValidation__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
@@ -123,28 +123,28 @@ fn EditCssStyleValidation__m_toXmlNode_1__pO (this p_document)
     local l_styleNode : i64 = (jm_createElement_1__hS (deref l_document) (jgetf_NAME (StyleData__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hO (deref l_node) (deref l_styleNode))
+    (jm_appendChild_1__hO__xNode (deref l_node) (deref l_styleNode))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_appendChild_1__hU (deref l_styleNode) (jm_toXmlNode_1__hO (ColorsView__new_0) (deref l_document)))
+    (jm_appendChild_1__hU (deref l_styleNode) (jm_toXmlNode_1__hO__xDocument (ColorsView__new_0) (deref l_document)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_size : i64 = (jm_size_0 (EditCssStyleValidation__uget_cssStyleElementVector this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_i : i64 = 0:i64
-    local jfirst_N68596 : bool = true
+    local jfirst_N69724 : bool = true
     loop ()
-        if (not (deref jfirst_N68596))
+        if (not (deref jfirst_N69724))
             l_i = (ji ((deref l_i) + 1:i64))
             _;
-        jfirst_N68596 = false
+        jfirst_N69724 = false
         if (not (jt (jb ((deref l_i) < (deref l_size)))))
             break;
         local l_styleDomNodeInterface : i64 = (jm_get_1__hI (EditCssStyleValidation__uget_cssStyleElementVector this) (deref l_i))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_appendChild_1__hU (deref l_styleNode) (jm_toXmlNode_1__hO (deref l_styleDomNodeInterface) (deref l_document)))
+        (jm_appendChild_1__hU (deref l_styleNode) (jm_toXmlNode_1__hO__xDocument (deref l_styleDomNodeInterface) (deref l_document)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

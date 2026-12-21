@@ -55,8 +55,8 @@ fn ArrayUtil__s_getInstance_0 ()
     returning i64
     (ArrayUtil__clinit)
     return (ArrayUtil__sget_instance)
-# jsig ArrayUtil__m_copyOf_2__pAI i64 i64 i64 -> i64
-fn ArrayUtil__m_copyOf_2__pAI (this p_original p_newLength)
+# jsig ArrayUtil__m_copyOf_2__pAI__xAnyA_int i64 i64 i64 -> i64
+fn ArrayUtil__m_copyOf_2__pAI__xAnyA_int (this p_original p_newLength)
     returning i64
     let this = (jI this)
     let p_original = (jI p_original)
@@ -64,8 +64,8 @@ fn ArrayUtil__m_copyOf_2__pAI (this p_original p_newLength)
     local l_original : i64 = p_original
     local l_newLength : i64 = p_newLength
     return (jm_copyOfType_3__hAIU this (deref l_original) (deref l_newLength) (jr_classNameOf (deref l_original)))
-# jsig ArrayUtil__m_copyOfType_3__pAIO i64 i64 i64 i64 -> i64
-fn ArrayUtil__m_copyOfType_3__pAIO (this p_original p_newLength p_newType)
+# jsig ArrayUtil__m_copyOfType_3__pAIO__xAnyA_int_Class i64 i64 i64 i64 -> i64
+fn ArrayUtil__m_copyOfType_3__pAIO__xAnyA_int_Class (this p_original p_newLength p_newType)
     returning i64
     let this = (jI this)
     let p_original = (jI p_original)
@@ -81,8 +81,8 @@ fn ArrayUtil__m_copyOfType_3__pAIO (this p_original p_newLength p_newType)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_copy)
-# jsig ArrayUtil__m_copyOfbyte_2__pAI i64 i64 i64 -> i64
-fn ArrayUtil__m_copyOfbyte_2__pAI (this p_original p_newLength)
+# jsig ArrayUtil__m_copyOfbyte_2__pAI__xbyteA_int i64 i64 i64 -> i64
+fn ArrayUtil__m_copyOfbyte_2__pAI__xbyteA_int (this p_original p_newLength)
     returning i64
     let this = (jI this)
     let p_original = (jI p_original)
@@ -96,8 +96,8 @@ fn ArrayUtil__m_copyOfbyte_2__pAI (this p_original p_newLength)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_copy)
-# jsig ArrayUtil__m_copyOfshort_2__pAI i64 i64 i64 -> i64
-fn ArrayUtil__m_copyOfshort_2__pAI (this p_original p_newLength)
+# jsig ArrayUtil__m_copyOfshort_2__pAI__xshortA_int i64 i64 i64 -> i64
+fn ArrayUtil__m_copyOfshort_2__pAI__xshortA_int (this p_original p_newLength)
     returning i64
     let this = (jI this)
     let p_original = (jI p_original)
@@ -111,8 +111,8 @@ fn ArrayUtil__m_copyOfshort_2__pAI (this p_original p_newLength)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_copy)
-# jsig ArrayUtil__m_copyOfint_2__pAI i64 i64 i64 -> i64
-fn ArrayUtil__m_copyOfint_2__pAI (this p_original p_newLength)
+# jsig ArrayUtil__m_copyOfint_2__pAI__xintA_int i64 i64 i64 -> i64
+fn ArrayUtil__m_copyOfint_2__pAI__xintA_int (this p_original p_newLength)
     returning i64
     let this = (jI this)
     let p_original = (jI p_original)
@@ -126,8 +126,8 @@ fn ArrayUtil__m_copyOfint_2__pAI (this p_original p_newLength)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_copy)
-# jsig ArrayUtil__m_copyOflong_2__pAI i64 i64 i64 -> i64
-fn ArrayUtil__m_copyOflong_2__pAI (this p_original p_newLength)
+# jsig ArrayUtil__m_copyOflong_2__pAI__xlongA_int i64 i64 i64 -> i64
+fn ArrayUtil__m_copyOflong_2__pAI__xlongA_int (this p_original p_newLength)
     returning i64
     let this = (jI this)
     let p_original = (jI p_original)
@@ -141,8 +141,8 @@ fn ArrayUtil__m_copyOflong_2__pAI (this p_original p_newLength)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_copy)
-# jsig ArrayUtil__m_copyOfchar_2__pAI i64 i64 i64 -> i64
-fn ArrayUtil__m_copyOfchar_2__pAI (this p_original p_newLength)
+# jsig ArrayUtil__m_copyOfchar_2__pAI__xcharA_int i64 i64 i64 -> i64
+fn ArrayUtil__m_copyOfchar_2__pAI__xcharA_int (this p_original p_newLength)
     returning i64
     let this = (jI this)
     let p_original = (jI p_original)
@@ -156,8 +156,8 @@ fn ArrayUtil__m_copyOfchar_2__pAI (this p_original p_newLength)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_copy)
-# jsig ArrayUtil__m_copyOffloat_2__pAI i64 i64 i64 -> i64
-fn ArrayUtil__m_copyOffloat_2__pAI (this p_original p_newLength)
+# jsig ArrayUtil__m_copyOffloat_2__pAI__xfloatA_int i64 i64 i64 -> i64
+fn ArrayUtil__m_copyOffloat_2__pAI__xfloatA_int (this p_original p_newLength)
     returning i64
     let this = (jI this)
     let p_original = (jI p_original)
@@ -171,8 +171,8 @@ fn ArrayUtil__m_copyOffloat_2__pAI (this p_original p_newLength)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_copy)
-# jsig ArrayUtil__m_copyOfdouble_2__pAI i64 i64 i64 -> i64
-fn ArrayUtil__m_copyOfdouble_2__pAI (this p_original p_newLength)
+# jsig ArrayUtil__m_copyOfdouble_2__pAI__xdoubleA_int i64 i64 i64 -> i64
+fn ArrayUtil__m_copyOfdouble_2__pAI__xdoubleA_int (this p_original p_newLength)
     returning i64
     let this = (jI this)
     let p_original = (jI p_original)
@@ -186,8 +186,8 @@ fn ArrayUtil__m_copyOfdouble_2__pAI (this p_original p_newLength)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_copy)
-# jsig ArrayUtil__m_copyOfboolean_2__pAI i64 i64 i64 -> i64
-fn ArrayUtil__m_copyOfboolean_2__pAI (this p_original p_newLength)
+# jsig ArrayUtil__m_copyOfboolean_2__pAI__xbooleanA_int i64 i64 i64 -> i64
+fn ArrayUtil__m_copyOfboolean_2__pAI__xbooleanA_int (this p_original p_newLength)
     returning i64
     let this = (jI this)
     let p_original = (jI p_original)
@@ -201,8 +201,8 @@ fn ArrayUtil__m_copyOfboolean_2__pAI (this p_original p_newLength)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_copy)
-# jsig ArrayUtil__m_reverse_1__pA i64 i64 -> i64
-fn ArrayUtil__m_reverse_1__pA (this p_intArray)
+# jsig ArrayUtil__m_reverse_1__pA__xintA i64 i64 -> i64
+fn ArrayUtil__m_reverse_1__pA__xintA (this p_intArray)
     returning i64
     let this = (jI this)
     let p_intArray = (jI p_intArray)
@@ -232,8 +232,8 @@ fn ArrayUtil__m_reverse_1__pA (this p_intArray)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ArrayUtil__m_flip_3__pAII i64 i64 i64 i64 -> i64
-fn ArrayUtil__m_flip_3__pAII (this p_intArray p_width p_height)
+# jsig ArrayUtil__m_flip_3__pAII__xintA_int_int i64 i64 i64 i64 -> i64
+fn ArrayUtil__m_flip_3__pAII__xintA_int_int (this p_intArray p_width p_height)
     returning i64
     let this = (jI this)
     let p_intArray = (jI p_intArray)
@@ -282,8 +282,8 @@ fn ArrayUtil__m_flip_3__pAII (this p_intArray p_width p_height)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA i64 i64 -> i64
-fn ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA (this p_twoDimensionalIntArray)
+# jsig ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA i64 i64 -> i64
+fn ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA (this p_twoDimensionalIntArray)
     returning i64
     let this = (jI this)
     let p_twoDimensionalIntArray = (jI p_twoDimensionalIntArray)
@@ -338,8 +338,8 @@ fn ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA (this p_twoDimensionalIntAr
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jm_toString_0 (deref l_stringBuffer))
-# jsig ArrayUtil__m_toStringFromObjectArray_1__pA i64 i64 -> i64
-fn ArrayUtil__m_toStringFromObjectArray_1__pA (this p_objectArray)
+# jsig ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA i64 i64 -> i64
+fn ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA (this p_objectArray)
     returning i64
     let this = (jI this)
     let p_objectArray = (jI p_objectArray)
@@ -369,8 +369,8 @@ fn ArrayUtil__m_toStringFromObjectArray_1__pA (this p_objectArray)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jm_toString_0 (deref l_stringBuffer))
-# jsig ArrayUtil__m_toStringFromByteArray_1__pA i64 i64 -> i64
-fn ArrayUtil__m_toStringFromByteArray_1__pA (this p_byteArray)
+# jsig ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA i64 i64 -> i64
+fn ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA (this p_byteArray)
     returning i64
     let this = (jI this)
     let p_byteArray = (jI p_byteArray)

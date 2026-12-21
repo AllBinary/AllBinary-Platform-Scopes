@@ -141,7 +141,7 @@ fn UserHelper__m_insert_0 (this)
         local l_values : i64 = (jm_toVector_0 (deref l_userInterface))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_insert_1__hO (UserEntityFactory__s_getInstance_0) (deref l_values))
+        (jm_insert_1__hO__xBasicArrayList (UserEntityFactory__s_getInstance_0) (deref l_values))
         if ((deref jexc) != 0:i64)
             break;
         local l_success : i64 = (jr_str "New User Successfully added to the Users Table")
@@ -175,7 +175,7 @@ fn UserHelper__m_update_0 (this)
         local l_values : i64 = (jm_toHashMap_0 (deref l_user))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_update_2__hSO (UserEntityFactory__s_getInstance_0) (jm_getUserName_0 (deref l_user)) (deref l_values))
+        (jm_update_2__hSO__xString_HashMap (UserEntityFactory__s_getInstance_0) (jm_getUserName_0 (deref l_user)) (deref l_values))
         if ((deref jexc) != 0:i64)
             break;
         local l_success : i64 = (jr_str "New User Successfully added to the Users Table")

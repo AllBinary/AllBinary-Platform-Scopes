@@ -84,8 +84,8 @@ fn LevelHudWidget__new_3 (p_maxlevel p_location p_direction)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig LevelHudWidget__m_updateMeasurement_1__pO i64 i64 -> i64
-fn LevelHudWidget__m_updateMeasurement_1__pO (this p_graphics)
+# jsig LevelHudWidget__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn LevelHudWidget__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -99,7 +99,7 @@ fn LevelHudWidget__m_updateMeasurement_1__pO (this p_graphics)
     (LevelHudWidget__uset_offset this (ji ((jm_charsWidth_3__hAII (deref l_font) (LevelHudWidget__uget_levelString this) 0:i64 (jr_alen (LevelHudWidget__uget_levelString this))) + (jm_getSize_0 (deref l_font)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (BasicHud__m_updateMeasurement_1__hO this (deref l_graphics))
+    (BasicHud__m_updateMeasurement_1__hO__xGraphics this (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -154,8 +154,8 @@ fn LevelHudWidget__m_isComplete_0 (this)
         return 0:i64
     else
         return 1:i64
-# jsig LevelHudWidget__m_paint_1__pO i64 i64 -> i64
-fn LevelHudWidget__m_paint_1__pO (this p_graphics)
+# jsig LevelHudWidget__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn LevelHudWidget__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -164,8 +164,8 @@ fn LevelHudWidget__m_paint_1__pO (this p_graphics)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig LevelHudWidget__m_paintThreed_1__pO i64 i64 -> i64
-fn LevelHudWidget__m_paintThreed_1__pO (this p_graphics)
+# jsig LevelHudWidget__m_paintThreed_1__pO__xGraphics i64 i64 -> i64
+fn LevelHudWidget__m_paintThreed_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

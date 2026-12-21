@@ -69,16 +69,16 @@ fn GameLevelDisplayChangeEventListenersFactory__s_getInstance_0 ()
     returning i64
     (GameLevelDisplayChangeEventListenersFactory__clinit)
     return (GameLevelDisplayChangeEventListenersFactory__sget_instance)
-# jsig GameLevelDisplayChangeEventListenersFactory__m_add_1__pO i64 i64 -> i64
-fn GameLevelDisplayChangeEventListenersFactory__m_add_1__pO (this p_displayChangeEventListener)
+# jsig GameLevelDisplayChangeEventListenersFactory__m_add_1__pO__xDisplayChangeEventListener i64 i64 -> i64
+fn GameLevelDisplayChangeEventListenersFactory__m_add_1__pO__xDisplayChangeEventListener (this p_displayChangeEventListener)
     returning i64
     let this = (jI this)
     let p_displayChangeEventListener = (jI p_displayChangeEventListener)
     local l_displayChangeEventListener : i64 = p_displayChangeEventListener
-    (jm_add_1__hO (GameLevelDisplayChangeEventListenersFactory__uget_list this) (deref l_displayChangeEventListener))
+    (jm_add_1__hO__xDisplayChangeEventListener (GameLevelDisplayChangeEventListenersFactory__uget_list this) (deref l_displayChangeEventListener))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addListenerInterface_1__hO (DisplayChangeEventHandler__s_getInstance_0) (deref l_displayChangeEventListener))
+    (jm_addListenerInterface_1__hO__xDisplayChangeEventListener (DisplayChangeEventHandler__s_getInstance_0) (deref l_displayChangeEventListener))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -99,7 +99,7 @@ fn GameLevelDisplayChangeEventListenersFactory__m_clear_0 (this)
         l_displayChangeEventListener = (jr_aget (jgetf_objectArray (GameLevelDisplayChangeEventListenersFactory__uget_list this)) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_removeListener_1__hO (deref l_displayChangeEventHandler) (deref l_displayChangeEventListener))
+        (jm_removeListener_1__hO__xDisplayChangeEventListener (deref l_displayChangeEventHandler) (deref l_displayChangeEventListener))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

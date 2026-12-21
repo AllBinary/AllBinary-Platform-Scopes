@@ -61,28 +61,28 @@ fn CustomTextBoxIndexedAnimation__new_1 (p_customTextBox)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO i64 i64 -> i64
-fn CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO (this p_basicColor)
+# jsig CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor i64 i64 -> i64
+fn CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor (this p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)
     local l_basicColor : i64 = p_basicColor
-    (jm_setForegroundBasicColorP_1__hO (jm_getTextFieldItem_0 (CustomTextBoxIndexedAnimation__uget_customTextBox this)) (deref l_basicColor))
+    (jm_setForegroundBasicColorP_1__hO__xBasicColor (jm_getTextFieldItem_0 (CustomTextBoxIndexedAnimation__uget_customTextBox this)) (deref l_basicColor))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO i64 i64 -> i64
-fn CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO (this p_basicColor)
+# jsig CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO__xBasicColor i64 i64 -> i64
+fn CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO__xBasicColor (this p_basicColor)
     returning i64
     let this = (jI this)
     let p_basicColor = (jI p_basicColor)
     local l_basicColor : i64 = p_basicColor
-    (jm_setBackgroundBasicColorP_1__hO (jm_getTextFieldItem_0 (CustomTextBoxIndexedAnimation__uget_customTextBox this)) (deref l_basicColor))
+    (jm_setBackgroundBasicColorP_1__hO__xBasicColor (jm_getTextFieldItem_0 (CustomTextBoxIndexedAnimation__uget_customTextBox this)) (deref l_basicColor))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO i64 i64 i64 -> i64
-fn CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO (this p_text p_textChangeListener)
+# jsig CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener i64 i64 i64 -> i64
+fn CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener (this p_text p_textChangeListener)
     returning i64
     let this = (jI this)
     let p_text = (jI p_text)
@@ -94,8 +94,8 @@ fn CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO (this p_text p_t
         return 0:i64
     (CustomTextBoxIndexedAnimation__uset_textChangeListener this (deref l_textChangeListener))
     return 0:i64
-# jsig CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO i64 i64 -> i64
-fn CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO (this p_graphics)
+# jsig CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -148,8 +148,8 @@ fn CustomTextBoxIndexedAnimation__m_getFontHeight_0 (this)
     returning i64
     let this = (jI this)
     return (jm_getFontHeight_0 (jm_getTextFieldItem_0 (CustomTextBoxIndexedAnimation__uget_customTextBox this)))
-# jsig CustomTextBoxIndexedAnimation__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn CustomTextBoxIndexedAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
+# jsig CustomTextBoxIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn CustomTextBoxIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -158,12 +158,12 @@ fn CustomTextBoxIndexedAnimation__m_paintXY_3__pOII (this p_graphics p_x p_y)
     local l_graphics : i64 = p_graphics
     local l_x : i64 = p_x
     local l_y : i64 = p_y
-    (jm_paintXY_3__hOII (CustomTextBoxIndexedAnimation__uget_customTextBox this) (deref l_graphics) (deref l_x) (deref l_y))
+    (jm_paintXY_3__hOII__xGraphics_int_int (CustomTextBoxIndexedAnimation__uget_customTextBox this) (deref l_graphics) (deref l_x) (deref l_y))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII i64 i64 i64 i64 i64 -> i64
-fn CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII (this p_graphics p_x p_y p_z)
+# jsig CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int i64 i64 i64 i64 i64 -> i64
+fn CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int (this p_graphics p_x p_y p_z)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

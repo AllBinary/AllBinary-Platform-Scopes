@@ -113,10 +113,10 @@ fn LoggingInitInfo__s_getDoc_0 ()
     local l_FILEABPATH : i64 = (AbPath__new_2 (deref l_path) (LoggingInitInfo__uget_INITFILENAME 0:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_file : i64 = (AbFile__s_createAbFileFromAbPath_1__hO (deref l_FILEABPATH))
+    local l_file : i64 = (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath (deref l_FILEABPATH))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_document : i64 = (DomDocumentHelper__s_create_1__hO (AbFileLocalInputStream__new_1 (deref l_file)))
+    local l_document : i64 = (DomDocumentHelper__s_create_1__hO__xAbFileLocalInputStream (AbFileLocalInputStream__new_1 (deref l_file)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_document)
@@ -161,12 +161,12 @@ fn LoggingInitInfo__s_read_0 ()
         if ((deref jexc) != 0:i64)
             break;
         local l_i : i64 = 0:i64
-        local jfirst_N71818 : bool = true
+        local jfirst_N73116 : bool = true
         loop ()
-            if (not (deref jfirst_N71818))
+            if (not (deref jfirst_N73116))
                 l_i = (ji ((deref l_i) + 1:i64))
                 _;
-            jfirst_N71818 = false
+            jfirst_N73116 = false
             if (not (jt (jb ((deref l_i) < (deref l_size)))))
                 break;
             local l_node : i64 = (jm_get_1__hI (deref l_logConfigNodeVector) (deref l_i))
@@ -175,7 +175,7 @@ fn LoggingInitInfo__s_read_0 ()
             local l_logConfigInfo : i64 = (LogConfig__new_1 (deref l_node))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_add_1__hO (LoggingInitInfo__sget_logConfigInfoList) (deref l_logConfigInfo))
+            (jm_add_1__hO__xLogConfig (LoggingInitInfo__sget_logConfigInfoList) (deref l_logConfigInfo))
             if ((deref jexc) != 0:i64)
                 break;
             repeat;
@@ -252,12 +252,12 @@ fn LoggingInitInfo__s_getTypeNameList_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N72777 : bool = true
+    local jfirst_N74075 : bool = true
     loop ()
-        if (not (deref jfirst_N72777))
+        if (not (deref jfirst_N74075))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N72777 = false
+        jfirst_N74075 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_logConfigInfo : i64 = (jr_aget (jgetf_objectArray (LoggingInitInfo__sget_logConfigInfoList)) (deref l_index))
@@ -267,7 +267,7 @@ fn LoggingInitInfo__s_getTypeNameList_0 ()
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_isEnabled_0 (deref l_logConfigInfo)))
-            (jm_addAllList_1__hO (deref l_allLogTypeVector) (deref l_logTypeVector))
+            (jm_addAllList_1__hO__xBasicArrayList (deref l_allLogTypeVector) (deref l_logTypeVector))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -289,12 +289,12 @@ fn LoggingInitInfo__s_getTypeList_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N73211 : bool = true
+    local jfirst_N74509 : bool = true
     loop ()
-        if (not (deref jfirst_N73211))
+        if (not (deref jfirst_N74509))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N73211 = false
+        jfirst_N74509 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_logConfigInfo : i64 = (jr_aget (jgetf_objectArray (LoggingInitInfo__sget_logConfigInfoList)) (deref l_index))
@@ -304,7 +304,7 @@ fn LoggingInitInfo__s_getTypeList_0 ()
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_isEnabled_0 (deref l_logConfigInfo)))
-            (jm_addAllList_1__hO (deref l_allLogTypeVector) (deref l_logTypeVector))
+            (jm_addAllList_1__hO__xBasicArrayList (deref l_allLogTypeVector) (deref l_logTypeVector))
             if ((deref jexc) != 0:i64)
                 break;
             _;
@@ -325,7 +325,7 @@ fn LoggingInitInfo__m_toString_0 (this)
         local l_document : i64 = (LoggingInitInfo__s_getDoc_0)
         if ((deref jexc) != 0:i64)
             break;
-        return (XmlDocumentHelper__s_toString_1__hO (deref l_document))
+        return (XmlDocumentHelper__s_toString_1__hO__xDocument (deref l_document))
     if (((deref jexc) != 0:i64) and (jr_catch (deref jcid_Exception)))
         local l_e : i64 = (deref jexc)
         jexc = 0:i64

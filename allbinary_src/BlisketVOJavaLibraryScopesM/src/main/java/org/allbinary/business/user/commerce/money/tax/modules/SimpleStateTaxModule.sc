@@ -63,8 +63,8 @@ fn SimpleStateTaxModule__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig SimpleStateTaxModule__m_getTaxRate_2__pOO i64 i64 i64 -> i64
-fn SimpleStateTaxModule__m_getTaxRate_2__pOO (this p_streetAddress p_storeFrontInterface)
+# jsig SimpleStateTaxModule__m_getTaxRate_2__pOO__xStreetAddress_StoreFrontInterface i64 i64 i64 -> i64
+fn SimpleStateTaxModule__m_getTaxRate_2__pOO__xStreetAddress_StoreFrontInterface (this p_streetAddress p_storeFrontInterface)
     returning i64
     let this = (jI this)
     let p_streetAddress = (jI p_streetAddress)
@@ -76,7 +76,7 @@ fn SimpleStateTaxModule__m_getTaxRate_2__pOO (this p_streetAddress p_storeFrontI
     local l_fileAbPath : i64 = (AbPath__new_2 (jr_concat (jr_concat (jr_concat (URLGLOBALS__s_getMainPath_0) (jgetf_XSLPATH (FREEBLISKET_PATH_GLOBALS__s_getInstance_0))) (jm_getName_0 (SimpleStateTaxModule__uget_storeFrontInterface this))) (SimpleStateTaxModule__uget_STATETAXPATH this)) (SimpleStateTaxModule__uget_STATETAXFILE this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_data : i64 = (jm_get_1__hO (CryptFileReader__new_2 (jgetf_UNCRYPTED_EXTENSION (TransformInfoObjectConfigData__s_getInstance_0)) (jgetf_ENCRYPTED_EXTENSION (TransformInfoObjectConfigData__s_getInstance_0))) (deref l_fileAbPath))
+    local l_data : i64 = (jm_get_1__hO__xAbPath (CryptFileReader__new_2 (jgetf_UNCRYPTED_EXTENSION (TransformInfoObjectConfigData__s_getInstance_0)) (jgetf_ENCRYPTED_EXTENSION (TransformInfoObjectConfigData__s_getInstance_0))) (deref l_fileAbPath))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (SimpleStateTaxModule__uset_document this (DomDocumentHelper__s_create_1__hS (deref l_data)))
@@ -100,12 +100,12 @@ fn SimpleStateTaxModule__m_getTaxRate_2__pOO (this p_streetAddress p_storeFrontI
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N72908 : bool = true
+    local jfirst_N74036 : bool = true
     loop ()
-        if (not (deref jfirst_N72908))
+        if (not (deref jfirst_N74036))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N72908 = false
+        jfirst_N74036 = false
         if (not (jt (jb ((deref l_index) < (jm_getLength_0 (deref l_nodeList))))))
             break;
         local l_node : i64 = (jm_item_1__hI (deref l_nodeList) (deref l_index))
@@ -114,7 +114,7 @@ fn SimpleStateTaxModule__m_getTaxRate_2__pOO (this p_streetAddress p_storeFrontI
         local l_taxNodeChildren : i64 = (jm_getChildNodes_0 (deref l_node))
         if ((deref jexc) != 0:i64)
             break;
-        local l_streetAddressNode : i64 = (DomSearchHelper__s_getNode_2__hSO (StreetAddressData__sget_NAME) (deref l_taxNodeChildren))
+        local l_streetAddressNode : i64 = (DomSearchHelper__s_getNode_2__hSO__xString_NodeList (StreetAddressData__sget_NAME) (deref l_taxNodeChildren))
         if ((deref jexc) != 0:i64)
             break;
         local l_taxableStreetAddress : i64 = (StreetAddress__new_1 (deref l_streetAddressNode))
@@ -125,10 +125,10 @@ fn SimpleStateTaxModule__m_getTaxRate_2__pOO (this p_streetAddress p_storeFrontI
             break;
         if (jt (jb ((jt (jb ((jt (jnot (jm_isEmpty_1__hS (deref l_stringValidationUtil) (deref l_country)))) and (jt (jnot (jm_isEmpty_1__hS (deref l_stringValidationUtil) (jm_getCountry_0 (deref l_taxableStreetAddress)))))))) and (jt (jb ((jm_compareTo_1__hS (deref l_country) (jm_getCountry_0 (deref l_taxableStreetAddress))) == 0:i64))))))
             if (jt (jb ((jt (jb ((jt (jb ((deref l_state) != 0:i64))) and (jt (jb ((jm_getState_0 (deref l_taxableStreetAddress)) != 0:i64)))))) and (jt (jb ((jm_compareTo_1__hS (deref l_state) (jm_getState_0 (deref l_taxableStreetAddress))) == 0:i64))))))
-                local l_rateNode : i64 = (DomSearchHelper__s_getNode_2__hSO (TaxData__sget_RATE) (deref l_taxNodeChildren))
+                local l_rateNode : i64 = (DomSearchHelper__s_getNode_2__hSO__xString_NodeList (TaxData__sget_RATE) (deref l_taxNodeChildren))
                 if ((deref jexc) != 0:i64)
                     break;
-                local l_taxRate : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO (deref l_rateNode))
+                local l_taxRate : i64 = (DomNodeHelper__s_getTextNodeValue_1__hO__xNode (deref l_rateNode))
                 if ((deref jexc) != 0:i64)
                     break;
                 local l_taxRateFloat : i64 = (Float__new_1 (jd ((jf (jm_floatValue_0 (Float__new_1 (deref l_taxRate)))) * (jf (jd (bitcast 4576918229304087675:i64 f64))))))
@@ -140,8 +140,8 @@ fn SimpleStateTaxModule__m_getTaxRate_2__pOO (this p_streetAddress p_storeFrontI
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (Float__new_1 0:i64)
-# jsig SimpleStateTaxModule__m_isValid_2__pOO i64 i64 i64 -> i64
-fn SimpleStateTaxModule__m_isValid_2__pOO (this p_streetAddress p_storeFrontInterface)
+# jsig SimpleStateTaxModule__m_isValid_2__pOO__xStreetAddress_StoreFrontInterface i64 i64 i64 -> i64
+fn SimpleStateTaxModule__m_isValid_2__pOO__xStreetAddress_StoreFrontInterface (this p_streetAddress p_storeFrontInterface)
     returning i64
     let this = (jI this)
     let p_streetAddress = (jI p_streetAddress)
@@ -154,7 +154,7 @@ fn SimpleStateTaxModule__m_isValid_2__pOO (this p_streetAddress p_storeFrontInte
         local l_fileAbPath : i64 = (AbPath__new_2 (jr_concat (jr_concat (jr_concat (URLGLOBALS__s_getMainPath_0) (jgetf_XSLPATH (FREEBLISKET_PATH_GLOBALS__s_getInstance_0))) (jm_getName_0 (SimpleStateTaxModule__uget_storeFrontInterface this))) (SimpleStateTaxModule__uget_STATETAXPATH this)) (SimpleStateTaxModule__uget_STATETAXFILE this))
         if ((deref jexc) != 0:i64)
             break;
-        local l_data : i64 = (jm_get_1__hO (CryptFileReader__new_2 (jgetf_UNCRYPTED_EXTENSION (TransformInfoObjectConfigData__s_getInstance_0)) (jgetf_ENCRYPTED_EXTENSION (TransformInfoObjectConfigData__s_getInstance_0))) (deref l_fileAbPath))
+        local l_data : i64 = (jm_get_1__hO__xAbPath (CryptFileReader__new_2 (jgetf_UNCRYPTED_EXTENSION (TransformInfoObjectConfigData__s_getInstance_0)) (jgetf_ENCRYPTED_EXTENSION (TransformInfoObjectConfigData__s_getInstance_0))) (deref l_fileAbPath))
         if ((deref jexc) != 0:i64)
             break;
         (SimpleStateTaxModule__uset_document this (DomDocumentHelper__s_create_1__hS (deref l_data)))
@@ -175,12 +175,12 @@ fn SimpleStateTaxModule__m_isValid_2__pOO (this p_streetAddress p_storeFrontInte
         if ((deref jexc) != 0:i64)
             break;
         local l_index : i64 = 0:i64
-        local jfirst_N74525 : bool = true
+        local jfirst_N75653 : bool = true
         loop ()
-            if (not (deref jfirst_N74525))
+            if (not (deref jfirst_N75653))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N74525 = false
+            jfirst_N75653 = false
             if (not (jt (jb ((deref l_index) < (jm_getLength_0 (deref l_nodeList))))))
                 break;
             local l_node : i64 = (jm_item_1__hI (deref l_nodeList) (deref l_index))
@@ -189,7 +189,7 @@ fn SimpleStateTaxModule__m_isValid_2__pOO (this p_streetAddress p_storeFrontInte
             local l_taxNodeChildren : i64 = (jm_getChildNodes_0 (deref l_node))
             if ((deref jexc) != 0:i64)
                 break;
-            local l_streetAddressNode : i64 = (DomSearchHelper__s_getNode_2__hSO (StreetAddressData__sget_NAME) (deref l_taxNodeChildren))
+            local l_streetAddressNode : i64 = (DomSearchHelper__s_getNode_2__hSO__xString_NodeList (StreetAddressData__sget_NAME) (deref l_taxNodeChildren))
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_TAX (LogConfigTypeFactory__s_getInstance_0))))

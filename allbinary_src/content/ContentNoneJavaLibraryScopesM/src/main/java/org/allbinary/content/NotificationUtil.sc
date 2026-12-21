@@ -65,8 +65,8 @@ fn NotificationUtil__s_getInstance_0 ()
     returning i64
     (NotificationUtil__clinit)
     return (NotificationUtil__sget_SINGLETON)
-# jsig NotificationUtil__m_notify_3__pOSS i64 i64 i64 i64 -> i64
-fn NotificationUtil__m_notify_3__pOSS (this p_command p_resource p_message)
+# jsig NotificationUtil__m_notify_3__pOSS__xCommand_String_String i64 i64 i64 i64 -> i64
+fn NotificationUtil__m_notify_3__pOSS__xCommand_String_String (this p_command p_resource p_message)
     returning i64
     let this = (jI this)
     let p_command = (jI p_command)

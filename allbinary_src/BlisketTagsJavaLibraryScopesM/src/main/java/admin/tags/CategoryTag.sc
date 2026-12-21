@@ -41,10 +41,10 @@ fn CategoryTag__init_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (CategoryTag__initFields this)
-    (jm_setTagHelperFactory_1__hO this (CategoryHelperFactory__new_0))
+    (jm_setTagHelperFactory_1__hO__xCategoryHelperFactory this (CategoryHelperFactory__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setTagRequestHelperFactory_1__hO this (CategoryRequestHelperFactory__new_0))
+    (jm_setTagRequestHelperFactory_1__hO__xCategoryRequestHelperFactory this (CategoryRequestHelperFactory__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -155,7 +155,7 @@ fn CategoryTag__m_doStartTag_0 (this)
                 (jm_put_2__hSS (jm_getPropertiesHashMap_0 this) (jgetf_TEMPLATEFILENAME (TransformInfoData__s_getInstance_0)) (CategoryTag__uget_xsl this))
                 if ((deref jexc) != 0:i64)
                     break;
-                if (jt (jb ((jm_compareTo_1__hU (jm_getCommand_0 this) (jgetf_VIEW (CategoryData__s_getInstance_0))) == 0:i64)))
+                if (jt (jb ((jm_compareTo_1__hS (jm_getCommand_0 this) (jgetf_VIEW (CategoryData__s_getInstance_0))) == 0:i64)))
                     local l_output : i64 = (jm_viewCategory_0 this)
                     if ((deref jexc) != 0:i64)
                         break;
@@ -166,7 +166,7 @@ fn CategoryTag__m_doStartTag_0 (this)
                         _;
                     _;
                 else
-                    if (jt (jb ((jm_compareTo_1__hU (jm_getCommand_0 this) (jgetf_VIEW (CategoryData__s_getInstance_0))) == 0:i64)))
+                    if (jt (jb ((jm_compareTo_1__hS (jm_getCommand_0 this) (jgetf_VIEW (CategoryData__s_getInstance_0))) == 0:i64)))
                         local l_output : i64 = (jm_viewCategories_0 this)
                         if ((deref jexc) != 0:i64)
                             break;

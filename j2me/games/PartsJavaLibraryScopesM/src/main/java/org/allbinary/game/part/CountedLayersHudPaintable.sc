@@ -88,8 +88,8 @@ fn CountedLayersHudPaintable__new_5 (p_partInterfaceArray p_dropSize p_startInde
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig CountedLayersHudPaintable__m_updateMeasurement_1__pO i64 i64 -> i64
-fn CountedLayersHudPaintable__m_updateMeasurement_1__pO (this p_graphics)
+# jsig CountedLayersHudPaintable__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn CountedLayersHudPaintable__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -113,13 +113,13 @@ fn CountedLayersHudPaintable__m_updateMeasurement_1__pO (this p_graphics)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig CountedLayersHudPaintable__m_paint_1__pO i64 i64 -> i64
-fn CountedLayersHudPaintable__m_paint_1__pO (this p_graphics)
+# jsig CountedLayersHudPaintable__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn CountedLayersHudPaintable__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_process_1__hO (CountedLayersHudPaintable__uget_myFontProcessor this) (deref l_graphics))
+    (jm_process_1__hO__xGraphics (CountedLayersHudPaintable__uget_myFontProcessor this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_lastWidth : i64 = (jm_getLastWidth_0 (CountedLayersHudPaintable__uget_displayInfoSingleton this))
@@ -134,12 +134,12 @@ fn CountedLayersHudPaintable__m_paint_1__pO (this p_graphics)
     local l_layerInterface : i64 = 0:i64
     local l_charArray : i64 = 0:i64
     local l_index : i64 = (CountedLayersHudPaintable__uget_startIndex this)
-    local jfirst_N73070 : bool = true
+    local jfirst_N73091 : bool = true
     loop ()
-        if (not (deref jfirst_N73070))
+        if (not (deref jfirst_N73091))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N73070 = false
+        jfirst_N73091 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_countedLayerInterfaceFactory = (jr_aget (CountedLayersHudPaintable__uget_partInterfaceArray this) (deref l_index))
@@ -156,19 +156,19 @@ fn CountedLayersHudPaintable__m_paint_1__pO (this p_graphics)
             (jm_setPosition_3__hIII (deref l_layerInterface) (deref l_widthEdge) (deref l_y) (jm_getZP_0 (deref l_layerInterface)))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_paint_1__hO (deref l_layerInterface) (deref l_graphics))
+            (jm_paint_1__hO__xGraphics (deref l_layerInterface) (deref l_graphics))
             if ((deref jexc) != 0:i64)
                 break;
             (jm_setColor_1__hI (deref l_graphics) (CountedLayersHudPaintable__uget_countedTotalStringColor this))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_paint_1__hO (deref l_countedLayerInterfaceFactory) (deref l_graphics))
+            (jm_paint_1__hO__xGraphics (deref l_countedLayerInterfaceFactory) (deref l_graphics))
             if ((deref jexc) != 0:i64)
                 break;
             l_charArray = (jm_getTotalString_0 (deref l_countedLayerInterfaceFactory))
             if ((deref jexc) != 0:i64)
                 break;
-            (jm_drawChars_6__hAIIIII (deref l_graphics) (deref l_charArray) 0:i64 (jr_alen (deref l_charArray)) (ji ((deref l_widthEdge) - (jm_getXOffset_0 (deref l_countedLayerInterfaceFactory)))) (deref l_y) 0:i64)
+            (jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int (deref l_graphics) (deref l_charArray) 0:i64 (jr_alen (deref l_charArray)) (ji ((deref l_widthEdge) - (jm_getXOffset_0 (deref l_countedLayerInterfaceFactory)))) (deref l_y) 0:i64)
             if ((deref jexc) != 0:i64)
                 break;
             l_count = (ji ((deref l_count) + 1:i64))
@@ -185,8 +185,8 @@ fn CountedLayersHudPaintable__m_paint_1__pO (this p_graphics)
             return 0:i64
         _;
     return 0:i64
-# jsig CountedLayersHudPaintable__m_paintThreed_1__pO i64 i64 -> i64
-fn CountedLayersHudPaintable__m_paintThreed_1__pO (this p_graphics)
+# jsig CountedLayersHudPaintable__m_paintThreed_1__pO__xGraphics i64 i64 -> i64
+fn CountedLayersHudPaintable__m_paintThreed_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

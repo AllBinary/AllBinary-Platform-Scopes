@@ -72,7 +72,7 @@ fn PreLogUtil__s_put_3__pSOS (p_specialMessage p_anyType p_functionName)
     local l_specialMessage : i64 = p_specialMessage
     local l_anyType : i64 = p_anyType
     local l_functionName : i64 = p_functionName
-    local l_className : i64 = (PreLogUtil__s_getClassName_1__hO (deref l_anyType))
+    local l_className : i64 = (PreLogUtil__s_getClassName_1__hO__xAny (deref l_anyType))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_className) == 0:i64)))
@@ -80,7 +80,7 @@ fn PreLogUtil__s_put_3__pSOS (p_specialMessage p_anyType p_functionName)
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    l_className = (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (deref l_className)) (jgetf_FORWARD_SLASH (CommonSeps__s_getInstance_0))) (jm_toString_1__hO (StringUtil__s_getInstance_0) (deref l_anyType))))
+    l_className = (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (deref l_className)) (jgetf_FORWARD_SLASH (CommonSeps__s_getInstance_0))) (jm_toString_1__hO__xAny (StringUtil__s_getInstance_0) (deref l_anyType))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_message : i64 = (jm_getS_3__hSSS (LogFormatUtil__s_getInstance_0) (deref l_className) (deref l_functionName) (deref l_specialMessage))
@@ -102,7 +102,7 @@ fn PreLogUtil__s_putOE_4__pSOSO (p_specialMessage p_anyType p_functionName p_exc
     local l_anyType : i64 = p_anyType
     local l_functionName : i64 = p_functionName
     local l_exception : i64 = p_exception
-    local l_className : i64 = (PreLogUtil__s_getClassName_1__hO (deref l_anyType))
+    local l_className : i64 = (PreLogUtil__s_getClassName_1__hO__xAny (deref l_anyType))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((deref l_className) == 0:i64)))
@@ -110,13 +110,13 @@ fn PreLogUtil__s_putOE_4__pSOSO (p_specialMessage p_anyType p_functionName p_exc
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    l_className = (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (deref l_className)) (jgetf_FORWARD_SLASH (CommonSeps__s_getInstance_0))) (jm_toString_1__hO (StringUtil__s_getInstance_0) (deref l_anyType))))
+    l_className = (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0) (deref l_className)) (jgetf_FORWARD_SLASH (CommonSeps__s_getInstance_0))) (jm_toString_1__hO__xAny (StringUtil__s_getInstance_0) (deref l_anyType))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_message : i64 = (jm_get_4__hSSSO (LogFormatUtil__s_getInstance_0) (deref l_className) (deref l_functionName) (deref l_specialMessage) (deref l_exception))
+    local l_message : i64 = (jm_get_4__hSSSO__xString_String_String_Any (LogFormatUtil__s_getInstance_0) (deref l_className) (deref l_functionName) (deref l_specialMessage) (deref l_exception))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_error_2__hSO (PlayN__s_log_0) (jr_concat (PreLogUtil__sget_LOG_SUCCESS) (deref l_message)) (deref l_exception))
+    (jm_error_2__hSO__xString_Throwable (PlayN__s_log_0) (jr_concat (PreLogUtil__sget_LOG_SUCCESS) (deref l_message)) (deref l_exception))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -149,10 +149,10 @@ fn PreLogUtil__s_putSE_4__pSSSO (p_specialMessage p_className p_functionName p_e
     local l_className : i64 = p_className
     local l_functionName : i64 = p_functionName
     local l_exception : i64 = p_exception
-    local l_message : i64 = (jm_get_4__hSSSO (LogFormatUtil__s_getInstance_0) (deref l_className) (deref l_functionName) (deref l_specialMessage) (deref l_exception))
+    local l_message : i64 = (jm_get_4__hSSSO__xString_String_String_Any (LogFormatUtil__s_getInstance_0) (deref l_className) (deref l_functionName) (deref l_specialMessage) (deref l_exception))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_error_2__hSO (PlayN__s_log_0) (jr_concat (PreLogUtil__sget_LOG_SUCCESS) (deref l_message)) (deref l_exception))
+    (jm_error_2__hSO__xString_Throwable (PlayN__s_log_0) (jr_concat (PreLogUtil__sget_LOG_SUCCESS) (deref l_message)) (deref l_exception))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

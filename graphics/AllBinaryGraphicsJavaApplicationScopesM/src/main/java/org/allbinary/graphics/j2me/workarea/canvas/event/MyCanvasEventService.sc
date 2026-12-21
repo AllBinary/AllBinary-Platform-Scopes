@@ -165,7 +165,7 @@ fn MyCanvasEventService__s_addListener_1__pO (p_listener)
     let p_listener = (jI p_listener)
     (MyCanvasEventService__clinit)
     local l_listener : i64 = p_listener
-    (jm_add_2__hOO (MyCanvasEventService__sget_listenerList) (jr_classNameOf (deref l_listener)) (deref l_listener))
+    (jm_add_2__hOO__xClass_EventListener (MyCanvasEventService__sget_listenerList) (jr_classNameOf (deref l_listener)) (deref l_listener))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -175,7 +175,7 @@ fn MyCanvasEventService__s_removeListener_1__pO (p_listener)
     let p_listener = (jI p_listener)
     (MyCanvasEventService__clinit)
     local l_listener : i64 = p_listener
-    (jm_remove_2__hOO (MyCanvasEventService__sget_listenerList) (jr_classNameOf (deref l_listener)) (deref l_listener))
+    (jm_remove_2__hOO__xClass_EventListener (MyCanvasEventService__sget_listenerList) (jr_classNameOf (deref l_listener)) (deref l_listener))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -199,43 +199,43 @@ fn MyCanvasEventService__s_fire_1__pO (p_evt)
             break;
         if (jt (jb ((jr_aget (deref l_listeners) (deref l_i)) == (jr_classNameOf (jr_aget (deref l_listeners) (ji ((deref l_i) + 1:i64)))))))
             if (jt (jb ((jm_compareTo_1__hS (jm_getCommand_0 (deref l_evt)) (MyCanvasEventService__sget_DELETE)) == 0:i64)))
-                (jm_delete_1__hO (jr_aget (deref l_listeners) (ji ((deref l_i) + 1:i64))) (deref l_evt))
+                (jm_delete_1__hO__xMyCanvasEvent (jr_aget (deref l_listeners) (ji ((deref l_i) + 1:i64))) (deref l_evt))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
             else
                 if (jt (jb ((jm_compareTo_1__hS (jm_getCommand_0 (deref l_evt)) (MyCanvasEventService__sget_DUPLICATE)) == 0:i64)))
-                    (jm_duplicate_1__hO (jr_aget (deref l_listeners) (ji ((deref l_i) + 1:i64))) (deref l_evt))
+                    (jm_duplicate_1__hO__xMyCanvasEvent (jr_aget (deref l_listeners) (ji ((deref l_i) + 1:i64))) (deref l_evt))
                     if ((deref jexc) != 0:i64)
                         break;
                     _;
                 else
                     if (jt (jb ((jm_compareTo_1__hS (jm_getCommand_0 (deref l_evt)) (MyCanvasEventService__sget_SELECT)) == 0:i64)))
-                        (jm_select_1__hO (jr_aget (deref l_listeners) (ji ((deref l_i) + 1:i64))) (deref l_evt))
+                        (jm_select_1__hO__xMyCanvasEvent (jr_aget (deref l_listeners) (ji ((deref l_i) + 1:i64))) (deref l_evt))
                         if ((deref jexc) != 0:i64)
                             break;
                         _;
                     else
                         if (jt (jb ((jm_compareTo_1__hS (jm_getCommand_0 (deref l_evt)) (MyCanvasEventService__sget_ROTATE)) == 0:i64)))
-                            (jm_rotate_1__hO (jr_aget (deref l_listeners) (ji ((deref l_i) + 1:i64))) (deref l_evt))
+                            (jm_rotate_1__hO__xMyCanvasEvent (jr_aget (deref l_listeners) (ji ((deref l_i) + 1:i64))) (deref l_evt))
                             if ((deref jexc) != 0:i64)
                                 break;
                             _;
                         else
                             if (jt (jb ((jm_compareTo_1__hS (jm_getCommand_0 (deref l_evt)) (MyCanvasEventService__sget_EXPLODE)) == 0:i64)))
-                                (jm_explode_1__hO (jr_aget (deref l_listeners) (ji ((deref l_i) + 1:i64))) (deref l_evt))
+                                (jm_explode_1__hO__xMyCanvasEvent (jr_aget (deref l_listeners) (ji ((deref l_i) + 1:i64))) (deref l_evt))
                                 if ((deref jexc) != 0:i64)
                                     break;
                                 _;
                             else
                                 if (jt (jb ((jm_compareTo_1__hS (jm_getCommand_0 (deref l_evt)) (MyCanvasEventService__sget_AUTOEXPLODE)) == 0:i64)))
-                                    (jm_autoExplode_1__hO (jr_aget (deref l_listeners) (ji ((deref l_i) + 1:i64))) (deref l_evt))
+                                    (jm_autoExplode_1__hO__xMyCanvasEvent (jr_aget (deref l_listeners) (ji ((deref l_i) + 1:i64))) (deref l_evt))
                                     if ((deref jexc) != 0:i64)
                                         break;
                                     _;
                                 else
                                     if (jt (jb ((jm_compareTo_1__hS (jm_getCommand_0 (deref l_evt)) (MyCanvasEventService__sget_CENTER)) == 0:i64)))
-                                        (jm_center_1__hO (jr_aget (deref l_listeners) (ji ((deref l_i) + 1:i64))) (deref l_evt))
+                                        (jm_center_1__hO__xMyCanvasEvent (jr_aget (deref l_listeners) (ji ((deref l_i) + 1:i64))) (deref l_evt))
                                         if ((deref jexc) != 0:i64)
                                             break;
                                         _;

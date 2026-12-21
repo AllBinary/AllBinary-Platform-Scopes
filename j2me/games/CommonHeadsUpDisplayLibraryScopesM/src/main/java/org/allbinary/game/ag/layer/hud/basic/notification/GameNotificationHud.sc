@@ -80,8 +80,8 @@ fn GameNotificationHud__new_4 (p_location p_direction p_bufferZone p_basicColor)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig GameNotificationHud__m_onEvent_1__pO i64 i64 -> i64
-fn GameNotificationHud__m_onEvent_1__pO (this p_eventObject)
+# jsig GameNotificationHud__m_onEvent_1__pO__xAllBinaryEventObject i64 i64 -> i64
+fn GameNotificationHud__m_onEvent_1__pO__xAllBinaryEventObject (this p_eventObject)
     returning i64
     let this = (jI this)
     let p_eventObject = (jI p_eventObject)
@@ -90,8 +90,8 @@ fn GameNotificationHud__m_onEvent_1__pO (this p_eventObject)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GameNotificationHud__m_onGameNotificationEvent_1__pO i64 i64 -> i64
-fn GameNotificationHud__m_onGameNotificationEvent_1__pO (this p_gameNotificationEvent)
+# jsig GameNotificationHud__m_onGameNotificationEvent_1__pO__xGameNotificationEvent i64 i64 -> i64
+fn GameNotificationHud__m_onGameNotificationEvent_1__pO__xGameNotificationEvent (this p_gameNotificationEvent)
     returning i64
     let this = (jI this)
     let p_gameNotificationEvent = (jI p_gameNotificationEvent)
@@ -106,8 +106,8 @@ fn GameNotificationHud__m_onGameNotificationEvent_1__pO (this p_gameNotification
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig GameNotificationHud__m_add_4__pSOOO i64 i64 i64 i64 i64 -> i64
-fn GameNotificationHud__m_add_4__pSOOO (this p_string p_seconds p_basicColor p_permanent)
+# jsig GameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean i64 i64 i64 i64 i64 -> i64
+fn GameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean (this p_string p_seconds p_basicColor p_permanent)
     returning i64
     let this = (jI this)
     let p_string = (jI p_string)
@@ -124,8 +124,8 @@ fn GameNotificationHud__m_processTick_0 (this)
     returning i64
     let this = (jI this)
     return 0:i64
-# jsig GameNotificationHud__m_paint_1__pO i64 i64 -> i64
-fn GameNotificationHud__m_paint_1__pO (this p_graphics)
+# jsig GameNotificationHud__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn GameNotificationHud__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

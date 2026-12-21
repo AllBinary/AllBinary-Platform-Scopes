@@ -65,7 +65,7 @@ fn StoreFileGenerator__init_1 (this p_transformInfoInterface)
     local l_abPath : i64 = (AbPath__new_2 (jm_toString_0 (deref l_stringBuffer)) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_fileName : i64 = (jm_get_1__hU (jm_getPropertiesHashMap_0 (deref l_httpTransformInfoInterface)) (jgetf_FILE (InputOutputTypeData__s_getInstance_0)))
+    local l_fileName : i64 = (jm_get_1__hS (jm_getPropertiesHashMap_0 (deref l_httpTransformInfoInterface)) (jgetf_FILE (InputOutputTypeData__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_stringValidationUtil : i64 = (StringValidationUtil__s_getInstance_0)

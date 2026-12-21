@@ -55,7 +55,7 @@ fn MultipartRequestParamForwardHelper__init_5 (this p_parentHelperTag p_page p_c
     (MultipartRequestParamForwardHelper__uset_page this (deref l_page))
     (MultipartRequestParamForwardHelper__uset_command this (deref l_command))
     (MultipartRequestParamForwardHelper__uset_paramVector this (deref l_paramVector))
-    (MultipartRequestParamForwardHelper__uset_requestMapInterface this (jm_getRequestMapInterface_1__hO (InventoryItemViewParentTagHelper__s_getInstance_0) (deref l_parentHelperTag)))
+    (MultipartRequestParamForwardHelper__uset_requestMapInterface this (jm_getRequestMapInterface_1__hO__xHelperTag (InventoryItemViewParentTagHelper__s_getInstance_0) (deref l_parentHelperTag)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

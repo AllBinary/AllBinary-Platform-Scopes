@@ -52,15 +52,15 @@ fn ImageComparator__new_1 (p_imageComparatorConstraintsInterface)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ImageComparator__m_process_2__pOO i64 i64 i64 -> i64
-fn ImageComparator__m_process_2__pOO (this p_imageComparisonInfo p_point)
+# jsig ImageComparator__m_process_2__pOO__xImageComparisonResult_GPoint i64 i64 i64 -> i64
+fn ImageComparator__m_process_2__pOO__xImageComparisonResult_GPoint (this p_imageComparisonInfo p_point)
     returning i64
     let this = (jI this)
     let p_imageComparisonInfo = (jI p_imageComparisonInfo)
     let p_point = (jI p_point)
     local l_imageComparisonInfo : i64 = p_imageComparisonInfo
     local l_point : i64 = p_point
-    local l_isCollsionWithAvoidRectangles : i64 = (jm_isCollisionWithAvoidRectangles_1__hO (ImageComparator__uget_imageComparatorConstraintsInterface this) (deref l_point))
+    local l_isCollsionWithAvoidRectangles : i64 = (jm_isCollisionWithAvoidRectangles_1__hO__xGPoint (ImageComparator__uget_imageComparatorConstraintsInterface this) (deref l_point))
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jnot (deref l_isCollsionWithAvoidRectangles)))
@@ -76,7 +76,7 @@ fn ImageComparator__m_process_2__pOO (this p_imageComparisonInfo p_point)
         local l_colorInteger : i64 = (Integer__s_valueOf_1__hI (deref l_rgb1))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        local l_colorCacheable : i64 = (jm_get_1__hO (deref l_automaticCacheInterface) (deref l_colorInteger))
+        local l_colorCacheable : i64 = (jm_get_1__hO__xInteger (deref l_automaticCacheInterface) (deref l_colorInteger))
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_color : i64 = (jm_getColor_0 (deref l_colorCacheable))
@@ -85,13 +85,13 @@ fn ImageComparator__m_process_2__pOO (this p_imageComparisonInfo p_point)
         local l_colorInteger2 : i64 = (Integer__s_valueOf_1__hI (deref l_rgb2))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        local l_colorCacheable2 : i64 = (jm_get_1__hO (deref l_automaticCacheInterface) (deref l_colorInteger))
+        local l_colorCacheable2 : i64 = (jm_get_1__hO__xInteger (deref l_automaticCacheInterface) (deref l_colorInteger))
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_color2 : i64 = (jm_getColor_0 (deref l_colorCacheable))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        if (jt (jb ((jt (jm_isColorAllowed_3__hIOO (ImageComparator__uget_imageComparatorConstraintsInterface this) 0:i64 (deref l_point) (deref l_color))) or (jt (jm_isColorAllowed_3__hIOO (ImageComparator__uget_imageComparatorConstraintsInterface this) 1:i64 (deref l_point) (deref l_color2))))))
+        if (jt (jb ((jt (jm_isColorAllowed_3__hIOO__xint_GPoint_Color (ImageComparator__uget_imageComparatorConstraintsInterface this) 0:i64 (deref l_point) (deref l_color))) or (jt (jm_isColorAllowed_3__hIOO__xint_GPoint_Color (ImageComparator__uget_imageComparatorConstraintsInterface this) 1:i64 (deref l_point) (deref l_color2))))))
             if (jt (jb ((jr_iabs (ji ((deref l_rgb1) - (deref l_rgb2)))) <= (jm_getTolerance_0 (deref l_imageComparisonInfo)))))
                 (jsetf_pixelsThatMatch (deref l_imageComparisonInfo) (ji ((jgetf_pixelsThatMatch (deref l_imageComparisonInfo)) + 1:i64)))
                 _;
@@ -106,8 +106,8 @@ fn ImageComparator__m_process_2__pOO (this p_imageComparisonInfo p_point)
         (jsetf_pixelsIgnored (deref l_imageComparisonInfo) (ji ((jgetf_pixelsIgnored (deref l_imageComparisonInfo)) + 1:i64)))
         _;
     return 0:i64
-# jsig ImageComparator__m_compare_5__pOOOOI i64 i64 i64 i64 i64 i64 -> i64
-fn ImageComparator__m_compare_5__pOOOOI (this p_bufferedImage1 p_bufferedImage2 p_frameOne p_frameTwo p_tolerance)
+# jsig ImageComparator__m_compare_5__pOOOOI__xBufferedImage_BufferedImage_Long_Long_int i64 i64 i64 i64 i64 i64 -> i64
+fn ImageComparator__m_compare_5__pOOOOI__xBufferedImage_BufferedImage_Long_Long_int (this p_bufferedImage1 p_bufferedImage2 p_frameOne p_frameTwo p_tolerance)
     returning i64
     let this = (jI this)
     let p_bufferedImage1 = (jI p_bufferedImage1)
@@ -120,9 +120,9 @@ fn ImageComparator__m_compare_5__pOOOOI (this p_bufferedImage1 p_bufferedImage2 
     local l_frameOne : i64 = p_frameOne
     local l_frameTwo : i64 = p_frameTwo
     local l_tolerance : i64 = p_tolerance
-    return (jm_compare_6__hOOOOIS this (deref l_bufferedImage1) (deref l_bufferedImage2) (deref l_frameOne) (deref l_frameTwo) (deref l_tolerance) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)))
-# jsig ImageComparator__m_compare_6__pOOOOIS i64 i64 i64 i64 i64 i64 i64 -> i64
-fn ImageComparator__m_compare_6__pOOOOIS (this p_bufferedImage1 p_bufferedImage2 p_frameOne p_frameTwo p_tolerance p_name)
+    return (jm_compare_6__hOOOOIS__xBufferedImage_BufferedImage_Long_Long_int_String this (deref l_bufferedImage1) (deref l_bufferedImage2) (deref l_frameOne) (deref l_frameTwo) (deref l_tolerance) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)))
+# jsig ImageComparator__m_compare_6__pOOOOIS__xBufferedImage_BufferedImage_Long_Long_int_String i64 i64 i64 i64 i64 i64 i64 -> i64
+fn ImageComparator__m_compare_6__pOOOOIS__xBufferedImage_BufferedImage_Long_Long_int_String (this p_bufferedImage1 p_bufferedImage2 p_frameOne p_frameTwo p_tolerance p_name)
     returning i64
     let this = (jI this)
     let p_bufferedImage1 = (jI p_bufferedImage1)

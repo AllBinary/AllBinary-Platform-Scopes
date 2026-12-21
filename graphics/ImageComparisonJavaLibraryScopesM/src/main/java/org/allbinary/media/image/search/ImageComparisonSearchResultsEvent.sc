@@ -42,7 +42,7 @@ fn ImageComparisonSearchResultsEvent__init_2 (this p_anyType p_imageComparisonSe
     if ((deref jexc) != 0:i64)
         return 0:i64
     (ImageComparisonSearchResultsEvent__initFields this)
-    (jm_setImageComparisonSearch_1__hO this (deref l_imageComparisonSearch))
+    (jm_setImageComparisonSearch_1__hO__xImageComparisonSearch this (deref l_imageComparisonSearch))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -62,8 +62,8 @@ fn ImageComparisonSearchResultsEvent__m_getImageComparisonSearch_0 (this)
     returning i64
     let this = (jI this)
     return (ImageComparisonSearchResultsEvent__uget_imageComparisonSearch this)
-# jsig ImageComparisonSearchResultsEvent__m_setImageComparisonSearch_1__pO i64 i64 -> i64
-fn ImageComparisonSearchResultsEvent__m_setImageComparisonSearch_1__pO (this p_imageComparisonSearch)
+# jsig ImageComparisonSearchResultsEvent__m_setImageComparisonSearch_1__pO__xImageComparisonSearch i64 i64 -> i64
+fn ImageComparisonSearchResultsEvent__m_setImageComparisonSearch_1__pO__xImageComparisonSearch (this p_imageComparisonSearch)
     returning i64
     let this = (jI this)
     let p_imageComparisonSearch = (jI p_imageComparisonSearch)

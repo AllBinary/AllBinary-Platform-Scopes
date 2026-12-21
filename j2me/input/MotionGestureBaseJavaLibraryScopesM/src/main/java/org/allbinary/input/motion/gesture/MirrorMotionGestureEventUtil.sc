@@ -65,8 +65,8 @@ fn MirrorMotionGestureEventUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI i64 i64 i64 -> i64
-fn MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI (this p_motionGestureEvent p_halfWidth)
+# jsig MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI__xMotionGestureEvent_int i64 i64 i64 -> i64
+fn MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI__xMotionGestureEvent_int (this p_motionGestureEvent p_halfWidth)
     returning i64
     let this = (jI this)
     let p_motionGestureEvent = (jI p_motionGestureEvent)
@@ -91,10 +91,10 @@ fn MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI (this p_motionGestureEv
     local l_mirroredCurrentPoint : i64 = (jm_createXY_2__hII (deref l_pointFactory) (deref l_currentNewX) (jm_getY_0 (jm_getCurrentPoint_0 (deref l_motionGestureEvent))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setPreviousPoint_1__hO (deref l_event) (deref l_mirroredPreviousPoint))
+    (jm_setPreviousPoint_1__hO__xGPoint (deref l_event) (deref l_mirroredPreviousPoint))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setCurrentPoint_1__hO (deref l_event) (deref l_mirroredCurrentPoint))
+    (jm_setCurrentPoint_1__hO__xGPoint (deref l_event) (deref l_mirroredCurrentPoint))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_event)

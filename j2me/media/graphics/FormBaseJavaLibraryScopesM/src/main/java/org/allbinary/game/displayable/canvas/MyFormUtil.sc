@@ -75,8 +75,8 @@ fn MyFormUtil__s_getInstance_0 ()
     returning i64
     (MyFormUtil__clinit)
     return (MyFormUtil__sget_instance)
-# jsig MyFormUtil__m_updateMeasurement_1__pO i64 i64 -> i64
-fn MyFormUtil__m_updateMeasurement_1__pO (this p_graphics)
+# jsig MyFormUtil__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn MyFormUtil__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -96,7 +96,7 @@ fn MyFormUtil__m_updateMeasurement_1__pO (this p_graphics)
     local l_TOTAL_CHAR_WIDTH : i64 = (do (if (jt (jb ((jt (jm_isJOGL_0 (SWTJOGLProcessor__s_getInstance_0))) and (jt (deref l_isOpenGL))))) 2:i64) (else 3:i64))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_width : i64 = (MyFontProcessor__s_defaultStringWidth_2__hOI (deref l_font) (deref l_TOTAL_CHAR_WIDTH))
+    local l_width : i64 = (MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int (deref l_font) (deref l_TOTAL_CHAR_WIDTH))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_pointFactory : i64 = (PointFactory__s_getInstance_0)

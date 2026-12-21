@@ -88,8 +88,8 @@ fn TouchButtonFactory__m_defaultList_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig TouchButtonFactory__m_toggle_2__pZO i64 i64 i64 -> i64
-fn TouchButtonFactory__m_toggle_2__pZO (this p_save p_list)
+# jsig TouchButtonFactory__m_toggle_2__pZO__xboolean_BasicArrayList i64 i64 i64 -> i64
+fn TouchButtonFactory__m_toggle_2__pZO__xboolean_BasicArrayList (this p_save p_list)
     returning i64
     let this = (jI this)
     let p_save = (jI p_save)
@@ -118,8 +118,8 @@ fn TouchButtonFactory__m_toggle_2__pZO (this p_save p_list)
             _;
         _;
     return 0:i64
-# jsig TouchButtonFactory__m_setList_1__pO i64 i64 -> i64
-fn TouchButtonFactory__m_setList_1__pO (this p_list)
+# jsig TouchButtonFactory__m_setList_1__pO__xBasicArrayList i64 i64 -> i64
+fn TouchButtonFactory__m_setList_1__pO__xBasicArrayList (this p_list)
     returning i64
     let this = (jI this)
     let p_list = (jI p_list)

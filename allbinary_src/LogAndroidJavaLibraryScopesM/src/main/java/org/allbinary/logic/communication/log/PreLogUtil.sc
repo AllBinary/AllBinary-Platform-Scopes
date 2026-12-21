@@ -94,7 +94,7 @@ fn PreLogUtil__s_putOE_4__pSOSO (p_specialMessage p_anyType p_functionName p_exc
     if (jt (jb ((deref l_actualClassName) != 0:i64)))
         l_className = (deref l_actualClassName)
         _;
-    local l_message : i64 = (jm_get_4__hSSSO (LogFormatUtil__s_getInstance_0) (deref l_className) (deref l_functionName) (deref l_specialMessage) (deref l_exception))
+    local l_message : i64 = (jm_get_4__hSSSO__xString_String_String_Any (LogFormatUtil__s_getInstance_0) (deref l_className) (deref l_functionName) (deref l_specialMessage) (deref l_exception))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_i_2__hSS (jgetf_Log (android__sget_util)) (PreLogUtil__sget_LABEL) (deref l_message))
@@ -127,7 +127,7 @@ fn PreLogUtil__s_putSE_4__pSSSO (p_specialMessage p_className p_functionName p_e
     local l_className : i64 = p_className
     local l_functionName : i64 = p_functionName
     local l_exception : i64 = p_exception
-    local l_message : i64 = (jm_get_4__hSSSO (LogFormatUtil__s_getInstance_0) (deref l_className) (deref l_functionName) (deref l_specialMessage) (deref l_exception))
+    local l_message : i64 = (jm_get_4__hSSSO__xString_String_String_Any (LogFormatUtil__s_getInstance_0) (deref l_className) (deref l_functionName) (deref l_specialMessage) (deref l_exception))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_i_2__hSS (jgetf_Log (android__sget_util)) (deref l_className) (deref l_message))

@@ -50,17 +50,17 @@ fn IncludeFileExtensionsBooleanFileVisitor__new_1 (p_filterStringBasicArrayList)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig IncludeFileExtensionsBooleanFileVisitor__m_visit_1__pO i64 i64 -> i64
-fn IncludeFileExtensionsBooleanFileVisitor__m_visit_1__pO (this p_file)
+# jsig IncludeFileExtensionsBooleanFileVisitor__m_visit_1__pO__xAbFile i64 i64 -> i64
+fn IncludeFileExtensionsBooleanFileVisitor__m_visit_1__pO__xAbFile (this p_file)
     returning i64
     let this = (jI this)
     let p_file = (jI p_file)
     local l_file : i64 = p_file
     if (jt (jb ((jm_size_0 (jm_getFilterStringBasicArrayList_0 this)) == 0:i64)))
         return 0:i64
-    return (BooleanFileVisitor__m_visit_1__hO this (deref l_file))
-# jsig IncludeFileExtensionsBooleanFileVisitor__m_visit_2__pOS i64 i64 i64 -> i64
-fn IncludeFileExtensionsBooleanFileVisitor__m_visit_2__pOS (this p_file p_fileNameString)
+    return (BooleanFileVisitor__m_visit_1__hO__xAbFile this (deref l_file))
+# jsig IncludeFileExtensionsBooleanFileVisitor__m_visit_2__pOS__xAbFile_String i64 i64 i64 -> i64
+fn IncludeFileExtensionsBooleanFileVisitor__m_visit_2__pOS__xAbFile_String (this p_file p_fileNameString)
     returning i64
     let this = (jI this)
     let p_file = (jI p_file)

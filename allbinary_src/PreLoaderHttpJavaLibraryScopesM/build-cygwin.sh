@@ -13,7 +13,7 @@
 # undeclared name fails at expansion, static-typify types every function), prints "Scopes program loaded" and runs
 # jr_runInits (JIT): every file init and every static initializer. A Java exception one leaves is reported and reset by the
 # program ("Scopes static initializer X__clinit left exception E (reset)"). The run (stdout and stderr apart, CR stripped,
-# SCOPES_RUN_TIMEOUT seconds, default 1800, no retry) must exit 0 with nothing on stderr that names an error, no scopes/LLVM
+# SCOPES_RUN_TIMEOUT seconds, default 1800, no retry) must exit 0 with nothing on stderr that names an error (a line that is exactly a Java throwable is program output), no scopes/LLVM
 # error line on stdout, the loaded line, and its last two non-empty stdout lines exactly "Scopes check key: <the key of this
 # generation>" and "Scopes static initializers run: N (K left an exception)" with N = the to-run count and K = the number of
 # reset lines. Anything else (a scopes error, an LLVM error, a crash, System.exit in an initializer, a timeout, a missing or
@@ -126,7 +126,8 @@ short_tree="$(mktemp -d /tmp/scopesXXXXXX)"
 trap 'rm -rf "$short_tree"' EXIT
 cp -R "$tree/." "$short_tree/"
 cd "$short_tree" || exit 1
-java "$generator" . jprogram.sc "" run > generator.out 2>&1
+# Scopes integration s2: the generator JVM stays under the 4 GB per process limit (default heap is a quarter of the memory)
+java -Xmx3g "$generator" . jprogram.sc "" run > generator.out 2>&1
 generator_status=$?
 tr -d '\r' < generator.out > generator.lf
 grep -v -E '^Scopes program: (same name interface|a class of another package)' generator.lf | head -200
@@ -164,9 +165,14 @@ if [ -s run.errlf ]; then
     head -20 run.errlf
 fi
 # A scopes error (its messages start with "error:" or name a source position with "error"), an LLVM error, or any error
-# word on stderr fails the run even with exit status 0 (program text on stdout is free)
+# word on stderr fails the run even with exit status 0 (program text on stdout is free). Scopes integration s2: a stderr line
+# that is exactly a Java throwable the converted program prints (System.err / printStackTrace: "java.lang.NullPointerException"
+# or "java.io.IOException: message") is program output, a Java throwable, not a Scopes error; every other stderr line is checked.
+java_throwable_line='^(java|javax|org|com)\.[A-Za-z0-9_$.]*(Exception|Error|Throwable)(: .*)?$'
 run_errors_out="$(grep -c -E '^error: |^LLVM ERROR|^[^ ]+:[0-9]+:[0-9]+: (error|while )|^Assertion failed|^Traceback' run.lf)"
-run_errors_err="$(grep -c -i -E 'error|exception|abort|assert|fault|traceback' run.errlf)"
+run_errors_err="$(grep -v -E "$java_throwable_line" run.errlf | grep -c -i -E 'error|exception|abort|assert|fault|traceback')"
+java_throwable_err="$(grep -c -E "$java_throwable_line" run.errlf)"
+[ "$java_throwable_err" != "0" ] && echo "Scopes run stderr Java throwable lines (program output): $java_throwable_err"
 run_errors=$((run_errors_out + run_errors_err))
 loaded_lines="$(grep -c -x -F "$loaded" run.lf)"
 last_two="$(grep -v -E '^[[:space:]]*$' run.lf | tail -2)"

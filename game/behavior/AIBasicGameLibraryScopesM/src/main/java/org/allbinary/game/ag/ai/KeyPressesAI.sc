@@ -50,20 +50,20 @@ fn KeyPressesAI__init_3 (this p_hashtable p_ownerLayerInterface p_gameInput)
     (KeyPressesAI__uset_keys this (jr_newArray (jm_size_0 (deref l_hashtable))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_objectArray : i64 = (jm_getKeysAsArray_1__hO (HashtableUtil__s_getInstance_0) (deref l_hashtable))
+    local l_objectArray : i64 = (jm_getKeysAsArray_1__hO__xABHashtable (HashtableUtil__s_getInstance_0) (deref l_hashtable))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_size : i64 = (jr_alen (deref l_objectArray))
     local l_index : i64 = 0:i64
-    local jfirst_N71134 : bool = true
+    local jfirst_N71198 : bool = true
     loop ()
-        if (not (deref jfirst_N71134))
+        if (not (deref jfirst_N71198))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N71134 = false
+        jfirst_N71198 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
-        (jr_aset (KeyPressesAI__uget_keys this) (deref l_index) (jm_get_1__hO (deref l_hashtable) (jr_aget (deref l_objectArray) (deref l_index))))
+        (jr_aset (KeyPressesAI__uget_keys this) (deref l_index) (jm_get_1__hO__xAny (deref l_hashtable) (jr_aget (deref l_objectArray) (deref l_index))))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
@@ -82,20 +82,20 @@ fn KeyPressesAI__new_3 (p_hashtable p_ownerLayerInterface p_gameInput)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig KeyPressesAI__m_processAI_1__pO i64 i64 -> i64
-fn KeyPressesAI__m_processAI_1__pO (this p_allBinaryLayerManager)
+# jsig KeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn KeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager (this p_allBinaryLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)
     local l_allBinaryLayerManager : i64 = p_allBinaryLayerManager
     if (jt (KeyPressesAI__uget_on this))
         local l_index : i64 = 0:i64
-        local jfirst_N71417 : bool = true
+        local jfirst_N71481 : bool = true
         loop ()
-            if (not (deref jfirst_N71417))
+            if (not (deref jfirst_N71481))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N71417 = false
+            jfirst_N71481 = false
             if (not (jt (jb ((deref l_index) < (jr_alen (KeyPressesAI__uget_keys this))))))
                 break;
             (BasicAI__m_processKeyAI_1__hI this (jm_intValue_0 (jr_aget (KeyPressesAI__uget_keys this) (deref l_index))))

@@ -93,7 +93,7 @@ fn PaymentGatewayHelper__m_insert_0 (this)
         (jm_setStoreName_1__hS (deref l_paymentGatewayInterface) (jm_getStoreName_0 (PaymentGatewayHelper__uget_weblisketSession this)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_add_1__hO (PaymentGatewayEntityFactory__s_getInstance_0) (deref l_paymentGatewayInterface))
+        (jm_add_1__hO__xPaymentGatewayInterface (PaymentGatewayEntityFactory__s_getInstance_0) (deref l_paymentGatewayInterface))
         if ((deref jexc) != 0:i64)
             break;
         local l_success : i64 = (jr_str "Successfully Added New Payment Gateway")
@@ -147,7 +147,7 @@ fn PaymentGatewayHelper__m_update_0 (this)
             if ((deref jexc) != 0:i64)
                 break;
             _;
-        (jm_update_1__hO (PaymentGatewayEntityFactory__s_getInstance_0) (deref l_paymentGatewayInterface))
+        (jm_update_1__hO__xPaymentGatewayInterface (PaymentGatewayEntityFactory__s_getInstance_0) (deref l_paymentGatewayInterface))
         if ((deref jexc) != 0:i64)
             break;
         local l_success : i64 = (jr_str "Successfully Updated Payment Gateway information")

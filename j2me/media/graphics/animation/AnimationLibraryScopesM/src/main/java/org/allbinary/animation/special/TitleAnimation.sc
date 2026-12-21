@@ -140,8 +140,8 @@ fn TitleAnimation__m_isComplete_0 (this)
         return 0:i64
     else
         return 1:i64
-# jsig TitleAnimation__m_setSequence_1__pA i64 i64 -> i64
-fn TitleAnimation__m_setSequence_1__pA (this p_sequence)
+# jsig TitleAnimation__m_setSequence_1__pA__xintA i64 i64 -> i64
+fn TitleAnimation__m_setSequence_1__pA__xintA (this p_sequence)
     returning i64
     let this = (jI this)
     let p_sequence = (jI p_sequence)
@@ -226,8 +226,8 @@ fn TitleAnimation__m_previousFrame_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig TitleAnimation__m_paintFrameXY_4__pOIII i64 i64 i64 i64 i64 -> i64
-fn TitleAnimation__m_paintFrameXY_4__pOIII (this p_graphics p_frame p_x p_y)
+# jsig TitleAnimation__m_paintFrameXY_4__pOIII__xGraphics_int_int_int i64 i64 i64 i64 i64 -> i64
+fn TitleAnimation__m_paintFrameXY_4__pOIII__xGraphics_int_int_int (this p_graphics p_frame p_x p_y)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -241,12 +241,12 @@ fn TitleAnimation__m_paintFrameXY_4__pOIII (this p_graphics p_frame p_x p_y)
     (jm_setFrame_1__hI this (deref l_frame))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paintXY_3__hOII this (deref l_graphics) (deref l_x) (deref l_y))
+    (jm_paintXY_3__hOII__xGraphics_int_int this (deref l_graphics) (deref l_x) (deref l_y))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig TitleAnimation__m_paintXY_3__pOII i64 i64 i64 i64 -> i64
-fn TitleAnimation__m_paintXY_3__pOII (this p_graphics p_ax p_ay)
+# jsig TitleAnimation__m_paintXY_3__pOII__xGraphics_int_int i64 i64 i64 i64 -> i64
+fn TitleAnimation__m_paintXY_3__pOII__xGraphics_int_int (this p_graphics p_ax p_ay)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -283,7 +283,7 @@ fn TitleAnimation__m_paintXY_3__pOII (this p_graphics p_ax p_ay)
             if ((deref jexc) != 0:i64)
                 break;
             _;
-        (jm_paintXY_3__hOII (jr_aget (TitleAnimation__uget_animationInterfaceArray this) (deref l_index)) (deref l_graphics) (deref l_deltaX) (deref l_deltaY))
+        (jm_paintXY_3__hOII__xGraphics_int_int (jr_aget (TitleAnimation__uget_animationInterfaceArray this) (deref l_index)) (deref l_graphics) (deref l_deltaX) (deref l_deltaY))
         if ((deref jexc) != 0:i64)
             break;
         repeat;

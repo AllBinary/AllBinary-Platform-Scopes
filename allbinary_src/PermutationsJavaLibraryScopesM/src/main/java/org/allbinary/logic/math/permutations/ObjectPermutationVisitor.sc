@@ -41,8 +41,8 @@ fn ObjectPermutationVisitor__new_1 (p_data)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ObjectPermutationVisitor__m_visit_1__pO i64 i64 -> i64
-fn ObjectPermutationVisitor__m_visit_1__pO (this p_anyType)
+# jsig ObjectPermutationVisitor__m_visit_1__pO__xAny i64 i64 -> i64
+fn ObjectPermutationVisitor__m_visit_1__pO__xAny (this p_anyType)
     returning i64
     let this = (jI this)
     let p_anyType = (jI p_anyType)
@@ -54,8 +54,8 @@ fn ObjectPermutationVisitor__m_visit_1__pO (this p_anyType)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))
-# jsig ObjectPermutationVisitor__m_print_1__pA i64 i64 -> i64
-fn ObjectPermutationVisitor__m_print_1__pA (this p_data)
+# jsig ObjectPermutationVisitor__m_print_1__pA__xAnyA i64 i64 -> i64
+fn ObjectPermutationVisitor__m_print_1__pA__xAnyA (this p_data)
     returning i64
     let this = (jI this)
     let p_data = (jI p_data)
@@ -63,12 +63,12 @@ fn ObjectPermutationVisitor__m_print_1__pA (this p_data)
     local l_stringBuilder : i64 = (StringMaker__new_0)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_print_2__hAO this (deref l_data) (deref l_stringBuilder))
+    (jm_print_2__hAO__xAnyA_StringMaker this (deref l_data) (deref l_stringBuilder))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ObjectPermutationVisitor__m_print_2__pAO i64 i64 i64 -> i64
-fn ObjectPermutationVisitor__m_print_2__pAO (this p_data p_stringBuilder)
+# jsig ObjectPermutationVisitor__m_print_2__pAO__xAnyA_StringMaker i64 i64 i64 -> i64
+fn ObjectPermutationVisitor__m_print_2__pAO__xAnyA_StringMaker (this p_data p_stringBuilder)
     returning i64
     let this = (jI this)
     let p_data = (jI p_data)

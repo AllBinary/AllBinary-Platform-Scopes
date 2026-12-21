@@ -66,13 +66,13 @@ fn NullRTSGameLayerPositionFinder__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig NullRTSGameLayerPositionFinder__m_getLayerInterface_1__pO i64 i64 -> i64
-fn NullRTSGameLayerPositionFinder__m_getLayerInterface_1__pO (this p_geographicMapCellPosition)
+# jsig NullRTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition i64 i64 -> i64
+fn NullRTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition (this p_geographicMapCellPosition)
     returning i64
     let this = (jI this)
     let p_geographicMapCellPosition = (jI p_geographicMapCellPosition)
     local l_geographicMapCellPosition : i64 = p_geographicMapCellPosition
-    local l_layerInterface : i64 = (jm_getLayerInterface_1__hO (DropCellPositionHistory__s_getInstance_0) (deref l_geographicMapCellPosition))
+    local l_layerInterface : i64 = (jm_getLayerInterface_1__hO__xGeographicMapCellPosition (DropCellPositionHistory__s_getInstance_0) (deref l_geographicMapCellPosition))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref l_layerInterface)

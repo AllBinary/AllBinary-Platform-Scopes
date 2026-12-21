@@ -37,10 +37,10 @@ fn SpecialItemsTag__init_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (SpecialItemsTag__initFields this)
-    (jm_setTagHelperFactory_1__hO this (SpecialItemsHelperFactory__new_0))
+    (jm_setTagHelperFactory_1__hO__xSpecialItemsHelperFactory this (SpecialItemsHelperFactory__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setTagRequestHelperFactory_1__hO this (SpecialItemsRequestHelperFactory__new_0))
+    (jm_setTagRequestHelperFactory_1__hO__xSpecialItemsRequestHelperFactory this (SpecialItemsRequestHelperFactory__new_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

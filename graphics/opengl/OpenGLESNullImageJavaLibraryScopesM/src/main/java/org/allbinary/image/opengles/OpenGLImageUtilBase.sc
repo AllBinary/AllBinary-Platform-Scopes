@@ -46,8 +46,8 @@ fn OpenGLImageUtilBase__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig OpenGLImageUtilBase__m_paint_3__pOOI i64 i64 i64 i64 -> i64
-fn OpenGLImageUtilBase__m_paint_3__pOOI (this p_alphaBitmap p_originalBitmap p_index)
+# jsig OpenGLImageUtilBase__m_paint_3__pOOI__xOpenGLBitmap_OpenGLBitmap_int i64 i64 i64 i64 -> i64
+fn OpenGLImageUtilBase__m_paint_3__pOOI__xOpenGLBitmap_OpenGLBitmap_int (this p_alphaBitmap p_originalBitmap p_index)
     returning i64
     let this = (jI this)
     let p_alphaBitmap = (jI p_alphaBitmap)
@@ -60,8 +60,8 @@ fn OpenGLImageUtilBase__m_paint_3__pOOI (this p_alphaBitmap p_originalBitmap p_i
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OpenGLImageUtilBase__m_paint_4__pOOIO i64 i64 i64 i64 i64 -> i64
-fn OpenGLImageUtilBase__m_paint_4__pOOIO (this p_colorBitmap p_originalBitmap p_alpha p_basicColor)
+# jsig OpenGLImageUtilBase__m_paint_4__pOOIO__xOpenGLBitmap_OpenGLBitmap_int_BasicColor i64 i64 i64 i64 i64 -> i64
+fn OpenGLImageUtilBase__m_paint_4__pOOIO__xOpenGLBitmap_OpenGLBitmap_int_BasicColor (this p_colorBitmap p_originalBitmap p_alpha p_basicColor)
     returning i64
     let this = (jI this)
     let p_colorBitmap = (jI p_colorBitmap)
@@ -86,8 +86,8 @@ fn OpenGLImageUtilBase__m_createImage_1__pS (this p_name)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OpenGLImageUtilBase__m_createImageFromInputStream_1__pO i64 i64 -> i64
-fn OpenGLImageUtilBase__m_createImageFromInputStream_1__pO (this p_inputStream)
+# jsig OpenGLImageUtilBase__m_createImageFromInputStream_1__pO__xInputStream i64 i64 -> i64
+fn OpenGLImageUtilBase__m_createImageFromInputStream_1__pO__xInputStream (this p_inputStream)
     returning i64
     let this = (jI this)
     let p_inputStream = (jI p_inputStream)

@@ -218,7 +218,7 @@ fn StoreFront__init_b_1 (this p_hashMap)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (StoreFront__initFields this)
-    (jm_getFormData_1__hO this (deref l_hashMap))
+    (jm_getFormData_1__hO__xHashMap this (deref l_hashMap))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_domDocumentString : i64 = (jm_get_1__hS (deref l_hashMap) (jgetf_CONFIGURATION (StoreFrontData__s_getInstance_0)))
@@ -228,7 +228,7 @@ fn StoreFront__init_b_1 (this p_hashMap)
         local l_document : i64 = (DomDocumentHelper__s_create_1__hS (deref l_domDocumentString))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_setContextConfigurationInterface_1__hU this (jm_getInstance_1__hO (ContextConfigurationInterfaceFactory__s_getInstance_0) (deref l_document)))
+        (jm_setContextConfigurationInterface_1__hU this (jm_getInstance_1__hO__xDocument (ContextConfigurationInterfaceFactory__s_getInstance_0) (deref l_document)))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -253,17 +253,17 @@ fn StoreFront__m_isColumn_1__pS (this p_columnName)
         return 1:i64
     else
         return 0:i64
-# jsig StoreFront__m_createPath_2__pSO i64 i64 i64 -> i64
-fn StoreFront__m_createPath_2__pSO (this p_key p_hashMap)
+# jsig StoreFront__m_createPath_2__pSO__xString_HashMap i64 i64 i64 -> i64
+fn StoreFront__m_createPath_2__pSO__xString_HashMap (this p_key p_hashMap)
     returning i64
     let this = (jI this)
     let p_key = (jI p_key)
     let p_hashMap = (jI p_hashMap)
     local l_key : i64 = p_key
     local l_hashMap : i64 = p_hashMap
-    return (AbPath__new_2 (jm_create_3__hSSO this (StoreFront__uget_EMPTY_STRING this) (deref l_key) (deref l_hashMap)) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)))
-# jsig StoreFront__m_createPath_3__pSSO i64 i64 i64 i64 -> i64
-fn StoreFront__m_createPath_3__pSSO (this p_append p_key p_hashMap)
+    return (AbPath__new_2 (jm_create_3__hSSO__xString_String_HashMap this (StoreFront__uget_EMPTY_STRING this) (deref l_key) (deref l_hashMap)) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)))
+# jsig StoreFront__m_createPath_3__pSSO__xString_String_HashMap i64 i64 i64 i64 -> i64
+fn StoreFront__m_createPath_3__pSSO__xString_String_HashMap (this p_append p_key p_hashMap)
     returning i64
     let this = (jI this)
     let p_append = (jI p_append)
@@ -272,18 +272,18 @@ fn StoreFront__m_createPath_3__pSSO (this p_append p_key p_hashMap)
     local l_append : i64 = p_append
     local l_key : i64 = p_key
     local l_hashMap : i64 = p_hashMap
-    return (AbPath__new_2 (jm_create_3__hSSO this (deref l_append) (deref l_key) (deref l_hashMap)) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)))
-# jsig StoreFront__m_get_2__pSO i64 i64 i64 -> i64
-fn StoreFront__m_get_2__pSO (this p_key p_hashMap)
+    return (AbPath__new_2 (jm_create_3__hSSO__xString_String_HashMap this (deref l_append) (deref l_key) (deref l_hashMap)) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)))
+# jsig StoreFront__m_get_2__pSO__xString_HashMap i64 i64 i64 -> i64
+fn StoreFront__m_get_2__pSO__xString_HashMap (this p_key p_hashMap)
     returning i64
     let this = (jI this)
     let p_key = (jI p_key)
     let p_hashMap = (jI p_hashMap)
     local l_key : i64 = p_key
     local l_hashMap : i64 = p_hashMap
-    return (jm_create_3__hSSO this (StoreFront__uget_EMPTY_STRING this) (deref l_key) (deref l_hashMap))
-# jsig StoreFront__m_create_3__pSSO i64 i64 i64 i64 -> i64
-fn StoreFront__m_create_3__pSSO (this p_append p_key p_hashMap)
+    return (jm_create_3__hSSO__xString_String_HashMap this (StoreFront__uget_EMPTY_STRING this) (deref l_key) (deref l_hashMap))
+# jsig StoreFront__m_create_3__pSSO__xString_String_HashMap i64 i64 i64 i64 -> i64
+fn StoreFront__m_create_3__pSSO__xString_String_HashMap (this p_append p_key p_hashMap)
     returning i64
     let this = (jI this)
     let p_append = (jI p_append)
@@ -302,8 +302,8 @@ fn StoreFront__m_create_3__pSSO (this p_append p_key p_hashMap)
             return (jr_concat (jr_strOf (jm_get_1__hS (deref l_hashMap) (deref l_path))) (deref l_append))
         else
             return (deref l_path)
-# jsig StoreFront__m_getFormData_1__pO i64 i64 -> i64
-fn StoreFront__m_getFormData_1__pO (this p_storeHashMap)
+# jsig StoreFront__m_getFormData_1__pO__xHashMap i64 i64 -> i64
+fn StoreFront__m_getFormData_1__pO__xHashMap (this p_storeHashMap)
     returning i64
     let this = (jI this)
     let p_storeHashMap = (jI p_storeHashMap)
@@ -320,34 +320,34 @@ fn StoreFront__m_getFormData_1__pO (this p_storeHashMap)
     (StoreFront__uset_homeHostName this (jm_get_1__hS (deref l_storeHashMap) (jgetf_HOMEHOSTNAME (deref l_storeFrontData))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (StoreFront__uset_homeHostNamePath this (jm_createPath_2__hSO this (jgetf_HOMEHOSTNAMEPATH (deref l_storeFrontData)) (deref l_storeHashMap)))
+    (StoreFront__uset_homeHostNamePath this (jm_createPath_2__hSO__xString_HashMap this (jgetf_HOMEHOSTNAMEPATH (deref l_storeFrontData)) (deref l_storeHashMap)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (StoreFront__uset_hostName this (jm_get_1__hS (deref l_storeHashMap) (jgetf_HOSTNAME (deref l_storeFrontData))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (StoreFront__uset_hostNamePath this (jm_createPath_2__hSO this (jgetf_HOSTNAMEPATH (deref l_storeFrontData)) (deref l_storeHashMap)))
+    (StoreFront__uset_hostNamePath this (jm_createPath_2__hSO__xString_HashMap this (jgetf_HOSTNAMEPATH (deref l_storeFrontData)) (deref l_storeHashMap)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (StoreFront__uset_testHomeHostName this (jm_get_1__hS (deref l_storeHashMap) (jgetf_TESTHOMEHOSTNAME (deref l_storeFrontData))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (StoreFront__uset_testHomeHostNamePath this (jm_createPath_2__hSO this (jgetf_TESTHOMEHOSTNAMEPATH (deref l_storeFrontData)) (deref l_storeHashMap)))
+    (StoreFront__uset_testHomeHostNamePath this (jm_createPath_2__hSO__xString_HashMap this (jgetf_TESTHOMEHOSTNAMEPATH (deref l_storeFrontData)) (deref l_storeHashMap)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (StoreFront__uset_testHostName this (jm_get_1__hS (deref l_storeHashMap) (jgetf_TESTHOSTNAME (deref l_storeFrontData))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (StoreFront__uset_testHostNamePath this (jm_createPath_2__hSO this (jgetf_TESTHOSTNAMEPATH (deref l_storeFrontData)) (deref l_storeHashMap)))
+    (StoreFront__uset_testHostNamePath this (jm_createPath_2__hSO__xString_HashMap this (jgetf_TESTHOSTNAMEPATH (deref l_storeFrontData)) (deref l_storeHashMap)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (StoreFront__uset_imagePath this (jm_createPath_3__hSSO this (StoreFront__sget_RESOURCES) (jgetf_IMAGEPATH (deref l_storeFrontData)) (deref l_storeHashMap)))
+    (StoreFront__uset_imagePath this (jm_createPath_3__hSSO__xString_String_HashMap this (StoreFront__sget_RESOURCES) (jgetf_IMAGEPATH (deref l_storeFrontData)) (deref l_storeHashMap)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (StoreFront__uset_staticPath this (jm_createPath_3__hSSO this (jr_concat (jr_str " Products") (jgetf_SEPARATOR (AbPathData__s_getInstance_0))) (jgetf_STATICPATH (deref l_storeFrontData)) (deref l_storeHashMap)))
+    (StoreFront__uset_staticPath this (jm_createPath_3__hSSO__xString_String_HashMap this (jr_concat (jr_str " Products") (jgetf_SEPARATOR (AbPathData__s_getInstance_0))) (jgetf_STATICPATH (deref l_storeFrontData)) (deref l_storeHashMap)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (StoreFront__uset_categoryPath this (jm_createPath_3__hSSO this (StoreFront__sget_RESOURCES) (jgetf_CATEGORYPATH (deref l_storeFrontData)) (deref l_storeHashMap)))
+    (StoreFront__uset_categoryPath this (jm_createPath_3__hSSO__xString_String_HashMap this (StoreFront__sget_RESOURCES) (jgetf_CATEGORYPATH (deref l_storeFrontData)) (deref l_storeHashMap)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (StoreFront__uset_inventoryControl this (jm_get_1__hS (deref l_storeHashMap) (jgetf_INVENTORYCONTROL (deref l_storeFrontData))))
@@ -365,7 +365,7 @@ fn StoreFront__m_getFormData_1__pO (this p_storeHashMap)
     (StoreFront__uset_ftp this (jm_get_1__hS (deref l_storeHashMap) (jgetf_FTP (deref l_storeFrontData))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (StoreFront__uset_ftpPath this (jm_createPath_2__hSO this (jgetf_FTPPATH (deref l_storeFrontData)) (deref l_storeHashMap)))
+    (StoreFront__uset_ftpPath this (jm_createPath_2__hSO__xString_HashMap this (jgetf_FTPPATH (deref l_storeFrontData)) (deref l_storeHashMap)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (StoreFront__uset_ftpUserName this (jm_get_1__hS (deref l_storeHashMap) (jgetf_FTPUSERNAME (deref l_storeFrontData))))
@@ -377,7 +377,7 @@ fn StoreFront__m_getFormData_1__pO (this p_storeHashMap)
     (StoreFront__uset_testFtp this (jm_get_1__hS (deref l_storeHashMap) (jgetf_TESTFTP (deref l_storeFrontData))))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (StoreFront__uset_testFtpPath this (jm_createPath_2__hSO this (jgetf_TESTFTPPATH (deref l_storeFrontData)) (deref l_storeHashMap)))
+    (StoreFront__uset_testFtpPath this (jm_createPath_2__hSO__xString_HashMap this (jgetf_TESTFTPPATH (deref l_storeFrontData)) (deref l_storeHashMap)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (StoreFront__uset_testFtpUserName this (jm_get_1__hS (deref l_storeHashMap) (jgetf_TESTFTPUSERNAME (deref l_storeFrontData))))
@@ -855,7 +855,7 @@ fn StoreFront__m_getSubStores_0 (this)
         local l_tokenizer : i64 = (Tokenizer__new_1 (jgetf_SEMICOLON (CommonSeps__s_getInstance_0)))
         if ((deref jexc) != 0:i64)
             break;
-        local l_subStoreVector : i64 = (jm_getTokensFromString_2__hSO (deref l_tokenizer) (StoreFront__uget_subStores this) (BasicArrayListD__new_0))
+        local l_subStoreVector : i64 = (jm_getTokensFromString_2__hSO__xString_BasicArrayListD (deref l_tokenizer) (StoreFront__uget_subStores this) (BasicArrayListD__new_0))
         if ((deref jexc) != 0:i64)
             break;
         return (deref l_subStoreVector)
@@ -1178,11 +1178,11 @@ fn StoreFront__m_createDirectories_0 (this)
     local l_storeAbPath : i64 = (AbPath__new_2 (jr_concat (URLGLOBALS__s_getWebappPath_0) (jr_strOf (jm_getCurrentHomeHostNamePath_0 this))) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    if (jt (jnot (jm_create_1__hO (StoreFront__uget_directory this) (deref l_storeAbPath))))
+    if (jt (jnot (jm_create_1__hO__xAbPath (StoreFront__uget_directory this) (deref l_storeAbPath))))
         return 0:i64
-    if (jt (jnot (jm_create_1__hO (StoreFront__uget_directory this) (AbPath__new_2 (jladd (deref l_storeAbPath) (jm_getCategoryPath_0 this)) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))))))
+    if (jt (jnot (jm_create_1__hO__xAbPath (StoreFront__uget_directory this) (AbPath__new_2 (jladd (deref l_storeAbPath) (jm_getCategoryPath_0 this)) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))))))
         return 0:i64
-    if (jt (jnot (jm_create_1__hO (StoreFront__uget_directory this) (AbPath__new_2 (jladd (deref l_storeAbPath) (jm_getStaticPath_0 this)) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))))))
+    if (jt (jnot (jm_create_1__hO__xAbPath (StoreFront__uget_directory this) (AbPath__new_2 (jladd (deref l_storeAbPath) (jm_getStaticPath_0 this)) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0))))))
         return 0:i64
     return 1:i64
 # jsig StoreFront__m_install_2__pII i64 i64 i64 -> i64
@@ -1257,7 +1257,7 @@ fn StoreFront__m_install_2__pII (this p_current p_total)
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jb ((deref l_current) == 0:i64)))
-            if (jt (jnot (jm_create_1__hO (StoreFront__uget_directory this) (deref l_toDirectoryAbPath))))
+            if (jt (jnot (jm_create_1__hO__xAbPath (StoreFront__uget_directory this) (deref l_toDirectoryAbPath))))
                 (jthrow (Exception__new_1 (jr_concat (jr_str "Unable to create store view directory: ") (jm_toString_0 (deref l_toDirectoryAbPath)))))
                 if ((deref jexc) != 0:i64)
                     break;
@@ -1266,38 +1266,38 @@ fn StoreFront__m_install_2__pII (this p_current p_total)
         local l_viewTotal : i64 = (jidiv (ji ((deref l_total) * 85:i64)) 100:i64)
         local l_installTotal : i64 = (jidiv (ji ((deref l_total) * 93:i64)) 100:i64)
         if (jt (jb ((deref l_current) < (deref l_viewTotal))))
-            local l_file : i64 = (AbFile__s_createAbFileFromAbPath_1__hO (deref l_fromSpecialDirectoryAbPath))
+            local l_file : i64 = (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath (deref l_fromSpecialDirectoryAbPath))
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jm_isDirectory_0 (deref l_file)))
                 local l_halfViewTotal : i64 = (jidiv (deref l_viewTotal) 2:i64)
                 if (jt (jb ((deref l_current) < (deref l_halfViewTotal))))
-                    (jm_installViews_4__hOOII this (deref l_fromSpecialDirectoryAbPath) (deref l_toDirectoryAbPath) (deref l_current) (deref l_halfViewTotal))
+                    (jm_installViews_4__hOOII__xAbPath_AbPath_int_int this (deref l_fromSpecialDirectoryAbPath) (deref l_toDirectoryAbPath) (deref l_current) (deref l_halfViewTotal))
                     if ((deref jexc) != 0:i64)
                         break;
                     _;
                 else
                     if (jt (jb ((deref l_current) < (deref l_viewTotal))))
-                        (jm_installViews_4__hOOII this (deref l_fromDirectoryAbPath) (deref l_toDirectoryAbPath) (ji ((deref l_current) - (deref l_halfViewTotal))) (ji ((deref l_viewTotal) - (deref l_halfViewTotal))))
+                        (jm_installViews_4__hOOII__xAbPath_AbPath_int_int this (deref l_fromDirectoryAbPath) (deref l_toDirectoryAbPath) (ji ((deref l_current) - (deref l_halfViewTotal))) (ji ((deref l_viewTotal) - (deref l_halfViewTotal))))
                         if ((deref jexc) != 0:i64)
                             break;
                         _;
                     _;
                 _;
             else
-                (jm_installViews_4__hOOII this (deref l_fromDirectoryAbPath) (deref l_toDirectoryAbPath) (deref l_current) (deref l_viewTotal))
+                (jm_installViews_4__hOOII__xAbPath_AbPath_int_int this (deref l_fromDirectoryAbPath) (deref l_toDirectoryAbPath) (deref l_current) (deref l_viewTotal))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
             _;
         else
             if (jt (jb ((deref l_current) < (deref l_installTotal))))
-                (jm_installResources_3__hOII this (deref l_fromDirectoryAbPath) (ji ((deref l_current) - (deref l_viewTotal))) (ji ((deref l_installTotal) - (deref l_viewTotal))))
+                (jm_installResources_3__hOII__xAbPath_int_int this (deref l_fromDirectoryAbPath) (ji ((deref l_current) - (deref l_viewTotal))) (ji ((deref l_installTotal) - (deref l_viewTotal))))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
             else
-                (jm_installMedia_3__hOII this (deref l_fromDirectoryAbPath) (ji ((deref l_current) - (deref l_installTotal))) (ji ((deref l_total) - (deref l_installTotal))))
+                (jm_installMedia_3__hOII__xAbPath_int_int this (deref l_fromDirectoryAbPath) (ji ((deref l_current) - (deref l_installTotal))) (ji ((deref l_total) - (deref l_installTotal))))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
@@ -1318,8 +1318,8 @@ fn StoreFront__m_install_2__pII (this p_current p_total)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig StoreFront__m_installViews_4__pOOII i64 i64 i64 i64 i64 -> i64
-fn StoreFront__m_installViews_4__pOOII (this p_fromDirectoryAbPath p_toDirectoryAbPath p_current p_total)
+# jsig StoreFront__m_installViews_4__pOOII__xAbPath_AbPath_int_int i64 i64 i64 i64 i64 -> i64
+fn StoreFront__m_installViews_4__pOOII__xAbPath_AbPath_int_int (this p_fromDirectoryAbPath p_toDirectoryAbPath p_current p_total)
     returning i64
     let this = (jI this)
     let p_fromDirectoryAbPath = (jI p_fromDirectoryAbPath)
@@ -1330,12 +1330,12 @@ fn StoreFront__m_installViews_4__pOOII (this p_fromDirectoryAbPath p_toDirectory
     local l_toDirectoryAbPath : i64 = p_toDirectoryAbPath
     local l_current : i64 = p_current
     local l_total : i64 = p_total
-    (jm_copyDirectoryPortion_6__hOOZZII (FileUtil__s_getInstance_0) (deref l_fromDirectoryAbPath) (deref l_toDirectoryAbPath) 1:i64 0:i64 (deref l_current) (deref l_total))
+    (jm_copyDirectoryPortion_6__hOOZZII__xAbPath_AbPath_boolean_boolean_int_int (FileUtil__s_getInstance_0) (deref l_fromDirectoryAbPath) (deref l_toDirectoryAbPath) 1:i64 0:i64 (deref l_current) (deref l_total))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig StoreFront__m_installResources_3__pOII i64 i64 i64 i64 -> i64
-fn StoreFront__m_installResources_3__pOII (this p_fromDirectoryAbPath p_current p_total)
+# jsig StoreFront__m_installResources_3__pOII__xAbPath_int_int i64 i64 i64 i64 -> i64
+fn StoreFront__m_installResources_3__pOII__xAbPath_int_int (this p_fromDirectoryAbPath p_current p_total)
     returning i64
     let this = (jI this)
     let p_fromDirectoryAbPath = (jI p_fromDirectoryAbPath)
@@ -1380,12 +1380,12 @@ fn StoreFront__m_installResources_3__pOII (this p_fromDirectoryAbPath p_current 
     local l_categoryAbPath : i64 = (AbPath__new_2 (jm_toString_0 (deref l_stringBuffer)) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_copyDirectoryPortion_6__hOOZZII (FileUtil__s_getInstance_0) (deref l_installCategoryAbPath) (deref l_categoryAbPath) 1:i64 0:i64 (deref l_current) (deref l_total))
+    (jm_copyDirectoryPortion_6__hOOZZII__xAbPath_AbPath_boolean_boolean_int_int (FileUtil__s_getInstance_0) (deref l_installCategoryAbPath) (deref l_categoryAbPath) 1:i64 0:i64 (deref l_current) (deref l_total))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig StoreFront__m_installMedia_3__pOII i64 i64 i64 i64 -> i64
-fn StoreFront__m_installMedia_3__pOII (this p_fromDirectoryAbPath p_current p_total)
+# jsig StoreFront__m_installMedia_3__pOII__xAbPath_int_int i64 i64 i64 i64 -> i64
+fn StoreFront__m_installMedia_3__pOII__xAbPath_int_int (this p_fromDirectoryAbPath p_current p_total)
     returning i64
     let this = (jI this)
     let p_fromDirectoryAbPath = (jI p_fromDirectoryAbPath)
@@ -1418,7 +1418,7 @@ fn StoreFront__m_installMedia_3__pOII (this p_fromDirectoryAbPath p_current p_to
     local l_storeAbPath : i64 = (AbPath__new_2 (jr_concat (URLGLOBALS__s_getWebappPath_0) (jr_strOf (jm_getCurrentHomeHostNamePath_0 this))) (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_copyDirectoryPortion_6__hOOZZII (FileUtil__s_getInstance_0) (deref l_viewStoreImagesDirectoryAbPath) (deref l_storeAbPath) 1:i64 0:i64 (deref l_current) (deref l_total))
+    (jm_copyDirectoryPortion_6__hOOZZII__xAbPath_AbPath_boolean_boolean_int_int (FileUtil__s_getInstance_0) (deref l_viewStoreImagesDirectoryAbPath) (deref l_storeAbPath) 1:i64 0:i64 (deref l_current) (deref l_total))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -1628,8 +1628,8 @@ fn StoreFront__m_getContextConfigurationInterface_0 (this)
     returning i64
     let this = (jI this)
     return (StoreFront__uget_contextConfigurationInterface this)
-# jsig StoreFront__m_setContextConfigurationInterface_1__pO i64 i64 -> i64
-fn StoreFront__m_setContextConfigurationInterface_1__pO (this p_contextConfigurationInterface)
+# jsig StoreFront__m_setContextConfigurationInterface_1__pO__xContextConfigurationInterface i64 i64 -> i64
+fn StoreFront__m_setContextConfigurationInterface_1__pO__xContextConfigurationInterface (this p_contextConfigurationInterface)
     returning i64
     let this = (jI this)
     let p_contextConfigurationInterface = (jI p_contextConfigurationInterface)

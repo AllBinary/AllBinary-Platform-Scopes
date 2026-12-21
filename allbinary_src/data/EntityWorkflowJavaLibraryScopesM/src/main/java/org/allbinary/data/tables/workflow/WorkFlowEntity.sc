@@ -66,14 +66,14 @@ fn WorkFlowEntity__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig WorkFlowEntity__m_insert_1__pO i64 i64 -> i64
-fn WorkFlowEntity__m_insert_1__pO (this p_values)
+# jsig WorkFlowEntity__m_insert_1__pO__xBasicArrayList i64 i64 -> i64
+fn WorkFlowEntity__m_insert_1__pO__xBasicArrayList (this p_values)
     returning i64
     let this = (jI this)
     let p_values = (jI p_values)
     local l_values : i64 = p_values
     loop ()
-        (AbSqlBean__m_insert_1__hO this (deref l_values))
+        (AbSqlBean__m_insert_1__hO__xBasicArrayList this (deref l_values))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLLOGGING (LogConfigTypeFactory__s_getInstance_0))))
@@ -112,7 +112,7 @@ fn WorkFlowEntity__m_delete_2__pSS (this p_name p_storeName)
         (jm_put_2__hSS (deref l_keysAndValues) (jgetf_NAME (StoreFrontData__s_getInstance_0)) (deref l_storeName))
         if ((deref jexc) != 0:i64)
             break;
-        (AbSqlBean__m_deleteWhere_1__hO this (deref l_keysAndValues))
+        (AbSqlBean__m_deleteWhere_1__hO__xHashMap this (deref l_keysAndValues))
         if ((deref jexc) != 0:i64)
             break;
         if (jt (jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLLOGGING (LogConfigTypeFactory__s_getInstance_0))))
@@ -151,7 +151,7 @@ fn WorkFlowEntity__m_get_2__pSS (this p_name p_storeName)
         (jm_put_2__hSS (deref l_keysAndValues) (jgetf_NAME (StoreFrontData__s_getInstance_0)) (deref l_storeName))
         if ((deref jexc) != 0:i64)
             break;
-        local l_hashMap : i64 = (AbSqlBean__m_getRow_1__hO this (deref l_keysAndValues))
+        local l_hashMap : i64 = (AbSqlBean__m_getRow_1__hO__xHashMap this (deref l_keysAndValues))
         if ((deref jexc) != 0:i64)
             break;
         return (jm_getInstance_2__hOO (DbWorkFlowFactory__s_getInstance_0) (WorkFlowEntity__uget_abeClientInformation this) (deref l_hashMap))
@@ -200,7 +200,7 @@ fn WorkFlowEntity__m_get_1__pS (this p_storeName)
         (jm_put_2__hSS (deref l_keysAndValues) (jgetf_NAME (StoreFrontData__s_getInstance_0)) (deref l_storeName))
         if ((deref jexc) != 0:i64)
             break;
-        local l_hashMapVector : i64 = (AbSqlBean__m_getRows_1__hO this (deref l_keysAndValues))
+        local l_hashMapVector : i64 = (AbSqlBean__m_getRows_1__hO__xHashMap this (deref l_keysAndValues))
         if ((deref jexc) != 0:i64)
             break;
         local l_size : i64 = (jm_size_0 (deref l_hashMapVector))
@@ -219,7 +219,7 @@ fn WorkFlowEntity__m_get_1__pS (this p_storeName)
             if ((deref jexc) != 0:i64)
                 break;
             if (jt (jb ((deref l_workFlowHashMap) != 0:i64)))
-                (jm_add_1__hU (deref l_workFlowsVector) (jm_getInstance_2__hOO (DbWorkFlowFactory__s_getInstance_0) (WorkFlowEntity__uget_abeClientInformation this) (deref l_workFlowHashMap)))
+                (jm_add_1__hU (deref l_workFlowsVector) (jm_getInstance_2__hOO__xAbeClientInformationInterface_HashMap (DbWorkFlowFactory__s_getInstance_0) (WorkFlowEntity__uget_abeClientInformation this) (deref l_workFlowHashMap)))
                 if ((deref jexc) != 0:i64)
                     break;
                 _;
@@ -239,8 +239,8 @@ fn WorkFlowEntity__m_get_1__pS (this p_storeName)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig WorkFlowEntity__m_update_1__pO i64 i64 -> i64
-fn WorkFlowEntity__m_update_1__pO (this p_updatedValues)
+# jsig WorkFlowEntity__m_update_1__pO__xHashMap i64 i64 -> i64
+fn WorkFlowEntity__m_update_1__pO__xHashMap (this p_updatedValues)
     returning i64
     let this = (jI this)
     let p_updatedValues = (jI p_updatedValues)
@@ -249,13 +249,13 @@ fn WorkFlowEntity__m_update_1__pO (this p_updatedValues)
         local l_wherekeysAndValues : i64 = (jm_createHashMap_0 (StdUtil__s_getInstance_0))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_put_2__hSO (deref l_wherekeysAndValues) (jgetf_NAME (WorkFlowData__s_getInstance_0)) (jm_get_1__hS (deref l_updatedValues) (jgetf_NAME (WorkFlowData__s_getInstance_0))))
+        (jm_put_2__hSO__xString_String (deref l_wherekeysAndValues) (jgetf_NAME (WorkFlowData__s_getInstance_0)) (jm_get_1__hS (deref l_updatedValues) (jgetf_NAME (WorkFlowData__s_getInstance_0))))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_put_2__hSO (deref l_wherekeysAndValues) (jgetf_NAME (StoreFrontData__s_getInstance_0)) (jm_get_1__hS (deref l_updatedValues) (jgetf_NAME (StoreFrontData__s_getInstance_0))))
+        (jm_put_2__hSO__xString_String (deref l_wherekeysAndValues) (jgetf_NAME (StoreFrontData__s_getInstance_0)) (jm_get_1__hS (deref l_updatedValues) (jgetf_NAME (StoreFrontData__s_getInstance_0))))
         if ((deref jexc) != 0:i64)
             break;
-        (AbSqlBean__m_updateWhere_2__hOO this (deref l_wherekeysAndValues) (deref l_updatedValues))
+        (AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap this (deref l_wherekeysAndValues) (deref l_updatedValues))
         if ((deref jexc) != 0:i64)
             break;
         break;

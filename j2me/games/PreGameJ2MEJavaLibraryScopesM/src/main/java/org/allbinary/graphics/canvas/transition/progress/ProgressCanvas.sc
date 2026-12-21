@@ -112,8 +112,8 @@ fn ProgressCanvas__new_3 (p_title p_backgroundBasicColor p_foregroundBasicColor)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig ProgressCanvas__m_updateMeasurement_1__pO i64 i64 -> i64
-fn ProgressCanvas__m_updateMeasurement_1__pO (this p_graphics)
+# jsig ProgressCanvas__m_updateMeasurement_1__pO__xGraphics i64 i64 -> i64
+fn ProgressCanvas__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -128,23 +128,23 @@ fn ProgressCanvas__m_updateMeasurement_1__pO (this p_graphics)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ProgressCanvas__m_init_1__pO i64 i64 -> i64
-fn ProgressCanvas__m_init_1__pO (this p_gameMidlet)
+# jsig ProgressCanvas__m_init_1__pO__xAllBinaryMidlet i64 i64 -> i64
+fn ProgressCanvas__m_init_1__pO__xAllBinaryMidlet (this p_gameMidlet)
     returning i64
     let this = (jI this)
     let p_gameMidlet = (jI p_gameMidlet)
     local l_gameMidlet : i64 = p_gameMidlet
     (ProgressCanvas__uset_allbinaryMidlet this (deref l_gameMidlet))
     return 0:i64
-# jsig ProgressCanvas__m_update_1__pO i64 i64 -> i64
-fn ProgressCanvas__m_update_1__pO (this p_graphics)
+# jsig ProgressCanvas__m_update_1__pO__xGraphics i64 i64 -> i64
+fn ProgressCanvas__m_update_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
     return 0:i64
-# jsig ProgressCanvas__m_initCommands_1__pO i64 i64 -> i64
-fn ProgressCanvas__m_initCommands_1__pO (this p_cmdListener)
+# jsig ProgressCanvas__m_initCommands_1__pO__xCommandListener i64 i64 -> i64
+fn ProgressCanvas__m_initCommands_1__pO__xCommandListener (this p_cmdListener)
     returning i64
     let this = (jI this)
     let p_cmdListener = (jI p_cmdListener)
@@ -340,23 +340,23 @@ fn ProgressCanvas__m_setValue_1__pI (this p_value)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ProgressCanvas__m_paint_1__pO i64 i64 -> i64
-fn ProgressCanvas__m_paint_1__pO (this p_graphics)
+# jsig ProgressCanvas__m_paint_1__pO__xGraphics i64 i64 -> i64
+fn ProgressCanvas__m_paint_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_paint_1__hO (ProgressCanvas__uget_paintable this) (deref l_graphics))
+    (jm_paint_1__hO__xGraphics (ProgressCanvas__uget_paintable this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig ProgressCanvas__m_paint2_1__pO i64 i64 -> i64
-fn ProgressCanvas__m_paint2_1__pO (this p_graphics)
+# jsig ProgressCanvas__m_paint2_1__pO__xGraphics i64 i64 -> i64
+fn ProgressCanvas__m_paint2_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
     local l_graphics : i64 = p_graphics
-    (jm_process_1__hO (ProgressCanvas__uget_myFontProcessor this) (deref l_graphics))
+    (jm_process_1__hO__xGraphics (ProgressCanvas__uget_myFontProcessor this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setColor_1__hI (deref l_graphics) (jm_intValue_0 (ProgressCanvas__uget_backgroundBasicColor this)))
@@ -365,13 +365,13 @@ fn ProgressCanvas__m_paint2_1__pO (this p_graphics)
     (jm_fillRect_4__hIIII (deref l_graphics) 0:i64 0:i64 (jm_getLastWidth_0 (ProgressCanvas__uget_displayInfo this)) (jm_getLastHeight_0 (ProgressCanvas__uget_displayInfo this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_paintXY_3__hOII (ProgressCanvas__uget_gauge this) (deref l_graphics) 0:i64 0:i64)
+    (jm_paintXY_3__hOII__xGraphics_int_int (ProgressCanvas__uget_gauge this) (deref l_graphics) 0:i64 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (ProgressCanvas__uset_hasPainted this 1:i64)
     return 0:i64
-# jsig ProgressCanvas__m_paintThreed_1__pO i64 i64 -> i64
-fn ProgressCanvas__m_paintThreed_1__pO (this p_graphics)
+# jsig ProgressCanvas__m_paintThreed_1__pO__xGraphics i64 i64 -> i64
+fn ProgressCanvas__m_paintThreed_1__pO__xGraphics (this p_graphics)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

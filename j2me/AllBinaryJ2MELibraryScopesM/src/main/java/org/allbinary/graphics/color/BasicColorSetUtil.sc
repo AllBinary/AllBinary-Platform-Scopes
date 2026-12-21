@@ -66,8 +66,8 @@ fn BasicColorSetUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig BasicColorSetUtil__m_setBasicColorP_2__pOO i64 i64 i64 -> i64
-fn BasicColorSetUtil__m_setBasicColorP_2__pOO (this p_graphics p_basicColor)
+# jsig BasicColorSetUtil__m_setBasicColorP_2__pOO__xGraphics_BasicColor i64 i64 i64 -> i64
+fn BasicColorSetUtil__m_setBasicColorP_2__pOO__xGraphics_BasicColor (this p_graphics p_basicColor)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)
@@ -78,8 +78,8 @@ fn BasicColorSetUtil__m_setBasicColorP_2__pOO (this p_graphics p_basicColor)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig BasicColorSetUtil__m_setBasicColorP3_3__pOOI i64 i64 i64 i64 -> i64
-fn BasicColorSetUtil__m_setBasicColorP3_3__pOOI (this p_graphics p_basicColor p_value)
+# jsig BasicColorSetUtil__m_setBasicColorP3_3__pOOI__xGraphics_BasicColor_int i64 i64 i64 i64 -> i64
+fn BasicColorSetUtil__m_setBasicColorP3_3__pOOI__xGraphics_BasicColor_int (this p_graphics p_basicColor p_value)
     returning i64
     let this = (jI this)
     let p_graphics = (jI p_graphics)

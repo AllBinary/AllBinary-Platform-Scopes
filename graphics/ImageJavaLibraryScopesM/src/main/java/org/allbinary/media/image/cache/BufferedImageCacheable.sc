@@ -41,7 +41,7 @@ fn BufferedImageCacheable__init_1 (this p_key)
         return 0:i64
     (BufferedImageCacheable__initFields this)
     (BufferedImageCacheable__uset_key this (deref l_key))
-    (jm_setBufferedImage_1__hO this (BufferedImage__new_3 (jm_getWidth_0 (deref l_key)) (jm_getHeight_0 (deref l_key)) (jm_getType_0 (deref l_key))))
+    (jm_setBufferedImage_1__hO__xBufferedImage this (BufferedImage__new_3 (jm_getWidth_0 (deref l_key)) (jm_getHeight_0 (deref l_key)) (jm_getType_0 (deref l_key))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -65,8 +65,8 @@ fn BufferedImageCacheable__m_getBufferedImage_0 (this)
     returning i64
     let this = (jI this)
     return (BufferedImageCacheable__uget_bufferedImage this)
-# jsig BufferedImageCacheable__m_setBufferedImage_1__pO i64 i64 -> i64
-fn BufferedImageCacheable__m_setBufferedImage_1__pO (this p_bufferedImage)
+# jsig BufferedImageCacheable__m_setBufferedImage_1__pO__xBufferedImage i64 i64 -> i64
+fn BufferedImageCacheable__m_setBufferedImage_1__pO__xBufferedImage (this p_bufferedImage)
     returning i64
     let this = (jI this)
     let p_bufferedImage = (jI p_bufferedImage)

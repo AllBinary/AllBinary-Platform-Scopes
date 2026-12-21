@@ -99,8 +99,8 @@ fn UserEmailEventsConfiguration__m_getEventConfigurationHashMap_0 (this)
     returning i64
     let this = (jI this)
     return (UserEmailEventsConfiguration__uget_emailEventHashMap this)
-# jsig UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO i64 i64 -> i64
-fn UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO (this p_userEmailEventConfigurationInterface)
+# jsig UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO__xUserEmailEventConfigurationInterface i64 i64 -> i64
+fn UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO__xUserEmailEventConfigurationInterface (this p_userEmailEventConfigurationInterface)
     returning i64
     let this = (jI this)
     let p_userEmailEventConfigurationInterface = (jI p_userEmailEventConfigurationInterface)
@@ -110,12 +110,12 @@ fn UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO (this p_
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    (jm_put_2__hSO (UserEmailEventsConfiguration__uget_emailEventHashMap this) (jm_getName_0 (deref l_userEmailEventConfigurationInterface)) (deref l_userEmailEventConfigurationInterface))
+    (jm_put_2__hSO__xString_UserEmailEventConfigurationInterface (UserEmailEventsConfiguration__uget_emailEventHashMap this) (jm_getName_0 (deref l_userEmailEventConfigurationInterface)) (deref l_userEmailEventConfigurationInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig UserEmailEventsConfiguration__m_getEventListener_3__pOOO i64 i64 i64 i64 -> i64
-fn UserEmailEventsConfiguration__m_getEventListener_3__pOOO (this p_abeClientInformation p_userEmailEventNameData p_userInterface)
+# jsig UserEmailEventsConfiguration__m_getEventListener_3__pOOO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface i64 i64 i64 i64 -> i64
+fn UserEmailEventsConfiguration__m_getEventListener_3__pOOO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface (this p_abeClientInformation p_userEmailEventNameData p_userInterface)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -127,5 +127,5 @@ fn UserEmailEventsConfiguration__m_getEventListener_3__pOOO (this p_abeClientInf
     local l_userEmailEventConfigurationInterface : i64 = (jm_get_1__hS (UserEmailEventsConfiguration__uget_emailEventHashMap this) (jm_toString_0 (deref l_userEmailEventNameData)))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    return (UserEmailEventListenerFactory__s_getInstance_3__hOOO (deref l_abeClientInformation) (deref l_userEmailEventConfigurationInterface) (deref l_userInterface))
+    return (UserEmailEventListenerFactory__s_getInstance_3__hOOO__xAbeClientInformationInterface_UserEmailEventConfigurationInterface_UserInterface (deref l_abeClientInformation) (deref l_userEmailEventConfigurationInterface) (deref l_userInterface))
 

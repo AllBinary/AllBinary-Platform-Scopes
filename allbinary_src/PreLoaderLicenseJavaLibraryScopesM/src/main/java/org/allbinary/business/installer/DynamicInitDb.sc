@@ -39,7 +39,7 @@ fn DynamicInitDb__init_1 (this p_abeClientInformation)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (DynamicInitDb__initFields this)
-    (jm_setHelper_1__hU this (InitDbHelperFactory__s_getInstance_1__hO (deref l_abeClientInformation)))
+    (jm_setHelper_1__hU this (InitDbHelperFactory__s_getInstance_1__hO__xAbeClientInformationInterface (deref l_abeClientInformation)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -65,7 +65,7 @@ fn DynamicInitDb__init_2 (this p_abeClientInformation p_databaseConnectionInfoIn
     if ((deref jexc) != 0:i64)
         return 0:i64
     (DynamicInitDb__initFields this)
-    (jm_setHelper_1__hU this (InitDbHelperFactory__s_getInstance_2__hOO (deref l_abeClientInformation) (deref l_databaseConnectionInfoInterface)))
+    (jm_setHelper_1__hU this (InitDbHelperFactory__s_getInstance_2__hOO__xAbeClientInformationInterface_DatabaseConnectionInfoInterface (deref l_abeClientInformation) (deref l_databaseConnectionInfoInterface)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

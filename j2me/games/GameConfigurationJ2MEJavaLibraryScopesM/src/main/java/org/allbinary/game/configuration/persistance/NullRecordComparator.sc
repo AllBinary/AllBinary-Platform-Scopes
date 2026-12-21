@@ -60,8 +60,8 @@ fn NullRecordComparator__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig NullRecordComparator__m_compare_2__pAA i64 i64 i64 -> i64
-fn NullRecordComparator__m_compare_2__pAA (this p_rec1 p_rec2)
+# jsig NullRecordComparator__m_compare_2__pAA__xbyteA_byteA i64 i64 i64 -> i64
+fn NullRecordComparator__m_compare_2__pAA__xbyteA_byteA (this p_rec1 p_rec2)
     returning i64
     let this = (jI this)
     let p_rec1 = (jI p_rec1)

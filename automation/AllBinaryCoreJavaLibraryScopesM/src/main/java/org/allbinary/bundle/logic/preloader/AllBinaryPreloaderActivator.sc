@@ -86,8 +86,8 @@ fn AllBinaryPreloaderActivator__s_getBundleContext_0 ()
     returning i64
     (AllBinaryPreloaderActivator__clinit)
     return (AllBinaryPreloaderActivator__sget_context)
-# jsig AllBinaryPreloaderActivator__m_start_1__pO i64 i64 -> i64
-fn AllBinaryPreloaderActivator__m_start_1__pO (this p_context)
+# jsig AllBinaryPreloaderActivator__m_start_1__pO__xBundleContext i64 i64 -> i64
+fn AllBinaryPreloaderActivator__m_start_1__pO__xBundleContext (this p_context)
     returning i64
     let this = (jI this)
     let p_context = (jI p_context)
@@ -121,7 +121,7 @@ fn AllBinaryPreloaderActivator__m_registerAsService_0 (this)
     local l_properties : i64 = (jm_createHashtable_0 (StdUtil__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    local l_serviceRegistration : i64 = (jm_registerService_3__hSOO (AllBinaryPreloaderActivator__sget_context) (AllBinaryPreloaderActivator__uget_CRYPT_REGISTRY_NAME this) (CryptServiceFactory__new_0) (deref l_properties))
+    local l_serviceRegistration : i64 = (jm_registerService_3__hSOO__xString_CryptServiceFactory_ABHashtable (AllBinaryPreloaderActivator__sget_context) (AllBinaryPreloaderActivator__uget_CRYPT_REGISTRY_NAME this) (CryptServiceFactory__new_0) (deref l_properties))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_serviceReference : i64 = (jm_getReference_0 (deref l_serviceRegistration))
@@ -136,8 +136,8 @@ fn AllBinaryPreloaderActivator__m_registerAsService_0 (this)
             return 0:i64
         _;
     return 0:i64
-# jsig AllBinaryPreloaderActivator__m_stop_1__pO i64 i64 -> i64
-fn AllBinaryPreloaderActivator__m_stop_1__pO (this p_context)
+# jsig AllBinaryPreloaderActivator__m_stop_1__pO__xBundleContext i64 i64 -> i64
+fn AllBinaryPreloaderActivator__m_stop_1__pO__xBundleContext (this p_context)
     returning i64
     let this = (jI this)
     let p_context = (jI p_context)

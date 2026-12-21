@@ -63,7 +63,7 @@ fn TileLayerPositionIntoViewPositionUtil__s_init_2__pOO (p_gameCanvasInterface p
     local l_tiledLayer : i64 = (jm_getAllBinaryTiledLayer_0 (deref l_geographicMapInterface))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setTiledLayer_1__hO (deref l_viewPosition) (deref l_tiledLayer))
+    (jm_setTiledLayer_1__hO__xAllBinaryTiledLayer (deref l_viewPosition) (deref l_tiledLayer))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

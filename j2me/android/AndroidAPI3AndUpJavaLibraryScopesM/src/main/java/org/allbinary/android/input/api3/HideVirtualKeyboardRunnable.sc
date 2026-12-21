@@ -83,7 +83,7 @@ fn HideVirtualKeyboardRunnable__m_run_0 (this)
         local l_token : i64 = (jm_getWindowToken_0 (deref l_view))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_hideSoftInputFromWindow_2__hOI (deref l_inputMethodManager) (deref l_token) 0:i64)
+        (jm_hideSoftInputFromWindow_2__hOI__xIBinder_int (deref l_inputMethodManager) (deref l_token) 0:i64)
         if ((deref jexc) != 0:i64)
             break;
         break;

@@ -66,8 +66,8 @@ fn MultiKeyPressesAI__new_3 (p_hashtable p_ownerLayerInterface p_gameInput)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig MultiKeyPressesAI__m_processAI_1__pO i64 i64 -> i64
-fn MultiKeyPressesAI__m_processAI_1__pO (this p_allBinaryLayerManager)
+# jsig MultiKeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager i64 i64 -> i64
+fn MultiKeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager (this p_allBinaryLayerManager)
     returning i64
     let this = (jI this)
     let p_allBinaryLayerManager = (jI p_allBinaryLayerManager)
@@ -84,12 +84,12 @@ fn MultiKeyPressesAI__m_update_0 (this)
     local l_size : i64 = (jr_alen (deref l_keys))
     if (jt (jm_isOn_0 this))
         local l_index : i64 = 0:i64
-        local jfirst_N71785 : bool = true
+        local jfirst_N71849 : bool = true
         loop ()
-            if (not (deref jfirst_N71785))
+            if (not (deref jfirst_N71849))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N71785 = false
+            jfirst_N71849 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             local l_key : i64 = (jm_intValue_0 (jr_aget (deref l_keys) (deref l_index)))
@@ -106,12 +106,12 @@ fn MultiKeyPressesAI__m_update_0 (this)
         _;
     else
         local l_index : i64 = 0:i64
-        local jfirst_N71564 : bool = true
+        local jfirst_N71628 : bool = true
         loop ()
-            if (not (deref jfirst_N71564))
+            if (not (deref jfirst_N71628))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N71564 = false
+            jfirst_N71628 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             local l_key : i64 = (jm_intValue_0 (jr_aget (deref l_keys) (deref l_index)))

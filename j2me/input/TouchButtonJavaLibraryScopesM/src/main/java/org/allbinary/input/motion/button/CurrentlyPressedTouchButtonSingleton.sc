@@ -82,13 +82,13 @@ fn CurrentlyPressedTouchButtonSingleton__m_removeAt_1__pI (this p_index)
     let p_index = (jI p_index)
     local l_index : i64 = p_index
     return (jm_removeAt_1__hI (CurrentlyPressedTouchButtonSingleton__uget_list this) (deref l_index))
-# jsig CurrentlyPressedTouchButtonSingleton__m_remove_1__pO i64 i64 -> i64
-fn CurrentlyPressedTouchButtonSingleton__m_remove_1__pO (this p_touchButtonInput)
+# jsig CurrentlyPressedTouchButtonSingleton__m_remove_1__pO__xTouchButtonInput i64 i64 -> i64
+fn CurrentlyPressedTouchButtonSingleton__m_remove_1__pO__xTouchButtonInput (this p_touchButtonInput)
     returning i64
     let this = (jI this)
     let p_touchButtonInput = (jI p_touchButtonInput)
     local l_touchButtonInput : i64 = p_touchButtonInput
-    return (jm_remove_1__hO (CurrentlyPressedTouchButtonSingleton__uget_list this) (deref l_touchButtonInput))
+    return (jm_remove_1__hO__xTouchButtonInput (CurrentlyPressedTouchButtonSingleton__uget_list this) (deref l_touchButtonInput))
 # jsig CurrentlyPressedTouchButtonSingleton__m_get_1__pI i64 i64 -> i64
 fn CurrentlyPressedTouchButtonSingleton__m_get_1__pI (this p_index)
     returning i64
@@ -96,20 +96,20 @@ fn CurrentlyPressedTouchButtonSingleton__m_get_1__pI (this p_index)
     let p_index = (jI p_index)
     local l_index : i64 = p_index
     return (jr_aget (jgetf_objectArray (CurrentlyPressedTouchButtonSingleton__uget_list this)) (deref l_index))
-# jsig CurrentlyPressedTouchButtonSingleton__m_contains_1__pO i64 i64 -> i64
-fn CurrentlyPressedTouchButtonSingleton__m_contains_1__pO (this p_touchButtonInput)
+# jsig CurrentlyPressedTouchButtonSingleton__m_contains_1__pO__xTouchButtonInput i64 i64 -> i64
+fn CurrentlyPressedTouchButtonSingleton__m_contains_1__pO__xTouchButtonInput (this p_touchButtonInput)
     returning i64
     let this = (jI this)
     let p_touchButtonInput = (jI p_touchButtonInput)
     local l_touchButtonInput : i64 = p_touchButtonInput
-    return (jm_contains_1__hO (CurrentlyPressedTouchButtonSingleton__uget_list this) (deref l_touchButtonInput))
-# jsig CurrentlyPressedTouchButtonSingleton__m_add_1__pO i64 i64 -> i64
-fn CurrentlyPressedTouchButtonSingleton__m_add_1__pO (this p_touchButtonInput)
+    return (jm_contains_1__hO__xTouchButtonInput (CurrentlyPressedTouchButtonSingleton__uget_list this) (deref l_touchButtonInput))
+# jsig CurrentlyPressedTouchButtonSingleton__m_add_1__pO__xTouchButtonInput i64 i64 -> i64
+fn CurrentlyPressedTouchButtonSingleton__m_add_1__pO__xTouchButtonInput (this p_touchButtonInput)
     returning i64
     let this = (jI this)
     let p_touchButtonInput = (jI p_touchButtonInput)
     local l_touchButtonInput : i64 = p_touchButtonInput
-    (jm_add_1__hO (CurrentlyPressedTouchButtonSingleton__uget_list this) (deref l_touchButtonInput))
+    (jm_add_1__hO__xTouchButtonInput (CurrentlyPressedTouchButtonSingleton__uget_list this) (deref l_touchButtonInput))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

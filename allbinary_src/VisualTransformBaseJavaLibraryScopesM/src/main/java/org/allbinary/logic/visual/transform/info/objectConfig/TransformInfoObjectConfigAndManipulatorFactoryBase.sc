@@ -50,8 +50,8 @@ fn TransformInfoObjectConfigAndManipulatorFactoryBase__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO i64 i64 i64 i64 -> i64
-fn TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO (this p_abeClientInformation p_transformInfoInterface p_objectConfigFileAbPath)
+# jsig TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_AbPath i64 i64 i64 i64 -> i64
+fn TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_AbPath (this p_abeClientInformation p_transformInfoInterface p_objectConfigFileAbPath)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -64,8 +64,8 @@ fn TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO (th
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_2__pOO i64 i64 i64 -> i64
-fn TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_2__pOO (this p_abeClientInformation p_transformInfoInterface)
+# jsig TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface i64 i64 i64 -> i64
+fn TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface (this p_abeClientInformation p_transformInfoInterface)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)
@@ -76,8 +76,8 @@ fn TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_2__pOO (thi
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO i64 i64 i64 i64 -> i64
-fn TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO (this p_abeClientInformation p_transformInfoInterface p_document)
+# jsig TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_Document i64 i64 i64 i64 -> i64
+fn TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_Document (this p_abeClientInformation p_transformInfoInterface p_document)
     returning i64
     let this = (jI this)
     let p_abeClientInformation = (jI p_abeClientInformation)

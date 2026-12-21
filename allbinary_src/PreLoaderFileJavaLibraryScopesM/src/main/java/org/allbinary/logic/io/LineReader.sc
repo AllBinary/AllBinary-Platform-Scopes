@@ -57,7 +57,7 @@ fn LineReader__init_1 (this p_fileName)
         (LineReader__uset_idFile this (AbFileInputStream__new_1 (deref l_fileName)))
         if ((deref jexc) != 0:i64)
             break;
-        (jm_read_1__hA (LineReader__uget_idFile this) (deref l_bytes))
+        (jm_read_1__hA__xbyteA (LineReader__uget_idFile this) (deref l_bytes))
         if ((deref jexc) != 0:i64)
             break;
         (LineReader__uset_string this (jr_newString1 (deref l_bytes)))

@@ -103,15 +103,15 @@ fn DirectionUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig DirectionUtil__m_getAngle_1__pO i64 i64 -> i64
-fn DirectionUtil__m_getAngle_1__pO (this p_direction)
+# jsig DirectionUtil__m_getAngle_1__pO__xDirection i64 i64 -> i64
+fn DirectionUtil__m_getAngle_1__pO__xDirection (this p_direction)
     returning i64
     let this = (jI this)
     let p_direction = (jI p_direction)
     local l_direction : i64 = p_direction
     return (jr_aget (DirectionUtil__uget_directionArray2 this) (jm_getValue_0 (deref l_direction)))
-# jsig DirectionUtil__m_getFrameAngle_1__pO i64 i64 -> i64
-fn DirectionUtil__m_getFrameAngle_1__pO (this p_direction)
+# jsig DirectionUtil__m_getFrameAngle_1__pO__xDirection i64 i64 -> i64
+fn DirectionUtil__m_getFrameAngle_1__pO__xDirection (this p_direction)
     returning i64
     let this = (jI this)
     let p_direction = (jI p_direction)

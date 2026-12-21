@@ -64,10 +64,10 @@ fn Driver__init_3 (this p_turnSpeed p_trackPathSelectionSkill p_aggression)
     if ((deref jexc) != 0:i64)
         return 0:i64
     (Driver__initFields this)
-    (jm_setTurnSpeed_1__hO this (deref l_turnSpeed))
+    (jm_setTurnSpeed_1__hO__xInteger this (deref l_turnSpeed))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setTrackPathSelectionSkill_1__hO this (deref l_trackPathSelectionSkill))
+    (jm_setTrackPathSelectionSkill_1__hO__xInteger this (deref l_trackPathSelectionSkill))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (Driver__uset_aggression this (deref l_aggression))
@@ -89,8 +89,8 @@ fn Driver__m_getTurnSpeed_0 (this)
     returning i64
     let this = (jI this)
     return (Driver__uget_turnSpeed this)
-# jsig Driver__m_setTurnSpeed_1__pO i64 i64 -> i64
-fn Driver__m_setTurnSpeed_1__pO (this p_turnSpeed)
+# jsig Driver__m_setTurnSpeed_1__pO__xInteger i64 i64 -> i64
+fn Driver__m_setTurnSpeed_1__pO__xInteger (this p_turnSpeed)
     returning i64
     let this = (jI this)
     let p_turnSpeed = (jI p_turnSpeed)
@@ -102,8 +102,8 @@ fn Driver__m_getTrackPathSelectionSkill_0 (this)
     returning i64
     let this = (jI this)
     return (Driver__uget_trackPathSelectionSkill this)
-# jsig Driver__m_setTrackPathSelectionSkill_1__pO i64 i64 -> i64
-fn Driver__m_setTrackPathSelectionSkill_1__pO (this p_trackPathSelectionSkill)
+# jsig Driver__m_setTrackPathSelectionSkill_1__pO__xInteger i64 i64 -> i64
+fn Driver__m_setTrackPathSelectionSkill_1__pO__xInteger (this p_trackPathSelectionSkill)
     returning i64
     let this = (jI this)
     let p_trackPathSelectionSkill = (jI p_trackPathSelectionSkill)
@@ -115,8 +115,8 @@ fn Driver__m_getAggression_0 (this)
     returning i64
     let this = (jI this)
     return (Driver__uget_aggression this)
-# jsig Driver__m_setAggression_1__pO i64 i64 -> i64
-fn Driver__m_setAggression_1__pO (this p_aggression)
+# jsig Driver__m_setAggression_1__pO__xAggression i64 i64 -> i64
+fn Driver__m_setAggression_1__pO__xAggression (this p_aggression)
     returning i64
     let this = (jI this)
     let p_aggression = (jI p_aggression)

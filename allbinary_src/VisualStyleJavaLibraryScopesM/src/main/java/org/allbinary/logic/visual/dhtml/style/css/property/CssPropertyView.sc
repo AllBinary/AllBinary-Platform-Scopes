@@ -108,11 +108,11 @@ fn CssPropertyView__m_getProperty_0 (this)
     returning i64
     let this = (jI this)
     return (CssPropertyView__uget_cssProperty this)
-# jsig CssPropertyView__m_toXmlNode_1__pO i64 i64 -> i64
-fn CssPropertyView__m_toXmlNode_1__pO (this p_document)
+# jsig CssPropertyView__m_toXmlNode_1__pO__xDocument i64 i64 -> i64
+fn CssPropertyView__m_toXmlNode_1__pO__xDocument (this p_document)
     returning i64
     let this = (jI this)
     let p_document = (jI p_document)
     local l_document : i64 = p_document
-    return (jm_toXmlNode_1__hO (CssPropertyView__uget_cssProperty this) (deref l_document))
+    return (jm_toXmlNode_1__hO__xDocument (CssPropertyView__uget_cssProperty this) (deref l_document))
 

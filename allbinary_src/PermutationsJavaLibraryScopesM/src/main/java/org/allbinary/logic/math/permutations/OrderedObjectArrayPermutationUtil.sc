@@ -73,8 +73,8 @@ fn OrderedObjectArrayPermutationUtil__new_0 ()
     if ((deref jexc) != 0:i64)
         return 0:i64
     return (deref this)
-# jsig OrderedObjectArrayPermutationUtil__m_getNext_1__pA i64 i64 -> i64
-fn OrderedObjectArrayPermutationUtil__m_getNext_1__pA (this p_data)
+# jsig OrderedObjectArrayPermutationUtil__m_getNext_1__pA__xAnyA i64 i64 -> i64
+fn OrderedObjectArrayPermutationUtil__m_getNext_1__pA__xAnyA (this p_data)
     returning i64
     let this = (jI this)
     let p_data = (jI p_data)
@@ -101,14 +101,14 @@ fn OrderedObjectArrayPermutationUtil__m_getNext_1__pA (this p_data)
             break;
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_swap_3__hAII this (deref l_data) (ji ((deref l_i) - 1:i64)) (ji ((deref l_j) - 1:i64)))
+    (jm_swap_3__hAII__xAnyA_int_int this (deref l_data) (ji ((deref l_i) - 1:i64)) (ji ((deref l_j) - 1:i64)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     l_i = (ji ((deref l_i) + 1:i64))
     l_j = (deref l_length)
     loop ()
         if (jt (jb ((deref l_i) < (deref l_j))))
-            (jm_swap_3__hAII this (deref l_data) (ji ((deref l_i) - 1:i64)) (ji ((deref l_j) - 1:i64)))
+            (jm_swap_3__hAII__xAnyA_int_int this (deref l_data) (ji ((deref l_i) - 1:i64)) (ji ((deref l_j) - 1:i64)))
             if ((deref jexc) != 0:i64)
                 break;
             l_i = (ji ((deref l_i) + 1:i64))
@@ -119,8 +119,8 @@ fn OrderedObjectArrayPermutationUtil__m_getNext_1__pA (this p_data)
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
-# jsig OrderedObjectArrayPermutationUtil__m_swap_3__pAII i64 i64 i64 i64 -> i64
-fn OrderedObjectArrayPermutationUtil__m_swap_3__pAII (this p_data p_a p_b)
+# jsig OrderedObjectArrayPermutationUtil__m_swap_3__pAII__xAnyA_int_int i64 i64 i64 i64 -> i64
+fn OrderedObjectArrayPermutationUtil__m_swap_3__pAII__xAnyA_int_int (this p_data p_a p_b)
     returning i64
     let this = (jI this)
     let p_data = (jI p_data)
@@ -160,8 +160,8 @@ fn OrderedObjectArrayPermutationUtil__m_factorial_1__pI (this p_dataLength)
             repeat;
         _;
     return (deref l_temp)
-# jsig OrderedObjectArrayPermutationUtil__m_generate_2__pAO i64 i64 i64 -> i64
-fn OrderedObjectArrayPermutationUtil__m_generate_2__pAO (this p_data p_visitor)
+# jsig OrderedObjectArrayPermutationUtil__m_generate_2__pAO__xAnyA_Visitor i64 i64 i64 -> i64
+fn OrderedObjectArrayPermutationUtil__m_generate_2__pAO__xAnyA_Visitor (this p_data p_visitor)
     returning i64
     let this = (jI this)
     let p_data = (jI p_data)
@@ -186,7 +186,7 @@ fn OrderedObjectArrayPermutationUtil__m_generate_2__pAO (this p_data p_visitor)
         jfirst_N68318 = false
         if (not (jt (jb ((deref l_count) < (jlsub (deref l_iterations) 1:i64)))))
             break;
-        (jm_getNext_1__hA this (deref l_data))
+        (jm_getNext_1__hA__xAnyA this (deref l_data))
         if ((deref jexc) != 0:i64)
             break;
         (jm_visit_1__hO (deref l_visitor) this)
@@ -234,10 +234,10 @@ fn OrderedObjectArrayPermutationUtil__s_main_1__pA (p_args)
     (jr_print (deref l_ORIGINAL_DATA_LABEL))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_visit_1__hA (deref l_permutationVisitor) (deref l_data))
+    (jm_visit_1__hA__xAnyA (deref l_permutationVisitor) (deref l_data))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_generate_2__hAO (OrderedObjectArrayPermutationUtil__s_getInstance_0) (deref l_data) (deref l_permutationVisitor))
+    (jm_generate_2__hAO__xAnyA_ObjectPermutationVisitor (OrderedObjectArrayPermutationUtil__s_getInstance_0) (deref l_data) (deref l_permutationVisitor))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
