@@ -1,22 +1,26 @@
 #!/usr/bin/env bash
 
-# Checks the Scopes files the Scopes converter generated. The Scopes files are the Goose converter's output translated to
-# Scopes functions, so a project is one program like Goose: the hand written runtime, the Scopes sources of the
-# dependencies (META-INF/scopes/src of their jars) and this project are copied to one tree and ScopesProgramGenerator writes
-# jprogram.sc (the runtime's imports, checks and globals, class ids, top level globals, a forward declaration of every
-# function, every file, method dispatchers, field accessors, and stubs for classes of dependencies Maven does not add,
-# which are reported, then a static-typify of every function with its parameter types). The generator reports missing
-# classes, unresolved members, functions defined twice, signatures without a definition and files the translator could
-# not translate. Then scopes loads the program: an undeclared name fails when scopes expands it (even in a function no one
-# calls), and static-typify types every function (a wrong argument count, a parameter given another type or a wrong
-# result type fails it); scopes exits 1 on any error. The program prints "Scopes program loaded" after the typing, which
-# the module requires. In the mode run it then runs jr_runInits (JIT compiled): every file init and every static
-# initializer, printing "Scopes clinit exception: <name>: <exception>" for each one that leaves an exception uncaught (reported,
-# not a failure: Java throws in some too) and "Scopes static initializers run <n>" at the end, which the
-# module requires. No game code runs.
+# Own converter and runtime (2026-12): the Scopes files come from the Scopes converter's own XSL (converter/scopes); the runtime
+# class files in workscopes J2SEForScopesLibraryScopesM are Scopes source (the Goose route that first made them is retired).
+# Loads, types and RUNS the Scopes files the Scopes converter generated. A project is one program: the hand written runtime,
+# the Scopes sources of the dependencies (META-INF/scopes/src of their jars) and this project are copied to one tree and
+# ScopesProgramGenerator writes jprogram.sc (the runtime's imports, checks and globals, class ids, top level globals, a forward
+# declaration of every function, every file, method dispatchers, field accessors, stubs for classes of dependencies Maven does
+# not add (reported), a static-typify of every function with its parameter types, and jr_runInits).
+# Scopes integration s1 (2026-12-20, VHDL/FreeBASIC integration precedent): the generator's exit status must be 0, its
+# findings line "Scopes generator findings: 0", and it must print exactly one to-run and one key line (a new random key per
+# generation); the program must define as many static initializers as the to-run count. Then scopes loads the program (an
+# undeclared name fails at expansion, static-typify types every function), prints "Scopes program loaded" and runs
+# jr_runInits (JIT): every file init and every static initializer. A Java exception one leaves is reported and reset by the
+# program ("Scopes static initializer X__clinit left exception E (reset)"). The run (stdout and stderr apart, CR stripped,
+# SCOPES_RUN_TIMEOUT seconds, default 1800, no retry) must exit 0 with nothing on stderr that names an error, no scopes/LLVM
+# error line on stdout, the loaded line, and its last two non-empty stdout lines exactly "Scopes check key: <the key of this
+# generation>" and "Scopes static initializers run: N (K left an exception)" with N = the to-run count and K = the number of
+# reset lines. Anything else (a scopes error, an LLVM error, a crash, System.exit in an initializer, a timeout, a missing or
+# wrong key/count line) fails the module.
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
-# compiler: scopes.exe; flags: the mode (run: typify, then every static initializer; typify: the type check alone)
+# compiler: scopes.exe; flags: run (the only mode)
 
 set -uo pipefail
 
@@ -33,14 +37,25 @@ mode="$7"
 artifact="$8"
 fail_on_error="${9:-true}"
 generator="G:/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/src/main/java/org/allbinary/converter/scopes/ScopesProgramGenerator.java"
+run_timeout="${SCOPES_RUN_TIMEOUT:-1800}"
 loaded="Scopes program loaded"
-clinit_exception="Scopes clinit exception: "
-inits_run="Scopes static initializers run"
 
 if [ ! -d "$source_dir" ]; then
     echo "No Scopes sources: $source_dir"
     exit 0
 fi
+
+fail() {
+    echo "Scopes errors: $1"
+    echo "Scopes build failed: $artifact" >&2
+    if [ "$fail_on_error" = "true" ]; then
+        exit 1
+    fi
+    exit 0
+}
+
+[ "$mode" = "run" ] || fail "flags '$mode': the only mode is run"
+
 rm -rf "$output_dir" "$object_dir"
 tree="$object_dir/tree"
 mkdir -p "$output_dir/src" "$output_dir/modules/$artifact" "$tree"
@@ -111,75 +126,61 @@ short_tree="$(mktemp -d /tmp/scopesXXXXXX)"
 trap 'rm -rf "$short_tree"' EXIT
 cp -R "$tree/." "$short_tree/"
 cd "$short_tree" || exit 1
-generated="$(java "$generator" . jprogram.sc "" "$mode")" || { echo "$generated"; exit 1; }
-echo "$generated" | grep -v -E '^Scopes program: (same name interface|a class of another package)' | head -60
-# The classes the program has, so an optional dependency adder adds only classes no file defines
-grep -h -o -E "^# j(class|interface) [A-Za-z0-9_\$]+" -r --include='*.sc' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
-cp jprogram.sc "$object_dir/"
-
-errors=0
+java "$generator" . jprogram.sc "" run > generator.out 2>&1
+generator_status=$?
+tr -d '\r' < generator.out > generator.lf
+grep -v -E '^Scopes program: (same name interface|a class of another package)' generator.lf | head -200
+[ "$generator_status" = "0" ] || fail "generator exit $generator_status"
+to_run_lines="$(grep -c -E '^Scopes static initializers to run: [0-9]+$' generator.lf)"
+key_lines="$(grep -c -E '^Scopes check key: [0-9a-f]{32}$' generator.lf)"
+findings_zero="$(grep -c -x 'Scopes generator findings: 0' generator.lf)"
+[ "$to_run_lines" = "1" ] && [ "$key_lines" = "1" ] || fail "generator to-run lines $to_run_lines, key lines $key_lines (1 each expected)"
+to_run="$(grep -E '^Scopes static initializers to run: [0-9]+$' generator.lf)"
+to_run="${to_run##* }"
+key_line="$(grep -E '^Scopes check key: [0-9a-f]{32}$' generator.lf)"
 # A class no file of the program defines, a member or virtual method no class of the program has, a function two files
 # define, a signature without a definition or an untranslated file: the module fails
-findings="$(echo "$generated" | grep -c -E '^Scopes (missing class|unresolved|duplicate function|untranslated file):')"
-errors=$((errors + findings))
-# scopes expands the program (every name), types every function (static-typify) and exits 1 on an error. The Windows JIT
-# (LLVM RuntimeDyld COFF) sometimes stops compiling the biggest programs' static initializer run with "LLVM ERROR:
-# IMAGE_REL_AMD64_ADDR32NB relocation requires an ordered section layout" (exit 3): where the memory of the sections lands
-# decides it (DamageGame, 22315 functions: 1 of 4 runs of the same program), not the program, so that error alone is retried
-# (at most 4 runs, each one reported)
-attempt=1
-while true; do
-    timeout 3600 "$compiler" jprogram.sc < /dev/null > scopes.out 2>&1
-    status=$?
-    if [ "$status" != "0" ] && [ "$attempt" -lt 4 ] && grep -q -F "LLVM ERROR: IMAGE_REL_AMD64_ADDR32NB relocation requires an ordered section layout" scopes.out; then
-        echo "Scopes JIT section layout error (LLVM IMAGE_REL_AMD64_ADDR32NB) in run $attempt: scopes runs the program again"
-        attempt=$((attempt + 1))
-        continue
-    fi
-    break
-done
-output="$(tr -d '\r' < scopes.out | sed 's/\x1b\[[0-9;]*m//g')"
-diagnostics="$(echo "$output" | grep -v -x -F "$loaded" | grep -v -E "^[[:space:]]*$|^$clinit_exception|^$inits_run " )"
-diagnostic_count=0
-if [ -n "$diagnostics" ]; then
-    diagnostic_count="$(echo "$diagnostics" | grep -c -E 'error:')"
-    # The error message comes last in scopes' output (after the trace of the expansion), so it is printed first
-    echo "$diagnostics" | grep -E 'error:' | head -10
-    echo "$diagnostics" | head -40
+findings="$(grep -c -E '^Scopes (missing class|unresolved|duplicate function|untranslated file):' generator.lf)"
+[ "$findings" = "0" ] && [ "$findings_zero" = "1" ] || fail "generator findings: $findings finding lines, findings-0 line $findings_zero"
+# The classes the program has, so an optional dependency adder adds only classes no file defines
+grep -h -o -E "^# j(class|interface) [A-Za-z0-9_\$]+" -r --include='*.sc' . | while IFS= read -r class_line; do echo "${class_line##* }"; done | sort -u > "$object_dir/defined.txt"
+cp jprogram.sc "$object_dir/"
+# Every static initializer the program defines is run: the generator's to-run count must equal the definitions
+defined_clinits="$(tr -d '\r' < jprogram.sc | grep -c -E '^fn [A-Za-z0-9_$]+__clinit \(\)$')"
+[ "$defined_clinits" = "$to_run" ] || fail "program defines $defined_clinits static initializers, to-run $to_run"
+
+# scopes expands the program (every name), types every function (static-typify), prints the loaded line, then runs
+# jr_runInits. scopes exits 1 on a scopes error; an LLVM error exits 3. One run, no retry.
+timeout -k 10 "$run_timeout" "$compiler" jprogram.sc < /dev/null > run.out 2> run.err
+run_status=$?
+tr -d '\r' < run.out > run.lf
+tr -d '\r' < run.err > run.errlf
+cp run.lf "$object_dir/run.out"
+cp run.errlf "$object_dir/run.err"
+resets="$(grep -c -E '^Scopes static initializer [^ ]+ left exception .* \(reset\)$' run.lf)"
+grep -E '^Scopes static initializer [^ ]+ left exception ' run.lf | head -300
+if [ -s run.errlf ]; then
+    echo "Scopes run stderr (first 20 lines):"
+    head -20 run.errlf
 fi
-errors=$((errors + diagnostic_count))
-if [ "$status" != "0" ]; then
-    echo "scopes exit status $status"
-    errors=$((errors + 1))
+# A scopes error (its messages start with "error:" or name a source position with "error"), an LLVM error, or any error
+# word on stderr fails the run even with exit status 0 (program text on stdout is free)
+run_errors_out="$(grep -c -E '^error: |^LLVM ERROR|^[^ ]+:[0-9]+:[0-9]+: (error|while )|^Assertion failed|^Traceback' run.lf)"
+run_errors_err="$(grep -c -i -E 'error|exception|abort|assert|fault|traceback' run.errlf)"
+run_errors=$((run_errors_out + run_errors_err))
+loaded_lines="$(grep -c -x -F "$loaded" run.lf)"
+last_two="$(grep -v -E '^[[:space:]]*$' run.lf | tail -2)"
+expected="$key_line
+Scopes static initializers run: $to_run ($resets left an exception)"
+if [ "$run_status" != "0" ] || [ "$run_errors" != "0" ] || [ "$loaded_lines" != "1" ] || [ "$last_two" != "$expected" ]; then
+    echo "Scopes run errors (first 10):"
+    grep -E '^error: |^LLVM ERROR|^[^ ]+:[0-9]+:[0-9]+: error' run.lf | head -10
+    echo "Scopes run last lines:"
+    tail -20 run.lf
+    fail "run exit $run_status$([ "$run_status" = "124" ] && echo " (over $run_timeout s)"), scopes/stderr error lines $run_errors, loaded lines $loaded_lines, last two lines $([ "$last_two" = "$expected" ] && echo ok || echo "not the key line + 'Scopes static initializers run: $to_run ($resets left an exception)'")"
 fi
-if ! echo "$output" | grep -q -x -F "$loaded"; then
-    echo "scopes did not reach the end of the program (no \"$loaded\" line)"
-    errors=$((errors + 1))
-fi
-clinit_reported=0
-if [ "$mode" = "run" ]; then
-    # Every static initializer ran: an uncaught exception of one is printed ("Scopes clinit exception: <name>: <exception>")
-    # and counted, but it is not a failure (Tier 3, the rule of GNU Awk and C3): Java throws too in some of them when
-    # nothing is set up (NoOperatingSystem's NullPointerException without a file system, microemu Alert, List, ChoiceGroup,
-    # DateField, Launcher, PushRegistry ... with NullDevice); a scopes error, a crash or a missing run line still fails
-    exceptions="$(echo "$output" | grep -E "^$clinit_exception")"
-    if [ -n "$exceptions" ]; then
-        echo "$exceptions" | head -40
-        clinit_reported="$(echo "$exceptions" | grep -c .)"
-        echo "Scopes static initializer exceptions (reported, not fatal): $clinit_reported"
-    fi
-    if ! echo "$output" | grep -q -E "^$inits_run [0-9]+"; then
-        echo "scopes did not finish the static initializers (no \"$inits_run\" line)"
-        errors=$((errors + 1))
-    fi
-fi
-if [ "$errors" = "0" ]; then
-    echo "Scopes checked ($mode): $artifact"
-    exit 0
-fi
-echo "Scopes errors: $errors (generator findings $findings, scopes errors $diagnostic_count, scopes exit $status, static initializer exceptions reported $clinit_reported)"
-echo "Scopes build failed: $artifact" >&2
-if [ "$fail_on_error" = "true" ]; then
-    exit 1
-fi
+echo "Scopes static initializers run: $to_run ($resets left an exception)"
+echo "Scopes run checked: $artifact ($to_run static initializers, $resets left an exception)"
+echo "Scopes checked (run): $artifact"
+echo "Scopes checked: $artifact"
 exit 0
