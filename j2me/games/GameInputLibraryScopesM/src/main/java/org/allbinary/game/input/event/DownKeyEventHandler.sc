@@ -109,12 +109,12 @@ fn DownKeyEventHandler__m_removeAllListeners_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (ji ((jr_alen (DownKeyEventHandler__sget_instanceArray)) - 1:i64))
-    local jfirst_N67451 : bool = true
+    local jfirst_N67168 : bool = true
     loop ()
-        if (not (deref jfirst_N67451))
+        if (not (deref jfirst_N67168))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N67451 = false
+        jfirst_N67168 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         (jm_removeAllListeners_0 (jr_aget (DownKeyEventHandler__sget_instanceArray) (deref l_index)))
@@ -134,12 +134,12 @@ fn DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInte
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (ji ((jr_alen (DownKeyEventHandler__sget_instanceArray)) - 1:i64))
-    local jfirst_N67652 : bool = true
+    local jfirst_N67369 : bool = true
     loop ()
-        if (not (deref jfirst_N67652))
+        if (not (deref jfirst_N67369))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N67652 = false
+        jfirst_N67369 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         (jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface (jr_aget (DownKeyEventHandler__sget_instanceArray) (deref l_index)) (deref l_eventListenerInterface))
@@ -159,12 +159,12 @@ fn DownKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface (this p_
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (ji ((jr_alen (DownKeyEventHandler__sget_instanceArray)) - 1:i64))
-    local jfirst_N67884 : bool = true
+    local jfirst_N67609 : bool = true
     loop ()
-        if (not (deref jfirst_N67884))
+        if (not (deref jfirst_N67609))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N67884 = false
+        jfirst_N67609 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         (jm_removeListener_1__hO__xEventListenerInterface (jr_aget (DownKeyEventHandler__sget_instanceArray) (deref l_index)) (deref l_eventListenerInterface))

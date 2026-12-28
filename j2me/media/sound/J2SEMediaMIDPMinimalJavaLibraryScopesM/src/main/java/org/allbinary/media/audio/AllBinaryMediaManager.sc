@@ -16,6 +16,19 @@
 # jpackage org.allbinary.media.audio
 # jclass AllBinaryMediaManager extends Object
 global AllBinaryMediaManager__sinit = 0:i64
+global AllBinaryMediaManager__sv_CLASS_LOCK_OBJECT = 0:i64
+# jsig AllBinaryMediaManager__sget_CLASS_LOCK_OBJECT -> i64
+fn AllBinaryMediaManager__sget_CLASS_LOCK_OBJECT ()
+    returning i64
+    (AllBinaryMediaManager__clinit)
+    return (deref AllBinaryMediaManager__sv_CLASS_LOCK_OBJECT)
+# jsig AllBinaryMediaManager__sset_CLASS_LOCK_OBJECT i64 -> i64
+fn AllBinaryMediaManager__sset_CLASS_LOCK_OBJECT (v)
+    returning i64
+    let v = (jI v)
+    (AllBinaryMediaManager__clinit)
+    AllBinaryMediaManager__sv_CLASS_LOCK_OBJECT = v
+    return v
 global AllBinaryMediaManager__sv_THIS = 0:i64
 # jsig AllBinaryMediaManager__sget_THIS -> i64
 fn AllBinaryMediaManager__sget_THIS ()
@@ -49,6 +62,7 @@ fn AllBinaryMediaManager__clinit ()
         return 0:i64
     AllBinaryMediaManager__sinit = 1:i64
     (Object__clinit)
+    AllBinaryMediaManager__sv_CLASS_LOCK_OBJECT = (SynchObject__new_0)
     AllBinaryMediaManager__sv_THIS = (jr_str "AllBinaryMediaManagerPC")
     AllBinaryMediaManager__sv_CREATE_PLAYER = (jr_str "createPlayer")
     return 0:i64
@@ -147,7 +161,10 @@ fn AllBinaryMediaManager__s_createPlayer_1__pS (p_resource)
                 local l_bufferedInputStream : i64 = (BufferedInputStream__new_1 (deref l_inputStream))
                 if ((deref jexc) != 0:i64)
                     break;
-                return (PCClipWavPlayer__new_1 (deref l_bufferedInputStream))
+                local jreturn_N84146 : i64 = (PCClipWavPlayer__new_1 (deref l_bufferedInputStream))
+                if ((deref jexc) != 0:i64)
+                    break;
+                return (deref jreturn_N84146)
             if (((deref jexc) != 0:i64) and (jr_catch (deref jcid_Exception)))
                 local l_e : i64 = (deref jexc)
                 jexc = 0:i64

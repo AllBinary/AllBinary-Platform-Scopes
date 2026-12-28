@@ -15,6 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.logic.system.security.licensing
 # jclass LicenseUtil extends Object
+# jfield LicenseUtil lockObject
 global LicenseUtil__sinit = 0:i64
 global LicenseUtil__sv_instance = 0:i64
 # jsig LicenseUtil__sget_instance -> i64
@@ -42,6 +43,9 @@ fn LicenseUtil__clinit ()
 fn LicenseUtil__initFields (this)
     returning i64
     let this = (jI this)
+    (LicenseUtil__uset_lockObject this (SynchObject__new_0))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
     return 0:i64
 # jsig LicenseUtil__init_0 i64 -> i64
 fn LicenseUtil__init_0 (this)

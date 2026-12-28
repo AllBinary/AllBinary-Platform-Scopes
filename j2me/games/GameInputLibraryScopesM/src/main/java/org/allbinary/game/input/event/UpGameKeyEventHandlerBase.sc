@@ -135,9 +135,9 @@ fn UpGameKeyEventHandlerBase__m_fireEvent_1__pO__xAllBinaryEventObject (this p_e
     let p_eventObject = (jI p_eventObject)
     local l_eventObject : i64 = p_eventObject
     local l_index : i64 = (jm_size_0 (UpGameKeyEventHandlerBase__uget_list this))
-    local jfirst_N68264 : bool = true
+    local jfirst_N67880 : bool = true
     loop ()
-        jfirst_N68264 = false
+        jfirst_N67880 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
         loop ()
@@ -197,12 +197,12 @@ fn UpGameKeyEventHandlerBase__m_toString_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N69155 : bool = true
+    local jfirst_N68771 : bool = true
     loop ()
-        if (not (deref jfirst_N69155))
+        if (not (deref jfirst_N68771))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N69155 = false
+        jfirst_N68771 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         loop ()

@@ -93,16 +93,23 @@ fn DrawVerticalStringUtil__m_updateMeasurement_2__pOS__xGraphics_String (this p_
     if ((deref jexc) != 0:i64)
         return 0:i64
     (DrawVerticalStringUtil__uset_offsetY this 0:i64)
-    if (jt (J2MEUtil__s_isHTML_0))
-        (DrawVerticalStringUtil__uset_charHeight this (ji ((DrawVerticalStringUtil__uget_charHeight this) + 1:i64)))
+    local l_isExact : i64 = (jnot (TextAnimation__s_isFontTextureOffset_0))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    if (jt (deref l_isExact))
         _;
     else
-        if (jt (jm_isAnyThreed_0 (deref l_openGLFeatureUtil)))
-            (DrawVerticalStringUtil__uset_charHeight this (ji ((DrawVerticalStringUtil__uget_charHeight this) + 2:i64)))
-            if (jt (AndroidUtil__s_isAndroid_0))
-                _;
-            else
-                (DrawVerticalStringUtil__uset_offsetY this (ji (2:i64 + (jidiv (ji ((DrawVerticalStringUtil__uget_charHeight this) * 2:i64)) 3:i64))))
+        if (jt (J2MEUtil__s_isHTML_0))
+            (DrawVerticalStringUtil__uset_charHeight this (ji ((DrawVerticalStringUtil__uget_charHeight this) + 1:i64)))
+            _;
+        else
+            if (jt (jm_isAnyThreed_0 (deref l_openGLFeatureUtil)))
+                (DrawVerticalStringUtil__uset_charHeight this (ji ((DrawVerticalStringUtil__uget_charHeight this) + 2:i64)))
+                if (jt (AndroidUtil__s_isAndroid_0))
+                    _;
+                else
+                    (DrawVerticalStringUtil__uset_offsetY this (ji (2:i64 + (jidiv (ji ((DrawVerticalStringUtil__uget_charHeight this) * 2:i64)) 3:i64))))
+                    _;
                 _;
             _;
         _;
@@ -114,21 +121,28 @@ fn DrawVerticalStringUtil__m_updateMeasurement_2__pOS__xGraphics_String (this p_
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (ji ((deref l_size) - 1:i64))
-    local jfirst_N69181 : bool = true
+    local jfirst_N69523 : bool = true
     loop ()
-        if (not (deref jfirst_N69181))
+        if (not (deref jfirst_N69523))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N69181 = false
+        jfirst_N69523 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         l_aChar = (jm_charAt_1__hI (deref l_string) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
-        if (jt (jm_isAnyThreed_0 (deref l_openGLFeatureUtil)))
-            (jr_aset (deref l_offsetXArray) (deref l_index) (jidiv (jm_charWidth_1__hC (deref l_font) (deref l_aChar)) 2:i64))
+        if (jt (deref l_isExact))
+            (jr_aset (deref l_offsetXArray) (deref l_index) (ji (0:i64 - (jishr (jm_charWidth_1__hC (deref l_font) (deref l_aChar)) 1:i64))))
             if ((deref jexc) != 0:i64)
                 break;
+            _;
+        else
+            if (jt (jm_isAnyThreed_0 (deref l_openGLFeatureUtil)))
+                (jr_aset (deref l_offsetXArray) (deref l_index) (jidiv (jm_charWidth_1__hC (deref l_font) (deref l_aChar)) 2:i64))
+                if ((deref jexc) != 0:i64)
+                    break;
+                _;
             _;
         repeat;
     if ((deref jexc) != 0:i64)
@@ -154,12 +168,12 @@ fn DrawVerticalStringUtil__m_paintVerticle_5__pOSIII__xGraphics_String_int_int_i
         return 0:i64
     local l_aChar : i64 = 0:i64
     local l_index : i64 = (ji ((deref l_size) - 1:i64))
-    local jfirst_N69573 : bool = true
+    local jfirst_N70012 : bool = true
     loop ()
-        if (not (deref jfirst_N69573))
+        if (not (deref jfirst_N70012))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N69573 = false
+        jfirst_N70012 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         l_aChar = (jm_charAt_1__hI (deref l_string) (deref l_index))
@@ -222,12 +236,12 @@ fn DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII__xGraphics_StringA_int_
     local l_y : i64 = p_y
     local l_extraLines : i64 = 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N70517 : bool = true
+    local jfirst_N70956 : bool = true
     loop ()
-        if (not (deref jfirst_N70517))
+        if (not (deref jfirst_N70956))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N70517 = false
+        jfirst_N70956 = false
         if (not (jt (jb ((deref l_index) < (jr_alen (deref l_stringArray))))))
             break;
         local l_string : i64 = (jr_aget (deref l_stringArray) (deref l_index))

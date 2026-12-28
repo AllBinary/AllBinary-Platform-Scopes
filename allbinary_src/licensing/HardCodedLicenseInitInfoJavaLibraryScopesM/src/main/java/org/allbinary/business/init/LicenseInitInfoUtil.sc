@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.business.init
 # jclass LicenseInitInfoUtil extends Object
-# jfield LicenseInitInfoUtil INITFILENAME ABOUT PRIVACY_POLICY OFFICIAL_ALLBINARY_SERVICES_SERVER
+# jfield LicenseInitInfoUtil lockObject INITFILENAME ABOUT PRIVACY_POLICY OFFICIAL_ALLBINARY_SERVICES_SERVER
 global LicenseInitInfoUtil__sinit = 0:i64
 global LicenseInitInfoUtil__sv_instance = 0:i64
 # jsig LicenseInitInfoUtil__sget_instance -> i64
@@ -43,6 +43,9 @@ fn LicenseInitInfoUtil__clinit ()
 fn LicenseInitInfoUtil__initFields (this)
     returning i64
     let this = (jI this)
+    (LicenseInitInfoUtil__uset_lockObject this (SynchObject__new_0))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
     (LicenseInitInfoUtil__uset_INITFILENAME this (jr_str "licenseinitdata.dat"))
     if ((deref jexc) != 0:i64)
         return 0:i64

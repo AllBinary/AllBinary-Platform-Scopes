@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.input.motion.button
 # jclass TouchButtonRecognizer extends Object
-# jfield TouchButtonRecognizer logUtil rectangleCollisionUtil upGameKeyEventHandler downGameKeyEventHandler lastPressedTouchButtonInput currentlyPressedTouchButtonSingleton releaseHelper
+# jfield TouchButtonRecognizer lockObject logUtil rectangleCollisionUtil upGameKeyEventHandler downGameKeyEventHandler lastPressedTouchButtonInput currentlyPressedTouchButtonSingleton releaseHelper
 global TouchButtonRecognizer__sinit = 0:i64
 # jsig TouchButtonRecognizer__clinit -> i64
 fn TouchButtonRecognizer__clinit ()
@@ -29,6 +29,9 @@ fn TouchButtonRecognizer__clinit ()
 fn TouchButtonRecognizer__initFields (this)
     returning i64
     let this = (jI this)
+    (TouchButtonRecognizer__uset_lockObject this (SynchObject__new_0))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
     (TouchButtonRecognizer__uset_logUtil this (LogUtil__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
@@ -127,12 +130,12 @@ fn TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII (this p_x p_y p_devi
         local l_point : i64 = 0:i64
         local l_touchButton : i64 = 0:i64
         local l_index : i64 = (ji ((jm_size_0 (deref l_list)) - 1:i64))
-        local jfirst_N70825 : bool = true
+        local jfirst_N69767 : bool = true
         loop ()
-            if (not (deref jfirst_N70825))
+            if (not (deref jfirst_N69767))
                 l_index = (ji ((deref l_index) - 1:i64))
                 _;
-            jfirst_N70825 = false
+            jfirst_N69767 = false
             if (not (jt (jb ((deref l_index) >= 0:i64))))
                 break;
             l_touchButton = (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index))
@@ -176,12 +179,12 @@ fn TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII (this p_x p_y p_device
     local l_touchButtonInput : i64 = 0:i64
     local l_gameKeyEvent : i64 = 0:i64
     local l_index : i64 = (ji ((jm_size_0 (deref l_list)) - 1:i64))
-    local jfirst_N71623 : bool = true
+    local jfirst_N70583 : bool = true
     loop ()
-        if (not (deref jfirst_N71623))
+        if (not (deref jfirst_N70583))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N71623 = false
+        jfirst_N70583 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         l_touchButton = (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index))

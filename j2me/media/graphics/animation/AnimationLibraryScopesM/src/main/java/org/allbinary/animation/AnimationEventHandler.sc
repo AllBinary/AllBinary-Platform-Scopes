@@ -16,6 +16,19 @@
 # jpackage org.allbinary.animation
 # jclass AnimationEventHandler extends BasicEventHandler
 global AnimationEventHandler__sinit = 0:i64
+global AnimationEventHandler__sv_CLASS_LOCK_OBJECT = 0:i64
+# jsig AnimationEventHandler__sget_CLASS_LOCK_OBJECT -> i64
+fn AnimationEventHandler__sget_CLASS_LOCK_OBJECT ()
+    returning i64
+    (AnimationEventHandler__clinit)
+    return (deref AnimationEventHandler__sv_CLASS_LOCK_OBJECT)
+# jsig AnimationEventHandler__sset_CLASS_LOCK_OBJECT i64 -> i64
+fn AnimationEventHandler__sset_CLASS_LOCK_OBJECT (v)
+    returning i64
+    let v = (jI v)
+    (AnimationEventHandler__clinit)
+    AnimationEventHandler__sv_CLASS_LOCK_OBJECT = v
+    return v
 global AnimationEventHandler__sv_eventHandler = 0:i64
 # jsig AnimationEventHandler__sget_eventHandler -> i64
 fn AnimationEventHandler__sget_eventHandler ()
@@ -36,6 +49,7 @@ fn AnimationEventHandler__clinit ()
         return 0:i64
     AnimationEventHandler__sinit = 1:i64
     (BasicEventHandler__clinit)
+    AnimationEventHandler__sv_CLASS_LOCK_OBJECT = (SynchObject__new_0)
     AnimationEventHandler__sv_eventHandler = (AnimationEventHandler__new_0)
     return 0:i64
 # jsig AnimationEventHandler__initFields i64 -> i64

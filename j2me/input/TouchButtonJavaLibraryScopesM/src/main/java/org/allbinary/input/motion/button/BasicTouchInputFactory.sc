@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.input.motion.button
 # jclass BasicTouchInputFactory extends Object
-# jfield BasicTouchInputFactory logUtil SPECIAL_BUTTON_SEVEN_TESTING_ONLY SPECIAL_BUTTON_EIGHT_TESTING_ONLY SPECIAL_BUTTON_SIX SPECIAL_BUTTON_FIVE SPECIAL_BUTTON_FOUR SPECIAL_BUTTON_THREE SPECIAL_BUTTON_TWO SPECIAL_BUTTON_ONE UP LEFT RIGHT DOWN NONE initialized list
+# jfield BasicTouchInputFactory lockObject logUtil SPECIAL_BUTTON_SEVEN_TESTING_ONLY SPECIAL_BUTTON_EIGHT_TESTING_ONLY SPECIAL_BUTTON_SIX SPECIAL_BUTTON_FIVE SPECIAL_BUTTON_FOUR SPECIAL_BUTTON_THREE SPECIAL_BUTTON_TWO SPECIAL_BUTTON_ONE UP LEFT RIGHT DOWN NONE initialized list
 global BasicTouchInputFactory__sinit = 0:i64
 global BasicTouchInputFactory__sv_instance = 0:i64
 # jsig BasicTouchInputFactory__sget_instance -> i64
@@ -43,6 +43,9 @@ fn BasicTouchInputFactory__clinit ()
 fn BasicTouchInputFactory__initFields (this)
     returning i64
     let this = (jI this)
+    (BasicTouchInputFactory__uset_lockObject this (SynchObject__new_0))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
     (BasicTouchInputFactory__uset_logUtil this (LogUtil__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
@@ -198,12 +201,12 @@ fn BasicTouchInputFactory__m_updateAllFromList_2__pOO__xBasicArrayList_InputToGa
         return 0:i64
     local l_touchButtonInput : i64 = 0:i64
     local l_index : i64 = (ji ((jm_size_0 (deref l_list)) - 1:i64))
-    local jfirst_N71622 : bool = true
+    local jfirst_N70334 : bool = true
     loop ()
-        if (not (deref jfirst_N71622))
+        if (not (deref jfirst_N70334))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N71622 = false
+        jfirst_N70334 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         l_touchButtonInput = (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index))

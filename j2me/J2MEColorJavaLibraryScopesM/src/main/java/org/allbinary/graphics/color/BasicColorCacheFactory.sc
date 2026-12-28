@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.graphics.color
 # jclass BasicColorCacheFactory extends Object
-# jfield BasicColorCacheFactory hashtable
+# jfield BasicColorCacheFactory lockObject hashtable
 global BasicColorCacheFactory__sinit = 0:i64
 global BasicColorCacheFactory__sv_instance = 0:i64
 # jsig BasicColorCacheFactory__sget_instance -> i64
@@ -43,6 +43,9 @@ fn BasicColorCacheFactory__clinit ()
 fn BasicColorCacheFactory__initFields (this)
     returning i64
     let this = (jI this)
+    (BasicColorCacheFactory__uset_lockObject this (Object__new_0))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
     (BasicColorCacheFactory__uset_hashtable this (jm_createHashtable_0 (StdUtil__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64

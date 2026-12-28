@@ -17,6 +17,19 @@
 # jclass DestroyedEventHandler extends BasicEventHandler
 # jfield DestroyedEventHandler list
 global DestroyedEventHandler__sinit = 0:i64
+global DestroyedEventHandler__sv_CLASS_LOCK_OBJECT = 0:i64
+# jsig DestroyedEventHandler__sget_CLASS_LOCK_OBJECT -> i64
+fn DestroyedEventHandler__sget_CLASS_LOCK_OBJECT ()
+    returning i64
+    (DestroyedEventHandler__clinit)
+    return (deref DestroyedEventHandler__sv_CLASS_LOCK_OBJECT)
+# jsig DestroyedEventHandler__sset_CLASS_LOCK_OBJECT i64 -> i64
+fn DestroyedEventHandler__sset_CLASS_LOCK_OBJECT (v)
+    returning i64
+    let v = (jI v)
+    (DestroyedEventHandler__clinit)
+    DestroyedEventHandler__sv_CLASS_LOCK_OBJECT = v
+    return v
 global DestroyedEventHandler__sv_instance = 0:i64
 # jsig DestroyedEventHandler__sget_instance -> i64
 fn DestroyedEventHandler__sget_instance ()
@@ -37,6 +50,7 @@ fn DestroyedEventHandler__clinit ()
         return 0:i64
     DestroyedEventHandler__sinit = 1:i64
     (BasicEventHandler__clinit)
+    DestroyedEventHandler__sv_CLASS_LOCK_OBJECT = (SynchObject__new_0)
     DestroyedEventHandler__sv_instance = (DestroyedEventHandler__new_0)
     return 0:i64
 # jsig DestroyedEventHandler__initFields i64 -> i64
@@ -113,9 +127,9 @@ fn DestroyedEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject (this p_event
     let p_eventObject = (jI p_eventObject)
     local l_eventObject : i64 = p_eventObject
     local l_index : i64 = (jm_size_0 (DestroyedEventHandler__uget_list this))
-    local jfirst_N74351 : bool = true
+    local jfirst_N76241 : bool = true
     loop ()
-        jfirst_N74351 = false
+        jfirst_N76241 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
         loop ()

@@ -348,12 +348,12 @@ fn StartCanvas__m_initCommands_1__pO__xCommandListener (this p_cmdListener)
         return 0:i64
     local l_size : i64 = (jr_alen (deref l_commandArray))
     local l_index : i64 = 0:i64
-    local jfirst_N100746 : bool = true
+    local jfirst_N103437 : bool = true
     loop ()
-        if (not (deref jfirst_N100746))
+        if (not (deref jfirst_N103437))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N100746 = false
+        jfirst_N103437 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         (jm_addCommand_1__hO__xCommand this (jr_aget (deref l_commandArray) (deref l_index)))
@@ -378,7 +378,7 @@ fn StartCanvas__m_initPostPaint_0 (this)
 fn StartCanvas__m_mediaInit_0 (this)
     returning i64
     let this = (jI this)
-    (AllBinaryMediaManager__s_init_1__hU (EarlySoundsFactory__s_getInstance_0))
+    (AllBinaryMediaManager__s_init_1__hU__xEarlySoundsFactory (EarlySoundsFactory__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

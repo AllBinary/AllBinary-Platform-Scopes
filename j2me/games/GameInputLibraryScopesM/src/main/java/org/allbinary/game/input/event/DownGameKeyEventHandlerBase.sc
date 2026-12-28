@@ -135,9 +135,9 @@ fn DownGameKeyEventHandlerBase__m_fireEvent_1__pO__xAllBinaryEventObject (this p
     let p_eventObject = (jI p_eventObject)
     local l_eventObject : i64 = p_eventObject
     local l_index : i64 = (jm_size_0 (DownGameKeyEventHandlerBase__uget_list this))
-    local jfirst_N68254 : bool = true
+    local jfirst_N67870 : bool = true
     loop ()
-        jfirst_N68254 = false
+        jfirst_N67870 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
         loop ()

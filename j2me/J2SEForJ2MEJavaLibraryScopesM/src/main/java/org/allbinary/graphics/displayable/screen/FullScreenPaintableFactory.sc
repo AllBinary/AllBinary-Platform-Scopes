@@ -43,7 +43,7 @@ fn FullScreenPaintableFactory__clinit ()
 fn FullScreenPaintableFactory__initFields (this)
     returning i64
     let this = (jI this)
-    (FullScreenPaintableFactory__uset_paintable this (NullPaintable__s_getInstance_0))
+    (FullScreenPaintableFactory__uset_paintable this (FullScreenPaintable__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

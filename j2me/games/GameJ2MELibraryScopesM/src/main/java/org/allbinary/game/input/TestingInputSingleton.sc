@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.input
 # jclass TestingInputSingleton extends AllBinaryGameLayer implements GameInputInterface
-# jfield TestingInputSingleton inputProcessorArray testInputPaintable
+# jfield TestingInputSingleton lockObject inputProcessorArray testInputPaintable
 global TestingInputSingleton__sinit = 0:i64
 global TestingInputSingleton__sv_instance = 0:i64
 # jsig TestingInputSingleton__sget_instance -> i64
@@ -43,6 +43,9 @@ fn TestingInputSingleton__clinit ()
 fn TestingInputSingleton__initFields (this)
     returning i64
     let this = (jI this)
+    (TestingInputSingleton__uset_lockObject this (SynchObject__new_0))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
     (TestingInputSingleton__uset_inputProcessorArray this (jr_newArray (jgetf_MAX (InputFactory__s_getInstance_0))))
     if ((deref jexc) != 0:i64)
         return 0:i64
@@ -125,12 +128,12 @@ fn TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_Basi
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N79241 : bool = true
+    local jfirst_N85096 : bool = true
     loop ()
-        if (not (deref jfirst_N79241))
+        if (not (deref jfirst_N85096))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N79241 = false
+        jfirst_N85096 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_gameKeyEvent = (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index))

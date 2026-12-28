@@ -119,9 +119,9 @@ fn LayerManagerEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject (this p_ev
     let p_eventObject = (jI p_eventObject)
     local l_eventObject : i64 = p_eventObject
     local l_index : i64 = (jm_size_0 (LayerManagerEventHandler__uget_list this))
-    local jfirst_N68384 : bool = true
+    local jfirst_N67949 : bool = true
     loop ()
-        jfirst_N68384 = false
+        jfirst_N67949 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
         loop ()
@@ -155,9 +155,9 @@ fn LayerManagerEventHandler__m_fireDeleteEvent_1__pO__xAllBinaryEventObject (thi
     let p_eventObject = (jI p_eventObject)
     local l_eventObject : i64 = p_eventObject
     local l_index : i64 = (jm_size_0 (LayerManagerEventHandler__uget_list this))
-    local jfirst_N68876 : bool = true
+    local jfirst_N68449 : bool = true
     loop ()
-        jfirst_N68876 = false
+        jfirst_N68449 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
         loop ()

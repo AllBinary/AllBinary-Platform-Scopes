@@ -170,7 +170,7 @@ fn RunnableCanvas__m_setRunning_1__pZ (this p_running)
     (RunnableCanvas__uset_running this (deref l_running))
     if (jt (jnot (RunnableCanvas__uget_running this)))
         (RunnableCanvas__uset_thread this (NullThread__sget_NULL_THREAD))
-        (jm_notifyObject_1__hO (RunnableCanvas__uget_threadObjectUtil this) this)
+        (jm_notifyObject_1__hU (RunnableCanvas__uget_threadObjectUtil this) (RunnableCanvas__uget_lockObject this))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -268,7 +268,7 @@ fn RunnableCanvas__m_stopWaiting_0 (this)
     returning i64
     let this = (jI this)
     (RunnableCanvas__uset_notified this 1:i64)
-    (jm_notifyObject_1__hO (RunnableCanvas__uget_threadObjectUtil this) this)
+    (jm_notifyObject_1__hU (RunnableCanvas__uget_threadObjectUtil this) (RunnableCanvas__uget_lockObject this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_repaint_0 this)
@@ -283,12 +283,12 @@ fn RunnableCanvas__m_waitOnNotify_1__pL (this p_wait)
     local l_wait : i64 = p_wait
     if (jt (jnot (RunnableCanvas__uget_notified this)))
         if (jt (jb ((deref l_wait) > 0:i64)))
-            (jm_waitObjectFor_2__hOL (RunnableCanvas__uget_threadObjectUtil this) this (deref l_wait))
+            (jm_waitObjectFor_2__hUL (RunnableCanvas__uget_threadObjectUtil this) (RunnableCanvas__uget_lockObject this) (deref l_wait))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
         else
-            (jm_waitObject_1__hO (RunnableCanvas__uget_threadObjectUtil this) this)
+            (jm_waitObject_1__hU (RunnableCanvas__uget_threadObjectUtil this) (RunnableCanvas__uget_lockObject this))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;

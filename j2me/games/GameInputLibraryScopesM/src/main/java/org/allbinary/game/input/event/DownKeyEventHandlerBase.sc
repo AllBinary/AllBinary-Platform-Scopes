@@ -135,9 +135,9 @@ fn DownKeyEventHandlerBase__m_fireEventI_1__pO__xInteger (this p_eventObject)
     let p_eventObject = (jI p_eventObject)
     local l_eventObject : i64 = p_eventObject
     local l_index : i64 = (jm_size_0 (DownKeyEventHandlerBase__uget_list this))
-    local jfirst_N68394 : bool = true
+    local jfirst_N67881 : bool = true
     loop ()
-        jfirst_N68394 = false
+        jfirst_N67881 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
         loop ()
@@ -198,9 +198,9 @@ fn DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO__xGameKeyEvent (thi
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (deref l_size)
-    local jfirst_N69144 : bool = true
+    local jfirst_N68631 : bool = true
     loop ()
-        jfirst_N69144 = false
+        jfirst_N68631 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
         loop ()
@@ -295,12 +295,12 @@ fn DownKeyEventHandlerBase__m_toString_0 (this)
         return 0:i64
     local l_eventListenerInterface : i64 = 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N70442 : bool = true
+    local jfirst_N69929 : bool = true
     loop ()
-        if (not (deref jfirst_N70442))
+        if (not (deref jfirst_N69929))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N70442 = false
+        jfirst_N69929 = false
         if (not (jt (jb ((deref l_index) < (jm_size_0 (DownKeyEventHandlerBase__uget_list this))))))
             break;
         loop ()

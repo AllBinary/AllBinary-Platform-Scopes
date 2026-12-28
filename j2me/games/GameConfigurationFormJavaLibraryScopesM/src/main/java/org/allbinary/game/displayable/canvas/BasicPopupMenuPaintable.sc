@@ -154,6 +154,14 @@ fn BasicPopupMenuPaintable__m_updateMeasurement_1__pO__xGraphics (this p_graphic
     (BasicPopupMenuPaintable__uset_offset this (ji ((jishr (BasicPopupMenuPaintable__uget_heightOffset this) 1:i64) + (do (if (jt (jm_isJOGL_0 (SWTJOGLProcessor__s_getInstance_0))) 4:i64) (else 0:i64)))))
     if ((deref jexc) != 0:i64)
         return 0:i64
+    if (jt (jnot (TextAnimation__s_isFontTextureOffset_0)))
+        (BasicPopupMenuPaintable__uset_BORDER this (jishr (jm_getWidth_0 (BasicPopupMenuPaintable__uget_rectangle this)) 1:i64))
+        if ((deref jexc) != 0:i64)
+            return 0:i64
+        (BasicPopupMenuPaintable__uset_offset this (jishr (ji ((jm_getHeight_0 (BasicPopupMenuPaintable__uget_rectangle this)) - (ji ((jm_getHeight_0 (deref l_font)) * (jm_length_0 (BasicPopupMenuPaintable__uget_label this)))))) 1:i64))
+        if ((deref jexc) != 0:i64)
+            return 0:i64
+        _;
     (BasicPopupMenuPaintable__uset_myFontProcessor this (MyFontProcessor__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64

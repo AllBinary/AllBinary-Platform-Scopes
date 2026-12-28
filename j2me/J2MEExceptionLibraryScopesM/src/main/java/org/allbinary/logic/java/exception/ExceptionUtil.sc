@@ -79,14 +79,16 @@ fn ExceptionUtil__m_getStackTrace_1__pO__xThrowable (this p_e)
     let this = (jI this)
     let p_e = (jI p_e)
     local l_e : i64 = p_e
-    local l_bs : i64 = (ByteArrayOutputStream__new_0)
-    if ((deref jexc) != 0:i64)
-        return 0:i64
-    (jm_printStackTrace_0 (deref l_e))
-    if ((deref jexc) != 0:i64)
-        return 0:i64
-    local l_output : i64 = (jm_toString_0 (deref l_bs))
-    if ((deref jexc) != 0:i64)
-        return 0:i64
-    return (jr_newString1 (deref l_output))
+    if (jt (jb ((deref l_e) != 0:i64)))
+        local l_bs : i64 = (ByteArrayOutputStream__new_0)
+        if ((deref jexc) != 0:i64)
+            return 0:i64
+        (jm_printStackTrace_0 (deref l_e))
+        if ((deref jexc) != 0:i64)
+            return 0:i64
+        local l_output : i64 = (jm_toString_0 (deref l_bs))
+        if ((deref jexc) != 0:i64)
+            return 0:i64
+        return (jr_newString1 (deref l_output))
+    return (ExceptionUtil__uget_NONE this)
 

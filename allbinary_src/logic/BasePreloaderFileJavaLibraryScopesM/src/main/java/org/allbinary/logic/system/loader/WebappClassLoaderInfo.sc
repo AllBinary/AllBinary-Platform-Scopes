@@ -16,6 +16,19 @@
 # jpackage org.allbinary.logic.system.loader
 # jclass WebappClassLoaderInfo extends Object
 global WebappClassLoaderInfo__sinit = 0:i64
+global WebappClassLoaderInfo__sv_CLASS_LOCK_OBJECT = 0:i64
+# jsig WebappClassLoaderInfo__sget_CLASS_LOCK_OBJECT -> i64
+fn WebappClassLoaderInfo__sget_CLASS_LOCK_OBJECT ()
+    returning i64
+    (WebappClassLoaderInfo__clinit)
+    return (deref WebappClassLoaderInfo__sv_CLASS_LOCK_OBJECT)
+# jsig WebappClassLoaderInfo__sset_CLASS_LOCK_OBJECT i64 -> i64
+fn WebappClassLoaderInfo__sset_CLASS_LOCK_OBJECT (v)
+    returning i64
+    let v = (jI v)
+    (WebappClassLoaderInfo__clinit)
+    WebappClassLoaderInfo__sv_CLASS_LOCK_OBJECT = v
+    return v
 global WebappClassLoaderInfo__sv_classLoader = 0:i64
 # jsig WebappClassLoaderInfo__sget_classLoader -> i64
 fn WebappClassLoaderInfo__sget_classLoader ()
@@ -36,6 +49,7 @@ fn WebappClassLoaderInfo__clinit ()
         return 0:i64
     WebappClassLoaderInfo__sinit = 1:i64
     (Object__clinit)
+    WebappClassLoaderInfo__sv_CLASS_LOCK_OBJECT = (SynchObject__new_0)
     WebappClassLoaderInfo__sv_classLoader = (jgetf_NULL_OBJECT (NullUtil__s_getInstance_0))
     return 0:i64
 # jsig WebappClassLoaderInfo__initFields i64 -> i64

@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.input.motion.gesture.observer
 # jclass MotionEventCircularPool extends Object
-# jfield MotionEventCircularPool MIN eventPool
+# jfield MotionEventCircularPool lockObject MIN eventPool
 global MotionEventCircularPool__sinit = 0:i64
 # jsig MotionEventCircularPool__clinit -> i64
 fn MotionEventCircularPool__clinit ()
@@ -29,6 +29,9 @@ fn MotionEventCircularPool__clinit ()
 fn MotionEventCircularPool__initFields (this)
     returning i64
     let this = (jI this)
+    (MotionEventCircularPool__uset_lockObject this (SynchObject__new_0))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
     (MotionEventCircularPool__uset_MIN this (jm_getId_0 (jgetf_LAST_MOTION (TouchMotionGestureFactory__s_getInstance_0))))
     if ((deref jexc) != 0:i64)
         return 0:i64

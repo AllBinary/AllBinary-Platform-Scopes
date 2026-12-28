@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.input.motion.button
 # jclass TouchButtonFactory extends Object
-# jfield TouchButtonFactory LIST list savedList saved
+# jfield TouchButtonFactory lockObject LIST list savedList saved
 global TouchButtonFactory__sinit = 0:i64
 global TouchButtonFactory__sv_SINGLETON = 0:i64
 # jsig TouchButtonFactory__sget_SINGLETON -> i64
@@ -43,6 +43,9 @@ fn TouchButtonFactory__clinit ()
 fn TouchButtonFactory__initFields (this)
     returning i64
     let this = (jI this)
+    (TouchButtonFactory__uset_lockObject this (SynchObject__new_0))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
     (TouchButtonFactory__uset_LIST this (jm_getImmutableInstance_0 (BasicArrayListUtil__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64

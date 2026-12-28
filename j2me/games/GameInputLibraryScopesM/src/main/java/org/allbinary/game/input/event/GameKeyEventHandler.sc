@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.input.event
 # jclass GameKeyEventHandler extends Object
-# jfield GameKeyEventHandler logUtil commonStrings pressGameKeyEventHandler upGameKeyEventHandler downGameKeyEventHandler
+# jfield GameKeyEventHandler lockObject logUtil commonStrings pressGameKeyEventHandler upGameKeyEventHandler downGameKeyEventHandler
 global GameKeyEventHandler__sinit = 0:i64
 global GameKeyEventHandler__sv_instance = 0:i64
 # jsig GameKeyEventHandler__sget_instance -> i64
@@ -43,6 +43,9 @@ fn GameKeyEventHandler__clinit ()
 fn GameKeyEventHandler__initFields (this)
     returning i64
     let this = (jI this)
+    (GameKeyEventHandler__uset_lockObject this (SynchObject__new_0))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
     (GameKeyEventHandler__uset_logUtil this (LogUtil__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64

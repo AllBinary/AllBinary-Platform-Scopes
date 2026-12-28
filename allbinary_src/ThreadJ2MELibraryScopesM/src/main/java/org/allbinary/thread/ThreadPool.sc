@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.thread
 # jclass ThreadPool extends Object
-# jfield ThreadPool logUtil commonStrings NULL_RUNNABLE threadPoolStrings threadObjectUtil poolName priority isAlive taskQueue threadID numThreads runningTask
+# jfield ThreadPool lockObject logUtil commonStrings NULL_RUNNABLE threadPoolStrings threadObjectUtil poolName priority isAlive taskQueue threadID numThreads runningTask
 global ThreadPool__sinit = 0:i64
 global ThreadPool__sv_ROOT_NAME = 0:i64
 # jsig ThreadPool__sget_ROOT_NAME -> i64
@@ -57,6 +57,9 @@ fn ThreadPool__clinit ()
 fn ThreadPool__initFields (this)
     returning i64
     let this = (jI this)
+    (ThreadPool__uset_lockObject this (Object__new_0))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
     (ThreadPool__uset_logUtil this (LogUtil__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
@@ -120,12 +123,12 @@ fn ThreadPool__m_init_0 (this)
             return 0:i64
         local l_pooledThread : i64 = 0:i64
         local l_i : i64 = 0:i64
-        local jfirst_N70721 : bool = true
+        local jfirst_N68054 : bool = true
         loop ()
-            if (not (deref jfirst_N70721))
+            if (not (deref jfirst_N68054))
                 l_i = (ji ((deref l_i) + 1:i64))
                 _;
-            jfirst_N70721 = false
+            jfirst_N68054 = false
             if (not (jt (jb ((deref l_i) < (ThreadPool__uget_numThreads this)))))
                 break;
             l_pooledThread = (PooledThread__new_1 this)
@@ -168,12 +171,12 @@ fn ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable (this p_task)
         local l_runnable : i64 = 0:i64
         local l_lowerPriorityRunnable : i64 = (jgetf_NULL_PRIORITY_RUNNABLE (ThreadPool__uget_threadObjectUtil this))
         local l_index : i64 = 0:i64
-        local jfirst_N71167 : bool = true
+        local jfirst_N68500 : bool = true
         loop ()
-            if (not (deref jfirst_N71167))
+            if (not (deref jfirst_N68500))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N71167 = false
+            jfirst_N68500 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             l_runnable = (jm_get_1__hI (ThreadPool__uget_taskQueue this) (deref l_index))
@@ -198,7 +201,7 @@ fn ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable (this p_task)
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
-        (jm_notify_0 this)
+        (jm_notify_0 (ThreadPool__uget_lockObject this))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -218,7 +221,7 @@ fn ThreadPool__m_runTask_1__pO__xRunnable (this p_task)
         (jm_add_1__hO__xRunnable (ThreadPool__uget_taskQueue this) (deref l_task))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_notify_0 this)
+        (jm_notify_0 (ThreadPool__uget_lockObject this))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -231,7 +234,7 @@ fn ThreadPool__m_getTask_0 (this)
         if (jt (jb ((jm_size_0 (ThreadPool__uget_taskQueue this)) == 0:i64)))
             if (jt (jnot (ThreadPool__uget_isAlive this)))
                 return (ThreadPool__uget_NULL_RUNNABLE this)
-            (jm_wait_0 this)
+            (jm_wait_0 (ThreadPool__uget_lockObject this))
             if ((deref jexc) != 0:i64)
                 break;
             repeat;
@@ -262,6 +265,9 @@ fn ThreadPool__m_close_0 (this)
         (jm_clear_0 (ThreadPool__uget_taskQueue this))
         if ((deref jexc) != 0:i64)
             return 0:i64
+        (jm_notifyAll_0 (ThreadPool__uget_lockObject this))
+        if ((deref jexc) != 0:i64)
+            return 0:i64
         _;
     return 0:i64
 # jsig ThreadPool__m_join_0 i64 -> i64
@@ -272,7 +278,7 @@ fn ThreadPool__m_join_0 (this)
     (jm_clear_0 (ThreadPool__uget_taskQueue this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_notifyAll_0 this)
+    (jm_notifyAll_0 (ThreadPool__uget_lockObject this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64

@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.logic.system.os
 # jclass OperatingSystemFactory extends Object
-# jfield OperatingSystemFactory logUtil commonStrings genericOperatingSystem hasDetected
+# jfield OperatingSystemFactory lockObject logUtil commonStrings genericOperatingSystem hasDetected
 global OperatingSystemFactory__sinit = 0:i64
 global OperatingSystemFactory__sv_instance = 0:i64
 # jsig OperatingSystemFactory__sget_instance -> i64
@@ -43,6 +43,9 @@ fn OperatingSystemFactory__clinit ()
 fn OperatingSystemFactory__initFields (this)
     returning i64
     let this = (jI this)
+    (OperatingSystemFactory__uset_lockObject this (Object__new_0))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
     (OperatingSystemFactory__uset_logUtil this (LogUtil__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64

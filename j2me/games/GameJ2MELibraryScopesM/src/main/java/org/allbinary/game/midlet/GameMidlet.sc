@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.midlet
 # jclass GameMidlet extends ProgressMidlet implements CommandListener
-# jfield GameMidlet enumerationUtil basicColorFactory features midletStrings myCommandsFactory gameStrings gameAdStateFactory gameStateFactory tsUtil DISPLAYABLE COMMAND_NAME NO_COMMAND NO_DISPLAYABLE COMMAND_ACTION PAUSE_APP_BACKGROUND UN_PAUSE_APP_BACKGROUND aboutCommandProcessor webCommandProcessor gameMidletStateFactory gameStartTimeHelper fullScreenUtil debugInterface allbinaryGameCanvasRunnableInterface thread loadGameForm isFullScreen resized startedBefore
+# jfield GameMidlet lockObject enumerationUtil basicColorFactory features midletStrings myCommandsFactory gameStrings gameAdStateFactory gameStateFactory tsUtil DISPLAYABLE COMMAND_NAME NO_COMMAND NO_DISPLAYABLE COMMAND_ACTION PAUSE_APP_BACKGROUND UN_PAUSE_APP_BACKGROUND aboutCommandProcessor webCommandProcessor gameMidletStateFactory gameStartTimeHelper fullScreenUtil debugInterface allbinaryGameCanvasRunnableInterface thread loadGameForm isFullScreen resized startedBefore
 global GameMidlet__sinit = 0:i64
 # jsig GameMidlet__clinit -> i64
 fn GameMidlet__clinit ()
@@ -29,6 +29,9 @@ fn GameMidlet__clinit ()
 fn GameMidlet__initFields (this)
     returning i64
     let this = (jI this)
+    (GameMidlet__uset_lockObject this (SynchObject__new_0))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
     (GameMidlet__uset_enumerationUtil this (EnumerationUtil__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
@@ -124,7 +127,7 @@ fn GameMidlet__init_1 (this p_clientInformationFactory)
     (jm_init_1__hO (deref l_progressCanvas) this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_addListenerInterface_1__hU (GameFeatureEventHandler__s_getInstance_0) (ChangedGameFeatureListener__s_getInstance_0))
+    (jm_addListenerInterface_1__hU__xChangedGameFeatureListener (GameFeatureEventHandler__s_getInstance_0) (ChangedGameFeatureListener__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_clear_0 (GamePersistanceSingleton__s_getInstance_0))
@@ -814,7 +817,7 @@ fn GameMidlet__m_commandAction_2__pOO__xCommand_Displayable (this p_command p_di
                                                                                                                     local l_keyValuePersistance : i64 = (GamePersistanceSingleton__s_getInstance_0)
                                                                                                                     if ((deref jexc) != 0:i64)
                                                                                                                         break;
-                                                                                                                    (jm_setStartStateHashtable_1__hU this (jm_get_1__hI (deref l_keyValuePersistance) (deref l_index)))
+                                                                                                                    (jm_setStartStateHashtable_1__hU__xABHashtable this (jm_get_1__hI (deref l_keyValuePersistance) (deref l_index)))
                                                                                                                     if ((deref jexc) != 0:i64)
                                                                                                                         break;
                                                                                                                     local l_menuListener : i64 = (jm_getLoadGameForm_0 this)

@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.input
 # jclass GameInput extends Object
-# jfield GameInput logUtil commonStrings gameKeyEventList removalGameKeyEventList isRemoveDuplicateKeyPresses
+# jfield GameInput lockObject logUtil commonStrings gameKeyEventList removalGameKeyEventList isRemoveDuplicateKeyPresses
 global GameInput__sinit = 0:i64
 # jsig GameInput__clinit -> i64
 fn GameInput__clinit ()
@@ -29,6 +29,9 @@ fn GameInput__clinit ()
 fn GameInput__initFields (this)
     returning i64
     let this = (jI this)
+    (GameInput__uset_lockObject this (SynchObject__new_0))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
     (GameInput__uset_logUtil this (LogUtil__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
@@ -116,9 +119,9 @@ fn GameInput__m_removeNonAIInputGameKeyEvents_0 (this)
     local l_list : i64 = (GameInput__uget_gameKeyEventList this)
     local l_gameKeyEvent : i64 = 0:i64
     local l_index : i64 = (jm_size_0 (deref l_list))
-    local jfirst_N69046 : bool = true
+    local jfirst_N68054 : bool = true
     loop ()
-        jfirst_N69046 = false
+        jfirst_N68054 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
         l_gameKeyEvent = (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index))
@@ -143,21 +146,21 @@ fn GameInput__m_update_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N69389 : bool = true
+    local jfirst_N68415 : bool = true
     loop ()
-        if (not (deref jfirst_N69389))
+        if (not (deref jfirst_N68415))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N69389 = false
+        jfirst_N68415 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_anyType : i64 = (jr_aget (jgetf_objectArray (deref l_removeList)) (deref l_index))
         if ((deref jexc) != 0:i64)
             break;
         local l_index2 : i64 = (jm_size_0 (deref l_list))
-        local jfirst_N69452 : bool = true
+        local jfirst_N68478 : bool = true
         loop ()
-            jfirst_N69452 = false
+            jfirst_N68478 = false
             if (not (jt (jb ((do (l_index2 = (ji ((deref l_index2) - 1:i64))) (deref l_index2)) >= 0:i64))))
                 break;
             if (jt (jb ((jr_aget (jgetf_objectArray (deref l_list)) (deref l_index2)) == (deref l_anyType))))

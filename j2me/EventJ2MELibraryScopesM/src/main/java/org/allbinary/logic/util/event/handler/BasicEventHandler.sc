@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.logic.util.event.handler
 # jclass BasicEventHandler extends Object implements BasicEventHandlerInterface
-# jfield BasicEventHandler logUtil commonStrings eventStrings eventListenerInterfaceList
+# jfield BasicEventHandler lockObject logUtil commonStrings eventStrings eventListenerInterfaceList
 global BasicEventHandler__sinit = 0:i64
 # jsig BasicEventHandler__clinit -> i64
 fn BasicEventHandler__clinit ()
@@ -29,6 +29,9 @@ fn BasicEventHandler__clinit ()
 fn BasicEventHandler__initFields (this)
     returning i64
     let this = (jI this)
+    (BasicEventHandler__uset_lockObject this (Object__new_0))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
     (BasicEventHandler__uset_logUtil this (LogUtil__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
@@ -79,12 +82,12 @@ fn BasicEventHandler__m_addListeners_1__pO__xBasicArrayList (this p_vector)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N68515 : bool = true
+    local jfirst_N67529 : bool = true
     loop ()
-        if (not (deref jfirst_N68515))
+        if (not (deref jfirst_N67529))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N68515 = false
+        jfirst_N67529 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_eventListenerInterface = (jm_get_1__hI (deref l_vector) (deref l_index))
@@ -108,12 +111,12 @@ fn BasicEventHandler__m_removeListeners_1__pO__xBasicArrayList (this p_vector)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N68815 : bool = true
+    local jfirst_N67829 : bool = true
     loop ()
-        if (not (deref jfirst_N68815))
+        if (not (deref jfirst_N67829))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N68815 = false
+        jfirst_N67829 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_eventListenerInterface = (jm_get_1__hI (deref l_vector) (deref l_index))

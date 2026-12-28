@@ -80,7 +80,23 @@ fn NullGameCanvas__s_createNull_0 ()
     returning i64
     (NullGameCanvas__clinit)
     loop ()
-        return (NullGameCanvas__new_1 (AllBinaryGameLayerManager__s_getNullInstance_0))
+        local jreturn_N89207 : i64 = (NullGameCanvas__new_1 (AllBinaryGameLayerManager__s_getNullInstance_0))
+        if ((deref jexc) != 0:i64)
+            break;
+        return (deref jreturn_N89207)
+    if (((deref jexc) != 0:i64) and (jr_catch (deref jcid_Exception)))
+        local l_e : i64 = (deref jexc)
+        jexc = 0:i64
+        (jm_put_4__hSSSU (LogUtil__s_getInstance_0) (jgetf_EXCEPTION (CommonStrings__s_getInstance_0)) (jr_str "NullGameCanvas") (jgetf_GET_INSTANCE (CommonStrings__s_getInstance_0)) (deref l_e))
+        if ((deref jexc) != 0:i64)
+            return 0:i64
+        (jthrow (RuntimeException__new_0))
+        if ((deref jexc) != 0:i64)
+            return 0:i64
+        _;
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return 0:i64
 # jsig NullGameCanvas__s_getInstance_0 -> i64
 fn NullGameCanvas__s_getInstance_0 ()
     returning i64

@@ -15,6 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.graphics
 # jclass ResizableListenerHandler extends Object
+# jfield ResizableListenerHandler lockObject
 global ResizableListenerHandler__sinit = 0:i64
 global ResizableListenerHandler__sv_instance = 0:i64
 # jsig ResizableListenerHandler__sget_instance -> i64
@@ -42,6 +43,9 @@ fn ResizableListenerHandler__clinit ()
 fn ResizableListenerHandler__initFields (this)
     returning i64
     let this = (jI this)
+    (ResizableListenerHandler__uset_lockObject this (Object__new_0))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
     return 0:i64
 # jsig ResizableListenerHandler__init_0 i64 -> i64
 fn ResizableListenerHandler__init_0 (this)

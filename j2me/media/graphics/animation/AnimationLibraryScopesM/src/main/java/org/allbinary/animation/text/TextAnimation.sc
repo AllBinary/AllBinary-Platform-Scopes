@@ -17,6 +17,19 @@
 # jclass TextAnimation extends IndexedAnimation implements UpdateMyFontInterface
 # jfield TextAnimation updateMyFontProcessor myFontProcessor textArrayP anchor fontHeight offsetY textChangeListener
 global TextAnimation__sinit = 0:i64
+global TextAnimation__sv_fontTextureOffset = 0:i64
+# jsig TextAnimation__sget_fontTextureOffset -> i64
+fn TextAnimation__sget_fontTextureOffset ()
+    returning i64
+    (TextAnimation__clinit)
+    return (deref TextAnimation__sv_fontTextureOffset)
+# jsig TextAnimation__sset_fontTextureOffset i64 -> i64
+fn TextAnimation__sset_fontTextureOffset (v)
+    returning i64
+    let v = (jI v)
+    (TextAnimation__clinit)
+    TextAnimation__sv_fontTextureOffset = v
+    return v
 # jsig TextAnimation__clinit -> i64
 fn TextAnimation__clinit ()
     returning i64
@@ -24,6 +37,7 @@ fn TextAnimation__clinit ()
         return 0:i64
     TextAnimation__sinit = 1:i64
     (IndexedAnimation__clinit)
+    TextAnimation__sv_fontTextureOffset = 1:i64
     return 0:i64
 # jsig TextAnimation__initFields i64 -> i64
 fn TextAnimation__initFields (this)
@@ -50,6 +64,19 @@ fn TextAnimation__initFields (this)
     (TextAnimation__uset_textChangeListener this (TextChangeListener__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
+    return 0:i64
+# jsig TextAnimation__s_isFontTextureOffset_0 -> i64
+fn TextAnimation__s_isFontTextureOffset_0 ()
+    returning i64
+    (TextAnimation__clinit)
+    return (TextAnimation__sget_fontTextureOffset)
+# jsig TextAnimation__s_setFontTextureOffset_1__pZ i64 -> i64
+fn TextAnimation__s_setFontTextureOffset_1__pZ (p_fontTextureOffset)
+    returning i64
+    let p_fontTextureOffset = (jI p_fontTextureOffset)
+    (TextAnimation__clinit)
+    local l_fontTextureOffset : i64 = p_fontTextureOffset
+    (TextAnimation__sset_fontTextureOffset (deref l_fontTextureOffset))
     return 0:i64
 # jsig TextAnimation__init_2 i64 i64 i64 -> i64
 fn TextAnimation__init_2 (this p_text p_animationBehavior)
@@ -91,7 +118,7 @@ fn TextAnimation__m_updateMeasurement_1__pO__xGraphics (this p_graphics)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_adjustedFontHeight : i64 = (jr_d2i (jd (0.0:f64 - (jf (jd ((jf (jl2d (TextAnimation__uget_fontHeight this))) * (jf (jd 2.0:f64))))))))
-    (TextAnimation__uset_offsetY this (do (if (jt (jm_isJOGL_0 (SWTJOGLProcessor__s_getInstance_0))) (deref l_adjustedFontHeight)) (else 0:i64)))
+    (TextAnimation__uset_offsetY this (do (if (jt (jb ((jt (TextAnimation__sget_fontTextureOffset)) and (jt (jm_isJOGL_0 (SWTJOGLProcessor__s_getInstance_0)))))) (deref l_adjustedFontHeight)) (else 0:i64)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_onMeasure_0 (TextAnimation__uget_textChangeListener this))
@@ -141,12 +168,12 @@ fn TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int (this p_graphics 
         return 0:i64
     local l_size : i64 = (jr_alen (TextAnimation__uget_textArrayP this))
     local l_index : i64 = 0:i64
-    local jfirst_N77363 : bool = true
+    local jfirst_N70257 : bool = true
     loop ()
-        if (not (deref jfirst_N77363))
+        if (not (deref jfirst_N70257))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N77363 = false
+        jfirst_N70257 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         (jm_drawString_4__hSIII (deref l_graphics) (jr_aget (TextAnimation__uget_textArrayP this) (deref l_index)) (deref l_x) (ji ((ji ((deref l_y) + (TextAnimation__uget_offsetY this))) + (ji ((deref l_index) * (TextAnimation__uget_fontHeight this))))) (TextAnimation__uget_anchor this))
@@ -214,12 +241,12 @@ fn TextAnimation__m_setText_1__pS (this p_text)
         if ((deref jexc) != 0:i64)
             return 0:i64
         local l_index : i64 = 0:i64
-        local jfirst_N78436 : bool = true
+        local jfirst_N71330 : bool = true
         loop ()
-            if (not (deref jfirst_N78436))
+            if (not (deref jfirst_N71330))
                 l_index = (ji ((deref l_index) + 1:i64))
                 _;
-            jfirst_N78436 = false
+            jfirst_N71330 = false
             if (not (jt (jb ((deref l_index) < (deref l_size)))))
                 break;
             (jr_aset (deref l_textArray) (deref l_index) (jm_get_1__hI (deref l_list) (deref l_index)))

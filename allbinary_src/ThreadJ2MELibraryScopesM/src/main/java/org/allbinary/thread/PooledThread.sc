@@ -81,6 +81,8 @@ fn PooledThread__m_run_0 (this)
                 l_task2 = (jm_getTask_0 (PooledThread__uget_threadPool this))
                 if ((deref jexc) != 0:i64)
                     break;
+                if (jt (jb ((deref l_task2) == (jgetf_NULL_RUNNABLE (PooledThread__uget_threadPool this)))))
+                    return 0:i64
                 (jsetf_runningTask (PooledThread__uget_threadPool this) 1:i64)
                 (jm_startTask_1__hO__xRunnable (PooledThread__uget_threadPool this) (deref l_task2))
                 if ((deref jexc) != 0:i64)

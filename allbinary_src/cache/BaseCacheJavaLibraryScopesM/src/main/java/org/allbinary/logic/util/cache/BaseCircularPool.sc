@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.logic.util.cache
 # jclass BaseCircularPool extends Object
-# jfield BaseCircularPool circularIndexUtil OBJECT_ARRAY
+# jfield BaseCircularPool lockObject circularIndexUtil OBJECT_ARRAY
 global BaseCircularPool__sinit = 0:i64
 # jsig BaseCircularPool__clinit -> i64
 fn BaseCircularPool__clinit ()
@@ -29,6 +29,9 @@ fn BaseCircularPool__clinit ()
 fn BaseCircularPool__initFields (this)
     returning i64
     let this = (jI this)
+    (BaseCircularPool__uset_lockObject this (Object__new_0))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
     (BaseCircularPool__uset_circularIndexUtil this (CircularIndexUtil__sget_NULL_CIRCULAR_INDEX_UTIL))
     if ((deref jexc) != 0:i64)
         return 0:i64
@@ -77,12 +80,12 @@ fn BaseCircularPool__m_init_1__pO__xAllBinaryObjectFactoryInterface (this p_allB
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N66710 : bool = true
+    local jfirst_N66369 : bool = true
     loop ()
-        if (not (deref jfirst_N66710))
+        if (not (deref jfirst_N66369))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N66710 = false
+        jfirst_N66369 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         (jr_aset (BaseCircularPool__uget_OBJECT_ARRAY this) (deref l_index) (jm_getInstance_0 (deref l_allBinaryObjectFactoryInterface)))

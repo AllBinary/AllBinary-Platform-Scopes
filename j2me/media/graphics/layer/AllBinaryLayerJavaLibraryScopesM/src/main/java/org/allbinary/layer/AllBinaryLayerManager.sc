@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.layer
 # jclass AllBinaryLayerManager extends LayerManager
-# jfield AllBinaryLayerManager layerManagerEventHandler createLayerManagerEvent deleteLayerManagerEvent basicLayerProcessorArray
+# jfield AllBinaryLayerManager lockObject layerManagerEventHandler createLayerManagerEvent deleteLayerManagerEvent basicLayerProcessorArray
 global AllBinaryLayerManager__sinit = 0:i64
 # jsig AllBinaryLayerManager__clinit -> i64
 fn AllBinaryLayerManager__clinit ()
@@ -29,6 +29,9 @@ fn AllBinaryLayerManager__clinit ()
 fn AllBinaryLayerManager__initFields (this)
     returning i64
     let this = (jI this)
+    (AllBinaryLayerManager__uset_lockObject this (SynchObject__new_0))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
     (AllBinaryLayerManager__uset_layerManagerEventHandler this (LayerManagerEventHandler__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
@@ -79,12 +82,12 @@ fn AllBinaryLayerManager__m_log_0 (this)
     let this = (jI this)
     local l_size : i64 = (jr_alen (AllBinaryLayerManager__uget_basicLayerProcessorArray this))
     local l_index : i64 = 0:i64
-    local jfirst_N70029 : bool = true
+    local jfirst_N72129 : bool = true
     loop ()
-        if (not (deref jfirst_N70029))
+        if (not (deref jfirst_N72129))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N70029 = false
+        jfirst_N72129 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_layerProcessorInterface : i64 = (jr_aget (AllBinaryLayerManager__uget_basicLayerProcessorArray this) (deref l_index))
@@ -140,9 +143,9 @@ fn AllBinaryLayerManager__m_appendProcessors_1__pO__xAllBinaryLayer (this p_laye
         return 0:i64
     local l_layerProcessorInterface : i64 = 0:i64
     local l_index : i64 = (jr_alen (AllBinaryLayerManager__uget_basicLayerProcessorArray this))
-    local jfirst_N70640 : bool = true
+    local jfirst_N72740 : bool = true
     loop ()
-        jfirst_N70640 = false
+        jfirst_N72740 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
         l_layerProcessorInterface = (jr_aget (AllBinaryLayerManager__uget_basicLayerProcessorArray this) (deref l_index))
@@ -171,9 +174,9 @@ fn AllBinaryLayerManager__m_remove_1__pO__xAllBinaryLayer (this p_layerInterface
         return 0:i64
     local l_layerProcessorInterface : i64 = 0:i64
     local l_index : i64 = (jr_alen (AllBinaryLayerManager__uget_basicLayerProcessorArray this))
-    local jfirst_N71008 : bool = true
+    local jfirst_N73116 : bool = true
     loop ()
-        jfirst_N71008 = false
+        jfirst_N73116 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
         l_layerProcessorInterface = (jr_aget (AllBinaryLayerManager__uget_basicLayerProcessorArray this) (deref l_index))
@@ -196,12 +199,12 @@ fn AllBinaryLayerManager__m_process_0 (this)
     local l_layerProcessorInterface : i64 = 0:i64
     local l_size : i64 = (jr_alen (AllBinaryLayerManager__uget_basicLayerProcessorArray this))
     local l_index : i64 = 0:i64
-    local jfirst_N71338 : bool = true
+    local jfirst_N73456 : bool = true
     loop ()
-        if (not (deref jfirst_N71338))
+        if (not (deref jfirst_N73456))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N71338 = false
+        jfirst_N73456 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_layerProcessorInterface = (jr_aget (AllBinaryLayerManager__uget_basicLayerProcessorArray this) (deref l_index))
@@ -221,12 +224,12 @@ fn AllBinaryLayerManager__m_cleanup_0 (this)
     local l_layerProcessorInterface : i64 = 0:i64
     local l_size : i64 = (jr_alen (AllBinaryLayerManager__uget_basicLayerProcessorArray this))
     local l_index : i64 = 0:i64
-    local jfirst_N71595 : bool = true
+    local jfirst_N73713 : bool = true
     loop ()
-        if (not (deref jfirst_N71595))
+        if (not (deref jfirst_N73713))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N71595 = false
+        jfirst_N73713 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         l_layerProcessorInterface = (jr_aget (AllBinaryLayerManager__uget_basicLayerProcessorArray this) (deref l_index))

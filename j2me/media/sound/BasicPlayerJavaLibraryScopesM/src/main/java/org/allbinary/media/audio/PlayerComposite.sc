@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.media.audio
 # jclass PlayerComposite extends Object implements Controllable Player
-# jfield PlayerComposite logUtil commonStrings player timeElapsedHelper gameTickTimeDelayHelper
+# jfield PlayerComposite lockObject logUtil commonStrings player timeElapsedHelper gameTickTimeDelayHelper
 global PlayerComposite__sinit = 0:i64
 # jsig PlayerComposite__clinit -> i64
 fn PlayerComposite__clinit ()
@@ -29,6 +29,9 @@ fn PlayerComposite__clinit ()
 fn PlayerComposite__initFields (this)
     returning i64
     let this = (jI this)
+    (PlayerComposite__uset_lockObject this (Object__new_0))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
     (PlayerComposite__uset_logUtil this (LogUtil__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
@@ -179,7 +182,20 @@ fn PlayerComposite__m_setMediaTime_1__pL (this p_now)
     let p_now = (jI p_now)
     local l_now : i64 = p_now
     loop ()
-        return (jm_setMediaTime_1__hL (PlayerComposite__uget_player this) (deref l_now))
+        local jreturn_N79069 : i64 = (jm_setMediaTime_1__hL (PlayerComposite__uget_player this) (deref l_now))
+        if ((deref jexc) != 0:i64)
+            break;
+        return (deref jreturn_N79069)
+    if (((deref jexc) != 0:i64) and (jr_catch (deref jcid_Exception)))
+        local l_e : i64 = (deref jexc)
+        jexc = 0:i64
+        (jm_put_4__hSOSU (PlayerComposite__uget_logUtil this) (jgetf_EXCEPTION (PlayerComposite__uget_commonStrings this)) this (jr_str "setMediaTime") (deref l_e))
+        if ((deref jexc) != 0:i64)
+            return 0:i64
+        return -1:i64
+    if ((deref jexc) != 0:i64)
+        return 0:i64
+    return 0:i64
 # jsig PlayerComposite__m_start_0 i64 -> i64
 fn PlayerComposite__m_start_0 (this)
     returning i64

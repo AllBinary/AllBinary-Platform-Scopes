@@ -109,12 +109,12 @@ fn HighScoresCanvasLevelChangeInputProcessor__m_update_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N80030 : bool = true
+    local jfirst_N86636 : bool = true
     loop ()
-        if (not (deref jfirst_N80030))
+        if (not (deref jfirst_N86636))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N80030 = false
+        jfirst_N86636 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         local l_anyType : i64 = (jr_aget (jgetf_objectArray (deref l_list)) (deref l_index))

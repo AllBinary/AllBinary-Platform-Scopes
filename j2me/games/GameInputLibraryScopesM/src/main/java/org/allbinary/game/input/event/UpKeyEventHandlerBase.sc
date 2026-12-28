@@ -135,9 +135,9 @@ fn UpKeyEventHandlerBase__m_fireEventForInteger_1__pO__xInteger (this p_eventObj
     let p_eventObject = (jI p_eventObject)
     local l_eventObject : i64 = p_eventObject
     local l_index : i64 = (jm_size_0 (UpKeyEventHandlerBase__uget_list this))
-    local jfirst_N68218 : bool = true
+    local jfirst_N67705 : bool = true
     loop ()
-        jfirst_N68218 = false
+        jfirst_N67705 = false
         if (not (jt (jb ((do (l_index = (ji ((deref l_index) - 1:i64))) (deref l_index)) >= 0:i64))))
             break;
         loop ()
@@ -218,12 +218,12 @@ fn UpKeyEventHandlerBase__m_toString_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N69328 : bool = true
+    local jfirst_N68815 : bool = true
     loop ()
-        if (not (deref jfirst_N69328))
+        if (not (deref jfirst_N68815))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N69328 = false
+        jfirst_N68815 = false
         if (not (jt (jb ((deref l_index) < (jm_size_0 (UpKeyEventHandlerBase__uget_list this))))))
             break;
         loop ()

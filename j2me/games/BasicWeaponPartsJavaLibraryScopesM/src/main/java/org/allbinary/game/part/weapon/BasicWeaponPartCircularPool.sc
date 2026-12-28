@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.part.weapon
 # jclass BasicWeaponPartCircularPool extends Object
-# jfield BasicWeaponPartCircularPool basicWeaponPart
+# jfield BasicWeaponPartCircularPool lockObject basicWeaponPart
 global BasicWeaponPartCircularPool__sinit = 0:i64
 global BasicWeaponPartCircularPool__sv_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL = 0:i64
 # jsig BasicWeaponPartCircularPool__sget_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL -> i64
@@ -43,6 +43,9 @@ fn BasicWeaponPartCircularPool__clinit ()
 fn BasicWeaponPartCircularPool__initFields (this)
     returning i64
     let this = (jI this)
+    (BasicWeaponPartCircularPool__uset_lockObject this (SynchObject__new_0))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
     (BasicWeaponPartCircularPool__uset_basicWeaponPart this (BasicWeaponPart__sget_NULL_BASIC_WEAPON_PART))
     if ((deref jexc) != 0:i64)
         return 0:i64

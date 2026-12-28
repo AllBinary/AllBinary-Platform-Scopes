@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.globals
 # jclass AppUrlGlobals extends UrlGlobalsInterface
-# jfield AppUrlGlobals path
+# jfield AppUrlGlobals lockObject path
 global AppUrlGlobals__sinit = 0:i64
 global AppUrlGlobals__sv_NULL_APP_URL_GLOBALS = 0:i64
 # jsig AppUrlGlobals__sget_NULL_APP_URL_GLOBALS -> i64
@@ -43,6 +43,9 @@ fn AppUrlGlobals__clinit ()
 fn AppUrlGlobals__initFields (this)
     returning i64
     let this = (jI this)
+    (AppUrlGlobals__uset_lockObject this (SynchObject__new_0))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
     (AppUrlGlobals__uset_path this (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64

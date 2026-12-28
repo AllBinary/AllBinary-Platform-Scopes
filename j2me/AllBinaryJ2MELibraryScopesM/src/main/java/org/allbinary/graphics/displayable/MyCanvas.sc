@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.graphics.displayable
 # jclass MyCanvas extends Canvas implements DisplayableInterface MyCommandInterface
-# jfield MyCanvas logUtil commonStrings canvasStrings stringUtil displayInfo name childNameList commandStack commandListener paused touchME
+# jfield MyCanvas lockObject logUtil commonStrings canvasStrings stringUtil displayInfo name childNameList commandStack commandListener paused touchME
 global MyCanvas__sinit = 0:i64
 # jsig MyCanvas__clinit -> i64
 fn MyCanvas__clinit ()
@@ -29,6 +29,9 @@ fn MyCanvas__clinit ()
 fn MyCanvas__initFields (this)
     returning i64
     let this = (jI this)
+    (MyCanvas__uset_lockObject this (SynchObject__new_0))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
     (MyCanvas__uset_logUtil this (LogUtil__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
@@ -169,12 +172,12 @@ fn MyCanvas__m_removeAllCommands_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = 0:i64
-    local jfirst_N80708 : bool = true
+    local jfirst_N84981 : bool = true
     loop ()
-        if (not (deref jfirst_N80708))
+        if (not (deref jfirst_N84981))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N80708 = false
+        jfirst_N84981 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
         (Canvas__m_removeCommand_1__hO__xCommand this (jm_pop_0 (MyCanvas__uget_commandStack this)))

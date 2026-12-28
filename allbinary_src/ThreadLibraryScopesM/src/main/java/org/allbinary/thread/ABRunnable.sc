@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.thread
 # jclass ABRunnable extends Object implements RunnableInterface
-# jfield ABRunnable running
+# jfield ABRunnable lockObject running
 global ABRunnable__sinit = 0:i64
 # jsig ABRunnable__clinit -> i64
 fn ABRunnable__clinit ()
@@ -29,6 +29,9 @@ fn ABRunnable__clinit ()
 fn ABRunnable__initFields (this)
     returning i64
     let this = (jI this)
+    (ABRunnable__uset_lockObject this (SynchObject__new_0))
+    if ((deref jexc) != 0:i64)
+        return 0:i64
     (ABRunnable__uset_running this 0:i64)
     if ((deref jexc) != 0:i64)
         return 0:i64

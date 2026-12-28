@@ -452,7 +452,7 @@ fn AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO__xDisplayChangeEvent (this p
     if ((deref jexc) != 0:i64)
         return 0:i64
     if (jt (jb ((AllBinaryGameCanvas__uget_currentTouchInputFactory this) != (NoButtonsTouchInputFactory__s_getInstance_0))))
-        (jm_toggle_2__hZU (AllBinaryGameCanvas__uget_touchButtonFactory this) (jm_isPaused_0 this) (jm_getList_0 (AllBinaryGameCanvas__uget_currentTouchInputFactory this)))
+        (jm_toggle_2__hZU__xboolean_BasicArrayList (AllBinaryGameCanvas__uget_touchButtonFactory this) (jm_isPaused_0 this) (jm_getList_0 (AllBinaryGameCanvas__uget_currentTouchInputFactory this)))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -542,7 +542,7 @@ fn AllBinaryGameCanvas__m_initMenu2_0 (this)
     local l_rectangle : i64 = (jm_createFormRectangle_0 (AllBinaryGameCanvas__uget_formUtil this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setMenuForm_1__hU this (CommandCurrentSelectionFormFactory__s_getInstance_8__hSAOOIZUU (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)) (deref l_items) (deref l_rectangle) (deref l_formType) 25:i64 0:i64 (jm_getBackgroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager this)) (jm_getForegroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager this))))
+    (jm_setMenuForm_1__hU__xScrollSelectionForm this (CommandCurrentSelectionFormFactory__s_getInstance_8__hSAOOIZUU__xString_ABCustomItemA_Rectangle_FormType_int_boolean_BasicColor_BasicColor (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0)) (deref l_items) (deref l_rectangle) (deref l_formType) 25:i64 0:i64 (jm_getBackgroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager this)) (jm_getForegroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager this))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_scrollSelectionForm : i64 = (jm_getMenuForm_0 this)
@@ -612,15 +612,15 @@ fn AllBinaryGameCanvas__m_updateMenu2_0 (this)
         return 0:i64
     local l_size : i64 = (jr_alen (deref l_items))
     local l_index : i64 = 0:i64
-    local jfirst_N112531 : bool = true
+    local jfirst_N113777 : bool = true
     loop ()
-        if (not (deref jfirst_N112531))
+        if (not (deref jfirst_N113777))
             l_index = (ji ((deref l_index) + 1:i64))
             _;
-        jfirst_N112531 = false
+        jfirst_N113777 = false
         if (not (jt (jb ((deref l_index) < (deref l_size)))))
             break;
-        (jm_append_1 (deref l_scrollSelectionForm) (jr_strOf (jr_aget (deref l_items) (deref l_index))))
+        (jm_append_1__hO (deref l_scrollSelectionForm) (jr_aget (deref l_items) (deref l_index)))
         if ((deref jexc) != 0:i64)
             break;
         repeat;
@@ -649,7 +649,7 @@ fn AllBinaryGameCanvas__m_pause_0 (this)
     (RunnableCanvas__m_pause_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_toggle_2__hZU (AllBinaryGameCanvas__uget_touchButtonFactory this) (jm_isPaused_0 this) (jm_getImmutableInstance_0 (BasicArrayListUtil__s_getInstance_0)))
+    (jm_toggle_2__hZU__xboolean_BasicArrayList (AllBinaryGameCanvas__uget_touchButtonFactory this) (jm_isPaused_0 this) (jm_getImmutableInstance_0 (BasicArrayListUtil__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_gc_0 (AllBinaryGameCanvas__uget_tsUtil this))
@@ -672,7 +672,7 @@ fn AllBinaryGameCanvas__m_unPause_0 (this)
     (RunnableCanvas__m_unPause_0 this)
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_toggle_2__hZU (AllBinaryGameCanvas__uget_touchButtonFactory this) (jm_isPaused_0 this) (jm_getImmutableInstance_0 (BasicArrayListUtil__s_getInstance_0)))
+    (jm_toggle_2__hZU__xboolean_BasicArrayList (AllBinaryGameCanvas__uget_touchButtonFactory this) (jm_isPaused_0 this) (jm_getImmutableInstance_0 (BasicArrayListUtil__s_getInstance_0)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_unPause_1__hO (AllBinaryGameCanvas__uget_gameBehavior this) this)
@@ -699,7 +699,7 @@ fn AllBinaryGameCanvas__m_popupMenu_0 (this)
 fn AllBinaryGameCanvas__m_popupMenu2_0 (this)
     returning i64
     let this = (jI this)
-    (jm_add_1__hU (AllBinaryGameCanvas__uget_primaryPlayerQueue this) (SelectSound__s_getInstance_0))
+    (jm_add_1__hU__xSound (AllBinaryGameCanvas__uget_primaryPlayerQueue this) (SelectSound__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setMenuPaintable_1__hO this (jm_getFormPaintable_0 this))
@@ -735,7 +735,7 @@ fn AllBinaryGameCanvas__m_toggleMenu_0 (this)
         _;
     else
         if (jt (jb ((jm_getMenuPaintable_0 this) == (jm_getFormPaintable_0 this))))
-            (jm_add_1__hU (AllBinaryGameCanvas__uget_primaryPlayerQueue this) (SelectSound__s_getInstance_0))
+            (jm_add_1__hU__xSound (AllBinaryGameCanvas__uget_primaryPlayerQueue this) (SelectSound__s_getInstance_0))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             (jm_unPause_0 this)
@@ -801,7 +801,7 @@ fn AllBinaryGameCanvas__m_close_0 (this)
 fn AllBinaryGameCanvas__m_processorInit_0 (this)
     returning i64
     let this = (jI this)
-    (jm_setMainStateProcessor_1__hU this (Processor__s_getInstance_0))
+    (jm_setMainStateProcessor_1__hU__xProcessor this (Processor__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setProcessGameProcessorInit_0 this)
@@ -852,7 +852,7 @@ fn AllBinaryGameCanvas__m_init_2__pOZ__xAllBinaryGameLayerManager_boolean (this 
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    (jm_setGameInputProcessor_1__hU this (Processor__s_getInstance_0))
+    (jm_setGameInputProcessor_1__hU__xProcessor this (Processor__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_features : i64 = (Features__s_getInstance_0)
@@ -876,7 +876,7 @@ fn AllBinaryGameCanvas__m_init_2__pOZ__xAllBinaryGameLayerManager_boolean (this 
     (AllBinaryGameCanvas__uset_realEndGameProcessor this (EndGameProcessor__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setEndGameProcessor_1__hU this (Processor__s_getInstance_0))
+    (jm_setEndGameProcessor_1__hU__xProcessor this (Processor__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (AllBinaryGameCanvas__uset_realStartIntermissionProcessor this (StartIntermissionProcessor__new_1 this))
@@ -888,10 +888,10 @@ fn AllBinaryGameCanvas__m_init_2__pOZ__xAllBinaryGameLayerManager_boolean (this 
     (jm_setEndGameStatePaintable_1__hO__xEndGamePaintable this (EndGamePaintable__new_1 this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setEndGamePaintable_1__hU this (NullPaintable__s_getInstance_0))
+    (jm_setEndGamePaintable_1__hU__xPaintable this (NullPaintable__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setIntermissionPaintable_1__hU this (NullPaintable__s_getInstance_0))
+    (jm_setIntermissionPaintable_1__hU__xPaintable this (NullPaintable__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_setListener_1__hO (jm_getStartIntermissionInterface_0 this) this)
@@ -918,7 +918,7 @@ fn AllBinaryGameCanvas__m_notifyIntermission_1__pZ (this p_enable)
             return 0:i64
         _;
     else
-        (jm_setIntermissionPaintable_1__hU this (NullPaintable__s_getInstance_0))
+        (jm_setIntermissionPaintable_1__hU__xPaintable this (NullPaintable__s_getInstance_0))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -1046,7 +1046,7 @@ fn AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO__xBaseTouchInput 
         (PreLogUtil__s_put_3__hSOS (jm_toString_0 (AllBinaryGameCanvas__uget_currentTouchInputFactory this)) this (jgetf_UDPATE_CURRENT_TOUCH_INPUT_FACTORY (AllBinaryGameCanvas__uget_gameInputStrings this)))
         if ((deref jexc) != 0:i64)
             return 0:i64
-        (jm_toggle_2__hZU (AllBinaryGameCanvas__uget_touchButtonFactory this) (jm_isPaused_0 this) (jm_getList_0 (AllBinaryGameCanvas__uget_currentTouchInputFactory this)))
+        (jm_toggle_2__hZU__xboolean_BasicArrayList (AllBinaryGameCanvas__uget_touchButtonFactory this) (jm_isPaused_0 this) (jm_getList_0 (AllBinaryGameCanvas__uget_currentTouchInputFactory this)))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -1068,7 +1068,7 @@ fn AllBinaryGameCanvas__m_updateTouch2_0 (this)
         return 0:i64
     if (jt (jm_isFeature_1__hU (deref l_features) (jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS (AllBinaryGameCanvas__uget_touchFeatureFactory this))))
         if (jt (jb ((ji ((jm_getCurrentLevel_0 (jm_getGameInfo_0 (AllBinaryGameCanvas__uget_gameLayerManager this))) - (jm_getStartLevel_0 this))) == 1:i64)))
-            (jm_setTouchPaintableP_1__hU this (NullPaintable__s_getInstance_0))
+            (jm_setTouchPaintableP_1__hU__xPaintable this (NullPaintable__s_getInstance_0))
             if ((deref jexc) != 0:i64)
                 return 0:i64
             _;
@@ -1078,7 +1078,7 @@ fn AllBinaryGameCanvas__m_updateTouch2_0 (this)
 fn AllBinaryGameCanvas__m_postInitTouch_0 (this)
     returning i64
     let this = (jI this)
-    (jm_setTouchButtonsPaintable_1__hU this (TouchButtonsPaintableFactory__s_getInstance_1__hU (jm_getForegroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager this))))
+    (jm_setTouchButtonsPaintable_1__hU__xPaintable this (TouchButtonsPaintableFactory__s_getInstance_1__hU__xBasicColor (jm_getForegroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager this))))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_updateScreenButtonPaintable_0 this)
@@ -1232,12 +1232,12 @@ fn AllBinaryGameCanvas__m_updateScreenButtonPaintable2_0 (this)
             _;
         else
             if (jt (jm_isFeature_1__hU (deref l_features) (jgetf_HIDE_SCREEN_BUTTONS (AllBinaryGameCanvas__uget_touchFeatureFactory this))))
-                (jm_setTouchPaintableP_1__hU this (NullPaintable__s_getInstance_0))
+                (jm_setTouchPaintableP_1__hU__xPaintable this (NullPaintable__s_getInstance_0))
                 if ((deref jexc) != 0:i64)
                     return 0:i64
                 _;
             else
-                (jm_setTouchPaintableP_1__hU this (NullPaintable__s_getInstance_0))
+                (jm_setTouchPaintableP_1__hU__xPaintable this (NullPaintable__s_getInstance_0))
                 if ((deref jexc) != 0:i64)
                     return 0:i64
                 _;
@@ -1303,7 +1303,7 @@ fn AllBinaryGameCanvas__m_setHighScoreSubmitted_1__pZ (this p_highScoreSubmitted
     local l_highScoreSubmitted : i64 = p_highScoreSubmitted
     (AllBinaryGameCanvas__uset_highScoreSubmitted this (deref l_highScoreSubmitted))
     if (jt (deref l_highScoreSubmitted))
-        (jm_setSelectedHighScores_1__hU (AllBinaryGameCanvas__uget_highScoresHelper this) (NullHighScoresSingletonFactory__s_getInstance_0))
+        (jm_setSelectedHighScores_1__hU__xHighScores (AllBinaryGameCanvas__uget_highScoresHelper this) (NullHighScoresSingletonFactory__s_getInstance_0))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -1388,12 +1388,12 @@ fn AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0 (this)
     if ((deref jexc) != 0:i64)
         return 0:i64
     local l_index : i64 = (ji ((jm_size_0 (AllBinaryGameCanvas__uget_localPlayerGameInputList this)) - 1:i64))
-    local jfirst_N121372 : bool = true
+    local jfirst_N122708 : bool = true
     loop ()
-        if (not (deref jfirst_N121372))
+        if (not (deref jfirst_N122708))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N121372 = false
+        jfirst_N122708 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         local l_playerGameInput : i64 = (jm_get_1__hI (AllBinaryGameCanvas__uget_localPlayerGameInputList this) (deref l_index))
@@ -1437,7 +1437,7 @@ fn AllBinaryGameCanvas__m_updateEndGameProcessor2_0 (this)
             return 0:i64
         _;
     else
-        (jm_setEndGameProcessor_1__hU this (Processor__s_getInstance_0))
+        (jm_setEndGameProcessor_1__hU__xProcessor this (Processor__s_getInstance_0))
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
@@ -1542,7 +1542,7 @@ fn AllBinaryGameCanvas__m_buildGame_1__pI (this p_portion)
     (jm_fetchHighScores_2__hUO (AllBinaryGameCanvas__uget_highScoresFactoryInterface this) (jm_getGameInfo_0 (AllBinaryGameCanvas__uget_gameLayerManager this)) (AllBinaryGameCanvas__uget_highScoresHelper this))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setHighScoresPaintable_1__hU this (NullPaintable__s_getInstance_0))
+    (jm_setHighScoresPaintable_1__hU__xPaintable this (NullPaintable__s_getInstance_0))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_addNormalPortion_2__hIS (deref l_progressCanvas) (deref l_portion) (jr_str "Finishing."))
@@ -1601,7 +1601,7 @@ fn AllBinaryGameCanvas__m_buildGame_1__pI (this p_portion)
         if ((deref jexc) != 0:i64)
             return 0:i64
         _;
-    (jm_setBasicColorP_1__hU (AllBinaryGameCanvas__uget_colorFillPaintable this) (jm_getBackgroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager this)))
+    (jm_setBasicColorP_1__hU__xBasicColor (AllBinaryGameCanvas__uget_colorFillPaintable this) (jm_getBackgroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_buildGame_1__hO (AllBinaryGameCanvas__uget_gameBehavior this) this)
@@ -1617,12 +1617,12 @@ fn AllBinaryGameCanvas__m_buildGame2_0 (this)
         return 0:i64
     local l_playerGameInput : i64 = 0:i64
     local l_index : i64 = (ji ((jm_size_0 (AllBinaryGameCanvas__uget_localPlayerGameInputList this)) - 1:i64))
-    local jfirst_N123968 : bool = true
+    local jfirst_N125304 : bool = true
     loop ()
-        if (not (deref jfirst_N123968))
+        if (not (deref jfirst_N125304))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N123968 = false
+        jfirst_N125304 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         l_playerGameInput = (jm_get_1__hI (AllBinaryGameCanvas__uget_localPlayerGameInputList this) (deref l_index))
@@ -1739,7 +1739,7 @@ fn AllBinaryGameCanvas__m_draw_1__pO__xGraphics (this p_graphics)
     (jm_paint_1__hO__xGraphics (AllBinaryGameCanvas__uget_colorFillPaintable this) (deref l_graphics))
     if ((deref jexc) != 0:i64)
         return 0:i64
-    (jm_setBasicColorP_2__hOU (AllBinaryGameCanvas__uget_basicSetColorUtil this) (deref l_graphics) (jm_getForegroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager this)))
+    (jm_setBasicColorP_2__hOU__xGraphics_BasicColor (AllBinaryGameCanvas__uget_basicSetColorUtil this) (deref l_graphics) (jm_getForegroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager this)))
     if ((deref jexc) != 0:i64)
         return 0:i64
     (jm_paint_1__hO__xGraphics (AllBinaryGameCanvas__uget_gameSpecificPaintable this) (deref l_graphics))
@@ -1974,7 +1974,7 @@ fn AllBinaryGameCanvas__m_processGame_0 (this)
 fn AllBinaryGameCanvas__m_notifyDonePainting_0 (this)
     returning i64
     let this = (jI this)
-    (jm_notifyObject_1__hO (AllBinaryGameCanvas__uget_threadObjectUtil this) this)
+    (jm_notifyObject_1__hU (AllBinaryGameCanvas__uget_threadObjectUtil this) (AllBinaryGameCanvas__uget_lockObject this))
     if ((deref jexc) != 0:i64)
         return 0:i64
     return 0:i64
@@ -2416,12 +2416,12 @@ fn AllBinaryGameCanvas__m_clearPlayerGameInputList_0 (this)
     let this = (jI this)
     local l_playerGameInput : i64 = 0:i64
     local l_index : i64 = (ji ((jm_size_0 (AllBinaryGameCanvas__uget_localPlayerGameInputList this)) - 1:i64))
-    local jfirst_N133367 : bool = true
+    local jfirst_N134719 : bool = true
     loop ()
-        if (not (deref jfirst_N133367))
+        if (not (deref jfirst_N134719))
             l_index = (ji ((deref l_index) - 1:i64))
             _;
-        jfirst_N133367 = false
+        jfirst_N134719 = false
         if (not (jt (jb ((deref l_index) >= 0:i64))))
             break;
         l_playerGameInput = (jm_get_1__hI (AllBinaryGameCanvas__uget_localPlayerGameInputList this) (deref l_index))
